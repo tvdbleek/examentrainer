@@ -13,10 +13,12 @@ import {
 import React, { useEffect, useState } from 'react';
 
 import { MathMarkdown } from '@/components/MathMarkdown';
+import { BsmDomain, buildFallbackQuestions } from '@/lib/bsmFallback';
 import {
   getCompletedQuestionIds,
   toggleQuestionCompleted,
 } from '@/lib/progressStorage';
+import { IS_STATIC_EXPORT } from '@/lib/staticConfig';
 import { cn } from '@/lib/utils';
 import { Question, SUBJECT_TOPICS } from '@/types/exam';
 
@@ -55,6 +57,18 @@ export function BsmGeneratorView({ onProgressUpdated }: BsmGeneratorViewProps) {
     setErrorMsg(null);
 
     try {
+      if (IS_STATIC_EXPORT) {
+        const generated = buildFallbackQuestions(
+          domain as BsmDomain,
+          difficulty,
+          count
+        );
+        setQuestions(generated);
+        setSourceTag('fallback');
+        setExpandedAnswers({});
+        return;
+      }
+
       const response = await fetch('/api/generate-bsm', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },

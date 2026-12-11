@@ -31,6 +31,7 @@ import {
   saveMockExamAttempt,
 } from '@/lib/progressStorage';
 import { isQuestionExcluded } from '@/lib/questionBank';
+import { IS_STATIC_EXPORT, withBasePath } from '@/lib/staticConfig';
 import { cn } from '@/lib/utils';
 import { Exam, Question, Subject } from '@/types/exam';
 
@@ -204,6 +205,14 @@ export function MockExamView({ exams }: MockExamViewProps) {
         : getAnswersPdfFilename(selectedExam.subject, selectedExam.id);
 
     try {
+      if (IS_STATIC_EXPORT) {
+        const printUrl = withBasePath(
+          `/print/${kind}?id=${encodeURIComponent(selectedExam.id)}&autoprint=1`
+        );
+        window.open(printUrl, '_blank', 'noopener,noreferrer');
+        return;
+      }
+
       const response = await fetch('/api/export-pdf', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },

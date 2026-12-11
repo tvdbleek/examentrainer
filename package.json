@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "build:gh-pages": "node scripts/build-gh-pages.mjs",
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",

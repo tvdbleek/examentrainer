@@ -25,6 +25,7 @@ import {
   InsufficientQuestionsError,
   generateExam,
 } from '@/lib/questionBank';
+import { IS_STATIC_EXPORT, withBasePath } from '@/lib/staticConfig';
 import { cn } from '@/lib/utils';
 import {
   Exam,
@@ -132,6 +133,15 @@ export function ExamGeneratorView({ exams }: ExamGeneratorViewProps) {
         : getAnswersPdfFilename(generatedExam.subject, generatedExam.id);
 
     try {
+      if (IS_STATIC_EXPORT) {
+        saveGeneratedExam(generatedExam);
+        const printUrl = withBasePath(
+          `/print/${kind}?id=${encodeURIComponent(generatedExam.id)}&autoprint=1`
+        );
+        window.open(printUrl, '_blank', 'noopener,noreferrer');
+        return;
+      }
+
       const response = await fetch('/api/export-pdf', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -538,7 +548,13 @@ export function ExamGeneratorView({ exams }: ExamGeneratorViewProps) {
               <div className="flex flex-wrap items-center gap-4 text-xs text-[var(--text-secondary)]">
                 <span>Alternatieve printweergave:</span>
                 <a
-                  href={`/print/test/${encodeURIComponent(generatedExam.id)}`}
+                  href={
+                    IS_STATIC_EXPORT
+                      ? withBasePath(
+                          `/print/test?id=${encodeURIComponent(generatedExam.id)}`
+                        )
+                      : `/print/test/${encodeURIComponent(generatedExam.id)}`
+                  }
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center gap-1 font-medium text-[var(--accent-primary)] hover:underline"
@@ -546,7 +562,13 @@ export function ExamGeneratorView({ exams }: ExamGeneratorViewProps) {
                   Toets openen <ExternalLink className="h-3 w-3" />
                 </a>
                 <a
-                  href={`/print/answers/${encodeURIComponent(generatedExam.id)}`}
+                  href={
+                    IS_STATIC_EXPORT
+                      ? withBasePath(
+                          `/print/answers?id=${encodeURIComponent(generatedExam.id)}`
+                        )
+                      : `/print/answers/${encodeURIComponent(generatedExam.id)}`
+                  }
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center gap-1 font-medium text-[var(--accent-primary)] hover:underline"

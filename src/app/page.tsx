@@ -25,6 +25,7 @@ import { AppTheme, useTheme } from '@/components/ThemeProvider';
 import { BinasSidebar } from '@/components/sidebars/BinasSidebar';
 import { FormulaCardSidebar } from '@/components/sidebars/FormulaCardSidebar';
 import { getCompletedQuestionIds } from '@/lib/progressStorage';
+import { IS_STATIC_EXPORT, withBasePath } from '@/lib/staticConfig';
 import { cn } from '@/lib/utils';
 import { Exam } from '@/types/exam';
 
@@ -75,7 +76,10 @@ export default function HomePage() {
     setLoading(true);
     setLoadError(null);
     try {
-      const response = await fetch('/api/exams', { cache: 'no-store' });
+      const endpoint = IS_STATIC_EXPORT
+        ? withBasePath('/exams-bundle.json')
+        : '/api/exams';
+      const response = await fetch(endpoint, { cache: 'no-store' });
       if (!response.ok) {
         throw new Error(`HTTP ${response.status}`);
       }

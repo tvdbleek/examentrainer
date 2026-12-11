@@ -2,12 +2,13 @@
 
 import { ArrowLeft, Loader2, Printer } from 'lucide-react';
 import Link from 'next/link';
-import { useParams } from 'next/navigation';
-import React, { useEffect, useState } from 'react';
+import { useParams, useSearchParams } from 'next/navigation';
+import React, { useEffect, useRef, useState } from 'react';
 
 import { ExamAnswersPdf } from '@/components/pdf/ExamAnswersPdf';
 import { ExamTestPdf } from '@/components/pdf/ExamTestPdf';
 import { getGeneratedExamById } from '@/lib/progressStorage';
+import { IS_STATIC_EXPORT, withBasePath } from '@/lib/staticConfig';
 import { Exam, GeneratedExam } from '@/types/exam';
 
 export interface PrintExamViewProps {
@@ -21,9 +22,15 @@ declare global {
 }
 
 export function PrintExamView({ kind }: PrintExamViewProps) {
-  const params = useParams<{ id: string }>();
-  const rawId = typeof params?.id === 'string' ? params.id : '';
+  const params = useParams<{ id?: string }>();
+  const searchParams = useSearchParams();
+  const rawId =
+    typeof params?.id === 'string' && params.id.length > 0
+      ? params.id
+      : searchParams.get('id') ?? '';
   const examId = rawId ? decodeURIComponent(rawId) : '';
+  const autoPrint = searchParams.get('autoprint') === '1';
+  const didAutoPrintRef = useRef<boolean>(false);
 
   const [exam, setExam] = useState<GeneratedExam | Exam | null>(null);
   const [loading, setLoading] = useState<boolean>(true);
@@ -58,8 +65,29 @@ export function PrintExamView({ kind }: PrintExamViewProps) {
         return;
       }
 
-      // 3. Official/static exam via /api/exams?examId=...
+      // 3. Official/static exam via /exams-bundle.json (static export) or /api/exams?examId=...
       try {
+        if (IS_STATIC_EXPORT) {
+          const res = await fetch(withBasePath('/exams-bundle.json'), {
+            cache: 'no-store',
+          });
+          if (!res.ok) {
+            throw new Error(`HTTP ${res.status}`);
+          }
+          const data = (await res.json()) as { exams?: Exam[] };
+          const found = Array.isArray(data.exams)
+            ? data.exams.find((item) => item.id === examId)
+            : undefined;
+          if (!found) {
+            throw new Error('Examen niet gevonden.');
+          }
+          if (!cancelled) {
+            setExam(found);
+            setLoading(false);
+          }
+          return;
+        }
+
         const res = await fetch(
           `/api/exams?examId=${encodeURIComponent(examId)}`,
           { cache: 'no-store' }
@@ -92,6 +120,15 @@ export function PrintExamView({ kind }: PrintExamViewProps) {
       cancelled = true;
     };
   }, [examId]);
+
+  useEffect(() => {
+    if (!autoPrint || loading || !exam || didAutoPrintRef.current) return;
+    didAutoPrintRef.current = true;
+    const timer = window.setTimeout(() => {
+      window.print();
+    }, 450);
+    return () => window.clearTimeout(timer);
+  }, [autoPrint, loading, exam]);
 
   if (loading) {
     return (

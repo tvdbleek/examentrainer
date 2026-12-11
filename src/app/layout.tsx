@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next';
 import 'katex/dist/katex.min.css';
 
 import { ThemeProvider } from '@/components/ThemeProvider';
+import { withBasePath } from '@/lib/staticConfig';
 
 import './globals.css';
 
@@ -9,14 +10,14 @@ export const metadata: Metadata = {
   title: 'VWO Examenblad Oefenplatform',
   description:
     'Oefen met officiële VWO eindexamens van Examenblad.nl across 8 vakken, toetsgenerator met CvTE A4 PDF-exports en N-term cijferberekening.',
-  manifest: '/manifest.json',
+  manifest: withBasePath('/manifest.json'),
   icons: {
     icon: [
-      { url: '/icons/icon-192.png', sizes: '192x192', type: 'image/png' },
-      { url: '/icons/icon-512.png', sizes: '512x512', type: 'image/png' },
+      { url: withBasePath('/icons/icon-192.png'), sizes: '192x192', type: 'image/png' },
+      { url: withBasePath('/icons/icon-512.png'), sizes: '512x512', type: 'image/png' },
     ],
     apple: [
-      { url: '/icons/apple-touch-icon.png', sizes: '180x180', type: 'image/png' },
+      { url: withBasePath('/icons/apple-touch-icon.png'), sizes: '180x180', type: 'image/png' },
     ],
   },
   appleWebApp: {
