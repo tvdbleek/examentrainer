@@ -1,0 +1,951 @@
+{
+  "id": "vwo-scheikunde-2024-1",
+  "subject": "Scheikunde",
+  "year": 2024,
+  "period": 1,
+  "title": "VWO Scheikunde 2024 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 0.9,
+  "max_points": 64,
+  "source_url": "https://www.examenblad.nl/2024/vwo/vakken/exacte-vakken/scheikunde-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-scheikunde-2024-1-q01",
+      "exam_id": "vwo-scheikunde-2024-1",
+      "question_number": 1,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "evenwicht",
+        "k",
+        "reactiewarmte"
+      ],
+      "group_title": "DME uit koolstofdioxide",
+      "intro_text": "De stof methoxymethaan (DME, zie de figuur) staat figuur\nin de belangstelling als brandstof. DME kan namelijk\nworden gemaakt op basis van uitsluitend\nkoolstofdioxide en waterstof.\nIn een onderzoek is een voorstel voor een productieproces onderzocht.\nDit proces is opgebouwd uit twee opeenvolgende reacties, die hieronder\nzijn weergegeven.\nCO2 (g) + 3 H2 (g)  CH3OH (g) + H2O (g) (reactie 1)\n2 CH3OH (g)  CH3–O–CH3 (g) + H2O (g) (reactie 2)\nDe vormingswarmte van DME bedraagt –1,84 · 105 J mol–1.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Geef de totaalvergelijking van de vorming van DME uit CO2 en H2.\n- Bereken de reactiewarmte van deze vorming van DME per mol DME.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2024-1/fig-p02-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juist antwoord zijn:",
+          "points": 4,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n2 CO2 (g) + 6 H2 (g)  CH3–O–CH3 (g) + 3 H2O (g)\n(2  3,94 - 1,84 -  3 2,42) 10 × 5 =- 1,22 10 (J mol ) × 5 - 1\nof\n2 CO2 (g) + 6 H2 (g)  CH3–O–CH3 (g) + 3 H2O (g)\n- E + E =-  2 - ( 3,94 10 ) × 5 \nbegin eind  \n+   - 1,84 10 × 5  + 3 - ( 2,42 10 ) × 5  =- 1,22 10 (J mol ) × 5 - 1\n \n- links van de pijl uitsluitend CO2 en H2 (1p)\n- rechts van de pijl uitsluitend H2O en CH3–O–CH3/C2H6O en de\nelementbalans 1\n- absolute waardes van de vormingswarmtes en verwerking van de\ncoëfficiënten 1\n- rest van de berekening (1p)\nOpmerkingen\n- Als in plaats van een evenwichtsteken een reactiepijl is gebruikt, dit\ngoed rekenen.\n- De volgende berekening goed rekenen:\n2  3,94 - 1,84 -  3 2,42 =- 1,22 10 (J mol ) × 5 - 1\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-1-q02",
+      "exam_id": "vwo-scheikunde-2024-1",
+      "question_number": 2,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "evenwicht",
+        "reactiesnelheid",
+        "concentratiebreuk"
+      ],
+      "group_title": "DME uit koolstofdioxide",
+      "intro_text": "Op de uitwerkbijlage bij vraag 4 staat een onvolledig blokschema van de\nproductie van DME volgens het ontwerp van de onderzoekers.\nIn reactor 1 (R1) treedt reactie 1 op. In scheidingsruimte 1 (S1) wordt de\nstofstroom gescheiden die afkomstig is uit R1. Water met de bijproducten\nverlaat S1 aan de onderzijde.\nHet methanol dat in R1 is gevormd, wordt doorgevoerd naar reactor 2\n(R2). In R2 treedt reactie 2 op.\nZowel in R1 als in R2 heerst een hoge temperatuur. Hierdoor is in beide\nreactoren de reactiesnelheid hoog. Ook zijn hierdoor de insteltijden van\nde evenwichten kort.\nDe druk in beide reactoren is niet gelijk. In R1 moet de druk hoog worden\ngehouden voor een zo hoog mogelijk rendement.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Geef de evenwichtsvoorwaarde van reactie 1.\n- Leg uit dat in R1 de druk hoog moet worden gehouden voor een zo\nhoog mogelijk rendement.\nHet mengsel dat afkomstig is uit R2 wordt in scheidingsruimte 2 (S2)\ngedestilleerd om het DME te scheiden van de rest van het mengsel.\nHet mengsel wordt in S2 gescheiden in drie fracties: DME, methanol en\nwater.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juist antwoord zijn:",
+          "points": 3,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n CH OH  H O of  p CH OH × p H O\nK = 3 2 K = 3 2\n   3 p p × p 3\nCO 2 H 2 CO 2 H 2\nBij verhoging van de druk zal in de concentratiebreuk de noemer meer\ntoenemen dan de teller, waardoor Q < K. Om te voldoen aan de\nevenwichtsvoorwaarde, zal de reactie naar rechts meer gaan verlopen\n(waardoor het rendement hoger wordt).\nof\n CH OH  H O of  p CH OH × p H O\nK = 3 2 K = 3 2\n   3 p p × p 3\nCO 2 H 2 CO 2 H 2\nIn reactie 1 staan links van de pijl meer gasdeeltjes dan rechts van de pijl.\nAls in R1 de druk hoger wordt, verschuift het evenwicht in de richting van\nhet kleinste aantal gasdeeltjes. Dat is naar rechts (waardoor het rendement\nhoger wordt).\n- de evenwichtsvoorwaarde (1p)\n- gevolg van de hogere druk voor de waarde van de gegeven\nconcentratiebreuk / inzicht dat het aantal gasdeeltjes links en rechts van\nde evenwichtspijl verschilt 1\n- inzicht dat het evenwicht naar rechts verschuift (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-1-q03",
+      "exam_id": "vwo-scheikunde-2024-1",
+      "question_number": 3,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": "DME uit koolstofdioxide",
+      "intro_text": null,
+      "question_text": "Leg uit dat DME het laagste kookpunt heeft van deze drie stoffen.\nGebruik hierbij begrippen op microniveau.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "juiste verschil in interacties",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht welke interactie de sterkste binding is",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nTussen de moleculen van respectievelijk methanol en water bestaan\n(vanderwaalsbindingen en dipool-dipoolbindingen en) waterstofbruggen.\nTussen moleculen DME bestaan geen waterstofbruggen / bestaan alleen\nvanderwaalsbindingen en dipool-dipoolbindingen. De waterstofbrug is de\nsterkste binding (dus DME heeft het laagste kookpunt).\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-1-q04",
+      "exam_id": "vwo-scheikunde-2024-1",
+      "question_number": 4,
+      "subject": "Scheikunde",
+      "topic": "Groene Chemie & Materialen",
+      "subtopics": [
+        "blokschema",
+        "koolstofdioxide"
+      ],
+      "group_title": "DME uit koolstofdioxide",
+      "intro_text": null,
+      "question_text": "Maak het blokschema op de uitwerkbijlage compleet.\n- Teken ontbrekende pijlen en noteer ontbrekende stoffen bij alle pijlen.\nHoud hierbij rekening met hergebruik van stoffen.\n- Neem aan dat in R2 geen bijproducten ontstaan.\n- Stoffen met een laag kookpunt komen in S2 hoger uit de\ndestillatiekolom dan stoffen met een hoog kookpunt.\nGebruik Binas-tabel 42 of ScienceData-tabel 8.3.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2024-1/worksheet-q04.png",
+      "rubric": [
+        {
+          "criterion": "de stofstromen van H2, CO2 en water/H2O",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de stofstromen van DME en methanol",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de uitstromen van S2 op de juiste volgorde van kookpunt aangegeven",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nOpmerkingen\n- Als de stofstromen van H2 en CO2 afkomstig uit S1 zijn weergegeven als\ngescheiden stromen, eventueel instromend bij de respectievelijke\ninvoeren in R1, dit niet aanrekenen.\n- Als de terugvoer van methanol is weergegeven aansluitend op S1 of op\nde invoer in R2, dit goed rekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-1-q05",
+      "exam_id": "vwo-scheikunde-2024-1",
+      "question_number": 5,
+      "subject": "Scheikunde",
+      "topic": "Groene Chemie & Materialen",
+      "subtopics": [
+        "e-factor",
+        "rendement",
+        "afval"
+      ],
+      "group_title": "DME uit koolstofdioxide",
+      "intro_text": "In een ander onderzoek is DME bereid volgens reactie 3.\nCO + 5 H2 + CO2  CH3–O–CH3 + 2 H2O (reactie 3)\nDe beginstoffen worden gemengd volgens de verhoudingen die zijn\nweergegeven in reactie 3. In verschillende experimenten tijdens dit\nonderzoek lag het rendement tussen 51% en 63%.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Bereken de E-factor van reactie 3 bij een rendement van 63%.\nBeschouw water hierbij als afval.\n- Leg uit of deze E-factor de minimale of de maximale waarde was in dit\nonderzoek.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van de molaire massa’s en verwerking van de bijbehorende coëfficiënten",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de rest van de berekening",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de E-factor lager is naarmate het rendement hoger is en conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nPer mol CO is de massa beginstoffen = 28,0 + 5  2,02 + 44,0 = 8,21 10 (g). × 1\n2\n 63  1\nEn de massa product = 46,1    = 2,90 10 (g). ×\n 10 2 \n8,21 10 × 1 - 2,90 10 × 1\nDe E-factor is dus = 1,8.\n2,90 10 × 1\n(In het onderzoek lag het rendement tussen 51% en 63%.) Bij een lager\nrendement stijgt de waarde van de E-factor. Deze E-factor was dus de\nminimale waarde.\nVraag Antwoord Scores\nBattolyser",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-1-q06",
+      "exam_id": "vwo-scheikunde-2024-1",
+      "question_number": 6,
+      "subject": "Scheikunde",
+      "topic": "Redox & Elektrochemie",
+      "subtopics": [
+        "halfreactie",
+        "elektrode",
+        "elektrolyse"
+      ],
+      "group_title": "Battolyser",
+      "intro_text": "Onderzoekers van de TU Delft hebben de battolyser ontwikkeld.\nDe battolyser ontleent zijn naam aan twee functies: het is een oplaadbare\nbatterij die kan worden gebruikt voor energieopslag en voor de elektrolyse\nvan water. De vrijgekomen waterstof kan worden gebruikt als brandstof of\nals grondstof voor de productie van andere (brand)stoffen. In figuur 1 is\nde battolyser schematisch weergegeven voorafgaand aan het opladen.\nfiguur 1\nAls de batterij wordt opgeladen, wordt aan de linker elektrode\nijzer(II)hydroxide omgezet tot onder andere ijzer.\nAan de rechter elektrode wordt nikkel(II)hydroxide omgezet tot onder\nandere de vaste stof nikkel(III)oxidehydroxide, NiO(OH).\nDe elektrolyt-oplossing is natronloog. Tijdens de elektrolyse bewegen\nalleen hydroxide-ionen door het membraan.",
+      "question_text": "Geef de vergelijkingen van de halfreacties die verlopen tijdens het\nopladen en geef de totaalvergelijking.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2024-1/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "de halfreactie van ijzer(II)hydroxide",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de halfreactie van nikkel(III)oxidehydroxide",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de gegeven halfreacties in de juiste verhouding opgeteld en OH– en e– links en rechts van de pijl tegen elkaar weggestreept",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Fe(OH)2 + 2 e–  Fe + 2 OH– ( 1)\nNi(OH)2 + OH–  NiO(OH) + H2O + e– ( 2)\nFe(OH)2 + 2 Ni(OH)2  Fe + 2 NiO(OH) + 2 H2O\nOpmerkingen\n- De volgende halfreacties goed rekenen:\nNi(OH)2  NiO(OH) + H+ + e–\nen Ni(OH)2 + H2O  NiO(OH) + H3O+ + e–\n- Wanneer evenwichtstekens zijn gebruikt in plaats van reactiepijlen, dit\ngoed rekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-1-q07",
+      "exam_id": "vwo-scheikunde-2024-1",
+      "question_number": 7,
+      "subject": "Scheikunde",
+      "topic": "Redox & Elektrochemie",
+      "subtopics": [
+        "elektrode"
+      ],
+      "group_title": "Battolyser",
+      "intro_text": null,
+      "question_text": "Leg uit in welke richting de hydroxide-ionen het membraan passeren\ntijdens het opladen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De elektronen bewegen van rechts naar links.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat elektro-neutraliteit moet gelden en consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nTijdens het opladen bewegen de elektronen van rechts naar links.\nOmdat de totale lading links en rechts gelijk moet blijven, bewegen de\nOH–-ionen van links naar rechts.\nOpmerking\nEen antwoord als het volgende goed rekenen:\nTijdens het opladen worden aan de linker elektrode OH–-ionen gevormd en\naan de rechter elektrode verbruikt. De OH–-ionen bewegen dus van links\nnaar rechts.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-1-q08",
+      "exam_id": "vwo-scheikunde-2024-1",
+      "question_number": 8,
+      "subject": "Scheikunde",
+      "topic": "Redox & Elektrochemie",
+      "subtopics": [
+        "halfreactie",
+        "elektrode",
+        "elektrolyse"
+      ],
+      "group_title": "Battolyser",
+      "intro_text": "In een volledig opgeladen prototype van de battolyser werd 1,4 kg water\ngedurende 18 maanden geëlektrolyseerd.\nPer molecuul water dat wordt omgezet, worden twee elektronen\ngetransporteerd. Neem aan dat tijdens dit proces alle toegevoerde lading\nis gebruikt voor de elektrolyse van water.",
+      "question_text": "Bereken de lading in coulomb die in die periode gemiddeld per seconde is\ngetransporteerd.\nGebruik onder andere de volgende gegevens:\n- Een mol elektronen heeft een lading van 9,65·104 C.\n- Een maand heeft gemiddeld 30 dagen.\nDe reactiesnelheid van deze elektrolyse van water bleek vooral te worden\nbepaald door de halfreactie die aan de rechter elektrode verloopt.\nHet bleek dat de reactiesnelheid veranderde als in het NiO(OH)-laagje op\nde rechter elektrode ook FeO(OH) aanwezig was. In het onderzoek is de\nactiveringsenergie van de reactie bepaald, afhankelijk van het\nmassapercentage FeO(OH) in het laagje.\nIn figuur 2 zijn de resultaten te zien van enkele experimenten.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "omrekening van de massa water naar de chemische hoeveelheid elektronen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekening naar de getransporteerde lading",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekening naar de getransporteerde lading in coulomb per seconde",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste berekening zijn:\n1,4 10  3\nEr is dan  2 = 1,56 10 (mol) × 2 elektronen getransporteerd.\n18,0\nDe getransporteerde lading is 1,56 10 × 2  9,65 10 × 4 = 1,50 10 (C). × 7\n1,50 10 × 7\nDe lading per seconde is = 3,2 10 (C s ). × - 1 - 1\n18  30  24  60  60\nof\n1,4 10  3\nEr is dan per seconde = 3,00 10 (g) × - 5 water omgezet.\n18  30  24  60  60\nDe chemische hoeveelheid elektronen per seconde is\n3,00 10 × - 5\n 2 = 3,33 10 (mol). × - 6\n18,0\nDe lading per seconde is 3,33 10 × - 6  9,65 10 × 4 = 3,2 10 (C s ). × - 1 - 1\n- berekening van de verbruikte massa water per seconde (1p)\n- omrekening naar de chemische hoeveelheid elektronen per seconde (1p)\n- omrekening naar de getransporteerde lading in coulomb per seconde (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-1-q09",
+      "exam_id": "vwo-scheikunde-2024-1",
+      "question_number": 9,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "reactiesnelheid",
+        "activeringsenergie",
+        "k"
+      ],
+      "group_title": "Battolyser",
+      "intro_text": "figuur 2",
+      "question_text": "Leg uit bij welke waarde van het massapercentage FeO(OH) de\nreactiesnelheid het hoogst is.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2024-1/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de reactiesnelheid het hoogst is als de activeringsenergie laag is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nAls de activeringsenergie laag is, is de reactiesnelheid het hoogst.\nDe activeringsenergie is het laagst bij 25 massa% (± 2 massa%) FeO(OH),\ndus dan is de reactiesnelheid het hoogst.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-1-q10",
+      "exam_id": "vwo-scheikunde-2024-1",
+      "question_number": 10,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur"
+      ],
+      "group_title": "Battolyser",
+      "intro_text": "Er zijn momenteel auto’s verkrijgbaar die waterstof gebruiken als\nenergiebron. Een van deze auto’s heeft een tank met daarin maximaal\n6,33 kg waterstof onder hoge druk. Onderzocht wordt of het mogelijk is\nom de risico’s van het gebruik van waterstof te verminderen door de\nwaterstof eerst om te zetten tot methaanzuur. Methaanzuur is een\nvloeistof die eenvoudig kan worden getankt en vervoerd.\nIn een auto wordt het methaanzuur dan in een reactor omgezet tot\nwaterstof volgens reactie 1.\nCH2O2  CO2 + H2 (reactie 1)\nDe ontstane waterstof wordt vervolgens in een brandstofcel geleid om\nelektrische energie op te wekken.\nReactie 1 heeft een rendement van 90,0%. De dichtheid van methaanzuur\nis 1,22×103 kg m–3.",
+      "question_text": "Bereken het volume in liter methaanzuur dat nodig is om 6,33 kg waterstof\nte produceren.\nGeef je antwoord in het juiste aantal significante cijfers.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "omrekening van de massa waterstof naar de chemische hoeveelheid",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekening naar de benodigde chemische hoeveelheid methaanzuur",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekening naar de massa methaanzuur",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekening naar het volume in liter methaanzuur",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "significantie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\n6,33 10  3\nEen volle tank bevat = 3,134 10 (mol) × 3 waterstof.\n2,02\n10 2\nHiervoor is 3,134 10 × 3  = 3,482 10 (mol) × 3 methaanzuur nodig.\n90,0\nDe massa methaanzuur is 3,482 10 × 3  46,0 10  - 3 = 1,602 10 (kg). × 2\n1,602 10 × 2\nHet volume methaanzuur is  10 3 = 1,31 10 (L). × 2\n1,22 10 × 3\nMicrobolletjes",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-1-q11",
+      "exam_id": "vwo-scheikunde-2024-1",
+      "question_number": 11,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "kz",
+        "kb"
+      ],
+      "group_title": "Microbolletjes",
+      "intro_text": "Sommige geneesmiddelen worden ingekapseld in microbolletjes van\n0,1 tot 30 µm grootte. In figuur 1 is zo’n microbolletje vereenvoudigd\nweergegeven. De buitenkant van dit microbolletje bestaat uit fosfolipiden.\nIn dit microbolletje bevindt zich het geneesmiddel, ingekapseld in een\nspecifiek polymeer.\nfiguur 1\nIn het lichaam worden de fosfolipiden opgenomen. Daarna wordt het\npolymeer langzaam afgebroken, zodat het geneesmiddel geleidelijk\nvrijkomt. In figuur 2 is het copolymeer PLGA weergegeven. Dit is een van\nde weinige synthetische polymeren die zijn goedgekeurd voor deze\ntoepassing. De monomeren van PLGA zijn melkzuur en glycolzuur. Dat\nzijn lichaamseigen stoffen die door het lichaam kunnen worden afgevoerd.\nfiguur 2",
+      "question_text": "Maak op de uitwerkbijlage de vergelijking van de volledige hydrolyse van\nPLGA compleet met de ontbrekende stoffen en coëfficiënten.\nGebruik structuurformules voor de koolstofverbindingen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2024-1/fig-p06-02.png",
+        "/exam-assets/vwo-scheikunde-2024-1/fig-p06-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2024-1/worksheet-q11.png",
+      "rubric": [
+        {
+          "criterion": "de structuurformule van melkzuur",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de structuurformule van glycolzuur",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "links van de pijl H2O en de elementbalans bij uitsluitend de juiste formules links en rechts van de pijl",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-1-q12",
+      "exam_id": "vwo-scheikunde-2024-1",
+      "question_number": 12,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": "Microbolletjes",
+      "intro_text": "Een gangbare methode om een geneesmiddel op te sluiten in PLGA\nverloopt in twee stappen:\nstap 1 Het PLGA en het geneesmiddel worden samen opgelost in een\ngeschikt organisch oplosmiddel.\nstap 2 Onder hevig roeren wordt de oplossing geïnjecteerd in warm\nwater.\nIn stap 2 ontstaat een suspensie van PLGA met daarin ingekapseld het\ngeneesmiddel (PLGA-geneesmiddel). Het organisch oplosmiddel lost\nhierbij eerst in het water op, waarna het oplosmiddel snel verdampt en\nkan worden hergebruikt. Het gehele proces is schematisch weergegeven\nin figuur 3.\nfiguur 3\nIn stap 2 wordt het PLGA-geneesmiddel gescheiden van het organisch\noplosmiddel en het oplosmiddel wordt gescheiden van water.\nDeze processen kunnen worden opgevat als scheidingsmethoden.",
+      "question_text": "Geef de namen van deze twee scheidingsmethoden.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2024-1/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "extraheren",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "indampen/destillatie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-1-q13",
+      "exam_id": "vwo-scheikunde-2024-1",
+      "question_number": 13,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "kb"
+      ],
+      "group_title": "Microbolletjes",
+      "intro_text": "De ‘encapsulation efficiency’ (EE) is een belangrijk criterium voor de\nbruikbaarheid van deze methode om een geneesmiddel in PLGA in te\nkapselen. De EE wordt uitgedrukt als het percentage van het gebruikte\ngeneesmiddel dat uiteindelijk in het PLGA-geneesmiddel aanwezig is.\nDe EE hangt af van de oplosbaarheid in water van zowel het\ngeneesmiddel als het organisch oplosmiddel in stap 2.",
+      "question_text": "Leg uit of de EE relatief hoog of relatief laag is als een geneesmiddel\nwordt gebruikt met een hoge wateroplosbaarheid.\nNeem aan dat het gebruikte oplosmiddel niet verandert.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat minder geneesmiddel wordt ingekapseld",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nAls de wateroplosbaarheid van het geneesmiddel relatief hoog is, is er\nminder geneesmiddel ingekapseld in het PLGA. Hierdoor zit er minder\ngeneesmiddel in de microbolletjes en zal de EE relatief laag zijn.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-1-q14",
+      "exam_id": "vwo-scheikunde-2024-1",
+      "question_number": 14,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": "Microbolletjes",
+      "intro_text": "Als oplosmiddel zijn dichloormethaan en tetrachloormethaan met elkaar\nvergeleken. De oplosbaarheid van deze stoffen in water verschilt.\nDit heeft onder andere te maken met het gegeven dat de\nC–Cl-binding een polaire atoombinding is.",
+      "question_text": "Leg uit, aan de hand van de microstructuur van beide oplosmiddelen, welk\nvan de twee oplosmiddelen het best in water kan oplossen. Gebruik\nhierbij begrippen op microniveau.\nIn 2005 heeft een onderzoeksgroep een verbeterde methode gevonden\nvoor het inkapselen van hydrofiele geneesmiddelen in microbolletjes. Bij\ndeze methode wordt ammoniak aan de waterfase toegevoegd. Als\norganisch oplosmiddel wordt DCEM (zie figuur 4) gebruikt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat het koolstofatoom een 4-omringing heeft / inzicht dat rond het koolstofatoom sprake is van een tetraëderstructuur",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat een molecuul dichloormethaan een dipoolmolecuul is en een molecuul tetrachloormethaan niet",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat watermoleculen ook dipoolmoleculen zijn en consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nHet koolstofatoom heeft een 4-omringing / een tetraëderstructuur.\nBij een molecuul dichloormethaan valt het centrum van de partiële ladingen\nop de chlooratomen niet samen met de partiële lading op het koolstofatoom\nen bij een molecuul tetrachloormethaan wel. Een molecuul dichloormethaan\nis dus een dipoolmolecuul en een molecuul tetrachloormethaan niet.\nWatermoleculen zijn ook dipoolmoleculen dus zal dichloormethaan beter\noplossen doordat de interacties van moleculen dichloormethaan met\nwatermoleculen sterker zijn.\nOpmerking\nAls ook begrippen op macroniveau zijn gebruikt, hiervoor maximaal\n1 scorepunt in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-1-q15",
+      "exam_id": "vwo-scheikunde-2024-1",
+      "question_number": 15,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "kb"
+      ],
+      "group_title": "Microbolletjes",
+      "intro_text": "figuur 4\nDCEM is niet goed oplosbaar in water. In contact met een verdunde\nammoniak-oplossing ondergaat DCEM echter een zogenaamde\nammonolyse. Ammonolyse is vergelijkbaar met hydrolyse.\nHet mechanisme van deze ammonolyse is in figuur 5 onvolledig\nweergegeven. In de eerste stap van het mechanisme wordt uitsluitend\ndeeltje X gevormd, dat daarna snel uiteenvalt.\nfiguur 5",
+      "question_text": "Teken de lewisstructuur van deeltje X. Geef hierbij (de) formele lading(en)\naan.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2024-1/fig-p08-02.png",
+        "/exam-assets/vwo-scheikunde-2024-1/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "het N-atoom met een enkelvoudige binding verbonden aan het juiste C-atoom",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de niet-bindende elektronen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de formele ladingen en de rest van de structuurformule",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-1-q16",
+      "exam_id": "vwo-scheikunde-2024-1",
+      "question_number": 16,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "base",
+        "ph"
+      ],
+      "group_title": "Microbolletjes",
+      "intro_text": "Veel geneesmiddelen zijn zwakke basen figuur 6\nof zwakke zuren. De oplosbaarheid in\nwater van deze stoffen hangt daarom\nonder andere af van de pH. In figuur 6 is\nde structuurformule van een\ngeneesmiddel weergegeven. Deze stof is\neen zwakke base.",
+      "question_text": "Leg uit of bij lagere pH de oplosbaarheid in water van deze stof hoger of\nlager is.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2024-1/fig-p08-03.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "bij lagere pH worden H+-ionen opgenomen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gevolg voor de vorming van bindingen met watermoleculen en conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nBij lagere pH nemen de moleculen van deze stof H+-ionen op.\nOmdat dan geladen deeltjes ontstaan, kunnen ion-dipoolbindingen worden\ngevormd (met watermoleculen). Hierdoor neemt de oplosbaarheid in water\ntoe.\nCreatine",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-1-q17",
+      "exam_id": "vwo-scheikunde-2024-1",
+      "question_number": 17,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "amine",
+        "structuurformule"
+      ],
+      "group_title": "Creatine",
+      "intro_text": "Creatine speelt een belangrijke rol in de energiehuishouding van de\nspieren en de hersenen. In de biosynthese van creatine wordt onder\ninvloed van het enzym AGAT eerst de stof glycocyamine (zie figuur 1)\ngevormd uit de aminozuren glycine en arginine.\nfiguur 1\nBij de vorming van glycocyamine wordt het stikstofatoom van glycine aan\neen van de koolstofatomen in de restgroep van arginine gekoppeld.\nHierbij ontstaat ook ornithine.\nOrnithine is een aminozuur dat niet is vermeld in het informatieboek.",
+      "question_text": "Teken de structuurformule van ornithine.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2024-1/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "een aminozuur met in totaal 5 koolstofatomen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de rest van de structuurformule",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls de juiste molecuulformule is gegeven, één scorepunt toekennen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-1-q18",
+      "exam_id": "vwo-scheikunde-2024-1",
+      "question_number": 18,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "ph",
+        "kb"
+      ],
+      "group_title": "Creatine",
+      "intro_text": "De glycocyamine wordt vervolgens omgezet tot creatine (zie figuur 2)\nonder invloed van het enzym GAMT.\nfiguur 2\nOp de uitwerkbijlage is weergegeven hoe een glycocyamine-deeltje in het\nactieve centrum van GAMT is gebonden. Bij de heersende pH hebben alle\naanwezige carboxylgroepen een H+ afgestaan.\nTussen dit glycocyamine-deeltje en GAMT bestaan elektrostatische\ninteracties. Door deze interacties (bindingstypen) heeft het glycocyamine-\ndeeltje een bepaalde ruimtelijke oriëntatie, waardoor de omzetting tot\ncreatine mogelijk wordt.\nNeem aan dat vanderwaalsbindingen geen rol spelen in de oriëntatie van\nhet glycocyamine-deeltje.",
+      "question_text": "Geef op de uitwerkbijlage met stippellijntjes twee\ninteracties/bindingstypen aan tussen het glycocyamine-deeltje en GAMT.\n- Nummer beide interacties.\n- Noteer in de tabel de naam van elke interactie.\nBij de omzetting van glycocyamine tot creatine wordt een methylgroep\novergedragen van een deeltje SAM naar het deeltje glycocyamine.\nOp de uitwerkbijlage is het mechanisme van de omzetting van\nglycocyamine tot creatine onvolledig weergegeven. Het deeltje SAM is\nhierbij vereenvoudigd weergegeven.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2024-1/fig-p09-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2024-1/worksheet-q18.png",
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van juiste interacties/bindingstypen zijn (twee van de",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van juiste interacties/bindingstypen zijn (twee van de\nvolgende):\n1 ion-dipoolbinding/waterstofbrug\n2 waterstofbrug/dipool-dipoolbinding\n3 ion-dipoolbinding/waterstofbrug\nper interactie 1\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-1-q19",
+      "exam_id": "vwo-scheikunde-2024-1",
+      "question_number": 19,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": "Creatine",
+      "intro_text": null,
+      "question_text": "Voer de volgende opdrachten uit:\n- Teken in het omkaderde gedeelte de niet-bindende elektronenparen,\nwaarbij alle atomen voldoen aan de oktetregel.\n- Geef met pijlen weer hoe elektronenparen worden verplaatst tijdens\ndeze omzetting.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2024-1/worksheet-q19.png",
+      "rubric": [
+        {
+          "criterion": "de niet-bindende elektronenparen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de pijlen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\nOpmerking\nAls ook op andere atomen (on)juiste elektronenparen zijn aangegeven, dit\nniet beoordelen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-1-q20",
+      "exam_id": "vwo-scheikunde-2024-1",
+      "question_number": 20,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": "Creatine",
+      "intro_text": "Creatine bevindt zich in spieren en de hersenen, om deze snel van\nenergie te kunnen voorzien. Een gezonde man heeft in zijn lichaam\ngemiddeld een voorraad van 1,7 g creatine per kg lichaamsgewicht.\nVan deze voorraad wordt gemiddeld 1,9 massaprocent per dag\nuitgescheiden. Uit metingen is gebleken dat per dag 20 massaprocent van\nde uitgescheiden creatine rechtstreeks wordt opgenomen uit voeding.\nDe rest wordt door het lichaam aangemaakt uit glycine en arginine (zie\nook figuur 4).",
+      "question_text": "Bereken de massa in gram glycine die een gezonde man van 70 kg\ndagelijks moet omzetten om de hoeveelheid creatine op peil te houden.\nGeef je antwoord in het juiste aantal significante cijfers.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "de molaire massa’s",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van de massa creatine die per dag wordt uitgescheiden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekening naar de chemische hoeveelheid glycine bij 100% aanmaak",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekening naar de massa in gram glycine bij 80% aanmaak",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "significantie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste berekening zijn:\n1,9\nPer dag wordt er 70 1,7   = 2,26 (g) creatine uitgescheiden.\n10 2\n2,26 - 2\nDat is = 1,73 10 (mol). × Voor de aanmaak is dan\n131\n 10 2 - 20 \n1,73 10 × - 2  = 1,38 10 (mol) × - 2 glycine nodig.\n10 2\nDat is 1,38 10 × - 2  75,1 1,0 (g) = glycine.\nof\n1,9\nPer dag wordt er 70 1,7   = 2,26 (g) creatine uitgescheiden.\n10 2\nAls dit volledig moet worden aangevuld door het lichaam zelf (aanmaak) is\n75,1\ner 2,26  = 1,30 (g) glycine nodig.\n131\nEr wordt al 20% opgenomen, dus voor de aanmaak is nog\n 10 2 - 20 \n1,3  = 1,0 (g) glycine nodig.\n10 2\n- de molaire massa’s (1p)\n- berekening van de massa creatine die per dag wordt uitgescheiden (1p)\n- omrekening naar de massa in gram glycine bij 100% aanmaak (1p)\n- omrekening naar de massa in gram glycine bij 80% aanmaak (1p)\n- significantie (1p)\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-1-q21",
+      "exam_id": "vwo-scheikunde-2024-1",
+      "question_number": 21,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "base",
+        "kb"
+      ],
+      "group_title": "Creatine",
+      "intro_text": "De aanmaak van creatine kan verstoord zijn doordat het enzym AGAT of\nhet enzym GAMT niet functioneert of zelfs niet aanwezig is in het lichaam.\nDeze zeldzame erfelijke stofwisselingsziektes zijn bekend als AGAT-\ndeficiëntie en GAMT-deficiëntie.\nEen bepaalde GAMT-deficiëntie wordt veroorzaakt doordat het enzym een\nafwijkende vorm heeft. In de peptideketen van deze GAMT* is op\npositie 44 een leucine-eenheid aanwezig waar in gezonde GAMT een\narginine-eenheid aanwezig is. Op het afwijkend DNA wijkt hierbij maar\néén basenpaar af van gezond DNA.\nDe code voor de eerste aminozuur-eenheid van GAMT begint bij het\nbasenpaar met nummer 1.",
+      "question_text": "Geef op de uitwerkbijlage de symbolen van het basenpaar waarin de\ngenetische code voor gezonde GAMT verschilt van de code voor GAMT*\nen geef het nummer van het afwijkende basenpaar.\nGebruik Binas-tabel 71G of ScienceData-tabel 16.9.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2024-1/worksheet-q21.png",
+      "rubric": [
+        {
+          "criterion": "de basen op de coderende strengen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de basen op de matrijsstrengen consequent",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "131",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "gezonde GAMT GAMT*\nbase op de coderende streng G T\nbase op de matrijsstreng C A\nnummer van het afwijkende basenpaar n.v.t. 131\nOpmerking\nAls in plaats van de basen juiste tripletten zijn genoteerd, dit niet\naanrekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-1-q22",
+      "exam_id": "vwo-scheikunde-2024-1",
+      "question_number": 22,
+      "subject": "Scheikunde",
+      "topic": "Analytische Chemie",
+      "subtopics": [
+        "chromatografie",
+        "retentietijd",
+        "piek"
+      ],
+      "group_title": "Creatine",
+      "intro_text": "Door de gehaltes van glycocyamine en creatine te onderzoeken, kan\nworden onderzocht of er sprake is van een van beide ziektes.\nBij de bepaling van het gehalte creatine wordt soms gebruikgemaakt van\nchromatografie. In een onderzoek is van een mengsel van bekende\nstoffen een chromatogram gemaakt. De stationaire fase was hierbij\napolair. Dit chromatogram is in figuur 3 weergegeven.\nfiguur 3\nIn figuur 3 zijn met pijlen twee pieken aangegeven. Een van beide pieken\nis afkomstig van creatine en de andere van asparaginezuur.\nVan deze stoffen is in een ander experiment de verdelingscoëfficiënt Kv\nbepaald in een tweelagen-systeem van water en de hydrofobe vloeistof\noctaan-1-ol. De Kv is een maat voor de polariteit van een stof. Deze\nverdelingscoëfficiënt kan worden berekend met formule 1:\n stof \nK = octaan-1-ol (formule 1)\nv  stof \nwater\nDe waarde van de Kv van creatine is 6,3 · 10–1 en die van asparaginezuur\nis 1,3 · 10–4.",
+      "question_text": "Leg uit welke van de twee aangegeven pieken uit figuur 3 hoort bij\ncreatine. Gebruik in je uitleg formule 1.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2024-1/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat een hoge waarde van de Kv aangeeft dat de stof relatief apolair is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat een apolaire stof meer aan de stationaire fase adsorbeert",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de retentietijd van creatine is langer en conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nEen hoge waarde van de Kv geeft aan dat een stof beter oplost in\noctaan-1-ol dan in water. Dat betekent dat deze stof relatief apolair is.\nDe Kv van creatine is het hoogst, dus creatine is het meest apolair.\nDe stationaire fase is ook apolair, dus zal creatine het meest aan de apolaire\nfase adsorberen. Hierdoor is de retentietijd van creatine langer, dus piek 2\nhoort bij creatine.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-1-q23",
+      "exam_id": "vwo-scheikunde-2024-1",
+      "question_number": 23,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "base",
+        "ph",
+        "kb"
+      ],
+      "group_title": "Creatine",
+      "intro_text": "In figuur 4 is de aanmaak van creatine vereenvoudigd samengevat.\nfiguur 4\nOp de uitwerkbijlage staan twee zinnen over de gehaltes van\nglycocyamine en creatine bij AGAT-deficiëntie en bij GAMT-deficiëntie.",
+      "question_text": "Omcirkel in de zinnen op de uitwerkbijlage steeds de juiste\nmogelijkheden. Neem hierbij aan dat er geen andere processen invloed\nhebben op deze gehaltes.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2024-1/fig-p11-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2024-1/worksheet-q23.png",
+      "rubric": [
+        {
+          "criterion": "Bij AGAT-deficiëntie: Het gehalte glycocyamine is lager dan het normale gehalte glycocyamine en het gehalte creatine is lager dan het normale gehalte creatine.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Bij GAMT-deficiëntie: Het gehalte glycocyamine is gelijk aan / hoger dan het normale gehalte glycocyamine en het gehalte creatine is lager dan het normale gehalte creatine.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "5 Aanleveren scores\nVerwerk de scores van de alfabetisch eerste vijf kandidaten per examinator in de\napplicatie Wolf. Cito gebruikt deze gegevens voor de analyse van de examens.\nOm de gegevens voor dit doel met Cito uit te wisselen dient u ze uiterlijk op 30 mei te\naccorderen.\nOok na 30 mei kunt u nog tot en met 12 juni gegevens voor Cito accorderen. Deze\ngegevens worden niet meer meegenomen in de hierboven genoemde analyses, maar\nworden wel meegenomen bij het genereren van de groepsrapportage.\nNa accordering voor Cito kunt u in Wolf de gegevens nog wijzigen om ze vervolgens vrij\nte geven voor het overleg met de externe corrector. Deze optie is relevant als u Wolf\nook gebruikt voor uitwisseling van de gegevens met de externe corrector.\ntweede tijdvak\nOok in het tweede tijdvak wordt de normering mede gebaseerd op door kandidaten\nbehaalde scores. Wissel te zijner tijd ook voor al uw tweede-tijdvak-kandidaten de\nscores uit met Cito via Wolf. Dit geldt niet voor de aangewezen vakken.\n6 Bronvermeldingen\nCreatine, figuur 2\nMattias Tranberga e.a., Reversed-phase HPLC with UV detection for the determination of\nN-acetylaspartate and creatine, Analalytical Biochemistry, 2005 August 1; 343(1): 179–182\nOverige figuren: Stichting Cito Instituut voor Toetsontwikkeling, 2024\neinde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ]
+}

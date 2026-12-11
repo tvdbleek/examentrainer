@@ -1,0 +1,340 @@
+{
+  "id": "vwo-bsm-syllabus-2024",
+  "subject": "BSM",
+  "year": 2024,
+  "period": 3,
+  "title": "VWO BSM Schoolexamen Oefenexamenset (4 Domeinen)",
+  "duration_minutes": 120,
+  "n_term": 1.0,
+  "max_points": 22,
+  "source_url": "https://www.examenblad.nl/2025/vwo/vakken/kunstvakken-lo",
+  "is_official_cse": false,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-bsm-syllabus-2024-q01",
+      "exam_id": "vwo-bsm-syllabus-2024",
+      "question_number": 1,
+      "subject": "BSM",
+      "topic": "Bewegen en gezondheid",
+      "subtopics": [
+        "energiesystemen",
+        "lactaatdrempel",
+        "trainingszones"
+      ],
+      "group_title": "Opgave 1: Inspanningstest bij een middellangeafstandsloper",
+      "intro_text": "Een VWO-leerling voert op een loopband een stapsgewijze maximale inspanningstest uit. Na iedere stap van 3 minuten worden de hartfrequentie en de bloedlactaatconcentratie gemeten (zie figuur 1).",
+      "question_text": "Bepaal met behulp van figuur 1 bij welke loopsnelheid de atleet de anaerobe drempel ($4{,}0\\text{ mmol L}^{-1}$) bereikt en verklaar op fysiologisch niveau waarom de lactaatconcentratie boven deze snelheid versneld stijgt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-bsm-syllabus-2024/fig-bsm-lactate.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Juiste aflezing loopsnelheid 16 km/u bij 4,0 mmol/L",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Inzicht dat de vraag naar ATP groter wordt dan de aerobe capaciteit kan leveren",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Koppeling aan versnelde anaerobe glycolyse waardoor lactaatproductie de afbraak/verwerking overstijgt",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Bij een bloedlactaatconcentratie van $4{,}0\\text{ mmol L}^{-1}$ lezen we in figuur 1 een loopsnelheid van **$16\\text{ km u}^{-1}$** af.\n\nBoven deze drempelsnelheid is de maximale zuurstofopname en aerobe ATP-resynthese ontoereikend voor de benodigde spierarbeid. Het lichaam schakelt steeds meer type IIx/IIa-spiervezels in die ATP snel via **anaerobe glycolyse** vrijmaken. Daarbij wordt pyruvaat sneller omgezet in lactaat dan het via de lever (Cori-cyclus) en het hart kan worden verwerkt, waardoor de concentratie exponentieel stijgt.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-bsm-syllabus-2024-q02",
+      "exam_id": "vwo-bsm-syllabus-2024",
+      "question_number": 2,
+      "subject": "BSM",
+      "topic": "Bewegen en gezondheid",
+      "subtopics": [
+        "supercompensatie",
+        "periodisering"
+      ],
+      "group_title": "Opgave 1: Inspanningstest bij een middellangeafstandsloper",
+      "intro_text": null,
+      "question_text": "De trainer wil het aerobe uithoudingsvermogen van de atleet vergroten door gebruik te maken van het principe van **supercompensatie**. Leg uit wat het risico is wanneer nieuwe zware duurprikkels steeds worden toegediend in de herstelfase voordat het uitgangsniveau weer is bereikt.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Benoemen dat onvoldoende herstel leidt tot een cumulatief dalend prestatieniveau",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Koppelen aan het ontstaan van overreaching / overtraining en verhoogd blessurerisico",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Wanneer opeenvolgende zware trainingsprikkels plaatsvinden voordat het lichaam hersteld is tot boven het uitgangsniveau, treedt geen supercompensatie op maar een **negatieve balans** (dalende belastbaarheid). Op termijn leidt dit tot **overtraining** (chronische vermoeidheid, verhoogde rusthartslag) en een verhoogd risico op overbelastingsblessures.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-bsm-syllabus-2024-q03",
+      "exam_id": "vwo-bsm-syllabus-2024",
+      "question_number": 3,
+      "subject": "BSM",
+      "topic": "Bewegen en regelen",
+      "subtopics": [
+        "motorische eenheden",
+        "rekruteringsprincipe"
+      ],
+      "group_title": "Opgave 2: Motorische sturing en krachtlevering",
+      "intro_text": "Bij krachttraining speelt de aansturing vanuit het centrale zenuwstelsel een cruciale rol. Spiervezels worden via $\\alpha$-motorische neuronen aangestuurd.",
+      "question_text": "Verklaar aan de hand van het **grootteprincipe van Henneman** en **frequentiecodering** hoe een sporter bij het optillen van een steeds zwaardere halter meer spierkracht kan genereren.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Henneman: bij toenemende krachtsvraag worden eerst kleine (type I) en daarna steeds grotere (type IIa/IIx) motorische eenheden gerekruteerd",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Frequentiecodering: hogere vuurfrequentie van actiepotentialen leidt tot summatie / tetanus van spiertrekkingen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "1. **Rekrutering (Grootteprincipe van Henneman):** Bij een lichte last worden eerst kleine motorische neuronen met een lage prikkeldrempel (type I-vezels) geactiveerd. Naarmate de halter zwaarder wordt, worden achtereenvolgens grotere motorische eenheden met type IIa- en type IIx-vezels bijgeschakeld.\n2. **Frequentiecodering:** Door de afvuurfrequentie van actiepotentialen in het $\\alpha$-motorneuron te verhogen, overlappen opeenvolgende spiertrekkingen (golfsummatie tot volledige tetanus), wat extra kracht oplevert.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-bsm-syllabus-2024-q04",
+      "exam_id": "vwo-bsm-syllabus-2024",
+      "question_number": 4,
+      "subject": "BSM",
+      "topic": "Bewegen en regelen",
+      "subtopics": [
+        "informatieverwerking",
+        "feedback",
+        "motorisch leren"
+      ],
+      "group_title": "Opgave 2: Motorische sturing en krachtlevering",
+      "intro_text": null,
+      "question_text": "Bij het aanleren van een tennisopslag gebruikt de coach in het begin **kennis van het resultaat** (KR) en later **kennis van de uitvoering** (KP). Wat is het verschil tussen intrinsieke en extrinsieke feedback bij deze opslag?",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Intrinsieke feedback: zintuiglijke terugkoppeling vanuit eigen lichaam (proprioceptie, zicht, gehoor)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Extrinsieke feedback: aanvullende informatie van buitenaf (coach, video-analyse, snelheidsmeter)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "**Intrinsieke feedback** is de directe sensorische informatie die de speler zelf waarneemt tijdens en na de slag (bijv. spierspanning via proprioceptoren, balcontact op het racket en het zien waar de bal landt). **Extrinsieke feedback** is toegevoegde feedback van buitenaf, zoals aanwijzingen van de trainer of videobeelden.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-bsm-syllabus-2024-q05",
+      "exam_id": "vwo-bsm-syllabus-2024",
+      "question_number": 5,
+      "subject": "BSM",
+      "topic": "Bewegen en sport",
+      "subtopics": [
+        "biomechanica",
+        "momentenstelling",
+        "hefboom"
+      ],
+      "group_title": "Opgave 3: Biomechanica van de armbuiging",
+      "intro_text": "Een sporter houdt een dumbbell met een zwaartekracht van $F_{\\text{zwaarte}} = 120\\text{ N}$ stil bij een ellebooghoek van $90^\\circ$ (zie figuur 2). De biceps werkt op een arm $r_1 = 0{,}045\\text{ m}$ ten opzichte van het ellebooggewricht, en de dumbbell op een arm $r_2 = 0{,}34\\text{ m}$. Verwaarloos de massa van de onderarm.",
+      "question_text": "Bereken de spierkracht $F_{\\text{spier}}$ die de biceps moet leveren om de onderarm in evenwicht te houden en benoem welk type hefboom hier werkzaam is.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-bsm-syllabus-2024/fig-bsm-lever.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Toepassen momentenevenwicht: F_spier * r_1 = F_zwaarte * r_2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Juist invullen van r_1 = 0,045 m, r_2 = 0,34 m en F_zwaarte = 120 N",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Juiste uitkomst F_spier = 9,1 * 10^2 N (of 907 N) met eenheid",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Benoemen dat het een eenzijdige hefboom van de derde orde (krachtarm < lastarm) betreft",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voor statisch rotatie-evenwicht rond het ellebooggewricht $O$ geldt de momentenwet:\n$$M_{\\text{spier}} = M_{\\text{zwaarte}} \\implies F_{\\text{spier}} \\cdot r_1 = F_{\\text{zwaarte}} \\cdot r_2$$\nInvullen geeft:\n$$F_{\\text{spier}} = \\frac{120 \\cdot 0{,}34}{0{,}045} = 906{,}7\\text{ N} \\approx 9{,}1 \\cdot 10^2\\text{ N}$$\nOmdat het aangrijpingspunt van de spierkracht tussen het draaipunt en de last ligt ($r_1 < r_2$), is dit een **hefboom van de derde orde** (snelheidshefboom).",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-bsm-syllabus-2024-q06",
+      "exam_id": "vwo-bsm-syllabus-2024",
+      "question_number": 6,
+      "subject": "BSM",
+      "topic": "Bewegen en sport",
+      "subtopics": [
+        "speltactiek",
+        "wedstrijdanalyse"
+      ],
+      "group_title": "Opgave 3: Biomechanica van de armbuiging",
+      "intro_text": null,
+      "question_text": "Bij volleybal kiest een team in de verdediging voor een tweemansblok aan het net. Leg uit hoe het tactische principe van **ruimte- en tijdwinst** hierbij wordt benut om het aanvalsspel van de tegenstander te ontregelen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Ruimteverkleining: afschermen van een groot deel van het eigen veld (diagonaal of rechtdoor)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Tijddruk: dwingen van de aanvaller tot snellere of moeilijkere slagkeuzes waardoor achterveld gerichter kan verdedigen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een gesloten tweemansblok schermt een vaste sector (bijv. de lijn rechtdoor) af, waardoor de beschikbare aanvalsruimte kleiner wordt. De achterveldverdedigers weten daardoor in welk resterend vak de bal waarschijnlijk komt, wat **beslistijd** bespaart en de verdedigingskans vergroot.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-bsm-syllabus-2024-q07",
+      "exam_id": "vwo-bsm-syllabus-2024",
+      "question_number": 7,
+      "subject": "BSM",
+      "topic": "Bewegen en samenleving",
+      "subtopics": [
+        "sportbeleid",
+        "participatie",
+        "inclusie"
+      ],
+      "group_title": "Opgave 4: Sportparticipatie en maatschappelijke waarde",
+      "intro_text": "Uit landelijke monitorcijfers blijkt dat de sportdeelname bij jongeren tussen 12 en 18 jaar afneemt, terwijl het sportaanbod via commerciële fitnessapps en ongeorganiseerde urban sports juist groeit.",
+      "question_text": "Noem twee oorzaken voor de verschuiving van traditionele sportverenigingen naar ongeorganiseerd sporten bij jongeren en analyseer een mogelijk gevolg voor de sociale cohesie binnen de wijk.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Twee valide oorzaken (bijv. behoefte aan flexibiliteit/tijdsdruk school, geen vaste trainings-/wedstrijdverplichting, kosten/drempels)",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Onderbouwd maatschappelijk gevolg voor sociale cohesie (bijv. afname vrijwilligerswerk/ontmoetingsfunctie vereniging vs. nieuwe laagdrempelige ontmoeting op openbare veldjes)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "**Oorzaken:**\n1. **Flexibiliteit:** Jongeren ervaren druk door school en bijbanen en willen sporten op zelfgekozen tijdstippen zonder verplichte zaterdagwedstrijden.\n2. **Individualisering & laagdrempeligheid:** Apps en openbare sportplekken vereisen geen lidmaatschap of vrijwilligerstaken.\n\n**Gevolg voor sociale cohesie:** Traditionele verenigingen verliezen leden en vrijwilligers, waardoor hun verbindende ontmoetingsfunctie in de wijk onder druk komt te staan; tegelijkertijd kunnen goed ontworpen openbare urban-sportplekken nieuwe, cross-culturele ontmoetingen stimuleren.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-bsm-syllabus-2024-q08",
+      "exam_id": "vwo-bsm-syllabus-2024",
+      "question_number": 8,
+      "subject": "BSM",
+      "topic": "Bewegen en samenleving",
+      "subtopics": [
+        "commercialisering",
+        "ethiek",
+        "doping"
+      ],
+      "group_title": "Opgave 4: Sportparticipatie en maatschappelijke waarde",
+      "intro_text": null,
+      "question_text": "Sommige ethici pleiten voor het gecontroleerd toestaan van bepaalde prestatiebevorderende middelen in de topsport. Weerleg dit pleidooi vanuit zowel het **fair-playprincipe** als de **gezondheidsbescherming** (BSM-ethiek).",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Fair play: sport is gebaseerd op gelijke spelregels en eerlijke vergelijking van natuurlijk talent + training; doping ondergraaft geloofwaardigheid en eerlijke concurrentie",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Gezondheidsbescherming: legalisering leidt tot een wapenwedloop waarbij atleten onder druk gevaarlijke doseringen nemen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voorbeeldfunctie naar breedtesport en jeugd",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "1. **Fair play & integriteit:** Toppsport ontleent zijn waarde aan eerlijke competitie op basis van aanleg en training. Legalisering verschuift de strijd naar medisch-farmacologische middelen en schaadt ongelijk toegang tot medische begeleiding.\n2. **Gezondheidsrisico en dwang:** Als middelen worden toegestaan, ontstaat een *prisoner's dilemma*: sporters voelen zich gedwongen ze te gebruiken om concurrerend te blijven, met ernstige gezondheidsschade tot gevolg.\n3. **Voorbeeldfunctie:** Jeugdsporters kopiëren topsporters, wat ongezond middelengebruik in de breedtesport normaliseert.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ]
+}

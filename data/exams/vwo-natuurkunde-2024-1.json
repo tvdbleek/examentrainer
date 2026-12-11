@@ -1,0 +1,1086 @@
+{
+  "id": "vwo-natuurkunde-2024-1",
+  "subject": "Natuurkunde",
+  "year": 2024,
+  "period": 1,
+  "title": "VWO Natuurkunde 2024 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 1.7,
+  "max_points": 77,
+  "source_url": "https://www.examenblad.nl/2024/vwo/vakken/exacte-vakken/natuurkunde-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-natuurkunde-2024-1-q01",
+      "exam_id": "vwo-natuurkunde-2024-1",
+      "question_number": 1,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid"
+      ],
+      "group_title": "Snelheidsrecord op de fiets",
+      "intro_text": "In 2018 verbrak Denise Mueller-Korenek het wereldsnelheidsrecord op de\nfiets, op een hooggelegen zoutvlakte in de Verenigde Staten. Tijdens de\nrecordpoging legde ze een afstand van vijf mijl af en werd haar snelheid\ntijdens de laatste mijl nauwkeurig bepaald. Deze laatste mijl is heel\nnauwkeurig gemeten, zodat de meetwaarde te schrijven is als\n1,000 000 mijl. Denise haalde hier een gemiddelde snelheid van\n183,932 mijl per uur.",
+      "question_text": "Bereken in hoeveel seconden Denise de laatste mijl afgelegd heeft.\nNoteer je antwoord in het juiste aantal significante cijfers.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van s = vt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "significantie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 19,5725 (s)\nvoorbeeld van een antwoord:\ns 1,000000 mijl - 3\nt = = = 5,43679 10 × h = 19,5725 s\nv 183,932 mijl h - 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-1-q02",
+      "exam_id": "vwo-natuurkunde-2024-1",
+      "question_number": 2,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "wrijving"
+      ],
+      "group_title": "Snelheidsrecord op de fiets",
+      "intro_text": "Om haar recordsnelheid te kunnen halen, fietste Denise vlak achter een\nraceauto. Zie figuur 1. In drie significante cijfers kunnen we haar snelheid\ntijdens de laatste mijl als constant beschouwen. Deze was, omgerekend\nnaar SI-eenheden, 82,2 m s-1.\nfiguur 1 figuur 2\nDe luchtweerstandskracht die Denise zou hebben ondervonden wanneer\ner geen auto voor haar had gereden, kan theoretisch bepaald worden. In\nfiguur 2 zie je een vooraanzicht van Denise op haar fiets. De wielen van\nde fiets hebben een diameter van 0,46 m. Neem aan dat de cw-waarde\nvan Denise met fiets gelijk is aan 0,70. De dichtheid van de lucht op deze\nzoutvlakte is gelijk aan 1,1 kg m-3.\nHet vooraanzicht staat ook weergegeven op de uitwerkbijlage.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Bepaal met behulp van de figuur op de uitwerkbijlage het frontaal\noppervlak van Denise met haar fiets. Noteer je antwoord in twee\nsignificante cijfers.\n- Bereken hiermee de luchtweerstandskracht die bij de recordsnelheid\nop Denise zou hebben gewerkt zonder auto.\nDenise reed tijdens haar recordpoging vlak achter een auto. Hierdoor was\nde totale weerstandskracht die ze ondervond veel kleiner. Tijdens de\nlaatste mijl leverde Denise een vermogen van 700 W.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2024-1/fig-p02-01.png",
+        "/exam-assets/vwo-natuurkunde-2024-1/fig-p02-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2024-1/worksheet-q02.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat de schaal van de tekening volgt uit de hoogte van het wiel in de tekening en de gegeven diameter",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling van het frontaal oppervlak en significantie",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van F w,  =  c Av w",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomsten: A = 0,32 m 2 (met een marge van 0,03 m ) 2\nF w,  = 0,83 kN\nvoorbeeld van een antwoord:\n- Uit de gegeven diameter van het wiel ( 46 cm ) volgt dat één hokje in de\nfiguur een lengte heeft van 46 7,7 cm en een oppervlakte van\n6 =\n5,88 10 × - 3 m 2.\nHet frontaal oppervlak is gelijk aan 54 hokjes.\nDus A = 54 × 5,88 10 × - 3 = 0,32 m 2.\n1 2\n- Voor de luchtwrijving geldt: F w,  =  c Av w. Invullen geeft\n2\n1 2 1 1,1 0,70 0,32 (82,2) 2\nF w,  =  c Av w = × × × × = 0,83 kN.\n2 2\n1 2\n2\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-1-q03",
+      "exam_id": "vwo-natuurkunde-2024-1",
+      "question_number": 3,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "vermogen"
+      ],
+      "group_title": "Snelheidsrecord op de fiets",
+      "intro_text": null,
+      "question_text": "Bereken de totale weerstandskracht die Denise tijdens de laatste mijl\nondervond.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van P = F v",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 8,52 N\nvoorbeeld van een antwoord:\nTijdens de recordpoging was de weerstandskracht gelijk aan de spierkracht.\nDus voor het geleverde vermogen geldt:\nP 700\nP = F w v  F w = = = 8,52 N.\nv 82,2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-1-q04",
+      "exam_id": "vwo-natuurkunde-2024-1",
+      "question_number": 4,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid"
+      ],
+      "group_title": "Snelheidsrecord op de fiets",
+      "intro_text": "Om bij het begin van de recordpoging snelheid te krijgen, was de fiets van\nDenise met een kabel vastgemaakt aan de auto. Na één mijl (1609 m)\nwerd deze kabel automatisch losgekoppeld.\nfiguur 3\nIn figuur 3 staat het (s,t)-diagram van de recordpoging. Deze figuur staat\nvergroot weergegeven op de uitwerkbijlage.",
+      "question_text": "Bepaal met behulp van de figuur op de uitwerkbijlage de snelheid van\nDenise in km h-1 op het moment van loskoppelen. Noteer je antwoord in\ntwee significante cijfers. Laat in de figuur zien hoe je aan je antwoord\nkomt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2024-1/fig-p03-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2024-1/worksheet-q04.png",
+      "rubric": [
+        {
+          "criterion": "tekenen van een raaklijn aan de grafiek bij s = 1,6 km",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat v =  ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling en significantie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 2,0 × 10 2 (km h - 1 ), met een marge van 0,2 × 10 2 (km h - 1 )\nvoorbeeld van een antwoord:\nVoor de raaklijn bij s = 1,6 km geldt:\n  s  8,2 km 8,2 2 - 1\nv =   = = = 2,0 × 10 km h.\n  t raaklijn 2,43 min 0,0405 h\n  s \n  t  raaklijn\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-1-q05",
+      "exam_id": "vwo-natuurkunde-2024-1",
+      "question_number": 5,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "arbeid"
+      ],
+      "group_title": "Snelheidsrecord op de fiets",
+      "intro_text": "Na de recordpoging remde de bestuurster van de raceauto voorzichtig af,\ntotdat de fiets van Denise contact maakte met de auto. De auto remde\nvervolgens over een afstand van 1,5 km af van 82,2 m s-1 tot 50 m s-1 De\nmassa van Denise en de fiets samen was 71 kg.",
+      "question_text": "Bereken de gemiddelde resulterende remkracht op Denise en haar fiets\ntijdens het afremmen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van  W = E k",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van E = mv en W = F s",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: ( )1,0 10 N - × 2\nvoorbeelden van een antwoord:\nmethode 1\nVoor de relatie tussen arbeid en kinetische energie geldt  W = E k.\n1 2\nInvullen van W = Fs en E k = mv levert:\n2\n3 1  2 2 \nF × 1,5 10 × = × 71 50 × - 82,2.\n2\nUitwerken levert: F = - 1,0 10 N × 2.\n1 2\nk 2\nof\nmethode 2\nOm de gemiddelde remkracht te berekenen mag de beweging worden\nbeschouwd als eenparig versneld. De gemiddelde snelheid was\nv begin + v eind 82,2 + 50\nv = = = 66,1ms - 1.\ngem 2 2\ns 1,5 10 × 3\nOver 1,5 km doen ze dan t = = = 22,7 s.\nv gem 66,1\nHet verschil in snelheid was = v v - v = 50 82,2 - =- 32,2 ms - 1.\neind begin\nDe gemiddelde kracht tijdens het afremmen was dan\n v - 32,2 2\nF = m a = m = 71 × =- 1,0 10 N ×.\n t 22,7\nv begin + v eind\n- gebruik van s = vt en inzicht dat v gem = (1p)\n2\n= v\n- gebruik van F = ma en a  (1p)\nt\n- completeren van de berekening (1p)\nVraag Antwoord Scores\nGoudlokje",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-1-q06",
+      "exam_id": "vwo-natuurkunde-2024-1",
+      "question_number": 6,
+      "subject": "Natuurkunde",
+      "topic": "Astrofysica",
+      "subtopics": [
+        "ster",
+        "planeet",
+        "zon"
+      ],
+      "group_title": "Goudlokje",
+      "intro_text": "Exoplaneten zijn planeten die om een andere ster draaien dan onze zon.\nIn 2018 werd de ruimtetelescoop TESS gelanceerd om met de\nzogenaamde transit-methode nieuwe exoplaneten te ontdekken. Bij een\ntransit beweegt een exoplaneet voor de ster langs. Hierbij zal de\n(licht)intensiteit die vanaf de aarde wordt waargenomen tijdelijk afnemen.\nTESS meet deze afname in intensiteit. Zie figuur 1.\nfiguur 1\nEen van de eerste ontdekkingen van TESS was de exoplaneet HD21749b\n(in het vervolg van de opgave aangeduid met ‘exoplaneet’). Deze\nexoplaneet is groter dan de aarde en cirkelt rond de ster HD21749 (in het\nvervolg ‘ster’ genoemd). De massa van deze ster is 67% van de massa\nvan de zon.\nVia de transit-methode is de omlooptijd T van de exoplaneet bepaald op\n36 dagen. Met behulp van de derde wet van Kepler kan vervolgens de\nbaanstraal van de exoplaneet berekend worden.\nDe derde wet van Kepler luidt:\nr 3 GM\n= (1)\nT 2 4π 2\nHierin is:\n- r de baanstraal\n- T de omlooptijd\n- M de massa van de ster waar de exoplaneet omheen draait\n- G de gravitatieconstante",
+      "question_text": "Toon aan dat de baanstraal van de exoplaneet gelijk is aan 2,8 10 m. × 10\nIn figuur 2 is een gemiddelde van een groot aantal metingen van een\ntransit van de exoplaneet te zien. Op de verticale as staat de\nzogenaamde relatieve intensiteit. Dit is de verhouding tussen de gemeten\nintensiteit op een bepaald moment en de maximaal gemeten intensiteit.\nWanneer er geen transit plaatsvindt, is de relatieve intensiteit dus 1,0000.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2024-1/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van = met opzoeken van G en Mzon",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekenen van T naar seconden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe massa van de ster is 0,67 M = 1,33 10 × 30 kg.\nzon\n1\nr 3 GM  GMT 2  3\nUit de derde wet van Kepler, =, volgt r = .\nT 2 4  2  4π 2 \n \nVoor T geldt: T = 36 24 3600 × × = 3,11 10 s × 6.\n1\n 6,67 10 × - 11 × 1,33 10 × 30 × (3,11 10 ) × 6 2  3\nHieruit volgt: r =   = 2,8 10 × 10 m.\n 4π 2 \n \nr 3 GM\nT 2 4π 2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-1-q07",
+      "exam_id": "vwo-natuurkunde-2024-1",
+      "question_number": 7,
+      "subject": "Natuurkunde",
+      "topic": "Astrofysica",
+      "subtopics": [
+        "ster",
+        "planeet",
+        "exoplaneet"
+      ],
+      "group_title": "Goudlokje",
+      "intro_text": "figuur 2\nMet behulp van figuur 2 kan de verhouding tussen de straal van de\nexoplaneet en de straal van de ster bepaald worden.",
+      "question_text": "Bepaal deze verhouding. Noteer je antwoord in drie significante cijfers.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2024-1/fig-p05-01.png",
+        "/exam-assets/vwo-natuurkunde-2024-1/fig-p05-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat het laagste punt in de grafiek afgelezen moet worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat  I re l =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat A  R 2 /gebruik van A = π R 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling en significantie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 0,0367 (met een marge van 0,0007)\nvoorbeeld van een antwoord:\nDe relatieve intensiteit Irel daalt tot een minimumwaarde van 0,99865.\nA exoplaneet\n I rel = = 0,00135.\nA ster\nA  R 2 R\nUit exoplaneet = exoplaneet = 0,00135 volgt dat: exoplaneet = 0,0367.\nA  R 2 R\nster ster ster\nA exoplanee t\nA s e t r\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-1-q08",
+      "exam_id": "vwo-natuurkunde-2024-1",
+      "question_number": 8,
+      "subject": "Natuurkunde",
+      "topic": "Astrofysica",
+      "subtopics": [
+        "ster",
+        "planeet",
+        "zon"
+      ],
+      "group_title": "Goudlokje",
+      "intro_text": "Aangenomen wordt dat op een exoplaneet alleen leven mogelijk is als de\ngemiddelde oppervlaktetemperatuur tussen 0 ℃ en 100 ℃ ligt, dus als er\nvloeibaar water zou kunnen zijn. Daarvoor moet de exoplaneet niet te\ndicht bij de ster staan waar hij omheen draait, maar er ook niet te ver van\naf.\nfiguur 3\nHet gebied rondom een ster waarin de\ngemiddelde oppervlaktetemperatuur\ntussen 0 ℃ en 100 ℃ ligt, wordt het\ngoudlokjegebied genoemd. Zie figuur 3.\nDe grenzen van het goudlokjegebied\nvolgen uit de eigenschappen van zowel\nde ster als de exoplaneet.\nIn deze opgave onderzoeken we met een model of de door TESS\nontdekte exoplaneet binnen het goudlokjegebied van de bijbehorende ster\nligt. In dit model wordt aangenomen dat de exoplaneet geen atmosfeer\nheeft.\nDe gemiddelde oppervlaktetemperatuur op een exoplaneet volgt uit het\nfeit dat een exoplaneet in thermisch evenwicht is met zijn omgeving. Dat\nbetekent dat de exoplaneet per seconde evenveel energie uitstraalt als hij\nabsorbeert.\nHet ontvangen stralingsvermogen is gelijk aan het deel van het\nstralingsvermogen van de ster dat op het frontaal oppervlak van de\nexoplaneet valt. Zie figuur 4.\nfiguur 4\nDe straling die door de exoplaneet wordt ontvangen wordt deels\ngeabsorbeerd en deels gereflecteerd. Het gedeelte van het ontvangen\nstralingsvermogen dat wordt gereflecteerd heet de albedo . Dit is een\ngetal tussen 0 en 1 zonder eenheid.\nVoor het geabsorbeerde vermogen van de exoplaneet geldt:\nR 2\nP = P 2 (1 -  (2) )\nabs ster 4 r\nHierin is:\n- Pster het uitgestraalde vermogen van de ster\n- r de baanstraal van de exoplaneet\n- R de straal van de exoplaneet ( R = r )\n-  de albedo van de exoplaneet",
+      "question_text": "Leid formule (2) af. Maak daarbij gebruik van formules uit het\ninformatieboek.\nDe exoplaneet zendt continu, en over het gehele boloppervlak, straling\nuit. Bij een thermisch evenwicht is dit uitgezonden vermogen gelijk aan\nhet geabsorbeerde vermogen. In formulevorm:",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2024-1/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van I =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat P = IA , met A = R 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat het gedeelte (1 -  ) geabsorbeerd wordt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de afleiding",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nP bron\nVoor de intensiteit van de straling bij de exoplaneet geldt: I =.\n4  r 2\nDeze straling valt op de exoplaneet. Voor het ontvangen stralingsvermogen\ngeldt: P in = I A.\nDe oppervlakte A is gelijk aan het frontaal oppervlak van de exoplaneet.\nDaarvoor geldt: A = R 2.\nP R 2\nDus geldt voor het ontvangen vermogen: P = ster × R 2 = P.\nin 4  r 2 ster 4 r 2\nVan dit vermogen wordt het gedeelte  gereflecteerd, dus wordt het\nR 2\ngedeelte (1 -  ) geabsorbeerd. Dus geldt: P abs = P ster 2 (1 -  ).\n4 r\nP bron\n4  r 2\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-1-q09",
+      "exam_id": "vwo-natuurkunde-2024-1",
+      "question_number": 9,
+      "subject": "Natuurkunde",
+      "topic": "Astrofysica",
+      "subtopics": [
+        "ster",
+        "planeet",
+        "zon"
+      ],
+      "group_title": "Goudlokje",
+      "intro_text": "P abs = P uit (3)\nAan de hand van dit thermisch evenwicht kan onderzocht worden of de\nexoplaneet (met baanstraal r = 2,8 10 m × 10 ) in het goudlokjegebied ligt.\nMet behulp van formules (2) en (3) en de wet van Stefan-Boltzmann kan\nhet verband tussen de gemiddelde oppervlaktetemperatuur T (in K) van\nde exoplaneet en de baanstraal r (in m) worden weergegeven als:\nr = CT  (4)\nHierin is:\n- C een constante die niet van r en T afhangt\n- β een geheel getal zonder eenheid\nDe buitengrens van het goudlokjegebied rondom de ster ligt op een\nafstand van 5,8 10 m × 10 van de ster.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Toon aan dat =-. 2\n- Toon aan of de exoplaneet in het goudlokjegebied ligt.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat P =  AT 4",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van formule (2) en formule (3)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling van ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat bi nnen = binnen  / berekenen van C met buiten r en T",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening en consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- Voor het uitgestraalde vermogen geldt (de wet van Stefan-Boltzmann):\nP =  AT 4.\nuit\nInvullen in formule (3) en combineren met formule (2) geeft:\nR 2\nP -  ) =  AT 4.\nster 2 (1\n4 r\nOmschrijven leidt tot:\nP R 2 (1 -  ) 1\nr 2 = ster , dus r = CT - 2, dus =-. 2\n4  AT 4 T 4\n- 2\n2 r  T \n- r = CT -, dus binnen = binnen . Dit geeft:\nr buiten  T buiten \nr - 2\nbinnen  373  10\n= , dus r binnen = 3,1 × 10 m. Dat is groter dan de\n5,8 10 × 10  273 \nbaanstraal, daarmee ligt de exoplaneet niet in het goudlokjegebied.\nuit\n- 2\nr  T \nr T buiten\nbuiten  buiten \nVraag Antwoord Scores\nBatterijtrein",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-1-q10",
+      "exam_id": "vwo-natuurkunde-2024-1",
+      "question_number": 10,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "weerstand",
+        "magnetisch",
+        "spoel"
+      ],
+      "group_title": "Batterijtrein",
+      "intro_text": "figuur 1\nSari wil een batterijtrein maken. Ze gebruikt voor de trein een batterij en\neen aantal sterke magneten. Als spoel gebruikt ze een lange, flexibele\nveer van niet-geïsoleerd koperdraad. Zie figuur 1. De batterijtrein gaat\ndoor de spoel heen bewegen. Om de batterijtrein te maken voert Sari de\nvolgende handelingen uit:\nfiguur 2a\nSari plaatst aan elke kant van de batterij een setje\nsterke magneten. Elk setje wordt in het vervolg\nvan deze opgave gezien als één magneet.\nfiguur 2b\nZe schuift de voorkant van de batterijtrein in de\nspoel, waarbij de voorste magneet contact maakt\nmet de spoel.\nfiguur 2c\nZe duwt de batterijtrein verder in de spoel totdat\nde achterste magneet contact maakt met de spoel.\nfiguur 2d\nDe batterijtrein begint uit zichzelf door de spoel te\nbewegen.\nDe situatie van figuur 2c staat vergroot weergegeven in figuur 3. De\nmagneten maken contact met de spoel. Hierdoor ontstaat er een gesloten\nstroomkring met daarin de batterij, de magneten en het stuk van de spoel\ntussen de batterijpolen. Dit stuk van de spoel gedraagt zich hierdoor als\neen elektromagneet met een weerstand Rspoel. In figuur 3 zijn de posities\nvan beide batterijpolen met stippellijnen aangegeven. Wanneer de\nbatterijtrein gaat bewegen door de spoel, beweegt deze stroomkring mee.\nfiguur 3\nDe dikte van de koperdraad is 1,1 mm. De gemiddelde diameter van de\nspoel is 1,9 cm.",
+      "question_text": "Bepaal Rspoel.\nIn figuur 4 is het magnetisch veld weergegeven dat ontstaat wanneer er\neen elektrische stroom door een spoel loopt.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2024-1/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat  = N × πD met bepalen van N (met een marge van 2)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van = met opzoeken van  koper",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van A = π r 2 en d = 2 r",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 0,016 \nvoorbeeld van een antwoord:\nIn de foto is te zien dat zich 15 windingen bevinden tussen de batterijpolen.\nDus geldt voor de lengte van het draad:\n = 15 π D = 15 ×× 1,9 × 10 - 2 = 0,895 m.\nVoor de oppervlakte van de dwarsdoorsnede van het koperdraad geldt:\n - 3  2\n2 1,1 × 10 - 7 2\nA = π r =     = 9,50 × 10 m.\n 2 \nVoor de weerstand van een draad geldt: R =   met  = 17 10 × - 9  m.\nA\n(Sciencedata  = 16,8 1 × 0 - 9  m )\n- 9 0,895\nInvullen levert: R spoel = 17 × 10 × = 0,016 .\n9,50 × 10 - 7\nRA\nOpmerking\nBij verwisselen van dikte van de draad en diameter van de spoel: maximaal\n2 punten toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-1-q11",
+      "exam_id": "vwo-natuurkunde-2024-1",
+      "question_number": 11,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "magnetisch",
+        "spoel",
+        "veld"
+      ],
+      "group_title": "Batterijtrein",
+      "intro_text": "figuur 4",
+      "question_text": "Geef aan hoe uit figuur 4 blijkt dat de sterkte van het magnetisch veld in\npunt P groter is dan in punt Q.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2024-1/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de veldlijnendichtheid in punt P hoger is dan in punt Q",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe veldlijnen lopen bij toenemende afstand tot de spoel steeds verder van\nelkaar, waardoor de veldlijnendichtheid in punt P hoger is dan in punt Q.\n(De veldlijnendichtheid is een maat voor de sterkte van het magnetisch\nveld.)\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-1-q12",
+      "exam_id": "vwo-natuurkunde-2024-1",
+      "question_number": 12,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spoel"
+      ],
+      "group_title": "Batterijtrein",
+      "intro_text": "Figuur 4 staat ook op de uitwerkbijlage.",
+      "question_text": "Geef in de figuur op de uitwerkbijlage de richting van de elektrische\nstroom door de windingen van de spoel aan.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2024-1/fig-p10-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2024-1/worksheet-q12.png",
+      "rubric": [
+        {
+          "criterion": "voorbeeld van een antwoord:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\ntekenen van de richting van de stroom in minimaal één winding",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-1-q13",
+      "exam_id": "vwo-natuurkunde-2024-1",
+      "question_number": 13,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "magnetisch",
+        "spoel",
+        "veld"
+      ],
+      "group_title": "Batterijtrein",
+      "intro_text": "figuur 5\nIn figuur 5 is de complete batterijtrein schematisch weergegeven. Met\n‘noord’ en ‘zuid’ zijn de magnetische polen van de spoel aangegeven. L\nen R zijn de twee magneten. Hierop zijn de punten 1 tot en met 4\naangegeven. Deze punten stellen de noord- en zuidpolen voor van de\nmagneten. Beide magneten ondervinden een kracht doordat ze zich in het\nmagnetisch veld van de spoel bevinden. De trein beweegt hierdoor naar\nrechts.\nOp de uitwerkbijlage staan vijf afbeeldingen over deze situatie. In de\nbovenste afbeelding zijn de resulterende krachten op beide magneten,\nveroorzaakt door de spoel, aangegeven met pijlen. In de afbeeldingen\neronder zijn de vier afzonderlijke magneetpolen weergegeven met de\npunten 1 tot en met 4. Ook de magnetische kracht in punt 1, veroorzaakt\ndoor de spoel, is weergegeven met een pijl. Alle pijlen zijn op dezelfde\nschaal getekend.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Teken in de punten 2 tot en met 4 op de uitwerkbijlage zo nauwkeurig\nmogelijk de magnetische kracht die op het aangegeven punt werkt,\nveroorzaakt door het magnetisch veld van de spoel.\n- Geef, op basis van je tekening, in de tabel op de uitwerkbijlage bij elk\nvan de vier punten aan of er sprake is van een noordpool of een\nzuidpool.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2024-1/worksheet-q13.png",
+      "rubric": [
+        {
+          "criterion": "de grootte en richting van de kracht in punt 2 zijn zodanig dat de krachten in 1 en 2 de resulterende kracht op L leveren",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente keuze voor de polen in punt 1 en 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de grootte en richting van de kracht in punt 4 gelijk is aan die in punt 1 en dat de grootte en richting van de kracht in punt 3 gelijk is aan die in punt 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente keuze voor de polen in punt 3 en 4",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nnoordpool zuidpool\nPunt 1 is een: x\nPunt 2 is een: x\nPunt 3 is een: x\nPunt 4 is een: x\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-1-q14",
+      "exam_id": "vwo-natuurkunde-2024-1",
+      "question_number": 14,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "stroomsterkte",
+        "weerstand"
+      ],
+      "group_title": "Batterijtrein",
+      "intro_text": "Tijdens het experimenteren met de batterijtrein wordt de spoel wat\nwarmer. Sari merkt echter op dat de batterij al na een paar seconden nog\nveel warmer wordt.\nBlijkbaar ontstaat er niet alleen warmte in de figuur 6\nspoel, maar ook in de batterij. Om dit te\nverklaren gebruikt Sari een model van een\nbatterij waarin de batterij bestaat uit een\nspanningsbron U en een weerstand in serie.\nDeze weerstand wordt de inwendige\nweerstand Ri van de batterij genoemd. Zie\nfiguur 6.\nIn de stroomkring van de batterijtrein bevinden zich dus twee\nweerstanden: Ri en Rspoel. De weerstand van de magneten wordt in dit\nmodel verwaarloosd.\nVoor de ontwikkelde vermogens in de batterij en in de spoel geldt:\nP  P.\ni spoel",
+      "question_text": "Leg hiermee uit welke van de twee weerstanden in de stroomkring, Ri of\nRspoel, het grootst is.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2024-1/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de stroomsterktes gelijk zijn",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van P = UI",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de weerstanden zich verhouden als de spanningen en consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeelden van een antwoord:\nmethode 1\nDe (weerstand van de) batterij en (die van) de spoel staan in serie. De\nstroomsterktes door beide weerstanden zijn dus gelijk. Omdat P i  P spoel\nmoet ook gelden U i  U spoel. De spanningen in een serieschakeling\nverhouden zich als de weerstanden. Hieruit volgt dat R i  R spoel.\n(Ri is dus het grootst.)\nof\nmethode 2\nVoor het vermogen geldt P = I 2 R. De (weerstand van de) batterij en (die\nvan) de spoel staan in serie, dus de stroomsterktes door beide weerstanden\nzijn gelijk. Dus P is evenredig met R. Omdat P i  P spoel moet dus ook\ngelden dat R i  R spoel. (Ri is dus het grootst.)\n- inzicht dat P = I 2 R / gebruik van P = UI en U = IR (1p)\n- inzicht dat de stroomsterktes gelijk zijn (1p)\n- consequente conclusie (1p)\nVraag Antwoord Scores\nTemperatuurbepaling in een kernfusiereactor",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-1-q15",
+      "exam_id": "vwo-natuurkunde-2024-1",
+      "question_number": 15,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "kern",
+        "kernfusie"
+      ],
+      "group_title": "Temperatuurbepaling in een kernfusiereactor",
+      "intro_text": "In een kernfusiereactor is het mogelijk om twee lichte atoomkernen te\nlaten fuseren tot één zwaardere atoomkern. Hierbij komt veel energie vrij.\nDeuterium (H-2) en een tweede atoomkern kunnen gefuseerd worden tot\neen He-4 kern en een neutron.",
+      "question_text": "Geef de vergelijking van deze kernreactie.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "H-2 links van de pijl, He-4 en een neutron rechts van de pijl",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "H links van de pijl (mits verkregen via kloppende atoomnummers)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "aantal nucleonen links en rechts van de pijl gelijk",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n2 H + 3 H  4 He + 1 n\n1 1 2 0",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-1-q16",
+      "exam_id": "vwo-natuurkunde-2024-1",
+      "question_number": 16,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "kern",
+        "kernfusie",
+        "drachten"
+      ],
+      "group_title": "Temperatuurbepaling in een kernfusiereactor",
+      "intro_text": "In een kernfusiereactor is de temperatuur zo hoog dat de elektronen\nloskomen van de atoomkernen. Samen met de ontstane ionen vormen ze\neen mengsel dat plasma genoemd wordt. Ondanks de hoge temperatuur\nvan het plasma is het volgens de klassieke natuurkunde erg\nonwaarschijnlijk dat de kernen fuseren. Met een quantumfysisch model\nkan verklaard worden waarom het optreden van kernfusie in werkelijkheid\nveel waarschijnlijker is.\nIn het quantumfysische model bekijken we een deuteriumkern die naar\neen andere kern toe beweegt. In figuur 1 is schematisch de potentiële\nenergie Epot van de deuteriumkern als functie van de afstand x tussen de\ntwee kernen weergegeven. Met stippellijnen zijn vier verschillende\nmogelijke waarden aangegeven van de energie van de deuteriumkern (E1\ntot en met E4).\nfiguur 1",
+      "question_text": "Voer de volgende opdrachten uit:\n- Leg uit bij welke energie of energieën ( E, 1 E, 2 E en/of 3 E ) de 4\nkernen volgens de klassieke natuurkunde kunnen fuseren.\n- Geef aan waardoor volgens de quantumfysica een fusiereactie ook\nkan optreden bij de andere energieën.\nDe binnenkant van een kernfusiereactor is weergegeven in figuur 2.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2024-1/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat in de klassieke situatie de energie van het deeltje groter moet zijn dan de maximale potentiële energie",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat het deeltje door tunneling door de barrière kan gaan",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- In de klassieke situatie moet de energie van het deeltje groter zijn dan\nde maximale potentiële energie (de hoogte van de barrière). Dit is\nalleen het geval bij E en 1 E. 2\n- Door tunneling kan het deeltje door de barrière gaan, terwijl zijn\nenergie kleiner is dan de hoogte van de barrière. (Deeltjes met lagere\nenergieën kunnen daardoor fuseren.)\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-1-q17",
+      "exam_id": "vwo-natuurkunde-2024-1",
+      "question_number": 17,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "kern",
+        "kernfusie"
+      ],
+      "group_title": "Temperatuurbepaling in een kernfusiereactor",
+      "intro_text": "figuur 2\nWanneer de reactor aanstaat, zal hij volledig gevuld zijn met plasma. De\natoomkernen in het plasma mogen niet botsen met de wand van de\nreactor, omdat de wand daardoor te veel beschadigd raakt. Met behulp\nvan magneetvelden worden deze geladen deeltjes van de wand\nweggehouden. Hierbij worden de He-4 kernen naar een soort afvoergoot\nonder in de reactor, de divertor, geleid, terwijl de andere atoomkernen in\nde reactor blijven.\nDe neutronen die tijdens de fusie vrijkomen botsen wel met de wand. De\nenergie die hierbij in de wand vrijkomt, wordt gebruikt om elektrische\nenergie op te wekken.\nElk atoom aan het oppervlak van de wand wordt gemiddeld eenmaal per\n102 s geraakt door een neutron. De atoomdiameter van het gebruikte\nwandmateriaal heeft een orde van grootte van 102 pm. Het oppervlak van\nde wand heeft een orde van grootte van 103 m2.",
+      "question_text": "Bereken de orde van grootte van het aantal neutronen dat per seconde de\nwand raakt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2024-1/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de oppervlakte van een atoom evenredig is met het kwadraat van de diameter",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat het aantal atomen per vierkante meter gelijk is aan 1 oppervlakte van een atoom",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 10 21 (s - 1 )\nvoorbeeld van een antwoord:\n2 2\nDe oppervlakte van een atoom is in de orde van grootte van  10 pm .\nHet aantal atomen per vierkante meter is dan in orde van grootte gelijk aan:\n1 20\n= 10.\n2 12 2\n 10 × 10- \nDe oppervlakte van de wand is in de orde van grootte 10 m, dus de orde 3 2\n10 20 × 3\nvan grootte van het aantal neutronen is gelijk aan: 10 = 10 21 (s - 1 ).\n10 2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-1-q18",
+      "exam_id": "vwo-natuurkunde-2024-1",
+      "question_number": 18,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "kern",
+        "kernfusie"
+      ],
+      "group_title": "Temperatuurbepaling in een kernfusiereactor",
+      "intro_text": "De He-4 kernen die door de divertor worden afgevoerd hebben ook veel\nenergie. Hierdoor dreigt de divertor oververhit te raken. Daarom wordt\nonderzocht of deze oververhitting kan worden voorkomen door gassen in\nde divertor te brengen. Door botsingen met de gasatomen raken de He-4\nkernen energie kwijt, waardoor de divertor afkoelt.\nOm de effectiviteit van het inspuiten van de gassen te onderzoeken, moet\nde temperatuur in de divertor bepaald kunnen worden. Onderzoekers uit\nEindhoven doen dit door te kijken naar het licht dat uitgezonden wordt\ndoor de gassen die aanwezig zijn in de divertor. Een van de aanwezige\ngassen is (atomair) waterstof. In figuur 3 zie je het energieniveauschema\nvan waterstof.\nfiguur 3\nWanneer een waterstofatoom terugvalt van een hogere aangeslagen\ntoestand naar de eerste aangeslagen toestand, zendt het zichtbaar licht\nuit. Deze overgangen zijn aangegeven in figuur 3 met H, H,\nenzovoort. De bijbehorende spectraallijnen heten Balmerlijnen. Bij het\nonderzoek in Eindhoven wordt het licht van de overgangen H tot en met\nH waargenomen.",
+      "question_text": "Bepaal met behulp van figuur 3 en een berekening de minimale golflengte\ndie bij dit onderzoek waargenomen wordt.\nDe verhoudingen tussen de intensiteiten van de verschillende\nBalmerlijnen blijken afhankelijk te zijn van de temperatuur in de divertor.\nIn figuur 4 is een aantal van deze verhoudingen als functie van de\ntemperatuur weergegeven.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2024-1/fig-p14-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat E f = E n = E 8 - E 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van E n =-",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van E f =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 389 nm\nvoorbeeld van een antwoord:\nDe minimale golflengte hoort bij de H-overgang, van n = 8 naar n = 2. De\nbijbehorende energie is gelijk aan:\n- 13,6 - 13,6\nE f = E n = E 8 - E 2 = - = 3,188 eV.\n8 2 2 2\nVoor de golflengte geldt dan:\nhc 6,626 10 × - 34 × 2,998 10 × 8\n = = = 3,89 10 × - 7 m = 389 nm.\nE 3,188 1,602 10 × × - 19\nf\n13,6\nn 2\nhc\n\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-1-q19",
+      "exam_id": "vwo-natuurkunde-2024-1",
+      "question_number": 19,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "kern",
+        "kernfusie"
+      ],
+      "group_title": "Temperatuurbepaling in een kernfusiereactor",
+      "intro_text": "figuur 4\nDe onderzoekers hebben het spectrum van de Balmerlijnen bepaald bij\neen bepaalde temperatuur van de divertor. In figuur 5 zie je een deel van\nhet uitgezonden spectrum bij deze temperatuur.\nfiguur 5",
+      "question_text": "Bepaal met behulp van figuur 4 en figuur 5 de temperatuur die volgt uit\nhet spectrum. Noteer je antwoord in twee significante cijfers.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2024-1/fig-p15-01.png",
+        "/exam-assets/vwo-natuurkunde-2024-1/fig-p15-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "aflezen van de intensiteiten van H en een andere lijn",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de verhouding tussen de twee intensiteiten bepaald moet worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling en significantie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 3,3 10 K × 3 (met een marge van 0,5 10 K × 3 )\nvoorbeeld van een antwoord:\nDe verhouding tussen de intensiteiten van twee lijnen kan afgelezen worden\nin figuur 5.\nNeem bijvoorbeeld de verhouding H . Aflezen in figuur 5 geeft:\nH \nH  4,5\n= = 0,33.\nH  13,8\nAflezen in figuur 4 geeft: T = 3,3 10 K × 3.\nVraag Antwoord Scores\nEchografie",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-1-q20",
+      "exam_id": "vwo-natuurkunde-2024-1",
+      "question_number": 20,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid"
+      ],
+      "group_title": "Echografie",
+      "intro_text": "Met behulp van echografie wordt een afbeelding gemaakt van weefsel\nonder de huid. Zie figuur 1 en 2.\nfiguur 1 figuur 2\nEen transducer zendt ultrasoon geluid uit, dat in het lichaam op elke\ngrens tussen verschillende weefsellagen gedeeltelijk wordt teruggekaatst\nen doorgelaten. De transducer vangt het teruggekaatste geluid weer op\nen een computer verwerkt de informatie tot beelden. Zie figuur 3.\nfiguur 3\nHoeveel geluid wordt doorgelaten hangt af van het verschil in de\nakoestische weerstand Z van de opeenvolgende (weefsel)lagen. Bij een\ngroot verschil in akoestische weerstand wordt weinig geluid doorgelaten.\nVoor de akoestische weerstand van een stof geldt:\nZ =  × v (1)\nHierin is:\n- ρ de dichtheid van de stof\n- v de voortplantingssnelheid van geluid door de stof\nDe dichtheden van zachte lichaamsweefsels, zoals de huid en vetweefsel,\nzijn vergelijkbaar met die van water.\nAls eenheid van de akoestische weerstand wordt vaak N s m-3 gebruikt.",
+      "question_text": "Leid af, met behulp van formule (1), dat N s m-3 een eenheid is van Z.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat N = kg ms- 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat   = kgm - 3 en  v = ms - 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de afleiding",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nOmdat N = kg ms- 2, geldt: N s m - 3 = kg ms - 2 s m - 3 = kg m - 2 s - 1.\nDe eenheid van Z is volgens formule (1) gelijk aan\n[ ] Z =   × v = kgm - 3 m s - 1 = kgm - 2 s - 1. (Dus N s m- is een eenheid van Z.) 3",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-1-q21",
+      "exam_id": "vwo-natuurkunde-2024-1",
+      "question_number": 21,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid"
+      ],
+      "group_title": "Echografie",
+      "intro_text": null,
+      "question_text": "Voer de volgende opdrachten uit:\n- Leg uit dat de akoestische weerstand van lucht veel kleiner is dan die\nvan lichaamsweefsels.\n- Leg hiermee uit dat het aanbrengen van een waterhoudende gel\ntussen de huid en de transducer leidt tot betere echo’s van weefsels\nonder de huid.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de dichtheid van lucht veel lager is dan die van lichaamsweefsels",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de voortplantingssnelheid van geluid in lucht kleiner is dan/in dezelfde orde van grootte is als die van lichaamsweefsels",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat een te groot verschil in akoestische weerstand bij de overgang naar de huid leidt tot te veel weerkaatsing/tot te weinig overblijvend signaal",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de gel voorkomt dat er een luchtlaagje aanwezig is tussen transducer en huid",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- De voortplantingssnelheid van geluid in lucht is kleiner én de dichtheid\nvan lucht is (veel) kleiner, vergeleken met lichaamsweefsels. De\nakoestische weerstand van lucht zal hierdoor veel kleiner zijn.\n- Door het grote verschil in akoestische weerstand bij de overgang van\nlucht naar huid/vetweefsel zal een groot deel van het geluidssignaal al\nbij de huid worden weerkaatst. Hierdoor blijft er minder signaal over\nom in het lichaam metingen mee te doen. Door gel aan te brengen wordt\nvoorkomen dat er lucht zit tussen de transducer en de huid, wat dus\nleidt tot betere echo’s.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-1-q22",
+      "exam_id": "vwo-natuurkunde-2024-1",
+      "question_number": 22,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "trilling",
+        "frequentie",
+        "geluid"
+      ],
+      "group_title": "Echografie",
+      "intro_text": "Het ultrasone geluid heeft een frequentie van 8,5 MHz. Dit geluid wordt in\npulsen van 3 trillingstijden uitgezonden. Dit is schematisch weergegeven\nin figuur 4. Figuur 4 is niet op schaal.\nfiguur 4\nVóórdat een nieuwe puls wordt uitgezonden moet de teruggekaatste\ngeluidspuls in zijn geheel door de transducer ontvangen zijn. De\nzogenaamde herhaalfrequentie is het aantal pulsen dat per seconde wordt\nuitgezonden.\nBij een onderzoek moet een beeld gevormd worden van een laag\nvetweefsel met een dikte van 1,5 cm die direct onder de huid ligt. De tijd\ndie de puls nodig heeft om door de gel en de huid te komen is 0,87 μs.\nNeem voor de geluidssnelheid in vetweefsel 1,45 × 10 m s. 3 - 1",
+      "question_text": "Bereken de maximale herhaalfrequentie van de transducer bij dit\nonderzoek.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2024-1/fig-p17-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat tot t = 2 t vet + 2 t huid+gel + t puls",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van s = vt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat puls t =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat f herhaal, max =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 44 kHz\nvoorbeeld van een antwoord:\nVoor de tijd die een puls erover doet om van de transducer naar het einde\nvan het vet en terug te gaan, geldt:\nt tot = 2 t ve t + 2 t huid+g el + t puls.\n1 d vet\nHierin is puls t = 3 T = 3 × en t vet =.\nf geluid v vet\nInvullen geeft: t = (2,07 + 0,174 + 0,0353) 10 × - 5 = 2,28 10 × - 5 s.\ntot\nDe tijd tussen twee pulsen moet groter zijn dan de looptijd van de puls. Dus\ngeldt voor de herhaalfrequentie:\n1 1\nf herhaal, max = = = 44 kHz.\nt 2,28 10 × - 5\ntot\n3\nf geluid\n1\nt tot\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-1-q23",
+      "exam_id": "vwo-natuurkunde-2024-1",
+      "question_number": 23,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "golflengte",
+        "geluid"
+      ],
+      "group_title": "Echografie",
+      "intro_text": "Let op: de laatste vragen van dit examen staan op de volgende pagina.\nIn het vetweefsel zitten kleine structuren. De minimale lengte van details\ndie nog gezien kunnen worden, is gelijk aan de lengte van een halve puls.",
+      "question_text": "Bereken de minimale lengte van een detail in het vetweefsel dat nog\ngezien kan worden met deze echo.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat een halve puls even lang is als 1,5 golflengte",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 0,26 mm\nvoorbeeld van een antwoord:\nVoor de golflengte van het (ultrasone) geluid in vet geldt:\nv 1,45 10 × 3\n = = = 1,71 10 × - 4 m.\nf 8,5 10 × 6\nEen halve pulslengte is dus gelijk aan 0,5 3 1,71 10 ×× × - 4 = 2,56 10 × - 4 m.\nHet detail mag niet kleiner zijn dan 0,26 mm.\nv\nf",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-1-q24",
+      "exam_id": "vwo-natuurkunde-2024-1",
+      "question_number": 24,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "kern",
+        "alfa",
+        "kernfusie"
+      ],
+      "group_title": "Echografie",
+      "intro_text": "In figuur 5 is een beeld van een echo van galstenen te zien. Deze liggen\nop een diepte van ongeveer 5 cm. In figuur 5 bewegen de uitgezonden\ngeluidsgolven van boven naar beneden.\nfiguur 5\nOp de uitwerkbijlage staat een tabel met beweringen die een mogelijke\nverklaring geven voor de schaduw van de galstenen in figuur 5.",
+      "question_text": "Geef in de tabel op de uitwerkbijlage van elke bewering aan of die een\njuiste verklaring kan zijn of niet.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2024-1/fig-p18-02.png",
+        "/exam-assets/vwo-natuurkunde-2024-1/fig-p18-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2024-1/worksheet-q24.png",
+      "rubric": [
+        {
+          "criterion": "kan een juiste kan geen juiste",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "kan een juiste kan geen juiste\nbewering\nverklaring zijn verklaring zijn\nHet ultrasone geluid wordt door de\nx\ngalstenen geabsorbeerd.\nHet ultrasone geluid wordt door de\nx\ngalstenen gereflecteerd.\nHet ultrasone geluid buigt om de\nx\ngalstenen heen.\nHet ultrasone geluid kan niet verder\nx\ndan 5 cm in weefsel doordringen.\nindien vier antwoorden juist 2\nindien drie antwoorden juist 1\nindien minder dan drie antwoorden juist 0\n5 Aanleveren scores\nVerwerk de scores van de alfabetisch eerste vijf kandidaten per examinator in de\napplicatie Wolf. Cito gebruikt deze gegevens voor de analyse van de examens.\nOm de gegevens voor dit doel met Cito uit te wisselen dient u ze uiterlijk op 24 mei te\naccorderen.\nOok na 24 mei kunt u nog tot en met 12 juni gegevens voor Cito accorderen. Deze\ngegevens worden niet meer meegenomen in de hierboven genoemde analyses, maar\nworden wel meegenomen bij het genereren van de groepsrapportage.\nNa accordering voor Cito kunt u in Wolf de gegevens nog wijzigen om ze vervolgens vrij\nte geven voor het overleg met de externe corrector. Deze optie is relevant als u Wolf\nook gebruikt voor uitwisseling van de gegevens met de externe corrector.\ntweede tijdvak\nOok in het tweede tijdvak wordt de normering mede gebaseerd op door kandidaten\nbehaalde scores. Wissel te zijner tijd ook voor al uw tweede-tijdvak-kandidaten de\nscores uit met Cito via Wolf. Dit geldt niet voor de aangewezen vakken.\n6 Bronvermeldingen\nSnelheidsrecord op de fiets\nalle figuren Stichting Cito Instituut voor Toetsontwikkeling, 2024\nGoudlokje\nalle figuren Stichting Cito Instituut voor Toetsontwikkeling, 2024\nBatterijtrein\nalle figuren Stichting Cito Instituut voor Toetsontwikkeling, 2024\nTemperatuurbepaling in een kernfusiereactor\nfiguur 2 Shutterstock ID: 1026024553\noverige figuren Stichting Cito Instituut voor Toetsontwikkeling, 2024\nEchografie\nfiguur 1 Shutterstock ID: 644311819\noverige figuren Stichting Cito Instituut voor Toetsontwikkeling, 2024\neinde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ]
+}

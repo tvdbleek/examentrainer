@@ -1,0 +1,476 @@
+import {
+  calculatePassingScores,
+  calculateRecommendedDuration,
+} from '@/lib/cvte';
+import {
+  EnrichedQuestion,
+  Exam,
+  ExamContext,
+  ExamGeneratorConfig,
+  GeneratedExam,
+  GeneratedQuestion,
+  Question,
+  SUBJECT_TOPICS,
+  Subject,
+} from '@/types/exam';
+
+export class InsufficientQuestionsError extends Error {
+  constructor(message = 'Er zijn onvoldoende vragen beschikbaar voor de gekozen filters.') {
+    super(message);
+    this.name = 'InsufficientQuestionsError';
+  }
+}
+
+export type QuestionSortOrder =
+  | 'difficulty_asc'
+  | 'difficulty_desc'
+  | 'year_desc'
+  | 'year_asc';
+
+export interface QuestionFilter {
+  subject?: Subject | 'ALL';
+  topic?: string | 'ALL';
+  minDifficulty?: number;
+  maxDifficulty?: number;
+  searchQuery?: string;
+  sortBy?: QuestionSortOrder;
+  onlyCompleted?: boolean;
+  completedIds?: ReadonlySet<string> | readonly string[];
+}
+
+export interface QuestionBankRepository {
+  getAllExams(options?: { includeCopyrightRestricted?: boolean }): Promise<Exam[]>;
+  getExamById(
+    examId: string,
+    options?: { includeCopyrightRestricted?: boolean }
+  ): Promise<Exam | null>;
+  getQuestions(filter?: QuestionFilter): Promise<EnrichedQuestion[]>;
+  generateExam(
+    config: ExamGeneratorConfig,
+    completedIds?: ReadonlySet<string> | readonly string[]
+  ): Promise<GeneratedExam>;
+}
+
+const SUBJECT_CODE_MAP: Record<Subject, string> = {
+  Natuurkunde: 'NA',
+  Scheikunde: 'SK',
+  'Wiskunde B': 'WB',
+  'Wiskunde D': 'WD',
+  Biologie: 'BI',
+  Nederlands: 'NL',
+  Engels: 'EN',
+  BSM: 'BS',
+};
+
+function toCompletedSet(
+  completedIds?: ReadonlySet<string> | readonly string[]
+): Set<string> {
+  if (!completedIds) return new Set();
+  if (completedIds instanceof Set) return new Set(completedIds);
+  return new Set(completedIds);
+}
+
+/**
+ * Returns true when a question itself or its referenced ExamContext is copyright-restricted.
+ */
+export function isQuestionExcluded(q: Question, exam: Exam): boolean {
+  if (q.copyright_restricted) {
+    return true;
+  }
+  if (q.context_id) {
+    const ctx = exam.contexts.find((c) => c.id === q.context_id);
+    if (ctx?.copyright_restricted) {
+      return true;
+    }
+  }
+  return false;
+}
+
+/**
+ * Resolves exam metadata and linked ExamContext onto a Question.
+ */
+export function enrichQuestion(q: Question, exam: Exam): EnrichedQuestion {
+  const context = q.context_id
+    ? exam.contexts.find((c) => c.id === q.context_id) ?? null
+    : null;
+  return {
+    ...q,
+    exam_title: exam.title,
+    year: exam.year,
+    period: exam.period,
+    is_official_cse: exam.is_official_cse,
+    exam_n_term: exam.n_term,
+    context,
+  };
+}
+
+function sanitizeExamForFrontend(exam: Exam): Exam {
+  const safeContexts = exam.contexts.filter((c) => !c.copyright_restricted);
+  const safeQuestions = exam.questions.filter((q) => !isQuestionExcluded(q, exam));
+  return {
+    ...exam,
+    contexts: safeContexts,
+    questions: safeQuestions,
+  };
+}
+
+/**
+ * Pure filter & sort over Exam[] while strictly excluding copyright-restricted items.
+ */
+export function filterQuestions(
+  exams: readonly Exam[],
+  filter: QuestionFilter = {}
+): EnrichedQuestion[] {
+  const completedSet = toCompletedSet(filter.completedIds);
+  const search = filter.searchQuery?.trim().toLowerCase() ?? '';
+  const minDiff = filter.minDifficulty ?? 1;
+  const maxDiff = filter.maxDifficulty ?? 10;
+
+  const results: EnrichedQuestion[] = [];
+
+  for (const exam of exams) {
+    if (filter.subject && filter.subject !== 'ALL' && exam.subject !== filter.subject) {
+      continue;
+    }
+
+    for (const q of exam.questions) {
+      if (isQuestionExcluded(q, exam)) {
+        continue;
+      }
+      if (filter.subject && filter.subject !== 'ALL' && q.subject !== filter.subject) {
+        continue;
+      }
+      if (filter.topic && filter.topic !== 'ALL' && q.topic !== filter.topic) {
+        continue;
+      }
+      if (q.difficulty_level < minDiff || q.difficulty_level > maxDiff) {
+        continue;
+      }
+      if (filter.onlyCompleted && !completedSet.has(q.id)) {
+        continue;
+      }
+
+      const enriched = enrichQuestion(q, exam);
+
+      if (search.length > 0) {
+        const haystack = [
+          enriched.question_text,
+          enriched.topic,
+          enriched.subtopics.join(' '),
+          enriched.group_title ?? '',
+          enriched.intro_text ?? '',
+          enriched.exam_title,
+          enriched.context?.title ?? '',
+          enriched.context?.content ?? '',
+        ]
+          .join(' ')
+          .toLowerCase();
+
+        if (!haystack.includes(search)) {
+          continue;
+        }
+      }
+
+      results.push(enriched);
+    }
+  }
+
+  const sortBy = filter.sortBy ?? 'year_desc';
+  results.sort((a, b) => {
+    switch (sortBy) {
+      case 'difficulty_asc':
+        return (
+          a.difficulty_level - b.difficulty_level ||
+          b.year - a.year ||
+          a.question_number - b.question_number
+        );
+      case 'difficulty_desc':
+        return (
+          b.difficulty_level - a.difficulty_level ||
+          b.year - a.year ||
+          a.question_number - b.question_number
+        );
+      case 'year_asc':
+        return (
+          a.year - b.year ||
+          a.period - b.period ||
+          a.question_number - b.question_number
+        );
+      case 'year_desc':
+      default:
+        return (
+          b.year - a.year ||
+          a.period - b.period ||
+          a.question_number - b.question_number
+        );
+    }
+  });
+
+  return results;
+}
+
+function hashStringToUint32(input: string): number {
+  let hash = 2166136261;
+  for (let i = 0; i < input.length; i++) {
+    hash ^= input.charCodeAt(i);
+    hash = Math.imul(hash, 16777619);
+  }
+  return hash >>> 0;
+}
+
+function createRng(seed?: string | number | null): () => number {
+  if (seed === null || seed === undefined || seed === '') {
+    return () => Math.random();
+  }
+  let state =
+    typeof seed === 'number' && Number.isFinite(seed)
+      ? (Math.floor(seed) >>> 0) || 1
+      : hashStringToUint32(String(seed)) || 1;
+
+  return () => {
+    state = (state + 0x6d2b79f5) >>> 0;
+    let t = Math.imul(state ^ (state >>> 15), 1 | state);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+function shuffleWithRng<T>(items: readonly T[], rng: () => number): T[] {
+  const copy = [...items];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(rng() * (i + 1));
+    const tmp = copy[i];
+    copy[i] = copy[j];
+    copy[j] = tmp;
+  }
+  return copy;
+}
+
+function generateExamId(subject: Subject, rng: () => number): string {
+  const code = SUBJECT_CODE_MAP[subject] ?? 'VW';
+  const yearShort = String(new Date().getFullYear()).slice(-2);
+  const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+  let suffix = '';
+  for (let i = 0; i < 4; i++) {
+    suffix += chars[Math.floor(rng() * chars.length)];
+  }
+  return `${code}${yearShort}-${suffix}`;
+}
+
+/**
+ * Generates a unique practice exam from Exam[] according to ExamGeneratorConfig.
+ */
+export function generateExam(
+  exams: readonly Exam[],
+  config: ExamGeneratorConfig,
+  completedIds?: ReadonlySet<string> | readonly string[]
+): GeneratedExam {
+  const [rawMin, rawMax] = config.difficulty_range;
+  const minDiff = Math.max(1, Math.min(rawMin, rawMax));
+  const maxDiff = Math.min(10, Math.max(rawMin, rawMax));
+  const completedSet = toCompletedSet(completedIds);
+  const subjectTopics = SUBJECT_TOPICS[config.subject];
+
+  const pool = filterQuestions(exams, {
+    subject: config.subject,
+    minDifficulty: minDiff,
+    maxDifficulty: maxDiff,
+  }).filter((q) => {
+    if (config.exclude_completed && completedSet.has(q.id)) {
+      return false;
+    }
+    if (config.mode === 'custom') {
+      return config.topics.length > 0 && config.topics.includes(q.topic);
+    }
+    return true;
+  });
+
+  if (pool.length === 0) {
+    throw new InsufficientQuestionsError(
+      `Geen vragen gevonden voor ${config.subject} met de gekozen filters.`
+    );
+  }
+
+  const rng = createRng(config.seed);
+
+  const hasExplicitCount =
+    config.target_question_count !== null && config.target_question_count !== undefined;
+  const targetPoints =
+    config.target_points !== null &&
+    config.target_points !== undefined &&
+    config.target_points > 0
+      ? config.target_points
+      : null;
+
+  const maxCount = hasExplicitCount
+    ? Math.min(40, Math.max(1, Math.round(config.target_question_count as number)))
+    : targetPoints !== null
+      ? 40
+      : 10;
+
+  let orderedCandidates: EnrichedQuestion[];
+
+  if (config.mode === 'balanced') {
+    const buckets = new Map<string, EnrichedQuestion[]>();
+    for (const topic of subjectTopics) {
+      buckets.set(topic, []);
+    }
+    for (const q of pool) {
+      const existing = buckets.get(q.topic);
+      if (existing) {
+        existing.push(q);
+      } else {
+        buckets.set(q.topic, [q]);
+      }
+    }
+
+    const topicOrder = shuffleWithRng(Array.from(buckets.keys()), rng);
+    for (const key of topicOrder) {
+      buckets.set(key, shuffleWithRng(buckets.get(key) ?? [], rng));
+    }
+
+    orderedCandidates = [];
+    let addedInPass = true;
+    while (addedInPass) {
+      addedInPass = false;
+      for (const topic of topicOrder) {
+        const list = buckets.get(topic);
+        if (list && list.length > 0) {
+          const item = list.shift();
+          if (item) {
+            orderedCandidates.push(item);
+            addedInPass = true;
+          }
+        }
+      }
+    }
+  } else {
+    orderedCandidates = shuffleWithRng(pool, rng);
+  }
+
+  const selected: EnrichedQuestion[] = [];
+  let runningPoints = 0;
+
+  for (const candidate of orderedCandidates) {
+    if (selected.length >= maxCount) {
+      break;
+    }
+    if (targetPoints !== null) {
+      if (selected.length === 0) {
+        selected.push(candidate);
+        runningPoints += candidate.max_points;
+      } else if (runningPoints + candidate.max_points <= targetPoints) {
+        selected.push(candidate);
+        runningPoints += candidate.max_points;
+      }
+    } else {
+      selected.push(candidate);
+      runningPoints += candidate.max_points;
+    }
+  }
+
+  // Group questions sharing the same context together while keeping relative selection order
+  const contextOrder: string[] = [];
+  const contextGroups = new Map<string, EnrichedQuestion[]>();
+  const standalone: EnrichedQuestion[] = [];
+
+  for (const q of selected) {
+    if (q.context_id) {
+      const key = `${q.exam_id}::${q.context_id}`;
+      if (!contextGroups.has(key)) {
+        contextGroups.set(key, []);
+        contextOrder.push(key);
+      }
+      contextGroups.get(key)!.push(q);
+    } else {
+      standalone.push(q);
+    }
+  }
+
+  const arranged: EnrichedQuestion[] = [];
+  for (const key of contextOrder) {
+    const group = contextGroups.get(key) ?? [];
+    group.sort((a, b) => a.question_number - b.question_number);
+    arranged.push(...group);
+  }
+  arranged.push(...standalone);
+
+  const numberedQuestions: GeneratedQuestion[] = arranged.map((q, index) => ({
+    ...q,
+    display_number: index + 1,
+  }));
+
+  const contextMap = new Map<string, ExamContext>();
+  for (const q of numberedQuestions) {
+    if (q.context && !q.context.copyright_restricted && !contextMap.has(q.context.id)) {
+      contextMap.set(q.context.id, q.context);
+    }
+  }
+
+  const totalPoints = numberedQuestions.reduce((acc, q) => acc + q.max_points, 0);
+  const avgDiff =
+    Math.round(
+      (numberedQuestions.reduce((acc, q) => acc + q.difficulty_level, 0) /
+        numberedQuestions.length) *
+        10
+    ) / 10;
+
+  const normalizedConfig: ExamGeneratorConfig = {
+    ...config,
+    topics:
+      config.mode === 'balanced' ? [...subjectTopics] : [...config.topics],
+    difficulty_range: [minDiff, maxDiff],
+    target_question_count: config.target_question_count ?? 10,
+  };
+
+  return {
+    id: generateExamId(config.subject, rng),
+    subject: config.subject,
+    created_at: new Date().toISOString(),
+    config: normalizedConfig,
+    questions: numberedQuestions,
+    contexts: Array.from(contextMap.values()),
+    total_points: totalPoints,
+    average_difficulty: avgDiff,
+    recommended_duration_minutes: calculateRecommendedDuration(
+      config.subject,
+      totalPoints
+    ),
+    passing_scores: calculatePassingScores(totalPoints),
+  };
+}
+
+/**
+ * Creates a QuestionBankRepository backed by an in-memory Exam[] array.
+ */
+export function createQuestionBank(exams: readonly Exam[]): QuestionBankRepository {
+  return {
+    async getAllExams(options = {}) {
+      const includeRestricted = options.includeCopyrightRestricted ?? false;
+      if (includeRestricted) {
+        return [...exams];
+      }
+      return exams.map(sanitizeExamForFrontend);
+    },
+
+    async getExamById(examId: string, options = {}) {
+      const found = exams.find((e) => e.id === examId);
+      if (!found) return null;
+      if (options.includeCopyrightRestricted) {
+        return found;
+      }
+      return sanitizeExamForFrontend(found);
+    },
+
+    async getQuestions(filter: QuestionFilter = {}) {
+      return filterQuestions(exams, filter);
+    },
+
+    async generateExam(
+      config: ExamGeneratorConfig,
+      completedIds?: ReadonlySet<string> | readonly string[]
+    ) {
+      return generateExam(exams, config, completedIds);
+    },
+  };
+}

@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+etl/cache/
+etl/__pycache__/
+**/__pycache__/
+.pytest_cache/
+.env
+.env.local
+.env*.local
+test-results/
+playwright-report/
+coverage/
+*.tsbuildinfo

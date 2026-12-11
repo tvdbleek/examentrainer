@@ -1,0 +1,904 @@
+{
+  "id": "vwo-wiskunde-b-2024-1",
+  "subject": "Wiskunde B",
+  "year": 2024,
+  "period": 1,
+  "title": "VWO Wiskunde B 2024 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 2.1,
+  "max_points": 76,
+  "source_url": "https://www.examenblad.nl/2024/vwo/vakken/exacte-vakken/wiskunde-b-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-b-2024-1-q01",
+      "exam_id": "vwo-wiskunde-b-2024-1",
+      "question_number": 1,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek"
+      ],
+      "group_title": "Stijgend en horizontaal",
+      "intro_text": "De functie f wordt gegeven door f x ( ) = x 5 - 3 x x.\nIn figuur 1 is de grafiek van f weergegeven.\nfiguur 1\nOp de grafiek ligt het punt A(1, - 2).",
+      "question_text": "Bewijs dat de grafiek van f in A stijgt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2024-1/fig-p03-01.png",
+        "/exam-assets/vwo-wiskunde-b-2024-1/fig-p03-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "f x ( ) x 3 x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "f ' x ( ) 5 x 4 2 x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "f ' (1) = 1 en dit is groter dan 0 (dus de grafiek van f  stijgt in A)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "= 5 - 1 1 2\n= 4 - 1 1 2\n2\nOpmerking\nAls in het derde antwoordelement de positieve x-coördinaat van de top van\nde grafiek van f wordt berekend, gevolgd door een exact argument, waaruit\nvolgt dat deze x-coördinaat kleiner is dan 1, dan mag het derde scorepunt\nworden toegekend.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2024-1-q02",
+      "exam_id": "vwo-wiskunde-b-2024-1",
+      "question_number": 2,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "grafiek"
+      ],
+      "group_title": "Stijgend en horizontaal",
+      "intro_text": "Het lijnstuk PQ is horizontaal en heeft lengte 1 2.\nDe eindpunten P en Q van dit lijnstuk liggen op de grafiek van f.\nZie figuur 2.\nfiguur 2",
+      "question_text": "Bereken de x-coördinaat van P. Geef je eindantwoord in drie decimalen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2024-1/fig-p03-03.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Als p de x-coördinaat van P is, dan is de x-coördinaat van Q gelijk aan p + 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De vergelijking p 5 - 3 p p = ( p + 1 ) 5 - 3( p + 1 ) p + 1 moet worden 2 2 2 opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(Dit geeft p = 0,6827... , dus) het eindantwoord is 0,683",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2\nVraag Antwoord Scores\nWachttijden",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2024-1-q03",
+      "exam_id": "vwo-wiskunde-b-2024-1",
+      "question_number": 3,
+      "subject": "Wiskunde B",
+      "topic": "Integraalrekening",
+      "subtopics": [
+        "primitieve",
+        "oppervlakte"
+      ],
+      "group_title": "Wachttijden",
+      "intro_text": "Een wachttijd is de tijd die je op een dienst moet wachten. Denk hierbij\nbijvoorbeeld aan de tijd die nodig is om een medewerker van een\nklantenservice aan de telefoon te krijgen of de tijd die nodig is voordat je\nwordt geholpen bij de bakker.\nIn 1909 ontwikkelde de Deense wiskundige Agner Erlang een wiskundig\nmodel om te berekenen in hoeveel procent van de gevallen bepaalde\nwachttijden voorkomen. Dit percentage komt overeen met de oppervlakte\nonder een grafiek.\nIn deze opgave gaan we uit van een dienst waarbij het volgende model\nvan Erlang hoort:\n- 1 t\nf t ( ) = 50e 2 met t  0\nHierbij is t de tijd in minuten.\nStel dat je wilt weten in hoeveel procent van de gevallen de wachttijd\ntussen 3 en 4 minuten ligt. Je bepaalt dan de oppervlakte van het gebied\ndat wordt ingesloten door de grafiek van f, de t as en de lijnen met\nvergelijking t = 3 en t = 4. Deze oppervlakte blijkt (afgerond) 8,8 te zijn.\nDit wil zeggen dat in 8,8% van alle gevallen de wachttijd tussen 3 en 4\nminuten ligt. Zie de figuur.\nfiguur",
+      "question_text": "Bereken algebraïsch in hoeveel procent van de gevallen de wachttijd\ntussen 0 en 3 minuten ligt. Geef je eindantwoord in één decimaal.\nEen wachttijd van meer dan twintig minuten komt in dit voorbeeld zelden\nvoor. Daarom wordt de gemiddelde wachttijd berekend met:\n20\n1 ×  t f t ×  d t\n100\n0\nOm de gemiddelde wachttijd te kunnen berekenen, maakt iemand gebruik\n 1 1 \nvan het gegeven dat y =  t -  eat een primitieve is van y = t eat\n a a 2 \n(met a  0 ).",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2024-1/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het gevraagde percentage is ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een primitieve van 50e 100e",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": " 50e d t  100e  ( 100e 100 77,68... ), dus het 0 0 eindantwoord is 77,7(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "3\n50e - 1 2 t d t\n0\n- is 1 2 t - - 1 2 t\n3 3\n- 1 2 t =-  - 1 2 t  =- - 1 1 2 + =",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2024-1-q04",
+      "exam_id": "vwo-wiskunde-b-2024-1",
+      "question_number": 4,
+      "subject": "Wiskunde B",
+      "topic": "Integraalrekening",
+      "subtopics": [
+        "primitieve"
+      ],
+      "group_title": "Wachttijden",
+      "intro_text": " 1 1 ",
+      "question_text": "Bewijs dat y =  t -  eat inderdaad een juiste primitieve is van y = t eat\n a a 2 \nvoor elke waarde van a (met a  0 ).",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Uit y =  t -  eat volgt y = t e - e",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "=  t  × e + t × e - e",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "= × + t × e - e en dus   t -  e  = t e (dus het is d t a a a 2 d t   a a 2   een juiste primitieve)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": " 1 1  1 at 1 at\n a a 2  a a 2\nd y d  1  at 1 d  at  a at\nd t d t  a  a d t a 2\nd y 1 e at a at a at d   1 1  at  at\nof\nd   1 1  at  d  1 1  at  1 1  d at\n-   t -  e  =  t -  × e +  t -  × e (1p)\nd t   a a 2   d t  a a 2   a a 2  d t\nd  1 1  1 en d e at at\n-  t -  = = a e (1p)\nd t  a a 2  a d t\nd y 1 at  1 1  at 1 at 1 at 1 at\n- = × e +  t -  × a e = × e + t a × e - × a e en dus\nd t a  a a 2  a a a 2\nd   1 1  at  at\n  t -  e  = t e (dus het is een juiste primitieve) 1\nd t   a a 2  \nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2024-1-q05",
+      "exam_id": "vwo-wiskunde-b-2024-1",
+      "question_number": 5,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [],
+      "group_title": "Wachttijden",
+      "intro_text": null,
+      "question_text": "Bereken algebraïsch de gemiddelde wachttijd in minuten voor de situatie\n- 1 t\nmet f t ( ) = 50e 2. Geef je eindantwoord als geheel getal.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gemiddeld ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "y =× t e - 1 2 t ( 2 - t - 4) e × - 1 2 t Een primitieve van is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Invullen van de grenzen in de primitieve geeft - 44 e × - 10 + 4 (of 3,99...)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(Dus gemiddeld t = 1,99... ,) dus het eindantwoord is 2 (minuten)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "50 20\nt = × t × e - 1 2 t d t\n100\n0\nVerschuiven",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2024-1-q06",
+      "exam_id": "vwo-wiskunde-b-2024-1",
+      "question_number": 6,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "logaritme"
+      ],
+      "group_title": "Verschuiven",
+      "intro_text": "De functie f wordt gegeven door f x ( ) = (3 x - 7) 2.\nDe grafiek van f wordt naar rechts en omhoog verschoven. Hierdoor\nontstaat de grafiek van de functie g.\nDe grafiek van g gaat door het punt A  5, 40. De helling van de raaklijn in \nA aan de grafiek van g is 6 -.",
+      "question_text": "Stel op exacte wijze een functievoorschrift van g op.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "f ' x ( ) = 6(3 x - 7)",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "f ' x =-  exact oplossen geeft ( ) 6 x = 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "f (2) =; het origineel van A is dus het punt met coördinaten (2,1) 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus de grafiek van f  is ( 5 - 2 =) 3 naar rechts verschoven en ( 40 - =) 1 39 omhoog",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus g x ( ) = (3( x - 3) - 7) 2 + 39 (of een gelijkwaardige uitdrukking)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Het functievoorschrift van g is te schrijven in de vorm\ng x ( ) = (3( x - a ) - 7) 2 + b 1\n- g' x ( ) = 6(3( x - a ) - 7) (2p)\n- 6(3(5 - a ) - 7) =- exact oplossen geeft 6 a = 3 (1p)\n- Er moet gelden g (5) = (3(5 - 3) - 7) 2 + b = 40 (1p)\n- Dit geeft b = 39 (dus g x ( ) = (3( x - 3) - 7) 2 + 39 ) (1p)\nof\nVraag Antwoord Scores\n- Het functievoorschrift van g is te schrijven in de vorm\ng x ( ) = (3 x - a ) 2 + b 1\n- g' x ( ) = 6(3 x - a ) (2p)\n- 6(3 5 ×- a ) =- exact oplossen geeft 6 a = 16 (1p)\n- Er moet gelden (3 5 16) ×- 2 + b = 40 (1p)\n- Dit geeft b = 39 (dus g x ( ) = (3 x - 16) 2 + 39 ) (1p)\nof\n- Het functievoorschrift van g is te schrijven in de vorm\ng x ( ) = 9 x 2 + ax + b 2\n- g' x ( ) = 18 x + a (1p)\n- 18 5 ×+ a =- exact oplossen geeft 6 a =- 96 (1p)\n- Er moet gelden 9 5 × 2 +- 96 5 ×+ b = 40 (1p)\n- Dit geeft b = 295 (dus g x ( ) = 9 x 2 - 96 x + 295 ) (1p)\nOpmerking\nAls in het eerste antwoordelement van het eerste antwoordalternatief of in\nhet tweede antwoordelement van het tweede of derde antwoordalternatief\nde kettingregel niet is gebruikt, mogen voor dit antwoordelement geen\nscorepunten worden toegekend. Als de kettingregel wel is gebruikt, maar\nniet correct, mag voor dit antwoordelement hoogstens 1 scorepunt worden\ntoegekend op basis van vakspecifieke regel 1.\nVraag Antwoord Scores\nLogaritme, wortel en exponent",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2024-1-q07",
+      "exam_id": "vwo-wiskunde-b-2024-1",
+      "question_number": 7,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "inverse"
+      ],
+      "group_title": "Logaritme, wortel en exponent",
+      "intro_text": "De functie f wordt gegeven door f x = ( ) 2 log  1 + 8x .\nDe functie g is de inverse functie van f.\nIn de figuur zijn de grafieken van f en g weergegeven.\nfiguur\nHet gestippelde lijnstuk in de figuur is het kortst mogelijke verticale\nlijnstuk dat de grafieken van f en g met elkaar verbindt.",
+      "question_text": "Bereken de lengte van dit lijnstuk. Geef je eindantwoord in twee\ndecimalen.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2024-1/fig-p06-01.png",
+        "/exam-assets/vwo-wiskunde-b-2024-1/fig-p06-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voor een punt ( , ) x y op de grafiek van g geldt x = 2 log  1 8y + ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt 2 2 x =+ 1 8 y",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De rest van de herleiding tot y = 8 log 2  2 x - 1  (dus g x = ( ) 8 log 2  2 x - 1  )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe de minimale waarde van f x ( ) - g x ( ) kan worden bepaald",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(Dit is 0,956... dus) het eindantwoord is 0,96",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2024-1-q08",
+      "exam_id": "vwo-wiskunde-b-2024-1",
+      "question_number": 8,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "grafiek",
+        "logaritme"
+      ],
+      "group_title": "Logaritme, wortel en exponent",
+      "intro_text": "Op de grafiek van f ligt punt P met x-coördinaat p en punt Q met\nx-coördinaat p +. 1\nVoor elke waarde van p kan het verschil y - y worden bepaald.\nQ P",
+      "question_text": "Onderzoek op exacte wijze of er een waarde van p is waarvoor dit verschil\ngelijk is aan 3.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er moet gelden f p ( + 1) - f p ( ) = 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus 2 log  = 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt = 64",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt 64 + 64 8 × p =+ 1 8 p+ 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus 56 8 × p =- 63 (of 7 8 × p+ 1 =- 63 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Deze vergelijking heeft geen oplossingen, dus er is geen waarde van p waarvoor geldt y Q - y P = 3",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": " 1 8 + p + 1 \n 1 8 + p \n \n1 8 + p + 1\n1 8 + p\nVraag Antwoord Scores\nKlavertje drie",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2024-1-q09",
+      "exam_id": "vwo-wiskunde-b-2024-1",
+      "question_number": 9,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "sin",
+        "cos",
+        "tan"
+      ],
+      "group_title": "Klavertje drie",
+      "intro_text": "Het punt P beweegt over een baan gegeven door de volgende\nbewegingsvergelijkingen:\n x ( ) t = 4cos( ) t + cos(4 ) t\nP met t in seconden en 0  t  2π\n\n y ( ) t = 4sin( ) t + sin(4 ) t\nP\nDe baan waarover punt P beweegt, is weergegeven in de figuur.\nHet punt Q beweegt ook over deze baan. Punt Q loopt  seconden voor\nop punt P. De bewegingsvergelijkingen van Q zijn dus:\nx Q ( ) t = 4cos( t + π) + cos(4( t + π))\n met t in seconden en 0  t  2π\n y ( ) t = 4sin( t + π) + sin(4( t + π))\nQ\nEr zijn twee momenten waarop P en Q recht boven elkaar liggen, dus dan\ngeldt x = x. In de figuur is zo’n situatie weergegeven.\nP Q\nfiguur",
+      "question_text": "Bereken exact de afstand tussen P en Q in deze situaties.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2024-1/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er geldt 4cos( t + π) =- 4cos( ) t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er geldt cos(4( t + π)) = cos(4 ) t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Uit ( x P = x Q , dus) 4cos( ) t + cos(4 ) t = 4cos( t ++ ) cos(4( t + π)) volgt 4cos( ) t + cos(4 ) t =- 4cos( ) t + cos(4 ) t , dus 8cos( ) t = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft t = 1 2 π of t = 1 π 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Invullen in y en P y geeft Q PQ = 8 (in beide situaties)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2\nof\n- Er geldt cos(4( t + π)) = cos(4 ) t (1p)\n- Uit ( x P = x Q, dus) 4cos( ) t + cos(4 ) t = 4cos( t ++ ) cos(4( t + π)) volgt\n4cos( ) t = 4cos( t + ) 2\n- Een berekening of redenering waaruit volgt t = 1 2 π of t = 1 π 1 (1p)\n2\n- Invullen in y en P y geeft Q PQ = 8 (in beide situaties) (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2024-1-q10",
+      "exam_id": "vwo-wiskunde-b-2024-1",
+      "question_number": 10,
+      "subject": "Wiskunde B",
+      "topic": "Differentiaalrekening",
+      "subtopics": [
+        "afgeleide",
+        "raaklijn",
+        "helling"
+      ],
+      "group_title": "Klavertje drie",
+      "intro_text": "Op tijdstip t = 2  bevindt het punt P zich in  - 2, 2 1 1 3 .\n3 2 2",
+      "question_text": "Bereken exact de scherpe hoek in graden tussen de raaklijn aan de baan\nin punt P en de x as.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De afgeleide van cos(4 )t is 4sin(4 )t -",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De afgeleide van sin(4 )t is 4cos(4 )t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "t = 4cos( ) t + 4cos(4 ) t t =- 4sin( ) t - 4sin(4 ) t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Op t = 2  is de helling van de raaklijn 3 4cos( 2 + ) 4cos(4 2 ) ( 3 ×= 3 ) 1 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( tan(30 ) = 1 3 , dus) de gevraagde hoek is 30",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "d y en d x\nd d\nDe helling van de raaklijn is 4cos( ) t + 4cos(4 ) t\n- 4sin( ) t - 4sin(4 ) t\n- 4sin( 2 - ) 4sin(4 × 2 ) 3\n3 3\n3\nof\nVraag Antwoord Scores\n- De afgeleide van cos(4 )t is 4sin(4 )t - (1p)\n- De afgeleide van sin(4 )t is 4cos(4 )t (1p)\nd y en d x\n- t = 4cos( ) t + 4cos(4 ) t t =- 4sin( ) t - 4sin(4 ) t (1p)\nd d\n - 4 3 \n- Op t = 2  is een richtingsvector van de raaklijn gelijk aan   (1p)\n3 - 4\n \n(Een richtingsvector van de x-as is 1 \n- , dus) voor de hoek  tussen de\n 0\n -  1\n 4 3. 0 \n - 4   4 3 1\nraaklijn en de x-as geldt cos( ) = = = 3 1\n - 4 3  1 8 2\n  ×\n - 4   0\n- ( cos(30 ) = 1 3, dus) de gevraagde hoek is 30 (1p)\n2\nHalve cirkel",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2024-1-q11",
+      "exam_id": "vwo-wiskunde-b-2024-1",
+      "question_number": 11,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "sin",
+        "cos",
+        "tan"
+      ],
+      "group_title": "Halve cirkel",
+      "intro_text": "Gegeven zijn de punten A( 1, 0) - en B(3, 0). Verder is gegeven de cirkel c\nmet middellijn AB. De lijn k gaat door de oorsprong O en snijdt cirkel c in\npunt P. De afstand tussen O en P is gelijk is aan 2 1. In figuur 1 zijn lijn k\n2\nen de bovenste helft van cirkel c getekend.\nfiguur 1",
+      "question_text": "Bereken exact de x-coördinaat van P.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2024-1/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een vergelijking van c is ( x - 1) 2 + y 2 = 2 2 (en hieraan voldoen de coördinaten van P)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor de coördinaten van P geldt x + y = 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Uit het stelsel van deze twee vergelijkingen volgt 4 + 2 x - = 1 6 1 (of een 4 andere juiste lineaire vergelijking)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De x-coördinaat van P is 1 5",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 2  1  2\n2\n8\nof\n- OP = 2 1, MP = 2 en OM =, waarbij M het middelpunt van c is 1 (1p)\n2\n- De cosinusregel in driehoek OMP geeft\n2 2  1  2 1\n2 = 1 + 2 - ×× 2 1 2 × cos(  POM ), dus\n2 2\n2 2  1  2\n2 - 1 - 2 13\ncos   POM  = 2 = 1\n- ×× 2 1 2 1 20\n2\nx P\n- Ook geldt cos(  POM ) = (1p)\n2 1\n2\n- Samen geeft dit x = ( 13 × 2 1 =) 1 5 (1p)\nP 20 2 8\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2024-1-q12",
+      "exam_id": "vwo-wiskunde-b-2024-1",
+      "question_number": 12,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "sin",
+        "cos"
+      ],
+      "group_title": "Halve cirkel",
+      "intro_text": "In figuur 2 is de driehoek BRO getekend met  BRO = 90 , punt R boven\nde x-as en OR =. De lijn door B en R snijdt c in het punt S. Driehoek BSA 1\nis dan een driehoek met  ASB = 90 . Vierhoek AORS is grijs\nweergegeven.\nfiguur 2",
+      "question_text": "Bereken exact de oppervlakte van vierhoek AORS.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2024-1/fig-p08-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Uit de gelijkvormigheid van driehoek BRO en driehoek BSA (want  BRO = BSA en  OBR = ABS ) (en AB = 4 en OB =) volgt dat de 3 zijden van driehoek BSA 4 3 keer zo lang zijn als de zijden van driehoek BRO",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Uit de stelling van Pythagoras in driehoek BRO volgt BR = 8",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oppervlakte van driehoek BRO is 1 2 1 ×× 8 (= 1 8 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "× 8",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "× 8 - 8 = 8 (of een 3 2 2 18 gelijkwaardige uitdrukking)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2\nDe oppervlakte van driehoek BSA is  4 2 1\n3 2\nDe oppervlakte van vierhoek AORS is  4 2 1 1 7\nof\n- Uit de gelijkvormigheid van driehoek BRO en driehoek BSA (want\n BRO = BSA en  OBR = ABS ) (en AB = 4 en OB =) volgt dat de 3\nzijden van driehoek BSA 4 3 keer zo lang zijn als de zijden van driehoek\nBRO 1\n- Uit de stelling van Pythagoras in driehoek BRO volgt BR = 8 (1p)\n- Dus AS = 4 en BS = 4 8 (1p)\n3 3\n- RS =( 4 8 - 8 =) 1 8 (1p)\n3 3\n1 + 4\n- De oppervlakte van vierhoek AORS is 3 × 1 8 = 7 8 (of een\n2 3 18\ngelijkwaardige uitdrukking) 1\nof\n- De verdeling van vierhoek AORS in driehoek AOQ en rechthoek QORS,\nmet Q de loodrechte projectie van O op AS 1\n- Uit de gelijkvormigheid van driehoek BRO en driehoek OQA (want\n BRO = OQA en  OBR = AOQ ) (en OB = en 3 AO =) volgt dat 1\nde zijden van driehoek OQA 1 3 keer zo lang zijn als de zijden van\ndriehoek BRO 1\n- Dus AQ = 1 (1p)\n3\n- Uit de stelling van Pythagoras in driehoek OQA volgt OQ = 8 (1p)\n9\n- De oppervlakte van vierhoek AORS is 1 ×× 1 8 +× 1 8 = 7 8 (of een\n2 3 9 9 6 9\ngelijkwaardige uitdrukking) 1\nof\nVraag Antwoord Scores\n- Uit de stelling van Pythagoras in driehoek BRO volgt BR = 8 (1p)\n- sin(  OBR ) = 1 en cos(  OBR ) = 1 8 (1p)\n3 3\n- AS = 4 sin( ×  OBR ) = 4 en BS = 4 cos( ×  OBR ) = 4 8 (1p)\n3 3\n- RS =( 4 8 - 8 =) 1 8 (1p)\n3 3\n1 + 4\n- De oppervlakte van vierhoek AORS is 3 × 1 8 = 7 8 (of een\n2 3 18\ngelijkwaardige uitdrukking) 1\nVraag Antwoord Scores\nTop, asymptoot en geen perforatie",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2024-1-q13",
+      "exam_id": "vwo-wiskunde-b-2024-1",
+      "question_number": 13,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "asymptoot"
+      ],
+      "group_title": "Top, asymptoot en geen perforatie",
+      "intro_text": "Voor elke waarde van a wordt de functie af gegeven door:\nax 2 - 2\nf ( ) x =\na x 2 + a\nEr bestaat geen waarde van a waarvoor de grafiek van af een perforatie\nheeft.",
+      "question_text": "Bewijs dit.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(Als er een perforatie is, dan moet in dit geval gelden:) teller en noemer moeten (voor dezelfde waarde van x) gelijk zijn aan nul",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De noemer is nul als x 2 =- a",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De teller is dan - a 2 - 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een berekening of redenering waaruit volgt dat de vergelijking - a 2 - 2 = 0 geen oplossingen heeft; dus voor geen waarde van a is er een perforatie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- (Als er een perforatie is, dan moet in dit geval gelden:) teller en noemer\nmoeten (voor dezelfde waarde van x) gelijk zijn aan nul 1\n- De teller is nul als x = 2 2 ( a = 0 voldoet niet) (1p)\na\n- De noemer is nul als x 2 =- a (1p)\n- Een berekening of redenering waaruit volgt dat de vergelijking 2 =- a\na\ngeen oplossingen heeft; dus voor geen waarde van a is er een perforatie 1\nof\n- (Als er een perforatie is, dan moet in dit geval gelden:) teller en noemer\nmoeten (voor dezelfde waarde van x) gelijk zijn aan nul 1\n- De teller is nul als x = 2 2 ( a = 0 voldoet niet) (1p)\na\n- De noemer is dan 2 + a (1p)\na\n- Een berekening of redenering waaruit volgt dat de vergelijking\n2 + a = 0 geen oplossingen heeft; dus voor geen waarde van a is er een\na\nperforatie 1\nof\n- (Als er een perforatie is, dan moet in dit geval gelden:) teller en noemer\nmoeten (voor dezelfde waarde van x) gelijk zijn aan nul 1\n- Een berekening of beredenering waaruit volgt: als a  0 dan kan de\nteller niet nul zijn 1\n- Een berekening of beredenering waaruit volgt: als a  0 dan kan de\nnoemer niet nul zijn 1\n- Voor a = 0 is de teller (gelijk aan - 2, dus) ongelijk aan nul; dus voor\ngeen waarde van a is er een perforatie 1\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2024-1-q14",
+      "exam_id": "vwo-wiskunde-b-2024-1",
+      "question_number": 14,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "grafiek",
+        "asymptoot",
+        "snijpunt"
+      ],
+      "group_title": "Top, asymptoot en geen perforatie",
+      "intro_text": "In het volgende onderdeel zijn de mogelijke waarden van a de positieve\ngetallen, dus a  0.\nDe grafiek van af heeft één top T en deze ligt op de y-as. Verder heeft de\ngrafiek van af een horizontale asymptoot. Punt S is het snijpunt van de\nhorizontale asymptoot en de y-as. Als voorbeeld is in de figuur de grafiek\nvan 3f weergegeven.\nfiguur\nDe lengte van lijnstuk ST is afhankelijk van a. Deze lengte heeft een\nminimum.",
+      "question_text": "Bereken exact voor welke positieve waarde van a de lengte van lijnstuk\nST minimaal is.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2024-1/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Ty = ( af (0) =) -",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "lim = lim",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( lim = 0 en lim = 0 , dus) de limiet is gelijk aan a, dus de x  x 2 x  x 2 horizontale asymptoot is de lijn met vergelijking y = a (of: Sy = a )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( a  0 en -  0 , dus) ST = a - - (of ST = a + )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De afgeleide hiervan is 1 -",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "1 - = 0 geeft a = 2 , dus a = 2 ( a =- 2 voldoet niet)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2\na\n2\n2 a -\nax - 2 x 2\nx  x 2 + a x  a\n1 +\nx 2\n2 a\n2 2 2\na a a\n2\na 2\n2 2\na 2\nVraag Antwoord Scores\nVereenvoudigde sterrenkunde",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2024-1-q15",
+      "exam_id": "vwo-wiskunde-b-2024-1",
+      "question_number": 15,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "tan"
+      ],
+      "group_title": "Vereenvoudigde sterrenkunde",
+      "intro_text": "De Wet van Titius-Bode1) is een wet uit de astronomie die door Johann\nTitius werd opgesteld in de achttiende eeuw. Deze wet legt een verband\ntussen het rangnummer van een planeet en de afstand van die planeet\ntot de zon. Met het rangnummer van een planeet wordt bedoeld: ‘de\nzoveelste planeet geteld vanaf de zon’. De planeet die het dichtst bij de\nzon staat krijgt nummer 1, de volgende 2 enzovoorts.\nDe wet luidt:\na = 0,4 + 0,3 2n × - 2\nHierin is a de afstand van de planeet tot de zon uitgedrukt in AE\n(Astronomische Eenheid, 1 AE = afstand van de aarde tot de zon) en is n\nhet rangnummer van de planeet.\nSaturnus heeft volgens de Wet van Titius-Bode een afstand van 10 AE tot\nde zon.",
+      "question_text": "Bereken exact welk rangnummer Saturnus dan zou hebben.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2024-1/fig-p10-01.png",
+        "/exam-assets/vwo-wiskunde-b-2024-1/fig-p10-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "10 = 0,4 + 0,3 2n- × 2 geeft 2 n- = 2 32",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt n - 2 = 5 , dus n = 7",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls door systematisch zoeken de juiste waarde van n wordt gevonden, dan\nmogen voor deze vraag 2 scorepunten worden toegekend.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2024-1-q16",
+      "exam_id": "vwo-wiskunde-b-2024-1",
+      "question_number": 16,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "middelpunt",
+        "afstand"
+      ],
+      "group_title": "Vereenvoudigde sterrenkunde",
+      "intro_text": "We bekijken de planeten figuur 1 (afstanden in AE)\nMars, Venus en de aarde.\nWe gaan uit van het\nvolgende eenvoudige\nmodel:\nDe drie planeten draaien\nieder in een cirkelvormige\nbaan met de zon als\nmiddelpunt. De drie\nbanen liggen in één plat\nvlak.\nDe afstand van Venus tot\nde zon is 0,7 AE, de\nafstand van de aarde tot\nde zon is 1,0 AE en de\nafstand van Mars tot de\nzon is 1,6 AE.\nHet is mogelijk dat de drie planeten op één lijn liggen waarbij Venus\nprecies midden tussen Mars en de aarde in ligt. Deze situatie is\nweergegeven in figuur 1.\nnoot 1 Er is geen wetenschappelijke onderbouwing voor deze wet en er wordt tegenwoordig\naangenomen dat de wet alleen berust op een toevallige overeenkomst met de\nwerkelijke afstanden.\nDe afstand in AE van de aarde tot Venus is d en hoek AVZ in graden is .\nMet behulp van figuur 1 kan het volgende verband tussen d en  worden\ngevonden:\nd 2 - 0,51 d 2 - 2,07\n=\ncos( )  cos(180  -  )",
+      "question_text": "Bewijs dat dit verband juist is.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De cosinusregel in driehoek ZAV geeft 1,0 2 = 0,7 2 + d 2 - × 2 0,7 × d × cos( ) ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De cosinusregel in driehoek ZVM geeft 1,6 2 = 0,7 2 + d 2 - × 2 0,7 × d × cos(180 -  )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Herleiden van deze twee vergelijkingen geeft respectievelijk 1,4 d × cos( ) = d 2 - 0,51 en 1,4 d × cos(180 - = ) d 2 - 2,07 , dus geldt d 2 - 0,51 d 2 - 2,07 (1,4 d = ) cos( ) = - ",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": " cos(180 )",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2024-1-q17",
+      "exam_id": "vwo-wiskunde-b-2024-1",
+      "question_number": 17,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "sin",
+        "cos",
+        "tan"
+      ],
+      "group_title": "Vereenvoudigde sterrenkunde",
+      "intro_text": null,
+      "question_text": "Bereken algebraïsch de afstand in AE van de aarde tot Venus in de\ngegeven situatie. Geef je eindantwoord in twee decimalen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "cos(180 - =- ) cos( ) , dus de vergelijking d 2 - 0,51 =- d 2 + 2,07 moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt d 2 = 1,29",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(Dit geeft d = 1,135... , dus) het eindantwoord is d = 1,14 (AE)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- De cosinusregel in driehoek ABZ, met B een hoekpunt van het\nparallellogram ABMZ, geeft: 1,6 2 = 1,0 2 + 1,4 2 - × 2 1,0 1,4 cos( × ×  AZB );\n1,6 2 - 1,0 2 - 1,4 2\nhieruit volgt cos(  AZB ) = = 0,1428... 1\n- × 2 1,0 1,4 ×\n- De cosinusregel in driehoek AVZ geeft\nd 2 = 1,0 2 + 0,7 2 - × 2 1,0 0,7 0,1428... × × = 1,29 1\n- (Dit geeft d = 1,135..., dus) het eindantwoord is d = 1,14 (AE) (1p)\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2024-1-q18",
+      "exam_id": "vwo-wiskunde-b-2024-1",
+      "question_number": 18,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "straal",
+        "afstand"
+      ],
+      "group_title": "Vereenvoudigde sterrenkunde",
+      "intro_text": "Meestal wordt gezegd dat de planeten in ons zonnestelsel om de zon\ndraaien. Dat klopt echter niet helemaal: de zon en de planeten draaien\nallemaal om hun gemeenschappelijke zwaartepunt.\nStel dat het zonnestelsel alleen zou bestaan uit Jupiter en de zon. We\nbeschouwen deze twee hemellichamen als twee puntmassa’s.\nJupiter is verreweg de zwaarste planeet in ons zonnestelsel met een\nmassa van 2 10 × 27 kg en een afstand tot de zon van 8 10 × 8 km. De zon\nheeft een massa van 2 10 × 30 kg. Zie figuur 2 (niet op schaal).\nfiguur 2\nDe kleine cirkel in figuur 2 is de baan van de zon om het zwaartepunt.",
+      "question_text": "Bereken de straal van deze baan in km. Geef je eindantwoord in\nhonderdduizendtallen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2024-1/fig-p11-01.png",
+        "/exam-assets/vwo-wiskunde-b-2024-1/fig-p11-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het gebruiken van coördinaten voor de zon en Jupiter, zoals Z (0, 0) en J (8 10 , 0) × 8",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor het zwaartepunt P geldt  2 10 × 30  0 2 10 × 27  8 10 × 8  OP = ×  + ×    (of 2 10 × 30 +× 2 10 27  0 2 10 × 30 +× 2 10 27 0    2 10 × 27  8 10 × 8  OP = ×    )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt P   , 0   (of x P = )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De straal van de baan is 8 10 × 5 (of 800 000) (km)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 10 × 30 + 2 10 × 27 0\n \n 2 10 × 27 ×× 8 10 8  2 10 × 27 ×× 8 10 8\n2 10 × 30 +× 2 10 27 2 10 × 30 +× 2 10 27\n \nof\n- De straal van de grote cirkel is 8 10 × 8 - (met r de gevraagde straal) r (1p)\n- Er moet gelden r ×× 2 10 30 = (8 10 × 8 - r ) 2 10 ×× 27 (1p)\n- Beschrijven hoe deze vergelijking kan worden opgelost (1p)\n- De straal van de baan is 8 10 × 5 (of 800 000) (km) (1p)\nOpmerking\nAls gewerkt is volgens het eerste antwoordalternatief, mag in het tweede\nantwoordelement het onderste kental in de vectoren buiten de beoordeling\ngehouden worden.\n5 Aanleveren scores\nVerwerk de scores van de alfabetisch eerste vijf kandidaten per examinator in de\napplicatie Wolf. Cito gebruikt deze gegevens voor de analyse van de examens.\nOm de gegevens voor dit doel met Cito uit te wisselen dient u ze uiterlijk op 30 mei te\naccorderen.\nOok na 30 mei kunt u nog tot en met 12 juni gegevens voor Cito accorderen. Deze\ngegevens worden niet meer meegenomen in de hierboven genoemde analyses, maar\nworden wel meegenomen bij het genereren van de groepsrapportage.\nNa accordering voor Cito kunt u in Wolf de gegevens nog wijzigen om ze vervolgens vrij\nte geven voor het overleg met de externe corrector. Deze optie is relevant als u Wolf\nook gebruikt voor uitwisseling van de gegevens met de externe corrector.\ntweede tijdvak\nOok in het tweede tijdvak wordt de normering mede gebaseerd op door kandidaten\nbehaalde scores. Wissel te zijner tijd ook voor al uw tweede-tijdvak-kandidaten de\nscores uit met Cito via Wolf. Dit geldt niet voor de aangewezen vakken.\n6 Bronvermeldingen\nAlle figuren Stichting Cito Instituut voor Toetsontwikkeling, 2024\neinde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ]
+}
