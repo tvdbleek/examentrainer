@@ -67,7 +67,7 @@ function generateExamsBundle() {
 
   fs.writeFileSync(
     BUNDLE_PATH,
-    JSON.stringify({ exams }, null, 2),
+    JSON.stringify({ exams }),
     'utf8'
   );
   console.log(`Bundled ${exams.length} exams into public/exams-bundle.json`);
