@@ -1,7 +1,9 @@
 import type { Metadata, Viewport } from 'next';
 import 'katex/dist/katex.min.css';
 
+import { AccountModal } from '@/components/AccountModal';
 import { AiContextProvider } from '@/components/AiContextProvider';
+import { AuthProvider } from '@/components/AuthProvider';
 import { ThemeProvider } from '@/components/ThemeProvider';
 import { withBasePath } from '@/lib/staticConfig';
 
@@ -46,7 +48,12 @@ export default function RootLayout({
     <html lang="nl" data-theme="light" suppressHydrationWarning>
       <body className="min-h-screen antialiased bg-[var(--bg-page)] text-[var(--text-primary)]">
         <ThemeProvider>
-          <AiContextProvider>{children}</AiContextProvider>
+          <AuthProvider>
+            <AiContextProvider>
+              {children}
+              <AccountModal />
+            </AiContextProvider>
+          </AuthProvider>
         </ThemeProvider>
       </body>
     </html>

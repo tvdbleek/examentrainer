@@ -1,0 +1,22 @@
+{
+  "auth": {
+    "providers": {
+      "emailPassword": true,
+      "googleSignIn": {
+        "oAuthBrandDisplayName": "VWO Examentrainer",
+        "supportEmail": "tvandenbleeken@gmail.com",
+        "authorizedRedirectUris": [
+          "https://vwo-examentrainer-nl.firebaseapp.com/__/auth/handler",
+          "https://tvdbleek.github.io",
+          "http://localhost:3000"
+        ]
+      }
+    }
+  },
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json",
+    "database": "(default)",
+    "location": "europe-west4"
+  }
+}

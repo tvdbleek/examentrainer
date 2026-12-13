@@ -10,6 +10,7 @@ import React, {
   useState,
 } from 'react';
 
+import { useAuth } from '@/components/AuthProvider';
 import { AiChatError, sendChatMessage } from '@/lib/aiProviders';
 import {
   getAiSettings,
@@ -19,6 +20,7 @@ import {
   saveAiSettings,
   saveChatSession,
 } from '@/lib/aiStorage';
+import { AI_SETTINGS_SYNC_EVENT } from '@/lib/cloudSync';
 import {
   ActiveExamContextData,
   AiProviderId,
@@ -102,6 +104,7 @@ export function AiContextProvider({
 }: {
   children: React.ReactNode;
 }) {
+  const { notifySettingsChanged } = useAuth();
   const [activeContext, setActiveContext] =
     useState<ActiveExamContextData | null>(null);
   const [settings, setSettings] = useState<AiSettingsState>(() =>
@@ -139,6 +142,18 @@ export function AiContextProvider({
     } catch {
       // Keep safe defaults if storage is inaccessible
     }
+
+    const handleCloudSettingsSync = (event: Event) => {
+      const detail = (event as CustomEvent<AiSettingsState>).detail;
+      const synced = detail ?? getAiSettings();
+      settingsRef.current = synced;
+      setSettings(synced);
+    };
+
+    window.addEventListener(AI_SETTINGS_SYNC_EVENT, handleCloudSettingsSync);
+    return () => {
+      window.removeEventListener(AI_SETTINGS_SYNC_EVENT, handleCloudSettingsSync);
+    };
   }, []);
 
   // Abort any in-flight request when provider unmounts
@@ -198,45 +213,54 @@ export function AiContextProvider({
       });
       settingsRef.current = next;
       setSettings(next);
+      notifySettingsChanged(next);
     },
-    [abortInFlight]
+    [abortInFlight, notifySettingsChanged]
   );
 
-  const saveApiKey = useCallback((provider: AiProviderId, key: string) => {
-    const current = settingsRef.current;
-    const next = saveAiSettings({
-      ...current,
-      keys: {
-        ...current.keys,
-        [provider]: typeof key === 'string' ? key.trim() : '',
-      },
-    });
-    settingsRef.current = next;
-    setSettings(next);
-    setError((prev) => {
-      if (
-        prev instanceof AiChatError &&
-        prev.provider === provider &&
-        (prev.code === 'MISSING_API_KEY' || prev.code === 'AUTH_ERROR')
-      ) {
-        return null;
-      }
-      return prev;
-    });
-  }, []);
+  const saveApiKey = useCallback(
+    (provider: AiProviderId, key: string) => {
+      const current = settingsRef.current;
+      const next = saveAiSettings({
+        ...current,
+        keys: {
+          ...current.keys,
+          [provider]: typeof key === 'string' ? key.trim() : '',
+        },
+      });
+      settingsRef.current = next;
+      setSettings(next);
+      notifySettingsChanged(next);
+      setError((prev) => {
+        if (
+          prev instanceof AiChatError &&
+          prev.provider === provider &&
+          (prev.code === 'MISSING_API_KEY' || prev.code === 'AUTH_ERROR')
+        ) {
+          return null;
+        }
+        return prev;
+      });
+    },
+    [notifySettingsChanged]
+  );
 
-  const deleteApiKey = useCallback((provider: AiProviderId) => {
-    const current = settingsRef.current;
-    const next = saveAiSettings({
-      ...current,
-      keys: {
-        ...current.keys,
-        [provider]: '',
-      },
-    });
-    settingsRef.current = next;
-    setSettings(next);
-  }, []);
+  const deleteApiKey = useCallback(
+    (provider: AiProviderId) => {
+      const current = settingsRef.current;
+      const next = saveAiSettings({
+        ...current,
+        keys: {
+          ...current.keys,
+          [provider]: '',
+        },
+      });
+      settingsRef.current = next;
+      setSettings(next);
+      notifySettingsChanged(next);
+    },
+    [notifySettingsChanged]
+  );
 
   const setModel = useCallback(
     (provider: AiProviderId, model: string) => {
@@ -253,8 +277,9 @@ export function AiContextProvider({
       });
       settingsRef.current = next;
       setSettings(next);
+      notifySettingsChanged(next);
     },
-    [abortInFlight]
+    [abortInFlight, notifySettingsChanged]
   );
 
   const setIncludeContext = useCallback((include: boolean) => {

@@ -1,0 +1,125 @@
+rules_version = '2';
+
+// ===============================================================
+// Assumed Data Model
+// ===============================================================
+//
+// This security rules file assumes the following data structures for the
+// VWO Examentrainer web app:
+//
+// Document: users/{uid}/private/settings
+// Purpose: Stores the authenticated user's AI chatbot settings and personal API keys.
+// Access: Strictly owner-only (get, create, update, delete; no list).
+// Fields (all required, no extraneous fields allowed):
+//   - activeProvider: string (required, enum: 'gemini' | 'openai' | 'anthropic')
+//   - keys: map (required, keys subset of ['gemini', 'openai', 'anthropic'],
+//                each present value is a string with length <= 512)
+//   - models: map (required, keys subset of ['gemini', 'openai', 'anthropic'],
+//                  each present value is a string with length <= 128)
+//   - updatedAt: string (required, ISO-8601 timestamp string, length <= 64)
+//
+// Document: users/{uid}/private/progress
+// Purpose: Stores the authenticated user's exam practice progress and mock exam attempts.
+// Access: Strictly owner-only (get, create, update, delete; no list).
+// Fields (all required, no extraneous fields allowed):
+//   - progress: map (required, question_id -> progress entry, size <= 5000)
+//   - mockAttempts: list (required, size <= 100)
+//   - updatedAt: string (required, ISO-8601 timestamp string, length <= 64)
+//
+// All other collections and documents are denied by default.
+// ===============================================================
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ===============================================================
+    // Helper Functions
+    // ===============================================================
+
+    // Check if the request is authenticated
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    // Check if the authenticated user owns the path scoped by uid
+    function isOwner(uid) {
+      return isAuthenticated() && request.auth.uid == uid;
+    }
+
+    // Validate that the document contains all required fields
+    function hasRequiredFields(data, fields) {
+      return data.keys().hasAll(fields);
+    }
+
+    // Validate that the document contains only the allowed fields
+    function hasOnlyAllowedFields(data, fields) {
+      return data.keys().hasOnly(fields);
+    }
+
+    // Validate ISO-8601 timestamp string format and length bound
+    function isValidDateString(dateStr) {
+      return dateStr is string
+        && dateStr.size() <= 64
+        && dateStr.matches('^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d{1,9})?(Z|[+-]\\d{2}:\\d{2})$');
+    }
+
+    // Validate a provider map (keys or models) containing only allowed provider IDs
+    // with string values bounded by maxLen
+    function isValidProviderStringMap(m, maxLen) {
+      return m is map
+        && m.keys().hasOnly(['gemini', 'openai', 'anthropic'])
+        && (!('gemini' in m) || (m.gemini is string && m.gemini.size() <= maxLen))
+        && (!('openai' in m) || (m.openai is string && m.openai.size() <= maxLen))
+        && (!('anthropic' in m) || (m.anthropic is string && m.anthropic.size() <= maxLen));
+    }
+
+    // ===============================================================
+    // Domain Validators (used in both create and update)
+    // ===============================================================
+
+    function isValidSettings(data) {
+      let allowedFields = ['activeProvider', 'keys', 'models', 'updatedAt'];
+      return hasOnlyAllowedFields(data, allowedFields)
+        && hasRequiredFields(data, allowedFields)
+        && data.activeProvider is string
+        && data.activeProvider in ['gemini', 'openai', 'anthropic']
+        && isValidProviderStringMap(data.keys, 512)
+        && isValidProviderStringMap(data.models, 128)
+        && isValidDateString(data.updatedAt);
+    }
+
+    function isValidProgress(data) {
+      let allowedFields = ['progress', 'mockAttempts', 'updatedAt'];
+      return hasOnlyAllowedFields(data, allowedFields)
+        && hasRequiredFields(data, allowedFields)
+        && data.progress is map
+        && data.progress.size() <= 5000
+        && data.mockAttempts is list
+        && data.mockAttempts.size() <= 100
+        && isValidDateString(data.updatedAt);
+    }
+
+    // ===============================================================
+    // Collection / Document Rules
+    // ===============================================================
+
+    match /users/{uid}/private/settings {
+      allow get: if isOwner(uid);
+      allow create: if isOwner(uid) && isValidSettings(request.resource.data);
+      allow update: if isOwner(uid) && isValidSettings(request.resource.data);
+      allow delete: if isOwner(uid);
+    }
+
+    match /users/{uid}/private/progress {
+      allow get: if isOwner(uid);
+      allow create: if isOwner(uid) && isValidProgress(request.resource.data);
+      allow update: if isOwner(uid) && isValidProgress(request.resource.data);
+      allow delete: if isOwner(uid);
+    }
+
+    // Default deny everything else
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

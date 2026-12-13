@@ -15,11 +15,13 @@ import {
   Moon,
   RefreshCw,
   Sun,
+  UserCircle2,
 } from 'lucide-react';
 import React, { useCallback, useEffect, useState } from 'react';
 
 import { AiChatSidebar } from '@/components/AiChatSidebar';
 import { useAiChatContext } from '@/components/AiContextProvider';
+import { useAuth } from '@/components/AuthProvider';
 import { BsmGeneratorView } from '@/components/BsmGeneratorView';
 import { ExamGeneratorView } from '@/components/ExamGeneratorView';
 import { MockExamView } from '@/components/MockExamView';
@@ -27,6 +29,7 @@ import { QuestionBankView } from '@/components/QuestionBankView';
 import { AppTheme, useTheme } from '@/components/ThemeProvider';
 import { BinasSidebar } from '@/components/sidebars/BinasSidebar';
 import { FormulaCardSidebar } from '@/components/sidebars/FormulaCardSidebar';
+import { PROGRESS_SYNC_EVENT } from '@/lib/cloudSync';
 import { getCompletedQuestionIds } from '@/lib/progressStorage';
 import { IS_STATIC_EXPORT, withBasePath } from '@/lib/staticConfig';
 import { cn } from '@/lib/utils';
@@ -70,6 +73,7 @@ export default function HomePage() {
     toggleChat,
     closeChat,
   } = useAiChatContext();
+  const { user, openAccountModal, notifyProgressChanged } = useAuth();
   const [activeTab, setActiveTab] = useState<WorkspaceTab>('vragenbank');
   const [exams, setExams] = useState<Exam[]>([]);
   const [loading, setLoading] = useState<boolean>(true);
@@ -80,7 +84,8 @@ export default function HomePage() {
 
   const refreshCompletedCount = useCallback(() => {
     setCompletedCount(getCompletedQuestionIds().size);
-  }, []);
+    notifyProgressChanged();
+  }, [notifyProgressChanged]);
 
   const fetchExams = useCallback(async () => {
     setLoading(true);
@@ -108,8 +113,16 @@ export default function HomePage() {
 
   useEffect(() => {
     fetchExams();
-    refreshCompletedCount();
-  }, [fetchExams, refreshCompletedCount]);
+    setCompletedCount(getCompletedQuestionIds().size);
+
+    const handleProgressSync = () => {
+      setCompletedCount(getCompletedQuestionIds().size);
+    };
+    window.addEventListener(PROGRESS_SYNC_EVENT, handleProgressSync);
+    return () => {
+      window.removeEventListener(PROGRESS_SYNC_EVENT, handleProgressSync);
+    };
+  }, [fetchExams]);
 
   return (
     <div className="min-h-screen flex flex-col bg-[var(--bg-page)] text-[var(--text-primary)]">
@@ -201,6 +214,28 @@ export default function HomePage() {
                     )}
                   />
                   {AI_PROVIDERS[aiSettings.activeProvider].shortLabel}
+                </span>
+              </button>
+
+              <button
+                type="button"
+                data-testid="account-open-btn"
+                onClick={openAccountModal}
+                className={cn(
+                  'inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition',
+                  user
+                    ? 'border-emerald-500/50 bg-emerald-500/10 text-[var(--text-primary)] hover:bg-emerald-500/20'
+                    : 'border-[var(--border-color)] bg-[var(--bg-page)] text-[var(--text-primary)] hover:bg-[var(--bg-surface-muted)]'
+                )}
+              >
+                <UserCircle2
+                  className={cn(
+                    'h-3.5 w-3.5',
+                    user ? 'text-emerald-600' : 'text-[var(--accent-primary)]'
+                  )}
+                />
+                <span className="hidden sm:inline max-w-[120px] truncate">
+                  {user ? (user.email?.split('@')[0] ?? 'Account') : 'Inloggen'}
                 </span>
               </button>
 

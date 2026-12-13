@@ -2,6 +2,7 @@
 
 import {
   Check,
+  Cloud,
   Eye,
   EyeOff,
   KeyRound,
@@ -11,6 +12,7 @@ import {
 import React, { useEffect, useRef, useState } from 'react';
 
 import { useAiChatContext } from '@/components/AiContextProvider';
+import { useAuth } from '@/components/AuthProvider';
 import { maskApiKey } from '@/lib/aiStorage';
 import { cn } from '@/lib/utils';
 import {
@@ -31,6 +33,7 @@ export function AiSettingsPanel({ onBackToChat }: AiSettingsPanelProps) {
     deleteApiKey,
     setModel,
   } = useAiChatContext();
+  const { user, syncStatus, openAccountModal } = useAuth();
 
   const [draftKeys, setDraftKeys] = useState<AiProviderKeysMap>(settings.keys);
   const prevPersistedKeysRef = useRef<AiProviderKeysMap>(settings.keys);
@@ -83,6 +86,45 @@ export function AiSettingsPanel({ onBackToChat }: AiSettingsPanelProps) {
 
   return (
     <div className="space-y-4" data-testid="ai-settings-panel">
+      {/* Cloud Account Sync Banner */}
+      <div className="rounded-xl border border-[var(--border-color)] bg-[var(--bg-page)] p-3 text-xs">
+        <div className="flex items-center justify-between gap-2">
+          <div className="flex items-center gap-2 min-w-0">
+            <Cloud className="h-4 w-4 shrink-0 text-[var(--accent-primary)]" />
+            <div className="min-w-0">
+              {user ? (
+                <>
+                  <p className="font-semibold text-[var(--text-primary)] truncate">
+                    Gesynchroniseerd met {user.email ?? 'je account'}
+                  </p>
+                  <p className="text-[11px] text-[var(--text-secondary)]">
+                    {syncStatus === 'syncing'
+                      ? 'API-sleutels worden opgeslagen...'
+                      : 'Sleutels worden automatisch bewaard op al je apparaten.'}
+                  </p>
+                </>
+              ) : (
+                <>
+                  <p className="font-semibold text-[var(--text-primary)]">
+                    API-sleutels bewaren in een account
+                  </p>
+                  <p className="text-[11px] text-[var(--text-secondary)]">
+                    Log in zodat je sleutels niet steeds opnieuw hoeft in te voeren.
+                  </p>
+                </>
+              )}
+            </div>
+          </div>
+          <button
+            type="button"
+            onClick={openAccountModal}
+            className="shrink-0 rounded-lg bg-[var(--accent-primary)] px-2.5 py-1.5 text-[11px] font-semibold text-white hover:opacity-95"
+          >
+            {user ? 'Beheer' : 'Inloggen'}
+          </button>
+        </div>
+      </div>
+
       {/* Privacy & Browser-Direct Notice */}
       <div className="rounded-xl border border-[var(--border-color)] bg-[var(--accent-soft)] p-3 text-xs text-[var(--text-primary)]">
         <div className="flex items-start gap-2">
