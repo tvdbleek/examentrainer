@@ -12,6 +12,9 @@ Met deze **Model Context Protocol (MCP)**-server koppel je **Claude Desktop**, *
 | `get_question_detail` | Haal volledige vraagtekst, brontekst (`ExamContext`) en optioneel (`include_answer: true`) modelantwoord + CvTE-correctievoorschrift op. |
 | `generate_practice_exam` | Genereer een unieke VWO-oefentoets (`balanced_exam`, `custom_topics`, of `topic_practice`) met puntentelling en 5,5-slaaggrenzen (`N = 0.5 / 1.0 / 1.5`). |
 | `calculate_cvte_grade` | Officiële CvTE N-term cijferberekening (`1,0` t/m `10,0`). |
+| `get_dataset_stats` | Uitgebreide statistieken van de hele vraagbank (examens, vragen, moeilijkheidsverdeling 1–10, jaren, uitwerkbijlagen, vakken/onderwerpen). |
+| `get_account_stats` | Persoonlijke voortgang, voltooide vragen, gemiddelde scores per vak/onderwerp, aanbevolen zwakke onderwerpen en proefexamencijfers uit je Firebase-account. |
+| `mark_question_completed` | Vink een gemaakte vraag (met score & notitie) direct af in je Firebase-account zodat het meteen op de website zichtbaar is. |
 
 ## Beschikbare MCP-prompts
 
@@ -30,11 +33,17 @@ Voeg dit blok toe aan je MCP-configuratie (bijv. `%APPDATA%\Claude\claude_deskto
     "vwo-examentrainer": {
       "command": "npx",
       "args": ["tsx", "mcp/server.ts"],
-      "cwd": "C:\\Users\\tim\\OneDrive\\code\\examen app"
+      "cwd": "C:\\Users\\tim\\OneDrive\\code\\examen app",
+      "env": {
+        "EXAMENTRAINER_EMAIL": "jouw@email.nl",
+        "EXAMENTRAINER_PASSWORD": "jouw-examentrainer-wachtwoord"
+      }
     }
   }
 }
 ```
+
+> *`env` is optioneel: zonder `EXAMENTRAINER_EMAIL` / `EXAMENTRAINER_PASSWORD` werken alle 7 examen- & dataset-statistiektools al volledig. Met `env` kan de AI ook jouw persoonlijke account-voortgang (`get_account_stats`) uitlezen en voltooide vragen opslaan (`mark_question_completed`).*
 
 ## 2. Koppelen via Streamable HTTP (ChatGPT / remote MCP-clients)
 

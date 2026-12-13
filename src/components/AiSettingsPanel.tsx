@@ -88,6 +88,10 @@ export function AiSettingsPanel({ onBackToChat }: AiSettingsPanelProps) {
         'vwo-examentrainer': {
           command: 'npx',
           args: ['tsx', 'mcp/server.ts'],
+          env: {
+            EXAMENTRAINER_EMAIL: user?.email ?? 'jouw@email.nl',
+            EXAMENTRAINER_PASSWORD: '<jouw-wachtwoord>',
+          },
         },
       },
     },
