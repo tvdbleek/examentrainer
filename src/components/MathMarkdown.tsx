@@ -90,7 +90,7 @@ export function normalizeMathContent(raw: string): string {
   return out;
 }
 
-export function MathMarkdown({
+const MathMarkdownInner = function MathMarkdown({
   content,
   className,
   inline = false,
@@ -161,6 +161,9 @@ export function MathMarkdown({
       </ReactMarkdown>
     </div>
   );
-}
+};
+
+export const MathMarkdown = React.memo(MathMarkdownInner);
+MathMarkdown.displayName = 'MathMarkdown';
 
 export default MathMarkdown;

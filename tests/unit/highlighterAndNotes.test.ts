@@ -113,4 +113,41 @@ describe('Digital Highlighter & Question Notes', () => {
     );
     expect(marks[0].style.backgroundColor).toBeTruthy();
   });
+
+  it('preserves multiple different highlight colors simultaneously in the same paragraph', () => {
+    const root = document.createElement('div');
+    root.innerHTML =
+      '<p>Bereken eerst de snelheid en bepaal daarna de versnelling van de auto.</p>';
+
+    applyDomHighlights(root, [
+      {
+        id: 'hl-yellow',
+        text: 'snelheid',
+        color: 'yellow',
+        created_at: '2026-12-13T20:00:00.000Z',
+      },
+      {
+        id: 'hl-green',
+        text: 'versnelling',
+        color: 'green',
+        created_at: '2026-12-13T20:01:00.000Z',
+      },
+      {
+        id: 'hl-pink',
+        text: 'auto',
+        color: 'pink',
+        created_at: '2026-12-13T20:02:00.000Z',
+      },
+    ]);
+
+    const y = root.querySelector<HTMLElement>('mark[data-vwo-highlight-id="hl-yellow"]');
+    const g = root.querySelector<HTMLElement>('mark[data-vwo-highlight-id="hl-green"]');
+    const p = root.querySelector<HTMLElement>('mark[data-vwo-highlight-id="hl-pink"]');
+
+    expect(y?.getAttribute('data-vwo-highlight-color')).toBe('yellow');
+    expect(g?.getAttribute('data-vwo-highlight-color')).toBe('green');
+    expect(p?.getAttribute('data-vwo-highlight-color')).toBe('pink');
+    expect(y?.style.backgroundColor).not.toBe(g?.style.backgroundColor);
+    expect(g?.style.backgroundColor).not.toBe(p?.style.backgroundColor);
+  });
 });

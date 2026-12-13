@@ -16,7 +16,7 @@ import {
   Trash2,
   X,
 } from 'lucide-react';
-import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 
 import { useAiChatContext, usePublishExamContext } from '@/components/AiContextProvider';
 import { useAuth } from '@/components/AuthProvider';
@@ -148,15 +148,30 @@ export function QuestionDetailView({
     [question.id]
   );
 
-  // Re-apply DOM highlights cleanly whenever highlights, theme, or question change
-  useEffect(() => {
+  // Re-apply DOM highlights synchronously before paint so highlights in all colors
+  // never flicker or disappear when switching marker color, toggling answer, or typing notes.
+  useLayoutEffect(() => {
     const container = highlightScopeRef.current;
     if (!container) return;
     applyDomHighlights(container, highlights, handleRemoveHighlight);
+  }, [
+    highlights,
+    question.id,
+    showAnswer,
+    theme,
+    highlightColor,
+    highlighterEnabled,
+    handleRemoveHighlight,
+  ]);
+
+  useEffect(() => {
+    const container = highlightScopeRef.current;
     return () => {
-      unwrapDomHighlights(container);
+      if (container) {
+        unwrapDomHighlights(container);
+      }
     };
-  }, [highlights, question.id, showAnswer, theme, handleRemoveHighlight]);
+  }, [question.id]);
 
   // Cleanup debounce timer on unmount
   useEffect(() => {
