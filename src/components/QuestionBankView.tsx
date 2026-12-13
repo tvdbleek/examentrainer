@@ -16,6 +16,7 @@ import {
   RotateCcw,
   Search,
   SlidersHorizontal,
+  StickyNote,
   Tag,
 } from 'lucide-react';
 import React, { useEffect, useMemo, useState } from 'react';
@@ -78,11 +79,13 @@ export function QuestionBankView({
   const [selectedSubject, setSelectedSubject] = useState<Subject | 'ALL'>('ALL');
   const [selectedTopic, setSelectedTopic] = useState<string>('ALL');
   const [selectedTag, setSelectedTag] = useState<string>('ALL');
+  const [onlyWithNotes, setOnlyWithNotes] = useState<boolean>(false);
   const [minDifficulty, setMinDifficulty] = useState<number>(1);
   const [maxDifficulty, setMaxDifficulty] = useState<number>(10);
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [sortBy, setSortBy] = useState<QuestionSortOrder>('year_desc');
   const [completedIds, setCompletedIds] = useState<Set<string>>(new Set());
+  const [notesByQuestion, setNotesByQuestion] = useState<Record<string, string>>({});
   const [activeQuestionId, setActiveQuestionId] = useState<string | null>(null);
   const [topicPracticeMode, setTopicPracticeMode] = useState<boolean>(false);
   const [practiceSortOrder, setPracticeSortOrder] = useState<'year_desc' | 'year_asc'>('year_desc');
@@ -99,11 +102,16 @@ export function QuestionBankView({
     setCompletedIds(getCompletedQuestionIds());
     const allProgress = getAllProgress();
     const initialScores: Record<string, number | null> = {};
+    const initialNotes: Record<string, string> = {};
     for (const [qId, entry] of Object.entries(allProgress)) {
       initialScores[qId] = entry.self_score ?? null;
+      if (entry.notes && entry.notes.trim().length > 0) {
+        initialNotes[qId] = entry.notes.trim();
+      }
     }
     setSelfScoresByQuestion(initialScores);
-  }, [onlyCompleted]);
+    setNotesByQuestion(initialNotes);
+  }, [onlyCompleted, activeQuestionId]);
 
   // Reset topic and inline practice mode when subject changes
   useEffect(() => {
@@ -132,7 +140,7 @@ export function QuestionBankView({
   }, [exams, selectedSubject]);
 
   const filteredQuestions = useMemo(() => {
-    return filterQuestions(exams, {
+    const base = filterQuestions(exams, {
       subject: selectedSubject,
       topic: selectedTopic,
       tag: selectedTag,
@@ -143,11 +151,15 @@ export function QuestionBankView({
       onlyCompleted,
       completedIds,
     });
+    if (!onlyWithNotes) return base;
+    return base.filter((q) => Boolean(notesByQuestion[q.id]));
   }, [
     exams,
     selectedSubject,
     selectedTopic,
     selectedTag,
+    onlyWithNotes,
+    notesByQuestion,
     minDifficulty,
     maxDifficulty,
     searchQuery,
@@ -261,6 +273,7 @@ export function QuestionBankView({
     setSelectedSubject('ALL');
     setSelectedTopic('ALL');
     setSelectedTag('ALL');
+    setOnlyWithNotes(false);
     setMinDifficulty(1);
     setMaxDifficulty(10);
     setSearchQuery('');
@@ -891,6 +904,19 @@ export function QuestionBankView({
                 {selectedTag} &times;
               </button>
             )}
+            <button
+              type="button"
+              onClick={() => setOnlyWithNotes((prev) => !prev)}
+              className={cn(
+                'inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-[11px] font-semibold transition',
+                onlyWithNotes
+                  ? 'border-amber-500 bg-amber-500 text-white'
+                  : 'border-[var(--border-color)] bg-[var(--bg-page)] text-[var(--text-primary)] hover:bg-[var(--bg-surface-muted)]'
+              )}
+            >
+              <StickyNote className="h-3 w-3" />
+              Met mijn notities ({Object.keys(notesByQuestion).length})
+            </button>
           </div>
         </div>
 
@@ -1043,6 +1069,13 @@ export function QuestionBankView({
                         #{tag}
                       </button>
                     ))}
+                  </div>
+                )}
+
+                {notesByQuestion[q.id] && (
+                  <div className="mt-2 flex items-start gap-1.5 rounded-lg border border-amber-300/70 bg-amber-50/70 px-2.5 py-1.5 text-xs text-amber-950 dark:border-amber-800/60 dark:bg-amber-950/30 dark:text-amber-200">
+                    <StickyNote className="mt-0.5 h-3.5 w-3.5 shrink-0 text-amber-600 dark:text-amber-400" />
+                    <span className="line-clamp-2">{notesByQuestion[q.id]}</span>
                   </div>
                 )}
 

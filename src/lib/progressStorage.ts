@@ -3,8 +3,18 @@ import { ExamContext, GeneratedExam, QuestionProgress, Subject } from '@/types/e
 const PROGRESS_STORAGE_KEY = 'vwo_question_progress_v1';
 const MOCK_ATTEMPTS_STORAGE_KEY = 'vwo_mock_attempts_v1';
 const GENERATED_EXAMS_STORAGE_KEY = 'vwo_generated_exams_v1';
+const HIGHLIGHTS_STORAGE_KEY = 'vwo_question_highlights_v1';
 const MAX_STORED_GENERATED_EXAMS = 25;
 const MAX_STORED_MOCK_ATTEMPTS = 50;
+
+export type HighlightColor = 'yellow' | 'green' | 'blue' | 'pink';
+
+export interface TextHighlight {
+  id: string;
+  text: string;
+  color: HighlightColor;
+  created_at: string;
+}
 
 export interface MockExamAttempt {
   id: string;
@@ -98,6 +108,94 @@ export function saveCanvasAnnotation(
     canvas_annotation_data_url: dataUrl,
   };
   return saveQuestionProgress(updated);
+}
+
+export function saveQuestionNotes(
+  questionId: string,
+  notes: string | null
+): Record<string, QuestionProgress> {
+  const all = getAllProgress();
+  const existing = all[questionId];
+  const cleaned =
+    typeof notes === 'string' && notes.trim().length > 0
+      ? notes.slice(0, 2000)
+      : null;
+  const updated: QuestionProgress = {
+    question_id: questionId,
+    completed: existing?.completed ?? false,
+    self_score: existing?.self_score ?? null,
+    completed_at: existing?.completed_at ?? null,
+    notes: cleaned,
+    canvas_annotation_data_url: existing?.canvas_annotation_data_url ?? null,
+  };
+  return saveQuestionProgress(updated);
+}
+
+export function getQuestionHighlights(questionId: string): TextHighlight[] {
+  const map = safeReadJson<Record<string, TextHighlight[]>>(
+    HIGHLIGHTS_STORAGE_KEY,
+    {}
+  );
+  const list = map[questionId];
+  return Array.isArray(list) ? list : [];
+}
+
+export function addQuestionHighlight(
+  questionId: string,
+  text: string,
+  color: HighlightColor
+): TextHighlight[] {
+  const trimmed = text.trim();
+  if (trimmed.length < 2) {
+    return getQuestionHighlights(questionId);
+  }
+  const map = safeReadJson<Record<string, TextHighlight[]>>(
+    HIGHLIGHTS_STORAGE_KEY,
+    {}
+  );
+  const current = Array.isArray(map[questionId]) ? map[questionId] : [];
+  // Avoid exact duplicate with same text & color
+  if (
+    current.some(
+      (h) => h.text.toLowerCase() === trimmed.toLowerCase() && h.color === color
+    )
+  ) {
+    return current;
+  }
+  const entry: TextHighlight = {
+    id: `hl-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
+    text: trimmed.slice(0, 400),
+    color,
+    created_at: new Date().toISOString(),
+  };
+  const next = [...current, entry].slice(-60);
+  safeWriteJson(HIGHLIGHTS_STORAGE_KEY, { ...map, [questionId]: next });
+  return next;
+}
+
+export function removeQuestionHighlight(
+  questionId: string,
+  highlightId: string
+): TextHighlight[] {
+  const map = safeReadJson<Record<string, TextHighlight[]>>(
+    HIGHLIGHTS_STORAGE_KEY,
+    {}
+  );
+  const current = Array.isArray(map[questionId]) ? map[questionId] : [];
+  const next = current.filter((h) => h.id !== highlightId);
+  safeWriteJson(HIGHLIGHTS_STORAGE_KEY, { ...map, [questionId]: next });
+  return next;
+}
+
+export function clearQuestionHighlights(questionId: string): TextHighlight[] {
+  const map = safeReadJson<Record<string, TextHighlight[]>>(
+    HIGHLIGHTS_STORAGE_KEY,
+    {}
+  );
+  const nextMap = { ...map };
+  delete nextMap[questionId];
+  safeWriteJson(HIGHLIGHTS_STORAGE_KEY, nextMap);
+  return [];
 }
 
 export function getCompletedQuestionIds(): Set<string> {

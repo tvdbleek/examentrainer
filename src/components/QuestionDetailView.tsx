@@ -11,17 +11,34 @@ import {
   EyeOff,
   FileText,
   FlaskConical,
+  Highlighter,
+  StickyNote,
+  Trash2,
+  X,
 } from 'lucide-react';
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 
 import { useAiChatContext, usePublishExamContext } from '@/components/AiContextProvider';
+import { useAuth } from '@/components/AuthProvider';
 import { MathMarkdown } from '@/components/MathMarkdown';
 import { WorksheetCanvas } from '@/components/WorksheetCanvas';
 import { BinasSidebar } from '@/components/sidebars/BinasSidebar';
 import { FormulaCardSidebar } from '@/components/sidebars/FormulaCardSidebar';
 import { buildQuestionContextSnapshot } from '@/lib/aiContextPrompt';
 import {
+  HIGHLIGHT_COLOR_STYLES,
+  applyDomHighlights,
+  unwrapDomHighlights,
+} from '@/lib/domHighlighter';
+import {
+  HighlightColor,
+  TextHighlight,
+  addQuestionHighlight,
+  clearQuestionHighlights,
+  getQuestionHighlights,
   getQuestionProgress,
+  removeQuestionHighlight,
+  saveQuestionNotes,
   saveQuestionProgress,
   toggleQuestionCompleted,
 } from '@/lib/progressStorage';
@@ -40,6 +57,13 @@ export interface QuestionDetailViewProps {
 
 const FORMULA_SUBJECTS: readonly Subject[] = ['Wiskunde B', 'Wiskunde D'];
 const BINAS_SUBJECTS: readonly Subject[] = ['Natuurkunde', 'Scheikunde', 'Biologie'];
+const HIGHLIGHT_COLORS: readonly HighlightColor[] = ['yellow', 'green', 'blue', 'pink'];
+const NOTE_QUICK_TEMPLATES: readonly string[] = [
+  'Let op eenheid & significante cijfers: ',
+  'Vergeet deze formule / Binas-tabel niet: ',
+  'Leesfout om volgende keer te voorkomen: ',
+  'Belangrijke stap in de uitwerking: ',
+];
 
 function getDifficultyBadgeClass(category: EnrichedQuestion['difficulty_category']): string {
   switch (category) {
@@ -68,7 +92,15 @@ export function QuestionDetailView({
   const [selfScore, setSelfScore] = useState<number | null>(null);
   const [showFormulaSidebar, setShowFormulaSidebar] = useState(false);
   const [showBinasSidebar, setShowBinasSidebar] = useState(false);
+  const [notes, setNotes] = useState<string>('');
+  const [notesSavedNotice, setNotesSavedNotice] = useState<boolean>(false);
+  const [highlighterEnabled, setHighlighterEnabled] = useState<boolean>(false);
+  const [highlightColor, setHighlightColor] = useState<HighlightColor>('yellow');
+  const [highlights, setHighlights] = useState<TextHighlight[]>([]);
+  const highlightScopeRef = useRef<HTMLDivElement | null>(null);
+  const noteSaveTimerRef = useRef<number | null>(null);
   const { isChatOpen, closeChat } = useAiChatContext();
+  const { notifyProgressChanged } = useAuth();
 
   const questionContextSnapshot = useMemo(() => {
     if (question.copyright_restricted || question.context?.copyright_restricted) {
@@ -98,10 +130,92 @@ export function QuestionDetailView({
     const saved: QuestionProgress | null = getQuestionProgress(question.id);
     setCompleted(saved?.completed ?? false);
     setSelfScore(saved?.self_score ?? null);
+    setNotes(saved?.notes ?? '');
+    setNotesSavedNotice(false);
+    setHighlights(getQuestionHighlights(question.id));
     setCheckedCriteria(question.rubric.map(() => false));
     setShowAnswer(false);
     setSelectedOption(null);
   }, [question.id, question.rubric]);
+
+  const handleRemoveHighlight = useCallback(
+    (highlightId: string) => {
+      const next = removeQuestionHighlight(question.id, highlightId);
+      setHighlights(next);
+    },
+    [question.id]
+  );
+
+  // Re-apply DOM highlights cleanly whenever highlights or question change
+  useEffect(() => {
+    const container = highlightScopeRef.current;
+    if (!container) return;
+    applyDomHighlights(container, highlights, handleRemoveHighlight);
+    return () => {
+      unwrapDomHighlights(container);
+    };
+  }, [highlights, question.id, showAnswer, handleRemoveHighlight]);
+
+  // Cleanup debounce timer on unmount
+  useEffect(() => {
+    return () => {
+      if (noteSaveTimerRef.current !== null) {
+        window.clearTimeout(noteSaveTimerRef.current);
+      }
+    };
+  }, []);
+
+  const persistNotes = useCallback(
+    (value: string) => {
+      saveQuestionNotes(question.id, value);
+      notifyProgressChanged();
+      setNotesSavedNotice(true);
+      window.setTimeout(() => setNotesSavedNotice(false), 1800);
+    },
+    [question.id, notifyProgressChanged]
+  );
+
+  const handleNotesChange = (value: string) => {
+    setNotes(value);
+    if (noteSaveTimerRef.current !== null) {
+      window.clearTimeout(noteSaveTimerRef.current);
+    }
+    noteSaveTimerRef.current = window.setTimeout(() => {
+      persistNotes(value);
+    }, 650);
+  };
+
+  const handleInsertNoteTemplate = (template: string) => {
+    const prefix = notes.trim().length > 0 ? `${notes.trimEnd()}\n• ` : '• ';
+    const next = `${prefix}${template}`;
+    setNotes(next);
+    persistNotes(next);
+  };
+
+  const handleSelectionHighlight = () => {
+    if (!highlighterEnabled) return;
+    const selection = window.getSelection();
+    if (!selection || selection.isCollapsed) return;
+    const selectedText = selection.toString().trim();
+    if (selectedText.length < 2) return;
+
+    const container = highlightScopeRef.current;
+    if (
+      container &&
+      selection.anchorNode &&
+      !container.contains(selection.anchorNode)
+    ) {
+      return;
+    }
+
+    const next = addQuestionHighlight(question.id, selectedText, highlightColor);
+    setHighlights(next);
+    selection.removeAllRanges();
+  };
+
+  const handleClearHighlights = () => {
+    setHighlights(clearQuestionHighlights(question.id));
+  };
 
   const rubricAwardedTotal = useMemo(() => {
     return question.rubric.reduce(
@@ -426,6 +540,66 @@ export function QuestionDetailView({
           </div>
         )}
       </div>
+
+      {/* Personal Study Notes Card */}
+      <div
+        className="rounded-xl border border-[var(--border-color)] bg-[var(--bg-surface)] p-4 sm:p-5 shadow-sm space-y-3"
+        data-testid="question-notes-card"
+      >
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="flex items-center gap-2">
+            <StickyNote className="h-4 w-4 text-amber-500" />
+            <div>
+              <h3 className="text-sm font-bold text-[var(--text-primary)]">
+                Mijn notities &amp; leerpunten
+              </h3>
+              <p className="text-xs text-[var(--text-secondary)]">
+                Schrijf op waar je volgende keer op moet letten (wordt automatisch bewaard &amp; gesynchroniseerd met je account).
+              </p>
+            </div>
+          </div>
+          <div className="flex items-center gap-2">
+            {notesSavedNotice && (
+              <span className="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300">
+                <Check className="h-3 w-3" />
+                Opgeslagen
+              </span>
+            )}
+            <button
+              type="button"
+              onClick={() => persistNotes(notes)}
+              data-testid="save-notes-btn"
+              className="rounded-lg border border-[var(--border-color)] bg-[var(--bg-page)] px-2.5 py-1 text-xs font-semibold text-[var(--text-primary)] hover:bg-[var(--bg-surface-muted)]"
+            >
+              Opslaan
+            </button>
+          </div>
+        </div>
+
+        <div className="flex flex-wrap gap-1.5">
+          {NOTE_QUICK_TEMPLATES.map((tpl) => (
+            <button
+              key={tpl}
+              type="button"
+              onClick={() => handleInsertNoteTemplate(tpl)}
+              className="rounded-full border border-[var(--border-color)] bg-[var(--bg-page)] px-2.5 py-1 text-[11px] font-medium text-[var(--text-secondary)] hover:border-[var(--accent-primary)] hover:text-[var(--accent-primary)]"
+            >
+              + {tpl.replace(/: $/, '')}
+            </button>
+          ))}
+        </div>
+
+        <textarea
+          aria-label="Notities en leerpunten voor deze opdracht"
+          data-testid="question-notes-textarea"
+          rows={3}
+          value={notes}
+          onChange={(e) => handleNotesChange(e.target.value)}
+          onBlur={() => persistNotes(notes)}
+          placeholder="Bijv. Vergeet niet om eerst naar m/s om te rekenen, teken de raaklijn zo lang mogelijk langs het hele raster..."
+          className="w-full rounded-lg border border-[var(--border-color)] bg-[var(--bg-page)] p-3 text-sm text-[var(--text-primary)] placeholder:text-[var(--text-secondary)] focus:border-[var(--accent-primary)] focus:outline-none"
+        />
+      </div>
     </section>
   );
 
@@ -453,6 +627,64 @@ export function QuestionDetailView({
         </div>
 
         <div className="flex flex-wrap items-center gap-2">
+          {/* Digital Highlighter Controls */}
+          <div
+            className="inline-flex items-center gap-1.5 rounded-lg border border-[var(--border-color)] bg-[var(--bg-page)] px-2 py-1"
+            role="group"
+            aria-label="Digitale markeerstift"
+          >
+            <button
+              type="button"
+              data-testid="highlighter-toggle-btn"
+              aria-pressed={highlighterEnabled}
+              onClick={() => setHighlighterEnabled((prev) => !prev)}
+              className={cn(
+                'inline-flex items-center gap-1 rounded-md px-2 py-1 text-xs font-semibold transition',
+                highlighterEnabled
+                  ? 'bg-yellow-300 text-slate-950 shadow-xs'
+                  : 'text-[var(--text-primary)] hover:bg-[var(--bg-surface-muted)]'
+              )}
+            >
+              <Highlighter className="h-3.5 w-3.5" />
+              <span className="hidden sm:inline">
+                {highlighterEnabled ? 'Markeren: AAN' : 'Markeerstift'}
+              </span>
+            </button>
+            <div className="flex items-center gap-1">
+              {HIGHLIGHT_COLORS.map((color) => (
+                <button
+                  key={color}
+                  type="button"
+                  aria-label={`Markeerkleur ${HIGHLIGHT_COLOR_STYLES[color].label}`}
+                  title={`Markeerkleur ${HIGHLIGHT_COLOR_STYLES[color].label}`}
+                  onClick={() => {
+                    setHighlightColor(color);
+                    setHighlighterEnabled(true);
+                  }}
+                  className={cn(
+                    'h-4 w-4 rounded-full border transition',
+                    HIGHLIGHT_COLOR_STYLES[color].swatchClass,
+                    highlighterEnabled && highlightColor === color
+                      ? 'ring-2 ring-[var(--accent-primary)] ring-offset-1 scale-110'
+                      : 'opacity-80 hover:opacity-100'
+                  )}
+                />
+              ))}
+            </div>
+            {highlights.length > 0 && (
+              <button
+                type="button"
+                onClick={handleClearHighlights}
+                title="Alle markeringen wissen"
+                aria-label="Alle markeringen wissen"
+                className="ml-0.5 inline-flex items-center gap-0.5 rounded px-1.5 py-0.5 text-[11px] font-medium text-[var(--text-secondary)] hover:bg-red-100 hover:text-red-700 dark:hover:bg-red-950/60 dark:hover:text-red-300"
+              >
+                <Trash2 className="h-3 w-3" />
+                <span>{highlights.length}</span>
+              </button>
+            )}
+          </div>
+
           {showFormulaButton && (
             <button
               type="button"
@@ -510,15 +742,60 @@ export function QuestionDetailView({
         </div>
       </div>
 
-      {/* Main Content Layout: 2-pane split-screen for language texts or context-linked questions */}
-      {isLanguageSplit || hasContext ? (
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 items-start">
-          {renderContextPane()}
-          {renderQuestionPane()}
+      {/* Highlighter Active Hint & Saved Highlight Chips */}
+      {(highlighterEnabled || highlights.length > 0) && (
+        <div className="rounded-xl border border-[var(--border-color)] bg-[var(--bg-surface)] px-4 py-2.5 text-xs space-y-2">
+          {highlighterEnabled && (
+            <p className="text-[var(--text-secondary)]">
+              <strong className="text-[var(--text-primary)]">Markeerstift actief ({HIGHLIGHT_COLOR_STYLES[highlightColor].label}):</strong>{' '}
+              selecteer tekst in de brontekst, inleiding of opdracht om te markeren. Klik op een gemarkeerd stukje tekst om het weer te verwijderen.
+            </p>
+          )}
+          {highlights.length > 0 && (
+            <div className="flex flex-wrap items-center gap-1.5">
+              <span className="text-[11px] font-semibold text-[var(--text-secondary)]">
+                Gemarkeerd ({highlights.length}):
+              </span>
+              {highlights.map((hl) => (
+                <span
+                  key={hl.id}
+                  className={cn(
+                    'inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-medium max-w-[240px]',
+                    HIGHLIGHT_COLOR_STYLES[hl.color].bgClass
+                  )}
+                >
+                  <span className="truncate">&ldquo;{hl.text}&rdquo;</span>
+                  <button
+                    type="button"
+                    aria-label={`Verwijder markering ${hl.text}`}
+                    onClick={() => handleRemoveHighlight(hl.id)}
+                    className="rounded-full p-0.5 hover:bg-black/10"
+                  >
+                    <X className="h-2.5 w-2.5" />
+                  </button>
+                </span>
+              ))}
+            </div>
+          )}
         </div>
-      ) : (
-        renderQuestionPane()
       )}
+
+      {/* Main Content Layout: 2-pane split-screen for language texts or context-linked questions */}
+      <div
+        ref={highlightScopeRef}
+        onMouseUp={handleSelectionHighlight}
+        onTouchEnd={handleSelectionHighlight}
+        className={cn(highlighterEnabled && 'cursor-text')}
+      >
+        {isLanguageSplit || hasContext ? (
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 items-start">
+            {renderContextPane()}
+            {renderQuestionPane()}
+          </div>
+        ) : (
+          renderQuestionPane()
+        )}
+      </div>
 
       {/* Science Sidebars */}
       <FormulaCardSidebar
