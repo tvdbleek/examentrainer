@@ -3,6 +3,7 @@
 import {
   Activity,
   BookOpen,
+  Bot,
   CheckCircle2,
   Clock,
   Eye,
@@ -17,6 +18,8 @@ import {
 } from 'lucide-react';
 import React, { useCallback, useEffect, useState } from 'react';
 
+import { AiChatSidebar } from '@/components/AiChatSidebar';
+import { useAiChatContext } from '@/components/AiContextProvider';
 import { BsmGeneratorView } from '@/components/BsmGeneratorView';
 import { ExamGeneratorView } from '@/components/ExamGeneratorView';
 import { MockExamView } from '@/components/MockExamView';
@@ -27,6 +30,7 @@ import { FormulaCardSidebar } from '@/components/sidebars/FormulaCardSidebar';
 import { getCompletedQuestionIds } from '@/lib/progressStorage';
 import { IS_STATIC_EXPORT, withBasePath } from '@/lib/staticConfig';
 import { cn } from '@/lib/utils';
+import { AI_PROVIDERS } from '@/types/aiChat';
 import { Exam } from '@/types/exam';
 
 type WorkspaceTab =
@@ -60,6 +64,12 @@ const THEME_OPTIONS: Array<{
 
 export default function HomePage() {
   const { theme, setTheme } = useTheme();
+  const {
+    settings: aiSettings,
+    isChatOpen,
+    toggleChat,
+    closeChat,
+  } = useAiChatContext();
   const [activeTab, setActiveTab] = useState<WorkspaceTab>('vragenbank');
   const [exams, setExams] = useState<Exam[]>([]);
   const [loading, setLoading] = useState<boolean>(true);
@@ -122,11 +132,12 @@ export default function HomePage() {
               </div>
             </div>
 
-            {/* Reference Tools + Theme Switcher */}
+            {/* Reference Tools + AI Chatbot + Theme Switcher */}
             <div className="flex flex-wrap items-center gap-2">
               <button
                 type="button"
                 onClick={() => {
+                  closeChat();
                   setShowBinasSidebar(false);
                   setShowFormulaSidebar((prev) => !prev);
                 }}
@@ -139,6 +150,7 @@ export default function HomePage() {
               <button
                 type="button"
                 onClick={() => {
+                  closeChat();
                   setShowFormulaSidebar(false);
                   setShowBinasSidebar((prev) => !prev);
                 }}
@@ -146,6 +158,50 @@ export default function HomePage() {
               >
                 <FlaskConical className="h-3.5 w-3.5 text-[var(--accent-primary)]" />
                 <span className="hidden sm:inline">Binas</span>
+              </button>
+
+              <button
+                type="button"
+                data-testid="ai-chat-open-btn"
+                aria-pressed={isChatOpen}
+                onClick={() => {
+                  setShowFormulaSidebar(false);
+                  setShowBinasSidebar(false);
+                  toggleChat();
+                }}
+                className={cn(
+                  'inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition',
+                  isChatOpen
+                    ? 'border-[var(--accent-primary)] bg-[var(--accent-primary)] text-white shadow-sm'
+                    : 'border-[var(--border-color)] bg-[var(--bg-page)] text-[var(--text-primary)] hover:bg-[var(--bg-surface-muted)]'
+                )}
+              >
+                <Bot
+                  className={cn(
+                    'h-3.5 w-3.5',
+                    isChatOpen ? 'text-white' : 'text-[var(--accent-primary)]'
+                  )}
+                />
+                <span>AI Tutor</span>
+                <span
+                  className={cn(
+                    'hidden md:inline-flex items-center gap-1 rounded px-1.5 py-0.5 text-[10px] font-bold',
+                    isChatOpen
+                      ? 'bg-white/20 text-white'
+                      : 'bg-[var(--accent-soft)] text-[var(--accent-primary)]'
+                  )}
+                >
+                  <span
+                    aria-hidden="true"
+                    className={cn(
+                      'inline-block h-1.5 w-1.5 rounded-full',
+                      aiSettings.keys[aiSettings.activeProvider].trim().length > 0
+                        ? 'bg-emerald-500'
+                        : 'bg-amber-400'
+                    )}
+                  />
+                  {AI_PROVIDERS[aiSettings.activeProvider].shortLabel}
+                </span>
               </button>
 
               <div
@@ -271,7 +327,7 @@ export default function HomePage() {
         )}
       </main>
 
-      {/* Global Science Reference Sidebars */}
+      {/* Global Science Reference & AI Chat Sidebars */}
       <FormulaCardSidebar
         isOpen={showFormulaSidebar}
         onClose={() => setShowFormulaSidebar(false)}
@@ -280,6 +336,7 @@ export default function HomePage() {
         isOpen={showBinasSidebar}
         onClose={() => setShowBinasSidebar(false)}
       />
+      <AiChatSidebar />
     </div>
   );
 }

@@ -16,10 +16,12 @@ import {
 } from 'lucide-react';
 import React, { useEffect, useMemo, useState } from 'react';
 
+import { useAiChatContext, usePublishExamContext } from '@/components/AiContextProvider';
 import { MathMarkdown } from '@/components/MathMarkdown';
 import { WorksheetCanvas } from '@/components/WorksheetCanvas';
 import { BinasSidebar } from '@/components/sidebars/BinasSidebar';
 import { FormulaCardSidebar } from '@/components/sidebars/FormulaCardSidebar';
+import { buildMockExamContextSnapshot } from '@/lib/aiContextPrompt';
 import { calculateCvteGrade, formatDutchGrade } from '@/lib/cvte';
 import {
   getAnswersPdfFilename,
@@ -73,6 +75,7 @@ export function MockExamView({ exams }: MockExamViewProps) {
   const [pdfError, setPdfError] = useState<string | null>(null);
   const [showFormulaSidebar, setShowFormulaSidebar] = useState(false);
   const [showBinasSidebar, setShowBinasSidebar] = useState(false);
+  const { isChatOpen, closeChat } = useAiChatContext();
 
   useEffect(() => {
     setAttempts(getMockExamAttempts());
@@ -112,6 +115,27 @@ export function MockExamView({ exams }: MockExamViewProps) {
       safeQuestions.length < selectedExam.questions.length
     );
   }, [selectedExam, displayedMaxPoints, safeQuestions.length]);
+
+  const mockExamContextSnapshot = useMemo(() => {
+    if (!selectedExam || safeQuestions.length === 0) {
+      return null;
+    }
+    return buildMockExamContextSnapshot(
+      selectedExam,
+      safeQuestions,
+      displayedMaxPoints,
+      nTerm
+    );
+  }, [selectedExam, safeQuestions, displayedMaxPoints, nTerm]);
+
+  usePublishExamContext('mock-exam', mockExamContextSnapshot);
+
+  useEffect(() => {
+    if (isChatOpen) {
+      setShowFormulaSidebar(false);
+      setShowBinasSidebar(false);
+    }
+  }, [isChatOpen]);
 
   // Reset state when switching exam
   useEffect(() => {
@@ -358,6 +382,7 @@ export function MockExamView({ exams }: MockExamViewProps) {
                 <button
                   type="button"
                   onClick={() => {
+                    closeChat();
                     setShowBinasSidebar(false);
                     setShowFormulaSidebar((prev) => !prev);
                   }}
@@ -371,6 +396,7 @@ export function MockExamView({ exams }: MockExamViewProps) {
                 <button
                   type="button"
                   onClick={() => {
+                    closeChat();
                     setShowFormulaSidebar(false);
                     setShowBinasSidebar((prev) => !prev);
                   }}

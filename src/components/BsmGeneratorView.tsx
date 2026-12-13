@@ -10,9 +10,11 @@ import {
   Loader2,
   Sparkles,
 } from 'lucide-react';
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 
+import { usePublishExamContext } from '@/components/AiContextProvider';
 import { MathMarkdown } from '@/components/MathMarkdown';
+import { buildPracticeSetContextSnapshot } from '@/lib/aiContextPrompt';
 import { BsmDomain, buildFallbackQuestions } from '@/lib/bsmFallback';
 import {
   getCompletedQuestionIds,
@@ -46,6 +48,22 @@ export function BsmGeneratorView({ onProgressUpdated }: BsmGeneratorViewProps) {
   const [questions, setQuestions] = useState<Question[]>([]);
   const [expandedAnswers, setExpandedAnswers] = useState<Record<string, boolean>>({});
   const [completedIds, setCompletedIds] = useState<Set<string>>(new Set());
+
+  const bsmContextSnapshot = useMemo(() => {
+    if (questions.length === 0) {
+      return null;
+    }
+    const topic = questions[0]?.topic ?? domain;
+    return buildPracticeSetContextSnapshot({
+      id: `bsm-${domain}-${difficulty}`,
+      label: `BSM • ${topic} (${questions.length} vragen)`,
+      subject: 'BSM',
+      topic,
+      questions,
+    });
+  }, [questions, domain, difficulty]);
+
+  usePublishExamContext('bsm-studio', bsmContextSnapshot);
 
   useEffect(() => {
     setCompletedIds(getCompletedQuestionIds());

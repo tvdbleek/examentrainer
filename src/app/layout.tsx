@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import 'katex/dist/katex.min.css';
 
+import { AiContextProvider } from '@/components/AiContextProvider';
 import { ThemeProvider } from '@/components/ThemeProvider';
 import { withBasePath } from '@/lib/staticConfig';
 
@@ -44,7 +45,9 @@ export default function RootLayout({
   return (
     <html lang="nl" data-theme="light" suppressHydrationWarning>
       <body className="min-h-screen antialiased bg-[var(--bg-page)] text-[var(--text-primary)]">
-        <ThemeProvider>{children}</ThemeProvider>
+        <ThemeProvider>
+          <AiContextProvider>{children}</AiContextProvider>
+        </ThemeProvider>
       </body>
     </html>
   );

@@ -19,11 +19,13 @@ import {
 } from 'lucide-react';
 import React, { useEffect, useMemo, useState } from 'react';
 
+import { useAiChatContext, usePublishExamContext } from '@/components/AiContextProvider';
 import { MathMarkdown } from '@/components/MathMarkdown';
 import { QuestionDetailView } from '@/components/QuestionDetailView';
 import { WorksheetCanvas } from '@/components/WorksheetCanvas';
 import { BinasSidebar } from '@/components/sidebars/BinasSidebar';
 import { FormulaCardSidebar } from '@/components/sidebars/FormulaCardSidebar';
+import { buildPracticeSetContextSnapshot } from '@/lib/aiContextPrompt';
 import {
   getAllProgress,
   getCompletedQuestionIds,
@@ -87,6 +89,7 @@ export function QuestionBankView({
   const [selfScoresByQuestion, setSelfScoresByQuestion] = useState<Record<string, number | null>>({});
   const [showFormulaSidebar, setShowFormulaSidebar] = useState(false);
   const [showBinasSidebar, setShowBinasSidebar] = useState(false);
+  const { isChatOpen, closeChat } = useAiChatContext();
 
   useEffect(() => {
     setCompletedIds(getCompletedQuestionIds());
@@ -156,6 +159,33 @@ export function QuestionBankView({
     );
     return items;
   }, [filteredQuestions, practiceSortOrder]);
+
+  const practiceContextSnapshot = useMemo(() => {
+    if (
+      !topicPracticeMode ||
+      selectedSubject === 'ALL' ||
+      selectedTopic === 'ALL' ||
+      practiceQuestions.length === 0
+    ) {
+      return null;
+    }
+    return buildPracticeSetContextSnapshot({
+      id: `topic-practice-${selectedSubject}-${selectedTopic}`,
+      label: `${selectedSubject} • ${selectedTopic} (${practiceQuestions.length} vragen)`,
+      subject: selectedSubject,
+      topic: selectedTopic,
+      questions: practiceQuestions,
+    });
+  }, [topicPracticeMode, selectedSubject, selectedTopic, practiceQuestions]);
+
+  usePublishExamContext('topic-practice', practiceContextSnapshot);
+
+  useEffect(() => {
+    if (isChatOpen) {
+      setShowFormulaSidebar(false);
+      setShowBinasSidebar(false);
+    }
+  }, [isChatOpen]);
 
   const activeIndex = useMemo(() => {
     if (!activeQuestionId) return -1;
@@ -277,6 +307,7 @@ export function QuestionBankView({
               <button
                 type="button"
                 onClick={() => {
+                  closeChat();
                   setShowBinasSidebar(false);
                   setShowFormulaSidebar((prev) => !prev);
                 }}
@@ -291,6 +322,7 @@ export function QuestionBankView({
               <button
                 type="button"
                 onClick={() => {
+                  closeChat();
                   setShowFormulaSidebar(false);
                   setShowBinasSidebar((prev) => !prev);
                 }}

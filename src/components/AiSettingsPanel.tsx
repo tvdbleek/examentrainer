@@ -1,0 +1,319 @@
+'use client';
+
+import {
+  Check,
+  Eye,
+  EyeOff,
+  KeyRound,
+  ShieldCheck,
+  Trash2,
+} from 'lucide-react';
+import React, { useEffect, useRef, useState } from 'react';
+
+import { useAiChatContext } from '@/components/AiContextProvider';
+import { maskApiKey } from '@/lib/aiStorage';
+import { cn } from '@/lib/utils';
+import {
+  AI_PROVIDER_LIST,
+  AiProviderId,
+  AiProviderKeysMap,
+} from '@/types/aiChat';
+
+export interface AiSettingsPanelProps {
+  onBackToChat?: () => void;
+}
+
+export function AiSettingsPanel({ onBackToChat }: AiSettingsPanelProps) {
+  const {
+    settings,
+    setActiveProvider,
+    saveApiKey,
+    deleteApiKey,
+    setModel,
+  } = useAiChatContext();
+
+  const [draftKeys, setDraftKeys] = useState<AiProviderKeysMap>(settings.keys);
+  const prevPersistedKeysRef = useRef<AiProviderKeysMap>(settings.keys);
+  const [visibleKeys, setVisibleKeys] = useState<Record<AiProviderId, boolean>>({
+    gemini: false,
+    openai: false,
+    anthropic: false,
+  });
+  const [savedNoticeId, setSavedNoticeId] = useState<AiProviderId | null>(null);
+
+  useEffect(() => {
+    const prev = prevPersistedKeysRef.current;
+    const changedProviders: AiProviderId[] = [];
+    for (const provider of AI_PROVIDER_LIST) {
+      if (prev[provider.id] !== settings.keys[provider.id]) {
+        changedProviders.push(provider.id);
+      }
+    }
+    prevPersistedKeysRef.current = settings.keys;
+    if (changedProviders.length === 0) {
+      return;
+    }
+    setDraftKeys((current) => {
+      const next = { ...current };
+      for (const id of changedProviders) {
+        next[id] = settings.keys[id];
+      }
+      return next;
+    });
+  }, [settings.keys]);
+
+  const handleSaveKey = (provider: AiProviderId) => {
+    saveApiKey(provider, draftKeys[provider] ?? '');
+    setSavedNoticeId(provider);
+    window.setTimeout(() => {
+      setSavedNoticeId((current) => (current === provider ? null : current));
+    }, 2000);
+  };
+
+  const handleDeleteKey = (provider: AiProviderId) => {
+    deleteApiKey(provider);
+    setDraftKeys((prev) => ({ ...prev, [provider]: '' }));
+    setVisibleKeys((prev) => ({ ...prev, [provider]: false }));
+    setSavedNoticeId(null);
+  };
+
+  const toggleVisibility = (provider: AiProviderId) => {
+    setVisibleKeys((prev) => ({ ...prev, [provider]: !prev[provider] }));
+  };
+
+  return (
+    <div className="space-y-4" data-testid="ai-settings-panel">
+      {/* Privacy & Browser-Direct Notice */}
+      <div className="rounded-xl border border-[var(--border-color)] bg-[var(--accent-soft)] p-3 text-xs text-[var(--text-primary)]">
+        <div className="flex items-start gap-2">
+          <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-[var(--accent-primary)]" />
+          <div className="min-w-0 space-y-1">
+            <p className="font-semibold">
+              Sleutels blijven lokaal in je browser
+            </p>
+            <p className="text-[var(--text-secondary)]">
+              Je API-sleutels worden uitsluitend opgeslagen in{' '}
+              <code className="rounded bg-[var(--bg-surface)] px-1 py-0.5 font-mono text-[11px]">
+                localStorage
+              </code>{' '}
+              (<code className="rounded bg-[var(--bg-surface)] px-1 py-0.5 font-mono text-[11px]">vwo_ai_settings_v1</code>) en
+              verzoeken gaan rechtstreeks vanuit je browser naar de gekozen AI-aanbieder, zonder tussenkomst van{' '}
+              <code className="rounded bg-[var(--bg-surface)] px-1 py-0.5 font-mono text-[11px]">/api/*</code>.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      {/* Active Provider Selector */}
+      <section aria-label="Actieve AI-provider" className="space-y-2">
+        <h4 className="text-xs font-bold uppercase tracking-wide text-[var(--text-secondary)]">
+          Actieve AI-provider
+        </h4>
+        <div className="grid grid-cols-1 gap-2 sm:grid-cols-3">
+          {AI_PROVIDER_LIST.map((provider) => {
+            const isActive = settings.activeProvider === provider.id;
+            const hasKey = settings.keys[provider.id].trim().length > 0;
+            return (
+              <button
+                key={provider.id}
+                type="button"
+                aria-pressed={isActive}
+                data-testid={`ai-provider-option-${provider.id}`}
+                onClick={() => setActiveProvider(provider.id)}
+                className={cn(
+                  'flex flex-col items-start gap-1 rounded-xl border px-3 py-2.5 text-left transition',
+                  isActive
+                    ? 'border-[var(--accent-primary)] bg-[var(--accent-primary)] text-white shadow-sm'
+                    : 'border-[var(--border-color)] bg-[var(--bg-page)] text-[var(--text-primary)] hover:bg-[var(--bg-surface-muted)]'
+                )}
+              >
+                <span className="text-xs font-bold leading-tight">
+                  {provider.label}
+                </span>
+                <span
+                  className={cn(
+                    'text-[10px] font-medium',
+                    isActive
+                      ? 'text-white/90'
+                      : hasKey
+                        ? 'text-emerald-700 dark:text-emerald-300'
+                        : 'text-[var(--text-secondary)]'
+                  )}
+                >
+                  {hasKey ? 'Sleutel ingesteld' : 'Geen sleutel'}
+                </span>
+              </button>
+            );
+          })}
+        </div>
+      </section>
+
+      {/* Per-Provider Configuration Cards */}
+      <section aria-label="API-sleutels en modellen" className="space-y-3">
+        <h4 className="text-xs font-bold uppercase tracking-wide text-[var(--text-secondary)]">
+          API-sleutels &amp; Modelkeuze
+        </h4>
+
+        {AI_PROVIDER_LIST.map((provider) => {
+          const storedKey = settings.keys[provider.id];
+          const hasStoredKey = storedKey.trim().length > 0;
+          const masked = maskApiKey(storedKey);
+          const isVisible = visibleKeys[provider.id];
+          const isActive = settings.activeProvider === provider.id;
+          const isJustSaved = savedNoticeId === provider.id;
+
+          return (
+            <div
+              key={provider.id}
+              className={cn(
+                'rounded-xl border bg-[var(--bg-page)] p-3.5 space-y-3',
+                isActive
+                  ? 'border-[var(--accent-primary)]'
+                  : 'border-[var(--border-color)]'
+              )}
+            >
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <div className="flex items-center gap-2 min-w-0">
+                  <KeyRound className="h-4 w-4 shrink-0 text-[var(--accent-primary)]" />
+                  <span className="text-sm font-bold text-[var(--text-primary)]">
+                    {provider.label}
+                  </span>
+                </div>
+
+                {hasStoredKey ? (
+                  <span className="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300">
+                    Ingesteld ({masked})
+                  </span>
+                ) : (
+                  <span className="inline-flex items-center rounded-full border border-[var(--border-color)] bg-[var(--bg-surface)] px-2.5 py-0.5 text-[11px] font-medium text-[var(--text-secondary)]">
+                    Niet ingesteld
+                  </span>
+                )}
+              </div>
+
+              {/* API Key Input + Toggle + Save/Delete */}
+              <div className="space-y-2">
+                <label
+                  htmlFor={`ai-key-input-${provider.id}`}
+                  className="block text-[11px] font-semibold text-[var(--text-secondary)]"
+                >
+                  API-sleutel
+                </label>
+                <div className="flex items-center gap-1.5">
+                  <div className="relative flex-1 min-w-0">
+                    <input
+                      id={`ai-key-input-${provider.id}`}
+                      data-testid={`ai-key-input-${provider.id}`}
+                      type={isVisible ? 'text' : 'password'}
+                      value={draftKeys[provider.id] ?? ''}
+                      onChange={(e) =>
+                        setDraftKeys((prev) => ({
+                          ...prev,
+                          [provider.id]: e.target.value,
+                        }))
+                      }
+                      placeholder={provider.keyPlaceholder}
+                      autoComplete="off"
+                      spellCheck={false}
+                      className="w-full rounded-lg border border-[var(--border-color)] bg-[var(--bg-surface)] py-1.5 pl-3 pr-9 text-xs text-[var(--text-primary)] placeholder:text-[var(--text-secondary)]"
+                    />
+                    <button
+                      type="button"
+                      data-testid={`ai-key-toggle-visibility-${provider.id}`}
+                      onClick={() => toggleVisibility(provider.id)}
+                      aria-label={
+                        isVisible
+                          ? `Verberg API-sleutel voor ${provider.label}`
+                          : `Toon API-sleutel voor ${provider.label}`
+                      }
+                      className="absolute right-2 top-1/2 -translate-y-1/2 rounded p-1 text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
+                    >
+                      {isVisible ? (
+                        <EyeOff className="h-3.5 w-3.5" />
+                      ) : (
+                        <Eye className="h-3.5 w-3.5" />
+                      )}
+                    </button>
+                  </div>
+                </div>
+
+                <div className="flex flex-wrap items-center gap-2">
+                  <button
+                    type="button"
+                    data-testid={`ai-key-save-${provider.id}`}
+                    onClick={() => handleSaveKey(provider.id)}
+                    className="inline-flex items-center gap-1 rounded-lg bg-[var(--accent-primary)] px-3 py-1.5 text-xs font-semibold text-white hover:bg-[var(--accent-hover)] transition"
+                  >
+                    {isJustSaved ? (
+                      <>
+                        <Check className="h-3.5 w-3.5" />
+                        Opgeslagen
+                      </>
+                    ) : hasStoredKey ? (
+                      'Bijwerken'
+                    ) : (
+                      'Opslaan'
+                    )}
+                  </button>
+
+                  {hasStoredKey && (
+                    <button
+                      type="button"
+                      data-testid={`ai-key-delete-${provider.id}`}
+                      onClick={() => handleDeleteKey(provider.id)}
+                      className="inline-flex items-center gap-1 rounded-lg border border-rose-300 bg-rose-50 px-2.5 py-1.5 text-xs font-semibold text-rose-700 hover:bg-rose-100 dark:border-rose-800 dark:bg-rose-950/40 dark:text-rose-300 dark:hover:bg-rose-950/70 transition"
+                    >
+                      <Trash2 className="h-3.5 w-3.5" />
+                      Verwijderen
+                    </button>
+                  )}
+                </div>
+
+                <p className="text-[11px] text-[var(--text-secondary)]">
+                  {provider.docsHint}
+                </p>
+              </div>
+
+              {/* Model Select */}
+              <div>
+                <label
+                  htmlFor={`ai-model-select-${provider.id}`}
+                  className="mb-1 block text-[11px] font-semibold text-[var(--text-secondary)]"
+                >
+                  Model
+                </label>
+                <select
+                  id={`ai-model-select-${provider.id}`}
+                  data-testid={`ai-model-select-${provider.id}`}
+                  value={settings.models[provider.id]}
+                  onChange={(e) => setModel(provider.id, e.target.value)}
+                  className="w-full rounded-lg border border-[var(--border-color)] bg-[var(--bg-surface)] px-2.5 py-1.5 text-xs font-medium text-[var(--text-primary)]"
+                >
+                  {provider.availableModels.map((modelId) => (
+                    <option key={modelId} value={modelId}>
+                      {modelId}
+                    </option>
+                  ))}
+                </select>
+              </div>
+            </div>
+          );
+        })}
+      </section>
+
+      {onBackToChat && (
+        <div className="pt-1">
+          <button
+            type="button"
+            onClick={onBackToChat}
+            className="w-full rounded-lg border border-[var(--border-color)] bg-[var(--bg-page)] px-3 py-2 text-xs font-semibold text-[var(--text-primary)] hover:bg-[var(--bg-surface-muted)]"
+          >
+            Terug naar chat
+          </button>
+        </div>
+      )}
+    </div>
+  );
+}
+
+export default AiSettingsPanel;

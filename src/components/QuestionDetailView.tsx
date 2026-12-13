@@ -14,10 +14,12 @@ import {
 } from 'lucide-react';
 import React, { useEffect, useMemo, useState } from 'react';
 
+import { useAiChatContext, usePublishExamContext } from '@/components/AiContextProvider';
 import { MathMarkdown } from '@/components/MathMarkdown';
 import { WorksheetCanvas } from '@/components/WorksheetCanvas';
 import { BinasSidebar } from '@/components/sidebars/BinasSidebar';
 import { FormulaCardSidebar } from '@/components/sidebars/FormulaCardSidebar';
+import { buildQuestionContextSnapshot } from '@/lib/aiContextPrompt';
 import {
   getQuestionProgress,
   saveQuestionProgress,
@@ -66,6 +68,23 @@ export function QuestionDetailView({
   const [selfScore, setSelfScore] = useState<number | null>(null);
   const [showFormulaSidebar, setShowFormulaSidebar] = useState(false);
   const [showBinasSidebar, setShowBinasSidebar] = useState(false);
+  const { isChatOpen, closeChat } = useAiChatContext();
+
+  const questionContextSnapshot = useMemo(() => {
+    if (question.copyright_restricted || question.context?.copyright_restricted) {
+      return null;
+    }
+    return buildQuestionContextSnapshot(question);
+  }, [question]);
+
+  usePublishExamContext('question-detail', questionContextSnapshot);
+
+  useEffect(() => {
+    if (isChatOpen) {
+      setShowFormulaSidebar(false);
+      setShowBinasSidebar(false);
+    }
+  }, [isChatOpen]);
 
   const isLanguageSplit =
     (question.subject === 'Nederlands' || question.subject === 'Engels') &&
@@ -438,6 +457,7 @@ export function QuestionDetailView({
             <button
               type="button"
               onClick={() => {
+                closeChat();
                 setShowBinasSidebar(false);
                 setShowFormulaSidebar((prev) => !prev);
               }}
@@ -452,6 +472,7 @@ export function QuestionDetailView({
             <button
               type="button"
               onClick={() => {
+                closeChat();
                 setShowFormulaSidebar(false);
                 setShowBinasSidebar((prev) => !prev);
               }}

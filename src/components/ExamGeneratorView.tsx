@@ -11,7 +11,9 @@ import {
 } from 'lucide-react';
 import React, { useEffect, useMemo, useState } from 'react';
 
+import { usePublishExamContext } from '@/components/AiContextProvider';
 import { MathMarkdown } from '@/components/MathMarkdown';
+import { buildGeneratedExamContextSnapshot } from '@/lib/aiContextPrompt';
 import {
   getAnswersPdfFilename,
   getTestPdfFilename,
@@ -79,6 +81,15 @@ export function ExamGeneratorView({ exams }: ExamGeneratorViewProps) {
     () => getTopicStatsForSubject(exams, subject),
     [exams, subject]
   );
+
+  const generatedExamContextSnapshot = useMemo(() => {
+    if (!generatedExam) {
+      return null;
+    }
+    return buildGeneratedExamContextSnapshot(generatedExam);
+  }, [generatedExam]);
+
+  usePublishExamContext('generated-exam', generatedExamContextSnapshot);
 
   const toggleTopic = (topic: string) => {
     setSelectedTopics((prev) =>
