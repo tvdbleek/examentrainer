@@ -1,0 +1,1104 @@
+{
+  "id": "vwo-natuurkunde-2022-2",
+  "subject": "Natuurkunde",
+  "year": 2022,
+  "period": 2,
+  "title": "VWO Natuurkunde 2022 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 1.6,
+  "max_points": 75,
+  "source_url": "https://www.examenblad.nl/2022/vwo/vakken/exacte-vakken/natuurkunde-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-natuurkunde-2022-2-q01",
+      "exam_id": "vwo-natuurkunde-2022-2",
+      "question_number": 1,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "massa"
+      ],
+      "group_title": "Massa meten in de ruimte",
+      "intro_text": "Astronauten verblijven soms langdurig figuur 1\nin een ruimtestation dat om de aarde cirkelt.\nOm te voorkomen dat de astronauten spier-\nen botmassa verliezen moeten ze\noefeningen doen. Daarom moet gedurende\nhet verblijf hun massa gemonitord worden.\nOm in de ruimte de massa van astronauten\nte bepalen, is speciale apparatuur nodig.\nAnders dan op aarde kan de massa niet worden bepaald door de\nastronauten op een gewone personenweegschaal te laten staan.",
+      "question_text": "Leg uit waarom dat niet kan.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2022-2/fig-p02-01.png",
+        "/exam-assets/vwo-natuurkunde-2022-2/fig-p02-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat je in het ruimtestation gewichtloos bent",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat een weegschaal gewicht meet",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nEen weegschaal waar je op moet staan, meet je gewicht. In het\nruimtestation ben je gewichtloos, dus kan je de schaal niet indrukken.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-2-q02",
+      "exam_id": "vwo-natuurkunde-2022-2",
+      "question_number": 2,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "massa",
+        "baan"
+      ],
+      "group_title": "Massa meten in de ruimte",
+      "intro_text": "Figuur 1 toont een foto van een astronaute in een speciale stoel waarmee\nhaar massa kan worden bepaald. Deze stoel is via twee veren, aan de\nvoor- en achterkant van de stoel, verbonden aan twee vaste\nophangpunten. Als de stoel een horizontale uitwijking krijgt, gaat hij trillen.\nDoor de trillingstijd te meten, kan de massa van de astronaute worden\nbepaald.\nJasper en André doen een experiment waarbij ze dit simuleren. Ze\ngebruiken een luchtkussenbaan met daarop een slede die met twee\nidentieke veren is vastgemaakt aan twee vaste klemmen (zie figuur 2). De\nveerconstante van elke veer is 25 N m-1.\nfiguur 2\nDe klemmen A en B zijn zo ver uit elkaar gezet dat de veren gespannen\nzijn als de slede in de evenwichtsstand staat. In de figuur op de\nuitwerkbijlage zijn drie situaties getekend:\n1 De veren zijn nog niet bevestigd aan de slede. L is de rustlengte van 0\nde veren.\n2 De slede is aan twee gespannen veren bevestigd en bevindt zich in de\nevenwichtsstand. De uitrekking van beide veren is nu u. 0\n3 De slede heeft een uitwijking x uit de evenwichtsstand. De uitrekking\nvan beide veren is respectievelijk u en L u. R\nAndré beweert dat het massa-veersysteem, bestaande uit de slede en de\ntwee veren, een totale veerconstante heeft van 50 Nm-1.\nIn de figuur op de uitwerkbijlage is in de situaties 2 en 3 de veerkracht F L\nvan de linker veer op de slede getekend.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Teken in de figuur op de uitwerkbijlage de veerkracht F van de R\nrechter veer op de slede in de situaties 2 en 3.\n- Leg hiermee uit dat André gelijk heeft.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2022-2/worksheet-q02.png",
+      "rubric": [
+        {
+          "criterion": "tekenen van F in situatie 2, even lang als R F maar tegengesteld gericht L",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "tekenen van F in situatie 3, evenveel korter als R F langer is in L vergelijking met situatie 2 / beide pijlen samen even lang in situatie 2 en 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de verandering van de resulterende kracht twee keer zo groot is als de verandering van de afzonderlijke veerkrachten",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat F res = C totaal x en completeren van de uitleg",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n(In de evenwichtsstand is F gelijk aan L F, maar tegengesteld gericht, dus R\nF res = F R - F L = Cu 0 - C u 0 = 0.)\nBij een uitwijking x uit de evenwichtsstand naar rechts, wordt F groter L\nen F evenveel kleiner. Deze verandering is gelijk aan Cx. R\nVraag Antwoord Scores\nDe verandering van de resulterende kracht is twee keer zo groot, dus\nF res = 2 Cx. De veerconstante van de twee veren samen is dus 2C.\nOpmerking\nAls de kandidaat een redenering heeft in de trant van twee veren dus\ntwee keer zo groot, de laatste twee scorepunten niet toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-2-q03",
+      "exam_id": "vwo-natuurkunde-2022-2",
+      "question_number": 3,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "wrijving",
+        "massa",
+        "baan"
+      ],
+      "group_title": "Massa meten in de ruimte",
+      "intro_text": "Nadat de slede een uitwijking uit de evenwichtsstand heeft gekregen,\nbeweegt deze wrijvingsloos over de luchtkussenbaan. Jasper en André\nmaken een videometing van de beweging van de slede. Het\n(, ) x t -diagram van deze meting staat in figuur 3.\nfiguur 3",
+      "question_text": "Bepaal de massa van de slede met behulp van figuur 3. Noteer je\nantwoord in twee significante cijfers.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2022-2/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de trillingstijd bepaald moet worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van T = 2π",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling en significantie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: m = 0,22 kg (met een marge van 0,01 kg)\nvoorbeeld van een antwoord:\nUit het (, ) x t -diagram volgt dat de trillingstijd T = 0,42 s.\nm\nVoor de trillingstijd geldt: T = 2π. Omschrijven geeft voor de massa:\nC\nT 2 C 0,42 2 × 50\nm = = = 0,22 kg\n4π 2 4π 2\nm\nC\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-2-q04",
+      "exam_id": "vwo-natuurkunde-2022-2",
+      "question_number": 4,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "massa"
+      ],
+      "group_title": "Massa meten in de ruimte",
+      "intro_text": "Jasper en André maken een computermodel om het massa-veersysteem\nin het ruimtestation te beschrijven. De waardes van alle grootheden zijn\ndus niet hetzelfde als bij de vorige vragen. Net als bij het experiment zijn\nin het model de veren gespannen als de stoel met de astronaut zich in de\nevenwichtsstand bevindt.\nJasper en André maken met het model een grafiek voor x als functie van\nde tijd. Zie figuur 4. Deze figuur staat ook op de uitwerkbijlage.\nfiguur 4",
+      "question_text": "Voer de volgende opdrachten uit:\n- Bepaal met behulp van het (, ) x t -diagram op de uitwerkbijlage de\nmaximale snelheid van de stoel. Noteer je antwoord in twee\nsignificante cijfers.\n- Teken in de figuur op de uitwerkbijlage het bijbehorende\n(, ) v t -diagram.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2022-2/fig-p04-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2022-2/worksheet-q04.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat A en T bepaald moeten worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van v max =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling en significantie",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat v = 0 op t = 0s en vervolgens negatief",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "tekenen van het (v,t)-diagram",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: v = 0,84 m s - 1 (met een marge van 0,10 m s- ) 1\nmax\nvoorbeelden van een antwoord:\nMethode 1:\n2π A\n- Voor de maximale snelheid geldt: max v =.\nT\nBepalen van de amplitudo en de periode levert:\n2π 0,375 × - 1\nv max = = 0,84 ms\n2,8\n-\n2π A\nT\nOpmerking\nHet laatste scorepunt kan alleen toegekend worden als het volledige bereik\nvan 11 s is gebruikt, het getekende diagram een vloeiende kromme is en de\nvolgende elementen correct zijn: v max consequent met de berekening en\ncorresponderend met x = 0, T in overeenstemming met het (x,t)-diagram.\nVraag Antwoord Scores\nof\nMethode 2:\n  x \n- Voor de maximale snelheid geldt v max =  als x = 0 m.\n  t  raaklijn\n0,80 m - 1\nTekenen van een raaklijn en aflezen levert: v max = = 0,84 m s\n0,95 s\n-\n- inzicht dat de maximale snelheid overeenkomt met de helling van het\n(, ) x t -diagram als x = 0 1\n  x \n- gebruik van v =  (1p)\n  t  raaklijn\n- completeren van de bepaling en significantie (1p)\n- inzicht dat v = 0 op t = 0s en vervolgens negatief (1p)\n- tekenen van het (v,t)-diagram (1p)\nOpmerking\nHet laatste scorepunt kan alleen toegekend worden als het volledige bereik\nvan 11 s is gebruikt, het getekende diagram een vloeiende kromme is en de\nvolgende elementen correct zijn: v max consequent met de berekening en\ncorresponderend met x = 0, T in overeenstemming met het (x,t)-diagram.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-2-q05",
+      "exam_id": "vwo-natuurkunde-2022-2",
+      "question_number": 5,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "energie",
+        "kinetisch"
+      ],
+      "group_title": "Massa meten in de ruimte",
+      "intro_text": "Dan bedenkt Jasper dat er in het ruimtestation wrijving is. Hij past het\nmodel aan door een wrijvingskracht toe te voegen. Hij voegt ook de\nformules toe voor de kinetische energie E, de veerenergie k E en de v\ntotale energie E van het massa-veersysteem. Hierbij is E = E + E.\nt t k v",
+      "question_text": "Welke formule voor de veerenergie is de juiste?",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Antwoord: B",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Antwoord: B",
+      "is_multiple_choice": true,
+      "options": [
+        "A E = 1 C u ( 2 - u 2 ) v 2 L R",
+        "B E = 1 C u ( 2 + u 2 ) v 2 L R",
+        "C E = 1 C u ( - u ) 2 v 2 L R",
+        "D E = 1 C u ( + u ) 2 v 2 L R"
+      ],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-2-q06",
+      "exam_id": "vwo-natuurkunde-2022-2",
+      "question_number": 6,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "energie",
+        "kinetisch",
+        "massa"
+      ],
+      "group_title": "Massa meten in de ruimte",
+      "intro_text": "Jasper maakt met het aangepaste model grafieken voor de kinetische\nenergie, de veerenergie en de totale energie als functie van de tijd. Zie\nfiguur 5.\nfiguur 5\nUit figuur 5 blijkt dat de veerenergie niet tot 0 J daalt.",
+      "question_text": "Geef hiervoor de natuurkundige verklaring.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2022-2/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de veren een voorspanning hebben",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe veren zijn voorgespannen dus de veerenergie zal nooit 0 J worden.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-2-q07",
+      "exam_id": "vwo-natuurkunde-2022-2",
+      "question_number": 7,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "energie"
+      ],
+      "group_title": "Massa meten in de ruimte",
+      "intro_text": "André constateert dat het totale energieverlies per seconde afwisselend\ntoe- en afneemt, waardoor de grafiek van E er nogal hobbelig uitziet. Hij t\nziet ook dat E het snelst daalt als t E maximaal is. André vermoedt dat k\ndit komt doordat in het model voor de wrijvingskracht de formule voor\nluchtweerstand is gebruikt. Omdat deze afhankelijk is van de snelheid zal\nhet energieverlies per seconde het grootst zijn als de snelheid maximaal\nis. Om deze hypothese te toetsen past André de modelformule voor de\nwrijvingskracht aan zodat de grootte van de wrijvingskracht constant is.\nVervolgens maakt André met het model de grafieken van E en k E t\nopnieuw. Hij verwacht dat de grafiek van E nu geen hobbels meer t\nvertoont.",
+      "question_text": "Leg uit of de verwachting van André terecht is.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat P = F v w",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nVoor het energieverlies per seconde geldt P = F w v. Dit is dus afhankelijk\nvan de snelheid van de stoel, ook als F niet van de snelheid afhangt. De w\ngrafiek zal dus na de aanpassing van het model nog steeds vergelijkbare\nhobbels vertonen. André’s verwachting is dus niet terecht.\nVraag Antwoord Scores\nECG in MRI",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-2-q08",
+      "exam_id": "vwo-natuurkunde-2022-2",
+      "question_number": 8,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid"
+      ],
+      "group_title": "ECG in MRI",
+      "intro_text": "Het hart pompt het bloed door het lichaam. Dit gebeurt doordat een\nelektrische prikkel de hartspier laat samentrekken. Tijdens de\nsamentrekkingen treedt scheiding op van elektrische lading. Dit kun je\nmeten en vervolgens zichtbaar maken met een elektrocardiogram (ECG).\nIn figuur 1 is een ECG weergegeven van een gezonde persoon. Dit ECG\nis getekend door een pen die met een snelheid van 25 mm s- van links 1\nnaar rechts beweegt. Figuur 1 is op ware grootte.\nfiguur 1\nHet hartritme is gedefinieerd als het aantal slagen van het hart per\nminuut.",
+      "question_text": "Bepaal met behulp van figuur 1 het hartritme van deze persoon. Noteer je\nantwoord in twee significante cijfers.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2022-2/fig-p06-01.png",
+        "/exam-assets/vwo-natuurkunde-2022-2/fig-p06-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de afstand tussen twee pieken bepaald moet worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de frequentie berekend moet worden / gebruik van f =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling en significantie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 68 ( min- ) met een marge van 1 ( 1 min- ) 1\nvoorbeeld van een antwoord:\nDe afstand op het ECG tussen de eerste en vijfde top is 8,8 cm. Dit komt\novereen met 8,8 3,5 s. Dit zijn vier periodes, dus T = 0,88s.\n2,5 =\n60 - 1\nHet hartritme is dus = 68 min.\n0,88\n1\nT",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-2-q09",
+      "exam_id": "vwo-natuurkunde-2022-2",
+      "question_number": 9,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning"
+      ],
+      "group_title": "ECG in MRI",
+      "intro_text": "Bij het maken van een ECG in het ziekenhuis worden er vaak drie\nelektroden op de huid van de patiënt geplakt: op de rechterarm (A), op de\nlinkerarm (B) en op het linkerbeen (C). Zie figuur 2. De spanningen die\ntussen de elektroden worden gemeten leveren drie verschillende ECG’s\nop.\nfiguur 2\nDe spanningsmeters in figuur 2 meten respectievelijk de spanning U AB\ntussen A en B, de spanning U AC tussen A en C en de spanning U BC\ntussen B en C. De plus- en minaansluitingen van de spanningsmeters zijn\naangegeven in figuur 2.\nHet ECG van figuur 1 is een meting van de spanning tussen A en C. Dit\nECG kan ook verkregen worden door de spanning tussen A en B en de\nspanning tussen B en C te meten en deze spanningen voor ieder tijdstip\nbij elkaar op te tellen.",
+      "question_text": "Leg dit uit met behulp van de spanningswet van Kirchhoff.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat volgens Kirchhoff U AB + U BC + U CA = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat U AC =- U CA en completeren van de uitleg",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe spanningswet van Kirchhoff geeft voor de spanningen in een kring:\n U = 0. Dus geldt: U AB + U BC + U CA = 0\ni\ni\nHieruit volgt dat - U CA = U AB + U BC. Omdat U AC =- U CA volgt:\nU AC = U AB + U BC\n(Dus de spanning over AC is hetzelfde als de som van de spanningen over\nAB en BC.)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-2-q10",
+      "exam_id": "vwo-natuurkunde-2022-2",
+      "question_number": 10,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "straling",
+        "ioniserend"
+      ],
+      "group_title": "ECG in MRI",
+      "intro_text": "Bij mensen die een traag hartritme hebben, wordt vaak een pacemaker\ningebracht. Dit apparaat meet voortdurend het hartritme en kan met kleine\nstroomstootjes het ritme bijsturen.\nVoor het plaatsen van een pacemaker wordt een dun slangetje, een\nkatheter, in het hart aangebracht. Om tijdens het inbrengen de katheter te\nvolgen wordt een CT-scan van de patiënt gemaakt. Tegelijkertijd wordt de\nhartfunctie in de gaten gehouden met een ECG.\nIn plaats van gebruik te maken van een CT-scan zou het voor de patiënt\nbeter zijn als het inbrengen van de katheter gevolgd zou worden met een\nMRI-scan.",
+      "question_text": "Geef een natuurkundige reden waarom dit beter is voor de patiënt.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat bij een MRI-scan geen ioniserende straling wordt gebruikt",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nBij een MRI-scan wordt de patiënt niet bestraald met ioniserende straling.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-2-q11",
+      "exam_id": "vwo-natuurkunde-2022-2",
+      "question_number": 11,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "magnetisch",
+        "lorentzkracht"
+      ],
+      "group_title": "ECG in MRI",
+      "intro_text": "Het maken van een MRI-scan heeft ook nadelen. Het sterke magneetveld\nvan de MRI-scanner zorgt ervoor dat het ECG van de patiënt er anders\nuitziet, zelfs als het hart normaal functioneert.\nDe verandering komt doordat in het bloed positieve en negatieve ionen\nzitten. Door de stroming van het bloed en het uitwendige magneetveld van\nde MRI-scanner ontstaat een lorentzkracht op de ionen. Hierdoor treedt in\nhet bloed ladingsscheiding op waardoor een elektrische spanning ontstaat\ndie de ECG-meting beïnvloedt. In figuur 3 staat een voorbeeld van de\nverandering van een ECG als het magneetveld verandert. Dit is vooral te\nzien bij de pijlen.\nfiguur 3 figuur 4\nIn figuur 4 is schematisch een\ndoorsnede van de borstkas in\nzijaanzicht weergegeven. Het bloed\nverlaat het hart onder andere via het\ngrootste bloedvat in het lichaam, de\naorta. De aorta is in figuur 4\noverdreven groot weergegeven. \nHet uitwendige magnetisch veld B 0 is\naangegeven met pijlen die in de figuur\nvan onder naar boven lopen. De\nhorizontale pijlen in de aorta geven de\nstroomsnelheid v van het bloed aan.\nIn het bovenste deel van de aorta staan de stromingsrichting van het\nbloed en de richting van het magneetveld loodrecht op elkaar.\nFiguur 4 staat ook op de uitwerkbijlage.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Geef in de cirkel in de figuur op de uitwerkbijlage de richting aan van\nde lorentzkracht op de positieve ionen.\n- Leg uit dat er in de aorta ladingsscheiding optreedt.\n- Leg hiermee uit op welke spanning ( U AB, U BC of U AC ) de invloed van\ndeze ladingsscheiding het grootst is.\nSamira en Fatima willen controleren of de verandering in het ECG\nverklaard kan worden door de ladingsscheiding in de aorta als gevolg van\nhet magneetveld in de MRI-scanner.\nZe leiden een formule af voor de spanning die ontstaat als gevolg van\ndeze ladingsscheiding:",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2022-2/fig-p08-01.png",
+        "/exam-assets/vwo-natuurkunde-2022-2/fig-p08-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2022-2/worksheet-q11.png",
+      "rubric": [
+        {
+          "criterion": "tekenen van de lorentzkracht het papier uit",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de richting van de elektrische stroom van de negatieve ionen tegengesteld is aan de richting van de elektrische stroom van de positieve ionen / inzicht dat de lorentzkrachten op de negatieve en positieve ionen tegengesteld zijn",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de ladingsscheiding in de aorta in de richting van de werklijn van de lorentzkracht ontstaat en consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n-\n- De stroom I, veroorzaakt door de positieve ionen, heeft dezelfde\nrichting als v. De negatieve ionen zorgen voor een stroom I in\ntegengestelde richting van v. Met een richtingsregel volgt dan dat de\nlorentzkracht op de positieve en de negatieve ionen in tegengestelde\nrichting staat. Dus treedt er ladingsscheiding op.\n- De lorentzkracht staat in de richting van AB, dus de ladingsscheiding\nontstaat ook langs deze lijn en zal dus U AB het meest beïnvloeden.\nVraag Antwoord Scores\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 11 moet worden toegevoegd: Opmerking Als de lorentzkracht niet in de cirkel ingetekend is, maar de juiste richting blijkt wel eenduidig uit het antwoord van de kandidaat dan kan het eerste scorepunt worden toegekend.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-2-q12",
+      "exam_id": "vwo-natuurkunde-2022-2",
+      "question_number": 12,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "magnetisch",
+        "veld"
+      ],
+      "group_title": "ECG in MRI",
+      "intro_text": "U = v B × 0 d × (1)\nls\nHierin is:\n- U de spanning in de aorta als gevolg van de ladingsscheiding in ls V\n- v de stroomsnelheid van het bloed in ms- 1\n- B de sterkte van het magneetveld in de MRI-scanner in T 0\n- d de gemiddelde afstand tussen de positieve en negatieve lading in m\nSamira en Fatima zien dat op een bepaald moment bij een magnetische\nveldsterkte van 3,0 T de toename van de spanning in het ECG 1 mV is\nten opzichte van de situatie bij 0 T. Ze vinden in een informatieboek dat\ner op dat moment tijdens een hartslag per seconde 600 mL bloed door de\naorta stroomt en dat de diameter van de aorta 3 cm is. Ze leiden af dat\nvoor de stroomsnelheid in het bloed geldt:\nQ\nv = (2)\nA\nHierin is:\n- Q de hoeveelheid bloed die per seconde door de aorta stroomt in\nm s- 3 1\n- A de oppervlakte van de dwarsdoorsnede van de aorta in m 2\nSamira en Fatima realiseren zich dat de bovenstaande verklaring alleen\nkan kloppen als d kleiner is dan de diameter van de aorta.",
+      "question_text": "Leg met behulp van een berekening uit of de verandering van het ECG\nverklaard zou kunnen worden door ladingsscheiding in de aorta.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van formule (2) en A = 1 π d 2 / A = π r 2 met d = 2 r",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekenen van mL s-  naar 1 m s- 3 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van formule (1) en completeren van de berekening",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "vergelijken van de berekende afstand met de diameter van de aorta",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nInvullen van formule (2) met A = 1 2 geeft voor de stroomsnelheid:\n4 πd ao rta\n600 × 10 - 6\nv = = 0,85 m s - 1\n1 π (3 × 10 - 2 2 )\n4\nInvullen van formule (1) en uitwerken levert:\nU 1 × 10 - 3\nd = ls = = 4 × 10 - 4 m\nvB 0 0,85 3,0 ×\nDe berekende afstand is kleiner dan de diameter van de aorta. (De gegeven\nverklaring kan dus kloppen.)\n4\nVraag Antwoord Scores\nAdelaarsnevel",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-2-q13",
+      "exam_id": "vwo-natuurkunde-2022-2",
+      "question_number": 13,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "foton",
+        "drachten"
+      ],
+      "group_title": "Adelaarsnevel",
+      "intro_text": "Een interstellaire wolk is een groot figuur 1\ngebied in het heelal, van vele\ntientallen lichtjaren in omvang, dat\nzeer ijl gas bevat. Dit gas bestaat voor\nhet grootste deel uit atomair\nwaterstof.\nOnder bepaalde omstandigheden kan\neen interstellaire wolk zelf licht\nuitzenden. De wolk wordt dan een\nemissienevel genoemd. Figuur 1 is\neen foto van zo’n nevel, de\nAdelaarsnevel.\nIn een emissienevel wordt\nvoortdurend waterstof geïoniseerd,\nwaarna de protonen en elektronen\nweer recombineren tot atomen. Hierbij wordt zichtbaar licht uitgezonden.\nDe lijnen van het waterstofspectrum zijn altijd terug te vinden in het\nspectrum van een emissienevel. Eén van de waterstoflijnen overheerst in\nhet zichtbare spectrum, namelijk de lijn met een golflengte van 656,28 nm.\nEmissienevels hebben daardoor vaak een karakteristieke rode kleur.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Bereken, uitgaande van de gegeven golflengte, de fotonenergie in eV\nvan de overheersende waterstoflijn in het spectrum van een\nemissienevel. Noteer je antwoord in het juiste aantal significante\ncijfers.\n- Toon met behulp van de formule voor de energie van het\nwaterstofatoom aan dat deze lijn hoort bij de overgang tussen de\neerste en de tweede aangeslagen toestand van waterstof.\n- Geef aan of het een overgang is van eerste naar tweede aangeslagen\ntoestand of andersom.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2022-2/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "=h c × gebruik van E f",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekenen van J naar eV",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van E =- n met n = 2 en n = 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat het een overgang van een hogere naar een lagere aangeslagen toestand betreft",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekeningen en significantie van E f",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: E = f 1,8892 (eV)\nvoorbeeld van een antwoord:\nhc\n- Er geldt: E f =\n\n6,62607 10 × - 34 × 2,99792 10 × 8\nInvullen levert E = = 3,02682 10 × - 19 J\nf 656,28 10 × - 9\nOmrekenen naar eV geeft:\n3,02682 10 × - 19\nE f = = 1,8892 eV\n1,60218 10 × - 19\n13,6 eV\n- Voor de energieniveaus van het waterstofatoom geldt E =- n.\nn 2\nHet eerste aangeslagen niveau is n = 2 en het tweede is n = 3, dus voor\nde energie van de overgang geldt:\n 1 1 \nE  2 3 =  -  × 13,6 eV = 1,8 9 V e.\n 2 2 3 2 \n(Deze energie is gelijk aan de fotonenergie van de 656,28 nm-lijn.)\n- (Het gaat om een emissielijn, dus) de overgang is van de tweede\naangeslagen toestand naar de eerste.\n\n13,6 eV\nn 2\nOpmerking\nAls de kandidaat voor het omrekenen van J naar eV gebruikmaakt van\nScienceData tabel 1.3 is het juiste aantal significante cijfers twee.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-2-q14",
+      "exam_id": "vwo-natuurkunde-2022-2",
+      "question_number": 14,
+      "subject": "Natuurkunde",
+      "topic": "Astrofysica",
+      "subtopics": [
+        "ster",
+        "zon",
+        "planck"
+      ],
+      "group_title": "Adelaarsnevel",
+      "intro_text": "Om van een interstellaire wolk een emissienevel te maken moet aan twee\nvoorwaarden worden voldaan:\n1 er moet een ster in de nevel aanwezig zijn,\n2 deze ster moet vooral straling uitzenden met frequenties die groter zijn\ndan van zichtbaar licht.",
+      "question_text": "Leg uit waarom voorwaarde 2 noodzakelijk is.\nHet valt Eva en Isa op dat ster HD168076 op dezelfde plek aan de hemel\nstaat als de Adelaarsnevel. Deze ster wordt in de rest van deze opgave\n‘de ster’ genoemd.\nEva en Isa willen de hypothese toetsen dat de ster één van de sterren is\ndie van de interstellaire wolk een emissienevel maakt.\nDe planckkromme van de ster is in figuur 2 weergegeven.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat waterstof geïoniseerd / voldoende aangeslagen moet worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de fotonenergie van zichtbaar licht niet voldoende is",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nVoor het aanslaan of het ioniseren van waterstof is veel energie nodig\n(respectievelijk 12,1 eV en 13,6 eV). De fotonenergie van zichtbaar licht is\ndaarvoor niet voldoende. (Dus moet de frequentie van de uitgezonden\nstraling groter zijn dan van zichtbaar licht.)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-2-q15",
+      "exam_id": "vwo-natuurkunde-2022-2",
+      "question_number": 15,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "frequentie",
+        "golflengte"
+      ],
+      "group_title": "Adelaarsnevel",
+      "intro_text": "figuur 2",
+      "question_text": "Leg met behulp van figuur 2 uit dat de ster aan voorwaarde 2 voldoet.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2022-2/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht in de golflengtes van zichtbaar licht",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de ster vrijwel alleen straling met kleinere golflengtes uitzendt",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe ster zendt het overgrote deel van de straling uit in het golflengtegebied\nonder 380 nm. (Dus met een frequentie groter dan van zichtbaar licht.)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-2-q16",
+      "exam_id": "vwo-natuurkunde-2022-2",
+      "question_number": 16,
+      "subject": "Natuurkunde",
+      "topic": "Astrofysica",
+      "subtopics": [
+        "ster",
+        "temperatuur"
+      ],
+      "group_title": "Adelaarsnevel",
+      "intro_text": null,
+      "question_text": "Toon met behulp van figuur 2 aan dat de ster een temperatuur van\n4 × 10 4 K heeft.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van  max T = k W",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "bepalen van  max tussen 0,065μm en 0,080μm",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe top van het spectrum ligt bij  max = 0,07 μm.\nEr geldt:  max T = k W.\nk 2,90 × 10 - 3\nInvullen levert: T = W = = 4 10 × 4 K\n 0,07 10 × - 6\nmax",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-2-q17",
+      "exam_id": "vwo-natuurkunde-2022-2",
+      "question_number": 17,
+      "subject": "Natuurkunde",
+      "topic": "Astrofysica",
+      "subtopics": [
+        "ster",
+        "zon",
+        "hertzsprung"
+      ],
+      "group_title": "Adelaarsnevel",
+      "intro_text": "Op de uitwerkbijlage is een Hertzsprung-Russelldiagram weergegeven.\nOp de verticale as staat het uitgezonden vermogen ten opzichte van de\nzon, op een logaritmische schaal. Op de horizontale as staat de\ntemperatuur, aflopend van links naar rechts, eveneens op een\nlogaritmische schaal.\nDe ster is een ster op de hoofdreeks. Eva en Isa benaderen de\nhoofdreeks met een lijn. Deze lijn is getekend in de figuur op de\nuitwerkbijlage. Ze gaan ervan uit dat hoofdreekssterren op deze lijn\nliggen.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Toon met behulp van de figuur op de uitwerkbijlage aan dat het\nuitgestraald vermogen van de ster gelijk is aan 2 × 10 32 W.\n- Bereken hiermee de straal van de ster.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2022-2/worksheet-q17.png",
+      "rubric": [
+        {
+          "criterion": "bepalen van tussen 10 en 10",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "opzoeken van P zon",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van P =  AT 4",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van A = 4 π R 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling en de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: R = 1 × 1 0 10 m\nvoorbeeld van een antwoord:\n- Voor een ster op de hoofdreeks volgt uit het HR-diagram bij\n4 P 5,7\nT = 4 × 1 0 K dat = 10.\nP zon\nDus P = 10 5,7 × P = 10 5,7 × 3,85 10 × 26 W = 1,93 × 10 32 W.\nster zon\nDit is gelijk aan 2 × 10 32 W.\nVraag Antwoord Scores\n- Voor het uitgestraalde vermogen geldt: P =  AT 4 met A = 4 π R 2.\nInvullen en uitwerken levert:\n1 32 1 2\n P  2  2 × 10  10\nR =   =   = 1 × 10 m\n 4π  T 4   4π 5,6 10 × × - 8 × (4 × 10 4 4 ) \n \nP 5,6 5,8\nP zon\nOpmerking\nIn Science Data staat voor het vermogen van de zon 3 4,8 × 1 0 26 W.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-2-q18",
+      "exam_id": "vwo-natuurkunde-2022-2",
+      "question_number": 18,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "straling"
+      ],
+      "group_title": "Adelaarsnevel",
+      "intro_text": "Eva en Isa gebruiken een optische telescoop om de stralingsintensiteit\nvan de ster te bepalen die op aarde wordt ontvangen. De telescoop\ndetecteert 60% van de stralingsintensiteit in het golflengtegebied van 400\ntot 800 nm.\nEva en Isa meten met deze telescoop een stralingsintensiteit van\n4,7 × 10 - 11 W m - 2 in dit golflengtegebied.\nUit hun meting bepalen ze met behulp van figuur 2 dat de totale\nontvangen stralingsintensiteit op aarde van de ster 3, 4 × 1 0 - 9 W m - 2 is.\nFiguur 2 staat vergroot op de uitwerkbijlage. Het gebied onder de grafiek\ntussen 400 nm en 800 nm is gearceerd. De oppervlakte van dit gebied is\ngelijk aan 0,2 hokje.",
+      "question_text": "Voer de bepaling van Eva en Isa uit en toon aan dat de uitkomst\ninderdaad tussen 3 × 1 0 - 9 W m - 2 en 4 × 1 0 - 9 W m - 2 ligt.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2022-2/worksheet-q18.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat de oppervlakte onder de grafiek gelijk is aan de ontvangen stralingsintensiteit",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de oppervlakte van 400-800 nm vergeleken moet worden met de totale oppervlakte onder de grafiek",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "bepalen van de totale oppervlakte onder de grafiek tussen 8 en 10 hokjes en in rekening brengen van de factor 0,60",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe stralingsintensiteit tussen 400 en 800 nm is\n4,7 × 1 0 - 11 W m - 2\n= 7,8 × 10 - 11 W m - 2. Dit komt overeen met 0,2 hokje in het\n0,6 0\ndiagram.\nDe oppervlakte onder de grafiek tussen 0 en 0,4 μm is 8,5 hokjes. (De\ntotale oppervlakte is dus 8,7 hokje.) Dus de totale ontvangen\n8, 7 - 11 - 9 - 2\nstralingsintensiteit is × 7,8 × 1 0 = 3,4 × 10 W m\n0,2\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-2-q19",
+      "exam_id": "vwo-natuurkunde-2022-2",
+      "question_number": 19,
+      "subject": "Natuurkunde",
+      "topic": "Astrofysica",
+      "subtopics": [
+        "ster"
+      ],
+      "group_title": "Adelaarsnevel",
+      "intro_text": "De Adelaarsnevel bevindt zich op een afstand van 7 × 10 3 licht jaa r.",
+      "question_text": "Toon met behulp van een berekening aan of aan voorwaarde 1 kan zijn\nvoldaan.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van I =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekenen naar lichtjaar",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening en consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n1 2\nP  P \nEr geldt: I = dus r = .\n4π r 2  4 π I \n32 1 2\n 2 × 10  19\nInvullen levert: r =   = 7 × 10 m.\n 4 π 3,4 10 × × - 9 \n \n7 10 × 19\nOmrekenen geeft: r = = 7 × 10 3 lichtjaa r. De ster bevindt zich dus\n9,46 10 × 15\nin of nabij de Adelaarsnevel. (Dus aan voorwaarde 1 kan zijn voldaan.)\nP\n4 π r 2\nVraag Antwoord Scores\nLEO-satelliet",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-2-q20",
+      "exam_id": "vwo-natuurkunde-2022-2",
+      "question_number": 20,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "energie",
+        "kinetisch"
+      ],
+      "group_title": "LEO-satelliet",
+      "intro_text": "Low Earth Orbit (LEO) satellieten figuur 1\nworden gebruikt voor onderzoek aan het\nbroeikaseffect. Deze satellieten draaien\nbetrekkelijk laag boven het\naardoppervlak. Zie figuur 1.\nDe snelheid van een satelliet kan worden\nberekend met de formule:\nGM\nv = (1)\nr\nHierin is:\n- v de snelheid in m s- 1\n- G de gravitatieconstante in N m2 kg-2\n- M de massa van de aarde in kg\n- r de baanstraal van de satelliet in m\nDe totale energie E van een satelliet is de som van de kinetische energie t\nen de gravitatie-energie.\nDe totale energie van een satelliet kan berekend worden met de formule:\n1 m M\nE =- G (2)\nt 2 r\nHierin is:\n- E t de totale energie van de satelliet in J\n- G de gravitatieconstante in N m2 kg-2\n- m de massa van de satelliet in kg\n- M de massa van de aarde in kg\n- r de baanstraal van de satelliet in m",
+      "question_text": "Leid de formules (1) en (2) af met behulp van formules uit het\ninformatieboek.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2022-2/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat F mpz = F g",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van F mpz = en F g = G",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van E k = mv en E g =- G",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de afleidingen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nmv 2 mM\nEr geldt: F mpz = F g met F mpz = en F g = G\nr r 2\n2 GM GM\nInvullen en omschrijven geeft: v =, dus v =\nr r\nEr geldt: E t = E k + E g, waarbij\n1 2 GM mM\nE k = mv met v = en E g =- G\n2 r r\n1 mM mM 1 mM\nInvullen en omschrijven geeft: E = t G - G =- G\n2 r r 2 r\nmv 2 mM\nr r 2\n1 2 mM\n2 r",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-2-q21",
+      "exam_id": "vwo-natuurkunde-2022-2",
+      "question_number": 21,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid"
+      ],
+      "group_title": "LEO-satelliet",
+      "intro_text": "Een bepaalde LEO-satelliet bevindt zich op een hoogte van 425 km.",
+      "question_text": "Toon aan dat deze satelliet een snelheid heeft van 7,658 km s- 1.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van = v met opzoeken van G en M",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat r = R aarde + h met opzoeken van R aarde",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nVoor de snelheid van de satelliet geldt:\nGM\nv =. Opzoeken van de waarden van G, M en r, met r gelijk aan de\nr\nstraal van de aarde plus de hoogte van de satelliet, en invullen geeft:\n6,674 × 10 - 11 × 5,972 × 10 24\nv = = 7,658 × 10 3 m s - 1\n6,371 × 10 6 + 425 × 10 3\n(Op een hoogte van 425 km heeft de LEO-satelliet dus een snelheid van\n7,658 km s-.) 1\nGM\nr\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-2-q22",
+      "exam_id": "vwo-natuurkunde-2022-2",
+      "question_number": 22,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "energie",
+        "wrijving"
+      ],
+      "group_title": "LEO-satelliet",
+      "intro_text": "Op deze hoogte is de atmosferische wrijving niet helemaal\nverwaarloosbaar. De dichtheid van de atmosfeer hangt sterk af van de\nhoogte h boven het aardoppervlak. Het verloop van de dichtheid tussen\nh = 400 km en h = 450 km is weergegeven in figuur 2.\nfiguur 2\nDe satelliet heeft een c -waarde van 2,2 en een frontaal oppervlak van w\n0,385 m2.",
+      "question_text": "Bepaal de energie die deze satelliet elke seconde verliest ten gevolge van\natmosferische wrijving.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2022-2/fig-p14-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van P = Fv",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van F = 1  c A 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "bepalen van tussen 2,26 × 10 - 12 k g m - 3 en 2 ,30 1 × 0 - 12 k g m - 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 0,43 J s- 1\nvoorbeeld van een antwoord:\nVoor het energieverlies per seconde geldt: P = Fv\nHet energieverlies wordt veroorzaakt door de wrijving: F = 1  c A 2\nw 2 w v\nCombineren van deze formules geeft: P = 1  c A v 3\n2 w\nDe dichtheid van de lucht op 425 km hoogte is 2,28 × 10 - 12 k g m - 3.\nInvullen van de gegevens levert:\n1 - 12 3 3 - 1\nP = × 2,28 10 × × 2,2 0,385 (7,658 1 × × × 0 ) = 0,43 J s\n2\nw 2 w v",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-2-q23",
+      "exam_id": "vwo-natuurkunde-2022-2",
+      "question_number": 23,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "energie",
+        "wrijving"
+      ],
+      "group_title": "LEO-satelliet",
+      "intro_text": "De totale energie uit formule (2) is een functie van r en kun je dus ook\nnoteren als E ( )r =- 1 G mMr- 1.\nt 2",
+      "question_text": "Voer de volgende opdrachten uit:\nd E t\n- Geef de afgeleide door E r te differentiëren. t( )\nd r\nd E t\n- Leg aan de hand van het teken van uit dat door de wrijving de\nd r\nhoogte van de LEO-satelliet steeds kleiner wordt.\nAls er niet gecorrigeerd zou worden voor het hoogteverlies door de\nwrijving zou de hoogte van de LEO-satelliet afnemen volgens figuur 3.\nDeze figuur staat ook op de uitwerkbijlage.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "noteren van de afgeleide van E r t( )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat door wrijving de totale energie afneemt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat r positief is en dat dr dus hetzelfde teken heeft als dE t",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nd E t 1 2\n- = Gm Mr-\nd r 2\nd E t\n- (G, m, M en r zijn positief, dus) r is positief.\nd\nDoor wrijving neemt tE af, dus dE is negatief. t\nHieruit volgt dat dr negatief is. (Dus door de wrijving neemt de hoogte\nvan de satelliet af.)\nd E t\nd\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-2-q24",
+      "exam_id": "vwo-natuurkunde-2022-2",
+      "question_number": 24,
+      "subject": "Natuurkunde",
+      "topic": "Astrofysica",
+      "subtopics": [
+        "omlooptijd"
+      ],
+      "group_title": "LEO-satelliet",
+      "intro_text": "figuur 3\nAan het eind van de levensduur van de satelliet wordt er niet meer\ngecorrigeerd voor het hoogteverlies.",
+      "question_text": "Bepaal met behulp van de figuur op de uitwerkbijlage het hoogteverlies\nper omwenteling om de aarde van de satelliet die zich op een hoogte van\n425 km bevindt. Noteer je antwoord in twee significante cijfers.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2022-2/fig-p15-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2022-2/worksheet-q24.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat de steilheid van het diagram bij h = 425 km bepaald moet worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van v = met r = R aarde + h",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat  vermenigvuldigd moet worden met de omlooptijd",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling en significantie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 61 m (met een marge van 10 m)\nvoorbeeld van een antwoord:\nHet hoogteverlies per dag is gelijk aan de steilheid van de raaklijn aan de\ngrafiek bij h = 425 km. Tekenen van de raaklijn en bepalen van de helling\n  h  450,0 - 399,5 - 1\nlevert: = = 0,953 km dag.\n  t  60,0 - 7,0\nraaklijn\n2π r\nDe omlooptijd van de satelliet kan berekend worden met v =, met\nT\nr = R aarde + h. Invullen en uitwerken levert:\n2π (6,371 10 × × 6 + 425 10 ) × 3\nT = = 5,576 10 × 3 s = 6,454 × 10 - 2 da g\n7,65 8 10 × 3\nDus het hoogteverlies per omwenteling is 0,953 10 × 3 × 6,4 54 × 10 - = 2 6 1 m\n2π r\nT\n h\nt\nOpmerking\nAls de kandidaat bij vraag 21 het inzicht dat r = R aarde + h niet heeft\ngetoond of hierin een rekenfout heeft gemaakt en dit antwoord opnieuw\ngebruikt, dan dit bij deze vraag niet opnieuw aanrekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-2-q25",
+      "exam_id": "vwo-natuurkunde-2022-2",
+      "question_number": 25,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "massa"
+      ],
+      "group_title": "LEO-satelliet",
+      "intro_text": "Aan het eind van de levensduur verandert de baansnelheid van de\nsatelliet.",
+      "question_text": "Leg met behulp van formule (1) uit of deze baansnelheid steeds kleiner of\nsteeds groter wordt.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2022-2/fig-p15-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de straal r afneemt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van formule (1) en consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nOmdat de hoogte h afneemt, neemt ook de straal r af. (G en M zijn\nGM\nconstant,) dus volgens de formule v = neemt de snelheid toe.\nr\n5 Aanleveren scores\nVerwerk per examinator in de applicatie Wolf:\n- de scores van de alfabetische eerste vijf kandidaten voor wie het tweede-tijdvak-\nexamen de eerste afname is én\n- de scores van alle herkansende kandidaten.\nCito gebruikt beide gegevens voor de analyse van de examens. Om de gegevens voor\ndit doel met Cito uit te wisselen dient u ze uiterlijk op 27 juni te accorderen.\nOok na 27 juni kunt u nog tot en met 30 juni gegevens voor Cito accorderen. Deze\ngegevens worden niet meer meegenomen in de hierboven genoemde analyses, maar\nworden wel meegenomen bij het genereren van de groepsrapportage.\nNa accordering voor Cito kunt u in Wolf de gegevens nog wijzigen om ze vervolgens vrij\nte geven voor het overleg met de externe corrector. Deze optie is relevant als u Wolf\nook gebruikt voor uitwisseling van de gegevens met de externe corrector.\nderde tijdvak\nOok in het derde tijdvak wordt de normering mede gebaseerd op door kandidaten\nbehaalde scores. Wissel te zijner tijd ook voor al uw derde-tijdvak-kandidaten de scores\nuit met Cito via Wolf. Dit geldt niet voor de aangewezen vakken.\n6 Bronvermeldingen\nMassa meten in de ruimte\nfiguur 1 bron: NASA Space shuttle, vlucht van 5 tot 14 juni 1991.\nhttps://Isda.jsc.nasa.gov/Mission/miss/3\nECG in MRI\nfiguur 3 bron: http://mriquestions.com/magnet-changes-ekg.html\nAdelaarsnevel\nfiguur 1 bron: https://apod.nasa.gov/apod/image/1406/m16_32block.jpg\nvraag 17 (uitwerkbijlage) bron: https://www.eso.org/public/images/eso0728c/\neinde \naanvulling op het correctievoorschrift 2022-2\nnatuurkunde vwo\nCentraal examen vwo\nTijdvak 2\nCorrectievoorschrift\nAan de secretarissen van het eindexamen van de scholen voor vwo,\nBij het centraal examen natuurkunde vwo:\nOp pagina 12, bij vraag 11 moet worden toegevoegd:\nOpmerking\nAls de lorentzkracht niet in de cirkel ingetekend is, maar de juiste richting blijkt wel\neenduidig uit het antwoord van de kandidaat dan kan het eerste scorepunt worden\ntoegekend.\nIk verzoek u dit bericht door te geven aan de correctoren natuurkunde vwo.\nNamens het College voor Toetsen en Examens,\ndrs. P.J.J. Hendrikse,\nvoorzitter",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q11: bij vraag 11 moet worden toegevoegd: Opmerking Als de lorentzkracht niet in de cirkel ingetekend is, maar de juiste richting blijkt wel eend"
+  ]
+}

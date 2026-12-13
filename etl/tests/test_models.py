@@ -7,6 +7,8 @@ from pydantic import ValidationError
 
 from etl.models import (
     Exam,
+    ExamContext,
+    ExamGeneratorConfig,
     Question,
     RubricCriterion,
     calculate_cvte_grade,
@@ -125,4 +127,84 @@ def test_question_and_exam_validators() -> None:
             is_official_cse=True,
             contexts=[],
             questions=[q_ok],
+        )
+
+
+def test_exam_generator_config_topic_practice_and_caps() -> None:
+    # 'custom' and 'balanced' still enforce target_question_count <= 40
+    with pytest.raises(ValidationError):
+        ExamGeneratorConfig(
+            subject="Natuurkunde",
+            mode="custom",
+            topics=["Mechanica"],
+            difficulty_range=(1, 10),
+            target_question_count=41,
+        )
+
+    with pytest.raises(ValidationError):
+        ExamGeneratorConfig(
+            subject="Natuurkunde",
+            mode="balanced",
+            topics=["Mechanica"],
+            difficulty_range=(1, 10),
+            target_question_count=55,
+        )
+
+    # 'topic_practice' allows target_question_count=None or > 40 and optional sort_order
+    cfg_none = ExamGeneratorConfig(
+        subject="Engels",
+        mode="topic_practice",
+        topics=["Hoofdgedachte & Conclusies"],
+        difficulty_range=(1, 10),
+        target_question_count=None,
+        sort_order="year_desc",
+    )
+    assert cfg_none.mode == "topic_practice"
+    assert cfg_none.target_question_count is None
+    assert cfg_none.sort_order == "year_desc"
+
+    cfg_uncapped = ExamGeneratorConfig(
+        subject="Engels",
+        mode="topic_practice",
+        topics=["Hoofdgedachte & Conclusies"],
+        difficulty_range=(1, 10),
+        target_question_count=125,
+        sort_order="year_asc",
+    )
+    assert cfg_uncapped.target_question_count == 125
+    assert cfg_uncapped.sort_order == "year_asc"
+
+
+def test_exam_rejects_duplicate_context_ids() -> None:
+    q = Question(
+        id="vwo-nederlands-2024-1-q01",
+        exam_id="vwo-nederlands-2024-1",
+        question_number=1,
+        subject="Nederlands",
+        topic="Tekstbegrip & Structuur",
+        question_text="Geef de hoofdgedachte.",
+        max_points=2,
+        difficulty_level=4,
+        difficulty_category="gemiddeld",
+        context_id="ctx-1",
+        rubric=[RubricCriterion(criterion="Juist", points=2)],
+        model_answer="Antwoord",
+    )
+    with pytest.raises(ValidationError, match="Duplicate context id"):
+        Exam(
+            id="vwo-nederlands-2024-1",
+            subject="Nederlands",
+            year=2024,
+            period=1,
+            title="Test NL",
+            duration_minutes=180,
+            n_term=1.0,
+            max_points=2,
+            source_url="https://www.examenblad.nl/",
+            is_official_cse=True,
+            contexts=[
+                ExamContext(id="ctx-1", title="Tekst 1", content=""),
+                ExamContext(id="ctx-1", title="Tekst 1", content="Inhoud van tekst 1."),
+            ],
+            questions=[q],
         )

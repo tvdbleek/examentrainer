@@ -1,0 +1,1379 @@
+{
+  "id": "vwo-biologie-2023-1",
+  "subject": "Biologie",
+  "year": 2023,
+  "period": 1,
+  "title": "VWO Biologie 2023 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 1.0,
+  "max_points": 64,
+  "source_url": "https://www.examenblad.nl/2023/vwo/vakken/exacte-vakken/biologie-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-biologie-2023-1-q01",
+      "exam_id": "vwo-biologie-2023-1",
+      "question_number": 1,
+      "subject": "Biologie",
+      "topic": "Regeling & Waarneming (Zenuwstelsel/Hormonen)",
+      "subtopics": [
+        "oog",
+        "oor",
+        "spier"
+      ],
+      "group_title": "Maarten van der Weijden zwemt de Elfstedentocht",
+      "intro_text": "In 2018 deed olympisch afbeelding 1\nzwemkampioen Maarten\nvan der Weijden zijn\neerste poging om de 200\nkilometer lange\nElfstedentocht te\nzwemmen om geld in te\nzamelen voor onderzoek\nnaar de behandeling van\nkanker (afbeelding 1).\nDeze poging slaagde net\nniet, maar een jaar later\nlukte het wel.\nGedurende een intensieve trainingsperiode heeft Maarten zijn lichaam\nvoorbereid op deze uitzonderlijke inspanning. Door de training is zijn\nmaximale zuurstofopname vergroot. Dit is op weefselniveau te verklaren\ndoordat de concentratie van rode bloedcellen in het bloed verhoogd is.\nOok op andere organisatieniveaus zijn als gevolg van training\nveranderingen opgetreden die leiden tot een vergroting van de maximale\nzuurstofopname uit de lucht.",
+      "question_text": "Noteer zo’n verandering op orgaanniveau.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2023-1/fig-p02-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "voorbeelden van een juist antwoord:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeelden van een juist antwoord:\n- Het hart is sterker geworden.\n- toename van de doorbloeding van de longen\n- een grotere vitale capaciteit\n- groter longvolume\n- Het aantal longblaasjes is toegenomen.\n- Het diffusie-oppervlak van de longen neemt toe.\n- De ademhalingsspieren worden sterker.\n- toename van het hartminuutvolume\nOpmerkingen\n- Aan het antwoord ‘De longen worden groter’, het scorepunt toekennen.\n- Aan het antwoord ‘Het hart wordt groter’, het scorepunt toekennen.\n- Aan het antwoord ‘grotere spiermassa’, het scorepunt niet toekennen.\n- Aan het antwoord ‘De ademhalingsfrequentie neemt toe’, het scorepunt\nniet toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2023-1-q02",
+      "exam_id": "vwo-biologie-2023-1",
+      "question_number": 2,
+      "subject": "Biologie",
+      "topic": "Celbiologie & Stofwisseling",
+      "subtopics": [
+        "dissimilatie",
+        "diffusie"
+      ],
+      "group_title": "Maarten van der Weijden zwemt de Elfstedentocht",
+      "intro_text": "Door de training is ook het aantal haarvaten in Maartens skeletspieren\ntoegenomen. Hierdoor kan in de skeletspieren meer aerobe dissimilatie\nplaatsvinden.",
+      "question_text": "Leg dit uit aan de hand van de wet van Fick.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2023-1/fig-p02-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Δx / de diffusieafstand / de afstand tussen het bloed en de spiercellen kleiner is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Overige deelstappen / completeren van de uitwerking",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Uit het antwoord moet blijken dat\nof\n- A / het diffusieoppervlak groter is (1p)\n- (waardoor) de diffusiesnelheid van zuurstof groter wordt / de\nhoeveelheid zuurstof die (per tijdseenheid) diffundeert groter wordt\n(waardoor meer aerobe dissimilatie kan plaatsvinden) 1\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2023-1-q03",
+      "exam_id": "vwo-biologie-2023-1",
+      "question_number": 3,
+      "subject": "Biologie",
+      "topic": "Celbiologie & Stofwisseling",
+      "subtopics": [
+        "mitochondri",
+        "atp",
+        "dissimilatie"
+      ],
+      "group_title": "Maarten van der Weijden zwemt de Elfstedentocht",
+      "intro_text": "Spiervezels kunnen worden ingedeeld op type. In tabel 1 staan enkele\neigenschappen van twee typen spiervezels.\ntabel 1\ntype I-spiervezels type II-spiervezels\naantal mitochondriën groot klein\nvoorraad glycogeen groot klein\nmyoglobinegehalte hoog laag\ndichtheid myofibrillen laag hoog\nType I-spiervezels zijn voor Maarten essentieel bij zijn zwemprestaties.",
+      "question_text": "Kies twee eigenschappen van type I-spiervezels uit tabel 1 en licht voor\nelke eigenschap toe waardoor deze functioneel is voor Maarten bij zijn\nElfstedentocht.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "voorbeelden van eigenschappen met juiste toelichting:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeelden van eigenschappen met juiste toelichting:\n- aantal mitochondriën groot: veel aerobe dissimilatie mogelijk\n- veel mitochondriën zodat meer ATP kan worden geproduceerd\n- voorraad glycogeen groot: glycogeen kan worden omgezet in glucose\n- veel glycogeen dat als brandstofvoorraad dient\n- myoglobinegehalte hoog: bij heel lage zuurstofspanning komt extra\nzuurstof beschikbaar\n- een hoog myoglobinegehalte waardoor veel zuurstof in de spieren\ngebonden kan worden\n- dichtheid myofibrillen laag: een hoge dichtheid zou leiden tot een hoger\ngewicht van de spieren\n- weinig myofibrillen: minder ATP-verbruik per beweging\nper eigenschap met juiste toelichting 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2023-1-q04",
+      "exam_id": "vwo-biologie-2023-1",
+      "question_number": 4,
+      "subject": "Biologie",
+      "topic": "Celbiologie & Stofwisseling",
+      "subtopics": [
+        "cel",
+        "atp"
+      ],
+      "group_title": "Maarten van der Weijden zwemt de Elfstedentocht",
+      "intro_text": "Tijdens de Elfstedentocht zwom Maarten op een rustig tempo om het\nrisico op de ophoping van melkzuur in de spieren zo laag mogelijk te\nhouden.\nStofwisselingsprocessen waarbij ATP wordt gevormd zijn:\n1 glycolyse\n2 citroenzuurcyclus\n3 oxidatieve fosforylering",
+      "question_text": "Van welke situatie is sprake bij ophoping van melkzuur in spiercellen?",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Antwoord: A",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Antwoord: A",
+      "is_multiple_choice": true,
+      "options": [
+        "A Proces 1 vindt meer plaats dan 2 en 3.",
+        "B Processen 1 en 2 vinden meer plaats dan 3.",
+        "C Proces 2 vindt meer plaats dan 1 en 3.",
+        "D Processen 2 en 3 vinden meer plaats dan 1.",
+        "E Proces 3 vindt meer plaats dan 1 en 2."
+      ],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2023-1-q05",
+      "exam_id": "vwo-biologie-2023-1",
+      "question_number": 5,
+      "subject": "Biologie",
+      "topic": "Celbiologie & Stofwisseling",
+      "subtopics": [
+        "enzym"
+      ],
+      "group_title": "Maarten van der Weijden zwemt de Elfstedentocht",
+      "intro_text": "Halverwege zijn eerste Elfstedentocht was Maarten het dieet van\nkoolhydraatrijke energierepen en sportsnacks even zat. Door een\noproepje via sociale media kon hij binnen een half uur van een pizza\ngenieten. Een pizza bevat veel vet (triglyceriden) en koolhydraten\n(zetmeel).\nOver het verschil tussen vertering van triglyceriden en van zetmeel\nworden de volgende uitspraken gedaan:\n1 De vertering van zetmeel start eerder in het spijsverteringsstelsel.\n2 Voor de vertering tot opneembare producten zijn bij zetmeel minder\nverschillende enzymen nodig.\n3 Een deel van de opgenomen verteringsproducten van triglyceriden\nwordt via een andere route naar het bloed vervoerd.",
+      "question_text": "Schrijf de nummers 1, 2 en 3 onder elkaar en noteer erachter of de\nbetreffende uitspraak juist of onjuist is.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "1 juist",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "1 juist\n2 onjuist\n3 juist\nindien drie nummers correct 2\nindien twee nummers correct 1\nindien minder dan twee nummers correct 0",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2023-1-q06",
+      "exam_id": "vwo-biologie-2023-1",
+      "question_number": 6,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen"
+      ],
+      "group_title": "Maarten van der Weijden zwemt de Elfstedentocht",
+      "intro_text": "Voorafgaand aan zijn Elfstedentocht had Maarten een thermometerpil\ningeslikt. Daardoor kreeg zijn coach continu informatie over Maartens\nkerntemperatuur. Als die onder de 35 °C zou komen, zou er sprake zijn\nvan onderkoeling en zou Maarten moeten stoppen.\nVerschillende processen, aangestuurd door het autonome en het animale\nzenuwstelsel, zorgden er tijdens het zwemmen voor dat Maartens\nlichaamstemperatuur niet te snel daalde.",
+      "question_text": "Noteer zo’n proces dat direct aangestuurd wordt door het animale\nzenuwstelsel.\nBij zijn eerste poging moest Maarten afbeelding 2\nvan zijn arts enkele kilometers voor\nDokkum het water verlaten. In de\nmedia verschenen al gauw de foto’s\nvan zijn handen en voeten, die een\nbizar uiterlijk hadden gekregen\n(afbeelding 2).\nDe rimpels zijn het resultaat van een\nreactie van het zenuwstelsel die\nervoor zorgt dat de hoeveelheid\nweefselvloeistof in de huid afneemt.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2023-1/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(zwem)bewegingen / rillingen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "(zwem)bewegingen / rillingen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2023-1-q07",
+      "exam_id": "vwo-biologie-2023-1",
+      "question_number": 7,
+      "subject": "Biologie",
+      "topic": "Regeling & Waarneming (Zenuwstelsel/Hormonen)",
+      "subtopics": [
+        "oor",
+        "spier"
+      ],
+      "group_title": "Maarten van der Weijden zwemt de Elfstedentocht",
+      "intro_text": "In afbeelding 3 is een haarvatennetwerk in de huid van een teen\nschematisch weergegeven. Twee bloedvaten zijn met P en Q\naangegeven.\nafbeelding 3\nDe afname van de hoeveelheid weefselvloeistof in de huid wordt\nveroorzaakt door een verandering van de filtratie in het weefsel. Deze\nveranderde filtratie wordt veroorzaakt door een toename van de\nspierspanning in een van de bloedvaten (P of Q).",
+      "question_text": "Is de filtratie in het weefsel toegenomen of afgenomen? En in welk\nbloedvat heeft de toename van de spierspanning plaatsgevonden?",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2023-1/fig-p04-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Antwoord: A",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Antwoord: A\nDe kip als draagmoeder",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2023-1-q08",
+      "exam_id": "vwo-biologie-2023-1",
+      "question_number": 8,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen",
+        "dna"
+      ],
+      "group_title": "De kip als draagmoeder",
+      "intro_text": "Onderzoekers van het Roslin-instituut in Edinburgh zijn erin geslaagd\nhaantjes zo te modificeren dat zij dochters krijgen die onvruchtbaar zijn.\nDeze hennen kunnen daardoor als ‘draagmoeder’ fungeren voor zeldzame\nkippenrassen zoals Rumpless Game (afbeelding 1).\nafbeelding 1\nHet transgeen maken van vogels is erg moeilijk. Genetisch\ngemodificeerde embryo’s kunnen bijvoorbeeld niet geïmplanteerd worden\nin een ei. Daarom wordt nu onderzoek gedaan naar het genetisch\nmodificeren van de embryonale stamcellen van vogels.\nVroeg in de embryonale ontwikkeling zijn bij vogels twee typen\nembryonale stamcellen aanwezig. Het ene type kan zich differentiëren tot\nalle celtypen behalve geslachtscellen. Het andere type, de primordiale\ngeslachtscel (PGC), kan zich juist alleen ontwikkelen tot geslachtscellen.\nBeide typen stamcellen kunnen in een vroeg stadium uit kippenembryo’s\ngehaald worden en genetisch gemodificeerd worden.\nDe Schotse onderzoekers wilden genetisch gemodificeerde embryonale\nstamcellen inbrengen bij kippenembryo’s, om deze kippen – als ze\nvolwassen zijn – transgeen nageslacht te laten produceren.\nDe Schotse onderzoekers kozen ervoor om PGC’s te modificeren, en niet\nhet andere type embryonale stamcellen.",
+      "question_text": "Licht toe waarom in dit onderzoek is gekozen voor embryonale stamcellen\ndie zich kunnen ontwikkelen tot geslachtscellen.\nOm de PGC’s genetisch te modificeren, werkten de onderzoekers van het\nRoslin-instituut met een genetische techniek die gebruikmaakt van TALEN\n(Transcription Activator-Like Effector Nucleases).\nTALEN zijn eiwitten die het DNA op een specifieke plaats kunnen\nknippen. Zo’n eiwit is opgebouwd uit twee delen: een\nherkenningssequentie die bindt aan een bepaald stuk DNA en een\nendonuclease (Fok1).\nOm het DNA te knippen zijn twee TALEN-eiwitten nodig: een linker en een\nrechter. De twee Fok1-delen van deze eiwitten maken de knip\n(afbeelding 2). Op de knipplaats kan vervolgens een gewenst nieuw stuk\nDNA ingebouwd worden.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2023-1/fig-p06-01.png",
+        "/exam-assets/vwo-biologie-2023-1/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Uit het antwoord moet blijken dat (alleen) hiermee de (genetische)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Uit het antwoord moet blijken dat (alleen) hiermee de (genetische)\naanpassing aan een volgende generatie kan worden doorgegeven / dat\nhiermee genetisch gemodificeerd nageslacht kan ontstaan.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2023-1-q09",
+      "exam_id": "vwo-biologie-2023-1",
+      "question_number": 9,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen",
+        "allel",
+        "dna"
+      ],
+      "group_title": "De kip als draagmoeder",
+      "intro_text": "afbeelding 2\nEen TALEN-eiwit bindt op dezelfde manier aan DNA als de\ntranscriptiefactor die bindt aan de TATA-box.\nOver de binding van deze transcriptiefactor worden de volgende\nuitspraken gedaan:\n1 De transcriptiefactor bindt aan het DNA door middel van basenparing.\n2 De transcriptiefactor bindt aan de promotor van een gen.\n3 De transcriptiefactor bindt aan een stukje niet-coderend DNA.",
+      "question_text": "Schrijf de nummers 1, 2 en 3 onder elkaar en noteer erachter of de\nbetreffende uitspraak juist of onjuist is.\nOm haantjes te verkrijgen die onvruchtbare dochters krijgen, probeerden\nde onderzoekers in PGC’s het DDX4-gen uit te schakelen. Het DDX4-gen\ncodeert voor een eiwit dat noodzakelijk is voor de ontwikkeling van PGC’s\ntot geslachtscellen.\nHet DDX4-gen ligt op het Z-chromosoom. Het Z-chromosoom is een van\nde twee geslachtschromosomen bij vogels. Vrouwtjes hebben een Z-\nchromosoom en een W-chromosoom. Mannetjes hebben twee\nZ-chromosomen.\nVrouwtjes waarbij het DDX4-gen is uitgeschakeld, zijn onvruchtbaar.\nMannetjes waarbij slechts één allel is uitgeschakeld, zijn nog wel\nvruchtbaar.\nDe onderzoekers bouwden met behulp van TALEN-eiwitten in het DDX4-\ngen een genconstruct in. Het genconstruct (afbeelding 3) codeert voor\ntwee eiwitten: voor het groen fluorescerende eiwit GFP en voor een eiwit\ndat resistentie geeft tegen de gifstof puromycine (Pu). Het construct\neindigt met een sequentie (PA) waardoor de transcriptie stopt.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2023-1/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "1 onjuist",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "1 onjuist\n2 juist\n3 juist\nindien drie nummers correct 2\nindien twee nummers correct 1\nindien minder dan twee nummers correct 0",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2023-1-q10",
+      "exam_id": "vwo-biologie-2023-1",
+      "question_number": 10,
+      "subject": "Biologie",
+      "topic": "Celbiologie & Stofwisseling",
+      "subtopics": [
+        "transcriptie",
+        "mrna"
+      ],
+      "group_title": "De kip als draagmoeder",
+      "intro_text": "afbeelding 3\nIn afbeelding 4 zijn het normale DDX4-gen en het gemodificeerde DDX4-\ngen schematisch weergegeven, met daarin de exons aangegeven als\nblokjes (E1, E2 enzovoorts).\nafbeelding 4\nOver het gemodificeerde DDX4-gen worden de volgende uitspraken\ngedaan:\n1 De transcriptie stopt na E4 (exon 4).\n2 Exon 3 ontbreekt in het mRNA.\n3 Er treedt geen splicing op van het pre-mRNA.",
+      "question_text": "Schrijf de nummers 1, 2 en 3 onder elkaar en noteer erachter of de\nbetreffende uitspraak juist of onjuist is.\nIn afbeelding 5 zijn de stappen weergegeven die de onderzoekers\nuitvoerden om onvruchtbare hennen te verkrijgen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2023-1/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "1 onjuist",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "1 onjuist\n2 juist\n3 onjuist\nindien drie nummers correct 2\nindien twee nummers correct 1\nindien minder dan twee nummers correct 0",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2023-1-q11",
+      "exam_id": "vwo-biologie-2023-1",
+      "question_number": 11,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen",
+        "kruising"
+      ],
+      "group_title": "De kip als draagmoeder",
+      "intro_text": "afbeelding 5\nstap 1: isolatie van PGC’s uit het bloed van embryo’s in een vroeg\nstadium\nstap 2: inbrengen van het genconstruct in het DDX4-gen van de\nPGC’s met behulp van TALEN-eiwitten\nstap 3: selectie en vermeerdering van transgene PGC’s door middel\nvan een voedingsmedium\nstap 4: injectie van transgene heterozygote PGC’s in de\nbloedsomloop van embryo’s\nstap 5: kruising van de uitgekomen haantjes met een niet-\ngemodificeerde hen\nstap 6: screening van de nakomelingen op de expressie van het\nGFP-gen\nOm PGC’s te selecteren waarin het genconstruct tot expressie is\ngekomen, werden alle behandelde PGC’s gekweekt in een speciaal\nvoedingsmedium (afbeelding 5, stap 3).",
+      "question_text": "Moet het voedingsmedium GFP bevatten? En moet het de gifstof\npuromycine bevatten?",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Antwoord: B",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Antwoord: B",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2023-1-q12",
+      "exam_id": "vwo-biologie-2023-1",
+      "question_number": 12,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen",
+        "dna",
+        "kruising"
+      ],
+      "group_title": "De kip als draagmoeder",
+      "intro_text": "GFP puromycine\nA niet niet\nB niet wel\nC wel niet\nD wel wel\nDe onderzoekers wilden vervolgens aantonen dat de TALEN-eiwitten het\ngenconstruct op de juiste plaats in het DDX4-gen hadden aangebracht.\nDaarvoor isoleerden ze het DNA uit een aantal transgene PGC’s uit stap 3\nen knipten het DNA met het restrictie-enzym Mfe1. In afbeelding 6 zijn de\nknipplaatsen van het enzym Mfe1 in het DDX4-gen weergegeven.\nafbeelding 6\nVervolgens werden de DNA-fragmenten met het genconstruct en de DNA-\nfragmenten zonder het genconstruct gesorteerd op lengte door middel van\ngel-elektroforese. Als controle werden niet-gemodificeerde PGC’s\ngebruikt. Het resultaat is te zien in afbeelding 7.\nafbeelding 7\nDe onderzoekers concludeerden dat het genconstruct op de juiste plaats\nwas ingebouwd.",
+      "question_text": "Licht toe hoe deze conclusie kan worden getrokken aan de hand van de\ngel in afbeelding 7.\nDe transgene hennetjes die ontstonden uit de kruising (afbeelding 5,\nstap 6) bleken geen eicellen te ontwikkelen en zijn dus onvruchtbaar.\nHiermee werd aangetoond dat de methode werkt.\nDe transgene haantjes die ontstonden uit deze kruising, kunnen worden\ngekruist met een wild-type hen om een volgende generatie onvruchtbare\nhennetjes te produceren.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2023-1/fig-p09-02.png",
+        "/exam-assets/vwo-biologie-2023-1/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Uit het antwoord moet blijken dat in de gemodificeerde PGC’s het fragment",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Uit het antwoord moet blijken dat in de gemodificeerde PGC’s het fragment\nvan 9,3 kb / het bovenste bandje aanwezig is.\nOpmerking\nAls de kandidaat antwoordt dat het betreffende fragment/bandje bij de\nmannetjes aanwezig is, het scorepunt toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2023-1-q13",
+      "exam_id": "vwo-biologie-2023-1",
+      "question_number": 13,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen",
+        "kruising",
+        "genotype"
+      ],
+      "group_title": "De kip als draagmoeder",
+      "intro_text": null,
+      "question_text": "- Maak van deze laatste kruising een kruisingstabel. Gebruik daarbij Z–\nvoor het Z-chromosoom met het normale DDX4-gen, en Z+ voor het\nZ-chromosoom met het gemodificeerde DDX4-gen.\n- Omcirkel in de tabel het genotype van de onvruchtbare hennetjes.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "voor een juiste kruisingstabel",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "voor het genotype van de onvruchtbare hennetjes omcirkeld",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een juist antwoord:\nOpmerkingen\n- Als de kandidaat uitgaat van mannetjes met genotype Z+Z+ (die\nonvruchtbaar zijn), het eerste scorepunt niet toekennen.\n- Als de kandidaat het genotype van de vrouwtjes aanduidt met Z+– en\nZ––, dit niet fout rekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2023-1-q14",
+      "exam_id": "vwo-biologie-2023-1",
+      "question_number": 14,
+      "subject": "Biologie",
+      "topic": "Voortplanting",
+      "subtopics": [
+        "eicel",
+        "embryo"
+      ],
+      "group_title": "De kip als draagmoeder",
+      "intro_text": "De onvruchtbare hennen kunnen dienen als ‘draagmoeder’ voor kuikens\ndie genetisch niet van hen zijn. Zo zouden hennen van het veel-\nvoorkomende ras barnevelder gebruikt kunnen worden om kuikens van\nhet zeldzame ras Rumpless Game voort te brengen.\nMet de beschreven techniek zou een barnevelder hen eicellen kunnen\nvormen die genetisch van het Rumpless Game-ras zijn.\nOm dit te bereiken moeten PGC’s van Rumpless Game-embryo’s worden\ningebracht bij een vrouwelijk barnevelder embryo.",
+      "question_text": "Zullen de PGC’s van Rumpless Game-embryo’s transgeen of niet-\ntransgeen zijn? En het vrouwelijke barnevelder embryo?",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Antwoord: C",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Antwoord: C\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2023-1-q15",
+      "exam_id": "vwo-biologie-2023-1",
+      "question_number": 15,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen",
+        "genotype"
+      ],
+      "group_title": "De kip als draagmoeder",
+      "intro_text": "PGC’s Rumpless Game vrouwelijk barnevelder embryo\nA transgeen transgeen\nB transgeen niet-transgeen\nC niet-transgeen transgeen\nD niet-transgeen niet-transgeen\nDe onderzoekers willen PGC’s van zeldzame kippenrassen opslaan als\neen ‘frozen aviary’ (bevroren volière), die is te vergelijken met de\nzaadbanken van plantenrassen.",
+      "question_text": "Beschrijf wat het belang kan zijn van deze frozen aviary.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "voorbeelden van een juist antwoord:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeelden van een juist antwoord:\n- Zo hou je een grote variatie aan genotypen in stand.\n- Zo kan je voorkomen dat rassen uitsterven.\n- Zo kan je op verzoek extra nakomelingen van zeldzame kippenrassen\nverkrijgen.\nOpmerking\nAls de kandidaat het woord ‘soort’ gebruikt in plaats van ‘ras’, geen\nscorepunt toekennen.\nKoorts en ziek zijn",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2023-1-q16",
+      "exam_id": "vwo-biologie-2023-1",
+      "question_number": 16,
+      "subject": "Biologie",
+      "topic": "Celbiologie & Stofwisseling",
+      "subtopics": [
+        "cel",
+        "enzym"
+      ],
+      "group_title": "Koorts en ziek zijn",
+      "intro_text": "Australische wetenschappers hebben onderzocht hoe cellen tegengaan\ndat schade optreedt door koorts.\nAls bij de mens de lichaamstemperatuur (kerntemperatuur) ten gevolge\nvan een infectie boven 38,3 °C stijgt, wordt dat koorts genoemd.\nKoorts begint met een verhoging van de normtemperatuur in de\nhypothalamus. Die verhoging kan worden veroorzaakt door macrofagen\nals zij in reactie op ziekteverwekkers bepaalde stoffen (pyrogenen)\nafgeven. Een voorbeeld van zo’n pyrogeen is interleukine-1 (IL-1).\nAfbeelding 1 laat zien hoe IL-1 in de hypothalamus een reactie in de\ntemperatuurgevoelige neuronen veroorzaakt.\nafbeelding 1\n1 IL-1 bindt aan een IL-1-receptor op een endotheelcel.\n2 IRAK en MyD88 activeren een reeks aan enzymatische omzettingen.\n3 Er komt een grote hoeveelheid arachidonzuur vrij.\n4 Cyclo-oxygenase zet arachidonzuur om in PGE2.\n5 PGE2 bindt aan een PGE2-receptor op een gliacel.\n6 De gliacel geeft cAMP af.\n7 Het temperatuurgevoelig neuron geleidt impulsen naar het\ntemperatuurcentrum.\nOver de rol van de stoffen in de celcommunicatie in afbeelding 1 worden\nde volgende uitspraken gedaan:\n1 Activatie van IRAK en MyD88 zet een signaalcascade in gang.\n2 Arachidonzuur is het substraat van cyclo-oxygenase.\n3 PGE2 is een second messenger.",
+      "question_text": "Schrijf de nummers 1, 2 en 3 onder elkaar en noteer erachter of de\nbetreffende uitspraak juist of onjuist is.\nDe stijging van de temperatuur bij koorts en de daling na afloop zijn\nschematisch weergegeven in afbeelding 2. Twee perioden zijn\naangegeven met de letters a en b. Op twee tijdstippen, aangegeven met\npijltjes, treden veranderingen op in de instelling van de normtemperatuur\nin de hypothalamus.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2023-1/fig-p11-01.png",
+        "/exam-assets/vwo-biologie-2023-1/fig-p11-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "1 juist",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "1 juist\n2 juist\n3 onjuist\nindien drie nummers correct 2\nindien twee nummers correct 1\nindien minder dan twee nummers correct 0",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2023-1-q17",
+      "exam_id": "vwo-biologie-2023-1",
+      "question_number": 17,
+      "subject": "Biologie",
+      "topic": "Regeling & Waarneming (Zenuwstelsel/Hormonen)",
+      "subtopics": [
+        "hormoon",
+        "oog",
+        "oor"
+      ],
+      "group_title": "Koorts en ziek zijn",
+      "intro_text": "afbeelding 2\nIn de perioden a en b vinden processen plaats die de kerntemperatuur\nbeïnvloeden:\n1 toename van de zweetproductie\n2 verhoogde afgifte van schildklierhormoon\n3 verwijding van de bloedvaten van de huid",
+      "question_text": "Schrijf de nummers 1, 2 en 3 onder elkaar en noteer erachter of het\nbetreffende proces bijdraagt aan de verandering van de kerntemperatuur\ntijdens periode a of tijdens periode b.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2023-1/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "1 periode b",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "1 periode b\n2 periode a\n3 periode b\nindien drie nummers correct 2\nindien twee nummers correct 1\nindien minder dan twee nummers correct 0",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2023-1-q18",
+      "exam_id": "vwo-biologie-2023-1",
+      "question_number": 18,
+      "subject": "Biologie",
+      "topic": "Afweer & Gezondheid",
+      "subtopics": [
+        "antistof",
+        "t-cel"
+      ],
+      "group_title": "Koorts en ziek zijn",
+      "intro_text": "Enkele effecten van koorts zijn:\n1 toename van de differentiatie van cytotoxische T-cellen\n2 verhoging van de activiteit van fagocyten\n3 verhoging van de activiteit van natural-killercellen (NK-cellen)\n4 verhoging van de productie van antistoffen",
+      "question_text": "Schrijf de nummers 1 tot en met 4 onder elkaar en noteer erachter of het\nbetreffende effect onderdeel is van het aangeboren (aspecifieke)\nafweersysteem of van het verworven (specifieke) afweersysteem.\nLangdurig hoge koorts is schadelijk voor het lichaam.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "1 verworven / specifieke",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "1 verworven / specifieke\n2 aangeboren / aspecifieke\n3 aangeboren / aspecifieke\n4 verworven / specifieke\nindien vier nummers correct 2\nindien drie nummers correct 1\nindien minder dan drie nummers correct 0\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2023-1-q19",
+      "exam_id": "vwo-biologie-2023-1",
+      "question_number": 19,
+      "subject": "Biologie",
+      "topic": "Celbiologie & Stofwisseling",
+      "subtopics": [
+        "cel",
+        "enzym",
+        "eiwitsynthese"
+      ],
+      "group_title": "Koorts en ziek zijn",
+      "intro_text": null,
+      "question_text": "Verklaar hoe hoge koorts leidt tot celschade.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2023-1/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "voorbeelden van een juist antwoord:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeelden van een juist antwoord:\n- De eiwitten denatureren.\n- Enzymen raken beschadigd.\n- Er ontstaan meer schadelijke zuurstofradicalen.\n- Membranen raken beschadigd.\n- Er is een afname van de eiwitsynthese.\n- Enzymen werken minder goed.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2023-1-q20",
+      "exam_id": "vwo-biologie-2023-1",
+      "question_number": 20,
+      "subject": "Biologie",
+      "topic": "Regeling & Waarneming (Zenuwstelsel/Hormonen)",
+      "subtopics": [
+        "terugkoppeling",
+        "oor"
+      ],
+      "group_title": "Koorts en ziek zijn",
+      "intro_text": "De Australische wetenschappers ontdekten dat bij temperatuurverhoging\nde productie van het eiwit RBM3 in macrofagen wordt verlaagd. RBM3\nremt normaal gesproken de aanmaak van temperatuurgevoelige micro-\nRNA’s (thermo-miRNA’s). Thermo-miRNA’s veroorzaken RNA-\ninterferentie in het cytoplasma en remmen zo de productie van\npyrogenen.\nUit de resultaten van dit onderzoek kan een terugkoppelingssysteem\nafgeleid worden.\nIn afbeelding 3 is dit terugkoppelingssysteem gedeeltelijk weergegeven.\nafbeelding 3\nIn afbeelding 3 zijn vier plaatsen genummerd.",
+      "question_text": "Schrijf de nummers 1 tot en met 4 onder elkaar en noteer erachter of op\nde betreffende plaats in de regelkring stimulering (+) of remming (–)\noptreedt.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2023-1/fig-p13-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "1 stimulering / +",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "1 stimulering / +\n2 remming / -\n3 remming / -\n4 remming / -\nindien vier nummers correct 2\nindien drie nummers correct 1\nindien minder dan drie nummers correct 0",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2023-1-q21",
+      "exam_id": "vwo-biologie-2023-1",
+      "question_number": 21,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen"
+      ],
+      "group_title": "Koorts en ziek zijn",
+      "intro_text": "De thermo-miRNA’s grijpen in op de productie van pyrogenen.",
+      "question_text": "Op welk moment grijpen de thermo-miRNA’s in?",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Antwoord: B",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Antwoord: B\nSorghum als alternatief voor mais",
+      "is_multiple_choice": true,
+      "options": [
+        "A tussen transcriptie en splicing",
+        "B tussen splicing en translatie",
+        "C tussen translatie en eiwitvouwing"
+      ],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2023-1-q22",
+      "exam_id": "vwo-biologie-2023-1",
+      "question_number": 22,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen"
+      ],
+      "group_title": "Sorghum als alternatief voor mais",
+      "intro_text": "In Nederland wordt afbeelding 1\nsnijmais op grote schaal\ngeteeld als veevoer.\nOnderzoekers bekijken of\nde problemen die\nsamenhangen met de\ngrootschalige teelt van\nmais kunnen worden\nvermeden door de\nintroductie van sorghum\n(afbeelding 1).\nEen van de problemen bij maisteelt is de maisstengelboorder, de rups van\nde nachtvlinder Ostrinia nubilalis. Deze rups vreet gangen in de stengels\nen kolfstelen van de maisplanten, met als gevolg uitgeholde en geknikte\nstengels en een verminderde groei van de maiskolven.\nDe maisstengelboorder komt oorspronkelijk uit Zuid-Europa. Vanaf het\nbegin van de twintigste eeuw komt hij voor in Noord-Amerika, en sinds\n2010 wordt hij ook in Nederlandse maisvelden waargenomen.\nDe maisstengelboorder wordt in Noord-Amerika als exoot beschouwd,\nmaar in Nederland niet.",
+      "question_text": "Geef een argument waarom de maisstengelboorder in Nederland niet als\nexoot wordt beschouwd.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2023-1/fig-p14-02.png",
+        "/exam-assets/vwo-biologie-2023-1/fig-p14-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Uit het antwoord moet blijken dat de maisstengelboorder op eigen kracht /",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Uit het antwoord moet blijken dat de maisstengelboorder op eigen kracht /\ndoor migratie / door klimaatverandering in Nederland is gekomen.\nOpmerking\nAls de kandidaat antwoordt dat de soort zich nog niet heeft gevestigd of\ndat de soort als dwaalgast aanwezig is, het scorepunt toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2023-1-q23",
+      "exam_id": "vwo-biologie-2023-1",
+      "question_number": 23,
+      "subject": "Biologie",
+      "topic": "Regeling & Waarneming (Zenuwstelsel/Hormonen)",
+      "subtopics": [
+        "oor"
+      ],
+      "group_title": "Sorghum als alternatief voor mais",
+      "intro_text": "De vraat van de maisstengelboorder leidt ertoe dat de schimmel Fusarium\ngraminearum gemakkelijk maisplanten kan infecteren. De\nschimmelinfectie heeft tot gevolg dat de maiskolven zich niet volledig\nontwikkelen. Bovendien kunnen maisstengelboorders zich sneller\nontwikkelen in maisplanten die geïnfecteerd zijn met F. graminearum.",
+      "question_text": "Noteer welk type afweer door de maisstengelboorder wordt verminderd.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2023-1/fig-p14-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "fysische/mechanische (afweer)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "fysische/mechanische (afweer)\nOpmerking\nAls de kandidaat aspecifieke of aangeboren (afweer) noteert, het\nscorepunt toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2023-1-q24",
+      "exam_id": "vwo-biologie-2023-1",
+      "question_number": 24,
+      "subject": "Biologie",
+      "topic": "Ecologie & Duurzaamheid",
+      "subtopics": [
+        "symbiose"
+      ],
+      "group_title": "Sorghum als alternatief voor mais",
+      "intro_text": null,
+      "question_text": "Noteer de naam van de vorm van symbiose tussen de maisstengelboorder\nen F. graminearum.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2023-1/fig-p14-02.png",
+        "/exam-assets/vwo-biologie-2023-1/fig-p14-03.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "mutualisme",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "mutualisme\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2023-1-q25",
+      "exam_id": "vwo-biologie-2023-1",
+      "question_number": 25,
+      "subject": "Biologie",
+      "topic": "Regeling & Waarneming (Zenuwstelsel/Hormonen)",
+      "subtopics": [
+        "oog",
+        "oor"
+      ],
+      "group_title": "Sorghum als alternatief voor mais",
+      "intro_text": "Onderzoekers van het Louis Bolk Instituut onderzochten of sorghum\n(Sorghum bicolor) een geschikt alternatief is voor mais. Op een aantal\nproefvelden werden mais en twee sorghumrassen geteeld.\nVan de geoogste gewassen werden het versgewicht per hectare en het\ndroge-stofgehalte (ds) bepaald (tabel 1), zodat de productie van droge\nstof per hectare kon worden berekend.\ntabel 1\ndroge-\nversgewicht\nstofgehalte\n(ton/ha)\n(g/kg)\nmais 44,6 354\nsorghum HHD2 63,2 315\nsorghum C7 62,5 341\nEen van de twee sorghumrassen produceert per hectare veel meer droge\nstof dan mais.",
+      "question_text": "Bereken van het meest productieve sorghumras hoeveel meer droge stof\nper ha dit ras oplevert ten opzichte van mais. Noteer je berekening.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2023-1/fig-p15-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "voor de juiste gegevens van mais en sorghum C7 geselecteerd",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "voor een juiste berekening (op basis van de geselecteerde gegevens) met de bijbehorende uitkomst",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeelden van een juiste berekening:\n- opbrengst mais per ha 44,6 × 354 / 1000 = 15,8 ton\nopbrengst sorghum C7 per ha: 62,5 × 341 / 1000 = 21,3 ton\nverschil: 5,5 ton\n- (62500 × 341 / 1000) - (44600 × 354 / 1000) = 5524 kg\nOpmerking\nAls de kandidaat antwoordt dat sorghum C7 1,35 keer zoveel of 35 % meer\ndroge-stof-productie heeft in plaats van het verschil te benoemen, dit niet\nfout rekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2023-1-q26",
+      "exam_id": "vwo-biologie-2023-1",
+      "question_number": 26,
+      "subject": "Biologie",
+      "topic": "Celbiologie & Stofwisseling",
+      "subtopics": [
+        "dissimilatie"
+      ],
+      "group_title": "Sorghum als alternatief voor mais",
+      "intro_text": "De onderzoekers bepaalden ook hoeveel procent van de droge stof van\nmais en van sorghum door het verteringsstelsel van runderen kan worden\ngeresorbeerd (VCOS: verteringscoëfficiënt van de organische stof,\ntabel 2).\ntabel 2\nVCOS\n(%)\nmais 76\nsorghum HHD2 75,3\nsorghum C7 73,8\nDe energie die via voeding is ingenomen (I) is op te delen in drie\nenergiestromen: P (productiviteit), F (energieverlies in de vorm van feces)\nen R (energieverlies door dissimilatie).",
+      "question_text": "Welk energiestroomschema past bij runderen die met sorghum C7\ngevoerd zijn?\nA B\nC D\nBehalve de hogere opbrengst hebben de sorghumrassen nog een\nvoordeel ten opzichte van mais: de melkproductie en vleesproductie van\nrunderen die met sorghum gevoerd worden, nemen toe. Dit is te verklaren\ndoor het hogere percentage eiwitten in sorghum (tabel 3).",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2023-1/fig-p15-02.png",
+        "/exam-assets/vwo-biologie-2023-1/fig-p15-03.png",
+        "/exam-assets/vwo-biologie-2023-1/fig-p16-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Antwoord: B",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Antwoord: B",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2023-1-q27",
+      "exam_id": "vwo-biologie-2023-1",
+      "question_number": 27,
+      "subject": "Biologie",
+      "topic": "Ecologie & Duurzaamheid",
+      "subtopics": [
+        "klimaat"
+      ],
+      "group_title": "Sorghum als alternatief voor mais",
+      "intro_text": "tabel 3\neiwit\n(g/kg ds*)\nmais 71\nsorghum HHD2 76\nsorghum C7 77\n* ds = droge stof\nIn het spijsverteringsstelsel van runderen leven de micro-organismen van\nkoolhydraten uit het voer. Hierbij ontstaat methaan (afbeelding 2).\nafbeelding 2\nDe omzetting door methaanbacteriën leidt ertoe dat de rundveeteelt een\nsterke bijdrage levert aan klimaatverandering.",
+      "question_text": "Verklaar hoe methaan bijdraagt aan klimaatverandering.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Uit het antwoord moet blijken dat methaan een broeikasgas is / dat",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Uit het antwoord moet blijken dat methaan een broeikasgas is / dat\nmethaan in de atmosfeer zorgt voor reflectie van warmte(straling) naar de\naarde.\nOpmerking\nAls de kandidaat antwoordt dat methaan wordt omgezet in CO2, het\nscorepunt niet toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2023-1-q28",
+      "exam_id": "vwo-biologie-2023-1",
+      "question_number": 28,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen"
+      ],
+      "group_title": "Sorghum als alternatief voor mais",
+      "intro_text": "Mogelijk zou het gebruik van sorghum als veevoer in plaats van mais,\nkunnen leiden tot een verlaging van de uitstoot van methaan door\nrunderen.",
+      "question_text": "Verklaar hoe gebruik van sorghum als veevoer kan leiden tot\nvermindering van de uitstoot van methaan door een rund.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Uit het antwoord moet blijken dat (doordat sorghum relatief meer eiwit",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Uit het antwoord moet blijken dat (doordat sorghum relatief meer eiwit\nbevat) het dier minder voer hoeft te krijgen / er minder koolhydraten\ngegeten worden die kunnen worden omgezet in methaan (waardoor de\nmethaanuitstoot afneemt).\nVergiftigen pijlgifkikkers zichzelf niet?",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2023-1-q29",
+      "exam_id": "vwo-biologie-2023-1",
+      "question_number": 29,
+      "subject": "Biologie",
+      "topic": "Regeling & Waarneming (Zenuwstelsel/Hormonen)",
+      "subtopics": [
+        "neuron",
+        "oor"
+      ],
+      "group_title": "Vergiftigen pijlgifkikkers zichzelf niet?",
+      "intro_text": "Pijlgifkikkers gebruiken gif als verdediging tegen predatoren. Rebecca\nTarvin van de University of Texas onderzocht hoe het komt dat de kikkers\nzichzelf niet vergiftigen.\nAls een pijlgifkikkertje zoals Epipedobates tricolor afbeelding 1\n(afbeelding 1) belaagd wordt, scheiden gifklieren\nin de huid een dodelijk neurotoxine uit. Een\nveelvoorkomend neurotoxine bij pijlgifkikkers is\nepibatidine.\nIn het lichaam van een predator bindt epibatidine\naan de acetylcholine-receptoren op het postsynaptisch membraan van\nneuronen. Net als acetylcholine veroorzaakt epibatidine het openen van\nNa+-kanaaltjes.\nOver de invloed van epibatidine op het postsynaptisch neuron worden de\nvolgende uitspraken gedaan:\n1 Door binding van epibatidine aan de receptor wordt de\ndrempelpotentiaal verlaagd.\n2 Door binding van epibatidine aan de receptor treedt depolarisatie op.\n3 Epibatidine werkt als antagonist van acetylcholine.",
+      "question_text": "Schrijf de nummers 1, 2 en 3 onder elkaar en noteer erachter of de\nbetreffende uitspraak juist of onjuist is.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2023-1/fig-p17-02.png",
+        "/exam-assets/vwo-biologie-2023-1/fig-p17-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "1 onjuist",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "1 onjuist\n2 juist\n3 onjuist\nindien drie nummers correct 2\nindien twee nummers correct 1\nindien minder dan twee nummers correct 0\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2023-1-q30",
+      "exam_id": "vwo-biologie-2023-1",
+      "question_number": 30,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen",
+        "mutatie",
+        "evolutie"
+      ],
+      "group_title": "Vergiftigen pijlgifkikkers zichzelf niet?",
+      "intro_text": "In vergelijking met binding van acetylcholine blijven bij binding van\nepibatidine de Na+-kanaaltjes in de synaps veel langer openstaan, zelfs\nbij zeer lage concentraties.",
+      "question_text": "Geef een mogelijke verklaring waardoor de Na+-kanaaltjes langer open\nblijven staan in aanwezigheid van epibatidine.\nDe onderzoeksgroep van Tarvin vergeleek de genen die coderen voor de\nacetylcholine-receptoren van verschillende soorten kikkers met die van de\nmens. De onderzoekers vonden bij de kikkers verschillende puntmutaties\ndie mogelijk ongevoeligheid voor epibatidine veroorzaken.\nIn afbeelding 2 is naast een cladogram de aminozuurvolgorde\nweergegeven van een deel van de humane acetylcholine-receptor. Bij\nkikkers zijn in de loop van de evolutie mutaties opgetreden die hebben\ngeleid tot verschillende varianten van de acetylcholine-receptor, onder\nandere FCAI en LCAI. Bij de kikkers zijn alleen de aminozuren\nweergegeven die verschillen van die bij de mens.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2023-1/fig-p17-02.png",
+        "/exam-assets/vwo-biologie-2023-1/fig-p18-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "voorbeelden van een juist antwoord:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeelden van een juist antwoord:\n- Epibatidine bindt sterker aan de receptor.\n- Epibatidine blijft langer aan de receptor gebonden.\n- Er is geen enzym dat epibatidine afbreekt.\n- Er is geen transportenzym dat epibatidine afvoert.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2023-1-q31",
+      "exam_id": "vwo-biologie-2023-1",
+      "question_number": 31,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen",
+        "evolutie"
+      ],
+      "group_title": "Vergiftigen pijlgifkikkers zichzelf niet?",
+      "intro_text": "afbeelding 2\nTarvin beweert dat sommige veranderingen van de receptor door\nconvergente evolutie zijn ontstaan. Dit wil zeggen dat dezelfde adaptaties\nonafhankelijk van elkaar zijn ontstaan.",
+      "question_text": "Bij welke aminozuurveranderingen (afbeelding 2) is er waarschijnlijk\nsprake geweest van convergente evolutie?",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2023-1/fig-p18-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Antwoord: A",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Antwoord: A",
+      "is_multiple_choice": true,
+      "options": [
+        "A S → C in Dendrobates sylvaticus en Ameerega parvula",
+        "B A → V in Ameerega parvula en Ameerega bilinguis",
+        "C Y → H in Epipedobates tricolor en Dendrobates sylvaticus"
+      ],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2023-1-q32",
+      "exam_id": "vwo-biologie-2023-1",
+      "question_number": 32,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen",
+        "mutatie"
+      ],
+      "group_title": "Vergiftigen pijlgifkikkers zichzelf niet?",
+      "intro_text": "Om aan te tonen dat de mutaties bij pijlgifkikkers verantwoordelijk zijn\nvoor de epibatidine-ongevoeligheid, bouwden de onderzoekers deze\nmutaties in het gen voor de humane acetylcholine-receptor in. Zo maakten\nze een FCAI-variant en een LCAI-variant.",
+      "question_text": "- Noteer welke aminozuurveranderingen er moeten worden aangebracht\nin de humane acetylcholine-receptor om de FCAI-variant te verkrijgen.\n- Noteer het minimale aantal nucleotiden dat in totaal veranderd moet\nworden in de coderende streng van het gen voor de receptor om deze\naminozuurveranderingen te bewerkstelligen.\nDe onderzoekers analyseerden de gevoeligheid voor acetylcholine en\nvoor epibatidine van de humane receptor, van de FCAI-variant en van de\nLCAI-variant. Ze bouwden de genen voor deze receptoren in\nverschillende cellen in en bepaalden vervolgens de mate van\ndepolarisatie van deze cellen bij verschillende concentraties acetylcholine\nen epibatidine. In afbeelding 3 is deze respons weergegeven als\npercentage van de maximale respons op acetylcholine van de humane\nreceptor.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2023-1/fig-p18-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "ser(ine)  cys(teïne); tyr(osine)  his(tidine)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Overige deelstappen / completeren van de uitwerking",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- S  C; Y  H (1p)\n- twee (veranderingen) (1p)\nOpmerking\nHet scorepunt voor de tweede deelvraag alleen toekennen als het gegeven\nantwoord past bij het antwoord op de eerste deelvraag.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2023-1-q33",
+      "exam_id": "vwo-biologie-2023-1",
+      "question_number": 33,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen",
+        "mutatie"
+      ],
+      "group_title": "Vergiftigen pijlgifkikkers zichzelf niet?",
+      "intro_text": "afbeelding 3\nOver de resultaten die zijn weergegeven in de diagrammen van\nafbeelding 3 worden de volgende uitspraken gedaan:\n1 Bij cellen met een humane receptor is de respons op acetylcholine\nsterker dan die op een gelijke concentratie epibatidine.\n2 De humane receptor is gevoeliger voor epibatidine dan de FCAI-\nvariant en de LCAI-variant.\n3 De FCAI-mutatie vermindert de gevoeligheid voor acetylcholine.",
+      "question_text": "Schrijf de nummers 1, 2 en 3 onder elkaar en noteer erachter of de\nbetreffende uitspraak juist of onjuist is.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2023-1/fig-p19-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "1 onjuist",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "1 onjuist\n2 juist\n3 juist\nindien drie nummers correct 2\nindien twee nummers correct 1\nindien minder dan twee nummers correct 0\nFosfor in een lekkende kringloop",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2023-1-q34",
+      "exam_id": "vwo-biologie-2023-1",
+      "question_number": 34,
+      "subject": "Biologie",
+      "topic": "Regeling & Waarneming (Zenuwstelsel/Hormonen)",
+      "subtopics": [
+        "oog",
+        "oor"
+      ],
+      "group_title": "Fosfor in een lekkende kringloop",
+      "intro_text": "Onderzoekers van de Universiteit Twente hebben in samenwerking met\nandere wetenschappers de wereldwijde kringloop van het element fosfor\nin kaart gebracht. Ze ontdekten dat de hoeveelheid fosfor die in het\noppervlaktewater terechtkomt op veel plaatsen te hoog is.\nHet element fosfor (P) komt vrij bij verwering van gesteente en wordt\ngewonnen in fosfaatmijnen. Fosfor kan in de vorm van fosfaat door\nplanten worden opgenomen. Een deel van de fosforverbindingen die in\nhet water terechtkomen, slaat neer en kan op de lange termijn weer\nonderdeel worden van gesteente. In afbeelding 1 is de fosforkringloop\nvereenvoudigd weergegeven.\nafbeelding 1\nFosfaat wordt opgenomen door planten.",
+      "question_text": "Via welk type vaten komt het opgenomen fosfaat terecht bij cellen waar\nhet wordt ingebouwd in een organische stof? En hoe wordt het proces\ngenoemd waarbij deze organische stof wordt gevormd?",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2023-1/fig-p20-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Antwoord: D",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Antwoord: D",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2023-1-q35",
+      "exam_id": "vwo-biologie-2023-1",
+      "question_number": 35,
+      "subject": "Biologie",
+      "topic": "Celbiologie & Stofwisseling",
+      "subtopics": [
+        "chloroplast",
+        "atp"
+      ],
+      "group_title": "Fosfor in een lekkende kringloop",
+      "intro_text": "type vaten proces\nA bastvaten koolstofassimilatie\nB bastvaten voortgezette assimilatie\nC houtvaten koolstofassimilatie\nD houtvaten voortgezette assimilatie\nFosfor is onderdeel van verschillende organische stoffen die deel\nuitmaken van de lichtreactie en de donkerreactie in chloroplasten.",
+      "question_text": "Noteer de twee fosforhoudende stoffen die ontstaan bij de lichtreactie én\nworden gebruikt in de donkerreactie.\nIn afbeelding 2 is een grote mondiale stroom van fosfor weergegeven.\nVoor de productie van kunstmest wordt gebruikgemaakt van fosfaaterts uit\nChina. Deze kunstmest wordt onder andere gebruikt op sojaplantages in\nBrazilië. Een groot deel van de soja die daar geproduceerd wordt, komt in\nNederland terecht als varkensvoer. Varkensvlees uit Nederland wordt\ngeëxporteerd naar China.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2023-1/fig-p21-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "NADPH én ATP",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "NADPH én ATP\nOpmerking\nAls de kandidaat NADPH2 noteert in plaats van NADPH, dit niet fout\nrekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2023-1-q36",
+      "exam_id": "vwo-biologie-2023-1",
+      "question_number": 36,
+      "subject": "Biologie",
+      "topic": "Regeling & Waarneming (Zenuwstelsel/Hormonen)",
+      "subtopics": [
+        "oog",
+        "oor"
+      ],
+      "group_title": "Fosfor in een lekkende kringloop",
+      "intro_text": "afbeelding 2",
+      "question_text": "Leg uit aan de hand van afbeelding 2 hoe in Nederland een verhoogd\nfosfaatgehalte van het oppervlaktewater kan ontstaan.\nOmdat de hoeveelheid fosfaaterts beperkt is, werd enkele jaren geleden\neen tekort aan fosfaat voorspeld. Uit berekeningen van de Wageningen\nUniversiteit blijkt echter dat het meevalt: in West-Europa zal de\nfosfaatopname door gewassen weliswaar tot 2050 licht stijgen, maar de\nbenodigde fosfaatbemesting daalt (afbeelding 3).",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "door de geïmporteerde soja / door het geïmporteerde varkensvoer in Nederland een toename ontstaat aan (organische) fosfor(verbindingen)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(door gebruik in de landbouw) fosfaat/fosforverbindingen uit de urine/mest/uitwerpselen van de varkens kan/kunnen uitspoelen (naar het oppervlaktewater)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Uit het antwoord moet blijken dat\nOpmerking\nAls de kandidaat alleen antwoordt dat fosfor via menselijke consumptie en\nhet riool in het oppervlaktewater terechtkomt, het 2e scorepunt niet\ntoekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2023-1-q37",
+      "exam_id": "vwo-biologie-2023-1",
+      "question_number": 37,
+      "subject": "Biologie",
+      "topic": "Regeling & Waarneming (Zenuwstelsel/Hormonen)",
+      "subtopics": [
+        "oor"
+      ],
+      "group_title": "Fosfor in een lekkende kringloop",
+      "intro_text": "afbeelding 3",
+      "question_text": "Noteer een mogelijke oorzaak waardoor er toch een afname van de\nbenodigde fosfaatbemesting kan zijn ondanks de toenemende\nfosfaatopname.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2023-1/fig-p22-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "voorbeelden van een juist antwoord:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeelden van een juist antwoord:\n- De fosfaatbemesting wordt efficiënter (bijvoorbeeld door het tijdstip van\nbemesting beter af te stemmen op de groeiperiode van het gewas).\n- De bodem is verrijkt met fosfaat (door fosfaatbemesting in het\nverleden).\n- Door veredeling zijn planten beter in staat het beschikbare fosfaat uit\nde bodem op te nemen.\n- Er is een afname van de uitspoeling van fosfaat.\n- Er worden meer gewasresten op de akker achtergelaten.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2023-1-q38",
+      "exam_id": "vwo-biologie-2023-1",
+      "question_number": 38,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen"
+      ],
+      "group_title": "Fosfor in een lekkende kringloop",
+      "intro_text": "Het toegediende fosfaat kan in het oppervlaktewater terechtkomen en\nbijdragen aan algenbloei.\nHierover worden de volgende uitspraken gedaan:\n1 Fosfaat draagt alleen bij aan algenbloei als de fosfaatconcentratie in\nhet oppervlaktewater een beperkende factor voor de groei van algen\nis.\n2 Algenbloei treedt op als de maximumtolerantiegrens van algen voor\nfosfaat wordt overschreden.",
+      "question_text": "Welk van deze uitspraken is juist?",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2023-1/fig-p23-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Antwoord: B",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Antwoord: B",
+      "is_multiple_choice": true,
+      "options": [
+        "A geen van beide",
+        "B alleen 1",
+        "C alleen 2",
+        "D zowel 1 als 2 Om het fosfaatprobleem bij de bron aan te pakken moet de fosfaatbemesting worden beperkt en moet fosforhoudend afvalwater worden gezuiverd. Om de gevolgen van het probleem aan te pakken, zijn er andere methoden. Een voorbeeld hiervan is het verlagen van de fosfaatconcentratie van het oppervlaktewater, door slib met neergeslagen fosfaat te verwijderen uit sloten en kanalen. Een andere manier is de oogstmethode, waarbij waterplanten worden geoogst uit meren. Waterplanten nemen namelijk fosfaat op uit het water."
+      ],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2023-1-q39",
+      "exam_id": "vwo-biologie-2023-1",
+      "question_number": 39,
+      "subject": "Biologie",
+      "topic": "Voortplanting",
+      "subtopics": [
+        "lh",
+        "embryo"
+      ],
+      "group_title": "Fosfor in een lekkende kringloop",
+      "intro_text": "Onderzoekers willen weten in hoeverre waterplanten in staat zijn een\nhoge fosfaatconcentratie van het oppervlaktewater te verlagen.\nHiervoor ontwerpen ze een experiment. Ze hebben de beschikking over\neen aantal aangelegde vijvers die even groot en even diep zijn.",
+      "question_text": "Beschrijf de proefopzet van dit experiment. Geef aan:\n- waarin de behandeling van de vijvers overeenkomt;\n- waarin de behandeling van de vijvers verschilt;\n- welke metingen moeten worden gedaan.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2023-1/fig-p23-01.png",
+        "/exam-assets/vwo-biologie-2023-1/fig-p23-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Alle vijvers krijgen evenveel fosfaat toegediend / krijgen een gelijke concentratie fosfaat (en alle overige omstandigheden zijn gelijk)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er zijn vijvers met en vijvers zonder waterplanten / De vijvers verschillen in hoeveelheid (aangeplante) waterplanten",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In het water van elke vijver wordt (vooraf en) aan het eind van het experiment / regelmatig de concentratie (beschikbaar) fosfaat (in het water) gemeten",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "In de proefopzet worden de volgende aspecten omschreven:\nOpmerking\nAls de kandidaat alleen een meting van het fosfaatgehalte van de planten\nnoemt, het derde scorepunt niet toekennen.\n5 Aanleveren scores\nVerwerk de scores van de alfabetisch eerste vijf kandidaten per examinator in de\napplicatie Wolf. Cito gebruikt deze gegevens voor de analyse van de examens.\nOm de gegevens voor dit doel met Cito uit te wisselen dient u ze uiterlijk op 1 juni te\naccorderen.\nOok na 1 juni kunt u nog tot en met 13 juni gegevens voor Cito accorderen. Deze\ngegevens worden niet meer meegenomen in de hierboven genoemde analyses, maar\nworden wel meegenomen bij het genereren van de groepsrapportage.\nNa accordering voor Cito kunt u in Wolf de gegevens nog wijzigen om ze vervolgens vrij\nte geven voor het overleg met de externe corrector. Deze optie is relevant als u Wolf\nook gebruikt voor uitwisseling van de gegevens met de externe corrector.\ntweede tijdvak\nOok in het tweede tijdvak wordt de normering mede gebaseerd op door kandidaten\nbehaalde scores. Wissel te zijner tijd ook voor al uw tweede-tijdvak-kandidaten de\nscores uit met Cito via Wolf. Dit geldt niet voor de aangewezen vakken.\n6 Bronvermeldingen\nMaarten van der Weijden zwemt de Elfstedentocht\nafbeelding 1 Fotograaf: Klaas Jan van der Weij / Sportstation KJ - NOS - 20-8-2018\nafbeelding 2 De Stem. De verschrompelde voeten van Maarten van der Weijden na 55 uur zwemmen.\n© ANP\nafbeelding 3 Stichting Cito Instituut voor Toetsontwikkeling, 2023\nDe kip als draagmoeder\nafbeelding 1 Joshua Kittle / The Poultry Club\nafbeelding 2-4,6 Stichting Cito Instituut voor Toetsontwikkeling, 2023\nafbeelding 5 ei: Shutterstock: Chicken egg anatomy. Chicken egg structure on a white background.\nCross section of bird embryo inside egg; lotan.\nhaan en hen: Shutterstock: Kippen zetten vectorillustratie in kleur. Bruine en witte kip en\nhaan. Set voor mannelijke en vrouwelijke kippen; SunshineVector.\nkuikens: Shutterstock: Vector little realistic chicks isolated on white background; kostins\nafbeelding 7 Taylor et al. Efficient TALEN-mediated gene targeting of chicken primordial germ cells\nDevelopment. 2017 Mar 1; 144(5): 928–934.doi: 10.1242/dev.145367\nKoorts en ziek zijn\nafbeelding 1,2,3 Stichting Cito Instituut voor Toetsontwikkeling, 2023\nSorghum als alternatief voor mais\nafbeelding 1 Shutterstock: Close up field of Sorghum or Millet an important cereal crop; Singha\nSongsak P\nafbeelding 2 Stichting Cito Instituut voor Toetsontwikkeling, 2023\nVergiftigen pijlgifkikkers zichzelf niet?\nafbeelding 1 Shutterstock: Phantasmal poison frog - Epipedobates tricolor in front of a white\nbackground; Eric Isselee\nafbeelding 2,3 Stichting Cito Instituut voor Toetsontwikkeling, 2023\nFosfor in een lekkende kringloop\nafbeelding 1,3 Stichting Cito Instituut voor Toetsontwikkeling, 2023\nafbeelding 2 kunstmeststrooier: Shutterstock: Set of vector agricultural machinery; Hennadii H.\nsoja in varkensvoer: Shutterstock: Pink pigs feeding flat vector illustration. Livestock\nfarming, animal husbandry and breeding cartoon concept with outline. Meat production\nfarm. Hog, piglets eating isolated on white background; bsd studio.\nfosfaatmijn: Shutterstock: Set of construction equipment. Collection of silhouettes of\nworking equipment and cars. Black white vector illustration for children.; CloudyStock\neinde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": null
+}

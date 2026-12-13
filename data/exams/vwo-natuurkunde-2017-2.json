@@ -1,0 +1,1100 @@
+{
+  "id": "vwo-natuurkunde-2017-2",
+  "subject": "Natuurkunde",
+  "year": 2017,
+  "period": 2,
+  "title": "VWO Natuurkunde 2017 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 1.0,
+  "max_points": 75,
+  "source_url": "https://archief28.sitearchief.nl/archives/sitearchief/20230828000000/https://www.examenblad.nl/examen/natuurkunde-vwo-2/2017/vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-natuurkunde-2017-2-q01",
+      "exam_id": "vwo-natuurkunde-2017-2",
+      "question_number": 1,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "activiteit",
+        "kern"
+      ],
+      "group_title": "Rookmelder",
+      "intro_text": "Een rookmelder is een apparaat dat rook kan figuur 1\ndetecteren. Zie figuur 1. Zodra er rook in het\napparaat komt, gaat een alarmsignaal af.\nEr bestaan rookmelders die americium-241\nbevatten. In figuur 2 is het kernreactieproces van\nhet ontstaan van americium-241 schematisch\nweergegeven in zes stappen.",
+      "question_text": "Geef de kernreactievergelijkingen figuur 2\nvan de eerste en de zesde stap van U-238 naar Am-241\nin het ontstaansproces van\n243\namericium-241.\nA\n242\nBij de fabricage van de\nrookmelder is de activiteit van 241\nhet gebruikte americium-241\ngelijk aan 37 kBq. 240",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2017-2/fig-p02-01.png",
+        "/exam-assets/vwo-natuurkunde-2017-2/fig-p02-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat in de eerste reactie een neutron links van de pijl staat",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat in de tweede reactie een elektron rechts van de pijl staat",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "elementsymbolen juist en massagetallen en nucleonen links en rechts gelijk in beide vergelijkingen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n238 U+ n 1 → 239 U\n92 0 92\n241 Pu → 241 Am+ 0 e\n94 95 - 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-2-q02",
+      "exam_id": "vwo-natuurkunde-2017-2",
+      "question_number": 2,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "massa"
+      ],
+      "group_title": "Rookmelder",
+      "intro_text": null,
+      "question_text": "Bereken de massa van het 239\namericium-241 dat de\nrookmelder bij fabricage bevat. 238",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2017-2/fig-p02-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van A = N",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "opzoeken van de halveringstijd",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat m = N ⋅ 241 u ⋅",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: m = 2,9 10 ⋅ - 10 kg\nvoorbeeld van een berekening:\nln2\nEr geldt: A = N.\nt 1\n2\n3 ln 2\nInvullen levert: 37 10 ⋅ = 432 365 24 3600 N.\n⋅ ⋅ ⋅\nDit levert: N = 7,27 10 ⋅ 14 deeltjes.\nDan volgt: m = N ⋅ 241 u ⋅ = 7,27 10 ⋅ 14 ⋅ 241 1,66 10 ⋅ ⋅ - 27 = 2,9 10 ⋅ - 10 kg.\nln2\nt 1\n2\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-2-q03",
+      "exam_id": "vwo-natuurkunde-2017-2",
+      "question_number": 3,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "stroomsterkte",
+        "elektron"
+      ],
+      "group_title": "Rookmelder",
+      "intro_text": "Bij het verval van americium-241 237\nkomen α-deeltjes vrij. In de\nrookmelder zit het americium in 236\n90 91 92 93 94 95 96 97\neen ionisatiekamer, waar de Z\nvrijgekomen α-deeltjes de\nomringende lucht ioniseren. figuur 3\nZie figuur 3. Bij een botsing met de\nlucht in de ionisatiekamer stoot het\nα-deeltje steeds één elektron weg + plaat\nvan een molecuul. Daar is gemiddeld 4,5V americum ionisatie-\nkamer\n34 eV voor nodig. De geladen\ndeeltjes die dan ontstaan gaan naar - plaat\néén van de platen van de R\nionisatiekamer en zo ontstaat er een\nstroom.\nNeem aan dat de α-deeltjes alleen door ionisaties al hun energie verliezen\nen dat alle geladen deeltjes in de ionisatiekamer de platen bereiken.\nNeem bovendien aan dat elk α-deeltje dat uit het americium komt\nmoleculen uit de lucht ioniseert.",
+      "question_text": "Bereken de stroomsterkte die ontstaat bij een pas gefabriceerde\nrookmelder.\nEr bestaan ook optische rookmelders. figuur 4\nDaarin zendt een LED infrarode straling\nuit. Zie figuur 4.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2017-2/fig-p03-01.png",
+        "/exam-assets/vwo-natuurkunde-2017-2/fig-p02-03.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat per deeltje ionisaties plaatsvinden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat I = nq",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: I = 9,8 10 ⋅ - 10 A\nvoorbeeld van een berekening:\nPer seconde ontstaan 37 10 ⋅ 3 deeltjes. Elk deeltje heeft een energie van\n5,6 10 eV. ⋅ 6 Dus geldt voor het aantal ionisaties per seconde:\n5,6 10 ⋅ 6\nn = 37 10 ⋅ 3 ⋅ = 6,1 10 (s ⋅ 9 - 1 ).\n34\nDus geldt voor de stroomsterkte: I = 6,1 10 ⋅ 9 ⋅ 1,6 10 ⋅ - 19 = 9,8 10 ⋅ - 10 A.\nE α\nE ion",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-2-q04",
+      "exam_id": "vwo-natuurkunde-2017-2",
+      "question_number": 4,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "straling"
+      ],
+      "group_title": "Rookmelder",
+      "intro_text": "IR-stralen\nAls er geen rook in de rookmelder is,\nkomt er geen IR-straling op de detector. detector\nAls er wel rook in de rookmelder is, wordt\nde IR-straling verstrooid en komt er schotje\nIR-straling op de detector. IR-LED\nMarieke en Hugo discussiëren over het ontwerp van deze rookmelder.\nMarieke zegt dat de detector net zo goed tegenover de IR-LED in de\nbundel geplaatst kan worden. Het alarm gaat dan af als er rookdeeltjes in\nde rookmelder komen en de detector minder IR-straling detecteert.\nHugo zegt dat de detector in figuur 4 op de beste plaats staat omdat het\nverschil tussen geen en een klein beetje IR-straling nauwkeuriger te\nmeten is dan tussen veel IR-straling en iets minder IR-straling.\nVolgens Hugo is de rookmelder dan gevoeliger.\nIn figuur 5 I tot en met IV staan vier figuren met een detectorsignaal.\nfiguur 5\nI II III IV",
+      "question_text": "Leg uit:\n- welke figuur het best past bij de uitleg van Marieke en welke figuur het\nbest past bij de uitleg van Hugo;\n- wie van de twee gelijk heeft: Marieke of Hugo.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de mening van Marieke bij figuur II hoort",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "toelichting dat het signaalverschil bij Marieke gering is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de mening van Hugo bij figuur III hoort",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- Bij Marieke hoort figuur II. Het signaal gaat naar beneden omdat de\ndetector minder licht detecteert. Er zit ruis op het hoge en lage signaal.\nBij Hugo hoort figuur III. Eerst is er geen straling en is er geen signaal\nen later is er wel een signaal. Als er geen straling is, zit er nauwelijks\nruis op het signaal.\n- Hugo heeft gelijk omdat het niveauverschil tussen geen straling en een\nbeetje straling (met ruis) goed te zien is. Bij figuur II heeft het signaal\noverlap tussen het lage en hoge signaal en gaat het alarm niet af of is er\nvaak vals alarm.\nOpmerking\nAls uit de uitleg van de kandidaat blijkt dat hij uitgaat van een detector\ndie bij meer ontvangen straling een lager signaal afgeeft: goed\nrekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-2-q05",
+      "exam_id": "vwo-natuurkunde-2017-2",
+      "question_number": 5,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "stroomsterkte",
+        "weerstand"
+      ],
+      "group_title": "Rookmelder",
+      "intro_text": "De IR-LED is in serie met een figuur 6\nweerstand aangesloten op een 0,25\nspanning van 1,5 V. I (mA)\nDe stroomsterkte door de IR-LED 0,20\nis 0,20 mA.\nIn figuur 6 staat de stroomsterkte 0,15\nals functie van de spanning over\nde IR-LED weergegeven. 0,10",
+      "question_text": "Bereken de waarde van de\nweerstand die in serie met de 0,05\nIR-LED staat.\n0\n0 0,5 0,5 0,5 1,0 1,5\nU (V)",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2017-2/fig-p03-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "aflezen van de spanning over de IR-LED (met een marge van 0,03 V)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van U = IR",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: R = ⋅ 1 10 3 Ω\nvoorbeeld van een berekening:\nBij 20 mA is de spanning over de IR-LED gelijk aan 1,3 V.\nDan geldt voor de grootte van de weerstand in serie:\nU 1,5 1,3 - 3\nR = = = ⋅ 1 10. Ω\nI 0,20 10 ⋅ - 3\nVraag Antwoord Scores\nX-stream",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-2-q06",
+      "exam_id": "vwo-natuurkunde-2017-2",
+      "question_number": 6,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "versnelling",
+        "wrijving"
+      ],
+      "group_title": "X-stream",
+      "intro_text": "In het Tikibad in Wassenaar staat de attractie X-stream. Zie figuur 1.\nIn figuur 2 zijn de voornaamste onderdelen aangegeven.\nOp de uitwerkbijlage staat een grotere tekening op schaal van een\nzijaanzicht van de X-stream.\nfiguur 1 figuur 2\nDe X-stream werkt als volgt. Een persoon staat in een cabine op een luik.\nHet luik klapt weg en de persoon valt naar beneden door een buis die via\neen bocht in een horizontaal stuk eindigt. De positie van de persoon in de\ncabine is aangegeven met de letter A. Het begin van het gebogen stuk is\naangegeven met de letter B. Bij punt C begint het horizontale stuk.\nZie de figuur op de uitwerkbijlage. In de opgave verwaarlozen we de\nluchtwrijving.\nTijdens de beweging in de buis komt de persoon niet los van de buis.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Geef aan waarom er in buisdeel AB geen sprake is van een vrije val.\n- Bepaal met behulp van de figuur op de uitwerkbijlage de versnelling\ndie de persoon zal krijgen in buisdeel AB als de wrijvingskrachten\nworden verwaarloosd.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2017-2/fig-p04-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2017-2/worksheet-q06.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat er geen sprake is van een beweging loodrecht naar beneden / dat er wrijving optreedt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "opmeten van de hellingshoek (met een marge van 3°)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht in a = g sin α",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- In buisdeel AB is geen sprake van een beweging loodrecht naar\nbeneden, maar van een beweging langs een hellend vlak met een\nhellingshoek (van 77°).\nEr is geen sprake van een vrije val / er is sprake van wrijving.\n- De versnelling is: a = g sin α = 9,81sin 77 ( ° = ) 9,6 ms - 2.\nOpmerking:\nAls een kandidaat het derde scorepunt niet behaalt, mag het vierde\nscorepunt niet toegekend worden.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-2-q07",
+      "exam_id": "vwo-natuurkunde-2017-2",
+      "question_number": 7,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "wrijving"
+      ],
+      "group_title": "X-stream",
+      "intro_text": "Bij het ontwerp van de attractie is aan een aantal eisen voldaan.\nTwee ervan zijn:\n- De snelheid van de persoon bij punt C is maximaal 11 m s- 1.\n- Door de wrijvingskracht ontstaat warmte. Het remmend vermogen van\nde wrijvingskracht bij punt C mag maximaal 1,5·103 W zijn.",
+      "question_text": "Bereken de maximale grootte van de wrijvingskracht bij punt C bij een\nsnelheid van 11 m s- 1.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van P = Fv",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: F = 1,4 10 N ⋅ 2\nvoorbeeld van een berekening:\nEr geldt: P = Fv.\nInvullen geeft: 1,5 10 ⋅ 3 = F ⋅ 11.\nDit levert: F = 1,4 10 N. ⋅ 2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-2-q08",
+      "exam_id": "vwo-natuurkunde-2017-2",
+      "question_number": 8,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "wrijving"
+      ],
+      "group_title": "X-stream",
+      "intro_text": "De wrijvingskracht die de persoon ondervindt, kan verminderd worden\ndoor meer water van bovenaf in de buis te laten stromen.\nDe snelheid waarmee de persoon in punt C figuur 3\naankomt, hangt onder andere af van de A\nwrijvingskracht en van de afstand AB. Om de\ninvloed hiervan te onderzoeken wordt een\nsterk vereenvoudigd model gemaakt, waarbij\nde baan wordt verdeeld in drie gedeelten. Zie B\nfiguur 3. In figuur 4 staat het model.\nfiguur 4\nC D\nModelregels Startwaarden in\nSI-eenheden\nsAC = sAB + sBC hoek = 75\nals sAC > s > sAB dan hoek = 75/2 eindals sAB = 2,00\nals s > sAC dan hoek = 0 eindals sBC = 7,00\nFvooruit = m·g·sin(hoek) s = 0\nFw = k·m·g·cos(hoek) v = 0\nFres = Fvooruit - Fw t = 0\na = Fres / m dt = 0,001\nv = v + a·dt m = 70\ns = s + v·dt g = 9,81\nt = t + dt k = 0,21\nals t > 2,5 dan stop eindals\nsAB sBC\nsAC\ng\nFvooruit\n+\nm s\nhoek\nFres\nFw +\nv\nk a\nIn het model geldt:\n- s is de afgelegde weg langs de baan,\n- de toevoegingen AB, BC en AC geven aan tussen welke punten.\nEen andere waarde van k betekent dat er meer of minder water door de\nbuis stroomt.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Leg uit of een grotere waarde van k betekent dat ‘er meer water door\nde buis stroomt’ of dat er ‘er minder water door de buis stroomt’.\n- Leid de eenheid van k af.\nIn een simulatie van het model wordt sAB zo gekozen dat de snelheid in\nC gelijk is aan 11 m s- 1. Het (v,t)-diagram dat hiervan het resultaat is,\nstaat in figuur 5. Figuur 5 staat ook op de uitwerkbijlage.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2017-2/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van Fw = k·m·g·cos(hoek)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "eenheden links en rechts gelijkstellen in de vergelijking",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van het antwoord",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- Een grotere k betekent meer wrijving, dus ‘minder water’.\n- De constante k heeft geen eenheid / heeft de eenheid 1.\nDit volgt uit regel Fw = k·m·g·cos(hoek): het product m·g heeft al de\neenheid N net als Fw en de cosinus is dimensieloos.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-2-q09",
+      "exam_id": "vwo-natuurkunde-2017-2",
+      "question_number": 9,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [],
+      "group_title": "X-stream",
+      "intro_text": "figuur 5\n12\nv\n(m s -1)\n10\n8\n6\n4\n2\n0\n0 0,2 0,4 0,6 0,8 1,0 1,2 1,4 1,6 1,8 2,0\nt (s)",
+      "question_text": "Bepaal met behulp van de figuur op de uitwerkbijlage de waarde van sAB\ndie bij dit resultaat van het model hoort.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2017-2/fig-p06-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2017-2/worksheet-q09.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat de afstand overeenkomt met de oppervlakte onder de grafiek",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de eerste knik ligt als s = sAB",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: sAB = 3,8 m (met een marge van 0,3 m)\nvoorbeeld van een bepaling:\nsAB is gelijk aan de oppervlakte onder de grafiek van nul tot de eerste knik.\nDit geeft: sAB = 1 ⋅ 0,92 8,3 ⋅ = 3,8 m.\n2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-2-q10",
+      "exam_id": "vwo-natuurkunde-2017-2",
+      "question_number": 10,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "beweging"
+      ],
+      "group_title": "X-stream",
+      "intro_text": "Een derde eis voor de X-stream is dat de persoon op het horizontale stuk\n(het buisdeel CD) op tijd tot stilstand komt. Dit kan door er voor te zorgen\ndat in buisdeel CD een diepe laag water staat. De persoon remt dan door\ndit water. De remkracht kan vergroot worden door het water dieper te\nmaken.\nHet model van figuur 4 kan worden uitgebreid voor dit deel van de\nbeweging over buisdeel CD. Dit kan bijvoorbeeld door één of meer\nmodelregels, startwaarden en/of stopvoorwaarden (stopcondities) toe te\nvoegen of aan te passen.\nNeem aan dat de extra remkracht evenredig is met het kwadraat van de\nsnelheid. Neem voor de evenredigheidsconstante de waarde 17.",
+      "question_text": "Leg uit hoe het model uitgebreid moet worden om ook de beweging in\nbuisdeel CD te beschrijven.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "voorbeelden van een antwoord:",
+          "points": 3,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeelden van een antwoord:\nmethode 1\n- Modelregel:\nals s > sAC dan Fw = (Fw +) k2·v2 eindals\n- Startwaarde: k2 = 17\n- Stopvoorwaarde: v < 0\nof\nmethode 2\n- Modelregels:\nFrem = 17v 2\nals s > sAC: Fres = (Fvooruit)( - Fw) - Frem\n- Stopvoorwaarde: v < 0\n- inzicht dat als s > sAC in het model de remkracht moet worden\ntoegevoegd 1\n- inzicht dat Frem = 17v 2 (1p)\n- inzicht dat het model stopt als v < 0 (1p)\nOpmerkingen\n- De uitbreiding van het model moet beoordeeld worden op de\nnatuurkundige juistheid, niet op de juistheid van een modeltaal.\n- Het tweede scorepunt kan behaald worden via een modelregel met als\nnodig een startwaarde.\n- De plaats van nieuwe modelregels in het model wordt niet beoordeeld.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-2-q11",
+      "exam_id": "vwo-natuurkunde-2017-2",
+      "question_number": 11,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "beweging"
+      ],
+      "group_title": "X-stream",
+      "intro_text": "In werkelijkheid is het buisdeel BC niet als een recht stuk ontworpen,\nmaar als een deel van een cirkel.",
+      "question_text": "Geef hiervoor de natuurkundige reden.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "voorbeelden van een antwoord:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeelden van een antwoord:\n- Bij het passeren van punt B en/of C is de kracht op de persoon anders\nveel te groot.\n- De beweging verloopt veel soepeler.\n- De persoon krijgt minder schokken te verduren.\nVraag Antwoord Scores\nDe kracht van het viriaal-theorema",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-2-q12",
+      "exam_id": "vwo-natuurkunde-2017-2",
+      "question_number": 12,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "energie"
+      ],
+      "group_title": "De kracht van het viriaal-theorema",
+      "intro_text": "Lees onderstaand artikel.\nHet viriaal-theorema\nVrijwel alle systemen in de natuur, of het nu sterrenstelsels of quantum-\nsystemen zijn, bestaan uit veel deeltjes en zijn niet exact te berekenen.\ninteractie\nquantum systeem\nMet behulp van behoudswetten kunnen er toch belangrijke uitspraken\nover het systeem gedaan worden. Eén van die behoudswetten is het\nvolgende verband tussen de potentiële energie en de kinetische energie:\nEp = - 2Ek.\nDit verband wordt het viriaal-theorema genoemd.\nIn de context van sterrenstelsels en andere systemen waar de\ngravitatiekracht een rol speelt, wordt de volgende vorm van het\nviriaal-theorema gebruikt:\nEg = - 2Ek (1)\nHierin is:\n- Eg de gravitatie-energie;\n- Ek de kinetische energie.\nHet internationaal ruimtestation ISS heeft een massa van 4,19 10 kg × 5 en\ndraait op een hoogte van 409 km boven de aarde.",
+      "question_text": "Bereken met behulp van het viriaal-theorema (formule (1)) de snelheid\nvan het ISS.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2017-2/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van E = 1 mv 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van E g = − G",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat r = R + h",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: v = 7,67 10 ms ⋅ 3 - 1\nvoorbeeld van een berekening:\nmM 1 2\nEr geldt: E g = - G en E k = mv.\nr 2\nInvullen in Eg = -2Ek met r = R + h levert:\nm ⋅ 5,972 10 ⋅ 24\n- 6,674 10 ⋅ - 11 = -⋅ 2 1 mv 2.\n(6,371 0,409) 10 + ⋅ 6 2\nDit levert: v = 7,67 10 ms. ⋅ 3 - 1\nk 2\nmM\nr",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-2-q13",
+      "exam_id": "vwo-natuurkunde-2017-2",
+      "question_number": 13,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "energie",
+        "massa"
+      ],
+      "group_title": "De kracht van het viriaal-theorema",
+      "intro_text": null,
+      "question_text": "Leid het viriaal-theorema (formule (1)) af voor een satelliet met een\nmassa m die in een cirkelbaan om een hemellichaam met massa M draait.\nHet viriaal-theorema geldt ook voor verzamelingen van sterrenstelsels.\nAls men de gravitatie-energie van alle deeltjes in een ster, of van alle\nsterren in één of meerdere sterrenstelsels bij elkaar optelt, is het\nresultaat:",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat F g = F mpz",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van F g = G en van F mpz =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat vermenigvuldigen met r − het gevraagde verband oplevert",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nmM mv 2\nEr geldt: F g = F mpz. Invullen levert: G =.\nr 2 r\nmM\nBeide kanten vermenigvuldigen met r - levert: - G = - mv 2.\nr\nDit is gelijk aan Eg = -2Ek.\nmM mv 2\nr 2 r\nOpmerking\nEen rekenvoorbeeld levert geen scorepunten op.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-2-q14",
+      "exam_id": "vwo-natuurkunde-2017-2",
+      "question_number": 14,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "energie"
+      ],
+      "group_title": "De kracht van het viriaal-theorema",
+      "intro_text": "3 GM 2\nE =- (2)\ng 5 R\nHierin is:\n- M de totale massa;\n- R de straal van het systeem;\n- G de gravitatieconstante.\nComacluster\nHet Comacluster (zie figuur 1) is een verzameling sterrenstelsels met een\nstraal van 8,4·1022 m en een ‘zichtbare massa’ van 3,2·1044 kg. (Dat is de\nmassa die tot dan toe waarneembaar was.)\nUit dopplereffectmetingen blijkt dat de gemiddelde snelheid gelijk is aan\n1,7·106 m s- 1.\nfiguur 1\nIn 1933 concludeerde de sterrenkundige Zwicky dat de massa die volgt uit\nhet viriaal-theorema veel groter is dan de ‘zichtbare massa’.\nZwicky was hiermee de eerste die het bestaan aantoonde van ‘donkere\nmaterie’, dit is het niet-zichtbare gedeelte van de totale massa.",
+      "question_text": "Bereken voor hoeveel procent het Comacluster uit donkere materie\nbestaat.\nAtomen van helium en waterstof\nDe elektrische wisselwerking tussen deeltjes hangt op dezelfde manier af\nvan de onderlinge afstand als de gravitatie-wisselwerking. Om deze reden\ngeldt het viriaal-theorema ook voor atomen en moleculen.\nDe potentiële energie wordt hier geleverd door elektrische aantrekking en\nafstoting.\nHet atoom helium is een niet exact te berekenen systeem. Wel is het\nmogelijk een computermodel voor de grondtoestand van helium te\ngebruiken. In tabel 1 staat het resultaat van zo’n modelberekening.\nHierin staan voor de totale potentiële energie Ep twee bijdragen:\n- Ep,kern de potentiële energie door de aantrekking van de elektronen\ndoor de kern;\n- Ep,e- e de potentiële energie door de onderlinge afstoting van de\nelektronen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2017-2/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "invullen van de formules voor de grootheden in het viriaal-theorema",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "uitrekenen van de massa die uit het viriaal-theorema volgt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 95 (%)\nvoorbeeld van een berekening:\n3 GM 2\nInvullen van E = - 2 E levert: - = -⋅ 2 1 Mv 2.\ng k 5 R 2\n6 2 22\n5 v R 2 5 ( 1,7 10 ⋅ ) 8,4 10 ⋅\nDit levert: M = = = 6,1 10 ⋅ 45 kg.\n3 G 3 6,67 10 ⋅ - 11\n6,1 10 ⋅ 45 - 3,2 10 ⋅ 44\nVan deze massa is dus = 0,95 = 95% donkere materie.\n6,1 10 ⋅ 45",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-2-q15",
+      "exam_id": "vwo-natuurkunde-2017-2",
+      "question_number": 15,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "energie"
+      ],
+      "group_title": "De kracht van het viriaal-theorema",
+      "intro_text": "tabel 1\nEnergie eV\nEk 79,0\nEp,kern - 185,9\nEp,e- e 27,9\nEtot - 79,0\nDe energie van de grondtoestand van helium is experimenteel bepaald.\nZie tabel 21C van BiNaS. Hierin staan de experimenteel bepaalde\nionisatie-energieën. De ionisatie-energie is de energie die nodig is om\neen elektron uit een atoom of ion los te maken.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Laat zien dat de uitkomsten van de berekeningen in tabel 1 in\novereenstemming zijn met het viriaal-theorema.\n- Laat zien dat de berekende waarde van de totale energie in tabel 1 in\novereenstemming is met experimentele waarden uit BiNaS 21C.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2017-2/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de twee termen van potentiële energie opgeteld moeten worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "toepassen van het viraal-theorema",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de twee waarden voor He in tabel 21C samen de totale energie vormen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening en consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- Voor de totale potentiële energie geldt: E = - p 185,9 + 27,9 = - 158,0.\nDit is gelijk aan -⋅ 2 79,0 = - 2 E k.\n- Uit tabel 21C blijkt dat de energie die nodig is om de elektronen van de\nkern te verwijderen gelijk is aan (24,59 + 54,4 =) 79,0 (eV).\nDit is gelijk aan de totale energie van het He-atoom.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-2-q16",
+      "exam_id": "vwo-natuurkunde-2017-2",
+      "question_number": 16,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "energie"
+      ],
+      "group_title": "De kracht van het viriaal-theorema",
+      "intro_text": "Voor waterstof is de berekening van de grondtoestand wel exact te\nmaken.",
+      "question_text": "Vul in de tabel op de uitwerkbijlage de energiewaarden van de\ngrondtoestand van waterstof in.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2017-2/worksheet-q16.png",
+      "rubric": [
+        {
+          "criterion": "Ek en Etot  juist",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Ep,e-e  juist",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Ep,kern  juist",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Energie eV\nEk 13,6\nEp,kern -27,2\nEp,e-e 0\nEtot -13,6\nVraag Antwoord Scores\nSpeeldoosje",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-2-q17",
+      "exam_id": "vwo-natuurkunde-2017-2",
+      "question_number": 17,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "trilling",
+        "frequentie"
+      ],
+      "group_title": "Speeldoosje",
+      "intro_text": "In figuur 1 staat een speeldoosje weergegeven.\nfiguur 1\nVia een hendel en een tandwielconstructie kan een rol in beweging\nworden gebracht. Op deze rol zijn puntjes aangebracht die de uiteinden\nvan de metalen strips optillen en loslaten. Elke strip heeft een andere\nlengte en brengt een andere toon voort. In figuur 2 staat de trilling\ngeproduceerd door strip 1 weergegeven.\nfiguur 2\n0,030\nU (V)\n0,020\n0,010\n0,000\n-0,010\n-0,020\n-0,030\n0 1 2 3 4 5 6 7 8 9 10\nt (ms)\nDe grondfrequentie van de toon die strip 1 voortbrengt, is gelijk aan\n0,59 kHz.",
+      "question_text": "Toon dat aan.\nStrip 7 (zie figuur 1) brengt een toon voort met een grondfrequentie van\n0,83 kHz.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2017-2/fig-p10-01.png",
+        "/exam-assets/vwo-natuurkunde-2017-2/fig-p10-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "bepalen van de trillingstijd",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe tijd voor 4 trillingen bedraagt: t = 0,0091 - 0,0023 = 0,0068 s.\n4\nDe frequentie wordt daarmee: f = = 588 Hz = 0,59 kHz.\n0,0068",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-2-q18",
+      "exam_id": "vwo-natuurkunde-2017-2",
+      "question_number": 18,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid"
+      ],
+      "group_title": "Speeldoosje",
+      "intro_text": "De golfsnelheden in strip 1 en strip 7 zijn niet gelijk aan elkaar.",
+      "question_text": "Toon dit aan met behulp van een berekening.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van v = λ f",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat geldt =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nAls we ervan uitgaan dat de golfsnelheid in beide strips gelijk is, geldt de\nλ 1  1 f 7 0,83\nvolgende verhouding: λ 1 1 f = λ 7 7 f ⇔ = = = = 1,4.\nλ 7  7 f 1 0,59\nUit deze verhouding volgt dat strip 1 1,4 keer zo lang zou moeten zijn als\nstrip 7. Uit de foto is op te maken dat dit niet het geval is (en dus kan de\ngolfsnelheid in beide strips onmogelijk gelijk zijn).\n 1 f 7\n 7 f 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-2-q19",
+      "exam_id": "vwo-natuurkunde-2017-2",
+      "question_number": 19,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "elektron"
+      ],
+      "group_title": "Speeldoosje",
+      "intro_text": "De hendel van het speeldoosje kan langzamer of sneller worden\nrondgedraaid.",
+      "question_text": "Leg uit of de toonhoogte van de melodie lager wordt, gelijk blijft of hoger\nwordt, als de hendel sneller wordt rondgedraaid.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de toonhoogte niet afhankelijk is van het tempo waarmee de strips worden aangeslagen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord.\n(Een strip wordt opgetild en valt terug en trilt dan in zijn eigenfrequentie.)\nDe toonhoogte is niet afhankelijk van het tempo waarmee de strips worden\naangeslagen. Dus de toonhoogte van de melodie verandert niet.\nVraag Antwoord Scores\nElektronen uit metaal ‘stoken’",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-2-q20",
+      "exam_id": "vwo-natuurkunde-2017-2",
+      "question_number": 20,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "stroomsterkte",
+        "schakeling"
+      ],
+      "group_title": "Richardson Dushman Het effect van het ‘uitstoken’ van elektronen uit",
+      "intro_text": "een geleider is in het begin van de twintigste eeuw\ndiepgaand bestudeerd door de Britse fysicus Owen\nRichardson en de Russisch-Amerikaanse fysicus\nSaul Dushman. Zij ontvingen daarvoor de\nNobelprijs in 1928. Thermische emissie is ook nu\nnog het belangrijkste principe voor betrouwbare\nelektronenbronnen in vacuüm, toegepast in röntgenbuizen,\nelektronenmicroscopen en beeldbuizen.\nExperiment\nMet de opstelling van figuur 1 wil men het verband bepalen tussen de\ntemperatuur van een gloeidraad en het aantal elektronen dat daaruit per\nseconde vrijkomt. De as van de cilinder is de kathode: een hete\ngloeidraad van wolfraam. De anode is de mantel van de cilinder.\nDe anode neemt de uit de draad vrijgekomen elektronen op door de\nspanning UAK in circuit I. Figuur 1 staat ook op de uitwerkbijlage.",
+      "question_text": "Voer de volgende opdrachten uit: figuur 1\n- Teken in de figuur op de\ncircuit I\nuitwerkbijlage een stroommeter\ndie de stroom tussen de anode UAK\nen de kathode meet. Anode\n- Teken een spanningsmeter om\nde spanning UAK te meten.\nKathode\n- Geef aan op welke manier men\nde temperatuur van de\ngloeidraad in de schakeling\nverandert.\ncircuit II\nHet verband tussen de stroomsterkte figuur 2\nIAK en de spanning UAK is geschetst IAK\nin figuur 2.\nT1",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2017-2/fig-p12-02.png",
+        "/exam-assets/vwo-natuurkunde-2017-2/fig-p13-01.png",
+        "/exam-assets/vwo-natuurkunde-2017-2/fig-p12-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2017-2/worksheet-q20.png",
+      "rubric": [
+        {
+          "criterion": "plaatsing van de stroommeter in circuit I",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "plaatsing van de spanningsmeter over de bron ( U AK ) of over AK",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht in het verband tussen de variabele spanning in circuit II en de temperatuur",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n-\n- Door de spanning in circuit II te verhogen, loopt er een grotere stroom\ndoor de gloeidraad en zal de temperatuur stijgen.\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 20, moet gebruik gemaakt worden van figuur 1 uit de herziene versie. en In de uitwerkbijlage, op pagina 2,\n- bij vraag 20, moet gebruik gemaakt worden van de figuur uit de herziene versie. (De genoemde figuren in de digitale bestanden zijn niet correct.) Als het voor de kandidaat noodzakelijk is om van een vergrote afbeelding gebruik te maken, vindt u op de volgende pagina de juiste figuur uit de herziene versie. U kunt deze gebruiken voor een vergroting. Voor de uitwerking van vraag 20 moet gebruik worden gemaakt van de figuur op de herziene versie van de uitwerkbijlage. Het College voor Toetsen en Examens Namens deze, de voorzitter, drs. P.J.J. Hendrikse VW-1023-a-17-2-o en u-E figuur 1 circuit I U",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-2-q21",
+      "exam_id": "vwo-natuurkunde-2017-2",
+      "question_number": 21,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "stroomsterkte",
+        "elektron"
+      ],
+      "group_title": "Richardson Dushman Het effect van het ‘uitstoken’ van elektronen uit",
+      "intro_text": null,
+      "question_text": "Leg uit waarom IAK bij grotere\nwaarden van de spanning UAK niet\nmeer toeneemt.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2017-2/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat boven een bepaalde spanning alle elektronen die uit de kathode vrijkomen de anode bereiken",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de stroomsterkte in dat geval niet verder kan stijgen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nBoven een bepaalde spanning zullen alle elektronen die per seconde uit de\ngloeidraad (kathode) vrijkomen, ook bij de anode aankomen. Verder\nverhogen van de spanning heeft dan geen effect meer, de stroomsterkte is\nverzadigd.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-2-q22",
+      "exam_id": "vwo-natuurkunde-2017-2",
+      "question_number": 22,
+      "subject": "Natuurkunde",
+      "topic": "Astrofysica",
+      "subtopics": [
+        "ster",
+        "zon",
+        "planck"
+      ],
+      "group_title": "Richardson Dushman Het effect van het ‘uitstoken’ van elektronen uit",
+      "intro_text": "UAK\nDe temperatuur van de gloeidraad is te bepalen door het uitgezonden\nstralingsspectrum te vergelijken met de planck-kromme (het ideale\nspectrum voor een zwarte straler) van dezelfde temperatuur.\nDe uitgezonden lichtintensiteit van een metaal is lager dan de planck-\nkromme van dezelfde temperatuur. Deze verzwakking is onafhankelijk van\nde golflengte.\nIn de figuren 3a, 3b en 3c is de onderste kromme steeds de kromme van\nde gloeidraad en de bovenste kromme een planck-kromme.\nfiguur 3a figuur 3b figuur 3c\n1500 1500 1500\nintensiteit 1300 intensiteit 1300 intensiteit 1300\n1100 1100 1100\n900 900 900\n700 700 700\n500 500 500\n300 300 300\n0 0 0\n750 950 1150 1350 1550 1750 750 950 1150 1350 1550 1750 750 950 1150 1350 1550 1750\nλ (nm) λ (nm) λ (nm)",
+      "question_text": "Voer de volgende opdrachten uit:\n- Leg uit in welke figuur de planck-kromme met dezelfde temperatuur\nals de gloeidraad staat.\n- Bepaal de temperatuur van de gloeidraad.\nTheorie\nOm uit de draad te ontsnappen, moeten de elektronen voldoende energie\nhebben om de uittree-energie Wu te overwinnen.\nRichardson en Dushman gebruikten de uittree-energie in hun formule voor\nde geproduceerde stroomdichtheid J, dit is de stroomsterkte per eenheid\nvan oppervlak van de gloeidraad:",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2017-2/fig-p13-02.png",
+        "/exam-assets/vwo-natuurkunde-2017-2/fig-p13-03.png",
+        "/exam-assets/vwo-natuurkunde-2017-2/fig-p13-04.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat een golflengte-onafhankelijke verzwakking alleen een verticale verschuiving in de kromme oplevert",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van de wet van Wien",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- Omdat de verzwakking onafhankelijk is van de golflengte, zal de\nkromme van de gloeidraad alleen een lagere intensiteit hebben en heeft\nλ max dezelfde waarde als de planck-kromme. De krommes van de\ngloeidraad en de planck-kromme verschillen dus alleen in verticale\nrichting. Alleen figuur 3b voldoet hieraan.\n- Aflezen levert: λ max ≈ 1150 nm. Omschrijven en invullen levert:\nk 2,898 10 ⋅ - 3\nT = W = = 2,5 10 K (met een marge van 0,2 10 K). ⋅ 3 ⋅ 3\nλ 1150 10 ⋅ - 9\nmax\nOpmerking\nBij deze vraag significantiefouten niet aanrekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-2-q23",
+      "exam_id": "vwo-natuurkunde-2017-2",
+      "question_number": 23,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "stroomsterkte",
+        "elektron"
+      ],
+      "group_title": "Richardson Dushman Het effect van het ‘uitstoken’ van elektronen uit",
+      "intro_text": " - W u \nI  \nJ = = (1 - r ) × C × T 2 × e  k T B .\nA 0\nHierin is:\n- I de gemeten stroomsterkte in A;\n- A de oppervlakte van de kathode in m2;\n- r de (inwendige) reflectiecoëfficiënt;\n- C0 een natuurconstante: C = 1,20173 10 A m × 6 - 2 K - 2;\n0\n- Wu de uittree-energie van het metaal in J;\n- kB de constante van Boltzmann;\n- T de absolute temperatuur in K.\nDe stroomdichtheid J hangt sterk af van de temperatuur. Het verband\ntussen J en T voor het metaal wolfraam is te zien in figuur 4 (dit is een\nlogaritmisch diagram).\nDe uittree-energie van wolfraam is 7,29 10 × - 19 J.\nfiguur 4\n106\nJ\n(A m-2)\n105\n104\n103\n102\n10\n0 2100 2200 2300 2400 2500 2600 2700 2800 2900 3000\nT (K)",
+      "question_text": "Bepaal met behulp van figuur 4 de grootte van de reflectiecoëfficiënt r.\nBij lagere temperaturen (< 2000 K, zie figuur 4) neemt de ‘klassieke’\nthermische emissie snel af en vindt er alleen nog emissie via het\ntunneleffect plaats.\nMinieme bedekkingen (coatings) als een laagje van enkele moleculen\ndikte blijken grote invloed te hebben op de thermische emissie.\nMet de coating wordt de elektronen een kansrijke (tunnel)weg naar buiten\ngeboden. Doordat de coating een andere uittree-energie heeft dan\nwolfraam, wordt de effectieve uittree-energie veranderd.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2017-2/fig-p14-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "aflezen van ( T J waarden in figuur 4 , )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "opzoeken van k B",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: r = 0,40 (met een marge van 0,10)\nvoorbeeld van een bepaling:\nBijvoorbeeld bij T = 3000 K valt in figuur 4 af te lezen dat\nJ = 1,5 10 A m ⋅ 5 - 2.\n - W u \n  k T  \nInvullen levert: J = (1 - r C ) ⋅ T 2 ⋅ e  B .\n0\n - 7,2910 ⋅ - 19 \n4 6 2  1,3810 ⋅ - 23 ⋅ 3000 \nDit levert: 15 10 ⋅ = (1 - r ) 1,20 10 ⋅ ⋅ ⋅ ( 3000 ) e  .\nDit levert: r = 0,40.\nOpmerking\nIn deze vraag significantiefouten niet aanrekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-2-q24",
+      "exam_id": "vwo-natuurkunde-2017-2",
+      "question_number": 24,
+      "subject": "Natuurkunde",
+      "topic": "Astrofysica",
+      "subtopics": [
+        "ster",
+        "temperatuur"
+      ],
+      "group_title": "Richardson Dushman Het effect van het ‘uitstoken’ van elektronen uit",
+      "intro_text": "Voor de debroglie-golflengte van vrije elektronen in een metaal bij een\ntemperatuur T geldt:\n7,45 10 × - 8\n B =.\nT",
+      "question_text": "Voer de volgende opdrachten uit:\n- Ga met een schatting na of dit effect van de coating bij T = 2000 K\neen quantumverschijnsel zou kunnen zijn.\n- Leg uit of dit effect sterker is bij lagere temperaturen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "berekening van λ met B T = 2000 K",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "conclusie door vergelijking met de dikte van de coating",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat het quantumeffect bij lagere temperaturen sterker is",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n7,45 10 ⋅ - 8\n- Bij T = 2000 K geldt: λ = = 1,7 10 ⋅ - 9 m.\nB 2000\nDit is in de orde van grootte van de dikte van moleculen, het effect van\nde coating kan dus zeer goed een quantumverschijnsel zijn.\n- Bij lagere temperaturen neemt λ toe, waardoor het quantumeffect B\nsterker wordt.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-2-q25",
+      "exam_id": "vwo-natuurkunde-2017-2",
+      "question_number": 25,
+      "subject": "Natuurkunde",
+      "topic": "Quantumwereld & Relativiteit",
+      "subtopics": [
+        "tunneling",
+        "uittree-energie"
+      ],
+      "group_title": "Richardson Dushman Het effect van het ‘uitstoken’ van elektronen uit",
+      "intro_text": "De emissie door deze coating-tunneling wordt bepaald door:\n- de dikte van de coating-laag;\n- de grootte van de uittree-energie van de coating.",
+      "question_text": "Geef aan, aan welke eisen beide grootheden moeten voldoen om de\nemissie-kans bij lagere temperaturen zo groot mogelijk te maken.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat een kleine dikte een grote tunnelkans oplevert",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat een lagere uittree-energie het tunnelen bevordert",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nMen brengt op het metaal een coating aan met een zo klein mogelijke dikte\n(voor een grotere tunnelkans), waarvan de uittree-energie Wu,coating kleiner is\ndan die van het metaal.\n5 Aanleveren scores\nVerwerk de scores van alle kandidaten per examinator in de applicatie Wolf.\nAccordeer deze gegevens voor Cito uiterlijk op 26 juni.\neinde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling erratum.pdf q20: bij vraag 20, moet gebruik gemaakt worden van figuur 1 uit de herziene versie. en In de uitwerkbijlage, op pagina 2,",
+    "aanvulling erratum.pdf q20: bij vraag 20, moet gebruik gemaakt worden van de figuur uit de herziene versie. (De genoemde figuren in de digitale bestanden zijn niet corr"
+  ]
+}

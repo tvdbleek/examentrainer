@@ -1,0 +1,1167 @@
+{
+  "id": "vwo-natuurkunde-2016-2",
+  "subject": "Natuurkunde",
+  "year": 2016,
+  "period": 2,
+  "title": "VWO Natuurkunde 2016 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 1.7,
+  "max_points": 75,
+  "source_url": "https://archief28.sitearchief.nl/archives/sitearchief/20230828000000/https://www.examenblad.nl/examen/natuurkunde-vwo-2/2016/vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-natuurkunde-2016-2-q01",
+      "exam_id": "vwo-natuurkunde-2016-2",
+      "question_number": 1,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "frequentie",
+        "geluid"
+      ],
+      "group_title": "Onderzoek naar geluid uit een fles",
+      "intro_text": "Chiara en Michel doen onderzoek aan geluid uit een figuur 1\nfles. Zij blazen lucht over de hals van een fles en horen\ngeluid. De fles is gevuld met water tot een afstand d\nonder de flesopening. Zie figuur 1. Bij kamertemperatuur\nmeten zij het geluid met een geluidssensor. Bij een\nafstand d = 13,0 cm vinden zij de grafiek van figuur 2. d\nfiguur 2\n0 5 10 10 10 15 15 15 20 20 20\nt (ms)\nUit figuur 2 volgt dat de grondfrequentie van het geluid 2,4 10 Hz ⋅ 2 is.",
+      "question_text": "Toon dat aan.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2016-2/fig-p02-01.png",
+        "/exam-assets/vwo-natuurkunde-2016-2/fig-p02-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2016-2/worksheet-q01.png",
+      "rubric": [
+        {
+          "criterion": "gebruik van f = en aflezen van T",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van het antwoord",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nAflezen uit figuur 1 levert: 4,5 T = 19,2 - 0,4 = 18,8 ms. Dus: T = 4,18 ms.\n1 1 2\nDit levert: f = = = 239 Hz = 2,4 10 Hz. ⋅\nT 4,18 10 ⋅ - 3\n1\nT",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-2-q02",
+      "exam_id": "vwo-natuurkunde-2016-2",
+      "question_number": 2,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "frequentie",
+        "golflengte",
+        "staand"
+      ],
+      "group_title": "Onderzoek naar geluid uit een fles",
+      "intro_text": "Michel denkt dat dit geluid ontstaat doordat er in de fles een staande golf\nontstaat met een knoop bij het wateroppervlak en een buik bij de\nflesopening. Met deze gegevens berekent Michel de geluidssnelheid en\nvindt een uitkomst die niet overeenkomt met de waarde in BiNaS.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Toon aan dat de berekende geluidssnelheid niet overeenkomt met die in\nBiNaS.\n- Toon aan dat de gemeten frequentie geen boventoon kan zijn.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2016-2/fig-p02-03.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2016-2/worksheet-q02.png",
+      "rubric": [
+        {
+          "criterion": "gebruik van v = f λ met λ = 4d",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat uit een kleinere golflengte bij gelijke frequentie een kleinere geluidssnelheid volgt",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- Voor de geluidssnelheid geldt: v = f λ = 2,4 10 ⋅ 2 ⋅⋅ 4 0,13 = 125 ms. - 1\nVolgens BiNaS is de geluidssnelheid 343 m s-1 bij kamertemperatuur.\n(Klopt dus niet.)\n- Een boventoon heeft een kleinere golflengte, dat zou resulteren in een\nnog kleinere geluidssnelheid.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-2-q03",
+      "exam_id": "vwo-natuurkunde-2016-2",
+      "question_number": 3,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "massa"
+      ],
+      "group_title": "Onderzoek naar geluid uit een fles",
+      "intro_text": "Chiara en Michel gaan op zoek naar figuur 3\neen andere verklaring. Bij een\nexcursie in het Teylers Museum zien\nzij een set helmholtz-resonatoren uit\nde 19e eeuw. Deze werden gebruikt\nom te analyseren welke toonhoogtes\nin een stem voorkwamen.\nZie figuur 3. Eenmaal thuisgekomen\nvinden ze op internet een site over\nhelmholtz-resonatoren en vinden de\nformule:\nv A\nf =.\n2 π V \nHierin is:\n- v de geluidssnelheid in m s-1;\n- A het oppervlak van de resonatoropening in m2;\n- V het volume van de lucht in de resonator in m3;\n- ℓ de lengte van de hals van de resonator in m.",
+      "question_text": "Beschrijf een methode om het volume van de lucht in de fles te meten.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2016-2/worksheet-q03.png",
+      "rubric": [
+        {
+          "criterion": "voorbeelden van een antwoord:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeelden van een antwoord:\n- De massa bepalen van de fles zonder water. Hierna de fles vullen met\nwater en het volume van dit water bepalen. Het massaverschil\nomrekenen naar volume.\n- De fles verder vullen met water en deze hoeveelheid bepalen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-2-q04",
+      "exam_id": "vwo-natuurkunde-2016-2",
+      "question_number": 4,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "frequentie",
+        "geluid"
+      ],
+      "group_title": "Onderzoek naar geluid uit een fles",
+      "intro_text": "Chiara en Michel gaan deze formule op de fles toepassen.\nVoor hun fles meten ze: A = 2,54 10 ⋅ - 4 m en 2  = 0,070 m.\nVerder meten ze de frequentie als functie van het volume. Zie tabel 1.\ntabel 1 figuur 4\nf (102 Hz) 350\nV (10-6 m3) f (102 Hz)\nf = 3,22 ___ 1\n94 3,3 300 √V\n172 2,4\n250\n298 1,9\n448 1,6 200\n630 1,3\n150\nZe laten een rekenprogramma op\nde computer een coördinaat- 100\ntransformatie toepassen. Daarna\nlaten ze het programma een lijn 50\n(trendlijn) door de punten tekenen\nen de functie van die lijn bepalen. 00 20 40 60 80 100 120\nZie figuur 4. De eenheid langs de ___ 1\n√V\nhorizontale as staat niet vermeld.",
+      "question_text": "Leg uit wat de eenheid langs de horizontale as moet zijn.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2016-2/fig-p03-01.png",
+        "/exam-assets/vwo-natuurkunde-2016-2/fig-p03-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2016-2/worksheet-q04.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat = V 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van het antwoord",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nVoor de eenheid van volume geldt: [ ] V = m. 3\nDus geldt voor de eenheid langs de horizontale as:\n 1   - 1  3 - 1 - 3\n  = V 2 = (m ) 2 = m 2.\n V   \n1 - 1\nV\nOpmerking\n1\nHet antwoord goed rekenen.\nm 3",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-2-q05",
+      "exam_id": "vwo-natuurkunde-2016-2",
+      "question_number": 5,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "geluid",
+        "veer"
+      ],
+      "group_title": "Onderzoek naar geluid uit een fles",
+      "intro_text": null,
+      "question_text": "Voer de volgende opdrachten uit:\n- Geef de reden dat de lijn door de oorsprong moet gaan.\n- Bereken de geluidssnelheid met behulp van de gegeven functie.\n- Leg uit of Chiara en Michel mogen concluderen dat hun proef\nbeschreven mag worden met de formule van Helmholtz.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2016-2/worksheet-q05.png",
+      "rubric": [
+        {
+          "criterion": "inzicht in het recht evenredig verband f   V 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat 3,22 = ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening van v",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "constateren dat de waarde voor de geluidssnelheid overeenkomt met de literatuurwaarde en conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeelden van een antwoord:\n- Deze coördinaattransformatie wordt gedaan om een rechte lijn te\n1 - 1\nkrijgen. Uit de formule blijkt dat f   V 2. Dus is het verband een\nV\nrechte lijn door de oorsprong. / Met deze coördinaattransformatie wil je\nde formule y = ax + b vergelijken met de formule van Helmholtz.\nDan geldt: b = 0.\nv A 1.\n- De formule van Helmholtz is om te schrijven als: f =\n2 π  V\nv A v 2,54 10 ⋅ - 4\nDus geldt: 3,22 = =. Dit levert: v = 336 ms. - 1\n2 π  2 π 0,070\n- De meetpunten liggen ongeveer op een rechte lijn en de helling van de\nlijn levert een geluidssnelheid die niet veel afwijkt van de\nliteratuurwaarde in BiNaS. Dus ze mogen deze conclusie trekken.\n1 - 1\nV\nv A\n2 π\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-2-q06",
+      "exam_id": "vwo-natuurkunde-2016-2",
+      "question_number": 6,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "frequentie",
+        "geluid"
+      ],
+      "group_title": "Onderzoek naar geluid uit een fles",
+      "intro_text": "Je ziet dat de frequentie-metingen zijn gegeven in 2 significante cijfers,\nmaar dat de helling van de getekende lijn gegeven is in 3 significante\ncijfers.",
+      "question_text": "Geef de reden dat hierbij het aantal significante cijfers toeneemt.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2016-2/worksheet-q06.png",
+      "rubric": [
+        {
+          "criterion": "voorbeeld van een antwoord:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDoor de best passende rechte lijn (door de oorsprong) te tekenen, worden\nde meetfouten uitgemiddeld en is het resultaat nauwkeuriger dan de\nmeetwaarden afzonderlijk.\nThalliumscintigrafie",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-2-q07",
+      "exam_id": "vwo-natuurkunde-2016-2",
+      "question_number": 7,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "verval",
+        "isotoop",
+        "kern"
+      ],
+      "group_title": "Thalliumscintigrafie",
+      "intro_text": "Thalliumscintigrafie is een techniek die gebruikt wordt om de doorbloeding\nvan de hartspier te onderzoeken.\nIn het onderzoek wordt thallium-201 gebruikt. Deze isotoop ontstaat via\ntwee reacties. Eerst wordt thallium-203 beschoten met een proton. Bij\ndeze reactie ontstaat de isotoop lood-201. Uit het radioactieve verval van\nlood-201 ontstaat vervolgens thallium-201.",
+      "question_text": "Geef van beide kernreacties de reactievergelijking.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2016-2/worksheet-q07.png",
+      "rubric": [
+        {
+          "criterion": "bij de eerste reactie 203 Tl  en  p links van de pijl 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat er in de eerste reactie 3 neutronen ontstaan",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat er in de tweede reactie sprake is van β+-verval",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "kloppende atoomnummers en massagetallen in beide reacties",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe eerste reactie is: 203 Tl + p 1 → 201 Pb + 3 ⋅ 1 n.\n81 1 82 0\nDe tweede reactie is: 201 Pb → 201 Tl + e ( 0 + υ ).\n82 81 1 e\n81 1\nOpmerking\nIn de reactievergelijkingen hoeft niet op de aanwezigheid van een γ-foton\ngelet te worden.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-2-q08",
+      "exam_id": "vwo-natuurkunde-2016-2",
+      "question_number": 8,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "straling",
+        "verval",
+        "isotoop"
+      ],
+      "group_title": "Thalliumscintigrafie",
+      "intro_text": "De isotoop thallium-201 is radioactief en vervalt via een proces dat\nK-vangst heet. Bij K-vangst neemt een atoomkern een elektron op uit de\nbinnenste elektronenschil. Bij dit proces komt alleen γ-straling vrij.\nOok bij andere radioactieve stoffen die vervallen onder uitzending van\nα-straling of β-straling kan γ-straling vrijkomen. Toch wordt er in dit\nonderzoek gekozen voor een radioactieve stof die vervalt via K-vangst.",
+      "question_text": "Leg uit waarom.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2016-2/worksheet-q08.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat α-straling en β-straling in het lichaam geabsorbeerd worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht in de kans op schade door α-straling en β-straling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nAls er naast de γ-straling ook α-straling of β-straling vrijkomt, kan deze\n(grotendeels) in het lichaam geabsorbeerd worden. Hierdoor is de kans dat\ner stralingsschade op zal treden groter.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-2-q09",
+      "exam_id": "vwo-natuurkunde-2016-2",
+      "question_number": 9,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "halveringstijd",
+        "activiteit",
+        "kern"
+      ],
+      "group_title": "Thalliumscintigrafie",
+      "intro_text": "De hoeveelheid radioactieve stof die in het onderzoek gebruikt wordt,\nheeft een activiteit van 56 MBq. Thallium-201 heeft een halveringstijd van\n3,04 dag.",
+      "question_text": "Bereken de massa van deze hoeveelheid thallium-201.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2016-2/fig-p04-01.png",
+        "/exam-assets/vwo-natuurkunde-2016-2/fig-p04-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2016-2/worksheet-q09.png",
+      "rubric": [
+        {
+          "criterion": "gebruik van A = N",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de massa van thallium-201 gelijk is aan 201 u",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: m = 7,1 10 ⋅ - 12 kg\nvoorbeeld van een berekening:\nVoor het aantal atoomkernen thallium-201 geldt:\nAt 1 56 10 ⋅ 6 ⋅ 3,04 24 3600 ⋅ ⋅\nN = 2 = = 2,12 10. ⋅ 13\nln 2 ln 2\nVoor de massa thallium-201 geldt daarmee:\nm = 2,12 10 ⋅ 13 ⋅ 201 1,66 10 ⋅ ⋅ - 27 = 7,1 10 ⋅ - 12 kg.\nln 2\nt 1\n2\nOpmerking\nEen antwoord gegeven in u, niet fout rekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-2-q10",
+      "exam_id": "vwo-natuurkunde-2016-2",
+      "question_number": 10,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning"
+      ],
+      "group_title": "Thalliumscintigrafie",
+      "intro_text": "Bij het onderzoek wordt thallium-201 ingespoten bij de patiënt. Het\nthallium-201 hecht zich aan de bloedvaten in het hart. Van de\nuitgezonden γ-straling wordt met een γ-camera een afbeelding gemaakt.\nDaarmee wordt een beeld gevormd dat een doorsnede geeft van een deel\nvan het hart.\nIn figuur 1 staat die doorsnede weergegeven in een ‘artist’s impression’.\nIn figuur 2 zijn afbeeldingen van doorsnedes van de hartspier\nweergegeven, zowel bij inspanning (lopen of fietsen) als in rust.\nfiguur 1 figuur 2\nEen lichtere kleur betekent een hogere concentratie γ-straling.\nDe afbeeldingen in figuur 2 kunnen inzicht geven in wat er met de\nhartspier mis is: een tijdelijke vernauwing of een permanente afsluiting\n(infarct) in de bloedvaten van het hart.\nEr zijn vier diagnoses die een arts zou kunnen stellen:\n1 Er is geen sprake van een vernauwing en geen sprake van een infarct.\n2 Er is sprake van een vernauwing, maar geen sprake van een infarct.\n3 Er is geen sprake van een vernauwing, maar wel van een infarct.\n4 Er is sprake van zowel een vernauwing als een infarct.",
+      "question_text": "Leg uit welke diagnose het best door de informatie van figuur 2 wordt\nondersteund.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2016-2/worksheet-q10.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat er minder hechting van thallium-201 is bij inspanning",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat er sprake zal zijn van een tijdelijke vernauwing",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat er in rust geen sprake is van een vernauwing en conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nAls de patiënt een inspanning verricht, stroomt het bloed sneller. Er is bij\nde met een pijl aangegeven plaats minder hechting van thallium-201 bij\ninspanning. In rust is er op deze plek geen probleem. Er zal derhalve sprake\nzijn van een vernauwing van het bloedvat. Er is echter geen sprake van een\ninfarct. Dus diagnose 2 wordt het best ondersteund.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-2-q11",
+      "exam_id": "vwo-natuurkunde-2016-2",
+      "question_number": 11,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "straling",
+        "verval",
+        "foton"
+      ],
+      "group_title": "belangrijk dat u op de dag van het onderzoek een armlengte afstand tot",
+      "intro_text": "andere mensen bewaart.\nDe stralingsintensiteit neemt af vanwege absorptie in het lichaam en\nvanwege de afstand tot de stralingsbron.\nIn figuur 3 zijn drie punten aangegeven: figuur 3\nhet hart H, punt A en punt B.\nHet radioactieve hart H is te 10 cm 50 cm\nbeschouwen als een puntbron.\nDe fotonen die bij het verval van\nthallium-201 vrijkomen hebben een\nenergie van 0,10 MeV. H",
+      "question_text": "Voer de volgende opdrachten uit: A B\n- Toon met een berekening aan dat\nde absorptie van γ-straling tussen\nde punten A en B in de lucht\nverwaarloosbaar is.\n- Bereken met welke factor de\nstralingsintensiteit in punt B is\nafgenomen in vergelijking\nmet punt A.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2016-2/fig-p05-02.png",
+        "/exam-assets/vwo-natuurkunde-2016-2/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van I = 0   2 en opzoeken van de halveringsdikte",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van berekening 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat er weinig γ-straling wordt geabsorbeerd",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van I = / inzicht in de kwadratenwet",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van berekening 2",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- De γ-straling gaat 50 cm door de lucht. De halveringsdikte voor lucht is\n3,7 10 cm. ⋅ 3\nVoor de intensiteit van γ-fotonen in de lucht geldt:\nd 0,50\nI  1  d  1  3,710 ⋅ 1\n=   1 2 =   = 0,991 = 99%.\nI 0  2   2 \nEr wordt dus slechts 1% aan γ-straling geabsorbeerd.\n- Voor de verhouding in stralingsintensiteiten in de punten A en B geldt:\n1 1\nI 4 π r 2 4 π ( 0,10 ) 2 ( 0,60 ) 2\nA = A = = = 36.\nI 1 1 ( 0,10 ) 2\nB\n4 π r 2 4 π ( 0,60 ) 2\nB\nd\nI  1  d 1\n 2 \nP bron\n4 π r 2\nOpmerkingen\n- Bij berekening 1 hoeft niet op significantie gelet te worden.\n- Bij berekening 2 mag de uitkomst 1\n36 goed gerekend worden.\nJupiter ‘fly-by’",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-2-q12",
+      "exam_id": "vwo-natuurkunde-2016-2",
+      "question_number": 12,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "energie",
+        "kinetisch"
+      ],
+      "group_title": "Door een fly-by langs Jupiter kregen ruimteverkenners als de Pioneers, de",
+      "intro_text": "Voyagers en Ulysses extra snelheid om het zonnestelsel te kunnen verlaten.\nSanne en Christy bestuderen de fly-by. Daartoe stellen zij drie\nverschillende modellen op.\nmodel 1\nIn dit model beweegt de verkenner om een figuur 1\nstilstaande planeet. Zie figuur 1.\nChristy beweert dat er uiteindelijk snelheidswinst\nontstaat doordat de verkenner naar de planeet toe\nsteeds sneller gaat.",
+      "question_text": "Waarom heeft Christy geen gelijk?",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2016-2/fig-p06-02.png",
+        "/exam-assets/vwo-natuurkunde-2016-2/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "voorbeelden van een antwoord:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeelden van een antwoord:\n- Christy heeft ongelijk omdat er vanwege de wet van behoud van energie\ngeen kinetische energie gewonnen kan worden zonder extra energie van\nbuitenaf.\n- Christy heeft ongelijk, want de verkenner krijgt weliswaar richting de\nplaneet extra snelheid, maar zal deze extra snelheid na de passage weer\nverliezen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-2-q13",
+      "exam_id": "vwo-natuurkunde-2016-2",
+      "question_number": 13,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "baan"
+      ],
+      "group_title": "Door een fly-by langs Jupiter kregen ruimteverkenners als de Pioneers, de",
+      "intro_text": "Om uiteindelijk snelheidswinst te boeken is het\ndus noodzakelijk dat de planeet zelf een snelheid\nheeft. Dit bestuderen ze in model 2.\nmodel 2\nAls eerste berekenen ze dat de snelheid vJ van Jupiter in zijn baan om de\nzon gelijk is aan 1,30 10 ms. ⋅ 4 - 1",
+      "question_text": "Laat dit zien met een berekening.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2016-2/fig-p06-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van v =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "opzoeken van r en T",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeelden van een berekening:\nmethode 1\n2 π r 2 π⋅ 0,7883 10 ⋅ 12\nv = = = 1,32 10 ms ⋅ 4 - 1\nT 11,86 3,16 10 ⋅ ⋅ 7\n2 r π\nT\nmethode 2\nEr geldt:\nmM mv 2\nF g = F mpz → G = →\nr 2 r\nGM 6,674 10 ⋅ - 11 ⋅ 1,988 10 ⋅ 30\nv = = = 1,30 10 ms. ⋅ 4 - 1\nr 0,7883 10 ⋅ 12\n- inzicht dat F g = F mpz (1p)\nmM mv 2\n- gebruik van F g = G en F mpz = (1p)\nr 2 r\n- completeren van de berekening (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-2-q14",
+      "exam_id": "vwo-natuurkunde-2016-2",
+      "question_number": 14,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "energie",
+        "kinetisch"
+      ],
+      "group_title": "Door een fly-by langs Jupiter kregen ruimteverkenners als de Pioneers, de",
+      "intro_text": "In model 2 stellen Sanne en Christy dat Jupiter een snelheid heeft in de\nnegatieve x-richting. De verkenner beweegt op de manier die is\naangegeven in figuur 2.\nIn figuur 2 zijn de posities van de verkenner en Jupiter op 12 tijdstippen\nweergegeven.\nIn figuur 3a is de situatie op tijdstip 1 weergegeven.\nIn figuur 3b is de situatie weergegeven als de verkenner het dichtst bij\nJupiter is (ergens tussen de tijdstippen 6 en 7).\nIn figuur 3c is situatie op tijdstip 12 weergeven.\nDe figuren 3a, 3b en 3c staan vergroot weergegeven op de uitwerkbijlage.\nfiguur 2\n12\n11\n10\n9\n8\ny\n7\n12 11 10 9 8 7 6 5 4 3 2 1 x\n6\n5\n4\n3\n2\n1\nfiguur 3a figuur 3b figuur 3c\nDe snelheid van de verkenner vóór de passage noemen ze vvoor,\nde snelheid ná de passage noemen ze vna.\nModel 2 levert eindsnelheden, die je kunt berekenen met de volgende\nformules:\nv na, x = 2 v j - v voor, x (1)\nv na, y = v voor, y (2)\nDe verkenner haalt maximale winst aan kinetische energie als hij op de\nheenweg tegen de bewegingsrichting van de planeet in beweegt.",
+      "question_text": "Waarom is dit zo?",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2016-2/fig-p07-01.png",
+        "/exam-assets/vwo-natuurkunde-2016-2/fig-p07-02.png",
+        "/exam-assets/vwo-natuurkunde-2016-2/fig-p07-03.png",
+        "/exam-assets/vwo-natuurkunde-2016-2/fig-p07-04.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "voorbeeld van een antwoord",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord\nAls de (absolute) waarde van 2 v j - v x zo groot mogelijk moet zijn, betekent\ndit dat xv en jv tegengesteld gericht zijn.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-2-q15",
+      "exam_id": "vwo-natuurkunde-2016-2",
+      "question_number": 15,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "energie",
+        "kinetisch"
+      ],
+      "group_title": "Door een fly-by langs Jupiter kregen ruimteverkenners als de Pioneers, de",
+      "intro_text": "De snelheidswinst ontstaat door het overdragen van de kinetische energie\nvan de planeet op de verkenner. De snelheidsverandering van Jupiter\ndaarbij is echter niet merkbaar.",
+      "question_text": "Leg dit uit.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de (kinetische) energie behouden is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat M ( Jupiter )  m ( verkenner )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe energiewinst van de verkenner: ∆ E = 1 m v ( 2 - v 2 ) is gelijk aan\nk 2 na, x voor, x\nhet energieverlies van Jupiter: ∆ E = 1 M v ( 2 - v 2 ).\nk 2 j,na j,voor\nOmdat M , m is er geen merkbaar verschil tussen v j,na en v j,voor.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-2-q16",
+      "exam_id": "vwo-natuurkunde-2016-2",
+      "question_number": 16,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid"
+      ],
+      "group_title": "Door een fly-by langs Jupiter kregen ruimteverkenners als de Pioneers, de",
+      "intro_text": null,
+      "question_text": "Construeer met behulp van model 2 in figuur 3c op de uitwerkbijlage de \nsnelheidsvector v na van de verkenner op de aangegeven plaats.\nmodel 3\nDit is een computermodel.\nModel 3 staat weergegeven in de figuren 4a en 4b en op de\nuitwerkbijlage.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2016-2/worksheet-q16.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat v y , met als aangrijpingspunt de verkenner in figuur 3c, identiek is aan de overeenkomstige vector in figuur 3a",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van v na, x = 2 v j − v voor, x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de constructie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-2-q17",
+      "exam_id": "vwo-natuurkunde-2016-2",
+      "question_number": 17,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "drachten"
+      ],
+      "group_title": "Door een fly-by langs Jupiter kregen ruimteverkenners als de Pioneers, de",
+      "intro_text": "figuur 4a\nModelregels Startwaarden (SI)\n1 r = ((x - xj)2 + y2)^0,5 G = 6,67.10-11\n2 a = GM/r2 M = ……..\n3 ax = -a*(x - xj)/r vx = 1,44.104\n4 ay = -a*y/r vy = 2,49.104\n5 vx = vx + ax*dt x = -6,7034.107\n6 vy = vy + ay*dt y = -2,234.108\n7 x = x + vx*dt xj = 0\n8 y = y + vy*dt vj = -1,3.104\n9 xj = …... t = 0\n10 t = t + dt dt = 5\nfiguur 4b\nG = 6,67.10-11 M =.......\nG M\nxj = 0 vj\nGM ___\nxj vj = 1,3.10-4 a a = r2\nxj =.......\nvx = vx + ax*dx vy = vy + ay*dt\nvx vy\nax ay\nax = -a*x-xj ____ vx = 1,44.104 vy = 2,49.104 ay = -a*y_\nr r\nr\nr = √(x–xj)2 + y2\nx y\nx = x + vx*dt y = y + vy*dt\nx = -6,7034.107 y = -2,234.108",
+      "question_text": "Voer over dit model de volgende opdrachten uit:\n- Vul op de uitwerkbijlage de regel M = …….. aan.\n- Vul op de uitwerkbijlage de regel xj = ……. aan.\n- Geef aan waarom gerekend wordt met (x-xj) in plaats van met x.\nDe snelheden die volgen uit model 3 zijn weergegeven in figuur 5.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2016-2/fig-p08-01.png",
+        "/exam-assets/vwo-natuurkunde-2016-2/fig-p08-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2016-2/worksheet-q17.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat M de massa van Jupiter is en opzoeken",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "aanvullen van de modelregel voor xj met gebruik van vj",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat (x-xj) de horizontale afstand tussen Jupiter en de verkenner is",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- M = 1,9.1027\n- xj = xj + vj*dt\n- Op elk tijdstip is (x-xj) de horizontale afstand tussen Jupiter en de\nverkenner.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-2-q18",
+      "exam_id": "vwo-natuurkunde-2016-2",
+      "question_number": 18,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid"
+      ],
+      "group_title": "Door een fly-by langs Jupiter kregen ruimteverkenners als de Pioneers, de",
+      "intro_text": "figuur 5\n8\nv v v\n(104 ms-1) (104 ms-1) (104 ms-1)\n6\n4\n2 v y\n0\n0 0,2 0,2 0,2 0,4 0,4 0,4 0,6 0,6 0,6 0,8 0,8 0,8 1,0 1,0 1,0 1,2 1,2 1,2\nt (104 s) t (104 s) t (104 s)\n-2\n-4 xv\n-6\nModel 2 van Sanne en Christy komt overeen met de\nsnelheidsberekeningen van model 3 in figuur 5.",
+      "question_text": "Laat dit met behulp van getallen zien voor de formules (1) en (2).",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2016-2/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "aflezen van snelheden in figuur 5",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van v na, x = 2 v j − v voor, x met de waarde van jv",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusies met betrekking tot formules 1 en 2",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van antwoord:\nVóór de passage: t = 0: v = 1,44 10 ms ⋅ 4 - 1 en v = 2,49 10 ms. ⋅ 4 - 1\nx y\nNa de passage: t = 1,2 10 s: ⋅ 4 v = - 4,0 10 ms ⋅ 4 - 1 en v = 2,49 10 ms. ⋅ 4 - 1\nna, x na, y\nFormule 1: v = 2 v - v = 2 ⋅- 1,3 10 ⋅ 4 - 1,44 10 ⋅ 3 = - 4,0 10 ms. ⋅ 4 - 1 Klopt!\nna, x j x\nFormule 2: v = v = 2,49 10 ms. ⋅ 4 - 1 Klopt!\nna, y voor, y",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-2-q19",
+      "exam_id": "vwo-natuurkunde-2016-2",
+      "question_number": 19,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "energie",
+        "kinetisch"
+      ],
+      "group_title": "Door een fly-by langs Jupiter kregen ruimteverkenners als de Pioneers, de",
+      "intro_text": "Om op een bepaald punt uit het zonnestelsel te ontsnappen, moet de\neindsnelheid v na groter zijn dan een minimale waarde v min.\nVoor v min geldt:\n2 GM zon\nv min =.\nr\nHierin is:\n- Mzon de massa van de zon;\n- r de afstand tussen de satelliet en de zon.",
+      "question_text": "Leid de formule voor v min af met behulp van formules in BiNaS.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat (de afname van) de kinetische energie waarmee het ontsnappen begint minstens gelijk moet zijn aan de (toename van de) gravitatie-energie",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van E k = mv en van E g = − G",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van het antwoord",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe minimale waarde v min is de snelheid waarbij (de afname van) de\nkinetische energie waarmee het ontsnappen begint gelijk is aan de (toename\nvan de) gravitatie-energie tijdens het ontsnappen.\n1 2 mM\nDus geldt: E k = E g ofwel: mv min = G.\n2 r\n1 2 M 2 GM zon\nDit levert: v min = 2 G r. Met M = M zon wordt dit: v min =.\n2 r\n1 2 mM\n2 r\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-2-q20",
+      "exam_id": "vwo-natuurkunde-2016-2",
+      "question_number": 20,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid"
+      ],
+      "group_title": "Door een fly-by langs Jupiter kregen ruimteverkenners als de Pioneers, de",
+      "intro_text": null,
+      "question_text": "Voer de volgende opdrachten uit:\n- Bepaal de eindsnelheid v na die uit model 3 volgt.\n- Laat zien met een berekening of deze eindsnelheid voldoende is om\nuit het zonnestelsel te ontsnappen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat in figuur 5: v = v 2 + v 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling van v na",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "opzoeken van zon-Jupiter r",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening van v min en consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- Uit de grafiek van figuur 5 blijkt dat voor de eindsnelheid van de\nverkenner na afloop van de passage geldt:\n2 2 4 2 4 2 4 - 1\nv = v + v = ( 4,0 10 ⋅ ) + ( 2,49 10 ⋅ ) = 4,7 10 ms. ⋅\nna na, x na, y\n- Voor de minimale snelheid geldt:\n2 GM 2 6,67 10 ⋅ ⋅ - 11 ⋅ 1,989 10 ⋅ 30\nv = zon = = 1,83 10 ms. ⋅ 4 - 1\nmin r 0,7883 10 ⋅ 12\nDe verkenner kan nu inderdaad uit het zonnestelsel ontsnappen.\nna na, x na, y\nOpmerkingen\n- Als de kandidaat concludeert dat de minimale snelheid kleiner is dan de\neindsnelheid in de x-richting: goed rekenen.\n- Bij dit antwoord een significantiefout niet aanrekenen.\nBuiging bij een enkelspleet",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-2-q21",
+      "exam_id": "vwo-natuurkunde-2016-2",
+      "question_number": 21,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "interferentie",
+        "fase"
+      ],
+      "group_title": "Buiging bij een enkelspleet",
+      "intro_text": "Een evenwijdige lichtbundel die figuur 1\ndoor een nauwe spleet gaat, komt er divergent\nuit. In figuur 1 is dit schematisch weergegeven.\nDeze figuur is niet op schaal. Dit verschijnsel\nwordt buiging genoemd. lichtbundel\nOp het scherm achter de spleet is tussen de\npunten A en B een lichtvlek te zien in plaats van\néén stip alleen in punt M. Links van A en rechts spleet\nvan B komt ook nog een klein beetje licht.\nFiguur 2 laat zien hoe de lichtintensiteit op het\nscherm verloopt.\nfiguur 2\nintensiteit\nscherm\nA M B\nA M B",
+      "question_text": "Leg uit waarom in de punten A en B de lichtintensiteit nul is. Gebruik\nhierbij het begrip interferentie.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2016-2/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat er weglengteverschil optreedt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "constateren dat ∆= x 1 λ of dat Δϕ = 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat destructieve interferentie optreedt",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n(Volgens de golftheorie is elk punt van de spleet een nieuwe bron die in alle\nrichtingen uitzendt.) In punt A komt licht van de ene kant van de spleet en\nvan de andere kant van de spleet. Er treedt een verschil in weglengte op,\nwaardoor een faseverschil Δϕ = 1 optreedt. Dit geeft destructieve\n2\ninterferentie.\n2 2\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-2-q22",
+      "exam_id": "vwo-natuurkunde-2016-2",
+      "question_number": 22,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "impuls"
+      ],
+      "group_title": "Buiging bij een enkelspleet",
+      "intro_text": "Een lichtbundel bestaat uit fotonen. figuur 3\nDe fotonen die door de spleet gaan, hebben na\nde spleet niet allemaal dezelfde richting.\nIn figuur 3 is weergegeven hoe een foton na de foton\nspleet onder een hoek α naar het scherm gaat.\nDe impuls p van het foton is niet van grootte\nveranderd, maar wel van richting.\nFiguur 3 is niet op schaal. p\nVoor de golflengte van het licht geldt:\nλ = 632,8 nm; voor de horizontale component\nvan de impuls van dit foton na de spleet geldt:\np = 1,33 10 ⋅ - 29 kgms. - 1 px\nx\nα",
+      "question_text": "Bereken de grootte van hoek α.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2016-2/fig-p10-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat sin α =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van λ =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: α = 0,728 o\nvoorbeeld van een berekening:\np x\nUit figuur 3 volgt: sin α =.\np\nh h 6,626 10 ⋅ - 34\nEr geldt: λ =. Dit levert: p = = = 1,047 10 ⋅ - 27 kg ms. - 1\np λ 632,8 10 ⋅ - 9\n1,33 10 ⋅ - 29\nInvullen levert: sin α = = 0,0127. Dit levert: α = 0,728. o\n1,047 10 ⋅ - 27\np x\np\nh\np",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-2-q23",
+      "exam_id": "vwo-natuurkunde-2016-2",
+      "question_number": 23,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "foton",
+        "drachten"
+      ],
+      "group_title": "Buiging bij een enkelspleet",
+      "intro_text": "py p\nDe meeste fotonen komen ergens tussen de punten A en B op het\nscherm, afhankelijk van de grootte en richting van de component p die x\nhet foton heeft gekregen bij het passeren van de spleet.\nAls de in figuur 3 getekende lichtstraal net links van punt B uitkomt, mag\nde gegeven waarde van p beschouwd worden als de onbepaaldheid p x Δ\nzoals die voorkomt in de onbepaaldheidsrelatie van Heisenberg.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Bereken de minimale waarde van x Δ in dit geval volgens de\nonbepaaldheidsrelatie van Heisenberg.\n- Geef aan of deze waarde van x Δ betrekking heeft op de breedte van\nde spleet of op de afstand AB op het scherm.\n- Leg uit wat er met de afstand AB gebeurt als de spleetbreedte kleiner\nwordt en de afstand van de spleet tot het scherm gelijk blijft.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van ∆∆≥ x p π",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "conclusie dat Δx betrekking heeft op de spleetbreedte",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat een grotere Δp ontstaat die overeenkomt met een grotere afstand AB",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nh h\n- Er geldt: ∆∆≥ x p π Dit levert. ∆≥ x.\n4 4 π∆ p\nDus geldt voor de minimale waarde van ∆: x\n6,626 10 ⋅ - 34\n∆= x = 3,96 10 ⋅ - 6 m.\n4 π⋅ 1,33 10 ⋅ - 29\n- De onbepaaldheid Δp voor de x-richting van de impuls ontstaat in de\nspleet. Deze waarde Δx heeft dus betrekking op de breedte van die\nspleet en niet op de afstand AB.\n- Een kleinere spleetbreedte komt overeen met een kleinere Δx. Dit levert\neen grotere Δp, dus een grotere hoek α, dus een grotere afstand AB.\nh\n4\nVraag Antwoord Scores\nDraadbreuk",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-2-q24",
+      "exam_id": "vwo-natuurkunde-2016-2",
+      "question_number": 24,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "weerstand"
+      ],
+      "group_title": "Draadbreuk",
+      "intro_text": "Judith en Fons bestuderen ‘samengestelde figuur 1\nstroomdraden’ die gebruikt worden bij\nproeven met lage gelijkspanning.\nSamengestelde draden bestaan uit een\nbundel niet geïsoleerde dunne\nkoperdraadjes. Zie figuur 1.\nEen voordeel is dat zo’n samengestelde\ndraad soepeler is dan een draad van\nmassief koper.\nFons noemt als ander voordeel dat de draad bij dezelfde lengte met\ndezelfde massa koper minder elektrische weerstand heeft dan een\nmassieve draad van dezelfde lengte en dezelfde massa.",
+      "question_text": "Leg uit of Fons gelijk heeft.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2016-2/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat nA draadje = A massief",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een uitleg:\nFons heeft ongelijk: bij gelijke lengte en kopermassa moet ook de totale\ndoorsnede gelijk zijn: nA draadje = A massief.\nHierdoor blijft ook de weerstand gelijk.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-2-q25",
+      "exam_id": "vwo-natuurkunde-2016-2",
+      "question_number": 25,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "stroomsterkte",
+        "weerstand"
+      ],
+      "group_title": "Draadbreuk",
+      "intro_text": "De samenstelling van zo’n soepele draad wordt aangegeven met:\n( n × d ).\nHierin is:\n- n het aantal koperdraadjes;\n- d de diameter van één draadje in mm.\nEen nadeel van samengestelde draden is de beperking van de\nstroomsterkte. De ‘maximale stroomdichtheid’ van samengestelde draden\n( d < 0,5 mm ) is 3,6 Amm - 2.\nFons bestudeert de eigenschappen van een samengestelde draad\nvan 1,0 m met samenstelling: ( 30 0,10. × )",
+      "question_text": "Voer de volgende opdrachten uit:\n- Bereken de weerstand van deze samengestelde draad.\n- Bereken de maximale spanning die over deze samengestelde draad\nmag staan.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2016-2/fig-p12-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van R =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat R = 1 R",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening van de weerstand van de samengestelde draad",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat I = A (mm ) 3,6 2 ⋅",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van U = IR",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening van de maximale spanning",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomsten: R = 7,2 10 ⋅ - 2 Ω en U = 61 mV\nmax\nvoorbeeld van de berekeningen:\n- Voor de weerstand van één draadje geldt:\nρ  17 10 ⋅ - 9 ⋅ 1,0\nR = = = 2,16. Ω\nA 1 - 3 2\nπ ( 0,10 10 ⋅ )\n4\nVoor de samengestelde draad bestaande uit 30 parallelle draadjes wordt\n2,16 - 2\nde weerstand R = = 7,2 10 ⋅. Ω\n30\n- De maximale stroomdichtheid is: 3,6 A mm - 2.\nVoor de maximale stroomsterkte door de samengestelde draad geldt:\nI = 3,6 30 ⋅ ⋅π⋅ 1 0,10 2 = 0,85 A.\nmax 4\nUit de wet van Ohm volgt dan:\nU = I R = 0,85 7,2 10 ⋅ ⋅ - 2 = 6,1 10 ⋅ - 2 = 61 mV.\nmax max\nρ  en opzoeken van ρ\nA\nhele draad 30 draadje\nmax\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-2-q26",
+      "exam_id": "vwo-natuurkunde-2016-2",
+      "question_number": 26,
+      "subject": "Natuurkunde",
+      "topic": "Astrofysica",
+      "subtopics": [
+        "zon"
+      ],
+      "group_title": "Draadbreuk",
+      "intro_text": "Judith wil uitzoeken hoe de figuur 2\ngeleidbaarheid G van de totale draad van\n1,0 m lengte verandert als ze de draadjes\néén voor één doorknipt en een klein\nstukje uit elkaar vouwt. In figuur 2 is een\nvoorbeeld weergegeven (met minder dan\n30 draadjes).\nZij tekent daartoe de vier diagrammen die\nstaan weergegeven in figuur 3a tot en\nmet 3d.\nfiguur 3\na b\n16 16\nG (S) 14 G (S) 14\n12 12\n10 10\n8 8\n6 6\n4 4\n2 2\n0 0\n0 5 10 15 20 25 30 35 0 5 10 15 20 25 30 35\nn n\nc d\n16 16\nG (S) 14 G (S) 14\n12 12\n10 10\n8 8\n6 6\n4 4\n2 2\n0 0\n0 5 10 15 20 25 30 35 0 5 10 15 20 25 30 35\nn n\nIn elk diagram staat de geleidbaarheid G uitgezet tegen het aantal\ndoorgeknipte draadjes n.",
+      "question_text": "Leg met behulp van de begrippen serie en/of parallel uit welk diagram het\nverloop van de geleidbaarheid G het best weergeeft.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2016-2/fig-p13-03.png",
+        "/exam-assets/vwo-natuurkunde-2016-2/fig-p13-04.png",
+        "/exam-assets/vwo-natuurkunde-2016-2/fig-p13-01.png",
+        "/exam-assets/vwo-natuurkunde-2016-2/fig-p13-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de geleidbaarheid uiteindelijk naar nul gaat",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat er een serieschakeling ontstaat van een iets kortere lengte van de oorspronkelijke draad en de overgebleven draadjes en keuze van het diagram",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een uitleg:\nAls x de afstand is waarover de draadjes doorgeknipt worden, staan er 30\nparallelle draden met lengte (  - x ) in serie met ( 30 - n ) draden met\nlengte.x Omdat x relatief klein is, blijft de geleiding nagenoeg gelijk tot\nde laatste draad wordt doorgeknipt en de geleiding nul wordt.\nDiagram a geeft deze situatie het best weer.\nOpmerking\nAls een keuze zonder uitleg gegeven is: geen scorepunten toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-2-q27",
+      "exam_id": "vwo-natuurkunde-2016-2",
+      "question_number": 27,
+      "subject": "Natuurkunde",
+      "topic": "Quantumwereld & Relativiteit",
+      "subtopics": [
+        "quantum",
+        "tunneling"
+      ],
+      "group_title": "Draadbreuk",
+      "intro_text": "Judith wil weten of er door het quantum-tunneleffect ook geleiding mogelijk\nis, als er in een draadje door een breuk een minieme luchtspleet ontstaat.\nDoor dit effect te vergelijken met de werking van de Scanning Tunneling\nMicroscope (STM), die afstanden ter grootte van één atoom overbrugt, wil\nJudith een schatting maken van de maximale breedte van de luchtspleet\nwaarbij het quantum-tunneleffect kan optreden.\nHieronder staan drie ordes van grootte van die schatting:\na 10 - 3 m\nb 10 - 6 m\nc 10 - 9 m",
+      "question_text": "Kies de beste schatting. Licht je antwoord toe.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht in de orde van grootte van één atoom",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "De grootte van één atoom ligt in de orde van een nanometer. Dus c is de\nbeste schatting\n5 Inzenden scores\nVerwerk de scores van alle kandidaten per examinator in het programma WOLF.\nZend de gegevens uiterlijk op 28 juni naar Cito.\neinde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling erratum.pdf: parsed (669 chars)"
+  ]
+}

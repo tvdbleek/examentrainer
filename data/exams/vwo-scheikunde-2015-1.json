@@ -1,0 +1,1106 @@
+{
+  "id": "vwo-scheikunde-2015-1",
+  "subject": "Scheikunde",
+  "year": 2015,
+  "period": 1,
+  "title": "VWO Scheikunde 2015 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 1.7,
+  "max_points": 70,
+  "source_url": "https://archief28.sitearchief.nl/archives/sitearchief/20230828000000/https://www.examenblad.nl/examen/scheikunde-vwo/2015/vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-scheikunde-2015-1-q01",
+      "exam_id": "vwo-scheikunde-2015-1",
+      "question_number": 1,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "amine",
+        "polymeer",
+        "condensatie"
+      ],
+      "group_title": "Stanyl®",
+      "intro_text": "Stanyl® is een hittebestendig polymeer dat bij ongeveer 300 °C vloeibaar\nwordt. Het is een condensatiepolymeer van de monomeren hexaandizuur\nen 1,4-butaandiamine.\nStanyl® wordt onder andere toegepast in printplaten van computers en\nmobieltjes. Doordat het pas bij hoge temperatuur vloeibaar wordt, is\nsolderen mogelijk zonder dat de printplaat smelt of krom trekt.",
+      "question_text": "Geef een gedeelte van een molecuul Stanyl® in structuurformule weer.\nDit gedeelte moet komen uit het midden van het molecuul en bestaan uit\néén eenheid van elk van beide monomeren.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "juiste structuur van de monomeereenheden van hexaandizuur en 1,4-butaandiamine",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "in de structuurformule van Stanyl® de amidebinding juist weergegeven",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "begin en eind van het fragment weergegeven met ~ of – of •",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn weergegeven:\nOpmerking\nWanneer in een overigens juist antwoord het gedeelte -CH2-CH2-CH2-CH2-\nis weergegeven als -(CH2)4-, dit goed rekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2015-1-q02",
+      "exam_id": "vwo-scheikunde-2015-1",
+      "question_number": 2,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "amine",
+        "structuurformule"
+      ],
+      "group_title": "Stanyl®",
+      "intro_text": "Het 1,4-butaandiamine wordt in een aantal stappen bereid.\nIn de laatste stap wordt 1,4-butaandiamine bereid uit waterstof en\n1,4-butaandinitril (N C–CH2–CH2–C N).",
+      "question_text": "Bereken hoeveel m3 waterstof (T = 298 K, p = p0) minimaal nodig is om\n1,0 ton 1,4-butaandiamine te produceren uit 1,4-butaandinitril.\nEen ton is 103 kg.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "berekening van het aantal mol 1,4-butaandiamine in 1,0 ton: 1,0 (ton) vermenigvuldigen met 106 (g ton–1) en delen door de molaire massa van 1,4-butaandiamine (bijvoorbeeld via Binas-tabel 99: 88,16 g mol–1)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van het aantal mol H2: het aantal mol 1,4-butaandiamine vermenigvuldigen met 4",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van het aantal m3 H2: het aantal mol H2 vermenigvuldigen met het molaire volume van een gas (bijvoorbeeld via Binas-tabel 7: 2,45·10–2 m3 mol–1)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juiste berekening kan als volgt zijn weergegeven:\n1,0 × 10 6\n× 4 × 2,45 10 ⋅ - 2 = 1,1 10 (m ) ⋅ 3 3\n88,16\nIndien in een overigens juist antwoord het aantal m3 waterstof is berekend\nmet behulp van Vm = 2,24·10–2 (m3 mol–1) of met behulp van de molaire\nmassa van waterstof en de dichtheid van waterstof uit Binas-tabel 12\nof 40A 2\nOpmerking\nWanneer in vraag 1 een onjuiste structuurformule voor 1,4-butaandiamine\nis gebruikt, met als consequent gevolg dat in vraag 2 een onjuiste molaire\nmassa van 1,4-butaandiamine wordt gebruikt, dit hier niet aanrekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2015-1-q03",
+      "exam_id": "vwo-scheikunde-2015-1",
+      "question_number": 3,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "evenwicht",
+        "k"
+      ],
+      "group_title": "Stanyl®",
+      "intro_text": "Hexaandizuur wordt bereid door cyclohexanol (C6H12O) te laten reageren\nmet geconcentreerd salpeterzuur. Bij de reactie ontstaan ook\nsalpeterigzuur (HNO2) en water.",
+      "question_text": "Geef de vergelijking van de halfreactie van de omzetting van cyclohexanol\ntot hexaandizuur. Gebruik molecuulformules. In de vergelijking van de\nhalfreactie komen ook H2O en H+ voor.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "links van de pijl C6H12O en rechts van de pijl C6H10O4",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "links van de pijl H2O en rechts van de pijl H+ en e–",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "zuurstofbalans en waterstofbalans en ladingsbalans juist",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "C6H12O + 3 H2O → C6H10O4 + 8 H+ + 8 e–\nIndien een antwoord is gegeven als:\nC6H12O + 3 H2O + 8 e– → C6H10O4 + 8 H+ 2\nOpmerkingen\n- Wanneer in een overigens juist antwoord een evenwichtsteken is\ngebruikt in plaats van een reactiepijl, dit goed rekenen.\n- Wanneer in een overigens juist antwoord gebruik is gemaakt van\nstructuurformules, dit goed rekenen.\n- Wanneer in vraag 1 een onjuiste structuurformule voor hexaandizuur is\ngebruikt, met als consequent gevolg dat in vraag 3 een onjuiste\nmolecuulformule van hexaandizuur wordt gebruikt, dit hier niet\naanrekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2015-1-q04",
+      "exam_id": "vwo-scheikunde-2015-1",
+      "question_number": 4,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur"
+      ],
+      "group_title": "Stanyl®",
+      "intro_text": null,
+      "question_text": "Geef de vergelijking van de halfreactie van salpeterzuur tot salpeterigzuur\nen leid de vergelijking van de totaalreactie af.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "juiste halfreactie van salpeterzuur",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "juiste optelling van beide vergelijkingen van de halfreacties",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "wegstrepen van H2O en H+ voor en na de pijl",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "NO3 – + 3 H+ + 2e– → HNO2 + H2O (×4)\nC6H12O + 3 H2O → C6H10O4 + 8 H+ + 8 e– (×1)\nC6H12O + 4 NO3 – + 4 H+ → C6H10O4 + 4 HNO2 + H2O\nIndien een antwoord is gegeven als: 2\nNO3 – + 2 H+ + e– → NO2 + H2O (×8)\nC6H12O + 3 H2O → C6H10O4 + 8 H+ + 8 e– (×1)\n8 NO3 – + 8 H+ + C6H12O → 8 NO2 + 5 H2O + C6H10O4\nIndien een antwoord is gegeven als: 2\nNO3 – + 4 H+ + 3 e– → NO + 2 H2O (×8)\nC6H12O + 3 H2O → C6H10O4 + 8 H+ + 8 e– (×3)\n8 NO3 – + 3 C6H12O + 8 H+ → 8 NO + 7 H2O + 3 C6H10O4\nIndien een antwoord is gegeven als: 1\nNO3 – + H2O + 2 e– → NO2 – + 2 OH– (×4)\nC6H12O + 3 H2O → C6H10O4 + 8 H+ + 8 e– (×1)\n4 NO3 – + C6H12O → 4 NO2 – + C6H10O4 + H2O\nVraag Antwoord Scores\nOpmerkingen\n- Wanneer in een overigens juist antwoord gebruik is gemaakt van de\nnotatie HNO3 voor salpeterzuur, dit goed rekenen.\n- Wanneer in een overigens juist antwoord gebruik is gemaakt van de\nnotatie H+ + NO2 – voor salpeterigzuur, dit goed rekenen.\n- Wanneer een onjuist antwoord op vraag 4 het consequente gevolg is\nvan een onjuist antwoord op vraag 3, dit antwoord op vraag 4 goed\nrekenen, tenzij het antwoord op vraag 3 als consequentie heeft dat in\nhet antwoord op vraag 4 het wegstrepen van H2O en/of H + niet meer\nnodig is. In dat geval 1 scorepunt toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2015-1-q05",
+      "exam_id": "vwo-scheikunde-2015-1",
+      "question_number": 5,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "base"
+      ],
+      "group_title": "Stanyl®",
+      "intro_text": "Om het werken met salpeterzuur te vermijden, past men ook een andere\nmethode toe om hexaandizuur te maken. Deze methode is gebaseerd op\neen reactie van cyclohexeen met waterstofperoxide (H2O2). Cyclohexeen\nreageert hierbij in een molverhouding van 1: 4 met waterstofperoxide.\nCyclohexeen wordt in een reactor gemengd met een oplossing van\n30 massaprocent waterstofperoxide in water.\nBij de gekozen reactieomstandigheden verloopt de reactie met een\nrendement van 93 procent.",
+      "question_text": "Bereken hoeveel ton waterstofperoxide-oplossing met 30 massaprocent\nH2O2 minimaal moet worden gebruikt om 1,0 ton hexaandizuur te maken\nuit cyclohexeen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "berekening van het aantal mol hexaandizuur: 1,0 (ton) vermenigvuldigen met 106 (g ton–1) en delen door de molaire massa van hexaandizuur (bijvoorbeeld via Binas-tabel 99: 146,1 g mol–1)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van het aantal mol waterstofperoxide voor de productie van 1,0 ton hexaandizuur: het aantal mol hexaandizuur vermenigvuldigen met 4 en delen door 93(%) en vermenigvuldigen met 102(%)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekening van het aantal mol waterstofperoxide naar het aantal ton waterstofperoxide-oplossing: het aantal mol waterstofperoxide vermenigvuldigen met de molaire massa van waterstofperoxide (bijvoorbeeld via Binas-tabel 98: 34,01 g mol–1) en delen door 106 (g ton–1) en delen door 30(%) en vermenigvuldigen met 102(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juiste berekening kan als volgt zijn weergegeven:\n1,0 × 10 6 10 2 34,01 10 2\n× 4 × × × = 3,3 (ton)\n146,1 93 10 6 30\nOpmerking\nWanneer in vraag 1 een onjuiste structuurformule voor hexaandizuur is\ngebruikt, met als consequent gevolg dat in vraag 5 een onjuiste molaire\nmassa van hexaandizuur wordt gebruikt, dit hier niet aanrekenen.\nVraag Antwoord Scores\nVlamvertragers in zeezoogdieren",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2015-1-q06",
+      "exam_id": "vwo-scheikunde-2015-1",
+      "question_number": 6,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "kb"
+      ],
+      "group_title": "Vlamvertragers in zeezoogdieren",
+      "intro_text": "1,2,5,6,9,10-hexabroomcyclododecaan, verder in de opgave HBCD\ngenoemd, is een veelgebruikte vlamvertrager. Als aan producten HBCD is\ntoegevoegd, wordt voorkomen dat producten snel vlam vatten en wordt de\nverspreiding van vuur vertraagd. Van HBCD bestaan veel verschillende\nstereo-isomeren. Een mengsel van drie van deze stereo-isomeren, alfa-,\nbèta- en gamma-HBCD genoemd, wordt toegepast als vlamvertrager.\nIn figuur 1 is de structuurformule van HBCD schematisch weergegeven.\nfiguur 1\nBr Br\nBr Br\nBr Br\nBij de synthese van HBCD vindt een reactie plaats tussen een\nonverzadigde cyclische koolwaterstofverbinding X en broom in de\nmolverhouding 1: 3.",
+      "question_text": "Geef de schematische structuurformule van verbinding X.\nGebruik een vergelijkbare weergave als in figuur 1.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2015-1/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "drie dubbele bindingen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "juiste weergave van het cyclododecaanskelet en de dubbele bindingen op de juiste plaats",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn weergegeven:\nIndien een antwoord is gegeven als: 1\nIndien een antwoord is gegeven als: 0\nOpmerking\nWanneer een structuurformule is gegeven in plaats van een schematische\nweergave, dit niet aanrekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2015-1-q07",
+      "exam_id": "vwo-scheikunde-2015-1",
+      "question_number": 7,
+      "subject": "Scheikunde",
+      "topic": "Analytische Chemie",
+      "subtopics": [
+        "chromatografie",
+        "retentietijd",
+        "piek"
+      ],
+      "group_title": "Vlamvertragers in zeezoogdieren",
+      "intro_text": "Als HBCD in oppervlaktewater terecht komt, wordt de stof opgenomen\ndoor organismen zoals vissen en door visetende zoogdieren. Omdat\nHBCD sterk hydrofoob is, hoopt de stof zich op in het vetweefsel van deze\ndieren. Al bij een geringe vervuiling van het water met HBCD ontstaat zo\neen veel hogere concentratie HBCD in de vetweefsels van zeezoogdieren.\nRecent is aangetoond dat het HBCD een schadelijk effect heeft op het\nimmuunsysteem en de voortplanting van zeezoogdieren.\nDe HBCD-samenstelling, die door de industrie wordt gebruikt, bestaat\nvoor ongeveer 12 massa% uit alfa-HBCD, voor 8 massa% uit bèta-HBCD\nen voor 78 massa% uit gamma-HBCD. Deze samenstelling vindt men ook\nterug in het oppervlaktewater.\nZeer verrassend blijkt dat de HBCD-samenstelling in het vetweefsel van\nzeezoogdieren voor ongeveer 90 massa% uit alfa-HBCD bestaat en voor\nde rest uit bèta-HBCD en gamma-HBCD.\nVoor het relatief veel grotere aandeel van alfa-HBCD in zeezoogdieren in\nvergelijking met het aandeel alfa-HBCD in het oppervlaktewater kunnen\nverschillende hypotheses worden opgesteld. Hieronder staan twee van\ndeze hypotheses.\n1 Het gamma-HBCD wordt in de lever van de zeezoogdieren via een\nisomerisatiereactie omgezet in alfa-HBCD.\n2 Alfa-HBCD kan niet door de lever van de zeezoogdieren worden\nafgebroken en gamma-HBCD wel.\nIn een experiment werden geïsoleerde levercellen van proefdieren\nblootgesteld aan een oplossing van alfa-, bèta- en gamma-HBCD.\nVervolgens werd op vier tijdstippen een monster genomen van het\nmengsel van de cellen en HBCD. Na het openbreken van de cellen werd\nmet chromatografie bepaald wat de samenstelling van het mengsel van\nHBCD-isomeren is. Omdat de monsters vele stoffen bevatten, is door de\nonderzoekers voorafgaand aan het experiment een bepaling uitgevoerd\nmet behulp van chromatografie. Uit de resultaten hiervan konden zij\nafleiden welke piek in de chromatogrammen van de monsters\novereenkomt met alfa-, bèta- of gamma-HBCD.",
+      "question_text": "Leg uit welk experiment met behulp van chromatografie de onderzoekers\nhebben uitgevoerd. Geef aan welk resultaat / welke resultaten ze hebben\ngebruikt om vast te stellen welke piek afkomstig is van alfa-, bèta- of\ngamma-HBCD in de chromatogrammen van de monsters.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat afzonderlijke chromatogrammen van zuiver alfa-, bèta- en gamma-HBCD gemaakt moeten worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "notie dat de pieken van alfa-, bèta- en gamma-HBCD zich op dezelfde plaats bevinden / dezelfde retentietijd hebben als pieken afkomstig van het monster",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nDe onderzoekers maken afzonderlijke chromatogrammen van zuiver alfa-,\nbèta- en gamma-HBCD en bepalen de plaats van de pieken / de retentietijd\nvan alfa-, bèta- en gamma-HBCD. De pieken van alfa-, bèta- of gamma-\nHBCD bevinden zich op dezelfde plaats / hebben dezelfde retentietijd als\npieken afkomstig van het monster.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2015-1-q08",
+      "exam_id": "vwo-scheikunde-2015-1",
+      "question_number": 8,
+      "subject": "Scheikunde",
+      "topic": "Analytische Chemie",
+      "subtopics": [
+        "massaspectrum",
+        "piek",
+        "m/z"
+      ],
+      "group_title": "Vlamvertragers in zeezoogdieren",
+      "intro_text": "In figuur 2 zijn de chromatogrammen van de vier monsters uit het\nexperiment in één figuur weergegeven. Op de y-as staat de respons van\nde detector. Dit is hier een maat voor de hoeveelheid van de betreffende\nstof.\nfiguur 2\ngamma\nalfa beta\nrespons\ngamma gamma gamma\nalfa beta alfa beta alfa beta\n0 15 30 90\nverstreken tijd (min) in experiment",
+      "question_text": "Leg voor beide hypotheses uit of de hypothese in overeenstemming is\nmet de resultaten van deze experimenten.\nNa afloop van het experiment is uit de levercellen een stof M geïsoleerd.\nStof M is door de levercellen gevormd uit HBCD. Het massaspectrum van\nde stof M is in figuur 3 weergegeven. Met de gebruikte techniek worden\nuitsluitend negatieve fragmentionen gevormd.\nBoven een aantal pieken staat genoteerd aan welk fragmention de piek\nwordt toegeschreven. Hierbij staat bijvoorbeeld [M-H]– voor het negatief\ngeladen fragmention waarbij aan het molecuul van de geïsoleerde stof M\néén H atoom ontbreekt.\nOm kleine pieken zichtbaar te maken, is het spectrum sterk uitvergroot.\nHierdoor ontbreekt de schaalverdeling op de y-as en zijn er geen\nverschillen in hoogte te zien bij de hogere pieken.\nWaar bundels van pieken voorkomen is de m/z-waarde van de middelste\npiek aangegeven.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2015-1/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "hypothese 1 is niet in overeenstemming met de resultaten en uitleg",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "hypothese 2 is in overeenstemming met de resultaten en uitleg",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nHypothese 1 is niet in overeenstemming met de resultaten van het\nexperiment. De respons / het piekoppervlak / de concentratie / de\npiekhoogte van gamma-HBCD neemt wel af, maar hierbij neemt de\nrespons / het piekoppervlak / de concentratie / de piekhoogte van\nalfa-HBCD niet toe. (Als het gamma-HBCD in alfa-HBCD omgezet zou\nworden, zou de concentratie met alfa-HBCD toenemen als de concentratie\ngamma-HBCD afneemt.)\nHypothese 2 is wel in overeenstemming met de resultaten van het\nexperiment. De respons / het piekoppervlak / de concentratie / de\npiekhoogte van alfa-HBCD blijft constant en de respons / het piekoppervlak\n/ de concentratie / de piekhoogte van gamma-HBCD neemt af. (Dit kan\nworden veroorzaakt doordat gamma-HBCD wel wordt afgebroken door de\nlever en alfa-HBCD niet.)\nOpmerking\nWanneer in een overigens juist antwoord voor hypothese 1 gegeven is:\n“Of hypothese 1 juist is kan niet worden vastgesteld. Misschien vindt de\nisomerisatie van gamma-HBCD tot alfa-HBCD even snel plaats als de\nafbraak van alfa-HBCD”, dit goed rekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2015-1-q09",
+      "exam_id": "vwo-scheikunde-2015-1",
+      "question_number": 9,
+      "subject": "Scheikunde",
+      "topic": "Analytische Chemie",
+      "subtopics": [
+        "piek",
+        "m/z"
+      ],
+      "group_title": "Vlamvertragers in zeezoogdieren",
+      "intro_text": "figuur 3\n79 81 160 417 497 577\n[M-Br-H]-\n559\n239\n[M-H]-\n479 657\n0 100 200 300 400 500 600\nm/z\nRond m/z = 160 worden drie pieken waargenomen. Deze pieken\nverschillen in hoogte. De pieken zijn afkomstig van ionen Br2 –.",
+      "question_text": "Leg uit dat rond m/z = 160 drie pieken aanwezig zijn, afkomstig van ionen\nBr2 – en leg uit welke van de drie pieken de hoogste is.\nGebruik Binas-tabel 25.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat van Br in de natuur twee isotopen (79Br en 81Br in ongeveer gelijke hoeveelheden) voorkomen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "uitleg dat hierdoor drie mogelijke combinaties van de isotopen in ionen Br2 – voorkomen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "rest van de uitleg",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- Van Br komen in de natuur twee isotopen (79Br en 81Br in ongeveer\ngelijke hoeveelheden) voor. Hierdoor bestaan drie mogelijke\ncombinaties van de isotopen in ionen Br2 –: 79Br-79Br, 81Br-79Br en 81Br-\n81Br. Omdat de combinatie 81Br-79Br op twee manieren gemaakt kan\nworden, is de piek bij m/z = 160 de hoogste / (ongeveer) twee keer zo\nhoog als de andere twee.\n- Br heeft twee isotopen A en B (79Br en 81Br die in ongeveer gelijke\nhoeveelheden voorkomen). Er zijn drie pieken omdat Br2 – kan\nvoorkomen als AA-AB-BB. De middelste piek zal de hoogste zijn,\nomdat deze ook als BA gevormd kan zijn.\nIndien een antwoord is gegeven als: “De drie pieken rond m/z = 160 worden\nveroorzaakt door de combinaties 79Br-79Br, 81Br-79Br en 81Br-81Br. De piek\nbij m/z = 158 is de hoogste want Br-79 komt het meest voor” 2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2015-1-q10",
+      "exam_id": "vwo-scheikunde-2015-1",
+      "question_number": 10,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": "Vlamvertragers in zeezoogdieren",
+      "intro_text": "Op basis van het bovenstaande massaspectrum en de massa van een\nmolecuul HBCD (C12H18Br6) is na te gaan wat de molecuulformule is van\nde stof M. Van dit reactieproduct is ook bepaald dat de ringstructuur van\nHBCD behouden is en dat deze stof iets beter oplost in water dan HBCD.",
+      "question_text": "Leg uit mede met behulp van figuur 3 wat de molecuulformule is van de\nstof waarin HBCD is omgezet.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "berekening van de molecuulmassa van HBCD (bijvoorbeeld via Binas-tabel 25: 642 u)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "notie dat de molecuulmassa van HBCD met 16 u is toegenomen / de molecuulmassa van omgezet HBCD 658 u bedraagt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "conclusie dat de molecuulformule C12H18Br6O is",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nDe molecuulmassa van HBCD bedraagt 642 u / 641,7 u. De massa van\n[M–H]– bedraagt 657 u, dus de molecuulmassa van M bedraagt 658 u. De\nmassa is dus met 16 u / 16,3 u toegenomen, dit betekent dat een O atoom is\nopgenomen. De molecuulformule van het reactieproduct is dus C12H18Br6O.\nIndien een antwoord is gegeven als: “De molecuulmassa van HBCD\nbedraagt 642 u. De massa van [M–H]– bedraagt 657 u, dus de\nmolecuulmassa van M bedraagt 658 u. De massa is dus met 16 u\ntoegenomen, dit betekent dat een NH2 groep is opgenomen.\nDe molecuulformule van het reactieproduct is dus C12H18Br6NH2 /\nC12H20Br6N” 2\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2015-1-q11",
+      "exam_id": "vwo-scheikunde-2015-1",
+      "question_number": 11,
+      "subject": "Scheikunde",
+      "topic": "Analytische Chemie",
+      "subtopics": [
+        "massaspectrum",
+        "piek",
+        "m/z"
+      ],
+      "group_title": "Vlamvertragers in zeezoogdieren",
+      "intro_text": null,
+      "question_text": "Geef aan welke karakteristieke groep mogelijk gevormd is in stof M.\nLicht je antwoord toe.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat de stof beter oplosbaar is in water hetgeen wijst op een waterstofbrugvormende groep",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nDe stof lost iets beter op in water (dan HBCD). Dit wijst erop dat in het\nmolecuul een waterstofbrugvormende groep aanwezig is. In het molecuul is\néén O atoom aanwezig, dus er kan een OH groep gevormd zijn.\nIndien het volgende antwoord is gegeven: “De stof lost iets beter op in\nwater (dan HBCD). Dit wijst erop dat in het molecuul een\nwaterstofbrugvormende groep aanwezig is. In het molecuul is één O atoom\naanwezig, dus er kan een ketongroep / een C=O groep gevormd zijn” 1\nOpmerkingen\n- Wanneer een antwoord is gegeven als:\n“Als de piek bij m/z = 559 wordt vergeleken met de piek bij m/z = 577\nvan het ion [M-H]–, kan worden afgeleid dat uit een ion [M-H]– nog\n18 u oftewel H2O is afgesplitst. Dat kan alleen als in het molecuul een\nOH groep aanwezig is. De molecuulformule wordt dan C12H18Br6O. De\nmassa hiervan (is 658 u, dat) stemt overeen met de massa van het ion\n[M-H]– in het massaspectrum”, dit goed rekenen.\n- Wanneer een onjuist antwoord op vraag 11 het consequente gevolg is\nvan een onjuist antwoord op vraag 10, dit niet opnieuw aanrekenen.\nVraag Antwoord Scores\nKoolstofdioxide-afvang",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2015-1-q12",
+      "exam_id": "vwo-scheikunde-2015-1",
+      "question_number": 12,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "base"
+      ],
+      "group_title": "Koolstofdioxide-afvang",
+      "intro_text": "Aardgas gewonnen in het Sleipner aardgasveld in het Noorse gedeelte\nvan de Noordzee bevat ongeveer 10 volume% CO2. Om het aardgas als\nbrandstof te kunnen verkopen aan huishoudens en elektriciteitscentrales\nis het echter vereist dat het CO2-gehalte onder de 2,5 volume% ligt. Het\nCO2 zal dus gedeeltelijk moeten worden gescheiden (afgevangen) van het\naardgas, voordat het verkocht kan worden. Op het aardgasplatform\nSleipner West wordt deze scheiding uitgevoerd voordat het aardgas naar\nde wal wordt getransporteerd.\nVoor het afvangen van CO2 gebruikt men oplossingen van zwakke basen\nin water. Als CO2 in contact komt met een dergelijke oplossing, treden\ntwee evenwichtsreacties op. Als eerste zal het CO2 oplossen in water,\nvolgens evenwicht 1:\nCO2 (g)  CO2 (aq) (evenwicht 1)\nHet CO2 (aq) reageert vervolgens met een zwakke base. Dit is\nevenwicht 2. De gebruikte zwakke base is MEA (2-amino-ethanol).",
+      "question_text": "Geef de vergelijking van de evenwichtsreactie die plaatsvindt wanneer\nopgelost CO2 reageert met MEA. Geef de organische verbindingen weer\nmet behulp van structuurformules.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2015-1/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "structuurformule van 2-amino-ethanol voor het evenwichtsteken",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "CO2 en H2O voor het evenwichtsteken en HCO3 – na het evenwichtsteken",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "structuurformule van het geconjugeerde zuur van 2-amino-ethanol na het evenwichtsteken",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn weergegeven:\nCO2 + H2O + H2N–CH2–CH2–OH  HCO3 – + H3N+–CH2–CH2–OH\nIndien in een overigens juiste vergelijking de reactie verloopt tot CO3 2– 2\nIndien in een overigens juiste vergelijking een reactiepijl is gebruikt 2\nIndien in een overigens juist antwoord een onjuiste structuurformule van\n2-amino-ethanol en een daarbij behorende structuurformule van het\ngeconjugeerde zuur is gebruikt 2\nIndien in een overigens juist antwoord de coëfficiënten niet gelijk\nzijn aan 1 2\nOpmerkingen\n- Wanneer het geconjugeerde zuur van 2-amino-ethanol is weergegeven\nals [H3N–CH2–CH2–OH]+, dit goed rekenen.\n- Wanneer in een overigens juist antwoord CO2 + H2O is weergegeven\nals H2CO3, dit goed rekenen.\n- Wanneer CO2 en H2O in structuurformules zijn weergegeven, dit niet\naanrekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2015-1-q13",
+      "exam_id": "vwo-scheikunde-2015-1",
+      "question_number": 13,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "evenwicht",
+        "k",
+        "endotherm"
+      ],
+      "group_title": "Koolstofdioxide-afvang",
+      "intro_text": "Het afvangen van CO2 op zee gebeurt met reactoren die naast het\naardgasplatform gebouwd zijn. Een vereenvoudigd blokschema van het\nproces is weergegeven in figuur 1.\nfiguur 1\nbehandeld aardgas gasstroom B\nA B\ngasstroom A MEA\noplossing\nreactiemengsel\nIn reactor A wordt van onder af het aardgas dat rijk is aan CO2\n(gasstroom A in figuur 1) ingeleid. Van boven naar beneden wordt een\noplossing van MEA geleid. MEA en het CO2 reageren in reactor A bij\n65 °C en 100 bar. In reactor A is de reactie naar rechts van evenwicht 2,\nwaarbij opgelost CO2 reageert met MEA, exotherm. Aan de bovenkant van\nreactor A bevindt zich de uitstroom van het behandelde aardgas. Het\nreactiemengsel wordt naar reactor B geleid.\nIn reactor B zijn de omstandigheden zo gekozen dat het CO2 weer als gas\nvrijkomt. Het CO2 verlaat samen met enkele andere gassen reactor B aan\nde bovenkant (gasstroom B in figuur 1). De vloeistofstroom met MEA\nwordt teruggevoerd naar reactor A.",
+      "question_text": "Leg uit of de temperatuur in reactor B hoger of lager moet zijn dan 65 °C\nom zoveel mogelijk CO2 in reactor B te laten vrijkomen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat de reactie in reactievat B waarbij CO2 ontstaat endotherm is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "notie dat een evenwicht naar de endotherme kant verschuift wanneer de temperatuur wordt verhoogd en conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- (De reactie van opgelost CO2 met MEA in reactor A is exotherm.)\nDe reactie in reactor B waarbij CO2 vrijkomt (is de omgekeerde reactie\nvan de reactie in reactor A en) is endotherm. Om evenwicht 2 te laten\naflopen naar de kant van (opgelost) CO2 moet de temperatuur dus\nverhoogd worden. De temperatuur in reactievat B moet dus hoger zijn\ndan de 65 °C van reactievat A.\n- Bij hogere temperatuur lossen gassen slechter op in vloeistoffen / wordt\nin een evenwicht meer gasvormige stof gevormd. CO2 moet vrijkomen,\ndus de temperatuur moet hoger zijn dan 65 °C.\nof\nVraag Antwoord Scores\n- notie dat bij hogere temperatuur gassen slechter oplossen in\nvloeistoffen / in een evenwicht meer gasvormige stof gevormd wordt 1\n- conclusie (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2015-1-q14",
+      "exam_id": "vwo-scheikunde-2015-1",
+      "question_number": 14,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "base"
+      ],
+      "group_title": "Koolstofdioxide-afvang",
+      "intro_text": "Een sterke base is niet geschikt om in dit proces gebruikt te worden.",
+      "question_text": "Leg uit dat een zwakke base geschikt is en leg uit dat een sterke base\nniet geschikt is om in dit proces te worden gebruikt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat de reactie van een zwakke base met (het zwakke zuur) CO2 omkeerbaar is / een evenwichtsreactie is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "notie dat het mogelijk is om het evenwicht weer naar de andere kant te laten verlopen door andere omstandigheden te kiezen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "notie dat de reactie tussen CO2 en een sterke base aflopend / niet omkeerbaar is",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- De reactie van een zwakke base met (het zwakke zuur) CO2 is\nomkeerbaar / een evenwichtsreactie. Hierdoor is het mogelijk om de\nreactie / het evenwicht weer naar de andere kant te laten verlopen door\nandere omstandigheden te kiezen. Een sterke base is niet geschikt,\nomdat de reactie tussen CO2 en een sterke base aflopend / niet\nomkeerbaar is.\n- Als een zwakke base gebruikt wordt, is het mogelijk om in reactor B de\nbase weer terug te winnen door het evenwicht naar links te laten\nverschuiven. Bij gebruik van een sterke base is de reactie aflopend en\nmoet telkens nieuwe base aangevoerd worden (in reactor A).\nof\n- notie dat de zwakke base in reactor B teruggewonnen kan worden (1p)\n- notie dat het mogelijk is om het evenwicht weer naar de andere kant te\nlaten verlopen door andere omstandigheden te kiezen 1\n- notie dat bij gebruik van een sterke base telkens nieuwe base moet\nworden toegevoerd (in reactor A) 1\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2015-1-q15",
+      "exam_id": "vwo-scheikunde-2015-1",
+      "question_number": 15,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": "Koolstofdioxide-afvang",
+      "intro_text": "In een folder over dit proces staat een aantal procesgegevens, waaruit\nkan worden berekend hoeveel procent van het CO2 wordt afgevangen.\nEen aantal van die gegevens is weergegeven in de volgende tabel.\ngasstroom A gasstroom B\nhoeveelheid gas (m3 uur–1) 1,7·104 2,6·105\nvolume% CO2 10% 95%\nmolair gasvolume (m3 mol–1) 0,16·10–3 27·10–3",
+      "question_text": "Bereken aan de hand van bovenstaande gegevens hoeveel procent van\nhet CO2 dat in het gewonnen aardgasmengsel aanwezig is, wordt\nafgevangen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2015-1/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "berekening van het aantal m3 CO2 in gasstroom A en B: het aantal m3 in gasstroom A vermenigvuldigen met 10(%) en delen door 102(%) respectievelijk het aantal m3 in gasstroom B vermenigvuldigen met 95(%) en delen door 102(%)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van het aantal mol CO2 in gasstroom A en B: het aantal m3 CO2 in gasstroom A delen door het volume van een mol gas in reactievat A respectievelijk het aantal m3 CO2 in gasstroom B delen door het volume van een mol gas in reactievat B",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van het percentage CO2 dat is afgevangen: het gevonden aantal mol CO2 in gasstroom B delen door het gevonden aantal mol CO2 in gasstroom A en vermenigvuldigen met 102(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\n5 95\n2,6 10 ⋅ ×\n10 2\n27 10 ⋅ - 3 2\n× 10 = 86 (%)\n4 10\n1,7 10 ⋅ ×\n10 2\n0,16 10 ⋅ - 3",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2015-1-q16",
+      "exam_id": "vwo-scheikunde-2015-1",
+      "question_number": 16,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": "Koolstofdioxide-afvang",
+      "intro_text": "Op het Sleipner platform wordt het afgevangen CO2 in poreus gesteente\nin de ondergrond gepompt. In de poriën van het gesteente is zout water\naanwezig. Als het CO2 in een ondergrondse waterlaag gepompt wordt,\nlost het op en komt in contact met het omringende gesteente. CO2\nreageert met calciumsilicaat (CaSiO3) dat in het omringende gesteente\naanwezig is tot siliciumdioxide en opgelost calciumwaterstofcarbonaat.",
+      "question_text": "Geef de vergelijking van de reactie van opgelost CO2 met calciumsilicaat.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "voor de pijl uitsluitend CaSiO3 , CO2 en H2O en na de pijl uitsluitend Ca2+, HCO3 – en SiO2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "bij juiste formules voor en na de pijl juiste coëfficiënten",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "CaSiO3 + 2 CO2 + H2O → Ca2+ + 2 HCO3 – + SiO2\nIndien de volgende vergelijking is gegeven: 1\nCaSiO3 + 2 CO2 + H2O → Ca(HCO3)2 + SiO2\nIndien de volgende vergelijking is gegeven: 1\nCaSiO3 + H2CO3 → Ca2+ + OH– + HCO3 – + SiO2\nOpmerking\nWanneer één van de volgende vergelijkingen is gegeven:\nCaSiO3 + CO2 + H2CO3 → Ca2+ + 2 HCO3 – + SiO2 of\nCaSiO3 + 2 H2CO3 → Ca2+ + 2 HCO3 – + SiO2 + H2O,\ndit goed rekenen.\nVraag Antwoord Scores\nThermoplastisch zetmeel",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2015-1-q17",
+      "exam_id": "vwo-scheikunde-2015-1",
+      "question_number": 17,
+      "subject": "Scheikunde",
+      "topic": "Groene Chemie & Materialen",
+      "subtopics": [
+        "kunststof",
+        "materiaal"
+      ],
+      "group_title": "Thermoplastisch zetmeel",
+      "intro_text": "Thermoplastisch zetmeel (in deze opgave verder TPS genoemd) is een\nkunststof die onder andere als verpakkingsmateriaal voor groenten wordt\ngebruikt. TPS wordt bereid uit aardappelzetmeel, water en een\nweekmaker. In een extruder wordt het zetmeel grondig gemengd met\nwater en de weekmaker. De gemiddelde molaire massa van zetmeel\nneemt hierbij door hydrolyse af van 3,7·107 g mol–1 tot\n1,9·106 g mol–1 in TPS. Het gevormde TPS kan worden gesmolten en\nverwerkt.",
+      "question_text": "Bereken het gemiddelde aantal monomeereenheden in een molecuul\nzetmeel met een gemiddelde molaire massa van 3,7·107 g mol–1.\nGa er bij de beantwoording van deze vraag van uit dat zetmeel alleen uit\namylose bestaat.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "berekening van de molaire massa van een eenheid C6H10O5 (bijvoorbeeld via Binas-tabel 99): 162,1 g mol–1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van het gemiddelde aantal monomeereenheden in een molecuul zetmeel: de gemiddelde molaire massa van zetmeel delen door de molaire massa van een eenheid C6H10O5",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juiste berekening kan als volgt zijn weergegeven:\n3,7 10 ⋅ 7\n= 2,3 10 (monomeereenheden) ⋅ 5\n162,1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2015-1-q18",
+      "exam_id": "vwo-scheikunde-2015-1",
+      "question_number": 18,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": "Thermoplastisch zetmeel",
+      "intro_text": null,
+      "question_text": "Bereken hoeveel gram water wordt verbruikt als 100 g zetmeel wordt\nomgezet tot TPS.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "berekening van het aantal mol zetmeel in 100 g: 100 (g) delen door de molaire massa van zetmeel",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van het aantal mol water dat wordt gebruikt om 1 mol zetmeel om te zetten tot TPS: de gemiddelde molaire massa van zetmeel delen door de gemiddelde molaire massa van TPS en de uitkomst verminderen met 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van het aantal mol water dat wordt gebruikt om 100 g zetmeel om te zetten tot TPS: het aantal mol zetmeel in 100 g vermenigvuldigen met het aantal mol water dat nodig is om 1 mol zetmeel om te zetten tot TPS",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van het aantal gram water dat wordt gebruikt om 100 g zetmeel om te zetten tot TPS: het aantal mol water dat wordt gebruikt om 100 g zetmeel om te zetten tot TPS vermenigvuldigen met de molaire massa van water (bijvoorbeeld via Binas-tabel 98: 18,02 g mol–1)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste berekening zijn:\n 100  3,7 10 ⋅ 7  \n × - 1  × 18,02 = 9,0 10 (g) ⋅ - 4\n7  6 \n 3,7 10 ⋅  1,9 10 ⋅  \nen\n   \n  5  \n 100 2,3 10 ⋅  - 4\n×  - 1  × 18,02 = 9,0 10 (g) ⋅\n 3,7 10 ⋅ 7  1,9 10 ⋅ 6  \n  162,1  \n   \nof\nVraag Antwoord Scores\n- berekening van het aantal monomere eenheden in een mol TPS: 1,9·106\ndelen door de molaire massa van een eenheid C6H10O5 (bijvoorbeeld via\nBinas-tabel 98: 162,1 g mol–1) 1\n- berekening van het aantal mol water dat wordt gebruikt om 1 mol\nzetmeel om te zetten tot TPS: het aantal monomere eenheden in 1 mol\nzetmeel (uit vraag 17: 2,3·105) delen door het aantal monomere\neenheden in 1 mol TPS en de uitkomst verminderen met 1 1\n- berekening van het aantal mol zetmeel in 100 g: 100 (g) delen door de\nmolaire massa van zetmeel 1\n- berekening van het aantal gram water dat wordt gebruikt om 100 g\nzetmeel om te zetten tot TPS: het aantal mol water dat wordt gebruikt\nom 100 g zetmeel om te zetten tot TPS vermenigvuldigen met het aantal\nmol zetmeel in 100 g en vermenigvuldigen met de molaire massa van\nwater (bijvoorbeeld via Binas-tabel 98: 18,02 g mol–1) 1\nIndien de volgende berekening is gegeven: 2\n100 5\n× 2,3 10 ⋅ × 18,02 = 11 (g)\n3,7 10 ⋅ 7\n100 - 5\nIndien slechts als antwoord is gegeven × 18,02 = 4,9 10 (g) ⋅ 1\n3,7 10 ⋅ 7\nOpmerking\nWanneer een berekening met een juiste uitkomst berust op de aanname dat\n100 g TPS wordt gevormd, zoals in\n 100 100  - 4\n -  × 18,02 = 9,0 10 (g) ⋅, dit goed rekenen.\n 1,9 10 ⋅ 6 3,7 10 ⋅ 7 \nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2015-1-q19",
+      "exam_id": "vwo-scheikunde-2015-1",
+      "question_number": 19,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "kb"
+      ],
+      "group_title": "Thermoplastisch zetmeel",
+      "intro_text": "Eén van de weekmakers die in TPS wordt gebruikt, is glycerol\n(1,2,3-propaantriol). Moleculen glycerol nestelen zich tussen\npolymeerketens en vormen daar waterstofbruggen mee.\nDoor de aanwezigheid van glycerol tussen de polymeerketens is TPS\nbeter te vervormen dan zetmeel met een vergelijkbare ketenlengte.\nEen deel van twee polymeerketens van TPS is op de uitwerkbijlage die bij\ndit examen hoort, weergegeven.",
+      "question_text": "Teken op de uitwerkbijlage een molecuul glycerol tussen de twee\ngetekende delen van ketens van TPS. Geef in de tekening met\nstippellijntjes aan hoe het glycerolmolecuul met waterstofbruggen aan\nbeide ketens is gebonden.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2015-1/worksheet-q19.png",
+      "rubric": [
+        {
+          "criterion": "structuurformule van glycerol",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "minimaal twee juiste waterstofbruggen getekend tussen OH groepen van het glycerolmolecuul en OH groepen van beide ketendelen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn weergegeven:\nIndien in een overigens juist antwoord behalve minstens één juiste\nwaterstofbrug ook één of meer onjuiste waterstofbruggen zijn getekend 1\nVraag Antwoord Scores\nOpmerking\nWanneer een antwoord is gegeven als:\ndit goed rekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2015-1-q20",
+      "exam_id": "vwo-scheikunde-2015-1",
+      "question_number": 20,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "polymeer"
+      ],
+      "group_title": "Thermoplastisch zetmeel",
+      "intro_text": null,
+      "question_text": "Leg uit met behulp van begrippen op deeltjesniveau hoe toevoeging van\nglycerol aan TPS het polymeer beter te vervormen maakt.\nTPS kan worden toegepast als verpakkingsmateriaal. Veel verpakkingen\nzijn gemaakt van polystyreen. Hieronder is een gedeelte uit het midden\nvan een polystyreenketen weergegeven.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2015-1/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat de ketens waterstofbruggen vormen met de glycerolmoleculen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "conclusie dat hierdoor het aantal waterstofbruggen tussen de ketens afneemt, waardoor de ketens makkelijker langs elkaar kunnen bewegen (en het materiaal beter te vervormen wordt)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een goed te rekenen antwoord zijn:\n- Doordat de glycerolmoleculen tussen de ketens komen, vormen de\nketens waterstofbruggen met glycerol. Het aantal waterstofbruggen\ntussen de ketens neemt hierdoor af, waardoor de ketens makkelijker\nlangs elkaar kunnen bewegen (en het materiaal beter te vervormen\nwordt).\n- Doordat de glycerolmoleculen tussen de ketens komen, wordt de\ngemiddelde afstand tussen de ketens groter. De vanderwaalsbindingen\ntussen de ketens worden hierdoor zwakker, waardoor de ketens\nmakkelijker langs elkaar kunnen bewegen (en het materiaal beter te\nvervormen wordt).\nof\nVraag Antwoord Scores\n- notie dat door de glycerolmoleculen de afstand tussen de\npolymeerketens groter wordt 1\n- conclusie dat hierdoor de vanderwaalsbindingen tussen de ketens\nzwakker worden, waardoor de ketens makkelijker langs elkaar kunnen\nbewegen (en het materiaal beter te vervormen wordt) 1\nIndien een antwoord is gegeven als: “Glycerol is een stroperige vloeistof,\nwaardoor de ketens makkelijker langs elkaar glijden” 0",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2015-1-q21",
+      "exam_id": "vwo-scheikunde-2015-1",
+      "question_number": 21,
+      "subject": "Scheikunde",
+      "topic": "Groene Chemie & Materialen",
+      "subtopics": [
+        "afval",
+        "energieverbruik",
+        "materiaal"
+      ],
+      "group_title": "Thermoplastisch zetmeel",
+      "intro_text": "CH CH2 CH CH2 CH CH2\nDe uitstoot van CO2 bij de productie en het gebruik van een bepaald\nverpakkingsmateriaal is veel lager wanneer TPS wordt toegepast in plaats\nvan polystyreen. Dit verschil wordt onder andere veroorzaakt door een\nveel groter energieverbruik tijdens de productie van polystyreen uit de\ngrondstof aardolie. Ook in het stadium dat de verpakking als afval wordt\nweggegooid, is er een verschil. Wanneer polystyreen wordt verbrand,\nlevert dat een veel grotere uitstoot van CO2 op dan wanneer een even\ngrote massa TPS wordt verbrand.\nBij volledige verbranding van 1,0 kg TPS bedraagt de CO2-uitstoot 1,6 kg.",
+      "question_text": "Geef de vergelijking voor de volledige verbranding van polystyreen.\nGebruik molecuulformules.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2015-1/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "uitsluitend (C8H8)n en O2 voor de pijl en uitsluitend CO2 en H2O na de pijl",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "bij juiste formules voor en na de pijl juiste coëfficiënten",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "(C8H8)n + 10n O2 → 8n CO2 + 4n H2O\nIndien de volgende vergelijking is gegeven: 1\nC8H8 + 10 O2 → 8 CO2 + 4 H2O\nIndien de volgende vergelijking is gegeven: 1\n4 (C8H9)n + 41n O2 → 32n CO2 + 18n H2O",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2015-1-q22",
+      "exam_id": "vwo-scheikunde-2015-1",
+      "question_number": 22,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": "Thermoplastisch zetmeel",
+      "intro_text": null,
+      "question_text": "Bereken hoeveel procent de theoretische besparing in CO2-uitstoot bij\nvolledige verbranding is wanneer men 1,0 kg polystyreen vervangt door\n1,0 kg TPS.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "berekening van het aantal mol CO2 dat ontstaat als 1,0 kg polystyreen volledig wordt verbrand: 1,0 (kg) vermenigvuldigen met 103 (g kg–1) en delen door de molaire massa van een styreen-eenheid (bijvoorbeeld via Binas-tabel 99: 104,1 g mol–1) en vermenigvuldigen met 8",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van het aantal kg CO2 dat kan ontstaan bij de volledige verbranding van 1,0 kg polystyreen: het aantal mol CO2 vermenigvuldigen met de molaire massa van CO2 (bijvoorbeeld via Binas-tabel 98: 44,01 g mol–1) en delen door 103 (g kg–1)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van de procentuele besparing in CO2-uitstoot: 1,6 (kg) aftrekken van het aantal kg CO2 dat ontstaat bij de volledige verbranding van 1,0 kg polystyreen, vervolgens delen door het aantal kg CO2 dat ontstaat bij de volledige verbranding van 1,0 kg polystyreen en vermenigvuldigen met 102(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juiste berekening kan als volgt zijn weergegeven:\n1,0 10 ⋅ 3 44,01\n× 8 × - 1,6\n104,1 10 3\n× 10 2 = 53(%)\n1,0 10 ⋅ 3 44,01\n× 8 ×\n104,1 10 3\nVraag Antwoord Scores\nArseenbacterie",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2015-1-q23",
+      "exam_id": "vwo-scheikunde-2015-1",
+      "question_number": 23,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "structuurformule",
+        "eiwit"
+      ],
+      "group_title": "Arseenbacterie",
+      "intro_text": "Het Searlesmeer in Californië is een basisch en extreem zout meer. Het\nmeer bevat bovendien hoge concentraties arseenverbindingen die voor de\nmeeste levende organismen zeer giftig zijn. Veel arseenverbindingen\nverstoren onder andere de energiehuishouding van cellen en reageren\nmet eiwitten.\nGiftige arseenverbindingen bevatten de groep ~As=O. Eén ~As=O groep\nreageert met twee SH groepen in een eiwit. Hierbij vormt het As atoom\natoombindingen met twee S atomen en wordt nog één andere stof\ngevormd. Het eiwit verliest hierdoor zijn functie.",
+      "question_text": "Geef de vergelijking in structuurformules van de reactie van de groep\n~As=O met het eiwitfragment ~ Cys – Ala – Cys ~.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "voor de pijl juiste zijgroepen van de aminozuren",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "voor en na de pijl juiste weergave van de peptidebindingen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "voor de pijl ~As=O en na de pijl H2O en juiste weergave van de bindingen van ~As met beide Cys zijgroepen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Deelscore",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn weergegeven:\n3\nOpmerkingen\n-\n- Wanneer na de pijl bij het As atoom de ~ is weggelaten, dit niet\naanrekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2015-1-q24",
+      "exam_id": "vwo-scheikunde-2015-1",
+      "question_number": 24,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "eiwit"
+      ],
+      "group_title": "Arseenbacterie",
+      "intro_text": null,
+      "question_text": "Geef een verklaring waarom het eiwit zijn functie verliest.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juist antwoord zijn:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- De (tertiaire) structuur van het eiwit wordt veranderd.\n- In het eiwit kunnen met deze SH groepen geen zwavelbruggen meer\nworden gemaakt, dus het eiwit krijgt mogelijk de verkeerde structuur.\n- Het actieve centrum verandert.\n- De SH groepen zijn van belang voor de werking.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2015-1-q25",
+      "exam_id": "vwo-scheikunde-2015-1",
+      "question_number": 25,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "ph",
+        "h3o+"
+      ],
+      "group_title": "Arseenbacterie",
+      "intro_text": "In het Searlesmeer leven bacteriën die zich hebben aangepast aan het\nleven in een omgeving waarin veel arseenverbindingen aanwezig zijn.\nEen bacterie in deze zoutrijke omgeving heeft veel energie nodig om zijn\nwaterhuishouding in stand te houden. Deense onderzoekers hebben een\nbacterie gevonden in het Searlesmeer die de in het meer aanwezige\narsenaten gebruikt voor zijn energievoorziening. Met arsenaten worden de\nionen aangeduid die ontstaan als H3AsO4 één of meer H+ ionen afsplitst.\nDe pH in het Searlesmeer bedraagt 9,80. Bij deze pH is vrijwel uitsluitend\nmonowaterstofarsenaat HAsO4 2– aanwezig. Van de andere arsenaten\nis de concentratie arsenaat AsO4 3– het hoogst.",
+      "question_text": "Bereken de verhouding waarin AsO4 3– en HAsO4 2– voorkomen bij\npH = 9,80 (T = 298 K). Maak gebruik van Binas-tabel 49.\nGeef je antwoord weer als [AsO4 3–]: [HAsO4 2–] = …: …",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "berekening [H3O+] = 10–9,80",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "juiste notatie van de evenwichtsvoorwaarde [H O ][AsO + 3 − ] K = 3 4 , eventueel gedeeltelijk ingevuld",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "rest van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juiste berekening leidt, afhankelijk van de gekozen methode, tot een\nantwoord tussen 3,2·10–2: 1 en 3,3·10–2: 1.\n[AsO 3 - ] 5,1 10 ⋅ - 12\n4 = = 3,2 10 ⋅ - 2 dus\n[HAsO 2 - ] 10 - 9,80\n4\n AsO 3 - : HAsO  2 -  = 3,2 10: 1 ⋅ - 2 /  AsO 3 - : HAsO  2 -  = 1: 31\n 4   4   4   4 \nz [HAsO 2 - ]\n4\nOpmerking\nWanneer in een overigens juiste berekening is uitgegaan van\n[H3O+] = [AsO4 3–], dit goed rekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2015-1-q26",
+      "exam_id": "vwo-scheikunde-2015-1",
+      "question_number": 26,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "ph"
+      ],
+      "group_title": "Arseenbacterie",
+      "intro_text": "De onderzoekers formuleerden de hypothese dat de bacterie met behulp\nvan monowaterstofarsenaat energie kan halen uit organische\nverbindingen. Ze hebben hiertoe onderzocht of de bacteriën in staat zijn\nmonowaterstofarsenaat om te zetten tot diwaterstofarseniet (H2AsO3 –)\nmet lactaat (C3H5O3 –) als organische verbinding. Ze vermoedden dat\nhierbij de volgende reactie verloopt:\nC3H5O3 – + 2 HAsO4 2– + H2O  CH3COO– + HCO3 – + 2 H2AsO3 – + OH–",
+      "question_text": "Geef de vergelijking van de halfreactie voor de omzetting van\nmonowaterstofarsenaat tot diwaterstofarseniet. In de vergelijking van\ndeze halfreactie komen ook OH– en H2O voor.\nIn een laboratorium werden de zoutconcentraties van het Searlesmeer zo\nexact mogelijk nagebootst. Hiervoor werd een oplossing gemaakt die\nonder andere 3,1 M NaCl, 0,25 M Na2CO3 en 0,060 M NaHCO3 bevatte.\nDe pH van de oplossing werd hierna met zoutzuur op 9,80 gebracht.\nAan deze oplossing werden de bacteriën, de arseenverbindingen en\nlactaat (C3H5O3 –) toegevoegd. De onderzoekers bepaalden op\nverschillende tijdstippen de concentraties van het lactaat, ethanoaat,\narsenaat en arseniet. Ook werd het aantal bacteriën per mL van deze\noplossing bepaald. De resultaten zijn weergegeven in figuur 1. Op de\nlinker y-as staat de concentratie van de onderzochte deeltjes uitgezet; op\nde rechter y-as het aantal bacteriën per mL oplossing.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "HAsO4 2– en H2O voor de pijl en H2AsO3 – en OH– na de pijl",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "elektronen voor de pijl en ladingsbalans juist",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "bij juiste formules voor en na de pijl deeltjesbalans juist",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "HAsO4 2– + 2 H2O + 2 e– → H2AsO3 – + 3 OH–\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2015-1-q27",
+      "exam_id": "vwo-scheikunde-2015-1",
+      "question_number": 27,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "evenwicht",
+        "reactiesnelheid",
+        "k"
+      ],
+      "group_title": "Arseenbacterie",
+      "intro_text": "figuur 1\n10\naantal\nconcentratie bacterien\n(mM) (mL-1)\n8 107\n6\n4 106\nLegenda:\naantal bacterien\n(rechter schaal)\nmonowaterstof-\n2 arsenaat\nlactaat\ndiwaterstofarseniet\n0 105 ethanoaat\n0 5 10 15 20\ntijd (dagen)\nUit figuur 1 is af te leiden dat de reactiesnelheid waarmee\nmonowaterstofarsenaat en lactaat worden omgezet tot ethanoaat en\ndiwaterstofarseniet, gedurende de eerste 10 dagen laag was. Na verloop\nvan tijd nam de snelheid toe en tegen het eind van het experiment nam de\nsnelheid weer af. De temperatuur werd bij dit experiment constant\ngehouden.",
+      "question_text": "Geef een mogelijke verklaring voor het verloop van de reactiesnelheid.\nNoteer je antwoord als volgt:\n- De reactiesnelheid nam toe omdat....\n- Aan het eind nam de reactiesnelheid af omdat....",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2015-1/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat het aantal bacteriën (per mL) toenam / de bacteriën zich vermeerderden (waardoor de reactiesnelheid toenam)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "notie dat de concentraties van lactaat en arsenaat / van de beginstoffen steeds lager werden (waardoor de reactiesnelheid afnam)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nDe reactiesnelheid nam toe omdat het aantal bacteriën (per mL) toenam / de\nbacteriën zich vermeerderden.\nAan het eind nam de reactiesnelheid af omdat de concentraties van lactaat\nen arsenaat / van de beginstoffen steeds lager werden.\nIndien een antwoord is gegeven als: “De reactiesnelheid nam toe omdat\nzich een evenwicht aan het instellen was. Aan het eind nam de\nreactiesnelheid af omdat het evenwicht zich had ingesteld” 0\nIndien een antwoord is gegeven als: “In de halfreactie van HAsO4 2– ontstaat\nOH–. Als het HAsO4 2– reageert met het ontstane OH– wordt het omgezet tot\nAsO4 3–. Hierdoor kan de omzetting van lactaat door HAsO4 2– niet meer\nplaatsvinden” 0\n5 Inzenden scores\nVerwerk de scores van de alfabetisch eerste vijf kandidaten per examinator in het\nprogramma WOLF.\nZend de gegevens uiterlijk op 1 juni naar Cito.\nDe normering in het tweede tijdvak wordt mede gebaseerd op door kandidaten behaalde\nscores. Als het tweede tijdvak op uw school wordt afgenomen, zend dan ook van uw\ntweede-tijdvak-kandidaten de deelscores in met behulp van het programma WOLF.\neinde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": null
+}

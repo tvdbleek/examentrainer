@@ -1,0 +1,882 @@
+{
+  "id": "vwo-wiskunde-b-2019-2",
+  "subject": "Wiskunde B",
+  "year": 2019,
+  "period": 2,
+  "title": "VWO Wiskunde B 2019 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 2.2,
+  "max_points": 76,
+  "source_url": "https://www.examenblad.nl/2019/vwo/vakken/exacte-vakken/wiskunde-b-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-b-2019-2-q01",
+      "exam_id": "vwo-wiskunde-b-2019-2",
+      "question_number": 1,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek"
+      ],
+      "group_title": "Minimale lengte",
+      "intro_text": "De functie f wordt gegeven door f x ( ) = x x ( - 3) 2 + 2. Op de grafiek van f\nligt het punt P. Verder is gegeven het punt A(7, 0). Zie de figuur.\nDe lengte van lijnstuk AP hangt af van de positie van P. In de figuur is P\nzó gekozen dat de lengte van lijnstuk AP minimaal is.\nfiguur\ny\nf\nP\nA\nO x",
+      "question_text": "Bereken deze minimale lengte. Geef je eindantwoord in twee decimalen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2019-2/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "∆= x 7 − p en ∆= y f p ( ) , waarbij p de x-coördinaat van P is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "AP = (7 − p ) 2 + ( ( )) f p 2 (of AP 2 = (7 − p ) 2 + ( ( )) f p 2 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe het minimum hiervan (met de GR) bepaald kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De minimale lengte van AP is 4,35",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Bewegend punt",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2019-2-q02",
+      "exam_id": "vwo-wiskunde-b-2019-2",
+      "question_number": 2,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "sin",
+        "cos"
+      ],
+      "group_title": "Bewegend punt",
+      "intro_text": "De beweging van een punt P wordt beschreven door de volgende\nbewegingsvergelijkingen:\n x t ( ) = cos(2 ) t - sin(2 ) t\n met 0  t 2\n y t ( ) = sin(2 ) t - sin( ) t\nOp verschillende tijdstippen figuur 1\nbevindt P zich op de x-as. Op y\neen van die tijdstippen bevindt P\nzich links van de y-as.\nZie figuur 1, waarin de positie\nvan P op dit tijdstip is\naangegeven.",
+      "question_text": "Bereken exact de x-coördinaat\nvan P op dit tijdstip.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2019-2/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "y = 0 geeft sin(2 ) t = sin( ) t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt 2 t = + t k ⋅π (met k geheel) of 2 2 t = π −+ t k ⋅π (met 2 k geheel)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft t = 0 , t = 1 π, t = π, t = 1 2 π en t = π 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "x ( 1 π = − ) 1 − 1 3",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "3 3\n3 2 2\nof\n- y t ( ) = 2sin( )cos( ) t t - sin( ) t (1p)\n- y = 0 geeft sin( ) t = 0 of cos( )t = 1 (1p)\n2\n- Dit geeft t = 0, t = 1 π, t = π, t = 1 2 π en t = π 2 (1p)\n3 3\n- x ( 1 π = - ) 1 - 1 3 (1p)\n3 2 2\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2019-2-q03",
+      "exam_id": "vwo-wiskunde-b-2019-2",
+      "question_number": 3,
+      "subject": "Wiskunde B",
+      "topic": "Vectoren",
+      "subtopics": [
+        "vector",
+        "baan",
+        "snelheidsvector"
+      ],
+      "group_title": "Bewegend punt",
+      "intro_text": "P\nO x\nOp de tijdstippen t = 0 en t = figuur 2\nbevindt P zich in hetzelfde punt. y\nDit punt is met een stip\naangegeven in figuur 2.\nOok zijn de snelheidsvector van P\nop tijdstip t = 0 en de\nsnelheidsvector van P op\ntijdstip t = aangegeven.\nP\nO x",
+      "question_text": "Bereken algebraïsch de hoek in graden tussen deze twee\nsnelheidsvectoren. Geef je eindantwoord in één decimaal.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2019-2/fig-p04-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De afgeleide van sin(2 )t is 2cos(2 )t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De afgeleide van cos(2 )t is 2sin(2 )t −",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( x' t ( ) = − 2sin(2 ) t − 2cos(2 ) t en y' t ( ) = 2cos(2 ) t − cos( ) t , dus)  x' (0)   − 2   x' ( ) π   − 2    =   en   =  ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "cos( ) ϕ = (waarbij ϕ de gevraagde hoek is)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "cos( ) ϕ =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "ϕ ≈ 29,7 ( °)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": " y' (0)   1   y' ( ) π   3 \n - 2  - 2 \n  ⋅ \n 1  3 \n - 2  - 2 \n  ⋅ \n 1  3 \n7\n65\nof\n- De afgeleide van sin(2 )t is 2cos(2 )t (1p)\n- De afgeleide van cos(2 )t is 2sin(2 )t - (1p)\n- ( x' t ( ) = - 2sin(2 ) t - 2cos(2 ) t en y' t ( ) = 2cos(2 ) t - cos( ) t, dus)\nd y 2cos(2 ) t - cos( ) t\n= - 1\nd x 2sin(2 ) t - 2cos(2 ) t\n- t = 0 en t = π invullen geeft de richtingscoëfficiënten van de raaklijnen\naan de baan: - en 1 - 3 1\n2 2\n- De richtingshoeken zijn 26,56... - ° en 56,30... - ° (of: de hoeken die de\nraaklijnen met de x-as maken, zijn 26,56...° en 56,30...° ) 1\n- De gevraagde hoek is ( 56,30... - °-- 26,56... ° ) ≈ 29,7 (°) (1p)\nVraag Antwoord Scores\nRaaklijn in knikpunt",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2019-2-q04",
+      "exam_id": "vwo-wiskunde-b-2019-2",
+      "question_number": 4,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek"
+      ],
+      "group_title": "Raaklijn in knikpunt",
+      "intro_text": "De functie f wordt gegeven door:\nf x ( ) = x - 2 ×  1 x + 2  + 1\n2\nDe grafiek van f heeft een knik in het punt A. Dit punt verdeelt de grafiek\nin twee delen. De lijn l is de raaklijn in A aan het linkerdeel van de grafiek.\nZie de figuur.\nfiguur\ny\nf\nA\nO x\nl",
+      "question_text": "Stel op exacte wijze een vergelijking van lijn l op.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2019-2/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voor de x-coördinaat van de knik geldt x − 2 = 0 , dus x = 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor x < 2 geldt f x ( ) = − ( x − 2) ⋅ ( 1 x + 2 ) + 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(Voor x < 2 geldt) f ' x ( ) = −⋅ 1 ( 1 x + 2 ) − ( x − 2) ⋅ 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De helling van l is ( lim f ' x ( ) = ) 3 −",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( y A = ;) uit 1 1 = −⋅+ 3 2 b volgt b = 7 , dus een vergelijking van l is y = − 3 x + 7",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2\n2 2\nx ↑ 2\nOpmerkingen\n- Als de kandidaat het functievoorschrift f x ( ) = ( x - 2) ⋅ ( 1 x + 2 ) + 1\n2\nhanteert, voor deze vraag maximaal 3 scorepunten toekennen.\n- Voor de notatie f ' (2) = - in plaats van 3 lim f ' x ( ) = - geen 3\nx ↑ 2\nscorepunten in mindering brengen.\nVraag Antwoord Scores\nOptimale snijsnelheid",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2019-2-q05",
+      "exam_id": "vwo-wiskunde-b-2019-2",
+      "question_number": 5,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "tan"
+      ],
+      "group_title": "Optimale snijsnelheid",
+      "intro_text": "In de metaalindustrie worden met een boormachine gaten in harde\nmaterialen geboord. Zie de foto.\nfoto\nDe levensduur van een boor is afhankelijk van de (snij)snelheid: dit is de\nsnelheid waarmee de buitenkant van de boor door het metaal snijdt. Bij\neen hoge snelheid zal de boor snel slijten waardoor de levensduur kort is.\nRond 1900 stelde F.W. Taylor het volgende verband vast:\nV T × m = C\nHierin is:\n– V de (snij)snelheid van de boor (in meter per minuut (m/min))\n(V ligt vaak tussen de 5 en 150 m/min),\n– T de levensduur (in minuten),\n– m een constante die afhangt van het materiaal waarvan de boor is\ngemaakt,\n– C een constante die afhangt van het materiaal waarin wordt geboord.\nDe waarden van m en C worden experimenteel bepaald.\nDe resultaten van een meting in een bepaalde situatie zijn:\n- Bij een snelheid van 20 m/min is de levensduur 116 minuten.\n- Bij een snelheid van 30 m/min is de levensduur 40 minuten.",
+      "question_text": "Bereken algebraïsch de waarden van m en C in deze situatie. Geef m in\ntwee decimalen en C als geheel getal.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2019-2/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vergelijking 20 116 ⋅ m = 30 40 ⋅ m",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Herleiden tot 2,9 m = 1,5",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft m = 2,9 log(1,5) = 0,380... , dus m ≈ 0,38",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "C = 20 116 ⋅ 0,380... geeft C ≈ 122",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2019-2-q06",
+      "exam_id": "vwo-wiskunde-b-2019-2",
+      "question_number": 6,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [],
+      "group_title": "Optimale snijsnelheid",
+      "intro_text": "In een fabriek boort één boormachine 24 uur per dag dezelfde soort\ngaten. Het is belangrijk de snelheid van de boor goed in te stellen: een\nhoge snelheid betekent dat het boren van een gat minder tijd kost. Maar\ndaar staat tegenover dat de boor sneller vervangen moet worden.\nMen wil berekenen bij welke snelheid V het aantal geboorde gaten A per\n24 uur maximaal is.\nOm A uit te kunnen drukken in V doen we de volgende aannames:\na Het aantal gaten N dat in één minuut geboord kan worden, is recht\nevenredig met de snelheid V van de boor. Bij een snelheid van\n20 m/min boort deze boor 6 gaten in één minuut.\nb Met behulp van de formule van Taylor is te berekenen na hoeveel\nminuten boren de boor vervangen moet worden. Voor het boorproces\nin deze fabriek geldt C = 150 en m = 0,25, dus V T × 0,25 = 150.\nc Het vervangen van een boor kost telkens 2 minuten. De boormachine\nis dus maar een deel van de tijd bezig met boren.\nVoor dit deel d geldt: d = T\nT + 2\nd Voor het aantal geboorde gaten A per 24 uur geldt: A = 1440 × N d ×\nMet de aannames a, b, c en d kun je voor A de volgende formule\nopstellen:\n432 V\nA =\n2 4\n× V + 1\n150 4",
+      "question_text": "Leid deze formule voor A af uit de aannames a, b, c en d.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "N = 0,3 V",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Uit V T ⋅ = 150 volgt T =  ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "d = = = =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit is gelijk aan",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus A = 1440 0,3 ⋅ V d ⋅ = 432 V d ⋅ =",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "150 4\n0,25  \n V \n150 4 4\n  150\nT   4 150 4\n V  V\nT + 2 150 4 150 4 150 4 + 2 V 4\n  + 2\n  + 2 4\n V  V\n1\n2 4\n⋅ V + 1\n150 4\n432 V\n2 4\n⋅ V + 1\n150 4",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2019-2-q07",
+      "exam_id": "vwo-wiskunde-b-2019-2",
+      "question_number": 7,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "grafiek"
+      ],
+      "group_title": "Optimale snijsnelheid",
+      "intro_text": "In de figuur is de grafiek van A weergegeven voor 5  V  150.\nfiguur\n30 000\nA\n20 000\n10 000\nO 50 100 150\nV\nUit de grafiek blijkt dat er een snelheid is waarbij het aantal geboorde\ngaten per 24 uur maximaal is.",
+      "question_text": "Bereken algebraïsch deze snelheid in m/min. Geef je eindantwoord in\néén decimaal.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2019-2/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De afgeleide van de noemer van de formule voor A is ⋅ V (of 150 4 0,0000000158... V ⋅ 3 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "=",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "V = 0 geeft 0,00000170... ⋅ V + 432 − 0,00000682... ⋅ V = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus − 0,00000512 ⋅ V + 432 = 0 , dus V = − ( = 84 375 000 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft V ( = 4 84 375 000 ) ≈ 95,8 ( V ≈− 95,8 voldoet niet) (dus de gevraagde snelheid is 95,8 (m/min))",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "8 3\n432 ⋅ ( 0,00000000395... ⋅ V 4 + 1 ) - 432 V ⋅ 0,0000000158... ⋅ V 3\nd A\nd V 4 2\n( 0,00000000395... ⋅ V + 1 )\nd A 4 4\nd\n4 4 - 432\n0,00000512\nVraag Antwoord Scores\nOppervlakte onder een sinusgrafiek",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2019-2-q08",
+      "exam_id": "vwo-wiskunde-b-2019-2",
+      "question_number": 8,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "domein"
+      ],
+      "group_title": "Oppervlakte onder een sinusgrafiek",
+      "intro_text": "De functie f met domein [0, ]  wordt gegeven door f x ( ) = 2sin( ) x.\nWe bekijken het gebied dat begrensd wordt door de grafiek van f, de x-as,\nde lijn met vergelijking x = p en de lijn met vergelijking x =- p. Hierin is\n0  p  1 . In figuur 1 is dit gebied grijs. De oppervlakte van het gebied\n2\nis A p. ( )\nfiguur 1\ny\n2\nf\n1\nO p π - p π x\nEr geldt: A p ( ) = 4cos( ) p.",
+      "question_text": "Bewijs dat deze formule voor A p juist is. ( )",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2019-2/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "A p ( ) = ∫ 2sin( ) d x x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een primitieve van 2sin( ) x is 2cos( ) − x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "A p ( ) = − 2cos( π − p ) + 2cos( ) p",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "− cos( π − p ) = cos( ) p , dus A p ( ) = 4cos( ) p",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "π- p\np\nof\n1 2 π\n- A p ( ) = 2 ⋅∫ 2sin( ) d x x (vanwege de symmetrie van f ) (2p)\np\n- Een primitieve van 2sin( ) x is 2cos( ) - x (1p)\n- A p ( ) = 2 ⋅- ( 2cos ( 1 π + ) 2cos( ) p ), dus A p ( ) = 4cos( ) p (1p)\n2\nOpmerking\nVoor het eerste antwoordelement van het tweede antwoordalternatief\nmogen uitsluitend 0 of 2 scorepunten worden toegekend.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2019-2-q09",
+      "exam_id": "vwo-wiskunde-b-2019-2",
+      "question_number": 9,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "grafiek",
+        "asymptoot"
+      ],
+      "group_title": "Oppervlakte onder een sinusgrafiek",
+      "intro_text": "De lijn met vergelijking x = p snijdt de grafiek van f in het punt P.\nDe lijn met vergelijking x =- p snijdt de grafiek van f in het punt Q.\nDe horizontale lijn door P en Q verdeelt het grijze gebied in twee delen.\nHet deel boven deze lijn is V, het deel onder deze lijn is W. Zie figuur 2.\nfiguur 2\ny\n2\nf\nV\nP Q\n1\nW\nO p π - p π x\nEr is één waarde van p waarvoor de oppervlakten van V en W aan elkaar\ngelijk zijn.",
+      "question_text": "Bereken deze waarde van p. Geef je eindantwoord in twee decimalen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2019-2/fig-p08-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De oppervlakte van W is gelijk aan ( π − 2 ) 2sin( ) p ⋅ p",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oppervlakte van W moet gelijk zijn aan 1 A p ( )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe de vergelijking ( π − 2 ) 2sin( ) p ⋅ p = 1 ⋅ 4cos( ) p kan 2 worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft p ≈ 0,41 ( p = 1 π voldoet niet)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2\n2\nof\n- De oppervlakte van W is gelijk aan ( π - 2 ) 2sin( ) p ⋅ p (1p)\nπ- p\n- De vergelijking ∫ 2sin( ) d x x = 2 ( ⋅π - 2 ) 2sin( ) p ⋅ p moet worden\np\nopgelost 1\n- Beschrijven hoe deze vergelijking kan worden opgelost (1p)\n- Dit geeft p ≈ 0,41 ( p = 1 π voldoet niet) (1p)\n2\nVraag Antwoord Scores\nHorizontale en verticale asymptoot",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2019-2-q10",
+      "exam_id": "vwo-wiskunde-b-2019-2",
+      "question_number": 10,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "asymptoot"
+      ],
+      "group_title": "Horizontale en verticale asymptoot",
+      "intro_text": "De functie f wordt gegeven door:\ne 2 x - 1000\nf x ( ) =\ne x - 10\nDe grafiek van f heeft een horizontale asymptoot en een verticale\nasymptoot. In de figuur is de grafiek van f met de beide asymptoten\nweergegeven. De twee asymptoten snijden elkaar in het punt B.\nHet punt A is het snijpunt van de horizontale asymptoot en de y-as.\nHet punt C is het snijpunt van de horizontale asymptoot en de grafiek\nvan f.\nfiguur\ny\nf\nA B C\nO x",
+      "question_text": "Bewijs dat B het midden is van lijnstuk AC.",
+      "max_points": 7,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2019-2/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "lim e x = 0 en lim e 2 x = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "= ) 100",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( e x = 10 geeft x = ln(10) , dus) de verticale asymptoot heeft vergelijking x = ln(10) (en dit is x ) B",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "f x = ( ) 100 geeft e 2 x − 1000 = 100e x − 1000",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "e 2 x = 100e x geeft e x ( e x − 100 ) = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt x = ln(100) (want e x = 0 heeft geen oplossingen)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "x C = 2ln(10) (dus x C − x A = 2ln(10) ) (en x B − x A = ln(10) ) (en de y-coördinaten van A, B en C zijn gelijk) (dus B is het midden van lijnstuk AC)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "x→-∞ x→-∞\nDe horizontale asymptoot heeft vergelijking y = ( 0 1000 -\n0 10 -\nC\nof\n- lim e x = 0 en lim e 2 x = 0 (1p)\nx→-∞ x→-∞\nDe horizontale asymptoot heeft vergelijking y = ( 0 1000 -\n- = ) 100 (1p)\n0 10 -\n- ( e x = 10 geeft x = ln(10), dus) de verticale asymptoot heeft vergelijking\nx = ln(10) (en dit is x ) B 1\n- f x = ( ) 100 geeft e 2 x - 1000 = 100e x - 1000 (1p)\n- e 2 x = 100e x geeft e x ( e x - 100 ) = 0 (1p)\n- Hieruit volgt x = ln(100) (want e x = 0 heeft geen oplossingen) (1p)\nC\n 100 =\n- x C - x B = ln(100) - ln(10) = ( ln   ) ln(10) (en x B - x A = ln(10) ) (en\n 10 \nde y-coördinaten van A, B en C zijn gelijk) (dus B is het midden van\nlijnstuk AC) 1\nof\nVraag Antwoord Scores\n- lim e x = 0 en lim e 2 x = 0 (1p)\nx→-∞ x→-∞\nDe horizontale asymptoot heeft vergelijking y = ( 0 1000 -\n- = ) 100 (1p)\n0 10 -\n- ( e x = 10 geeft x = ln(10), dus) de verticale asymptoot heeft vergelijking\nx = ln(10) (en dit is x ) B 1\n- f x = ( ) 100 geeft e 2 x - 1000 = 100e x - 1000 (1p)\n- e 2 x = 100e x geeft e x ( e x - 100 ) = 0 (1p)\n- Hieruit volgt x = ln(100) (want e x = 0 heeft geen oplossingen) (1p)\nC\nx A + x C x C ln(100) 2ln(10)\n- ( =) = = = ln(10) = x B (en de y-coördinaten\n2 2 2 2\nvan A, B en C zijn gelijk) (dus B is het midden van lijnstuk AC) 1\nof\n- Als x onbegrensd afneemt, dan naderen ex en e x naar 0 2 (1p)\nDe horizontale asymptoot heeft vergelijking y = ( 0 1000 -\n- = ) 100 (1p)\n0 10 -\n- f x = ( ) 100 geeft e 2 x - 1000 = 100e x - 1000 (1p)\n- e 2 x = 100e x geeft e x ( e x - 100 ) = 0 (1p)\n- Hieruit volgt x = ln(100) (want e x = 0 heeft geen oplossingen) (1p)\nC\n- Het midden van lijnstuk AC ligt bij x = 1 2 ln(100) (1p)\n- Voor x = 1 2 ln(100) is de noemer van f x gelijk aan ( )\ne 1 2 ln(100) - 10 = e ln(10) - 10 = 0, dus de verticale asymptoot gaat door het\nmidden van AC (en de y-coördinaten van A, B en C zijn gelijk) (dus B is\nhet midden van lijnstuk AC) 1\nVraag Antwoord Scores\nWind aan zee",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2019-2-q11",
+      "exam_id": "vwo-wiskunde-b-2019-2",
+      "question_number": 11,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "afstand"
+      ],
+      "group_title": "Wind aan zee",
+      "intro_text": "Wind heeft een richting en een snelheid. Daarom kan wind als een vector\nworden weergegeven. In de figuren bij deze opgave wordt een wind met\neen snelheid van 1 m/s weergegeven als een vector van 1 cm.\nOp een warme zomerdag worden aan de kust de windrichting en de\nwindsnelheid door twee processen bepaald:\n- de luchtstroming van een gebied met hoge luchtdruk naar een gebied\nmet lage luchtdruk: dit is wind w.\nd\n- de luchtstroming die ontstaat doordat de temperatuur boven zee\nanders is dan boven land: dit is wind w. We gaan er in deze opgave\nz\nvan uit dat deze wind loodrecht op de kustlijn staat en richting het land\nwaait.\nIn figuur 1 is een voorbeeldsituatie getekend waarbij wind w in westelijke\nd\nrichting waait.\nfiguur 1\nN\nW O\nZ zee kustlijn kustlijn\nland\nwd O\nwz\nzee wr\nland\nDe resulterende wind w is de wind zoals die wordt ervaren door iemand\nr  \ndie zich aan de kust in punt O bevindt. Er geldt: w = w + w .\nr z d\nOp de uitwerkbijlage is een deel van een kust getekend. Er geldt:\n- De wind w waait met een snelheid van 4 m/s landinwaarts.\nz\n- De wind w waait met een snelheid van 6 m/s.\nd\n- De resulterende wind w waait evenwijdig met de kustlijn.\nr\nOp basis van bovenstaande drie gegevens zijn er twee mogelijkheden\nvoor w.\nd",
+      "question_text": "Teken op de uitwerkbijlage deze twee vectoren w. Neem daarbij punt O\nd\nals beginpunt van w. Licht je aanpak toe.\nd\nOp een plek langs de Nederlandse kust (in figuur 2 het punt O) maakt de\nkustlijn een hoek van 30° met het noorden. Op zekere dag waait de\nwind w met een snelheid van 5 m/s in zuidwestelijke richting. De\nd\nwind w heeft een snelheid van 3 m/s en staat loodrecht op de kustlijn.\nz\nIn figuur 2 zijn de lijn noord-zuid en de lijn oost-west de assen van het\nassenstelsel. De lijn door O waar vector w op ligt, is gestippeld\nd\ngetekend; die maakt dus een hoek van 45 met het noorden.\nFiguur 2 staat ook op de uitwerkbijlage.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2019-2/fig-p10-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-b-2019-2/worksheet-q11.png",
+      "rubric": [
+        {
+          "criterion": "Tekenen van een cirkel met straal 6 cm en met als middelpunt het eindpunt van w (of bogen daarvan die de kustlijn snijden)",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Aangeven van de twee snijpunten van de cirkel met de kustlijn (de mogelijke eindpunten van vector w) of tekenen van de twee mogelijke r vectoren w)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Tekenen van w r − w z vectoren w)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "z\nr\n  voor beide situaties (en dat zijn de gevraagde\nd\nof\nVraag Antwoord Scores\n 2  2  2\n- w r + w z = w d (1p)\n 2 2\n- w = r 6 - 4 = 4,4... (1p)\n- Aangeven van de twee punten op de kustlijn op afstand 4,4... cm van O\n(de mogelijke eindpunten van vector w) of het tekenen van de twee\nr\nmogelijke vectoren w) 1\nr\n  voor beide situaties (en dat zijn de gevraagde\n- Tekenen van w r - w z\nvectoren w) 1\nd\nOpmerkingen\n- Als het eindpunt van minstens één getekende vector w meer dan 2 mm\nd\nafwijkt van het juiste eindpunt van de betreffende vector w, voor deze\nd\nvraag maximaal 3 scorepunten toekennen.\n- Als de kandidaat werkt volgens het eerste antwoordalternatief en\ndaarbij de eindpunten van vector w bepaalt zonder gebruik te maken\nr\nvan een cirkel, hiervoor geen scorepunten in mindering brengen.\n- Als slechts één situatie is getekend, voor deze vraag maximaal 3\nscorepunten toekennen.\n- Voor het eerste antwoordelement van het eerste antwoordalternatief\nmogen uitsluitend 0 of 2 scorepunten worden toegekend.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2019-2-q12",
+      "exam_id": "vwo-wiskunde-b-2019-2",
+      "question_number": 12,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "sin",
+        "cos"
+      ],
+      "group_title": "Wind aan zee",
+      "intro_text": "figuur 2\nN\nW O\nZ kustlijn\n45º\nzee\n30º\n90º\nO\nwz\nwd\nwr land",
+      "question_text": "Bereken algebraïsch de snelheid in m/s van de resulterende wind. Geef je\neindantwoord in één decimaal. Je kunt bij deze vraag de uitwerkbijlage\ngebruiken.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2019-2/fig-p11-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-b-2019-2/worksheet-q12.png",
+      "rubric": [
+        {
+          "criterion": "Omdat w loodrecht staat op de kustlijn, is de hoek van w met de lijn z z oost-west ook 30°",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "w z =   ( =   )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "w d =   ( =   )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Optellen geeft w r =  ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt w = r ( 0,93...) − + − ( 5,03...) ≈ 5,1",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "  3cos(30 ) °   2,59... \n - 3sin(30 ) °   - 1,5 \n  - 5cos(45 ) °   - 3,53... \n - 5sin(45 ) °   - 3,53... \n  - 0,93... \n - 5,03... \n 2 2\nof\n- Gebruikmaken van de driehoek die ontstaat door vector w te laten\nd\naangrijpen in het eindpunt van vector w 1\nz\n- De hoek tussen de zijde met lengte 3 en de zijde met lengte 5 is 75° (2p)\n 2 2 2\n- De cosinusregel geeft w r = 3 + 5 -⋅⋅⋅ 2 3 5 cos(75 ) ° (1p)\n\n- Hieruit volgt w ≈ r 5,1 (1p)\nOpmerking\nVoor het tweede antwoordelement van het tweede antwoordalternatief mag\nvoor een niet volledig juist antwoord 1 scorepunt worden toegekend.\nVraag Antwoord Scores\nTwee logaritmische functies",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2019-2-q13",
+      "exam_id": "vwo-wiskunde-b-2019-2",
+      "question_number": 13,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "snijpunt"
+      ],
+      "group_title": "Twee logaritmische functies",
+      "intro_text": "De functies f en g worden gegeven door:\nf x ( ) = log  x  en g x ( ) = log  x x  - 1\nDe lijn met vergelijking y = q snijdt de grafiek van f in het punt A en de\ngrafiek van g in het punt B. Zie figuur 1.\nfiguur 1\ny\ny = q A\nB\nO x\nf\ng\nEr zijn waarden van q waarvoor A links van B ligt en de lengte van lijnstuk\nAB gelijk is aan 3.",
+      "question_text": "Bereken deze waarden van q. Geef je eindantwoorden in twee decimalen.\nHet snijpunt van de twee grafieken ligt bij x =.\nGegeven is p  10. De lijn met vergelijking x = p ligt dan rechts van het\nsnijpunt van de twee grafieken.\nDe lijn met vergelijking x = p snijdt de grafiek van f in het punt C, de\ngrafiek van g in het punt D en de x-as in het punt E.\nDoordat p  10, ligt D boven C. Zie figuur 2.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2019-2/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Als x B = b , dan x A = b − (of: als 3 x A = a , dan x B = a + ) 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er moet gelden log ( b − 3 ) = log ( b b ) − (of: 1 log ( a ) = log ( ( a + 3) a + 3 ) −) 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking opgelost kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft q ≈− 0,20 of q ≈ 0,34",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- log ( x ) = q, dus x = 10q, dus x = 10 q 2, dus x = 10 2 q + 3 (1p)\nA A A B\n- Er moet gelden log ( ( 10 2 q + 3 ) 10 2 q + 3 ) -= 1 q (1p)\n- Beschrijven hoe deze vergelijking opgelost kan worden (1p)\n- Dit geeft q ≈- 0,20 of q ≈ 0,34 (1p)\nof\n- log ( x ) = q, dus x = 10q, dus x = 10 q 2 en log ( x x ) -= 1 q, dus\nA A A B B\n+ 1 + 1 3 2\nx x = 10q, dus x = ( 10q ) 1\nB B B\nq + 1 2 3 2 q\n- Er moet gelden ( 10 ) - 10 = 3 (1p)\n- Beschrijven hoe deze vergelijking opgelost kan worden (1p)\n- Dit geeft q ≈- 0,20 of q ≈ 0,34 (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2019-2-q14",
+      "exam_id": "vwo-wiskunde-b-2019-2",
+      "question_number": 14,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie"
+      ],
+      "group_title": "Twee logaritmische functies",
+      "intro_text": "figuur 2\ny\nx = p\nD\nC\nO 10 E x\nf\ng\nDe verhouding tussen de lengte van lijnstuk CD en de lengte van lijnstuk\nCE hangt af van p. Er geldt:\nCD 2log( ) p - 2\n=\nCE log( ) p",
+      "question_text": "Bewijs dat deze formule voor CD juist is.\nCE",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2019-2/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "=",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "log ( p p ) = 1 log( ) 1 p en log ( p ) = 1 log( ) p",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "= 2 2 = =",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "CD log ( p p ) -- 1 log ( p )\nCE log ( p )\n2 2\nCD 1 log( ) 1 1 p -- 1 log( ) p log( ) 1 p - 2log( ) p - 2\nCE 1 log( ) p 1 log( ) p log( ) p\n2 2\nof\n- f x ( ) = 1 log( ) x en g x ( ) = 1 log( ) 1 1 x - (1p)\n2 2\n- CD = 1 log( ) 1 1 p -- 1 log( ) p = log( ) 1 p - (1p)\n2 2\nCD log( ) 1 p - 2log( ) p - 2\n- = = (1p)\nCE 1 log( ) p log( ) p\n2\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2019-2-q15",
+      "exam_id": "vwo-wiskunde-b-2019-2",
+      "question_number": 15,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "straal",
+        "parabool"
+      ],
+      "group_title": "Twee logaritmische functies",
+      "intro_text": "Als p onbegrensd toeneemt, nadert de verhouding CD tot een\nCE\ngrenswaarde.",
+      "question_text": "Bereken exact deze grenswaarde.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "= log( ) p",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus lim =) 2 (en dit is de gevraagde grenswaarde)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2log( ) p - 2 2 - 2\nlog( ) p 1\nCD = ( 2 - 0\np →∞ CE 1\nParabool en cirkel met variabele straal",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2019-2-q16",
+      "exam_id": "vwo-wiskunde-b-2019-2",
+      "question_number": 16,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "middelpunt",
+        "straal"
+      ],
+      "group_title": "Parabool en cirkel met variabele straal",
+      "intro_text": "Gegeven is de parabool met vergelijking y = x 2 en een punt M(0, )r op\nde positieve y-as. We bekijken de cirkel met middelpunt M en straal r.\nHet punt O(0, 0) ligt op deze cirkel en op de gegeven parabool.\nAfhankelijk van de waarde van r hebben de cirkel en de parabool één\ngemeenschappelijk punt of drie gemeenschappelijke punten.\nIn figuur 1 is de situatie met r = 9 getekend, waarbij er één\n20\ngemeenschappelijk punt is. In figuur 2 is de situatie met r = getekend, 1\nmet drie gemeenschappelijke punten.\nfiguur 1 r = 9 figuur 2 r = 1\n20\ny y\nM\nM\nO x O x",
+      "question_text": "Bereken exact voor welke waarden van r de cirkel en de parabool drie\ngemeenschappelijke punten hebben.\nIn de rest van deze opgave gaan we uit van de situatie waarin de cirkel en\nde parabool alleen punt O gemeenschappelijk hebben.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2019-2/fig-p14-01.png",
+        "/exam-assets/vwo-wiskunde-b-2019-2/fig-p14-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voor de cirkel geldt x 2 + ( y − r ) 2 = r 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor snijpunten van de cirkel en de parabool geldt x + ( x − r ) = r",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Herleiden tot x 2 ( 1 2 − r + x 2 ) = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft x = 2 0 (of x = 0 ) of x 2 = 2 r − 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( x 2 = 2 r − moet twee oplossingen hebben, dus) er moet gelden 1 2 r −> 1 0 , dus r > 1",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 2 2 2\n2\nof\n- Voor de cirkel geldt x 2 + ( y - r ) 2 = r 2 (1p)\n- Voor snijpunten van de cirkel en de parabool geldt y + ( y - r ) 2 = r 2 (1p)\n- Herleiden tot ( y y - 2 r + 1) = 0 (1p)\n- Dit geeft y = 0 (dus x = 0 ) of y = 2 r - 1 (1p)\n- ( y = 2 r - geeft twee gemeenschappelijke punten als 2 1 r -> 1 0, dus) er\nmoet gelden 2 r -> 1 0, dus r > 1 1\n2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2019-2-q17",
+      "exam_id": "vwo-wiskunde-b-2019-2",
+      "question_number": 17,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "straal",
+        "parabool"
+      ],
+      "group_title": "Parabool en cirkel met variabele straal",
+      "intro_text": "De lijn k gaat door M en is evenwijdig aan de x-as.\nV is het gebied rechts van de y-as dat wordt ingesloten door de cirkel,\nde parabool en lijn k. In figuur 3 is dit gebied lichtgrijs gemaakt.\nW is het gebied rechts van de y-as dat wordt ingesloten door de cirkel,\nde y-as en lijn k. In figuur 3 is dit gebied donkergrijs gemaakt.\nfiguur 3\ny\nM k\nW V\nO x\nWanneer de cirkel wordt gewenteld om de y-as, ontstaat een bol met\ninhoud 4  3.\n3 r\nDe gebieden V en W worden gewenteld om de y-as.\nEr is een waarde van r waarvoor de inhoud van de omwentelingslichamen\nvan V en W aan elkaar gelijk zijn.",
+      "question_text": "Bereken exact deze waarde van r.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2019-2/fig-p15-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De inhoud van het omwentelingslichaam van de parabool kan worden r berekend met de integraal π∫ y y d",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een primitieve van y π is 1 π 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Invullen van de grenzen geeft voor de inhoud 1 π 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er moet gelden 1 π r 2 − 1 ⋅π 4 r 3 = 1 ⋅π 4 r 3 (of een gelijkwaardige 2 2 3 2 3 vergelijking)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft π r 2(3 8 ) − r = 0 , dus r = 3",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "0\n2 y\n2 r\n8\n5 Aanleveren scores\nVerwerk de scores van alle kandidaten per examinator in de applicatie Wolf.\nAccordeer deze gegevens voor Cito uiterlijk op 24 juni.\neinde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": null
+}

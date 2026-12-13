@@ -1,0 +1,869 @@
+{
+  "id": "vwo-wiskunde-b-2022-1",
+  "subject": "Wiskunde B",
+  "year": 2022,
+  "period": 1,
+  "title": "VWO Wiskunde B 2022 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 1.8,
+  "max_points": 76,
+  "source_url": "https://www.examenblad.nl/2022/vwo/vakken/exacte-vakken/wiskunde-b-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-b-2022-1-q01",
+      "exam_id": "vwo-wiskunde-b-2022-1",
+      "question_number": 1,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "vermenigvuldiging"
+      ],
+      "group_title": "Inverse van ln(x)",
+      "intro_text": "x\nDe functies pf en g zijn gegeven door pf ( ) x = p ln( ) x en g ( ) x = e p,\np p\nvoor p ≠ 0.\nDe functies pf en g zijn elkaars inverse. p\nfiguur 1",
+      "question_text": "Bewijs dit.\ny\nNeem p = -. V is het gebied dat wordt 1\ningesloten door de grafieken van f- en 1 f-1\ng-, de x-as en de y-as. Zie figuur 1. 1",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2022-1/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(Bij de functie pf hoort de vergelijking y = p × ln( ) x dus) bij de inverse functie van pf hoort de vergelijking x = p × ln( ) y",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dan is p = ln( ) y , dus y = e (en dat is een vergelijking die past bij g ) p",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "x\nx p\nof\nx\n- (Bij de functie g hoort de vergelijking y = e p dus) bij de inverse\np\ny\nfunctie van g hoort de vergelijking x = e p 1\np\ny\n- Dan is p = ln( ) x, dus y = p ln( ) x (en dat is een vergelijking die past\nbij pf ) 2\nof\n- Er moet gelden: g p ( f p ( )) x = x (voor alle x) (1p)\np ln( ) x\n- g ( f ( )) x = e p = e ln( ) x = x (dus g is de inverse van pf ) (2p)\np p p\nof\n- Er moet gelden: f p ( g p ( )) x = x (voor alle x) (1p)\n x \n p  x\n- f p ( g p ( )) x = p ln e = p × = x (dus pf is de inverse van g ) p (2p)\n  p\n \nof\nVW -1025-a-c\nVraag Antwoord Scores\n- De standaardfuncties 1f en g zijn elkaars inverse 1 (1p)\n- De grafiek van pf ontstaat uit de grafiek van 1f door een\nvermenigvuldiging met p ten opzichte van de x-as 1\n- De grafiek van g ontstaat uit de grafiek van p g door een 1\nvermenigvuldiging met p ten opzichte van de y-as (dus pf en g zijn p\nelkaars inverse) 1\nOpmerking\nVoor het tweede antwoordelement van het eerste, tweede, derde en vierde\nantwoordalternatief mogen uitsluitend 0 of 2 scorepunten worden\ntoegekend.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2022-1-q02",
+      "exam_id": "vwo-wiskunde-b-2022-1",
+      "question_number": 2,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "grafiek",
+        "snijpunt",
+        "inverse"
+      ],
+      "group_title": "Inverse van ln(x)",
+      "intro_text": null,
+      "question_text": "Bereken de oppervlakte van V. Geef je\neindantwoord in twee decimalen.\ng-1\nV",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2022-1/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Beschrijven hoe het snijpunt van de grafieken van f-  en 1 g-  (of het 1 snijpunt van een van beide grafieken met de lijn y = x ) gevonden kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De grafieken van f-  en 1 g-  snijden elkaar voor 1 x = 0,567...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": " g - 1 ( ) d x x +  f - 1 ( ) d x x moet worden berekend",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze integralen kunnen worden berekend",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde oppervlakte is (0,432... + 0,111... )0,54 =",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "0,567... 1\n0 0,567...\nof\n- Beschrijven hoe het snijpunt van de grafieken van f- en 1 g- (of het 1\nsnijpunt van een van beide grafieken met de lijn y = x ) gevonden kan\nworden 1\n- De grafieken van f- en 1 g- snijden elkaar voor 1 x = 0,567... (1p)\n0,567...\n- 2 ×  ( g - 1 ( ) x - x ) d x moet worden berekend (1p)\n0\n- Beschrijven hoe deze integraal kan worden berekend (1p)\n- De gevraagde oppervlakte is 0,54 (1p)\nVW-1025-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2022-1-q03",
+      "exam_id": "vwo-wiskunde-b-2022-1",
+      "question_number": 3,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "grafiek",
+        "inverse"
+      ],
+      "group_title": "Inverse van ln(x)",
+      "intro_text": "O x\nfiguur 2\nEr bestaat een waarde van p waarbij de y\nlijn y = x de gemeenschappelijke raaklijn y = x\nis van de grafieken van pf en g. p\nDeze situatie is in figuur 2 weergegeven.",
+      "question_text": "Bereken exact de waarde van p waarvoor\nde lijn y = x de gemeenschappelijke\ngp\nraaklijn is van de grafieken van\nfp\npf en g. p",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2022-1/fig-p03-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "f p ( ) x =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er moet gelden pf  ( ) x =, en hieruit volgt p 1 = x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er moet gelden pf ( ) x = x , dus p ln( ) p = p",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oplossing: p = e ( p = 0 voldoet niet)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": " p\nx\nof\nx\n 1 p\n- g p ( ) x = e (1p)\np\nx x\n- Er moet gelden g ( ) x = x en g  ( ) x =, dus e 1 p = x en 1 e p = 1 (1p)\np p p\n- Hieruit volgt p = x (1p)\nx\n- Uit e p = x met p = x volgt: p = e (1p)\nOpmerking\nAls een kandidaat alleen opmerkt dat moet gelden f p ( ) x = g p ( ) x = x en\nf  ( ) x = g  ( ) x =, voor deze vraag 1 scorepunt toekennen. 1\np p\nVW-1025-a-c\nVraag Antwoord Scores\nLetter op het computerbeeldscherm",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2022-1-q04",
+      "exam_id": "vwo-wiskunde-b-2022-1",
+      "question_number": 4,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "lijnstuk",
+        "coördinaten"
+      ],
+      "group_title": "Letter op het computerbeeldscherm",
+      "intro_text": "De rand van een letter op een computerbeeldscherm is een\naaneenschakeling van meerdere krommen. Zo is de rand van de\n(uitvergrote) letter ‘a’ in figuur 1 gemaakt met behulp van zestien\nkrommen, die je in figuur 2 ziet.\nfiguur 1 figuur 2 figuur 3 figuur 4\nElk van de zestien krommen kan met een formule worden beschreven.\nComputers hebben die formules nodig om de letters op het scherm te\nkunnen tekenen. Als voorbeeld bekijken we de kromme K tussen A en B,\ndie in figuur 2 dikker is getekend.\nWe gaan ervan uit dat er vier gegevens bekend zijn:\n- de coördinaten van A;\n- de coördinaten van B;\n- de richting van de raaklijn in A aan de kromme;\n- de richting van de raaklijn in B aan de kromme.\nZie figuur 3. De vraag is nu hoe je uit deze vier gegevens een formule\nvoor de kromme K maakt.\nIn figuur 4 zie je de punten A en B en de twee raaklijnen, geplaatst in een\nassenstelsel. Gegeven is dat A de coördinaten ( 1, 4 ) heeft, B de\n15 3\ncoördinaten ( 1, 19 ), dat de raaklijn in B horizontaal is en dat de\n10\nrichtingscoëfficiënt van de raaklijn in A gelijk is aan 4. Het punt C is het\nsnijpunt van de twee raaklijnen en speelt een belangrijke rol bij de\nconstructie van de kromme K.",
+      "question_text": "Bereken exact de x-coördinaat van C.\nVW-1025-a-o\nOm de kromme K te kunnen construeren, worden er, behalve de drie\nvaste punten A, B en C, drie bewegende punten P, Q en R gebruikt. Deze\nbewegen als volgt:\n- Punt P beweegt voor 0 ≤≤ met een constante snelheid over lijnstuk t 1\n  \nAC van A naar C. Er geldt: OP = OA + ⋅ t AC\n- Punt Q beweegt voor 0 ≤≤ met een constante snelheid over lijnstuk t 1\n  \nCB van C naar B. Er geldt: OQ = OC + ⋅ t CB\n- Terwijl punten P en Q bewegen, schuift punt R op het bewegende\n  \nlijnstuk PQ van P naar Q. Er geldt: OR = OP + ⋅ t PQ\nHet punt R doorloopt van t = 0 tot t = een kromme van A naar B. Deze 1\nkromme wordt de Bézierkromme (van A, B en C) genoemd, en dat is\nkromme K uit figuur 2.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2022-1/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een vergelijking van de raaklijn in B is y = 19",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een vergelijking van de raaklijn in A is y - 4 = 4  x - 1  (of een 3 15 gelijkwaardige uitdrukking)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "19 - 4 = 4 x  - 1  oplossen geeft x = 5",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "10\n10 3 15 24",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2022-1-q05",
+      "exam_id": "vwo-wiskunde-b-2022-1",
+      "question_number": 5,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "tan"
+      ],
+      "group_title": "Letter op het computerbeeldscherm",
+      "intro_text": "Figuur 4 is op de uitwerkbijlage uitvergroot weergegeven.",
+      "question_text": "Teken in de figuur op de uitwerkbijlage het punt R van de Bézierkromme\ndat hoort bij t = 0,25. Licht je werkwijze toe.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-b-2022-1/worksheet-q05.png",
+      "rubric": [
+        {
+          "criterion": "Het tekenen van punt P met OP = OA + 0,25 × AC (of P op lijnstuk AC zo dat AP = 0,25 × AC )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het tekenen van punt Q met OQ = OC + 0,25 × CB (of Q op lijnstuk CB zo dat CQ = 0,25 × CB )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het tekenen van punt R met OR = OP + 0,25 × PQ (of R op lijnstuk PQ zo dat PR = 0,25 × PQ )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "  \n  \n  \nof\n    0,066...   0,141...   0,102... \n- OP = OA + 0,25 × AC =   + 0,25 ×   =   en\n 1,333...   0,566...   1,475 \n    0,208...   0,791...   0,406... \nOQ = OC + 0,25 × CB =   + 0,25 ×   =   1\n 1,9   0   1,9 \n    0,102...   0,304...   0,178... \n- OR = OP + 0,25 × PQ =   + 0,25 ×   =   (1p)\n 1,475   0,425   1,581... \n- Het bepalen van de schaal (bijvoorbeeld met behulp van de afstand van\npunt B tot de y-as) geeft 6,7:1 en vervolgens het tekenen van punt R 1\nOpmerking\nVoor elk van de drie punten geldt: een afwijking van maximaal 1 mm is\ntoegestaan. Als P en/of Q niet binnen de marge zijn getekend, maar R wel is\ngetekend, uitgaande van de getekende P en Q, en wél binnen de marge van\n1 mm, dan voor R geen scorepunt in mindering brengen.\nVW-1025-a-c\nVraag Antwoord Scores\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 5 moet de volgende opmerking worden toegevoegd: Als een kandidaat vraag 5 oplost volgens het tweede alternatief en daarvoor een foutieve waarde van de x-coördinaat van C gebruikt (zoals berekend in opgave 4), hiervoor geen punten in mindering brengen. Op pagina 14,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2022-1-q06",
+      "exam_id": "vwo-wiskunde-b-2022-1",
+      "question_number": 6,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [],
+      "group_title": "Letter op het computerbeeldscherm",
+      "intro_text": "   \nOR is uit te drukken in t, OA, OB en OC. Er geldt voor elke waarde van t:\n   \nOR = (1 - t ) 2 ⋅ OA + t 2 ⋅ OB + 2 (1 t - t ) ⋅ OC",
+      "question_text": "Bewijs dit.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "waarin minimaal twee van de volgende zes formules zijn gebruikt:             OP = OA +× t AC , OQ = OC +× t CB , OR = OP +× t PQ , AC = OC - OA ,       CB = OB - OC , PQ = OQ - OP",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "waarin minimaal vier van de hierboven genoemde formules zijn gebruikt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "waarin alle zes hierboven genoemde formules zijn gebruikt   ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "van OR tot een formule zonder haakjes uitgedrukt in t, OA , OB en  OC , bijvoorbeeld          OA +× t OC - × t OA +× t OC + t 2 × OB - t 2 × OC - × t OA - t 2 × OC + t 2 × OA",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "van OR tot OR = (1 - t ) 2 × OA + t 2 × OB + 2 (1 t - t ) × OC",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een herleiding\n    ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2022-1-q07",
+      "exam_id": "vwo-wiskunde-b-2022-1",
+      "question_number": 7,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "snijpunt",
+        "gebroken"
+      ],
+      "group_title": "Letter op het computerbeeldscherm",
+      "intro_text": "In de rest van deze opgave kijken we naar een ander voorbeeld. Het gaat\nniet meer om de letter ‘a’.\nDe coördinaten van A, B en C zijn nu als volgt: A(0, 4), B(2, 2) en\nC(3, 0). Ook nu is C het snijpunt van de raaklijnen in A en B.\n\nDe Bézierkromme van A, B en C is, volgens de formule voor OR, te\nbeschrijven met behulp van vectoren. Het is echter ook mogelijk deze\nBézierkromme met bewegingsvergelijkingen te beschrijven.\nWe bekijken het punt L met de volgende figuur 5\nbewegingsvergelijkingen:\n x t ( ) = - 4 t 2 + 6 t\n met 0 ≤≤ t 1\n y t ( ) = 6 t 2 - 8 t + 4\nDe baan van L is weergegeven in figuur 5.\nEr geldt: de baan van L is de Bézierkromme\ndie hoort bij de punten A, B en C.\n",
+      "question_text": "Bewijs dit met behulp van de formule voor OR.\nVW-1025-a-o",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2022-1/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "OR = (1 - t ) 2 + t 2 + 2 (1 t - t )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "OR =  2  +   +  ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus OR =   =  ",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "  0  2  3\n  \n 4  2  0\n  0   2 t 2   6 1 t  - t  \n 4 1  - t    2 t 2   0 \n   \n  2 t 2 + 6 t - 6 t 2   - 4 t 2 + 6 t \n 4 - 8 t + 4 t 2 + 2 t 2   6 t 2 - 8 t + 4 \n   \nof\n  0  2  3\n- OR = (1 - t ) 2 + t 2 + 2 (1 t - t ) (1p)\n  \n 4  2  0\n- x t  = 2 × t 2 +× 3 2 1 t  - t  en  y t = 4 1 ×  - t  2 + 2 × t 2 (1p)\n- Voor de rest van de herleiding (1p)\nVW-1025-a-c\nVraag Antwoord Scores\nGebroken sinusfunctie",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2022-1-q08",
+      "exam_id": "vwo-wiskunde-b-2022-1",
+      "question_number": 8,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "gebroken"
+      ],
+      "group_title": "Gebroken sinusfunctie",
+      "intro_text": "De functie f is voor -π < x < π gegeven door:\nsin( ) x\nf x ( ) =\nsin(2 ) x\nDe functie g is gegeven door g x ( ) = sin( ) x.\nIn de figuur zijn de grafieken van f en g weergegeven.\nfiguur",
+      "question_text": "Bewijs dat de grafieken van f en g elkaar in twee punten raken.\nVW-1025-a-o",
+      "max_points": 8,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2022-1/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De gemeenschappelijke punten kunnen gevonden worden met de vergelijking sin( ) x x = sin( ) x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(sin( ) x = sin( )sin(2 ) x x geeft) sin( ) x = 0 of sin(2 ) x = 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "sin(2 ) x = geeft 1 2 x = 1 + k × (sin( ) 2 x = 0 voldoet niet)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Op het domein geeft dit x = 1  of x =- 3 ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "f ' x ( ) = (of een gelijkwaardige vorm)",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "g' x ( ) = cos( ) x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "f '  1 =  g'  1 =  1 2 en f '  - = 3  g'  - =- 3  1 2 , dus de 4 4 2 4 4 2 grafieken van f en g raken elkaar in twee punten",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "sin(2 )\n2\n4 4\ncos( ) sin(2 ) x × x - sin( ) 2cos(2 ) x × x\nsin (2 ) 2 x\nOpmerkingen\n- Voor het vijfde antwoordelement mogen uitsluitend 0 of 2 scorepunten\nworden toegekend.\n- Als een kandidaat alleen opmerkt dat moet gelden f x ( ) = g x ( ) en\nf ' x ( ) = g' x ( ), voor deze vraag 1 scorepunt toekennen.\nVW-1025-a-c\nVraag Antwoord Scores\nRaaklijn verschuiven",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2022-1-q09",
+      "exam_id": "vwo-wiskunde-b-2022-1",
+      "question_number": 9,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek"
+      ],
+      "group_title": "Raaklijn verschuiven",
+      "intro_text": "De functie f is gegeven door figuur\nf x ( ) = x 2 - 2 x x + x met x ≥ 0.\nIn de figuur is de grafiek van f met haar\nraaklijn k in de oorsprong weergegeven.\nDe grafiek van f heeft de\npunten (0, 0) en (1, 0) gemeenschappelijk\nmet de x-as.",
+      "question_text": "Bewijs dat er geen andere gemeenschappelijke punten van de grafiek\nvan f met de x-as zijn.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2022-1/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "x 2 - 2 x x + x = 0 geeft x = 0 of x - 2 x += 1 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "x - 2 x += 1 0 geeft  x - 1  = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft x = 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De enige twee oplossingen zijn x = 0 en x = 1",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2\nof\n- x 2 - 2 x x + x = 0 geeft x = 0 of x - 2 x += 1 0 (1p)\n- x - 2 x += 1 0 geeft 2 x = x + en dan volgt 1 x 2 - 2 x += 1 0 (1p)\n- Dit geeft x = 1 (1p)\n- De enige twee oplossingen zijn x = 0 en x = 1 (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2022-1-q10",
+      "exam_id": "vwo-wiskunde-b-2022-1",
+      "question_number": 10,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "grafiek"
+      ],
+      "group_title": "Raaklijn verschuiven",
+      "intro_text": null,
+      "question_text": "Bereken exact de oppervlakte van het vlakdeel ingesloten door de grafiek\nvan f en de x-as.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2022-1/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De gevraagde oppervlakte is gelijk aan  ( x 2 - 2 x x + x )d x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een primitieve van x 2 x x x is x x x",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "De oppervlakte is gelijk aan 1",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "1\n0\n2 - + 1 3 - 4 5 2 + 1 2\n3 5 2\n30\nOpmerking\nVoor het tweede antwoordelement mogen uitsluitend 0 of 2 scorepunten\nworden toegekend.\nVW-1025-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2022-1-q11",
+      "exam_id": "vwo-wiskunde-b-2022-1",
+      "question_number": 11,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "grafiek",
+        "verschuiving"
+      ],
+      "group_title": "Raaklijn verschuiven",
+      "intro_text": "Er is een waarde van a, met a ≠ 0, waarbij een verschuiving van de\n a\nraaklijn k over de vector 0  weer een raaklijn aan de grafiek van f geeft.\n",
+      "question_text": "Bereken exact deze waarde van a.\nVW-1025-a-o",
+      "max_points": 7,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "f ' x ( ) = 2 x - 3 x + 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "f ' (0) = 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Uit 2 x - 3 x += volgt 1 1 2 x  x - 3  = 0 (of 2 x = 3 x )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft ( x = 0 of) ( x = 3 dus) x = 9",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "f ( ) 9 = 9",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De raaklijn bij x = 9 heeft vergelijking y = ( x - 9 ) + 9",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(Dit is gelijk aan y = x - 27 , dus) a = 27",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2\n2 4\n4 16\n4 4 16\n16 16\nof\n- f ' x ( ) = 2 x - 3 x + 1 (1p)\n- f ' (0) = (dus lijn k heeft vergelijking y 1 = x ) (1p)\n- Uit 2 x - 3 x += volgt 1 1 2 x  x - 3  = 0 (of 2 x = 3 x ) (1p)\n2\n- Dit geeft ( x = 0 of) ( x = 3 dus) x = 9 (1p)\n2 4\n- f ( ) 9 = 9 (1p)\n4 16\n a\n- Lijn k verschuiven over de vector  geeft vergelijking y = x - a (1p)\n 0\n- 9 = 9 - a geeft a = 27 (1p)\n16 4 16\nVW-1025-a-c\nVraag Antwoord Scores\nVulkaan",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2022-1-q12",
+      "exam_id": "vwo-wiskunde-b-2022-1",
+      "question_number": 12,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "sin",
+        "cos",
+        "tan"
+      ],
+      "group_title": "Vulkaan",
+      "intro_text": "Een vulkaan kan op verschillende manieren\ntot uitbarsting komen. Bij een zogenoemde\nplinische uitbarsting wordt de druk binnen\nde vulkaan steeds groter totdat de vulkaan\nmet groot geweld tot uitbarsting komt. Bij de\nuitbarsting worden brokken gesmolten\nsteen weggeslingerd die lavabommen\nworden genoemd.\nIn een model van de baan van een lavabom wordt ervan uitgegaan dat op\nhet moment van de uitbarsting alle lavabommen een snelheid hebben van\n210 meter per seconde. Een tweede uitgangspunt is dat elke lavabom een\nparabolische baan beschrijft. De hoogte van de vulkaan ten opzichte van\nde grond is 2000 meter.\nIn figuur 1 zie je de banen van een aantal lavabommen die in het vlak door\nde x-as en de y-as bewegen.\nfiguur 1\nDe bewegingsvergelijkingen van een lavabom hangen af van de richting\nwaarin de lavabom tijdens de uitbarsting wordt weggeslingerd. In het\nmodel worden de volgende bewegingsvergelijkingen als uitgangspunt\ngenomen:\nx t ( ) = 210cos( ) α ⋅ t\n (1)\n y t ( ) = 2000 + 210sin( ) α ⋅- t 4,9 t 2\nHierbij is α de hoek die de baan van de lavabom op het moment van\nwegslingeren maakt met een horizontale lijn, waarbij 0 < α < π.\nVerder is t de tijd in seconden (waarbij t = 0 het moment van wegslingeren\nis) en zijn ( ) x t en ( ) y t in meters.\nVW-1025-a-o\nUitgaande van stelsel 1 kan de y-coördinaat van de baan worden\nuitgedrukt in x en α. Er geldt (voor α ≠ 1 π ):\n2\n1 2\ny = 2000 + tan( ) α ⋅ x - ⋅ x (2)\n9000cos ( ) 2 α",
+      "question_text": "Bewijs dit.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "t =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "y = 2000 + 210sin( ) × - 4,9 × ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "= , dus y = 2000 + tan( ) ×- x × x",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "x\n210cos( ) \n  2\nx x\n210cos( )   210cos( )  \n4,9 1 1 2\n210 2 9000 9000cos ( ) 2 \nof\n- x = 210cos( ) × en t y = 2000 + 210sin( ) ×- t 4,9 t 2 invullen in formule 2\ngeeft\n2 1 2\n210sin( ) ×- t 4,9 t = tan( ) 210cos( ) × ×- t ×  210cos( ) × t  1\n9000cos ( ) 2 \nsin( )  44100cos ( ) 2 × t 2\n- Dit geeft 210sin( ) ×- t 4,9 t 2 = × 210cos( ) ×- t (1p)\ncos( )  9000cos ( ) 2 \n- Dit geeft 210sin( ) ×- t 4,9 t 2 = 210sin( ) ×- t 4,9 t 2 dus deze gelijkheid\ngeldt (voor elke waarde van  en t) (en hiermee is formule 2 bewezen) 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2022-1-q13",
+      "exam_id": "vwo-wiskunde-b-2022-1",
+      "question_number": 13,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "tan",
+        "radiaal"
+      ],
+      "group_title": "Vulkaan",
+      "intro_text": "Een lavabom wordt onder een hoek α = (radiaal) weggeslingerd. Deze 1\nlavabom komt op een bepaalde afstand van de vulkaan op de grond.\nVoor dit punt geldt y = 0.",
+      "question_text": "Bereken deze afstand. Geef je eindantwoord in honderden meters\nnauwkeurig.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vergelijking 0 = 2000 + tan(1) ×- x × x moet worden 9000cos (1) 2 opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde afstand is 5100 (meter) (het antwoord –1000 voldoet niet)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "1 2\nVW-1025-a-c\nVraag Antwoord Scores\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 13 moet de volgende opmerking worden toegevoegd: Als een leerling de afstand tot de top van de vulkaan berekent, en daarvoor gebruik maakt van x=5100 (of nauwkeuriger), dan mogen alle punten al worden toegekend mits het eindantwoord op honderden meters is afgerond.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2022-1-q14",
+      "exam_id": "vwo-wiskunde-b-2022-1",
+      "question_number": 14,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "asymptoot",
+        "bereik"
+      ],
+      "group_title": "Vulkaan",
+      "intro_text": "Formule 2 kan worden herleid tot:\n1 + tan ( ) 2 α\ny = - ⋅ x 2 + tan( ) α ⋅+ x 2000 (3)\n9000\nIn figuur 2 is bij de parabolische banen van een aantal lavabommen een\ngestippelde kromme getekend. Deze kromme stelt de uiterste grens voor\nvan het gebied dat door deze lavabommen kan worden bereikt.\nfiguur 2\nDe formule van de gestippelde kromme is:\n1 2\ny = - ⋅ x + 4250 (4)\n9000\nAlle banen van de lavabommen hebben precies één punt gemeen-\nschappelijk met de gestippelde kromme en raken dus aan deze kromme.",
+      "question_text": "Bewijs dat alle banen van de lavabommen raken aan de gestippelde\nkromme.\nVW-1025-a-o",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2022-1/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voor een gemeenschappelijk punt moet gelden 1 1 + tan ( ) 2  - × x 2 + 4250 =- × x 2 + tan( ) ×+ x 2000",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Herleiden tot × x 2 - tan( ) ×+ x 2250 = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "D =-  tan( )   2 - × 4 × 2250",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "D = tan ( 2 - tan ( ) 2 = 0 (voor elke ) (dus heeft elke parabool precies één punt gemeenschappelijk met de gestippelde kromme)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "9000 9000\ntan ( ) 2\n9000\ntan ( ) 2 \n9000\nof\nd y - - 1 tan ( ) 2 \n- Er geldt voor formule 3: = ×+ x tan( )  en voor de\nd x 4500\nformule van de gestippelde kromme: d y - 1\n= × x 1\nd x 4500\n4500\n- Gelijkstellen geeft x = (1p)\ntan( ) \n4500\n- x =  invullen in formule 3 geeft:\ntan( )\n- - 1 tan 2  α   2\n4500 4500 4500\ny = ×   + tan( ) × + 2000 =- + 4250 1\n9000  tan( )   tan( )  2tan ( ) 2 \n4500\n- x =  invullen in formule 4 geeft:\ntan( )\n  2\n1 4500 4500\ny =- ×   + 4250 =- + 4250 (en dus is er voor\n9000  tan( )   2tan ( ) 2 \niedere waarde van  een punt waarin de functiewaarden en de\nafgeleiden aan elkaar gelijk zijn, dus raken de banen in dat punt aan de\ngestippelde kromme) 1\nOpmerking\nAls een kandidaat alleen opmerkt dat moet gelden\n1 + tan ( ) 2  1\n- × x 2 + tan( ) ×+ x 2000 =- × x 2 + 4250 en\n9000 9000\nd  1 + tan ( ) 2   d  1 \n - × x 2 + tan( ) ×+ x 2000  = - × x 2 + 4250, voor deze\n   \nd x  9000  d x  9000 \nvraag 1 scorepunt toekennen.\nVW-1025-a-c\nVraag Antwoord Scores\nScheve asymptoot",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2022-1-q15",
+      "exam_id": "vwo-wiskunde-b-2022-1",
+      "question_number": 15,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "asymptoot"
+      ],
+      "group_title": "Scheve asymptoot",
+      "intro_text": "2\nDe functie f is gegeven door f x ( ) = x +.\nx\nDe grafiek van f heeft een verticale asymptoot met vergelijking x = 0 en\neen scheve asymptoot.\nIn onderstaande figuur is voor x > 0 de grafiek van f weergegeven.\nDe scheve asymptoot is gestippeld weergegeven.\nfiguur\ny\nQ\nf\nP\nR\nO x\n2\nOp de grafiek van f ligt een willekeurig punt P (, p p + ).\np\nDe raaklijn aan de grafiek van f in P snijdt de verticale asymptoot in\npunt Q en de scheve asymptoot in punt R. Zie de figuur.",
+      "question_text": "Bewijs dat P het midden is van lijnstuk QR.\nVW-1025-a-o",
+      "max_points": 8,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2022-1/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(Als x onbegrensd toeneemt, gaat 2 x naar de limietwaarde 0, dus) een vergelijking van de scheve asymptoot is y = x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "f ' x ( ) =- 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een vergelijking van de raaklijn in P is y = (1 - ) x + b",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dan geldt (omdat P ( , p p + ) ) p + = (1 - ) p + b",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dan volgt b = (dus Q (0, p ) )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor het snijpunt R geldt x R = (1 - ) x R +",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt x R = 2 p (dus R (2 , 2 ) p p )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "= = p = x P (of = = + p = y P ), dus punt 2 2 2 2 p P is het midden van lijnstuk QR",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2\nx 2\n2\np 2\n2 2 2\np p p 2\n4 4\np\n2 4\np 2 p\n4\n+ 2 p\nx Q + x R 0 + 2 p y Q + y R p 2\nof\nVW-1025-a-c\nVraag Antwoord Scores\n- (Als x onbegrensd toeneemt, gaat 2\nx naar de limietwaarde 0, dus) een\nvergelijking van de scheve asymptoot is y = x 1\n2\n- f ' x ( ) =- 1 (1p)\nx 2\n2 2\n- Een vergelijking van de raaklijn in P is y - p - = (1 - )( x - p ) (of\np p 2\n4\neen gelijkwaardige uitdrukking) (dus Q (0, p ) ) 2\n- Voor het snijpunt met de scheve asymptoot geldt\n2 2\nx = (1 - )( x - p ) + p + 1\np 2 p\n2 2 2 2 4\n- Dan volgt x = x - p - x + + p + = x - x + (1p)\np 2 p p p 2 p\n- Hieruit volgt x R = 2 p (dus R (2, 2 ) p p ) (1p)\n4\n+ 2 p\nx Q + x R 0 + 2 p y Q + y R p 2\n- = = p = x P (of = = + p = y P ), dus punt\n2 2 2 2 p\nP is het midden van lijnstuk QR 1\nof\n- (Als x onbegrensd toeneemt, gaat 2\nx naar de limietwaarde 0, dus) een\nvergelijking van de scheve asymptoot is y = x 1\n2\n- f ' x ( ) =- 1 (1p)\nx 2\n2 2\n- Een vergelijking van de raaklijn in P is y - p - = (1 - )( x - p ) (of\np p 2\neen gelijkwaardige uitdrukking) 2\n- Uit x Q = 0 en x P = p volgt dat moet gelden dat x R = 2 p (1p)\n2 2 4\n- x Q = 0 geeft y Q - p - =- p + ofwel y Q = (1p)\np p p\n4 2\n- Uit y Q = en y P = p + volgt dat moet gelden dat y R = 2 p (1p)\np p\n- x R = y R, dus punt R ligt op de scheve asymptoot (en daarmee is P het\nmidden van QR) 1\nOpmerking\nVoor het derde antwoordelement van het tweede en derde\nantwoordalternatief mogen uitsluitend 0 of 2 scorepunten worden\ntoegekend.\nVW-1025-a-c\nVraag Antwoord Scores\nVlieger",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2022-1-q16",
+      "exam_id": "vwo-wiskunde-b-2022-1",
+      "question_number": 16,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "loodlijn",
+        "middelloodlijn"
+      ],
+      "group_title": "Vlieger",
+      "intro_text": "Gegeven zijn voor a > 0 de punten A(0, ) a, figuur 1\nB(1, 0), C(0, - 1) en D( 1, 0) -.\ny\nVierhoek ABCD is een vlieger. A\nIn figuur 1 is de vlieger getekend voor a = 2. 2\nDe middelloodlijn van een lijnstuk gaat door het midden\nvan dat lijnstuk en staat loodrecht op dat lijnstuk. D B\n-1 O 1 x\nVoor a = 2 gaat de middelloodlijn van lijnstuk AB niet -1 C\ndoor D.",
+      "question_text": "Bereken exact voor welke waarde van a de\nmiddelloodlijn van lijnstuk AB wél door D gaat.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2022-1/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "M 1 1 ( , a is het midden van lijnstuk AB )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "AB =  is een normaalvector van de middelloodlijn, dus een  - a  vergelijking van de middelloodlijn is x - ay = c , voor zekere waarde van c",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Invullen van 1 ( , 1 a geeft ) c = 1 - 1 a 2 , dus een vergelijking is 2 2 2 2 x - ay = 1 - 1 a 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Invullen van D ( 1, 0) - geeft de vergelijking - = 1 1 - 1 a 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft (omdat a  0 ) de oplossing a = 3",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 2\n  1 \n2 2\n2 2\nof\n- M 1 1 (, a is het midden van lijnstuk AB ) (1p)\n2 2\n- rc =- dus de richtingscoëfficiënt van de middelloodlijn van AB is 1 a (1p)\nAB a\n- Een vergelijking van de middelloodlijn is: y = 1 x + 1 a - 1 (1p)\na 2 2 a\n- De lijn moet door D(–1,0) gaan, dus er moet gelden 0 =- 1 + 1 a - 1 (1p)\na 2 2 a\n- De oplossing is (omdat a  0 ) a = 3 (1p)\nof\n- M 1 1 (, a is het midden van lijnstuk AB ) (1p)\n2 2\n  1   a\n- AB =  is een normaalvector van de middelloodlijn, dus 1  is een\n - a  \nrichtingsvector 1\n 1 \n x  2  a\n-   =   +× t  is een vectorvoorstelling van de middelloodlijn (1p)\n y   1 a   1\n 2 \n- = 1 1 + at\n- Invullen van D(–1, 0) geeft het stelsel 2 (1p)\n=\n0 1 a + t\n 2\n- Een berekening waaruit volgt (omdat a  0 ) dat a = 3 (1p)\nof\nVW-1025-a-c\nVraag Antwoord Scores\n- M 1 1 (, a is het midden van lijnstuk AB ) (1p)\n2 2\n- MB 2 = ( 1 - 1) 2 + ( 1 a ) 2 = 1 a 2 + 1 en DM 2 = ( 1 - - 1) 2 + ( 1 a ) 2 = 1 a 2 + 9 (2p)\n2 2 4 4 2 2 4 4\n- Pythagoras in rechthoekige driehoek BDM geeft DM 2 + MB 2 = DB 2,\nofwel 1 a 2 + 9 + 1 a 2 + 1 = 4 1\n4 4 4 4\n- Hieruit volgt (omdat a  0 ) a = 3 (1p)\nof\n- Als de middelloodlijn van AB door D gaat, dan is driehoek DMB\ngelijkvormig met driehoek DMA, waarbij M het midden is van lijnstuk\nAB 2\n- Dus DA = DB = 2 (1p)\n- Pythagoras in driehoek OAD geeft a + 2 1 2 = 2 2 (1p)\n- Dus (omdat a  0 ) a = 3 (1p)\nof\n- M 1 1 (, a is het midden van lijnstuk AB ) (1p)\n2 2\n 1 \n-   is een richtingsvector van AB (1p)\n - a \n 1 1 \n-  2  is een richtingsvector van DM (1p)\n 1 a \n 2 \n 1 1 \n 1  2  1 1 2\n-   × = 1 - a = 0 (1p)\n - a 1 a  2 2\n 2 \n- Een berekening waaruit volgt (omdat a  0 ) dat a = 3 (1p)\nof\n- M 1 1 (, a is het midden van lijnstuk AB ) (1p)\n2 2\n- Hoek BMD is 90 dus M ligt op de cirkel met middellijn DB (1p)\n- Een vergelijking van de cirkel met middellijn DB is x 2 + y 2 = 1 (1p)\n1 2 1 2\n- (, 1 1 a invullen geeft  ) +  a  = 1 (1p)\n2 2 2 2\n- Een berekening waaruit volgt (omdat a  0 ) dat a = 3 (1p)\nof\nVW-1025-a-c\nVraag Antwoord Scores\n- Voor de punten P (, ) x y op de middelloodlijn van AB geldt\nd(, ) P A = d(, ) P B 1\n- x 2 + ( y - a ) 2 = ( x - 1) 2 + y 2 (1p)\n- De middelloodlijn gaat door D, dus ( 1, 0) - is een oplossing van deze\nvergelijking 1\n- Substitutie geeft 1 + a 2 = 4 (of een gelijkwaardige uitdrukking) (1p)\n- Een berekening waaruit volgt (omdat a  0 ) dat a = 3 (1p)\nOpmerking\nVoor het tweede antwoordelement van het vierde antwoordalternatief en het\neerste antwoordelement van het vijfde antwoordalternatief mogen\n0, 1 of 2 scorepunten worden toegekend.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2022-1-q17",
+      "exam_id": "vwo-wiskunde-b-2022-1",
+      "question_number": 17,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "tan"
+      ],
+      "group_title": "Vlieger",
+      "intro_text": "figuur 2 figuur 3\nIn de hoekpunten van de\nvlieger bevinden zich y y\npuntmassa’s: 2 2 A\n- in punt A met gewicht 2;\n1 A\n- in zowel B als D met gewicht 1;\n- in punt C met gewicht a. Z Z\nD B D B\n-1 O 1 x -1 O 1 x\nIn figuur 2 zijn de vlieger, de\npuntmassa’s en het zwaartepunt Z -1 C -1 C\nvan de puntmassa’s getekend voor\nhet geval a =. 1\nIn figuur 3 zijn de vlieger, de puntmassa’s en het zwaartepunt Z getekend\nvoor het geval a = 2.\nWanneer a groter wordt, verschuift het punt A(0, ) a over de y-as omhoog\nen neemt het gewicht in C toe. Ook het zwaartepunt Z van de vier\npuntmassa’s verandert dan van plaats. Wanneer a onbegrensd toeneemt,\nnadert het zwaartepunt Z tot een vast punt P.",
+      "question_text": "Bewijs dat de y-coördinaat van dat punt P gelijk is aan 1.\nVW-1025-a-o einde ",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2022-1/fig-p11-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het totaal van de puntmassa’s heeft gewicht 4 + a",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor het zwaartepunt Z van de vier puntmassa’s geldt  a  0  1  - 1  1  1 2  0 OZ = ×   + ×   + ×  + × ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De coördinaten van het zwaartepunt Z zijn dus 0, 4   (of: de tweede  + a  a coördinaat van Z is 4 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "lim = lim = 1 (dus de y-coördinaat van P is 1)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "4 + a  - 1  4 + a  0  4 + a  0 4 + a  a\n a \n+ a\na 1\na  4 + a a  4 + 1\na\nof\n- Het totaal van de puntmassa’s heeft gewicht 4 + a (1p)\n- (Vanwege symmetrie ligt Z op de y-as, en) voor het zwaartepunt Z van\n1\nde puntmassa’s geldt y =  - × 1 a + a × 2  1\nZ 4 + a\na\n- Dus y Z = (1p)\n4 + a\na 1\n- lim = lim = 1 (dus de y-coördinaat van P is 1) (1p)\na  4 + a a  4 + 1\na\nVW-1025-a-c\n5 Aanleveren scores\nVerwerk de scores van de alfabetisch eerste vijf kandidaten per examinator in de\napplicatie Wolf. Cito gebruikt deze gegevens voor de analyse van de examens.\nOm de gegevens voor dit doel met Cito uit te wisselen dient u ze uiterlijk op 31 mei te\naccorderen.\nOok na 31 mei kunt u nog tot en met 8 juni gegevens voor Cito accorderen. Deze\ngegevens worden niet meer meegenomen in de hierboven genoemde analyses, maar\nworden wel meegenomen bij het genereren van de groepsrapportage.\nNa accordering voor Cito kunt u in Wolf de gegevens nog wijzigen om ze vervolgens vrij\nte geven voor het overleg met de externe corrector. Deze optie is relevant als u Wolf\nook gebruikt voor uitwisseling van de gegevens met de externe corrector.\nVW -1025-a-c einde \naanvulling op het correctievoorschrift 2022-1\nwiskunde B vwo\nCentraal examen vwo\nTijdvak 1\nCorrectievoorschrift\nAan de secretarissen van het eindexamen van de scholen voor vwo,\nBij het centraal examen wiskunde B vwo:\nOp pagina 9, bij vraag 5 moet de volgende opmerking worden toegevoegd:\nAls een kandidaat vraag 5 oplost volgens het tweede alternatief en daarvoor een foutieve\nwaarde van de x-coördinaat van C gebruikt (zoals berekend in opgave 4), hiervoor geen\npunten in mindering brengen.\nOp pagina 14, bij vraag 13 moet de volgende opmerking worden toegevoegd:\nAls een leerling de afstand tot de top van de vulkaan berekent, en daarvoor gebruik\nmaakt van x=5100 (of nauwkeuriger), dan mogen alle punten al worden toegekend mits\nhet eindantwoord op honderden meters is afgerond.\nIk verzoek u dit bericht door te geven aan de correctoren wiskunde B vwo.\nNamens het College voor Toetsen en Examens,\ndrs. P.J.J. Hendrikse,\nvoorzitter",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q5: bij vraag 5 moet de volgende opmerking worden toegevoegd: Als een kandidaat vraag 5 oplost volgens het tweede alternatief en daarvoor een fo",
+    "aanvulling aanvulling.pdf q13: bij vraag 13 moet de volgende opmerking worden toegevoegd: Als een leerling de afstand tot de top van de vulkaan berekent, en daarvoor gebru"
+  ]
+}

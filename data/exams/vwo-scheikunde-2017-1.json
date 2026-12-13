@@ -1,0 +1,1123 @@
+{
+  "id": "vwo-scheikunde-2017-1",
+  "subject": "Scheikunde",
+  "year": 2017,
+  "period": 1,
+  "title": "VWO Scheikunde 2017 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 1.6,
+  "max_points": 67,
+  "source_url": "https://archief28.sitearchief.nl/archives/sitearchief/20230828000000/https://www.examenblad.nl/examen/scheikunde-vwo-2/2017/vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-scheikunde-2017-1-q01",
+      "exam_id": "vwo-scheikunde-2017-1",
+      "question_number": 1,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur"
+      ],
+      "group_title": null,
+      "intro_text": "PAL\nPAL is een enzym dat voorkomt in planten en micro-organismen. PAL zet\nhet aminozuur fenylalanine om tot kaneelzuur. De omzetting van\nfenylalanine door PAL is in figuur 1 weergegeven met een onvolledige\nvergelijking.\nfiguur 1\nO\nH C OH\nCH2\nC C.....\nH N C C OH\nH\nH H O\nfenylalanine kaneelzuur",
+      "question_text": "Geef de formule van het ontbrekende deeltje.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "NH3",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "NH3",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-1-q02",
+      "exam_id": "vwo-scheikunde-2017-1",
+      "question_number": 2,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "additie",
+        "structuurformule",
+        "eiwit"
+      ],
+      "group_title": null,
+      "intro_text": "Uit onderzoek naar de structuur van PAL bleek dat in PAL een opvallende\nkenmerkende groep aanwezig is: de zogeheten MIO-groep. De MIO-groep\nis in figuur 2 weergegeven. De MIO-groep wordt bij de synthese van PAL\ngevormd door ringsluiting van een deel van de eiwitketen dat kan worden\nweergegeven met ~ Ala – Ser – Gly ~.\nfiguur 2\nCH2\nC\nN C O O\nH\nC N C\nN\nCH CH2\nCH3\nDe eerste stap in de vorming van de MIO-groep is de sluiting van de in\nfiguur 2 weergegeven vijfring door een additiereactie binnen het\nenzymmolecuul. In de reacties die leiden tot MIO worden twee\nwatermoleculen afgesplitst. Hierbij wordt onder andere de C=C binding\ngevormd.",
+      "question_text": "Geef de structuurformule van het gedeelte ~ Ala – Ser – Gly ~.\nGeef in de structuurformule met een pijl/pijlen aan welke twee atomen met\nelkaar worden verbonden bij de ringsluiting.\nOmcirkel in de structuurformule de H atomen en de O atomen die bij de\nvorming van de MIO-groep worden afgesplitst.\nDe onderzoekers vermoedden dat de MIO-groep een rol speelt in de\nomzetting van fenylalanine tot kaneelzuur. Om vast te stellen welke\naminozuureenheden nog meer een rol spelen bij de omzetting, hebben ze\nrondom de MIO-groep veranderingen aangebracht in de aminozuur-\nsamenstelling van PAL. Wanneer op positie 110 het aminozuur Phe werd\ningebouwd, bleek de gevormde PAL nauwelijks nog katalytische activiteit\nte vertonen. In actieve PAL is op plaats 110 de aminozuureenheid Tyr\n(Tyr110) aanwezig.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2017-1/fig-p02-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "de restgroepen juist weergegeven en",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de peptidebindingen juist weergegeven en de rest van de structuurformule juist",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "met een pijl/pijlen NGly en CAla (C van de C=O groep) aangegeven",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de juiste O en H atomen omcirkeld",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn weergegeven:\n3\nOpmerking\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-1-q03",
+      "exam_id": "vwo-scheikunde-2017-1",
+      "question_number": 3,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "base",
+        "ph"
+      ],
+      "group_title": null,
+      "intro_text": null,
+      "question_text": "Geef twee chemische redenen waarom Phe is gekozen als vervanger van\nTyr110. Licht je antwoord toe, zodat duidelijk wordt waarom dit voor het\nonderzoek relevante redenen zijn.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste reden met toelichting zijn:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste reden met toelichting zijn:\n- Door Phe in te bouwen is in de restgroep geen OH groep meer\naanwezig. Zo kan de invloed van de OH groep worden onderzocht.\n- Tyr is enigszins polair terwijl Phe apolair is. Zo kan de invloed van de\npolariteit worden onderzocht.\n- De restgroep van Phe lijkt van alle aminozuren (ruimtelijk) het meest\nop Tyr. Zo wordt de vorm van het eiwit zo min mogelijk beïnvloed.\n- Tyr en Phe zijn beiden aromatische aminozuren. Zo houd je de invloed\nvan die groep constant.\nper juiste reden met toelichting waarom die reden relevant is voor het\nonderzoek 1\nEen voorbeeld van een onjuiste reden is:\nHet iso-elektrisch punt is bijna hetzelfde.\nOpmerking\nWanneer een reden is gegeven als: ‘Dan hoeft in het DNA maar één\nbasenpaar te worden aangepast, dat is makkelijker uitvoerbaar dan\nmeerdere basen aanpassen.’, deze reden goed rekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-1-q04",
+      "exam_id": "vwo-scheikunde-2017-1",
+      "question_number": 4,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "base",
+        "ph"
+      ],
+      "group_title": null,
+      "intro_text": "Om deze PAL-variant te kunnen produceren, hebben de onderzoekers in\neen micro-organisme een puntmutatie aangebracht in het deel van het\nDNA dat codeert voor PAL. Een puntmutatie is de vervanging van een\nbasenpaar in het DNA door een ander basenpaar. De code voor het\neerste aminozuur van PAL begint bij het basenpaar met nummer 1.",
+      "question_text": "Geef de symbolen van het basenpaar van de puntmutatie, zowel voor de\nactieve PAL met Tyr110 als voor de inactieve PAL met Phe110.\nGebruik Binas-tabel 71G.\nNoteer je antwoord als volgt en licht je antwoord toe:\nactieve PAL inactieve PAL\nbase op coderende streng: ….. …..\nbase op matrijsstreng: ….. …..\nToelichting: …..",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat het verschil tussen de codons (op het mRNA) voor Tyr en voor Phe (in de tweede base van het codon) een A (voor Tyr) en een U (voor Phe) is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "toelichting waaruit blijkt dat de base op de coderende streng van het DNA van Tyr/actieve PAL een A is en voor Phe/inactieve PAL een T",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "toelichting dat de base op de matrijsstreng van het DNA complementair is aan de base op de coderende streng en consequentie voor de base op de matrijsstreng van Tyr/actieve PAL en Phe/inactieve PAL",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn geformuleerd:\nactieve PAL inactieve PAL\nbase op coderende streng: A T\nbase op matrijsstreng: T A\nVoorbeeld van een toelichting:\nDe middelste base op het mRNA van Tyr is een A en bij Phe een U.\nDe coderende streng heeft dezelfde basevolgorde als het mRNA, maar op\nde coderende streng komt een T voor in plaats van een U. De base bij\nTyr/actieve PAL is dus een A en bij Phe/inactieve PAL een T.\nDe matrijsstreng is complementair aan de coderende streng dus op de\nmatrijsstreng komt bij Tyr/actieve PAL een T voor en bij Phe/inactieve\nPAL een A.\nIndien het volgende antwoord is gegeven, zonder toelichting: 2\nactieve PAL inactieve PAL\nbase op coderende streng: A T\nbase op matrijsstreng: T A\nIndien het volgende antwoord is gegeven, met een consequente toelichting: 2\nactieve PAL inactieve PAL\nbase op coderende streng: A U\nbase op matrijsstreng: U A\nIndien slechts het volgende antwoord is gegeven: 1\nactieve PAL inactieve PAL\nbase op coderende streng: T A\nbase op matrijsstreng: A T\nOpmerking\nWanneer een antwoord met een juiste toelichting is gegeven als:\nactieve PAL inactieve PAL\nbase op coderende streng: TAT/TAC TTT/TTC\nbase op matrijsstreng: ATA/ATG AAA/AAG,\ndit goed rekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-1-q05",
+      "exam_id": "vwo-scheikunde-2017-1",
+      "question_number": 5,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "base"
+      ],
+      "group_title": null,
+      "intro_text": null,
+      "question_text": "Geef aan wat het nummer is van het basenpaar van de puntmutatie.\nLicht je antwoord toe.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat het tweede basenpaar van codon 110 anders is (eventueel reeds vermeld in het antwoord op vraag 4)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "het codon met nummer 110 begint bij het basenpaar met nummer 328 / eindigt bij het basenpaar met nummer 330 en conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- Van het codon met nummer 110 is het tweede basenpaar anders.\nDe nummers van de basenparen op codon 110 zijn 328–329–330. Dus\nhet nummer van de puntmutatie is 329.\n- Van het codon met nummer 110 is het tweede basenpaar anders.\nDus het basenpaar met nummer 110 × 3 - 1 = 329 / 109 × 3 + 2 = 329\nis anders.\nof\n- notie dat het tweede basenpaar van codon 110 anders is (eventueel\nreeds vermeld in het antwoord op vraag 4) 1\n- berekening van het nummer van het basenpaar (1p)\nOpmerking\nWanneer een onjuist antwoord op vraag 5 het consequente gevolg is van\neen onjuist antwoord op vraag 4, dit niet aanrekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-1-q06",
+      "exam_id": "vwo-scheikunde-2017-1",
+      "question_number": 6,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "ph",
+        "kz"
+      ],
+      "group_title": null,
+      "intro_text": "fenylalanine (pH = 8,80)\nHet pH-optimum van PAL ligt bij pH = 8,80. Bij\ndeze pH komen moleculen fenylalanine vooral\nvoor in de vorm zoals hiernaast is weergegeven.\nH CH2\nDe Kz van de ~NH3 + groep in fenylalanine\nH N C C O\nbedraagt 7,4·10–10.\nH H O",
+      "question_text": "Bereken hoeveel procent van de aminogroepen van fenylalanine\naanwezig is als ~NH3 + bij pH = 8,80 (T = 298 K).\nNader onderzoek leidde uiteindelijk tot opheldering van de rol van de\nMIO-groep en van Tyr110 bij de omzetting van fenylalanine tot\nkaneelzuur. De volgende punten zijn vastgesteld:\n- De MIO-groep bevindt zich in een holte van het enzym en katalyseert\nde omzetting van fenylalanine;\n- de restgroep van Tyr110 bevindt zich bij de ingang van deze holte;\n- bij het pH-optimum van PAL heeft de restgroep van Tyr110 een\nnegatieve lading.\nIn figuur 3 is schematisch weergegeven hoe volgens de onderzoekers een\nfenylalanine-deeltje het actieve centrum van een molecuul PAL nadert.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "berekening van de [H3O+]: 10–8,80",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "juiste evenwichtsvoorwaarde, bijvoorbeeld genoteerd als: [H O ][~NH ] + 3 2 = K (eventueel reeds gedeeltelijk ingevuld)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "uitwerken van de berekening tot 2 = 0 47  of , 3 = 2 1 , [~NH ] + [~NH ] 3 2 (eventueel impliciet)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omwerken naar percentage",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\n10 - 8,80\n7,4 10 ⋅ - 10\n× 10 2 = 68(%)\n 10 - 8,80\n+ 1\n - 10 \n 7,4 10 ⋅ \n[~NH ] + z\n3\n[~NH ] [~NH ] +\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-1-q07",
+      "exam_id": "vwo-scheikunde-2017-1",
+      "question_number": 7,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": null,
+      "intro_text": "figuur 3\nO\nMIO CH2 CH C O\nH N H\nH\nO\nTyr110\nTyr110 oefent aantrekkende en afstotende krachten uit op atoomgroepen\nvan een fenylalanine-deeltje. Door deze interacties wordt het fenylalanine-\ndeeltje georiënteerd zoals in figuur 3 is weergegeven.",
+      "question_text": "Leg uit welke twee elektrostatische interacties tussen een fenylalanine-\ndeeltje en het Tyr110 ervoor zorgdragen, dat een fenylalanine-deeltje de\nholte binnengaat op de manier zoals is weergegeven in figuur 3.\nGeef ook aan welke atoomgroep van het fenylalanine-deeltje betrokken is\nbij elke afzonderlijke interactie.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2017-1/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat de negatief geladen groep / de O– groep van Tyr110/tyrosine de positief geladen aminogroep / de ~NH3 + groep (van fenylalanine) aantrekt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "notie dat de negatief geladen groep / de O– groep van Tyr110/tyrosine de negatief geladen carboxylaatgroep / de COO– groep van fenylalanine afstoot",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn geformuleerd:\nDe negatief geladen groep / De O– groep van Tyr110/tyrosine trekt de\npositief geladen aminogroep / de ~NH3 + groep (van fenylalanine) aan.\nDe negatief geladen groep / De O– groep van Tyr110/tyrosine stoot de\nnegatief geladen carboxylaatgroep / de COO– groep van fenylalanine af.\nIndien een antwoord is gegeven als: ‘Elektrostatische aantrekking tussen de\nplus en de min en elektrostatische afstoting tussen de min en de min’ 1\nOpmerking\nWanneer een antwoord is gegeven als: ‘De negatief geladen groep / de O–\ngroep van Tyr110/tyrosine vormt waterstofbruggen met de H atomen van de\naminogroep / de ~NH3 + groep (van fenylalanine). De negatief geladen\ngroep / O– groep van Tyr110/tyrosine stoot de negatief geladen\ncarboxylaatgroep / de COO– groep van fenylalanine af.’, dit goed rekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-1-q08",
+      "exam_id": "vwo-scheikunde-2017-1",
+      "question_number": 8,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur"
+      ],
+      "group_title": null,
+      "intro_text": "In een meting bleek een monster van 148 mg onzuivere PAL de vorming\nvan 158 µmol kaneelzuur per minuut te katalyseren.\nHet monster bestond voor 90 massa% uit PAL. De overige 10 massa%\nbestond uit enzymen zonder katalytisch effect op de reactie.\nMet behulp van deze gegevens is het mogelijk de turnover frequency\n(TOF) te berekenen. De TOF is gedefinieerd als het aantal\nsubstraatmoleculen dat per minuut door één molecuul PAL kan worden\nomgezet.",
+      "question_text": "Bereken de TOF van PAL.\nDe molaire massa van PAL bedraagt 2,75·105 g mol–1.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "berekening van het aantal gram zuiver PAL: 148 (mg) vermenigvuldigen met 10–3 (g mg–1) en met 90(%) en delen door 102(%)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van het aantal mol PAL: het aantal gram PAL delen door 2,75·105 (g mol–1)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van de TOF: 158 (μmol) vermenigvuldigen met 10–6 (mol μmol–1) en delen door het aantal mol PAL",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\n158 × 10 - 6\n= 3,3 10 ⋅ 2\n- 3 90\n148 × 10 ×\n10 2\n2,75 10 ⋅ 5\nVraag Antwoord Scores\nWaterstofopslag in carbazool",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-1-q09",
+      "exam_id": "vwo-scheikunde-2017-1",
+      "question_number": 9,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": "Waterstofopslag in carbazool",
+      "intro_text": "Waterstof wordt pas een alternatief voor het gebruik van benzine als\nautobrandstof, wanneer waterstofauto’s met een volle tank eenzelfde\nafstand kunnen afleggen als een gangbare benzineauto met een tank\ngevuld met 50 liter benzine. Uit metingen is gebleken dat een benzineauto\nvoor het afleggen van eenzelfde afstand tweemaal zoveel chemische\nenergie nodig heeft als een waterstofauto.",
+      "question_text": "Bereken hoeveel kilogram waterstof een auto moet tanken om dezelfde\nafstand af te leggen als een benzineauto met een tank gevuld met 50 liter\nbenzine (T = 298 K, p = p0).\nBij beide verbrandingen komt het water als gas vrij.\nBij de verbranding van 1,0 m3 benzine komt 3,3·1010 J vrij.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "berekening van de hoeveelheid energie aanwezig in 50 L benzine: 50 (L) vermenigvuldigen met 10–3 (m3 L–1) en met 3,3·1010 (J m–3)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van het aantal mol waterstof dat deze energie levert: de gevonden energie delen door 2 en delen door de vormingswarmte van water (via Binas-tabel 57A: (–)2,42·105 J mol–1)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van het aantal kg waterstof: het aantal mol waterstof vermenigvuldigen met de molaire massa van waterstof (via Binas-tabel 99: 2,016 g mol–1) en met 10–3 (kg g–1)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\n50 × 10 - 3 × 3,3 10 ⋅ 10\n× 2,016 × 10 - 3 = 6,9 (kg)\n2 × 2,42 10 ⋅ 5",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-1-q10",
+      "exam_id": "vwo-scheikunde-2017-1",
+      "question_number": 10,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "additie"
+      ],
+      "group_title": "Waterstofopslag in carbazool",
+      "intro_text": "Waterstof als brandstof heeft als groot nadeel dat\nhet onder hoge druk moet worden opgeslagen. CH2 CH3\nDaarom wordt veel onderzoek gedaan naar manieren N\nom waterstof chemisch te binden aan een drager.\nRecent onderzoek richt zich op N-ethylcarbazool als\nwaterstofdrager. N-ethylcarbazool bindt waterstof door N-ethylcarbazool\nadditie. Alle dubbele bindingen in N-ethylcarbazool\nworden hierbij omgezet tot enkelvoudige bindingen. Het product wordt\nperhydro-N-ethylcarbazool genoemd. De massa neemt hierbij minder dan\n10% toe.",
+      "question_text": "Bereken met welk percentage van zijn oorspronkelijke massa\nde massa van N-ethylcarbazool toeneemt als alle dubbele bindingen in\nN-ethylcarbazool worden omgezet tot enkelvoudige bindingen.\nGeef je antwoord in twee significante cijfers.\nIn een experiment is het verloop van de additie van waterstof aan\nN-ethylcarbazool onderzocht. Het bleek dat in de loop van het experiment\nenkele tussenproducten konden worden aangetoond. Van de beginstof en\nhet eindproduct en van een aantal tussenproducten is het verloop van de\nconcentraties gemeten. In figuur 1 zijn enkele resultaten van de metingen\nweergegeven. De schaal op de y-assen verschilt per diagram. Het volume\nvan het reactiemengsel was gedurende het gehele experiment constant.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2017-1/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat 1 mol N-ethylcarbazool met 6 mol H2 reageert",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van het massapercentage: de molaire massa van waterstof (via Binas-tabel 99: 2,016 g mol–1) vermenigvuldigen met de gevonden molverhouding en delen door de molaire massa van N-ethylcarbazool (via Binas-tabel 99: 195,25 g mol–1) en de uitkomst vermenigvuldigen met 102(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\n6 × 2,016 2\n× 10 = 6,2(%)\n195,25\nOpmerkingen\n- Wanneer de uitkomst van de berekening niet in twee significante cijfers\nis gegeven, 1 scorepunt aftrekken.\n- Wanneer in vraag 9 en 10 gebruik is gemaakt van dezelfde onjuiste\nmolaire massa van waterstof, dit hier niet aanrekenen.\nVraag Antwoord Scores\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 10, moet bij de tweede deelscore worden toegevoegd: en de uitkomst in twee significante cijfers De eerste Opmerking komt daarmee te vervallen. en Op pagina 17,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-1-q11",
+      "exam_id": "vwo-scheikunde-2017-1",
+      "question_number": 11,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": "Waterstofopslag in carbazool",
+      "intro_text": "figuur 1\n3,0.10-3\n3,0.10-1 N-ethylcarbazool tussenproduct 1\n[stof] [stof]\n(mol L-1) (mol L-1)\n0 0\n0 100 200 300 400 0 100 200 300 400\nt (min) t (min)\ntussenproduct 2 tussenproduct 3\n4,0.10-3 6,0.10-2\n[stof] [stof]\n(mol L-1) (mol L-1)\n0 0\n0 100 200 300 400 0 100 200 300 400\nt (min) t (min)\n3,0.10-3 3,0.10-1\ntussenproduct 4 perhydro-N-ethylcarbazool\n[stof] [stof]\n(mol L-1) (mol L-1)\n0 0\n0 100 200 300 400 0 100 200 300 400\nt (min) t (min)",
+      "question_text": "Leg aan de hand van de diagrammen in figuur 1 uit of na 400 minuten een\nvolledige omzetting tot perhydro-N-ethylcarbazool is bereikt.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2017-1/fig-p06-01.png",
+        "/exam-assets/vwo-scheikunde-2017-1/fig-p06-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "juist aflezen/interpreteren diagram",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- Uit de diagrammen blijkt dat na 400 minuten nog tussenproducten\naanwezig zijn. Er is dus (nog) geen volledige omzetting.\n- De beginconcentratie van het N-ethylcarbazool is 3·10–1 M.\nDe eindconcentratie van het perhydro-N-ethylcarbazool is lager /\n2·10–1 M. (Bij volledige omzetting zou deze 3·10–1 M moeten zijn.) Er\nis dus (nog) geen volledige omzetting.\nIndien een antwoord is gegeven als: ‘De lijn in het zesde diagram loopt nog\nenigszins op, dus de omzetting van tussenproduct 4 naar\nperhydro-N-ethylcarbazool is nog niet afgelopen.’ 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-1-q12",
+      "exam_id": "vwo-scheikunde-2017-1",
+      "question_number": 12,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "katalysator",
+        "k",
+        "endotherm"
+      ],
+      "group_title": "Waterstofopslag in carbazool",
+      "intro_text": "Uit de diagrammen kan worden opgemaakt welke van de vijf weergegeven\nomzettingen de snelheidsbepalende stap is voor de omzetting van\nN-ethylcarbazool tot perhydro-N-ethylcarbazool.",
+      "question_text": "Leg aan de hand van de diagrammen in figuur 1 uit welke omzetting de\nsnelheidsbepalende stap is.\nIn de waterstofauto wordt het perhydro-N-ethylcarbazool in aanwezigheid\nvan een katalysator verwarmd tot 200 °C. In een endotherme reactie wordt\nwaterstof gevormd dat in de auto naar een brandstofcel wordt gevoerd.\nZuivere waterstof is zeer explosiegevaarlijk. Door het gebruik van\nperhydro-N-ethylcarbazool als waterstofdrager wordt dit probleem\nvoorkomen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat tussenproduct 3 gedurende het experiment de hoogste concentratie heeft van alle tussenproducten",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn geformuleerd:\nTe zien is dat tussenproduct 3 gedurende het experiment de hoogste\nconcentratie heeft van alle tussenproducten.\nDat betekent dat de reactie waarbij tussenproduct 3 wordt omgezet tot\ntussenproduct 4 de snelheidsbepalende stap is.\nIndien een antwoord is gegeven als: ‘De maximale concentratie van\ntussenproduct 4 ligt bij t=100 minuten. De maxima van de andere\ntussenproducten liggen voor t=50 minuten, dus de stap waarbij\ntussenproduct 4 ontstaat, is de snelheidsbepalende stap.’ 1\nIndien het volgende antwoord is gegeven: ‘Tussenproduct 3 hoopt\nzich op.’ 1\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-1-q13",
+      "exam_id": "vwo-scheikunde-2017-1",
+      "question_number": 13,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "katalysator",
+        "k",
+        "endotherm"
+      ],
+      "group_title": "Waterstofopslag in carbazool",
+      "intro_text": null,
+      "question_text": "Leg uit dat bij opslag en vervoer van perhydro-N-ethylcarbazool het risico\nop een explosie van waterstof erg klein is.\nGebruik bij de beantwoording van deze vraag drie gegevens uit\nbovenstaande tekst.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat de vorming van waterstof endotherm is en pas bij hoge temperatuur en onder invloed van een katalysator verloopt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "notie dat deze factoren ontbreken bij opslag en vervoer waardoor er geen waterstof kan worden gevormd / er geen explosief mengsel kan worden gevormd",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn geformuleerd:\nDe vorming van waterstof is endotherm en verloopt pas bij hoge\ntemperatuur en onder invloed van een katalysator.\nOmdat al deze factoren ontbreken bij opslag en vervoer, kan er geen\nwaterstof worden gevormd / kan er geen explosief mengsel worden\ngevormd.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-1-q14",
+      "exam_id": "vwo-scheikunde-2017-1",
+      "question_number": 14,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "katalysator",
+        "k"
+      ],
+      "group_title": "Waterstofopslag in carbazool",
+      "intro_text": "Op de uitwerkbijlage bij dit examen is het energiediagram voor de vorming\nvan waterstof uit perhydro-N-ethylcarbazool onvolledig weergegeven.\nHierin ontbreekt onder andere het niveau van de reactieproducten.\nDe invloed van de katalysator op het verloop van deze reactie kan met\nbehulp van dit energiediagram duidelijk worden gemaakt door\nenergieniveaus met bijbehorende bijschriften te plaatsen.",
+      "question_text": "Maak op de uitwerkbijlage het energiediagram voor de vorming van\nwaterstof uit perhydro-N-ethylcarbazool af door energieniveaus met\nbijbehorende bijschriften te plaatsen, zodat duidelijk wordt wat de invloed\nvan de katalysator is op het verloop van de reactie.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2017-1/worksheet-q14.png",
+      "rubric": [
+        {
+          "criterion": "in het energiediagram één niveau van waterstof en N-ethylcarbazool / van de reactieproducten / van de eindstoffen getekend en dit niveau hoger dan het niveau van de beginstof getekend",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "in het energiediagram een niveau voor de overgangstoestand zonder katalysator als hoogste niveau getekend en het niveau voor de overgangstoestand met katalysator lager dan het niveau voor de overgangstoestand zonder katalysator",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn weergegeven:\nIndien in een overigens juist antwoord bij één of meer van de zelf\ngetekende energieniveaus geen bijschrift is gezet 1\nVraag Antwoord Scores\nPolymeren maken de chip",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-1-q15",
+      "exam_id": "vwo-scheikunde-2017-1",
+      "question_number": 15,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "polymeer",
+        "additie",
+        "structuurformule"
+      ],
+      "group_title": "Polymeren maken de chip",
+      "intro_text": "Een computerchip wordt gemaakt van een dunne plaat van puur silicium,\neen zogeheten wafer. Hierop worden patronen van afwisselend\ngeleidende en niet-geleidende materialen aangebracht. Om deze\npatronen aan te brengen, maakt men gebruik van een fotogevoelig\nmateriaal, waarvan de oplosbaarheid verandert onder invloed van uv-licht.\nEen veelgebruikt fotogevoelig materiaal bevat onder andere een\ncopolymeer dat door additiepolymerisatie is ontstaan uit 4-hydroxystyreen\nen BOC-4-hydroxystyreen. Dit copolymeer noemen we in deze opgave\ncopolymeer X.\nCH3 O\nHO CH CH CH CH2 CH3 C O C O CH CH CH CH2\nCH3\n4-hydroxystyreen BOC-4-hydroxystyreen\nBOC-4-hydroxystyreen wordt gemaakt uit 4-hydroxystyreen en\ndi-tert-butyldicarbonaat. Bij deze reactie ontstaan, behalve\nBOC-4-hydroxystyreen, ook methylpropaan-2-ol en één andere stof. Op\nde uitwerkbijlage vind je een onvolledige vergelijking voor deze reactie.",
+      "question_text": "Maak de vergelijking op de uitwerkbijlage compleet. Gebruik\nstructuurformules.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2017-1/worksheet-q15.png",
+      "rubric": [
+        {
+          "criterion": "na de pijl de juiste structuurformule van methylpropaan-2-ol",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "na de pijl de structuurformule van CO2",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn weergegeven:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-1-q16",
+      "exam_id": "vwo-scheikunde-2017-1",
+      "question_number": 16,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "polymeer",
+        "structuurformule"
+      ],
+      "group_title": "Polymeren maken de chip",
+      "intro_text": "Op de wafer wordt eerst een laag siliciumdioxide aangebracht. Daarop\nwordt een fotogevoelige laag aangebracht. De fotogevoelige laag bevat\ncopolymeer X en een fotogevoelige stof, PAG. De fotogevoelige laag\nwordt met uv-licht in het gewenste patroon beschenen. Onder invloed van\nuv-licht vormt een molecuul PAG één H+ ion. De gevormde H+ ionen\nzitten niet vast op één plek, maar diffunderen langzaam door de\nfotogevoelige laag. De H+ ionen katalyseren de omzetting van de BOC-4-\nhydroxystyreen-eenheden uit copolymeer X tot 4-hydroxystyreen-\neenheden, methylpropeen en koolstofdioxide.",
+      "question_text": "Geef de vergelijking in structuurformules van de omzetting van één\nBOC-4-hydroxystyreen-eenheid uit copolymeer X tot één\n4-hydroxystyreen-eenheid.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "voor en na de pijl een C–C binding weergegeven in de monomeereenheden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "voor en na de pijl de rest van de structuur van de respectievelijke monomeereenheden juist weergegeven",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "na de pijl de structuurformules van CO2 en van methylpropeen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn weergegeven:\nIndien in een overigens juist antwoord voor en na de pijl de\nmonomeereenheden zijn weergegeven als monomeren 2\nOpmerkingen\n- Wanneer CO2 niet in structuurformule is weergegeven, dit hier niet\naanrekenen.\n- Wanneer een antwoord is gegeven als:\ndit goed rekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-1-q17",
+      "exam_id": "vwo-scheikunde-2017-1",
+      "question_number": 17,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "katalysator",
+        "k"
+      ],
+      "group_title": "Polymeren maken de chip",
+      "intro_text": "PAG",
+      "question_text": "Leg uit of je verwacht of de molverhouding BOC-4-hydroxystyreen-eenheden",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat H+ niet wordt verbruikt (omdat H+ de katalysator is)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "juiste conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn geformuleerd:\nH+ wordt niet verbruikt in de reactie (omdat H+ de katalysator is).\nEén H+ kan de omzetting van meerdere BOC-4-hydroxystyreeneenheden\nPAG\nkatalyseren, waardoor de molverhouding BOC-4-hydroxystyreeneenheden\nkleiner dan 1 zal zijn.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-1-q18",
+      "exam_id": "vwo-scheikunde-2017-1",
+      "question_number": 18,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "polymeer"
+      ],
+      "group_title": "Polymeren maken de chip",
+      "intro_text": "in de fotogevoelige laag groter is dan 1, kleiner is dan 1 of gelijk is aan 1.\nNa het belichten zijn in de belichte delen alle BOC-4-hydroxystyreen-\neenheden omgezet. Vervolgens wordt de wafer gespoeld met een\noplosmiddel. In figuur 1 is het belichten en spoelen van een deel van de\nwafer schematisch weergegeven.\nfiguur 1\nuv\nfotogevoelige laag spoelen met\noplosmiddel\nSiO2\nSi\nvooraf belichten patroon\nPoly-4-hydroxystyreen en copolymeer X verschillen in hun oplosbaarheid.\nZe lossen beide niet goed op in water. Maar poly-4-hydroxystyreen lost\nwel op in een basische oplossing en copolymeer X niet. Door te spoelen\nmet een basische oplossing lossen alleen die delen van de fotogevoelige\nlaag op die met uv-licht zijn beschenen.\nDe oplosbaarheid van poly-4-hydroxystyreen in een basische oplossing is\nte verklaren met behulp het gegeven dat de OH groep van elke\n4-hydroxystyreeneenheid in een basische oplossing een H+ afstaat.",
+      "question_text": "Geef een verklaring op microniveau voor het gegeven dat\npoly-4-hydroxystyreen dan goed oplost.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2017-1/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat (in een basische oplossing)  negatieve groepen worden gevormd",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "notie dat ion-dipool interacties tussen watermoleculen en de negatieve groepen optreden / hydratatie van de negatieve groepen optreedt",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn geformuleerd:\nIn een basische oplossing worden in de zijgroepen van de polymeerketens\nO– groepen gevormd. Het polymeer lost op doordat ion-dipool interacties\ntussen de O– groepen en watermoleculen optreden / door de hydratatie van\nde O– groepen.\nOpmerking\nWanneer een antwoord is gegeven als: ‘De ion-dipool interacties tussen de\nO– groepen en watermoleculen zijn sterker dan de waterstofbruggen tussen\nde OH groepen en watermoleculen.’, dit goed rekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-1-q19",
+      "exam_id": "vwo-scheikunde-2017-1",
+      "question_number": 19,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "polymeer"
+      ],
+      "group_title": "Polymeren maken de chip",
+      "intro_text": "Wanneer methoxybenzeen als oplosmiddel wordt gebruikt bij het\nontwikkelen, lossen alleen die delen van de fotogevoelige laag op die niet\nmet uv-licht zijn beschenen.",
+      "question_text": "Geef een verklaring voor het gegeven dat de delen van de fotogevoelige\nlaag die niet met uv-licht zijn beschenen, oplossen als methoxybenzeen\nals oplosmiddel wordt gebruikt.\nNadat de wafer is ontwikkeld, wordt hij geëtst met een gasmengsel van\nCF4 en H2. Hierbij wordt de SiO2 laag verwijderd op de plekken waar deze\nniet wordt beschermd door de fotogevoelige laag. Zo ontstaat het\ngewenste patroon in de SiO2 laag.\nOnder de gebruikte omstandigheden valt een groot deel van de moleculen\nCF4 en H2 uiteen en worden radicalen en dubbelradicalen gevormd.\nHet mengsel dat zo ontstaat wordt een plasma genoemd. In dit plasma\ntreden de volgende reacties op:\nCF4 → CF2•• + 2 F• (reactie 1)\nH2 → 2 H• (reactie 2)\nH• + F• → HF (reactie 3)\nDit plasma reageert vervolgens met SiO2:\nSiO2 (s) + 4 F• → SiF4 (g) + 2 O•• (reactie 4)\nSiO2 (s) + 2 CF2•• → SiF4 (g) + 2 CO (g) (reactie 5)\nOp plekken waar de SiO2 laag weg gereageerd is, kan het plasma ook\nmet het silicium reageren volgens:\nSi (s) + 4 F• → SiF4 (g) (reactie 6)\nHet doel van het etsen is om uitsluitend de SiO2 laag te verwijderen terwijl\nde Si laag intact blijft. De concentratie H2 in het plasmamengsel\nbeïnvloedt zowel de snelheid waarmee SiO2 wordt geëtst (de etssnelheid)\nals de mate waarin SiO2 ten opzichte van Si wordt geëtst (de selectiviteit).",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat copolymeer X hydrofoob/apolair is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "notie dat methoxybenzeen hydrofoob/apolair is (en conclusie)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn geformuleerd:\nIn het onbelichte deel is nog copolymeer X aanwezig.\nDe BOC-4-hydroxystyreen-eenheden in copolymeer X zijn\nhydrofoob/apolair. Methoxybenzeen is ook hydrofoob/apolair (waardoor\ncopolymeer X hierin oplost).\nOpmerking\nWanneer een antwoord is gegeven als: ‘In copolymeer X zijn (in de\nzijgroepen van BOC-4-hydroxystyreen-eenheden) grote hydrofobe/apolaire\ngroepen aanwezig. Deze groepen nemen meer ruimte in / steken verder uit\n(van de keten) dan de (kleinere) hydrofiele/polaire OH groepen (van\nhydroxystyreen-eenheden). Een keten van copolymeer X is daardoor\noverwegend hydrofoob/apolair. Methoxybenzeen is ook hydrofoob/apolair\n(waardoor copolymeer X hierin oplost).’, dit goed rekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-1-q20",
+      "exam_id": "vwo-scheikunde-2017-1",
+      "question_number": 20,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": "Polymeren maken de chip",
+      "intro_text": null,
+      "question_text": "Neem onderstaande zinnen over en kies het juiste woord. Licht je\nantwoord toe aan de hand van bovenstaande reacties.\n- Als de H2 concentratie wordt verlaagd, neemt de etssnelheid toe/af.\n- Als de H2 concentratie wordt verlaagd, neemt de selectiviteit toe/af.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat bij een lage [H2] reacties 2 en 3 minder verlopen, waardoor de [F•] toeneemt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "notie dat dan reactie 4 sneller verloopt en conclusie betreffende de etssnelheid",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "notie dat dan reactie 6 sneller verloopt en conclusie betreffende de selectiviteit",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn geformuleerd:\nAls de H2 concentratie wordt verlaagd, neemt de etssnelheid toe.\nAls de H2 concentratie wordt verlaagd, neemt de selectiviteit af.\nToelichting:\nAls de [H2] relatief laag is, verloopt reactie 2 minder. Er is dan minder\nH• aanwezig is, waardoor reactie 3 ook minder zal verlopen. Hierdoor\nneemt de [F•] toe, waardoor reactie 4 sneller verloopt.\nOmdat [F•] is toegenomen, zal ook reactie 6 sneller verlopen. Hierdoor\nneemt de selectiviteit af, omdat dan de Si laag niet intact blijft.\nChemicaliën uit biomassa",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-1-q21",
+      "exam_id": "vwo-scheikunde-2017-1",
+      "question_number": 21,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "ester",
+        "amine",
+        "structuurformule"
+      ],
+      "group_title": "Chemicaliën uit biomassa",
+      "intro_text": "Chemicaliën die in de chemische industrie in grote hoeveelheden worden\ngebruikt (bulkchemicaliën) worden nu vaak gemaakt van aardolie. Om het\ngebruik van aardolie terug te dringen, wordt veel onderzoek gedaan om\ndeze bulkchemicaliën te produceren op basis van biomassa.\nGlutaminezuur is in veel plantenafval het meest voorkomende aminozuur.\nIn een onderzoek is gekeken of glutaminezuur uit plantenafval gewonnen\nkan worden met behulp van een zogenoemde reactieve extractie.\nDaartoe werden water en een overmaat butaan-1-ol toegevoegd aan een\nhoeveelheid gehydrolyseerd plantenafval. Butaan-1-ol lost slecht op in\nwater en vormt een laag boven op het water.\nHet glutaminezuur vormt een di-ester met butaan-1-ol. De gevormde di-\nester lost vervolgens op in de laag butaan-1-ol.",
+      "question_text": "Geef de structuurformule van de di-ester van glutaminezuur en\nbutaan-1-ol. Gebruik Binas-tabel 67H1.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "juiste structuur van glutaminezuur waarbij twee zuurgroepen hebben gereageerd met butaan-1-ol",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "juiste weergave van de estergroepen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Indien een juiste structuurformule van een mono-ester van glutaminezuur\nen butaan-1-ol is weergegeven 1\nIndien een juiste structuurformule van een cyclische di-ester van\nglutaminezuur en butaan-1,4-diol is weergegeven 1\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-1-q22",
+      "exam_id": "vwo-scheikunde-2017-1",
+      "question_number": 22,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "reactiesnelheid",
+        "botsing",
+        "k"
+      ],
+      "group_title": "Chemicaliën uit biomassa",
+      "intro_text": "Behalve glutaminezuur reageren ook de andere aminozuren met\nbutaan-1-ol tot esters. De vorming van deze esters treedt op aan het\ngrensoppervlak van beide vloeistoffen. De omzetting verloopt sneller\nwanneer het reactiemengsel intensief wordt geroerd.",
+      "question_text": "Leg uit met behulp van het botsende deeltjesmodel waarom de omzetting\nvan een aminozuur tot de ester sneller verloopt, wanneer het\nreactiemengsel intensief wordt geschud.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat de reactie alleen kan optreden doordat de moleculen aan het grensvlak van de vloeistoffen botsen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "notie dat bij roeren het (totale oppervlak van het) grensvlak groter wordt, waardoor er meer (effectieve) botsingen (per tijdseenheid) kunnen plaatsvinden (waardoor de reactiesnelheid groter wordt)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn geformuleerd:\nDe reactie tussen de aminozuren en butaan-1-ol kan alleen optreden doordat\nde moleculen aan het grensvlak van de vloeistoffen botsen. Wanneer flink\nwordt geroerd, wordt het (totale oppervlak van het) grensvlak tussen de\nvloeistoffen groter, waardoor er meer (effectieve) botsingen (per\ntijdseenheid) kunnen plaatsvinden (waardoor de reactiesnelheid groter\nwordt).\nIndien in een overigens juist antwoord het `botsende-deeltjes-model' niet is\ngebruikt, bijvoorbeeld in een antwoord als: ‘Wanneer wordt geroerd, wordt\nhet (totale oppervlak van het) grensvlak (en dus de reactiesnelheid) groter.’ 1\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 22 moet bij de tweede deelscore • notie dat bij roeren het (totale oppervlak van het) grensvlak groter wordt, waardoor er meer (effectieve) botsingen (per tijdseenheid) kunnen plaatsvinden (waardoor de reactiesnelheid groter wordt) 1 worden vervangen door: • notie dat daardoor meer (effectieve) botsingen (per tijdseenheid) kunnen plaatsvinden (waardoor de reactiesnelheid groter wordt) 1 en VW-1028-a-17-1-c-A Op pagina 18,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-1-q23",
+      "exam_id": "vwo-scheikunde-2017-1",
+      "question_number": 23,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "ester",
+        "amine",
+        "polymeer"
+      ],
+      "group_title": "Chemicaliën uit biomassa",
+      "intro_text": "Na het afscheiden van de gevormde (di-)esters van aminozuren uit\nbutaan-1-ol worden de esters gehydrolyseerd. Uit het onderzoek bleek dat\nhet mogelijk is om op deze wijze uit plantenafval een mengsel van\naminozuren te winnen met een hoog gehalte aan glutaminezuur.\nEen Nederlandse onderzoeker heeft in zijn proefschrift een\nvervolgonderzoek hierop gepubliceerd. Hij heeft onderzocht of uit het\nonzuivere glutaminezuur twee belangrijke bulkchemicaliën kunnen worden\ngeproduceerd.\nHC CH2\nDeze chemicaliën zijn N-vinylpyrrolidon (NVP) en\nN-methylpyrrolidon (NMP). NVP is het monomeer N O\nvoor het veelgebruikte polymeer polyvinylpyrrolidon dat H2C C\nvia additiepolymerisatie wordt gevormd uit NVP. H2C CH2\nNVP",
+      "question_text": "Geef een gedeelte uit het midden van een molecuul\npolyvinylpyrrolidon in structuurformule weer. Dit gedeelte moet zijn\nontstaan uit twee eenheden NVP.\nNMP is een oplosmiddel dat op grote schaal wordt CH3\ngebruikt om koolwaterstoffen op te lossen. Het is ook N\nO\ngoed oplosbaar in water. De oplosbaarheid van NMP in H2C C\nwater is te verklaren met behulp van de Lewisstructuur\nH2C CH2\nvan een mesomere grensstructuur van NMP. In deze\nNMP\nLewisstructuur komen formele ladingen voor.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2017-1/fig-p11-01.png",
+        "/exam-assets/vwo-scheikunde-2017-1/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "het fragment opgebouwd uit twee eenheden NVP en uiteinden weergegeven met ~ of met – of met •",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "in de polymeerketen C–C bindingen en rest van de structuur juist",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn weergegeven:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-1-q24",
+      "exam_id": "vwo-scheikunde-2017-1",
+      "question_number": 24,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": "Chemicaliën uit biomassa",
+      "intro_text": null,
+      "question_text": "Geef de Lewisstructuur van het hierboven weergegeven NMP en van de\nandere mesomere grensstructuur van NMP. Geef formele ladingen aan in\nde structuren. De Lewisstructuren moeten voldoen aan de oktetregel.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2017-1/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "een grensstructuur van NMP met een C=N binding in de ring",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "in deze grensstructuur de formele ladingen juist aangegeven",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de andere grensstructuur van NMP met een C=O binding en in beide grensstructuren alle niet-bindende elektronenparen weergegeven en alle atomen voldoen aan de oktetregel",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn weergegeven:\nOpmerking\nWanneer een antwoord is gegeven als:, dit goed rekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-1-q25",
+      "exam_id": "vwo-scheikunde-2017-1",
+      "question_number": 25,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "amine",
+        "structuurformule"
+      ],
+      "group_title": "Chemicaliën uit biomassa",
+      "intro_text": "In figuur 1 zijn de routes weergegeven die de onderzoeker voorstelt om\nglutaminezuur uit het mengsel van aminozuren om te zetten tot NMP en\nNVP. In figuur 1 is een aantal structuurformules schematisch\nweergegeven.\nfiguur 1\nCH3\nO HO H2O N\nO\nC CH3OH\nH NMP\nCH2 3\n1 2 N\nCH2 O GABA O\nHC CH2\nH2N C C HO 4\nCO2 H2O 2-pyrrolidon\nH N\nethyn O\nmengsel met o.a. NVP\nglutaminezuur\nIn reactie 1 uit figuur 1 wordt het onzuivere glutaminezuur omgezet tot de\nstof GABA en CO2. In een scheidingsruimte wordt GABA gescheiden van\nhet afval, waarin onder andere ongereageerde aminozuren aanwezig zijn.\nIn reactie 2 treedt ringsluiting van GABA op waarbij water ontstaat.",
+      "question_text": "Geef de structuurformule van GABA.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2017-1/fig-p12-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "koolstofskelet van 4 C atomen met een aminogroep en een zuurgroep",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de aminogroep op plaats 4 en de rest van de structuur juist weergegeven",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn weergegeven:\nIndien een antwoord is gegeven als: 1\nVraag Antwoord Scores\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 25 moet Indien een antwoord is gegeven als: 1 H2N CH2 C O HO CH2 CH3 worden vervangen door: Indien een antwoord is gegeven als: 1 H2N CH C O HO CH2 CH3 NB a. Als het werk al naar de tweede corrector is gezonden, past de tweede corrector deze aanvulling op het correctievoorschrift toe in zowel de eigen toegekende scores als in de door de eerste corrector toegekende scores en meldt deze wijziging aan de eerste corrector. De tweede corrector vermeldt daarbij dat deze late wijziging een gevolg is van de aanvulling door het CvTE. b. Als eerste en tweede corrector al overeenstemming hebben",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-1-q26",
+      "exam_id": "vwo-scheikunde-2017-1",
+      "question_number": 26,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "kb"
+      ],
+      "group_title": "Chemicaliën uit biomassa",
+      "intro_text": "In reactie 2 ontstaat 2-pyrrolidon, de grondstof voor zowel NMP als NVP.\nVoor de productie van NVP laat men in reactie 4 het 2-pyrrolidon\nreageren met ethyn.",
+      "question_text": "Leg uit of reactie 4 uit figuur 1 een additie- of een substitutiereactie is.\nDe onderzoeker heeft de verschillende stappen voor de productie van\nNMP en NVP uit glutaminezuur onderzocht met behulp van\nlaboratoriumreactoren. Op basis van de resultaten heeft hij een industrieel\nproductieproces ontworpen. Dit proces kan worden weergegeven met een\nblokschema. Dit blokschema is op de uitwerkbijlage onvolledig\nweergegeven.\nHieronder is het productieproces van NMP en NVP beschreven.\n1 In reactor R1 wordt een mengsel van aminozuren ingevoerd. In R1\nvindt reactie 1 uit figuur 1 plaats.\nVoor reactie 1 zijn zowel de omzetting als de selectiviteit 100%.\n2 In scheidingsruimte S1 wordt het mengsel afkomstig uit R1 volledig\ngescheiden in GABA en afval van de ongereageerde aminozuren.\n3 In R2 vindt reactie 2 plaats.\nVoor reactie 2 zijn zowel de omzetting als de selectiviteit 100%.\n4 In R2 treedt ook reactie 3 op. Methanol is hier in overmaat aanwezig.\nVoor reactie 3 is de omzetting 50% en de selectiviteit 92%.\n5 In S2 wordt het mengsel afkomstig uit R2 met behulp van destillatie\ngescheiden in vier stromen: NMP, 2-pyrrolidon, methanol en afval.\nDe overmaat methanol kan voor 95% worden teruggevoerd naar R2.\nDe overige 5% bevindt zich met onder andere water in het afval van\nS2.\n6 Het 2-pyrrolidon dat in R2 niet heeft gereageerd wordt volledig\ndoorgevoerd naar reactor R3. Hier treedt reactie 4 op.\nVoor reactie 4 is de omzetting 100% en de selectiviteit 90%.\n7 In S3 wordt ten slotte het NVP gescheiden van een afvalstroom.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat in reactie 4 één C–C binding van de drievoudige binding in ethyn verdwijnt (en er geen andere stoffen ontstaan)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- Reactie 4 is een additiereactie, want één C–C binding van de\ndrievoudige binding in ethyn verdwijnt (en er ontstaan geen andere\nstoffen).\n- Bij een substitutiereactie ontstaan twee stoffen/deeltjes. Hier ontstaat\nmaar één stof, dus het is een additiereactie.\nof\n- notie dat bij een substitutiereactie twee stoffen/deeltjes ontstaan, terwijl\nin reactie 4 maar één stof ontstaat 1\n- conclusie (1p)\nOpmerkingen\n- Wanneer een antwoord is gegeven als: ‘Het is een additie want de\nreactie kan worden weergegeven met C4H7ON + C2H2 → C6H9ON.’,\ndit goed rekenen.\n- Wanneer een antwoord is gegeven als: ‘Het is een additie want uit twee\nstoffen ontstaan één stof.’, dit hier goed rekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-1-q27",
+      "exam_id": "vwo-scheikunde-2017-1",
+      "question_number": 27,
+      "subject": "Scheikunde",
+      "topic": "Groene Chemie & Materialen",
+      "subtopics": [
+        "blokschema",
+        "afval"
+      ],
+      "group_title": "Chemicaliën uit biomassa",
+      "intro_text": "De term omzetting geeft aan welk percentage van het aantal mol\nbeginstof in een reactie is omgezet. De term selectiviteit geeft aan welk\npercentage van het aantal mol omgezette stof heeft gereageerd tot het\ngewenste product.",
+      "question_text": "Maak het blokschema op de uitwerkbijlage compleet.\n- Noteer ontbrekende pijlen en ontbrekende stoffen bij de pijlen. Houd\ndaarbij rekening met hergebruik van stoffen.\n- Waar in het blokschema een * voorkomt, hoeft niets te worden\naangegeven.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2017-1/worksheet-q27.png",
+      "rubric": [
+        {
+          "criterion": "GABA bij de pijl tussen S1 en R2 en 2-pyrrolidon bij de pijl tussen S2 en R3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "instroom van ethyn in R3 en uitstroom van NMP uit S2 en uitstroom van NVP uit S3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "invoer van methanol van buiten in R2 en terugvoer van methanol uit S2 naar R2",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn weergegeven:\nOpmerking\nWanneer in een overigens juist antwoord bij de stofstroom van afval uit S2\nook water en/of methanol is vermeld, dit niet aanrekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-1-q28",
+      "exam_id": "vwo-scheikunde-2017-1",
+      "question_number": 28,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "base",
+        "kz"
+      ],
+      "group_title": "Chemicaliën uit biomassa",
+      "intro_text": "De bovenstaande meetgegevens zijn verkregen in een laboratoriumopzet\nvan de fabriek. De metingen zijn gedaan aan een mengsel van\naminozuren waarin 1538 kg glutaminezuur aanwezig was.",
+      "question_text": "Bereken de massa NMP en de massa NVP die uit deze hoeveelheid\nglutaminezuur werden gevormd.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "juiste berekening van de molaire massa’s (via Binas-tabel 99) van glutaminezuur (147,13 g mol–1), NMP (99,13 g mol–1) en NVP (111,14 g mol–1)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "juiste verwerking van alle percentages van omzetting en selectiviteit",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "juiste omrekeningen van massa naar mol en van mol naar massa en noteren van een consequente massa-eenheid",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\n1538 10 × 3 100 100 50 92\n× × × × × 99,13 = 4,8 10 g (NMP) ⋅ 5\n147,13 10 2 10 2 10 2 10 2\nen\n1538 10 × 3 100 100 100 - 50 100 90\n× × × × × × 111,14 = 5,2 10 g (NVP) ⋅ 5\n147,13 10 2 10 2 10 2 10 2 10 2\nOpmerking\nWanneer in de berekening één of meerdere van de percentages (omzetting\nen selectiviteit) die 100% bedragen niet zijn opgenomen, dit niet\naanrekenen.\n5 Aanleveren scores\nVerwerk de scores van de alfabetisch eerste vijf kandidaten per examinator in de\napplicatie Wolf. Accordeer deze gegevens voor Cito uiterlijk op 30 mei.\nOok na 30 mei kunt u nog tot 14 juni gegevens voor Cito accorderen. Alle gegevens die\nvóór 14 juni zijn geaccordeerd, worden meegenomen bij het genereren van de\ngroepsrapportage.\nNa accordering voor Cito kunt u in de webbased versie van Wolf de gegevens nog\nwijzigen om ze vervolgens vrij te geven voor het overleg met de externe corrector.\nDeze optie is relevant als u Wolf ook gebruikt voor uitwisseling van de gegevens met de\nexterne corrector.\ntweede tijdvak\nOok in het tweede tijdvak wordt de normering mede gebaseerd op door kandidaten\nbehaalde scores. Wissel te zijner tijd ook voor al uw tweede-tijdvak-kandidaten de\nscores uit met Cito via Wolf. Dit geldt niet voor de aangewezen vakken.\neinde \naanvulling op het correctievoorschrift 2017-1\nscheikunde vwo\nCentraal examen vwo\nTijdvak 1\nCorrectievoorschrift\nAan de secretarissen van het eindexamen van de scholen voor vwo\nBij het centraal examen scheikunde vwo:\nOp pagina 10, bij vraag 10, moet bij de tweede deelscore worden toegevoegd:\nen de uitkomst in twee significante cijfers\nDe eerste Opmerking komt daarmee te vervallen.\nen\nOp pagina 17, bij vraag 22 moet bij de tweede deelscore\n- notie dat bij roeren het (totale oppervlak van het) grensvlak groter wordt,\nwaardoor er meer (effectieve) botsingen (per tijdseenheid) kunnen plaatsvinden\n(waardoor de reactiesnelheid groter wordt) 1\nworden vervangen door:\n- notie dat daardoor meer (effectieve) botsingen (per tijdseenheid) kunnen\nplaatsvinden (waardoor de reactiesnelheid groter wordt) 1\nen\nOp pagina 18, bij vraag 25 moet\nIndien een antwoord is gegeven als: 1\nCH3\nCH2 O\nH2N CH2 C HO\nworden vervangen door:\nIndien een antwoord is gegeven als: 1\nCH3\nCH2 O\nH2N CH C HO\nNB\na. Als het werk al naar de tweede corrector is gezonden, past de tweede corrector\ndeze aanvulling op het correctievoorschrift toe in zowel de eigen toegekende scores als\nin de door de eerste corrector toegekende scores en meldt deze wijziging aan de eerste\ncorrector. De tweede corrector vermeldt daarbij dat deze late wijziging een gevolg is van\nde aanvulling door het CvTE.\nb. Als eerste en tweede corrector al overeenstemming hebben bereikt over de scores\nvan de kandidaten, past de eerste corrector deze aanvulling op het correctievoorschrift\ntoe en meldt de hierdoor ontstane wijziging in de scores aan de tweede corrector. De\neerste corrector vermeldt daarbij dat deze late wijziging een gevolg is van de aanvulling\ndoor het CvTE.\nHet CvTE is zich ervan bewust dat dit leidt tot enkele aanvullende handelingen van\nadministratieve aard. Deze extra werkzaamheden zijn in het belang van een goede\nbeoordeling van de kandidaten.\nIk verzoek u dit bericht door te geven aan de correctoren scheikunde vwo.\nHet College voor Toetsen en Examens,\nNamens deze, de voorzitter,\ndrs. P.J.J. Hendrikse",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q10: bij vraag 10, moet bij de tweede deelscore worden toegevoegd: en de uitkomst in twee significante cijfers De eerste Opmerking komt daarmee t",
+    "aanvulling aanvulling.pdf q22: bij vraag 22 moet bij de tweede deelscore • notie dat bij roeren het (totale oppervlak van het) grensvlak groter wordt, waardoor er meer (ef",
+    "aanvulling aanvulling.pdf q25: bij vraag 25 moet Indien een antwoord is gegeven als: 1 H2N CH2 C O HO CH2 CH3 worden vervangen door: Indien een antwoord is gegeven als: 1 "
+  ]
+}

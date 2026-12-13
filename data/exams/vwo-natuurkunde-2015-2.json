@@ -1,0 +1,1092 @@
+{
+  "id": "vwo-natuurkunde-2015-2",
+  "subject": "Natuurkunde",
+  "year": 2015,
+  "period": 2,
+  "title": "VWO Natuurkunde 2015 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 0.9,
+  "max_points": 73,
+  "source_url": "https://archief28.sitearchief.nl/archives/sitearchief/20230828000000/https://www.examenblad.nl/examen/natuurkunde-vwo/2015/vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-natuurkunde-2015-2-q01",
+      "exam_id": "vwo-natuurkunde-2015-2",
+      "question_number": 1,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "energie"
+      ],
+      "group_title": "Opgave 1  ‘Indoor Skydive’",
+      "intro_text": "Lees onderstaand artikel.\nIedereen kan vliegen!\nBij Roosendaal bevindt zich\n‘Indoor Skydive’. In deze\nattractie ervaar je het gevoel\nvan een ‘vrije val’, zonder\nuit een vliegtuig te\nspringen. Je zweeft in een\nwindtunnel in een verticale\nluchtstroom die een\nsnelheid van maximaal\n240 km h- 1 kan hebben.\nDoor je armen en benen in\neen iets andere positie te brengen, kun je je in de tunnel omhoog of omlaag\nbewegen.\nDe snelheid van 240 km h- 1 komt overeen met de snelheid die je bereikt\nals je vanaf een bepaalde hoogte valt, met verwaarlozing van de\nluchtweerstand.",
+      "question_text": "Bereken die hoogte.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2015-2/fig-p02-01.png",
+        "/exam-assets/vwo-natuurkunde-2015-2/fig-p02-02.png",
+        "/exam-assets/vwo-natuurkunde-2015-2/fig-p02-03.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht in de eenparig versnelde beweging",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van ( ) v t = gt en ( ) s t = 1 gt 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: h = 2,27 10 m ⋅ 2\nvoorbeelden van een berekening:\nmethode 1\nOmdat de luchtweerstand verwaarloosd wordt, geldt: ( ) v t = gt.\nInvullen levert: 240 = 9,81 ⋅→ t t = 6,796 s.\n3,6\nVoor de hoogte geldt: h = s t ( ) = 1 gt 2 = 1 ⋅ ⋅ ( ) 2 = 2,27 10 m. ⋅ 2\n2 2 9,81 6,796\n2\nmethode 2\nOmdat de luchtweerstand verwaarloosd wordt, geldt: mgh = 1 mv 2.\n2\n2\n1  240 \nWegdelen van m en invullen levert: 9,81 ⋅ h = ⋅ .\n2  3,6 \nDit levert: h = 2,27 10 m. ⋅ 2\n- inzicht dat energiebehoud geldt (1p)\n- gebruik van E = mgh en E = 1 mv 2 (1p)\nz k 2\n- completeren van de berekening (1p)\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-2-q02",
+      "exam_id": "vwo-natuurkunde-2015-2",
+      "question_number": 2,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "vermogen"
+      ],
+      "group_title": "Opgave 1  ‘Indoor Skydive’",
+      "intro_text": "In figuur 1 staat de cilindrische toren van Indoor Skydive figuur 1\nschematisch weergegeven. Onder in de toren bevinden\nzich de turbines. Dit zijn ventilatoren die de lucht omhoog\nblazen.\nIn tabel 1 staan een aantal gegevens van\nIndoor Skydive.\ntabel 1 vliegkamer\ntunnelhoogte 23,5 m\ndoorsnede vliegkamer 14,6 m2\nmaximale luchtsnelheid 240 km h- 1\nmaximale luchtstroom 3,5·106 m3 h- 1\nspanning over elke 400 V\nturbine\nmaximaal elektrisch 0,50 MW turbines\nvermogen van één\nturbine\naantal turbines 12",
+      "question_text": "Toon aan dat de luchtsnelheid 240 km h- 1 bedraagt als er sprake is van de\nmaximale luchtstroom.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat Q = vA",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nVoor de maximale luchtstroom geldt: Q = 3,5 10 m h ⋅ 6 3 - 1 = 9,72 10 m s. ⋅ 2 3 - 1\nHieruit volgt voor de maximale luchtsnelheid:\nQ 9,72 10 ⋅ 2\nv = = = 66,6 ms - 1 = 2,4 10 kmh ⋅ 2 - 1.\nA 14,6\nOpmerking\nVoor de maximale luchtstroom mag elk symbool gekozen worden.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-2-q03",
+      "exam_id": "vwo-natuurkunde-2015-2",
+      "question_number": 3,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "stroomsterkte"
+      ],
+      "group_title": "Opgave 1  ‘Indoor Skydive’",
+      "intro_text": "De gebruikte spanning is hoger dan de normale netspanning.",
+      "question_text": "Leg uit wat in deze situatie een groot voordeel is van deze hogere\nspanning.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat bij een gelijk vermogen bij een hoge spanning een kleine stroomsterkte nodig is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat er daardoor minder verlies is / minder warmte-ontwikkeling is / dunnere draden mogelijk zijn",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nOm het grote vermogen te bereiken is bij een hogere spanning een lagere\nstroomsterkte nodig. Dus is er ook minder verlies / is er minder warmte-\nontwikkeling in de installatie / zijn er dunnere draden mogelijk.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-2-q04",
+      "exam_id": "vwo-natuurkunde-2015-2",
+      "question_number": 4,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "energie",
+        "vermogen"
+      ],
+      "group_title": "Opgave 1  ‘Indoor Skydive’",
+      "intro_text": "Eén kWh elektrische energie kost € 0,20.",
+      "question_text": "Bereken de elektriciteitskosten van de turbines voor één minuut zweven\nop maximaal vermogen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van E = Pt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekenen naar juiste eenheden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: de elektriciteitskosten zijn € 20,00\nvoorbeeld van een berekening:\nVoor de elektrische energie geldt: E = Pt = 12 0,50 10 ⋅ ⋅ 3 ⋅ 1 = 100 kWh.\n60\nDit kost: 100 € 0,20 ⋅ = € 20,00.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-2-q05",
+      "exam_id": "vwo-natuurkunde-2015-2",
+      "question_number": 5,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "massa"
+      ],
+      "group_title": "Opgave 1  ‘Indoor Skydive’",
+      "intro_text": "De luchtstroom op de skydiver veroorzaakt een luchtweerstandskracht.\nVoor de luchtweerstandskracht geldt de formule:\nF = 1 C  Av 2\nw 2 w\nHierin is:\n- Fw de luchtweerstandskracht (in N),\n- Cw de luchtweerstandscoëfficiënt,\n-  de dichtheid van lucht (in kgm- ), 3\n- A de frontale (loodrecht op de luchtstroom) oppervlakte (in m2),\n- v de luchtsnelheid (in ms- ). 1\nEen skydiver (massa 70 kg) houdt figuur 2\nzijn lichaam zoveel mogelijk in de\nstand zoals schematisch\nweergegeven in figuur 2.\nHij maakt van zijn lichaam een\nsoort kommetje.\nIn dat geval geldt: Cw = 0,50.\nEen technicus van Indoor Skydive\nstelt de luchtsnelheid zó in dat de\nskydiver stil hangt.",
+      "question_text": "Bereken die luchtsnelheid. Maak\ndaarvoor een schatting van de\nfrontale oppervlakte van de skydiver.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2015-2/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat F w = F z",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van F = 1 C ρ Av 2 en opzoeken van ρ van lucht",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "schatting van de frontale oppervlakte van de skydiver (met een marge van 0,3 m2)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: v = ⋅ 5 10 ms 1 - 1 ( = 2 10 kmh ⋅ 2 - 1 )\nvoorbeeld van een antwoord:\nOmdat de skydiver stil hangt, geldt: F w = F z = mg = 70 9,81 ⋅ = 687 N.\nDe oppervlakte van de skydiver wordt geschat op: A = 0,8 m. 2\nInvullen van F = 1 C ρ Av 2 levert: 687 = 1 ⋅ 0,50 1,293 0,8 ⋅ ⋅ ⋅ v 2.\nw 2 w 2\nDit levert: v = ⋅ 5 10 ms 1 - 1 = 2 10 kmh ⋅ 2 - 1.\nw 2 w",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-2-q06",
+      "exam_id": "vwo-natuurkunde-2015-2",
+      "question_number": 6,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "zwaartekracht"
+      ],
+      "group_title": "Opgave 1  ‘Indoor Skydive’",
+      "intro_text": "Om in de vliegkamer te manoeuvreren figuur 3\nkan de skydiver zijn armen en\nbenen in een andere stand brengen.\nOp een bepaald moment strekt\nde skydiver zijn benen uit,\nzoals weergegeven in figuur 3.",
+      "question_text": "Leg uit of de skydiver dan omhoog\nof omlaag zal bewegen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2015-2/fig-p03-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht in groter worden van de frontale oppervlakte en/of de luchtweerstandscoëfficiënt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat F w > F z en consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe frontale oppervlakte en/of de luchtweerstandscoëfficiënt van de\nskydiver wordt groter. De op de skydiver werkende luchtweerstandskracht\nwordt dus ook groter. De luchtweerstandskracht wordt (gedurende een korte\ntijd) groter dan de zwaartekracht en dus zal de skydiver omhoog bewegen.\nVraag Antwoord Scores\nOpgave 2 Diamant",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-2-q07",
+      "exam_id": "vwo-natuurkunde-2015-2",
+      "question_number": 7,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "staand"
+      ],
+      "group_title": "Opgave 2  Diamant",
+      "intro_text": "Lees onderstaand artikel.\nDe waarde van een diamant wordt niet\nalleen bepaald door het aantal karaat\n(1 karaat = 200 mg) maar ook door de\nmanier waarop hij geslepen is. Zie figuur.\nBij een goed geslepen diamant komt veel\nvan het opvallende licht door interne\nreflectie weer terug aan de bovenkant.\nDaardoor lijkt het of er binnenin een\nlichtbron zit. Juist als een diamant zogenaamd ‘loepzuiver’ is, is de prijs\nvan de diamant hoog. Loepzuiver wil zeggen dat als met een loep met\neen vergroting van 10 gekeken wordt, er geen onzuiverheden\n(insluitsels) of oneffenheden te zien zijn.\nAls een diamantslijper een ruwe figuur 2\nsteen heeft (vorm I) kan hij kiezen I\nvoor een zo groot mogelijke geslepen\ndiamant (vorm II) of voor een kleinere\ndiamant met een stompere hoek aan\nde onderkant (vorm III).\nZie figuur 1 en 2 (zijaanzicht).\nfiguur 1\nI\nII\nIII\nIII\nII\nOp de uitwerkbijlage staat een doorsnede van diamant III met een\ngedeelte van een stralengang.",
+      "question_text": "Construeer in de figuur op de uitwerkbijlage de lichtstraal die bij punt B de\ndiamant verlaat.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2015-2/worksheet-q07.png",
+      "rubric": [
+        {
+          "criterion": "meten van de invalshoek (met een marge van 2°)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "r = n met n =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de constructie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe invalshoek bedraagt 13°. Er geldt: sin i 1\nr = n, met n =.\nsin 2,417\nDit levert voor de brekingshoek: sin r = 2,417sin i = 0,544 → r = 33. °\ngebruik van sin i 1\nsin 2,417\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-2-q08",
+      "exam_id": "vwo-natuurkunde-2015-2",
+      "question_number": 8,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [],
+      "group_title": "Opgave 2  Diamant",
+      "intro_text": "Op de uitwerkbijlage staat een doorsnedetekening met één lichtstraal van\ndiamant II en van diamant III.\nBij één diamant verlaat meer licht de diamant door de bovenkant dan bij\nde andere diamant.",
+      "question_text": "Leg uit bij welke, II of III, het meeste licht de diamant door de bovenkant\nverlaat. Gebruik hierbij een berekening en/of een bepaling in de figuren\nop de uitwerkbijlage.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2015-2/worksheet-q08.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat g = 24,4 o",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "opmeten van de hoeken van inval bij het ondervlak",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "vergelijken van de invalshoeken met de grenshoek en conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe grenshoek bedraagt 24,4o.\nOpmeten levert bij diamant III: i = 28. o Dit is groter dan de grenshoek, dus\nhier vindt totale reflectie plaats.\nOpmeten levert bij diamant II: i = 11. o Dit is kleiner dan de grenshoek, dus\nhier vindt geen totale reflectie plaats. (Licht verlaat hier de diamant.)\nDus bij diamant III verlaat het meeste licht de diamant door de bovenkant.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-2-q09",
+      "exam_id": "vwo-natuurkunde-2015-2",
+      "question_number": 9,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [],
+      "group_title": "Opgave 2  Diamant",
+      "intro_text": "Iemand bekijkt de diamant door een vergrootglas.\nfiguur 3\nHij gebruikt een lens met een brandpuntafstand van 3,0 cm. Hij houdt de\ndiamant 2,5 cm voor de lens. Zie figuur 3.",
+      "question_text": "Bereken de vergroting.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2015-2/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "+ =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van N =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: N = 6,0\nvoorbeeld van een berekening:\nIn dit geval geldt: f = 3,0 cm en v = 2,5 cm.\nInvullen in de lenzenformule 1 1 1,\n+ = levert: b = - 15 cm.\nv b f\n(een virtueel beeld)\nb - 15\nVoor de vergroting geldt dan: N = = = 6,0.\nv 2,5\ngebruik van 1 1 1\nv b f\nb\nv\nOpmerking\nAls voor de vergroting een negatief getal gegeven wordt: niet aanrekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-2-q10",
+      "exam_id": "vwo-natuurkunde-2015-2",
+      "question_number": 10,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [],
+      "group_title": "Opgave 2  Diamant",
+      "intro_text": "Hij wil met dezelfde lens de diamant zien met een grotere vergroting.",
+      "question_text": "Geef aan hoe hij dit kan bereiken.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de afstand tussen de diamant en de lens groter moet worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de afstand niet groter dan 3,0 cm mag worden",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe diamantslijper moet de afstand tussen de diamant en de lens groter\nmaken, maar niet groter dan 3,0 cm.\nVraag Antwoord Scores\nOpgave 3 Ukelele",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-2-q11",
+      "exam_id": "vwo-natuurkunde-2015-2",
+      "question_number": 11,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "frequentie",
+        "golflengte"
+      ],
+      "group_title": "Opgave 3  Ukelele",
+      "intro_text": "Een ukelele is een klein figuur 1\nformaat gitaar met vier\nsnaren. Zie figuur 1.\nDaarin is aangegeven tussen\nwelke twee punten de snaren\ntrillen. Een ukelele kan op\nverschillende manieren\ngestemd worden.\nEen van deze stemmingen is\nzoals weergegeven in tabel 1.\ntabel 1\nsnaar grondtoon f (Hz)\n1 G 392\n2 C 262\n3 E 330\n4 A 440\nHieruit blijkt dat de golfsnelheid in de snaren van de ukelele niet gelijk is.",
+      "question_text": "Leg dat uit.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2015-2/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht in een gelijke golflengte bij elke snaar",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de uitleg",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe lengte van alle snaren is gelijk. De golflengte in de verschillende snaren\nis dus ook bij elke snaar gelijk. De frequentie van de tonen zijn echter niet\ngelijk. Uit v = λ f volgt dat de golfsnelheid in de snaren dan niet gelijk kan\nzijn.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-2-q12",
+      "exam_id": "vwo-natuurkunde-2015-2",
+      "question_number": 12,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "frequentie",
+        "staand"
+      ],
+      "group_title": "Opgave 3  Ukelele",
+      "intro_text": "Als snaar 3 en 4 tegelijk worden aangetokkeld, is er een klank te horen\ndie als prettig ervaren wordt. We zeggen ook wel dat deze twee snaren\n‘stemmen’. Een verklaring hiervoor is dat deze snaren een of meer\ngemeenschappelijke boventonen hebben.",
+      "question_text": "Bepaal de frequentie van de laagste gemeenschappelijke boventoon van\nde snaren 3 en 4.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de frequenties zich verhouden als 1 : 2 : 3 : enz.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: f = 1,32 kHz\nvoorbeeld van een bepaling:\nEr is sprake van twee vaste uiteinden en dus verhouden de frequenties van\nde grondtoon en de boventonen zich tot elkaar als 1: 2: 3: enz.\nIn onderstaande tabel staan de grondtoon en boventonen weergegeven:\nn = 1 n = 2 n = 3 n = 4\n3 330 Hz 660 Hz 990 Hz 1320 Hz\n4 440 Hz 880 Hz 1320 Hz 1760 Hz\nDe derde boventoon van snaar 3 heeft dus dezelfde frequentie als de tweede\nboventoon van snaar 4.\nVoor die frequentie geldt: f = 4 330 ⋅ = ⋅ 3 440 = 1320 Hz = 1,32 kHz.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-2-q13",
+      "exam_id": "vwo-natuurkunde-2015-2",
+      "question_number": 13,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht"
+      ],
+      "group_title": "Opgave 3  Ukelele",
+      "intro_text": "De snaren hebben een verschillende dikte, en zijn allemaal gemaakt van\nnylon. De lengte van een snaar op een ukelele bedraagt 35,0 cm.\nZie figuur 1.\nCamiel vraagt zich af hoe groot de spankracht in een snaar van de\nukelele is. Om hier achter te komen, bevestigt hij een krachtmeter aan het\nmidden van een snaar. Als hij de snaar over een afstand van 1,0 cm\nomhoogtrekt, geeft de krachtmeter 3,8 N aan. Deze situatie is\nschematisch weergegeven op de uitwerkbijlage.\nDeze figuur is niet op schaal. Als deze figuur op schaal zou zijn, zou\neen constructie geen nauwkeurige resultaten opleveren.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Teken in de figuur op de uitwerkbijlage de vectorpijl(en) van de\nspankracht in de snaar op het punt waar de krachtmeter aangrijpt.\n- Bereken vervolgens de spankracht in deze situatie.\nCamiel herhaalt zijn meting waarbij hij de snaar steeds verder optrekt en\nberekent iedere keer de spankracht. Van die resultaten maakt hij een\ngrafiek waarin hij de hoek van de snaar met de horizontaal uitzet tegen de\nspankracht. Deze grafiek staat weergegeven op de uitwerkbijlage.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2015-2/worksheet-q13.png",
+      "rubric": [
+        {
+          "criterion": "tekenen van de spankracht aan minstens één zijde van de snaar",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de resulterende kracht op de snaar gelijk is aan 0 N",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekenen van de hoek van de snaar en de horizontaal",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat geldt F = 2 trek",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: F = 33 N\nvoorbeeld van een antwoord:\n- De tekening is:\n- Voor de hoek van de snaar met de horizontaal geldt:\n- 1 1,0 \nα = tan   = 3,27. °\n 17,5 \n1 F\nDe spankracht is te berekenen met: sin α = 2 trek.\nF span\n1 F 1 ⋅ 3,8\nDus geldt: F = 2 trek = 2 = 33 N.\nspan sin α sin 3,27 ( ° )\n1 F\nspan sin α\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-2-q14",
+      "exam_id": "vwo-natuurkunde-2015-2",
+      "question_number": 14,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht"
+      ],
+      "group_title": "Opgave 3  Ukelele",
+      "intro_text": null,
+      "question_text": "Voer de volgende opdrachten uit:\n- Geef de reden dat de grafiek niet door de oorsprong gaat.\n- Bepaal de spankracht in de snaar als er niet aan getrokken wordt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2015-2/worksheet-q14.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat de snaar is voorgespannen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "tekenen van een vloeiende (niet rechte) kromme door de meetpunten",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "aflezen van de spankracht (met een marge van 2 N)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- De snaar is voorgespannen. Om die reden zal de grafiek niet door de\noorsprong gaan.\n- Door de meetpunten kan een vloeiende kromme getrokken worden. Het\nresultaat daarvan is:\nHet snijpunt met de verticale as geeft de spankracht van de snaar als er niet\naan getrokken wordt: F span = 27 N.\nOpmerking\nAls de kandidaat een rechte lijn trekt door de punten: maximaal één\nscorepunt toekennen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-2-q15",
+      "exam_id": "vwo-natuurkunde-2015-2",
+      "question_number": 15,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "massa"
+      ],
+      "group_title": "Opgave 3  Ukelele",
+      "intro_text": "In de literatuur ontdekt Camiel dat het verband tussen de spankracht en\nde golfsnelheid in een snaar kan worden weergegeven met behulp van:\nF m\nv =, met = (1)\n\nHierin is:\n- v de golfsnelheid (in m s- 1),\n- F de spankracht (in N),\n-  de massa per lengte-eenheid (in kg m- 1),\n- m de massa (in kg),\n- ℓ de lengte van de snaar (in m).\nCamiel beseft dat de frequenties van de snaren bekend zijn. Hij kan de\nspankracht in een snaar dan berekenen met behulp van:\n 2 f 2  d 2 \nF = (2)\n4\nHierin is:\n- λ de golflengte (in m),\n- f de frequentie (in Hz),\n- d de dikte van de snaar (in m),\n- ρ de dichtheid van het materiaal van de snaar (in kg m- 3).",
+      "question_text": "Leid formule (2) af uit formule (1) en formules in BINAS.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van v = λ f",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van m = ρ V met V = 1 π d 2 ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de afleiding",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nF F  λ 2 f m 2\nEr geldt: v =. Invullen levert: λ f = → F =.\nµ m \nOok geldt: m = ρ V. Voor het volume van de snaar geldt: V = 1 π d 2 .\n4\nDit geeft: m = ρ 1 π d 2  Invullen geeft de gevraagde formule:.\n4\nλ 2 f 2 ρ 1 π d 2  λ 2 f 2 π d 2 ρ\nF = 4 =.\n 4\n4",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-2-q16",
+      "exam_id": "vwo-natuurkunde-2015-2",
+      "question_number": 16,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht"
+      ],
+      "group_title": "Opgave 3  Ukelele",
+      "intro_text": "De dikte van snaar 1 bedraagt 0,65 mm. De ukelele is gestemd op de\nmanier zoals weergegeven in tabel 1.",
+      "question_text": "Bepaal de spankracht in snaar 1 zoals die uit formule (2) volgt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat λ =  2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van F = met ρ = 1,14 10 kg m ⋅ 3 − 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: F = 28 N\nvoorbeeld van een bepaling:\nEr geldt: λ = 2  = 2 0,350 ⋅ = 0,700 m.\nInvullen levert:\n2 2 - 3 2 3\nλ 2 f 2 π d 2 ρ ( 0,700 ) ⋅ 392 ⋅π⋅ ( 0,65 10 ⋅ ) ⋅ 1,14 10 ⋅\nF = = = 28 N.\n4 4\nλ 2 f 2 π d 2 ρ\n4",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-2-q17",
+      "exam_id": "vwo-natuurkunde-2015-2",
+      "question_number": 17,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht"
+      ],
+      "group_title": "Opgave 3  Ukelele",
+      "intro_text": "Snaar 3 (de ‘E’-snaar) van de ukelele brengt dezelfde toon voort als de\nhoogste snaar van een klassieke gitaar. Zo’n snaar is ook gemaakt van\nnylon en even dik als de snaar van de ukelele, maar heeft een lengte van\n64,5 cm. De spankracht in de twee snaren is niet gelijk.\nF gitaar",
+      "question_text": "Bepaal de verhouding van de spankrachten:.\nF ukelele",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat alleen de verhouding tussen λ een rol speelt 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "F gitaar\nuitkomst: = 3,40\nF ukelele\nvoorbeeld van een bepaling:\nDe enige factor in formule (2) die verandert is de golflengte.\nλ gitaar 64,5\nDe verhouding tussen de golflengten is: = = 1,843.\nλ ukelele 35,0\nVoor de verhouding tussen de spankrachten geldt dan:\nF gitaar 2\n= ( 1,843 ) = 3,40.\nF ukelele\nVraag Antwoord Scores\nOpgave 4 Faradaymotor",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-2-q18",
+      "exam_id": "vwo-natuurkunde-2015-2",
+      "question_number": 18,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "weerstand"
+      ],
+      "group_title": "de magneet om de koperen staaf.)",
+      "intro_text": "Sanne wil met eenvoudige figuur 1\nhulpmiddelen zelf een\nFaradaymotor maken als in\nhet rechter gedeelte in de\nafbeelding hierboven. koperstaafje\nIn figuur 1 is schematisch de\nopstelling weergegeven die\nSanne maakt. koperplaatje\nMidden in een glazen bakje N\nlegt ze een magneet. batterij + S\nIn het bakje giet ze water. -\nVerder verbindt ze een\n9,0 V-batterij via twee\nkoperdraden met een koperstaafje en een koperplaatje. De koperdraden\nhebben elk een diameter van 0,20 mm en een lengte van 30 cm. Het\nkoperstaafje heeft een diameter van 1,0 mm en een lengte van 10 cm.\nSanne berekent dat de weerstand van het koperstaafje 2,2 m is en\nberedeneert dat de weerstand van één koperdraad een factor 75 groter is\ndan de weerstand van het koperstaafje.",
+      "question_text": "Voer de berekening uit en geef de redenering van Sanne om te laten zien\ndat deze waarden juist zijn.\nSanne voegt een hoeveelheid zout toe aan het water. Het zoute water\ntussen het koperplaatje en het koperstaafje heeft een weerstand van\n4,5 Ω. Het koperplaatje in de opstelling heeft een verwaarloosbaar kleine\nweerstand. Ook worden eventuele contactweerstanden verwaarloosd.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2015-2/fig-p08-01.png",
+        "/exam-assets/vwo-natuurkunde-2015-2/fig-p08-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van A = 1 π d 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van R = ρ  met ρ = 17 10 ⋅ − 9 Ω m",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht in het recht evenredig verband tussen draadlengte en weerstand en het omgekeerd kwadratisch verband tussen diameter en weerstand",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening en de redenering",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nVoor de doorsnede van het koperstaafje geldt:\n1 2 1 - 3 2 - 7 2\nA = π d = π⋅ ( 1,0 10 ⋅ ) = 7,85 10 ⋅ m.\n4 4\nVoor de weerstand van een draad geldt:\n - 9 0,10 - 3\nR = ρ = 17 10 ⋅ ⋅ = 2,2 10 ⋅ Ω= 2,2 m. Ω\nA 7,85 10 ⋅ - 7\nEen koperdraad is 3 keer zo lang als het koperstaafje en de doorsnede is\n3\n52 keer zo klein. De weerstand is dus = 75 keer zo groot.\n21\n5\n4\nA",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-2-q19",
+      "exam_id": "vwo-natuurkunde-2015-2",
+      "question_number": 19,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "stroomsterkte",
+        "weerstand"
+      ],
+      "group_title": "de magneet om de koperen staaf.)",
+      "intro_text": null,
+      "question_text": "Bereken de stroomsterkte die nu door haar opstelling loopt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht in de serieschakeling",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van U = IR",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: I = 1,9 A\nvoorbeeld van een berekening:\nVoor de totale weerstand geldt: R = 0,0022 + ⋅ 2 75 0,0022 ⋅ + 4,5 = 4,83. Ω\nU 9,0\nVoor de stroomsterkte geldt dan: I = = = 1,9 A.\nR 4,83\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-2-q20",
+      "exam_id": "vwo-natuurkunde-2015-2",
+      "question_number": 20,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "beweging"
+      ],
+      "group_title": "de magneet om de koperen staaf.)",
+      "intro_text": "Als de stroom loopt, begint het koperstaafje figuur 2\nom de magneet heen te draaien. Er werkt dus\neen kracht op het staafje. In figuur 2 is de\nsituatie schematisch getekend. In punt Q staat\nhet magneetveld loodrecht op het staafje.\nFiguur 2 staat vergroot weergegeven op de\nuitwerkbijlage.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Teken in de figuur op de uitwerkbijlage de Q\nrichting van het magneetveld en van de\nkracht in punt Q. N\n- Geef daarmee aan of het staafje, van\nbovenaf gezien, een draaibeweging maakt S\nmet de wijzers van de klok mee of tegen\nde wijzers van de klok in.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2015-2/fig-p09-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2015-2/worksheet-q20.png",
+      "rubric": [
+        {
+          "criterion": "richting van het magneetveld",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht in de stroomrichting",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "toepassen van een richtingsregel",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- De richting van het magneetveld in punt Q is loodrecht op het staafje,\nnaar recht(boven) gericht.\nDe stroom door het staafje loopt van de pluspool naar de minpool van\nde batterij en dus schuin van boven naar beneden.\nVolgens een richtingsregel is de lorentzkracht in punt Q het papier uit\ngericht.\n- Het staafje draait dus van bovenaf gezien met de wijzers van de klok\nmee.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-2-q21",
+      "exam_id": "vwo-natuurkunde-2015-2",
+      "question_number": 21,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "baan"
+      ],
+      "group_title": "de magneet om de koperen staaf.)",
+      "intro_text": "Als Sanne van bovenaf naar het figuur 3\ndraaiende staafje kijkt, valt het\nhaar op dat de baan ellipsvormig\nis en niet cirkelvormig.\nIn figuur 3 is dit schematisch\nweergegeven. In deze figuur is\nook de positie van de magneet M\nen het koperplaatje K M\naangegeven.",
+      "question_text": "Leg uit waarom de baan niet\ncirkelvormig is.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2015-2/fig-p09-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de afstand die de stroom af moet leggen in het water en dus de weerstand in de kring niet constant is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de stroomsterkte en/of de lorentzkracht niet constant is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de uitleg",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe afstand van het uiteinde van het koperstaafje in het water tot het\nkoperplaatje is variabel. De weerstand tussen koperstaafje en koperplaatje\nis dus ook variabel. Gevolg is dat de stroomsterkte door het koperstaafje\nvariabel is en dat dus lorentzkracht variabel is. (Waar de kracht groter is\nwordt ook de snelheid groter en beweegt het staafje meer naar buiten.) Dus\nis de snelheid niet constant. (Het gevolg hiervan is dat de baan niet\ncirkelvormig is.)\nOpgave 5 Tritium in een kerncentrale",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-2-q22",
+      "exam_id": "vwo-natuurkunde-2015-2",
+      "question_number": 22,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "massa"
+      ],
+      "group_title": "Opgave 5  Tritium in een kerncentrale",
+      "intro_text": "In figuur 1 is schematisch het proces van kernsplijting weergegeven dat\nzich in een kerncentrale afspeelt. In het schema staan op drie plaatsen\nstippeltjes. Figuur 1 staat vergroot op de uitwerkbijlage.\nfiguur 1\nn\nU-235\n(1)....... Sr-97\nn n n\nmoderator\nU-238 U-235 U-235\nU-239\n(2).......\nmoderator\nNp-239\n(3).......\nU-238 U-235\nPu-239",
+      "question_text": "Vul in de figuur op de uitwerkbijlage op de drie plaatsen van de stippeltjes\nde naam van de kern met zijn massagetal in of de naam van het\nbetreffende deeltje.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2015-2/fig-p10-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2015-2/worksheet-q22.png",
+      "rubric": [
+        {
+          "criterion": "(1) xenon-136",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(2) en (3) beta-min / elektron / e−",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n(1) xenon-136\n(2) en (3) beta-min / elektron / e-",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-2-q23",
+      "exam_id": "vwo-natuurkunde-2015-2",
+      "question_number": 23,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "energie",
+        "vermogen",
+        "rendement"
+      ],
+      "group_title": "Opgave 5  Tritium in een kerncentrale",
+      "intro_text": "Per splijting van een uranium-235-kern komt gemiddeld een hoeveelheid\nenergie vrij van 190 MeV. Deze energie wordt met een rendement van\n35% omgezet in elektrische energie.\nIn één jaar vinden 2,93 10 × 27 splijtingen in de kerncentrale plaats.",
+      "question_text": "Bereken het gemiddeld elektrisch vermogen in gigawatt dat de\nkerncentrale levert in dat jaar.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat η =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruikt van P =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: P = el 0,99 (GW)\nvoorbeeld van een berekening:\nVoor de energie die de centrale in een jaar levert, geldt:\nE = 2,93 10 ⋅ 27 ⋅ 190 1,602 10 ⋅ ⋅ - 13 = 8,91 10 ⋅ 16 J.\nVoor de elektrische energie die ontstaat, geldt:\nE = 0,35 8,91 10 ⋅ ⋅ 16 = 3,12 10 ⋅ 16 J.\nel\nVoor het gemiddeld elektrisch vermogen geldt dan:\nE 3,12 10 ⋅ 16\nP = el = = 9,9 10 W ⋅ 8 = 0,99 GW.\nel t 365 24 3600 ⋅ ⋅\nE el\nE kern\nE\nt\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-2-q24",
+      "exam_id": "vwo-natuurkunde-2015-2",
+      "question_number": 24,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "energie"
+      ],
+      "group_title": "Opgave 5  Tritium in een kerncentrale",
+      "intro_text": "De nieuwe neutronen die bij splijting ontstaan, gaan eerst door de\nmoderator voordat ze een volgende splijting veroorzaken.",
+      "question_text": "Wat is de functie van de moderator?\nBij een moderne kerncentrale vervult het koelwater onder meer de functie\nvan moderator.\nIn het schema van figuur 1 lijkt het dat in de moderator geen neutronen\nverdwijnen. Maar in werkelijkheid gebeurt dat wel, maar in geringe mate.\nEr kunnen namelijk verschillende reacties optreden waarbij een neutron\nwordt geabsorbeerd: het kan een reactie zijn met het water zelf of een\nreactie met één van de stoffen die aan het water zijn toegevoegd.\nDoor boorzuur toe te voegen kan een neutron worden ingevangen door\neen kern van boor-10. De volgende reactie treedt op:",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "voorbeeld van een antwoord:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n(De functie van de moderator is) het verlagen van de snelheid / energie van\nde neutronen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-2-q25",
+      "exam_id": "vwo-natuurkunde-2015-2",
+      "question_number": 25,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "energie",
+        "massa"
+      ],
+      "group_title": "Opgave 5  Tritium in een kerncentrale",
+      "intro_text": "10 B + 1 n  3 H + 2 × 4 He\n5 0 1 2",
+      "question_text": "Laat zien of bij deze reactie energie vrijkomt of dat er energie nodig is.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de massa’s links en rechts vergeleken moeten worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "opzoeken van de atoommassa’s",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat m links > m rechts en consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n(Omdat het aantal elektronen in de atomen voor en na de reactie gelijk is,\nkan er in plaats van met kernmassa’s gerekend worden met atoommassa’s.)\nm = B 10,012938 u, m n = 1,008665 u. Dus m links = 11,02160 u.\nm = T 3,016050 u, m He = 4,002603 u. Dus m rechts = 11,02126 u.\nOmdat m links > m rechts, wordt massa omgezet in energie.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-2-q26",
+      "exam_id": "vwo-natuurkunde-2015-2",
+      "question_number": 26,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "activiteit",
+        "kern"
+      ],
+      "group_title": "Opgave 5  Tritium in een kerncentrale",
+      "intro_text": "Ongeveer twee op de miljoen van de neutronen die vrijkomen bij de\n2,93 10 × 27 splijtingen in één jaar, worden geabsorbeerd volgens\nbovenstaande reactie, waarbij tritium ontstaat.\nln 2\nGebruikmakend van de formule A t ( ) = N t ( ) is de orde van grootte van\nt 1\n2\nde activiteit van het tritium te berekenen.\nStel dat de kerncentrale na het opstarten één jaar continu draait.\nHieronder staan vier ordes van grootte van de activiteit na dat jaar.\na 10 Bq 8\nb 10 Bq 13\nc 10 Bq 18\nd 10 23 Bq",
+      "question_text": "In welke orde van grootte ligt de activiteit? Motiveer je keuze met een\nberekening.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "uitrekenen van het aantal tritiumkernen na één jaar",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "opzoeken van de halfwaardetijd van tritium",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nln 2\nVoor de activiteit geldt: A t ( ) = N t ( ).\nt 1\n2\nVoor het aantal aanwezige tritiumkernen geldt:\n27 2 22\nN t = ( ) 2,93 10 ⋅ ⋅ ⋅= 3 1,76 10. ⋅\n1 10 ⋅ 6\n0,693 22 13\nInvullen levert: A t = ( ) 1,76 10 ⋅ = 3,1 10 Bq. ⋅\n12,3 365 24 3600 ⋅ ⋅ ⋅\nDe activiteit ligt dus in de orde 10 Bq, antwoord b. 13\nOpmerking\nAls bij het berekenen van het aantal kernen de factor 2 en/of de factor 3\nvergeten wordt: niet aanrekenen.\n5 Inzenden scores\nVerwerk de scores van alle kandidaten per examinator in het programma WOLF.\nZend de gegevens uiterlijk op 23 juni naar Cito.\neinde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": null
+}

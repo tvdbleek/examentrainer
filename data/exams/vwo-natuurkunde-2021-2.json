@@ -1,0 +1,1039 @@
+{
+  "id": "vwo-natuurkunde-2021-2",
+  "subject": "Natuurkunde",
+  "year": 2021,
+  "period": 2,
+  "title": "VWO Natuurkunde 2021 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 1.3,
+  "max_points": 73,
+  "source_url": "https://www.examenblad.nl/2021/vwo/vakken/exacte-vakken/natuurkunde-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-natuurkunde-2021-2-q01",
+      "exam_id": "vwo-natuurkunde-2021-2",
+      "question_number": 1,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "energie"
+      ],
+      "group_title": "Looping",
+      "intro_text": "Een spectaculair onderdeel van veel figuur 1\nachtbanen is de looping. Als het treintje\nvan de achtbaan vanaf punt A door de\nlooping beweegt, gaat de passagier\n‘over de kop’. Zie figuur 1.\nVoordat het treintje bij punt A komt, rijdt\nhet vanuit stilstand vanaf een bepaalde\nhoogte h boven punt A langs een helling\nnaar beneden. (Dit is niet te zien in\nfiguur 1.)\nHet treintje heeft in punt A een snelheid\nvan 27,8 m s- 1.",
+      "question_text": "Bereken hoe groot deze hoogte h boven\npunt A minimaal moet zijn.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2021-2/fig-p02-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht in de wet van behoud van energie bij de minimale hoogte",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van E z = mgh en E = 1 mv 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: h = 39,4 m\nvoorbeeld van een berekening:\nmethode 1\nVoor het berekenen van de minimale hoogte geldt dat de wrijvingskracht te\nverwaarlozen is. Voor de wet van behoud van energie geldt dan:\nv 2 27,8 2\nmgh = 1 mv 2  h = = = 39,4 m.\n2 2 g 2 9,81 ×\nk 2\nof\nmethode 2\nDe eindsnelheid van het treintje is gelijk aan de snelheid die een voorwerp\nkrijgt dat van dezelfde hoogte valt.\nDat voorwerp wordt versneld met 9,81 m s- 2 tot een snelheid van 27,8 m s- 1.\nEr geldt:\n v\na = t. Dit geeft = t 2,834 s.\n27,8 - 1\nMet een gemiddelde snelheid van = 13,9 ms geldt voor de hoogte:\n2\nh = 13,9 2,834 × = 39,4 m.\n- inzicht v eind = gt (1p)\n- inzicht dat h = v t met v = 1 v (1p)\ngem gem 2 eind\n- completeren van de berekening (1p)\nVW-1023-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-2-q02",
+      "exam_id": "vwo-natuurkunde-2021-2",
+      "question_number": 2,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "zwaartekracht"
+      ],
+      "group_title": "Looping",
+      "intro_text": "De passagier beweegt in baandeel CDE in een halve cirkel met een\ndiameter van 11,0 m.\nAls de passagier zich in het hoogste punt van de looping bevindt (en dus\nondersteboven hangt), mag hij niet uit het treintje vallen.\nHiervoor moet het treintje in het hoogste punt van de looping minimaal\neen bepaalde snelheid hebben.",
+      "question_text": "Bereken deze snelheid.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat in het hoogste punt Fmpz geleverd wordt door Fz",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van F z = mg en F mpz =mv",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: v = 7,35 m s- 1\nvoorbeeld van een berekening:\nBij de minimale snelheid geldt in het hoogste punt van de looping dat de\nmiddelpuntzoekende kracht gelijk is aan de zwaartekracht.\nmv 2\nEr geldt dus: = mg  v = gr = 9,81 5,50 × = 7,35 ms. - 1\nr\n2\nr",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-2-q03",
+      "exam_id": "vwo-natuurkunde-2021-2",
+      "question_number": 3,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "beweging"
+      ],
+      "group_title": "Looping",
+      "intro_text": "Ineke en Rob onderzoeken met videometen de beweging van het treintje\ndoor de looping. Ze hebben de beweging van het midden van de\nmiddelste wagon van het treintje gemeten. Punt B in figuur 1 wordt twee\nkeer gepasseerd: één keer als het treintje de looping in beweegt en één\nkeer als het treintje de looping weer verlaat. De richtingen omhoog en\nnaar rechts worden als positief genomen.\nUit de videometing krijgen ze de grafieken van figuur 2 en 3.\nIn figuur 2 ((x,t)-diagram) is de beweging in de horizontale richting te zien.\nIn figuur 3 ((y,t)-diagram) is de beweging in de verticale richting te zien.\nVW-1023-a-o\nfiguur 2 figuur 3\nFiguur 2 is vergroot weergegeven op de uitwerkbijlage. Op t = 0 s\npasseert het treintje punt B.",
+      "question_text": "Geef in de figuur op de uitwerkbijlage aan op welk tijdstip het treintje\npunt E passeert.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2021-2/fig-p03-01.png",
+        "/exam-assets/vwo-natuurkunde-2021-2/fig-p03-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2021-2/worksheet-q03.png",
+      "rubric": [
+        {
+          "criterion": "aangeven punt E op (het tijdstip horend bij) het laagste punt in het (x,t)- diagram",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nVW-1023-a-c\nVraag Antwoord Scores\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 3, moet de volgende Opmerking worden toegevoegd: Opmerking Als de kandidaat het tijdstip horend bij het laagste punt in het (x,t)-diagram noteert in plaats van dit in de figuur aan te geven, dit niet aanrekenen. en Op pagina 10,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-2-q04",
+      "exam_id": "vwo-natuurkunde-2021-2",
+      "question_number": 4,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid"
+      ],
+      "group_title": "Looping",
+      "intro_text": "Ineke en Rob willen de snelheid bepalen op het moment dat het treintje in\npunt B de looping ingaat. De grootheid snelheid is een vectorgrootheid,\nnet als de grootheid kracht. Je kunt daarom de grootte van de snelheid op\ndezelfde manier uit zijn componenten berekenen als bij kracht. Op de\nuitwerkbijlage staan figuur 2 (nogmaals) en figuur 3 vergroot\nweergegeven.",
+      "question_text": "Bepaal met behulp van de figuren op de uitwerkbijlage de grootte van de\nsnelheid op het moment dat het treintje in punt B de looping ingaat.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2021-2/worksheet-q04.png",
+      "rubric": [
+        {
+          "criterion": "tekenen van een raaklijn in één of beide grafieken",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat in beide grafieken de snelheid op t = 0 s bepaald moet worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "bepalen van v x =  tussen 13 m s- 1 en 29 m s- 1   t  raaklijn   y  en bepalen van v y =  tussen 18 m s- 1 en 32 m s- 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat v = v 2 + v 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: v = 30 m s - 1\nvoorbeeld van een bepaling:\nDe snelheid op het moment dat het treintje in punt B de looping ingaat,\nheeft een component in de x-richting en een component in de y-richting. De\nsnelheid in de x-richting is gelijk aan de steilheid van de raaklijn aan het\n(x,t)-diagram op tijdstip t = 0 s. Dus geldt:\n x 8,0 - 1\nv x = = = 20 m s.\n t 0,4\nDe snelheid in de y-richting is gelijk aan de steilheid van de raaklijn aan het\n(y,t)-diagram op tijdstip t = 0 s. Dus geldt:\n y 16 - 1\nv y = = = 23 m s.\n t 0,7\nDe snelheid in punt B is te berekenen met:\nv = v 2 + v 2 = 20 2 + 23 2 = 30 m s - 1.\nx y\n  x \n  t  raaklijn\nx y\nOpmerking\nDe vierde en vijfde deelscore kunnen alleen worden behaald, als de\nkandidaat vx en vy op hetzelfde tijdstip heeft bepaald.\nVW-1023-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-2-q05",
+      "exam_id": "vwo-natuurkunde-2021-2",
+      "question_number": 5,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "energie"
+      ],
+      "group_title": "Looping",
+      "intro_text": "Ineke beweert dat de voorste wagon van het treintje het hoogste punt D\nmet een grotere snelheid passeert dan de middelste wagon (zie figuur 1).\nRob beweert dat de achterste wagon van het treintje het hoogste punt D\nmet een grotere snelheid passeert dan de middelste wagon.",
+      "question_text": "Leg voor Ineke uit of ze gelijk heeft en leg voor Rob uit of hij gelijk heeft.\nVW-1023-a-o\nPunt B in figuur 1 wordt gepasseerd als het treintje de looping in beweegt\nen als het treintje de looping weer verlaat. Door wrijvingskrachten in de\nlooping komt er warmte vrij.\nIn figuur 4 staan de kinetische energie en de zwaarte-energie tijdens de\nbeweging van de middelste wagon door de looping (het traject BCDEB)\nuitgezet als functie van de tijd.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat in de situatie van figuur 1 de zwaarte-energie van het gehele treintje het grootst is / de kinetische energie van het gehele treintje het kleinst is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat alle wagons van het treintje op een bepaald moment met dezelfde snelheid bewegen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusies aangaande de beweringen van Ineke en van Rob",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nIn de situatie van figuur 1 is de zwaarte-energie van het treintje het grootst\nen de kinetische energie van het treintje dus het kleinst. In de andere\nsituaties is de zwaarte-energie van het gehele treintje kleiner en de\nkinetische energie en de snelheid dus groter. Omdat alle wagons van het\ntreintje op een bepaald moment met dezelfde snelheid bewegen, hebben\nIneke en Rob allebei gelijk.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-2-q06",
+      "exam_id": "vwo-natuurkunde-2021-2",
+      "question_number": 6,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "energie",
+        "kinetisch"
+      ],
+      "group_title": "Looping",
+      "intro_text": "figuur 4",
+      "question_text": "Bepaal met behulp van de figuren 1 en 4 de gemiddelde wrijvingskracht\ndie het treintje in het traject BCDEB ondervindt.\nVW-1023-a-o",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2021-2/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de totale lengte van de looping bepaald kan worden uitgaande van de gegeven diameter",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat W gelijk is aan w E over het hele traject k",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van W = Fs",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: F = 6,8 10 N × 3 ( 6,5 10 N × 3  F  7,1 10 N × 3 )\nw w\nvoorbeeld van een bepaling:\nHet bovenste deel van de looping heeft een lengte van\n1  d = 1 × 11,0 = 17,3 m.\n2 2\nUit een schaalbepaling volgt voor de stukken BC en EB een lengte van\nongeveer 12 m. De totale lengte van de looping kan daarmee bepaald\nworden op 41 m.\nAls het treintje de looping verlaat, is de kinetische energie kleiner dan\nwanneer het treintje de looping in beweegt. Uit dit energieverlies volgt de\ngemiddelde wrijvingskracht:\nW = E - E = 0,88 10 × 6 - 0,60 10 × 6 = 0,28 10 J; × 6\nw k,in k,uit\nW = F s  0,28 10 × 6 = F × 41  F = 6,8 10 N × 3.\nw w w w\nVW-1023-a-c\nVraag Antwoord Scores\nBeker van Lycurgus",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-2-q07",
+      "exam_id": "vwo-natuurkunde-2021-2",
+      "question_number": 7,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "absorptie"
+      ],
+      "group_title": "Beker van Lycurgus",
+      "intro_text": "In het British Museum staat de beker van Lycurgus (zie figuur 1a en 1b).\nDe kleur van het glas van deze beker hangt af van de belichting. Als de\nbeker van binnenuit wordt beschenen met wit licht, dan heeft de beker\neen rode kleur. Als de beker van buitenaf wordt beschenen met wit licht,\ndan heeft de beker een groene kleur.\nfiguur 1a figuur 1b\nrode kleur groene kleur\nDit verschijnsel wordt veroorzaakt door de aanwezigheid van nanodeeltjes\ngoud in het glas. Nanodeeltjes zijn deeltjes die kleiner zijn dan 100 nm.\nAls het glas wordt beschenen, wordt een deel van het licht door het glas\ngeabsorbeerd en wordt de rest van het licht doorgelaten. De mate van\nabsorptie is afhankelijk van de golflengte van het licht dat erop valt. Een\ndeel van het geabsorbeerde licht wordt weer uitgezonden met dezelfde\ngolflengte. Dit is zichtbaar als gereflecteerd licht.\nIn figuur 2 is weergegeven hoe de mate van absorptie door de\nnanodeeltjes in de beker van Lycurgus afhangt van de golflengte van het\nlicht.\nVW-1023-a-o\nfiguur 2\nDe buitenkant van de beker kleurt bij belichting van binnenuit rood\n(figuur 1a) en bij belichting van buitenaf groen (figuur 1b).",
+      "question_text": "Leg dit uit met behulp van figuur 2.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2021-2/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat vooral groen (en blauw) wordt geabsorbeerd / dat rood nauwelijks wordt geabsorbeerd",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat daardoor het doorgelaten licht in figuur 1a rood is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat daardoor het gereflecteerde licht in figuur 1b groen is",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nUit figuur 2 blijkt dat vooral groen (en blauw) licht wordt geabsorbeerd en\nrood licht nauwelijks. Rood licht wordt dus doorgelaten. Daarom kleurt de\nbeker in figuur 1a rood. Groen licht wordt gereflecteerd. Daarom kleurt de\nbeker in figuur 1b groen.\nOpmerking\nAls de kandidaat in zijn antwoord geen gebruik maakt van figuur 2, geen\nscorepunten toekennen.\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 7, moet Opmerking Als de kandidaat in zijn antwoord geen gebruik maakt van figuur 2, geen scorepunten toekennen. vervangen worden door: Opmerking Als de eerste deelscore niet toegekend kan worden, dan kunnen de tweede en de derde ook niet toegekend worden. Toelichting: De functie van de opmerking is om te benadrukken dat de tweede en derde deelscore afhangen van de eerste. Uit de oorspronkelijke opmerking kan echter worden opgemaakt dat de figuur expliciet benoemd moet worden, wat niet het geval is. Het behalen van de eerste deelscore impliceert het gebruik van figuur 2. en VW-1023-a",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-2-q08",
+      "exam_id": "vwo-natuurkunde-2021-2",
+      "question_number": 8,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "elektron",
+        "veld",
+        "lading"
+      ],
+      "group_title": "Beker van Lycurgus",
+      "intro_text": "Het ontstaan van de absorptiepiek in figuur 2 kan worden begrepen met\nbehulp van het zogenaamde plasmonmodel. Uitgangspunt van dit model\nis dat elk metalen nanodeeltje bestaat uit veel positieve ionen, omringd\ndoor geleidingselektronen. Deze geleidingselektronen reageren op licht.\nEen lichtgolf heeft een sinusvormig variërend elektrisch veld, dat de\ngeleidingselektronen als één geheel in trilling brengt. Deze trillende wolk\nvan geleidingselektronen wordt ook wel een ‘plasmon’ genoemd.\nIn figuur 3 is de situatie voor een plasmon op twee verschillende\ntijdstippen weergegeven. De lichtgolf in figuur 3 beweegt naar rechts. Op\ntijdstip t1 heeft het elektrisch veld het negatieve plasmon naar zijn hoogste\nstand getrokken en op een later tijdstip t2 naar zijn laagste stand. De\npositieve ionen blijven op hun plaats, waardoor een ladingsscheiding in\nhet nanodeeltje optreedt. De richting van het elektrisch veld 𝐸ሬ⃗ is in de\nfiguur aangegeven. Op de positie van het nanodeeltje wisselt 𝐸ሬ⃗ dus\nvoortdurend van richting. Dit is een reden waarom het plasmon telkens\nweer in de richting van de evenwichtspositie beweegt.\nVW-1023-a-o\nfiguur 3",
+      "question_text": "Voer de volgende opdrachten uit:\n- Geef aan waardoor de metaalionen op hun plaats blijven.\n- Geef een andere reden dan het elektrisch veld van de lichtgolf\nwaarom het plasmon telkens weer in de richting van de\nevenwichtspositie beweegt.\n- In figuur 3 is aangegeven dat de lichtgolf naar rechts beweegt. Leg\naan de hand van de figuur uit dat dit inderdaad het geval is.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2021-2/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de metaalionen een veel grotere massa hebben / gebonden zijn in het rooster",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de positieve en negatieve ladingen elkaar aantrekken",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat er een omhooggericht elektrisch veld gepasseerd moet zijn tussen tijdstip t1 en tijdstip t2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat bij een omhoog gericht elektrisch veld een omlaag gerichte elektrische kracht op het plasmon werkt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat het plasmon van tijdstip t1 naar tijdstip t2 omlaag beweegt",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- De metaalionen zijn veel zwaarder en trager dan de elektronen. / De\nmetaalionen zitten vast in het rooster.\n- De positieve en negatieve ladingen die ontstaan zijn door de\nladingsscheiding trekken elkaar aan, waardoor de elektronen steeds\nweer naar de evenwichtsstand teruggaan.\n- Bij een naar rechts bewegende golf passeert tussen tijdstip t1 en\ntijdstip t2 een omhoog gericht elektrisch veld. Er werkt dus tussen\ntijdstip t1 en tijdstip t2 een omlaag gerichte elektrische kracht op het\nplasmon. Dit komt overeen met de figuur: het plasmon beweegt tussen\ntijdstip t1 en tijdstip t2 omlaag.\nOpmerking\nAls de kandidaat juist redeneert vanuit één grafiek op tijdstip t1 of\ntijdstip t2, dit goed rekenen.\nVW-1023-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-2-q09",
+      "exam_id": "vwo-natuurkunde-2021-2",
+      "question_number": 9,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "frequentie",
+        "resonantie",
+        "veer"
+      ],
+      "group_title": "Beker van Lycurgus",
+      "intro_text": "De absorptiepiek in figuur 2 is het gevolg van resonantie. De sterkste\nabsorptie van licht vindt plaats als de eigenfrequentie van het plasmon\novereenkomt met de frequentie van het licht dat erop valt. Het\nplasmonmodel is vergelijkbaar met een massa-veersysteem waarbij de\nelektrische kracht de rol van veerkracht heeft. Voor de\nresonantiefrequentie van het plasmonmodel geldt:\nne f 2\nf res = k (1)\n m\nHierin is:\n- fres de frequentie waarbij resonantie optreedt in Hz\n- n het aantal geleidingselektronen per m3\n- e de lading van het elektron in C\n- f de constante (in de wet) van Coulomb in Nm2C-2\n- m de massa van een elektron in kg\n- k een constante",
+      "question_text": "Leid af of k een eenheid heeft.\nVW-1023-a-o\nGoud bevat één geleidingselektron per ion.\nVoor goud geldt: n = 5,90 10 × 28 m - 3.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van de juiste eenheden voor fres, n, e, f en m",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat N = kg m s- 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de afleiding en consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nUit formule (1) volgt voor de eenheid van k:\n f  s - 1 s - 1\n =  res  = =.\nk\n 2  1 1\nne f  m - 3 C Nm C 2 2 - 2  2  Nm - 1  2\n \n  m     \n   kg   kg \ns - 1 s - 1\nInvullen van N = kg m s- 2 geeft:  k = =.\n1 s - 1\n kg m s - 2 m - 1  2\n \n kg \nDe constante k heeft dus geen eenheid.\nOpmerking\nAls de kandidaat bij een verkeerd gekozen eenheid voor een grootheid in\nformule (1) consequent de afleiding completeert, kan het derde scorepunt\nnog worden toegekend.\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 9, moet de derde deelscore • completeren van de afleiding en consequente conclusie 1 vervangen worden door: • completeren van de afleiding (en consequente conclusie) 1 Toelichting: Een expliciete conclusie is niet nodig, mits aan de consequent afgeleide eenheid ook te zien is of k dimensieloos is of niet. Dat kan overigens alleen als de leerling het inzicht van de tweede deelscore heeft laten zien. en Op pagina 13,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-2-q10",
+      "exam_id": "vwo-natuurkunde-2021-2",
+      "question_number": 10,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "massa"
+      ],
+      "group_title": "Beker van Lycurgus",
+      "intro_text": null,
+      "question_text": "Toon dat aan.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat n = en opzoeken ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat m at = A u en opzoeken A ×",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nOmdat elk ion maar één geleidingselektron heeft, is n gelijk aan het aantal\n\natomen per m3, dus n =.\nm at\nEr geldt: m = 197,0 1,661 10 × × - 27 = 3,272 10 × - 25 kg.\nat\n 19,3 10 × 3\nDit geeft: n = = = 5,90 10 × 28 m - 3 \nm 3,272 10 × - 25\nat\n\nm at\nOpmerking\nAls de kandidaat voor de massa van een goudatoom neemt 3,3 10 × - 25 kg (uit\ntabel 6A van Binas), dit goed rekenen. Dan wordt het antwoord\n5,85 10 × 28 m - 3.\nVW-1023-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-2-q11",
+      "exam_id": "vwo-natuurkunde-2021-2",
+      "question_number": 11,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "absorptie"
+      ],
+      "group_title": "Beker van Lycurgus",
+      "intro_text": "De constante k hangt onder andere af van de grootte en de vorm van het\nnanodeeltje.",
+      "question_text": "Bepaal met behulp van formule (1) de waarde van de constante k die\nhoort bij de absorptiepiek in figuur 2.\nVW-1023-a-o",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "aflezen van de golflengte van de absorptiepiek (met een marge van 5 nm)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van c = f  voor het omrekenen van golflengte naar frequentie / opzoeken met welke frequentie de golflengte overeenkomt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van formule (1) en opzoeken van e, f en m",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Uitkomst: k = 0,262\nvoorbeeld van een bepaling:\nDe absorptiepiek in figuur 2 zit bij 5,25 10 nm. × 2\nc 2,998 10 × 8\nUit c = f  volgt dat f = = = 5,710 10 × 14 Hz.\nres  5,25 10 × - 7\nInvullen in formule (1) geeft:\n28 - 19 2 9\n5,90 10 × ×  1,602 10 ×  × 8,988 10 ×\n5,710 10 × 14 = k = k × 2,181 10, × 15\n× 9,109 10 × - 31\ndus:\n5,710 10 × 14\nk = = 0,262.\n2,181 10 × 15\nOpmerking\nAls de kandidaat bij vraag 9 een eenheid voor k bepaald heeft en deze hier\nopnieuw gebruikt, dit niet aanrekenen.\nVW-1023-a-c\nVraag Antwoord Scores\nSPECT-scan bij parkinson",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-2-q12",
+      "exam_id": "vwo-natuurkunde-2021-2",
+      "question_number": 12,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "verval",
+        "foton",
+        "gamma"
+      ],
+      "group_title": "SPECT-scan bij parkinson",
+      "intro_text": "Bij de SPECT-scan figuur 1\n(Single Photon Emission\nComputer Tomography)\nworden tracers gebruikt die\nzich ophopen in de cellen\ndie bestudeerd worden.\nMet een SPECT-scanner\n(zie figuur 1) kan parkinson\naangetoond worden. Dit is\neen hersenaandoening\nwaarbij bewegingsklachten\noptreden.\nAls tracer wordt vaak een\nverbinding met jood-123\ngebruikt, dat vervalt onder\nuitzending van een γ-foton.\nOm jood-123 te maken wordt telluur-123 beschoten met protonen.",
+      "question_text": "Geef hiervan de reactievergelijking.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2021-2/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Te-123 en een proton links van de pijl en I-123 rechts van de pijl",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "een neutron rechts van de pijl (mits verkregen via kloppende atoomnummers)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "aantal nucleonen links en rechts gelijk",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n123 Te + 1 p  123 I + 1 n\n52 1 53 0\nOpmerking\nAls de kandidaat extra deeltjes in de vergelijking heeft opgenomen,\nmaximaal twee scorepunten toekennen.\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 12, moet Opmerking Als de kandidaat extra deeltjes in de vergelijking heeft opgenomen, maximaal twee scorepunten toekennen. vervangen worden door: Opmerking Als de kandidaat extra deeltjes, anders dan een gammadeeltje, in de vergelijking heeft opgenomen, maximaal twee scorepunten toekennen. en Op pagina 18,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-2-q13",
+      "exam_id": "vwo-natuurkunde-2021-2",
+      "question_number": 13,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "verval",
+        "halveringstijd",
+        "kern"
+      ],
+      "group_title": "SPECT-scan bij parkinson",
+      "intro_text": "Een jood-123-kern vervalt met een halveringstijd van 13,2 h.\nHet jood-123 wordt 24 uur vóór gebruik geproduceerd.",
+      "question_text": "Bereken welk percentage van het geproduceerde jood-123 na 24 uur\nvervallen is.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van N = N 0   2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: percentage = 72(%)\nvoorbeeld van een berekening:\nt\n 1  t 1\nEr geldt: N = N 0   2. Het percentage overgebleven jood volgt dus\n 2 \nt\nN  1  t 1\nuit: =  2.\nN 0  2 \nt 24\nN  1  t 1  1  13,2\nInvullen van t 1 = 13,2 h geeft: =   2 =   = 0,284 = 28,4%.\n2 N 0  2   2 \nDus vervallen is 100 - 28,4 = 72%.\nt\n 1  t 1\n 2 \nVW-1023-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-2-q14",
+      "exam_id": "vwo-natuurkunde-2021-2",
+      "question_number": 14,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "energie"
+      ],
+      "group_title": "SPECT-scan bij parkinson",
+      "intro_text": "Het γ-foton dat wordt uitgezonden heeft een energie van 160 keV.",
+      "question_text": "Bereken de golflengte van het γ-foton in vacuüm.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van E =hc",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "opzoeken van h en c",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekenen van keV naar J",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst:  = 7,75 10 × - 12 m\nvoorbeeld van een berekening:\nVoor de fotonenergie geldt: E = 160 10 1,602 10 × 3 × × - 19 = 2,563 10 × - 14 J.\n6,626 10 × - 34 × 2,998 10 × 8\nEr geldt: E =hc. Invullen geeft: 2,563 10 × - 14 =.\nf  \nDit geeft:  = 7,75 10 × - 12 m.\nf ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-2-q15",
+      "exam_id": "vwo-natuurkunde-2021-2",
+      "question_number": 15,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "massa",
+        "vermogen"
+      ],
+      "group_title": "SPECT-scan bij parkinson",
+      "intro_text": "Om de stralingsbelasting te verkleinen, moet de patiënt de blaas minstens\nvijf keer in 24 uur legen. In een vereenvoudigd model wordt aangenomen\ndat de patiënt (massa 70 kg) elke 4,8 uur het toilet bezoekt en elke keer\nhetzelfde percentage van de aanwezige jood-123-kernen uitscheidt. Dit\nnoemen we het verliespercentage. Het verloop van het totale door de\npatiënt geabsorbeerde stralingsvermogen P tegen de tijd is weergegeven\nin figuur 2 op de volgende bladzijde.\nFiguur 2 staat ook op de uitwerkbijlage.\nVW-1023-a-o\nfiguur 2\nUit deze grafiek is het verliespercentage af te leiden dat gehanteerd is in\ndit model.",
+      "question_text": "Bepaal dit verliespercentage met behulp van de figuur op de\nuitwerkbijlage.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2021-2/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat het verliespercentage gekoppeld is aan een verticaal stuk in de grafiek",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "bepalen van de afname van het stralingsvermogen voor een verticaal stuk in de grafiek",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: percentage = 22(%) (met een marge van 3(%))\nvoorbeeld van een bepaling:\nHet stralingsvermogen is evenredig met het aantal aanwezige deeltjes.\nOp t = 4,8 h vindt deze verschuiving plaats: P = 3,7 μW  2,9 μW.\nDit is een afname gelijk aan 3,7 - 2,9\n= 0,22 = 22%.\n3,7\nVW-1023-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-2-q16",
+      "exam_id": "vwo-natuurkunde-2021-2",
+      "question_number": 16,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "straling",
+        "dosis"
+      ],
+      "group_title": "SPECT-scan bij parkinson",
+      "intro_text": null,
+      "question_text": "Bepaal de geabsorbeerde stralingsdosis na 50 uur met behulp van de\nfiguur op de uitwerkbijlage.\nVW-1023-a-o\nPatiënten met parkinson hebben een tekort aan dopamine door een\nverminderd dopaminetransport. De tracer met jood-123 bindt zich\nspecifiek aan structuren in de hersenen die zorgen voor het\ndopaminetransport. In de figuren 3a en 3b zijn SPECT-scans te zien van\neen patiënt met parkinson en een patiënt zonder parkinson. Witte\ngebieden in de afbeeldingen tonen de hoogste stralingsintensiteit.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van D =E",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat E overeenkomt met de oppervlakte onder de grafiek",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "bepalen van E met een marge van 0,02 J",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: D = 2,8 mGy\nvoorbeeld van een bepaling:\nEr geldt: D =E,\nm met E de oppervlakte onder de kromme van figuur 2.\nDe oppervlakte onder de grafiek is ongeveer 21,5 hokje. Elk hokje komt\novereen met 0,5 10 × - 6 ×× 5 3600 = 9,0 10 × - 3 J.\nDit geeft: E = 21,5 9,0 10 × × - 3 = 0,19 J.\n0,19\nDus geldt: D = = 2,8 mGy.\n70\nm",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-2-q17",
+      "exam_id": "vwo-natuurkunde-2021-2",
+      "question_number": 17,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "straling"
+      ],
+      "group_title": "SPECT-scan bij parkinson",
+      "intro_text": "figuur 3a figuur 3b",
+      "question_text": "Leg uit welke figuur, 3a of 3b, hoort bij de patiënt met parkinson.\nVW-1023-a-o",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2021-2/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat goed functionerende transportstructuren een sterk signaal in de SPECT-scan opleveren",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nWitte gebieden tonen een hoge stralingsintensiteit en dus goed\nfunctionerende transportstructuren. De patiënt in figuur 3b heeft parkinson,\nwant de dopaminetransportstructuren zijn deels verdwenen.\nVW-1023-a-c\nVraag Antwoord Scores\nJoystick met Hall-sensor",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-2-q18",
+      "exam_id": "vwo-natuurkunde-2021-2",
+      "question_number": 18,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "beweging"
+      ],
+      "group_title": "Joystick met Hall-sensor",
+      "intro_text": "Een joystick kan worden gebruikt bij figuur 1\nhet gamen. Zie figuur 1.\nDe onderkant van de joystick bevat\ntwee beugels die draaibaar zijn: een\nvoor de beweging in de x-richting\n(naar links en rechts) en een voor de\nbeweging in de y-richting (naar voren\nen achteren).\nZie figuur 2.\nAls de joystick wordt bewogen,\ndraaien de asjes waaraan de beugels\nbevestigd zijn. Op deze asjes zit een\nmetalen lipje dat contact maakt met\neen weerstandsdraad in punt C.\nZie figuur 2, deze figuur is op schaal.\nfiguur 2\nDe weerstandsdraad heeft een weerstand van 100 kΩ, een lengte van\n14 cm en een soortelijke weerstand van 0,54 Ω m.",
+      "question_text": "Bereken de diameter van de weerstandsdraad.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2021-2/fig-p12-02.png",
+        "/exam-assets/vwo-natuurkunde-2021-2/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "RA",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van A = 1  d of van 2 A = r met 2 r = 1 d",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: d = 9,8 10 × - 4 m\nvoorbeeld van een berekening:\nEr geldt: RA.\n=\n  14 10 × - 2 × 0,54\nOmschrijven geeft: A = = = 7,56 10 × - 7 m. 2\nR 100 10 × 3\n4 7,56 10 × × - 7\nBovendien geldt: A = 1  d 2. Dit geeft: d = = 9,8 10 × - 4 m.\n4 \ngebruik van =\n4 2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-2-q19",
+      "exam_id": "vwo-natuurkunde-2021-2",
+      "question_number": 19,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "weerstand",
+        "veld"
+      ],
+      "group_title": "Joystick met Hall-sensor",
+      "intro_text": "De spanning tussen A en B is 5,0 V. De spanning tussen A en C wordt\ngemeten. Op deze manier is de stand van de joystick in de x-richting te\nbepalen.",
+      "question_text": "Bepaal met behulp van figuur 2 de spanning tussen A en C.\nVW-1023-a-o\nDeze manier van positie bepalen heeft figuur 3\nhet nadeel dat het contactpunt met de\nweerstandsdraad gevoelig is voor slijtage\nen vuil. Een manier om contactloos de\nstand van de joystick te detecteren, is\ndoor gebruik te maken van een\nzogenaamde Hall-sensor. Daarvoor wordt\nde weerstandsdraad weggehaald en\nwordt op het asje een hoefijzermagneet\nbevestigd. Als de joystick beweegt, draait\nde hoefijzermagneet om de Hall-sensor\nheen. Zie figuur 3.\nDe Hall-sensor bevindt zich dus in het\nhomogene veld van de magneet.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2021-2/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht in de spanningswet van een serieschakeling",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: U = 3,3 V (met een marge van 0,2 V)\nvoorbeeld van een bepaling:\nHet punt C zit op twee derde van de booglengte AB. Dit geeft voor de\nspanning tussen A en C: U AC = 0,667 5,0 × = 3,3 V.\nVW-1023-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-2-q20",
+      "exam_id": "vwo-natuurkunde-2021-2",
+      "question_number": 20,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "lorentzkracht",
+        "elektron"
+      ],
+      "group_title": "Joystick met Hall-sensor",
+      "intro_text": "De Hall-sensor bevat een geleidende strip waar geleidingselektronen vrij\ndoorheen kunnen bewegen. Er loopt een stroom I door de Hall-sensor.\nZie figuur 4. De bron die deze stroom levert, staat niet aangegeven in de\ntekening. Het homogene magneetveld staat in deze figuur loodrecht op de\nstrip in de aangegeven richting.\nfiguur 4\nDoor de lorentzkracht op de elektronen bewegen de elektronen naar de\nzijkant van de strip. Daardoor ontstaat aan de ene kant een negatieve\nlading en aan de andere kant een positieve lading. Deze ladingsverdeling\nveroorzaakt een elektrisch veld EHall in de strip. Dit geeft over de breedte\nvan de strip een spanning die de Hall-spanning U Hall genoemd wordt.\nEen bovenaanzicht van de strip is getekend in figuur 5. Op de\nuitwerkbijlage staat ook een bovenaanzicht van de strip getekend.\nfiguur 5\nVW-1023-a-o",
+      "question_text": "Voer de volgende opdrachten uit in de figuur op de uitwerkbijlage:\n- Leg uit waar de negatieve lading ontstaat en waar de positieve lading\nontstaat en geef dit aan in de witte cirkels.\n- Geef met een pijl de richting van het elektrisch veld EHall aan.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2021-2/worksheet-q20.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat F omhoog wijst L",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "aangeven van de negatieve lading aan de zijde waar de lorentzkracht naartoe werkt en van de positieve lading aan de andere zijde",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "tekenen van de richting van het elektrisch veld van plus naar min",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nMet een richtingsregel is te vinden dat de lorentzkracht naar boven staat.\nDus zitten de elektronen aan de bovenkant en zit de positieve lading aan de\nonderkant. De richting van het elektrisch veld gaat van plus naar min, dus is\nhet elektrisch veld naar boven gericht.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-2-q21",
+      "exam_id": "vwo-natuurkunde-2021-2",
+      "question_number": 21,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "lorentzkracht",
+        "elektron"
+      ],
+      "group_title": "Joystick met Hall-sensor",
+      "intro_text": "Op een gegeven moment is de elektrische kracht op de elektronen als\ngevolg van het elektrisch veld EHall even groot als de lorentzkracht op de\nelektronen.\nVoor de Hall-spanning geldt dan: U Hall = Bbv (1)\nU\nVoor een elektrisch veld geldt: E = (2)\nx\nHierin is:\n- UHall de Hall-spanning in V\n- B de grootte van het magneetveld in T\n- b de breedte van de strip in m\n- v de driftsnelheid (gemiddelde snelheid in de lengterichting\nvan de strip) van de elektronen in m s- 1\n- E de elektrische veldsterkte in V m- 1\n- U de spanning in V\n- x de afstand waarover de spanning staat in m",
+      "question_text": "Leid formule (1) voor de Hall-spanning af met behulp van formule (2) en\nformules uit een tabellenboek.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2021-2/fig-p14-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van F L = Bqv en F el = qE",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van E =U",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat U = U Hall als Δ = x b",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de afleiding",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nU U Hall\nF L = F el  Bqv = qE  Bv = E = =  U Hall = Bbv\n x b\nΔ x\nVW-1023-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-2-q22",
+      "exam_id": "vwo-natuurkunde-2021-2",
+      "question_number": 22,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "lorentzkracht",
+        "veld"
+      ],
+      "group_title": "Joystick met Hall-sensor",
+      "intro_text": "Als de joystick met het asje draait, staat het magneetveld niet meer\nloodrecht op de Hall-sensor. Daardoor verandert UHall.\nIn figuur 6 is schematisch de stand van de magneet ten opzichte van de\nHall-sensor getekend wanneer de joystick recht omhoog staat. We\nnoemen deze stand 0°. Als de joystick naar links beweegt, kan hij tot –90°\ndraaien. Als hij naar rechts beweegt, kan hij tot 90° draaien.\nfiguur 6\nVW-1023-a-o\nIn figuur 7 staan vier grafieken van UHall als functie van de stand van de\njoystick.\nfiguur 7",
+      "question_text": "Leg uit welke grafiek (I, II, III of IV) UHall als functie van de hoek juist\nweergeeft.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2021-2/fig-p15-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de Hall-spanning bij een hoek van –90⁰ en 90⁰ het grootst is / inzicht dat bij 0⁰ geldt dat F L = 0 en dus U Hall = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat alleen (de component van) FL evenwijdig aan het Hall- plaatje bijdraagt aan de Hall-spanning",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe Hall-spanning is het grootst als het magneetveld loodrecht op het Hall-\nplaatje staat. Dat is dus bij –90⁰ en bij 90⁰. Figuur II en IV vallen dan af. De\nHall-spanning is evenredig aan de component van de lorentzkracht\nevenwijdig aan het Hall-plaatje en daarmee evenredig met de sinus van de\nhoek en dus niet met de hoek zelf. Dus is het figuur I.\nOpmerking\nAls de kandidaat redeneert vanuit de loodrechte component van het B-veld\nen concludeert dat deze component niet lineair verloopt, dit goed rekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-2-q23",
+      "exam_id": "vwo-natuurkunde-2021-2",
+      "question_number": 23,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "alfa",
+        "gamma"
+      ],
+      "group_title": "Joystick met Hall-sensor",
+      "intro_text": "De sterkte van de gebruikte magneet is ongeveer 0,1 T.",
+      "question_text": "Kies de beste schatting van de orde van grootte van de driftsnelheid zoals\ngebruikt in formule (1). Licht je antwoord toe.\na 10-3 m s- 1\nb 10 m s- 1\nc 103 m s- 1\nd de lichtsnelheid\nVW-1023-a-o einde ",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "schatten van de (orde van) grootte van b op 1 10 × - 3 m tot 1 10 × - 2 m",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "aflezen van de (orde van) grootte van de Hall-spanning",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van U Hall = Bbv en consequente keuze",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe grootte van B is in de orde van 0,1 T.\nDe grootte van de Hall-spanning is in de orde van 1 10 × - 6 V.\nDe grootte van b is in de orde van 1 10 × - 2 m.\nDus is de grootte van de snelheid in de orde van 10 - 3 m s -. 1\nAntwoord a.\nVW-1023-a-c\n5 Aanleveren scores\nVerwerk per examinator in de applicatie Wolf:\n- de scores van de alfabetisch eerste vijf kandidaten voor wie het tweede-tijdvak-\nexamen de eerste afname is én\n- de scores van alle herkansende kandidaten.\nCito gebruikt beide gegevens voor de analyse van de examens. Om de gegevens voor\ndit doel met Cito uit te wisselen dient u ze uiterlijk op 28 juni te accorderen.\nOok na 28 juni kunt u nog tot en met 1 juli gegevens voor Cito accorderen. Deze\ngegevens worden niet meer meegenomen in de hierboven genoemde analyses, maar\nworden wel meegenomen bij het genereren van de groepsrapportage.\nNa accordering voor Cito kunt u in Wolf de gegevens nog wijzigen om ze vervolgens vrij\nte geven voor het overleg met de externe corrector. Deze optie is relevant als u Wolf\nook gebruikt voor uitwisseling van de gegevens met de externe corrector.\nderde tijdvak\nOok in het derde tijdvak wordt de normering mede gebaseerd op door kandidaten\nbehaalde scores. Wissel te zijner tijd ook voor al uw derde-tijdvak-kandidaten de scores\nuit met Cito via Wolf. Dit geldt niet voor de aangewezen vakken.\nVW-1023-a-c einde \naanvulling op het correctievoorschrift 2021-2\nnatuurkunde vwo\nCentraal examen vwo\nTijdvak 2\nCorrectievoorschrift\nAan de secretarissen van het eindexamen van de scholen voor vwo,\nBij het centraal examen natuurkunde vwo:\nOp pagina 7, bij vraag 3, moet de volgende Opmerking worden toegevoegd:\nOpmerking\nAls de kandidaat het tijdstip horend bij het laagste punt in het (x,t)-diagram\nnoteert in plaats van dit in de figuur aan te geven, dit niet aanrekenen.\nen\nOp pagina 10, bij vraag 7, moet\nOpmerking\nAls de kandidaat in zijn antwoord geen gebruik maakt van figuur 2, geen\nscorepunten toekennen.\nvervangen worden door:\nOpmerking\nAls de eerste deelscore niet toegekend kan worden, dan kunnen de tweede en\nde derde ook niet toegekend worden.\nToelichting:\nDe functie van de opmerking is om te benadrukken dat de tweede en derde deelscore\nafhangen van de eerste. Uit de oorspronkelijke opmerking kan echter worden\nopgemaakt dat de figuur expliciet benoemd moet worden, wat niet het geval is. Het\nbehalen van de eerste deelscore impliceert het gebruik van figuur 2.\nen\nOp pagina 11, bij vraag 9, moet de derde deelscore\n- completeren van de afleiding en consequente conclusie (1p)\nvervangen worden door:\n- completeren van de afleiding (en consequente conclusie) (1p)\nToelichting:\nEen expliciete conclusie is niet nodig, mits aan de consequent afgeleide eenheid ook te\nzien is of k dimensieloos is of niet. Dat kan overigens alleen als de leerling het inzicht\nvan de tweede deelscore heeft laten zien.\nen\nOp pagina 13, bij vraag 12, moet\nOpmerking\nAls de kandidaat extra deeltjes in de vergelijking heeft opgenomen,\nmaximaal twee scorepunten toekennen.\nvervangen worden door:\nOpmerking\nAls de kandidaat extra deeltjes, anders dan een gammadeeltje, in de\nvergelijking heeft opgenomen, maximaal twee scorepunten toekennen.\nen\nOp pagina 18, bij vraag 23, moet\nvoorbeeld van een antwoord:\nDe grootte van B is in de orde van 0,1 T.\nDe grootte van de Hall-spanning is in de orde van 1 10 × - 6 V.\nDe grootte van b is in de orde van 1 10 × - 2 m.\nDus is de grootte van de snelheid in de orde van 10 - 3 m s -. 1\nAntwoord a.\n- schatten van de (orde van) grootte van b op 1 10 × - 3 m tot 1 10 × - 2 m (1p)\n- aflezen van de (orde van) grootte van de Hall-spanning (1p)\n- gebruik van U Hall = Bbv en consequente keuze (1p)\nvervangen worden door:\nvoorbeeld van een antwoord:\nDe grootte van B is in de orde van 10 - 1 T.\nDe grootte van de Hall-spanning is in de orde van 10 - 6 V.\nDe grootte van b is in de orde van 10 - 2 m.\nDus is de grootte van de snelheid in de orde van 10 - 3 m s -. 1\nAntwoord a.\n- schatten van de orde van grootte van b op 10 - 3 m of 10 - 2 m (1p)\n- aflezen van de orde van grootte van de Hall-spanning (1p)\n- gebruik van U Hall = Bbv en consequente keuze (1p)\nToelichting:\nAls de kandidaat de groottes van de verschillende grootheden heeft bepaald / geschat\nin plaats van de ordes van grootte, kan dit beoordeeld worden aan de hand van de\nalgemene regel 3.3.\nIk verzoek u dit bericht door te geven aan de correctoren natuurkunde vwo.\nNamens het College voor Toetsen en Examens,\ndrs. P.J.J. Hendrikse,\nvoorzitter\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 23, moet voorbeeld van een antwoord: De grootte van B is in de orde van 0,1 T. De grootte van de Hall-spanning is in de orde van 6 1 10 V. - × De grootte van b is in de orde van 2 1 10 m. - × Dus is de grootte van de snelheid in de orde van 3 1 10 m s - -. Antwoord a. • schatten van de (orde van) grootte van b op 3 1 10 m - × tot 2 1 10 m - × 1 • aflezen van de (orde van) grootte van de Hall-spanning 1 • gebruik van Hall = U Bbv en consequente keuze 1 vervangen worden door: VW-1023-a-21-2-c-A voorbeeld van een antwoord: De grootte van B is in de orde van 1 10 T -. De grootte van de",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q3: bij vraag 3, moet de volgende Opmerking worden toegevoegd: Opmerking Als de kandidaat het tijdstip horend bij het laagste punt in het (x,t)-",
+    "aanvulling aanvulling.pdf q7: bij vraag 7, moet Opmerking Als de kandidaat in zijn antwoord geen gebruik maakt van figuur 2, geen scorepunten toekennen. vervangen worden ",
+    "aanvulling aanvulling.pdf q9: bij vraag 9, moet de derde deelscore • completeren van de afleiding en consequente conclusie 1 vervangen worden door: • completeren van de a",
+    "aanvulling aanvulling.pdf q12: bij vraag 12, moet Opmerking Als de kandidaat extra deeltjes in de vergelijking heeft opgenomen, maximaal twee scorepunten toekennen. vervan",
+    "aanvulling aanvulling.pdf q23: bij vraag 23, moet voorbeeld van een antwoord: De grootte van B is in de orde van 0,1 T. De grootte van de Hall-spanning is in de orde van 6"
+  ]
+}

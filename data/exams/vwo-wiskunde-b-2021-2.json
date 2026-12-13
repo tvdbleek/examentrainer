@@ -1,0 +1,823 @@
+{
+  "id": "vwo-wiskunde-b-2021-2",
+  "subject": "Wiskunde B",
+  "year": 2021,
+  "period": 2,
+  "title": "VWO Wiskunde B 2021 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 2.1,
+  "max_points": 72,
+  "source_url": "https://www.examenblad.nl/2021/vwo/vakken/exacte-vakken/wiskunde-b-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-b-2021-2-q01",
+      "exam_id": "vwo-wiskunde-b-2021-2",
+      "question_number": 1,
+      "subject": "Wiskunde B",
+      "topic": "Differentiaalrekening",
+      "subtopics": [
+        "raaklijn",
+        "helling"
+      ],
+      "group_title": "Kromme K",
+      "intro_text": "De kromme K is gegeven door de figuur\nbewegingsvergelijkingen:\n x t ( ) = cos ( ) 3 t\n met 0  t 1 \n= 3 2\n y t ( ) sin ( ) t\nIn de figuur is kromme K getekend. Ook is\nvoor een waarde van t in het bijbehorende\npunt van K de raaklijn aan K getekend.\nDe helling in het punt ( ( ), ( )) x t y t van K\nsin( ) t\nkan worden berekend met: -\ncos( ) t",
+      "question_text": "Bewijs dit.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2021-2/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "x' t ( ) =- 3cos ( ) sin( ) 2 t × t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "y' t ( ) = 3sin ( ) cos( ) 2 t × t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De helling is = en de verdere herleiding tot x' t ( ) - 3cos ( ) sin( ) 2 t × t y' t ( ) sin( ) t =-",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "y' t ( ) 3sin ( ) cos( ) 2 t × t\nx' t ( ) cos( ) t",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2021-2-q02",
+      "exam_id": "vwo-wiskunde-b-2021-2",
+      "question_number": 2,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "sin",
+        "cos"
+      ],
+      "group_title": "Kromme K",
+      "intro_text": "Een vergelijking van de raaklijn in het punt  x t ( ), y t ( )  van K is:\nsin( ) t\ny =- x + sin( ) t\ncos( ) t",
+      "question_text": "Bewijs dat deze vergelijking juist is.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een vergelijking van de raaklijn is y =- x + b en gaat door cos( ) t  cos ( ), sin ( ) 3 t 3 t ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft: b = sin ( ) 3 t + sin( ) cos ( ) t × 2 t = sin( ) t ×  sin ( ) 2 t + cos ( ) 2 t ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "cos ( ) 2 t + sin ( ) 2 t = geeft 1 b = sin( ) t (dus is de vergelijking juist)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "sin( ) t\nof\n- cos ( )t invullen in de vergelijking geeft: 3\nsin( ) cos ( ) t 3 2\ny =- × t + sin( ) t =- sin( ) cos ( ) t × t + sin( ) t 1\ncos( ) t\n- cos ( ) 2 t =- 1 sin ( ) 2 t geeft y =- sin( ) 1 sin ( ) t  - 2 t  + sin( ) t (1p)\n- Dit is gelijk aan sin ( )t (dus ligt  3 cos ( ), sin ( ) 3 t 3 t  op de lijn) (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2021-2-q03",
+      "exam_id": "vwo-wiskunde-b-2021-2",
+      "question_number": 3,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "sin",
+        "cos",
+        "tan"
+      ],
+      "group_title": "Kromme K",
+      "intro_text": "De raaklijn snijdt de x-as in punt A en de y-as in punt B.",
+      "question_text": "Bewijs dat de lengte van het lijnstuk AB constant is.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Raaklijn snijden met de y-as geeft y B = sin( ) t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Raaklijn snijden met de x-as: - A + sin( ) t = 0 geeft x A = cos( ) t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De lengte van het lijnstuk AB is sin ( ) 2 t + cos ( ) 2 t = 1",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "sin( ) t x\ncos( ) t\nVraag Antwoord Scores\nVectoren spiegelen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2021-2-q04",
+      "exam_id": "vwo-wiskunde-b-2021-2",
+      "question_number": 4,
+      "subject": "Wiskunde B",
+      "topic": "Vectoren",
+      "subtopics": [
+        "vector"
+      ],
+      "group_title": "Vectoren spiegelen",
+      "intro_text": "Wanneer een vector in een lijn wordt gespiegeld, wordt zowel het\nbeginpunt als het eindpunt van de vector in die lijn gespiegeld.\nHet resultaat is een nieuwe vector die het gespiegelde beginpunt en het\ngespiegelde eindpunt verbindt.\nfiguur 1\nIn figuur 1 is een voorbeeld weergegeven. \nDaarin wordt vector AB, met A 1,1 en \nB 2, 3, gespiegeld in de lijn met vergelijking \n\nx = 3. Het spiegelbeeld is dan vector CD,\nmet C 5,1 en D  4, 3. \n\nGegeven is punt F 7, 2 en vector OF .\n \nVector OF wordt in de x-as gespiegeld. Het spiegelbeeld is vector OG.\n   7 \nVoor één bepaalde combinatie van p en q geldt p OF × + q OG × = .\n - 3 ",
+      "question_text": "Bereken exact deze waarden van p en q.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2021-2/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "OG = ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "p OF × + q OG × = ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": " exact kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "p =- 1 en q = 5",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "  7 \n - 2 \n   7 p + 7 q \n 2 p - 2 q \nBeschrijven hoe het stelsel 7  p + 7 q = 7\n 2 p - 2 q =- 3\n4 4",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2021-2-q05",
+      "exam_id": "vwo-wiskunde-b-2021-2",
+      "question_number": 5,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "snijpunt"
+      ],
+      "group_title": "Vectoren spiegelen",
+      "intro_text": " x  3\nOok is gegeven de lijn k met vectorvoorstelling  =× t .\n y  4\nZie figuur 2.\n figuur 2\nVector OF wordt gespiegeld in lijn k.",
+      "question_text": "Onderzoek met algebraïsche berekeningen \nof het spiegelbeeld van OF links of rechts\nvan de y-as ligt.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2021-2/fig-p04-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Als S de loodrechte projectie van F op k is, dan is   =  +× s    y   2  - 3  een vectorvoorstelling van de lijn door F en S",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": " +× s   =× t ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oplossing van dit stelsel is s =- 22 (en t = 29 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus x = 3 12",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit is minder dan de helft van x F = 7 , dus ligt het spiegelbeeld links van de y-as",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": " x   7  4 \nS ligt op k en op de lijn door F en S, dus 7   4   3\n 2  - 3   4\n25 25\nS 25\nof\n- Een vergelijking van k is y = 4 x (1p)\n3\n- Een vergelijking van de lijn loodrecht op k en door F is\ny =- 3 4 ( x - 7) + 2 1\n- De x-coördinaat van het snijpunt S kan worden berekend met\n4 x =- 3 4 ( x - 7) + 2 1\n3\n- Dit geeft x = 3 12 (1p)\nS 25\n- x = x - × 2  x - x  =- 1 (of: x = x -  x - x  =- 1 ) (met F' het\nF' F F S 25 F' S F S 25\neindpunt van het spiegelbeeld) en dus ligt het spiegelbeeld links van de\ny-as 1\nof\nVraag Antwoord Scores\n\n- Voor de hoek  tussen OF en lijn k geldt\n 3 7\n ×\n 4 2\ncos( ) = ( = 0,796... ) 1\n 3 7\n ×\n 4 2\n- Hieruit volgt = 37,1...  (1p)\n 3 0\n ×\n 4 1\n- Voor de hoek  tussen k en de y-as geldt cos( ) = ( = 0,8 ) (1p)\n 3 0\n ×\n 4 1\n- Hieruit volgt = 36,8...  (1p)\n- Omdat  (en bij spiegeling de hoek tussen de vector en lijn k gelijk\nblijft) ligt het spiegelbeeld links van de y-as 1\nof\n\n- Voor de hoek  tussen OF en de x-as geldt tan(  ) = 2 (1p)\n1 1 7\n- Voor de hoek  tussen lijn k en de x-as geldt tan(  ) = 4, dus\n2 2 3\n=- = 2 1 37,1...  1\n- Voor de hoek  tussen k en de y-as geldt tan( ) = 3 (of = 90 - ) (1p)\n4 2\n- Hieruit volgt = 36,8...  (1p)\n- Omdat  (en bij spiegeling de hoek tussen de vector en lijn k gelijk\nblijft) ligt het spiegelbeeld links van de y-as 1\nof\n\n- Voor de hoek  tussen OF en de x-as geldt tan(  ) = 2 (1p)\n1 1 7\n- Voor de hoek  tussen lijn k en de x-as geldt tan(  ) = 4, dus\n2 2 3\n=- = 2 1 37,1...  1\n- De hoek van de gespiegelde vector met de x-as is + 2 (1p)\n- Deze hoek is 53,1... + 37,1... = 90,...( )  (1p)\n- Dit is meer dan 90 ( ) dus ligt de gespiegelde vector links van de y-as (1p)\nVraag Antwoord Scores\nRaaklijnen bij een vierdegraadsfunctie",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2021-2-q06",
+      "exam_id": "vwo-wiskunde-b-2021-2",
+      "question_number": 6,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "snijpunt"
+      ],
+      "group_title": "Raaklijnen bij een vierdegraadsfunctie",
+      "intro_text": "De functie pf is gegeven door: figuur 1\n( ) x = 1 x 4 - x 3 + px\npf 4\nDe lijn k heeft vergelijking y = px.\nLijn k raakt de grafiek van pf voor iedere\nwaarde van p in de oorsprong.\nDe lijn l is de raaklijn aan de grafiek van pf\nin het punt A met x-coördinaat 2.\nLijn l snijdt de y-as voor elke waarde van p\nin het punt B 0, 4. \nPunt M is het snijpunt van lijn k en lijn l.\nIn figuur 1 is de grafiek van pf\nweergegeven voor een waarde van p.\nDe raaklijnen k en l zijn gestippeld\nweergegeven.",
+      "question_text": "Bewijs dat M het midden is van lijnstuk AB.\nfiguur 2\nDe lijn k en de grafiek van pf sluiten een\nvlakdeel V in. In figuur 2 is voor een\nwaarde van p vlakdeel V grijs\nweergegeven.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2021-2/fig-p05-02.png",
+        "/exam-assets/vwo-wiskunde-b-2021-2/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "pf ' x ( ) = x 3 - 3 x 2 + p",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "pf ' (2) = p - 4 dus een vergelijking van l is y = ( p - 4) x + 4",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oplossing van de vergelijking px = ( p - 4) x + 4 is de x-coördinaat van M 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oplossing is (voor alle p) x = (en dus is M het midden van AB) 1",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- pf (2) = 2 p - 4 dus A 2, 2 p - 4  (1p)\n- Lijn l door A 2, 2 p - 4  en B 0, 4 heeft vergelijking  y = ( p - 4) x + 4 (1p)\n- De oplossing van de vergelijking px = ( p - 4) x + 4 is de x-coördinaat van M 1\n- De oplossing is (voor alle p) x = (en dus is M het midden van AB) 1 (1p)\nof\n- pf (2) = 2 p - 4 dus A 2, 2 p - 4  (1p)\n- Het midden van AB is  1, p  (1p)\n-  1, p ligt op de lijn door A en B en daarmee op lijn l  (1p)\n- p ×= 1 p dus  1, p ligt op k (en dus is het midden van AB het snijpunt \nvan k en l ) 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2021-2-q07",
+      "exam_id": "vwo-wiskunde-b-2021-2",
+      "question_number": 7,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie"
+      ],
+      "group_title": "Raaklijnen bij een vierdegraadsfunctie",
+      "intro_text": null,
+      "question_text": "Bereken exact de oppervlakte van V.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2021-2/fig-p05-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vergelijking 1 4 - x 3 + px = px moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oplossingen zijn x = 0 en x = 4",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oppervlakte van V is gelijk aan 4 4   px -  1 x 4 - x 3 + px   d x =   - 1 x 4 + x 3  d x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een primitieve van - 1 4 + x 3 is - 1 x 5 + 1 x 4",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oppervlakte van V is 12 4",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "4 x\n4 4\n0 0\n4 x 20 4\n5\nVraag Antwoord Scores\nBankenformules",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2021-2-q08",
+      "exam_id": "vwo-wiskunde-b-2021-2",
+      "question_number": 8,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "tan",
+        "verdubbeling"
+      ],
+      "group_title": "Bankenformules",
+      "intro_text": "Op een spaarrekening wordt een bedrag gestort. Het jaarlijkse\nrentepercentage op deze spaarrekening is constant. Hierdoor groeit het\nbedrag op de spaarrekening exponentieel. Voor de spaarder is het\ninteressant om te weten na hoeveel jaar het bedrag is verdubbeld.\nln(2)\nDe verdubbelingstijd is exact te berekenen met de formule T =.\nln 1  + p \n100\nHierin is T de verdubbelingstijd in jaren en p het jaarlijkse\nrentepercentage.",
+      "question_text": "Bewijs dat deze formule voor T correct is.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Bij groeipercentage p hoort groeifactor 1 + p",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Bij verdubbelingstijd T geldt  1 +  = 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "ln   1 +   = T × ln 1  + ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt T × ln 1 + = ln 2  dus T =",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "100\np T\n100\n p T  p\n 100  100\n p  ln(2)\n100 ln 1  + p \n100\nof\n- Uit g T = 2 volgt T = g log(2) (1p)\nln(2)\n- Dus T = (1p)\nln( ) g\n- Bij groeipercentage p hoort groeifactor ( g =) 1 + p (1p)\n100\nln(2)\n- Dus T = (1p)\nln 1  + p \n100",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2021-2-q09",
+      "exam_id": "vwo-wiskunde-b-2021-2",
+      "question_number": 9,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek"
+      ],
+      "group_title": "Bankenformules",
+      "intro_text": "Als je geen rekenmachine gebruikt, is de formule voor T onhandig.\nDaarom gebruiken bankmedewerkers, als zij de verdubbelingstijd willen\nweten, formules die de exacte verdubbelingstijd benaderen. Zulke\nformules noemen we bankenformules. Om zo’n bankenformule te vinden\nonderzoeken we eerst de noemer van de formule voor T. We bekijken dus\nde functie N gegeven door:\nN x = ( ) ln 1  + x  (met x  0 )\n100\nIn de figuur is de grafiek van N getekend. Ook is de raaklijn k aan de\ngrafiek van N in O getekend.\nfiguur\nEen vergelijking van k is y = 1 x. Als x  0 ligt de grafiek van N onder\n100\nlijn k. Verder geldt: als x groter wordt, dan wordt de verticale afstand\ntussen de grafiek van N en lijn k groter.",
+      "question_text": "Bewijs met behulp van differentiëren dat de verticale afstand tussen de\ngrafiek van N en lijn k inderdaad groter wordt als x groter wordt.\nVoor kleine positieve waarden van x ligt lijn k dicht bij de grafiek van N.\nJe kunt dus zeggen dat voor kleine positieve waarden van p geldt dat\nln 1  + p  ongeveer gelijk is aan 1\n100 100 p. Dan geldt dus:",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2021-2/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De formule voor de verticale afstand A tussen lijn k en de grafiek van f is A x ( ) = 1 x - ln 1  + x  (met x  0 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "A' x = ( ) 1 - 1 (of een gelijkwaardige uitdrukking)",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Een redenering waaruit volgt dat A' x  ( ) 0 (en dus wordt de verticale afstand groter)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "100 100\n100 100 + x\nof\n- De formule voor de verticale afstand A tussen lijn k en de grafiek van f\nis A x ( ) = 1 x - ln 1  + x  (met x  0 ) 1\n100 100\n- A' x = ( ) 1 - 1 (of een gelijkwaardige uitdrukking) (2p)\n100 100 + x\n1\n- A'' x = ( )  0 (en dus wordt de verticale afstand groter) (1p)\n(100 + x ) 2\nOpmerking\nVoor het tweede antwoordelement mogen uitsluitend 0 of 2 scorepunten\nworden toegekend.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2021-2-q10",
+      "exam_id": "vwo-wiskunde-b-2021-2",
+      "question_number": 10,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "grafiek"
+      ],
+      "group_title": "Bankenformules",
+      "intro_text": "ln(2) 100 ln(2) × 70\nT  ofwel T  \n1 p p p\n100\nDaarmee is een voorbeeld gevonden van een bankenformule: de exacte\nverdubbelingstijd T kan voor kleine positieve waarden van p benaderd\nworden door 70 p te berekenen. Deze benadering noemen we 1T.\nDe benadering met de formule T = 70 verschilt voor toenemende waarden\n1 p\nvan p steeds meer van de waarde volgens de exacte formule, waarmee\nde benadering dus steeds slechter wordt. Daarom wordt in de praktijk het\ngetal 70 in de teller aangepast als p groter wordt, bijvoorbeeld naar 72.\nDeze benadering noemen we T. 2\nIn de tabel wordt voor twee waarden van p de verdubbelingstijd in jaren\nvolgens de bankenformules T = 70 en T = 72 vergeleken met de\n1 p 2 p\nverdubbelingstijd volgens de exacte formule.\ntabel\nrentepercentage\np = 1,5 p = 5,5\nln(2)\nexacte formule T =\n + p  46,56 12,95\nln 1\n100\nbankenformule T = 70\n1 p 46,67 12,73\nbankenformule T = 72\n2 p 48,00 13,09\nIn de tabel is te zien dat voor p = 1,5 de bankenformule T = 70 een\n1 p\nbetere benadering geeft dan de bankenformule T = 72. In de tabel is ook\n2 p\nte zien dat voor p = 5,5 de benadering met T = 72 beter is dan met\n2 p\nT = 70.\n1 p\nVanaf een bepaald rentepercentage p geeft de formule T = 72 een betere\n2 p\nbenadering van de exacte verdubbelingstijd dan de formule T = 70.\n1 p",
+      "question_text": "Bereken dit rentepercentage p. Geef je eindantwoord in één decimaal.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2021-2/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het verschil tussen T en 1T is - (of - )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het verschil tussen T en T is p - (of - )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De vergelijking - = - moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft p = 4,9...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het gevraagde rentepercentage is 5,0",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "ln(2) 70 ln(2) 70\nln 1  + p  p ln 1  + p  p\n100 100\n72 ln(2) ln(2) 72\n2  p   + p  p\nln 1 + ln 1\n100 100\nln(2) 70 72 ln(2)\nln 1  + p  p p ln 1  + p \n100 100\nof\nln(2) 70 ln(2) 70\n- Het verschil tussen T en 1T is - (of - ) (1p)\nln 1  + p  p ln 1  + p  p\n100 100\n72 ln(2) ln(2) 72\n- Het verschil tussen T en T is p - (of - ) (1p)\n2  p   + p  p\nln 1 + ln 1\n100 100\n- Beschrijven hoe bovenstaande verschilformules in een tabel kunnen\nworden weergegeven 1\n- p = 4,9 geeft 0,203… respectievelijk 0,204… en p = 5,0 geeft 0,206…\nrespectievelijk 0,193… 1\n- Het gevraagde rentepercentage is 5,0 (1p)\nOpmerking\nAls in de verschilformules de termen zijn verwisseld, hiervoor geen\nscorepunten in mindering brengen.\nVraag Antwoord Scores\nTwee wortelgrafieken",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2021-2-q11",
+      "exam_id": "vwo-wiskunde-b-2021-2",
+      "question_number": 11,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek"
+      ],
+      "group_title": "Twee wortelgrafieken",
+      "intro_text": "De functies f en g zijn gegeven door f x ( ) = 2 x en ( ) g x = 2 x.\nOp de grafiek van f ligt het punt P p, 2 p. \nDe helling van de grafiek van f in P is gelijk aan 1.\np\nDe lijn door O en P snijdt de grafiek van g in het punt Q. Deze situatie is\nweergegeven in figuur 1.\nfiguur 1\nDe helling van de grafiek van g in punt Q is voor elke waarde van p gelijk\naan de helling van de grafiek van f in punt P.",
+      "question_text": "Bewijs dit.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2021-2/fig-p08-02.png",
+        "/exam-assets/vwo-wiskunde-b-2021-2/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "g' x ( ) = (of een gelijkwaardige uitdrukking)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De lijn door O en P heeft vergelijking y = x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor punt Q moet gelden 2 x = 2 x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dan volgt ( x = 0 of) 4 x = 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft x = 1 p",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "g' ( p ) = ( = ) (en dat is gelijk aan f ' p ) ( )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "1\n2 x\n2\np\np\np ×\nQ 2\n1 1 1\n2 2 × 1 p p\n2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2021-2-q12",
+      "exam_id": "vwo-wiskunde-b-2021-2",
+      "question_number": 12,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "grafiek"
+      ],
+      "group_title": "Twee wortelgrafieken",
+      "intro_text": "We kiezen nu p = 4. Punt R ligt op de grafiek van g recht onder punt P.\nDe raaklijnen in P en R snijden elkaar in het punt S - 4, 0 . Zie figuur 2.\nfiguur 2\nHet lijnstuk PR en de grafieken van f en g sluiten een vlakdeel in. Dit\nvlakdeel is in figuur 2 grijsgemaakt.",
+      "question_text": "Bereken exact de verhouding tussen de oppervlakte van dit vlakdeel en\nde oppervlakte van driehoek PRS.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2021-2/fig-p08-03.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De y-coördinaat van P is 4 en de y-coördinaat van R is 8 ( = 2 2 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oppervlakte van driehoek PRS is 1 2 8 ××  4 - 2 2  = 8 2  - 2 ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oppervlakte van het vlakdeel is   2 x - 2 x  d x 0 4 (of   2 - 2  x d x )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een primitieve van 2 x - 2 x is 4 x x - 2 x 2 x (of  2 3 2 - 2 x x  )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oppervlakte van het vlakdeel is 32 - 16 2 (of 16 3 2  - 2  )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De verhouding tussen de oppervlakte van het vlakdeel en de oppervlakte van driehoek PRS is 2 : 3 (of een gelijkwaardige verhouding) (of: de oppervlakte van driehoek PRS is 1,5 keer zo groot als de oppervlakte van het vlakdeel)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "4\n0\n3 3\n3 3\nVraag Antwoord Scores\nAsymptoten en raaklijnen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2021-2-q13",
+      "exam_id": "vwo-wiskunde-b-2021-2",
+      "question_number": 13,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "asymptoot"
+      ],
+      "group_title": "Asymptoten en raaklijnen",
+      "intro_text": "- 1\nDe functie f is gegeven door f x ( ) = e x.\nIn figuur 1 is de grafiek van f weergegeven.\nfiguur 1\nDe grafiek van f heeft twee asymptoten. Daarom heeft de grafiek van de\ninverse functie van f ook twee asymptoten.",
+      "question_text": "Stel met behulp van exacte berekeningen vergelijkingen op van de\nasymptoten van de grafiek van de inverse functie van f.\n- 1\n1 x\nDe afgeleide functie van f wordt gegeven door f ' x ( ) = × e.\nx 2\nIn de rest van de opgave is het domein van f beperkt tot x  0.\nDe raaklijn aan de grafiek van f in een punt P snijdt de x-as in een punt S.\nZie figuur 2.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "lim e x = (of 1 lim e x =), dus de grafiek van f  heeft een 1 x  x -  horizontale asymptoot met vergelijking y = 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "lim e x =, dus de grafiek van f  heeft een verticale asymptoot met x  0 vergelijking x = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus de grafiek van de inverse functie van f  heeft een horizontale asymptoot met vergelijking y = 0 en een verticale asymptoot met vergelijking x = 1",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "- 1 - 1\n- 1\nof\ninv - 1\n- De inverse functie van f is gegeven door f ( ) x = (1p)\nln( ) x\n - 1 \n- lim   = 0, dus de grafiek van de inverse functie van f heeft een\nx   ln( ) x \nhorizontale asymptoot met vergelijking y = 0 1\n - 1   - 1 \n- lim ln( )   =-  (of lim ln( )   = ), dus de grafiek van de inverse\nx  1  x  x  1  x \nfunctie van f heeft een verticale asymptoot met vergelijking x = 1 1\nOpmerking\nAls de kandidaat bij het tweede antwoordelement van het eerste\nantwoordalternatief geen limiet gebruikt, maar een argument noemt als\n‘voor x = 0 is 1\nx en dus f niet gedefinieerd’, hiervoor geen scorepunten in\nmindering brengen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2021-2-q14",
+      "exam_id": "vwo-wiskunde-b-2021-2",
+      "question_number": 14,
+      "subject": "Wiskunde B",
+      "topic": "Differentiaalrekening",
+      "subtopics": [
+        "raaklijn",
+        "buigpunt"
+      ],
+      "group_title": "Asymptoten en raaklijnen",
+      "intro_text": "figuur 2\nDe x-coördinaat van S hangt af van de positie van P op de grafiek van f.\nEr is een positie van P waarvoor de x-coördinaat van S maximaal is.",
+      "question_text": "Bereken exact deze maximale waarde van de x-coördinaat van S.",
+      "max_points": 7,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een vergelijking van de raaklijn in P met x-coördinaat p is - 1 - 1 p 1 p y - e = × e × ( x - p ) (of een gelijkwaardige uitdrukking)",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "De x-coördinaat van S is oplossing van de vergelijking - 1 - 1 p 1 p - e = × e × ( x - p )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft Sx =- p 2 + p",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "x is maximaal als 2 S - p += 1 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft p = 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De maximale waarde van x is 1 S 4",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "p 2\np 2\n2\nof\n- De raaklijn die de x-as snijdt in punt S met de grootste x-coördinaat is\nde raaklijn in het buigpunt van de grafiek van f 1\n- 1 - 1\n1 1 x 2 x\n- f '' x ( ) = × × e - × e (1p)\nx 2 x 2 x 3\n1 2\n- f '' x = ( ) 0 geeft = (1p)\nx 4 x 3\n- De x-coördinaat van het buigpunt is 1 2 (1p)\n- De y-coördinaat van het buigpunt is e- 2 (1p)\n- De richtingscoëfficiënt van de raaklijn in het buigpunt is 4e- 2 (1p)\n- Hieruit volgt dat deze raaklijn de x-as snijdt voor x = 1 (dus de\n4\nmaximale waarde van x is 1 S 4 ) 1\nOpmerking\nVoor het eerste antwoordelement van het eerste antwoordalternatief mogen\nuitsluitend 0 of 2 scorepunten worden toegekend.\nVraag Antwoord Scores\nDriehoek in cirkel",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2021-2-q15",
+      "exam_id": "vwo-wiskunde-b-2021-2",
+      "question_number": 15,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "middelpunt",
+        "straal"
+      ],
+      "group_title": "Driehoek in cirkel",
+      "intro_text": "figuur 1\nEen lijn k gaat door de oorsprong O en\nmaakt een hoek  met de positieve x-as,\nmet 0  90 .\nOp de positieve x-as ligt een punt M zo\ndat de cirkel met middelpunt M en straal 1\nlijn k raakt. Punt A is het raakpunt en\nhoek OAM is dus 90.\nIn figuur 1 is de situatie voor een bepaalde waarde van  weergegeven.\nDe coördinaten van A x, y  kunnen worden uitgedrukt in .\nA A",
+      "question_text": "Bereken de waarde van  waarvoor x = 1. Geef je eindantwoord in hele\nA 2\ngraden.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2021-2/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "In driehoek OAM geldt: tan  = en tan( ) = ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt OA = ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "x A = × ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe de vergelijking cos( ) cos( ) × =  kan worden sin( )   opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde waarde van  is 51( )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "1 sin( ) \nOA cos( )\ncos( ) \nsin( )\ncos( ) cos( ) \nsin( ) \nof\n1 1\n- In driehoek OAM geldt: sin( ) = ofwel OM =  (1p)\nOM sin( )\n- Met A de loodrechte projectie van A op de x-as geldt: ' MA = ' sin( )  (1p)\n1\n- x = A - sin( )  (1p)\nsin( ) \n1 1\n- Beschrijven hoe de vergelijking sin( ) - sin( ) = kan worden\n 2\nopgelost 1\n- De gevraagde waarde van  is 51( ) (1p)\nof\nAA '\n- Met A de loodrechte projectie van A op de x-as geldt: ' tan  = (1p)\nOA '\n- In driehoek OAA is ' AA = ' 1 tan( )  (1p)\n2\n- In driehoek MAA is ' AA = ' cos( )  (1p)\n- Beschrijven hoe de vergelijking 1 2 tan( ) = cos( )  kan worden opgelost (1p)\n- De gevraagde waarde van  is 51( ) (1p)\nof\nVraag Antwoord Scores\n- Voor lijn k geldt: y = ax dus voor punt A geldt: (, 1 1 a ) (1p)\n2 2\n- Uit rc = a volgt dat rc =- 1 en een vergelijking van de lijn door A\nk AM a\nen M is y =- 1 x + 1 a + 1 1\na 2 2 a\n- Het snijpunt van deze lijn met de x-as is M  1 a + 2 1  en dan volgt\n2 2, 0\n1 2 2 1 2\n(met behulp van de stelling van Pythagoras)  a  +  a  = 1 1\n2 2\n- Beschrijven hoe hieruit de waarde a = 1,24... gevonden kan worden (1p)\n- De gevraagde waarde van  is 51( ) (1p)\nof\ny A y A\n- Er geldt: tan  = = ( = 2 y ) (1p)\nx 1 A\nA 2\ny A\n- sin(  AMO ) = sin  - =  ( = y ) (1p)\n1 A\n- Dus tan  = 2 sin(90 × -  ) (1p)\n- Beschrijven hoe de vergelijking tan  = 2 sin(90 × -  kan worden )\nopgelost 1\n- De gevraagde waarde van  is 51( ) (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2021-2-q16",
+      "exam_id": "vwo-wiskunde-b-2021-2",
+      "question_number": 16,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "middelpunt"
+      ],
+      "group_title": "Driehoek in cirkel",
+      "intro_text": "Voor elke hoek  (met 0  90 ) raakt lijn k de cirkel in punt A. Verder\nsnijdt de cirkel de x-as rechts van het middelpunt in een punt B. Op de\ncirkel ligt een punt C boven de x-as, zo dat de lijn door M en C hoek AMB\nmiddendoor deelt. De positie van M, en dus ook de oppervlakte van\ndriehoek MBC, hangt af van hoek . In figuur 2 en 3 is voor twee\nverschillende waarden van  de situatie weergegeven.\nfiguur 2 figuur 3\nAls  nadert naar 0, neemt de oppervlakte van driehoek MBC af tot een\ngrenswaarde.",
+      "question_text": "Bereken exact deze grenswaarde.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2021-2/fig-p10-02.png",
+        "/exam-assets/vwo-wiskunde-b-2021-2/fig-p10-03.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": " BMA = (180 -  90 - =+  ) 90 ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": " BMC = ( 1  BMA = ) 1 + 45 ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Als  naar 0 nadert, nadert  BMC naar 45",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Met C de loodrechte projectie van C op de x-as geldt: ' CC ' = sin(  BMC ) . Dus (omdat BM =) de oppervlakte van 1 driehoek MBC is 1 2 sin(45 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Als  naar 0 nadert, nadert de oppervlakte naar 1 2 (en dus is de 4 gevraagde grenswaarde 1 2 )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 2\n4\n5 Aanleveren scores\nVerwerk per examinator in de applicatie Wolf:\n- de scores van de alfabetische eerste vijf kandidaten voor wie het tweede-tijdvak-\nexamen de eerste afname is én\n- de scores van alle herkansende kandidaten.\nCito gebruikt beide gegevens voor de analyse van de examens. Om de gegevens voor\ndit doel met Cito uit te wisselen dient u ze uiterlijk op 25 juni te accorderen.\nOok na 25 juni kunt u nog tot en met 1 juli gegevens voor Cito accorderen. Deze\ngegevens worden niet meer meegenomen in de hierboven genoemde analyses, maar\nworden wel meegenomen bij het genereren van de groepsrapportage.\nNa accordering voor Cito kunt u in Wolf de gegevens nog wijzigen om ze vervolgens vrij\nte geven voor het overleg met de externe corrector. Deze optie is relevant als u Wolf\nook gebruikt voor uitwisseling van de gegevens met de externe corrector.\nderde tijdvak\nOok in het derde tijdvak wordt de normering mede gebaseerd op door kandidaten\nbehaalde scores. Wissel te zijner tijd ook voor al uw derde-tijdvak-kandidaten de scores\nuit met Cito via Wolf. Dit geldt niet voor de aangewezen vakken.\neinde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": null
+}

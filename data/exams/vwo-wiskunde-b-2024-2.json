@@ -1,0 +1,885 @@
+{
+  "id": "vwo-wiskunde-b-2024-2",
+  "subject": "Wiskunde B",
+  "year": 2024,
+  "period": 2,
+  "title": "VWO Wiskunde B 2024 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 2.0,
+  "max_points": 75,
+  "source_url": "https://www.examenblad.nl/2024/vwo/vakken/exacte-vakken/wiskunde-b-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-b-2024-2-q01",
+      "exam_id": "vwo-wiskunde-b-2024-2",
+      "question_number": 1,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "snijpunt"
+      ],
+      "group_title": "Twee functies",
+      "intro_text": "De functies f en g worden gegeven door f x ( ) = 72 - x 3 en ( ) g x = x x.\nHet snijpunt van de grafieken van f en g is het punt S. Zie figuur 1.\nfiguur 1",
+      "question_text": "Bereken exact de coördinaten van S.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2024-2/fig-p03-02.png",
+        "/exam-assets/vwo-wiskunde-b-2024-2/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "p = x x geeft de vergelijking 72 - p 2 = p",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een exacte berekening waaruit volgt p =-  of 9 p = 8",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt x = 4 ( p =-  voldoet niet) 9",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus de coördinaten van S zijn (4, 8)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- De vergelijking 72 - x 3 = x x herschrijven tot x 3 + x x - 72 = 0 (1p)\n- Een exacte berekening waaruit volgt x x = 8 of x x =- 9 (1p)\n- Hieruit volgt x = 4 ( x x =- geeft geen oplossingen) 9 (1p)\n- Dus de coördinaten van S zijn (4, 8) (1p)\nof\n- De vergelijking 72 - x 3 = x x herleiden tot x 6 - 145 x 3 + 5184 = 0 (1p)\n- Een exacte berekening waaruit volgt x = 3 64 of x = 3 81 (1p)\n- Hieruit volgt x = 4 ( x = 3 81 voldoet niet) (1p)\n- Dus de coördinaten van S zijn (4, 8) (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2024-2-q02",
+      "exam_id": "vwo-wiskunde-b-2024-2",
+      "question_number": 2,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek"
+      ],
+      "group_title": "Twee functies",
+      "intro_text": "De lijn k heeft vergelijking y =- 12 x + 88.\nLijn k raakt aan de grafiek van f in het punt P rechts van de y-as.\nHet vlakdeel V wordt ingesloten door de grafiek van f, lijn k en de y-as.\nIn figuur 2 is dit vlakdeel grijs weergegeven.\nfiguur 2",
+      "question_text": "Bereken exact de oppervlakte van V.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2024-2/fig-p03-03.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "f ' x ( ) =- 3 x 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "- 3 x 2 =- 12 geeft x = 2 ( x =-  voldoet niet) 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De integraal  ( 12 - x + 88 - (72 - x 3 )) d x moet worden berekend",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een primitieve van x 3 - 12 x + 16 is 1 x 4 - 6 x 2 + 16 x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Invullen van de grenzen geeft oppervlakte 12",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2\n0\n4\nVraag Antwoord Scores\nCobb-Douglas-productiefunctie",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2024-2-q03",
+      "exam_id": "vwo-wiskunde-b-2024-2",
+      "question_number": 3,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie"
+      ],
+      "group_title": "Cobb-Douglas-productiefunctie",
+      "intro_text": "De Cobb-Douglas-productiefunctie is een wiskundig model dat economen\ngebruiken om de productie Y te voorspellen. In dit model hangt de\nproductie af van twee factoren: arbeid en kapitaal.\nMet arbeid L wordt het aantal voltijdbanen van werknemers bedoeld.\nMet kapitaal K wordt in deze opgave het aantal machines bedoeld dat\nbeschikbaar is voor de productie.\nDe formule bij dit model luidt:\nY = A L ×  × K \nHierbij zijn A,  en  constanten die afhangen van het soort bedrijf.\nIemand wil € 1 000 000 per jaar investeren in een nieuw bedrijf.\nVoor een bedrijf in deze sector geldt A = 40, = 0,7 en = 0,3.\nDe kosten per voltijdbaan per jaar bedragen € 50 000 en de kosten per\nmachine per jaar bedragen € 20 000.\nEr geldt dus: 50 000 L + 20 000 K = 1 000 000\nUit deze gegevens is af te leiden dat: Y = 40 × L 0,7 × (50 - 2,5 ) L 0,3",
+      "question_text": "Toon aan dat Y = 40 × L 0,7 × (50 - 2,5 ) L 0,3.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "50 000 L + 20 000 K = 1000 000 herleiden tot K = 50 - 2,5 L",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Substitutie geeft Y = 40 × L 0,7 × (50 - 2,5 ) L 0,3",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Het aantal machines bij 0 voltijdbanen is 1000 000 50 en voor elke\n20 000 =\nvoltijdbaan kunnen 50 000 2,5 machines minder worden besteld, dus\n20 000 =\nhet aantal machines is K = 50 - 2,5 L 1\n- Substitutie geeft Y = 40 × L 0,7 × (50 - 2,5 ) L 0,3 (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2024-2-q04",
+      "exam_id": "vwo-wiskunde-b-2024-2",
+      "question_number": 4,
+      "subject": "Wiskunde B",
+      "topic": "Differentiaalrekening",
+      "subtopics": [
+        "kettingregel",
+        "productregel"
+      ],
+      "group_title": "Cobb-Douglas-productiefunctie",
+      "intro_text": "De investeerder wil het volledige bedrag van € 1 000 000 investeren in\narbeid en kapitaal, en wel in zo’n verhouding dat de productie Y maximaal\nis.",
+      "question_text": "Bereken algebraïsch hoeveel voltijdbanen de investeerder moet inzetten\nom de productie Y maximaal te krijgen.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "= 28 × L × (50 - 2,5 ) L - 30 × L × (50 - 2,5 ) L",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "L = 0 als =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt 28 (50 × - 2,5 ) L = 30 L",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft L = 14 (dus het gevraagde aantal voltijdbanen is 14)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "d Y - 0,3 0,3 0,7 - 0,7\nd L\n28 ×  50 - 2,5 L  0,3 0,7\nd Y 30 L\nd L 0,3  50 - 2,5 L  0,7\nOpmerking\nAls in het eerste antwoordelement de productregel en/of de kettingregel niet\nis gebruikt, mogen voor dit antwoordelement geen scorepunten worden\ntoegekend. Als de productregel en/of de kettingregel wel is gebruikt, maar\nniet correct, mag voor dit antwoordelement hoogstens 1 scorepunt worden\ntoegekend op basis van vakspecifieke regel 1.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2024-2-q05",
+      "exam_id": "vwo-wiskunde-b-2024-2",
+      "question_number": 5,
+      "subject": "Wiskunde B",
+      "topic": "Vectoren",
+      "subtopics": [
+        "vector",
+        "snelheidsvector",
+        "loodrecht"
+      ],
+      "group_title": "Cobb-Douglas-productiefunctie",
+      "intro_text": "Als  =- 1  dan spreken economen van een constant schaalvoordeel.\nDat wil zeggen dat de inzet van arbeid en kapitaal evenredig is met de\nproductie. Ofwel: als zowel L als K met dezelfde factor g groeit, dan groeit\nook de productie Y = A L ×  × K  met diezelfde factor g.",
+      "question_text": "Bewijs dat bij  =- 1  geldt: als zowel L als K met dezelfde factor g\ngroeit, dan groeit ook de productie Y met diezelfde factor g.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er moet bewezen worden dat gY = A × ( gL )  × ( gK ) ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(  =- 1  dus) ( gL )  × ( gK ) 1 -  = g  × L  × g 1 -  × K 1 - ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit herschrijven tot g L ×  × K 1 -  = g L ×  × K ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus A × ( gL )  × ( gK )  = A g L × ×  × K  = gY",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Er moet bewezen worden dat gY = A × ( gL )  × ( gK )  (1p)\n- A × ( gL )  × ( gK )  = A g ×  × L  × g  × K  (1p)\n- A g ×  × L  × g  × K  = g  + × A L ×  × K  (1p)\n- Dan volgt (omdat  +  =) g 1  +× A L ×  × K  = g A L × ×  × K  = gY (1p)\nVraag Antwoord Scores\nLoodrecht op de snelheidsvector",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2024-2-q06",
+      "exam_id": "vwo-wiskunde-b-2024-2",
+      "question_number": 6,
+      "subject": "Wiskunde B",
+      "topic": "Vectoren",
+      "subtopics": [
+        "vector",
+        "baan",
+        "snelheidsvector"
+      ],
+      "group_title": "Loodrecht op de snelheidsvector",
+      "intro_text": "De beweging van een punt P wordt gegeven door de volgende\nbewegingsvergelijkingen:\nx t ( ) = sin( ) t\n met 0  t 2π\ny t ( ) = cos( t - 1  )\n 4\nIn figuur 1 is de baan van P weergegeven. figuur 1\nPunt A (0, 1 2) is het snijpunt van de baan\n2\nvan P met de positieve y-as. Er is een positie\nvan punt P waarvoor de afstand tussen de\npunten A en P maximaal is.",
+      "question_text": "Bereken deze maximale afstand. Geef je\neindantwoord in twee decimalen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2024-2/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "AP = (sin( )) t 2 + ( 1 2 - cos( t - 1 π)) 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe het maximum van AP kan worden berekend",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De maximale afstand is gelijk aan 1,88",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 4",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2024-2-q07",
+      "exam_id": "vwo-wiskunde-b-2024-2",
+      "question_number": 7,
+      "subject": "Wiskunde B",
+      "topic": "Vectoren",
+      "subtopics": [
+        "vector",
+        "snelheidsvector",
+        "loodrecht"
+      ],
+      "group_title": "Loodrecht op de snelheidsvector",
+      "intro_text": "In figuur 2 is een situatie weergegeven figuur 2\nwaarbij de vector loodrecht staat op de\nsnelheidsvector in punt P.\nHieruit volgt: sin 2  t  = sin 2  t - 1 π \n2\n",
+      "question_text": "Bewijs dat uit het feit dat de vector OP\nloodrecht staat op de snelheidsvector in punt P\ninderdaad volgt: sin 2  t  = sin 2  t - 1 π \n2",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2024-2/fig-p05-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "x' t ( ) = cos( ) t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "y' t ( ) =- sin( t - 1 π)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Uit OP  v volgt sin( ) cos( ) t × t - cos( t - 1 π) sin( × t - 1 π) = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit herleiden tot sin(2 ) t = sin(2 t - 1 π)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "  4\n4 4\n2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2024-2-q08",
+      "exam_id": "vwo-wiskunde-b-2024-2",
+      "question_number": 8,
+      "subject": "Wiskunde B",
+      "topic": "Vectoren",
+      "subtopics": [
+        "vector",
+        "snelheidsvector",
+        "loodrecht"
+      ],
+      "group_title": "Loodrecht op de snelheidsvector",
+      "intro_text": "Er zijn vier posities van P waarbij een situatie\nzoals in figuur 2 voorkomt.",
+      "question_text": "Bereken exact de vier waarden van t die horen bij deze posities.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2024-2/fig-p05-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "sin(2 ) t = sin(2 t - 1 π) geeft 2 t = π - 2 t + 1 π + k × 2π ( 2 t = 2 t - 1 π + k × 2π 2 2 2 geeft geen oplossing)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft 4 t = 1 π 1 + k × π",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft voor t de waarden 3 8 π , 7 8 π , 11 8 π en 15 8 π",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 2\nVraag Antwoord Scores\nPassende parabool",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2024-2-q09",
+      "exam_id": "vwo-wiskunde-b-2024-2",
+      "question_number": 9,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek"
+      ],
+      "group_title": "Passende parabool",
+      "intro_text": "De kwadratische functie f figuur\nwordt gegeven door\nf x ( ) = ax 2 + bx + c.\nDe grafiek van f snijdt de\ny-as in het punt S(0, 2).\nDe raaklijn aan de grafiek van\nf in punt S snijdt de x-as in het\npunt  2 3, 0. \n3\nVerder is gegeven dat de grafiek\nvan f een dalparabool is die de\npositieve x-as raakt.\nZie de figuur.",
+      "question_text": "Bereken exact de waarden van a, b en c.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2024-2/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "f (0) = 2 geeft c = 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "f ' x ( ) = 2 ax + b",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De richtingscoëfficiënt van de raaklijn is - 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "f ' (0) =- 3 geeft b =- 3 (dus f x ( ) = ax 2 - 3 ×+ x 2 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De grafiek van f raakt de x-as dus D = 3 - 8 a = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt a = 3 (dus f x ( ) = 3 x 2 - 3 × x + 2 )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "8 8\nof\n- f (0) = 2 geeft c = 2 (1p)\n- f ' x ( ) = 2 ax + b (1p)\n- De richtingscoëfficiënt van de raaklijn is - 3 (1p)\n- f ' (0) =- 3 geeft b =- 3 (dus f x ( ) = ax 2 - 3 ×+ x 2 ) (1p)\n3  3 =\n- Voor de top van de grafiek van f geldt x = en uit f     0 volgt\n2 a  2 a \n3 - 3 + 2 = 0 1\n4 a 2 a\n- Hieruit volgt a = 3 (dus f x ( ) = 3 x 2 - 3 × x + 2 ) (1p)\n8 8\nof\n2, dus d y\n- Een vergelijking van een parabool is y = a x ( - p ) x = 2 ( a x - p ) (1p)\nd\n- De richtingscoëfficiënt van de raaklijn is - 3 (1p)\n- ((0, 2) ligt op de parabool, dus) 2 = a (0 - p ) 2 en dus 2 = ap 2 (1p)\nIn (0, 2) geldt d y\n- x =- 3 dus 2 (0 a - p ) =- 3 en dus 2 ap = 3 (1p)\nd\n- Een exacte berekening waaruit volgt dat p = 4 en a = 3 (1p)\n3 8\n2 2\n- y = 3  x - 4  herleiden tot f x ( ) = 3 x - 3 × x + 2 (en dus b = 3 en\n8 3 8\nc = 2 ) 1\nVraag Antwoord Scores\nLijnenparen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2024-2-q10",
+      "exam_id": "vwo-wiskunde-b-2024-2",
+      "question_number": 10,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "snijpunt"
+      ],
+      "group_title": "Lijnenparen",
+      "intro_text": "De lijn k heeft vergelijking y = ax met a  0.\nDe lijn m heeft richtingscoëfficiënt –a en gaat door het punt P(10, 4).\nHet punt S is het snijpunt van de lijnen k en m. Punt S ligt op de grafiek\n2 x\nvan de functie f die wordt gegeven door y = waarbij geldt: x  5\nx - 5\nIn figuur 1 is voor drie waarden van a de situatie weergegeven. De grafiek\nvan f is gestippeld weergegeven.\nfiguur 1\na = 3,7 a = 1,55 a = 0,2",
+      "question_text": "Bewijs dat voor elke positieve waarde van a punt S op de grafiek van f ligt.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2024-2/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "=- a volgt 2 ax = 10 a + 4",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt a =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "y = ax geeft y =",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "(m gaat door P en S, dus) de richtingscoëfficiënt van m is 4 - ax\n10 - x\nUit 4 - ax\n10 - x\n2\nx - 5\n2 x\nx - 5\nof\n(m gaat door P en S, dus) de richtingscoëfficiënt van m is 4 - ax\n- 1 (1p)\n10 - x\nUit 4 - ax\n- =- a volgt 2 ax = 10 a + 4 (1p)\n10 - x\n2\n- Hieruit volgt x = 5 + en y = 5 a + 2 (1p)\na\n 2 \n2 ×  5 + \n2 x  a  10 a + 4\n- Dit invullen in y = geeft y = = = 5 a + 2 (en dat is\nx - 5 2 2\n5 + - 5\na\nde y-coördinaat van S, dus S ligt op de grafiek van f ) 1\nof\n- Een vergelijking van lijn m is y =- a x ( - 10) + 4 (1p)\ny y\n- a = invullen geeft y - 4 =- ( x - 10) (1p)\nx x\n- Hieruit volgt 2 xy - 10 y = 4 x (1p)\n2 x\n- Een herleiding waaruit volgt dat y = (1p)\nx - 5\nof\n- Een vergelijking van lijn m is y =- a x ( - 10) + 4 (1p)\n2 x 2\n- = ax geeft ax - 5 ax - 2 x = 0 (1p)\nx - 5\n5 a + 2\n- Hieruit volgt x = ( x = 0 voldoet niet) en y = 5 a + 2 (1p)\na\n 2 \n- Dit invullen in y =- a x ( - 10) + 4 geeft y =- a  - 5  + 4 = 2 + 5 a (en dus\n a \nliggen het snijpunt van k en de grafiek van f op lijn m) 1\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2024-2-q11",
+      "exam_id": "vwo-wiskunde-b-2024-2",
+      "question_number": 11,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "grafiek"
+      ],
+      "group_title": "Lijnenparen",
+      "intro_text": null,
+      "question_text": "Bewijs dat de grafiek van f voor elke waarde van x  5 daalt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De afgeleide van y = is =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit herleiden tot",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor elke waarde van x is  0 (dus daalt de grafiek van f )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 x d y 2( x - 5) 1(2 ) - x\nx - 5 d x ( x - 5) 2\n- 10\n( x - 5) 2\n- 10\n( x - 5) 2\nof\n2 x 10\n- y = herschrijven tot y = 2 + (1p)\nx - 5 x - 5\n- Als x toeneemt, neemt x - toe en dus neemt 10 5 af (1p)\nx - 5\n- De waarde van y neemt dus af (dus daalt de grafiek van f ) (1p)\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2024-2-q12",
+      "exam_id": "vwo-wiskunde-b-2024-2",
+      "question_number": 12,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "middelpunt",
+        "loodlijn"
+      ],
+      "group_title": "Lijnenparen",
+      "intro_text": "figuur 2\nHet is voor iedere waarde van a mogelijk\nom een cirkel c door de punten O, S en P\nte tekenen. Hierbij wordt de situatie dat S\nen P samenvallen buiten beschouwing\ngelaten.\n 2 x \nDe coördinaten van S zijn  x x, .\n - 5 \nEr is één waarde van a waarvoor deze\ncirkel raakt aan de y-as. Het middelpunt\nM(, 0) r van deze cirkel ligt op de x-as.\nDeze situatie is in figuur 2 weergegeven.",
+      "question_text": "Bereken de waarde van a waarvoor de\ncirkel raakt aan de y-as. Rond je\neindantwoord af op twee decimalen.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2024-2/fig-p07-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "MO = MP = MS = r",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "MP = (10 - r ) 2 + 4 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "r = (10 - r ) 2 + 4 2 geeft r = 5,8",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "MS = 5,8 met , geeft  x - 5,8  2 + = 5,8 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft x = 7,95... ( x = 0 , x = 3,64... en x = 10 voldoen niet)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde waarde van a is 0,68",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": " 2 x   2 x  2\nS x x    \n - 5   x - 5 \nof\n- De middelloodlijn van lijnstuk OP gaat door (5,2) en heeft\nrichtingscoëfficiënt -, dus een vergelijking is 5 y =- 5 2 ( x - 5) + 2 1\n2\n- M is het snijpunt van de x-as met de middelloodlijn met vergelijking\ny =- 5 2 ( x - 5) + 2 1\n- Dit geeft M (5, 0) 4 dus r = 5,8 (1p)\n5\n 2 x \n- S  x x,  invullen in de vergelijking van c geeft\n - 5 \n 2 x  2\n x - 5,8  2 + = 5,8 2 1\n \n x - 5 \n- Dit geeft x = 7,95... ( x = 0, x = 3,64... en x = 10 voldoen niet) (1p)\n- De gevraagde waarde van a is 0,68 (1p)\nof\n- Voor c geldt: ( x - r ) 2 + y 2 = r 2 (1p)\n- P ligt op c, dus (10 - r ) 2 + 4 2 = r 2 (1p)\n- Hieruit volgt r = 5,8, dus een vergelijking van c is ( x - 5,8) 2 + y 2 = 5,8 2 (1p)\n 2 x \n- S  x x,  invullen in de vergelijking van c geeft\n - 5 \n 2 x  2\n x - 5,8  2 + = 5,8 2 1\n \n x - 5 \n- Dit geeft x = 7,95... ( x = 0, x = 3,64... en x = 10 voldoen niet) (1p)\n- De gevraagde waarde van a is 0,68 (1p)\nVraag Antwoord Scores\nAbsolute logaritme\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 12 moet in het derde antwoordalternatief, bij de derde deelscore • Hieruit volgt 5,8 r =, dus een vergelijking van c is 2 2 2 ( 5,8) 5,8 x y - + = 1 vervangen worden door: • Hieruit volgt 5,8 r = 1 en Op pagina 15,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2024-2-q13",
+      "exam_id": "vwo-wiskunde-b-2024-2",
+      "question_number": 13,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "logaritme"
+      ],
+      "group_title": "Absolute logaritme",
+      "intro_text": "De functie f wordt gegeven door f x = 2 log( x 2 - 18 x + 69).\n18 18( )\nDe grafiek van f 18 snijdt de lijn met vergelijking y = 2 in vier punten.",
+      "question_text": "Bereken exact de x-coördinaten van deze vier punten.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2024-2/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Uit 2 log( x 2 - 18 x + 69) = 2 volgt x 2 - 18 x + 65 = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een exacte berekening waaruit volgt x = 5 of x = 13",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Uit 2 log( x 2 - 18 x + 69) =-  volgt 2 x 2 - 18 x + 68 3 = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een exacte berekening waaruit volgt x = 5 1 of x = 12 1",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "4\n2 2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2024-2-q14",
+      "exam_id": "vwo-wiskunde-b-2024-2",
+      "question_number": 14,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "logaritme"
+      ],
+      "group_title": "Absolute logaritme",
+      "intro_text": "De functie af wordt gegeven door ( ) x = 2 log( x 2 - ax + 69) met a  0.\naf\nVoor een bepaalde waarde van a heeft de grafiek van af twee verticale\nasymptoten met een onderlinge afstand van 20.",
+      "question_text": "Bereken exact deze waarde van a.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2024-2/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De grafiek van af heeft twee verticale asymptoten bij de waarden van x waarvoor geldt x 2 - ax + 69 = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oplossingen hiervan zijn x = en x =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het verschil tussen deze oplossingen is 20 als = 10",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een exacte berekening waaruit volgt a = 26 ( a =- 26 voldoet niet)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "a + a 2 - 276 a - a 2 - 276\n2 2\na - 2 276\n2\nof\n- De grafiek van af heeft twee verticale asymptoten bij x = p en\nx = p + 20 als x 2 - ax + 69 = ( x - p x )( - p - 20) 1\n- De constante termen in deze vergelijking zijn gelijk als\np 2 + 20 p - 69 = 0 1\n- De oplossing van deze vergelijking is p = 3 ( p =- 23 voldoet niet) (1p)\n- Een exacte berekening waaruit volgt a = (2 p + 20 )26 = (1p)\nof\n- De grafiek van af heeft twee verticale asymptoten bij x = p en\n p 2 - ap + 69 = 0\nx = p + 20 als  1\n ( p + 20) 2 - a p ( + 20) + 69 = 0\n- Hieruit volgt a = 2 p + 20 (1p)\n- Invullen in een van beide vergelijkingen geeft p 2 + 20 p - 69 = 0 (1p)\n- Een exacte berekening waaruit volgt p = 3 ( p =- 23 voldoet niet) en\ndus a = (2 p + 20 )26 = 1\nVraag Antwoord Scores\nLijnstukken bij een exponentiële functie",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2024-2-q15",
+      "exam_id": "vwo-wiskunde-b-2024-2",
+      "question_number": 15,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek"
+      ],
+      "group_title": "Lijnstukken bij een exponentiële functie",
+      "intro_text": "De functie af wordt gegeven door figuur 1\naf ( ) x = eax met a  0.\nDe lijn k met vergelijking y = e snijdt de\ngrafiek van af in S.\nIn figuur 1 zijn voor een waarde van a de\ngrafiek van af en lijn k weergegeven.\nOok is de raaklijn aan de grafiek van af\ndoor S weergegeven.",
+      "question_text": "Bewijs dat deze raaklijn voor elke waarde\nvan a door de oorsprong gaat.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2024-2/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voor de x-coördinaat van het raakpunt geldt e ax = e , dus x = 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "af ' x ( ) = a × eax",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De helling van de raaklijn is f ' a 1( ) = a × e = a e",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een mogelijke vergelijking van de raaklijn is y = a e ×+ x b ; deze gaat door  1 , e  dus e = a e a × 1 + b",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dan volgt b = 0 , dus de lijn gaat voor elke waarde van a door de oorsprong",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "a\na × 1 a\na\na\nof\n- af ' x ( ) = a × eax (1p)\n- De x-coördinaat van het raakpunt van de raaklijn door de oorsprong is\ne ax\noplossing van de vergelijking a × e ax = 1\nx\n- Hieruit volgt x = 1 (1p)\na\na × 1 a\n- f 1( ) = e = e (1p)\na a\n- Dus de lijn door de oorsprong die raakt aan de grafiek, gaat door het\n(raak)punt met y-coördinaat e 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2024-2-q16",
+      "exam_id": "vwo-wiskunde-b-2024-2",
+      "question_number": 16,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "inverse"
+      ],
+      "group_title": "Lijnstukken bij een exponentiële functie",
+      "intro_text": "In figuur 2 is opnieuw voor een waarde figuur 2\nvan a de grafiek van af weergegeven.\nOp deze grafiek liggen de punten A(0,1),\nB(1, e ) a en C (2, e 2 a. )\nOok is de grafiek van de inverse van af\n(gestippeld) weergegeven.\nDe punten D, E en F zijn de beeldpunten\nvan respectievelijk A, B en C bij\nspiegeling in de lijn y = x.\nEr is een waarde van a waarvoor geldt:\nAD + BE = CF",
+      "question_text": "Bereken exact deze waarde van a.",
+      "max_points": 7,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2024-2/fig-p09-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "D(1, 0) , E(e ,1) a en F (e 2 a , 2)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "AD = 2 2 , BE = 2 2(e a - 1) 2 en CF 2 = 2(e 2 a - 2) 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus AD = 2 , BE = 2(e a - 1) en CF = 2(e 2 a - 2)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Uit AD + BE = CF volgt 2 + 2(e a - 1) = 2(e 2 a - 2)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Herleiden tot e 2 a - e a - 2 = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft (e a + 1)(e a - 2) = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus a = ln(2) ( e a =-  geeft geen oplossing) 1",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\nVraag Antwoord Scores\n- D(1, 0), E(e,1) a en F (e 2 a, 2) (1p)\n- AD = 2 en BE is de schuine zijde van een 1 1 - - 2 -driehoek met\nrechthoekszijde e a -, dus 1 BE = 2(e a - 1) 1\n- CF is de schuine zijde van een 1 1 - - 2 -driehoek met rechthoekszijde\ne 2 a - 2, dus CF = 2(e 2 a - 2) 1\n- Uit AD + BE = CF volgt 2 + 2(e a - 1) = 2(e 2 a - 2) (1p)\n- Herleiden tot e 2 a - e a - 2 = 0 (1p)\n- Dit geeft (e a + 1)(e a - 2) = 0 (1p)\n- Dus a = ln(2) ( e a =- geeft geen oplossing) 1 (1p)\nof\n- D(1, 0), E(e,1) a en F (e 2 a, 2) (1p)\n- BE = (e a - 1) 2 + (1 - e ) a 2 = 2e 2 a - 4e a + 2 (1p)\n- CF = (e 2 a - 2) 2 + (2 - e 2 a ) 2 = 2e 4 a - 8e 2 a + 4 (1p)\n- Uit AD + BE = CF volgt 2 + e 2 a - 4e a + 2 = 2e 4 a - 8e 2 a + 4 (1p)\n- Dit geeft 2 2e 2 a - 8e a + 4 = 2e 4 a - 9e 2 a + 4e a (1p)\n2 a a  4 a 2 a a  2\n- Kwadrateren geeft 8e - 32e + 16 = 2e - 9e + 4e (1p)\n- Een exacte berekening waaruit volgt a = ln(2) (1p)\nof\n- Het inzicht dat het volstaat de afstanden van A, B en C tot de lijn l met\nvergelijking y = x te bekijken (ofwel dat geldt: d(, ) A l + d(, ) B l = d(, ) C l ) 1\n1 e - a 2 - e 2 a\n0 1 -\n- d(, ) A l =, d(, ) B l = en d(, ) C l = (1p)\n2 2 2\n- Uit d(, ) A l + d(, ) B l = d(, ) C l volgt 1 + 1 e - a = 2 - e 2 a (1p)\n- Het inzicht dat de vergelijking 1 1 - + e a =- + 2 e 2 a opgelost moet\nworden 1\n- Herleiden tot e 2 a - e a - 2 = 0 (1p)\n- Dit geeft (e a + 1)(e a - 2) = 0 (1p)\n- Dus a = ln(2) ( e a =- geeft geen oplossing) 1 (1p)\nVraag Antwoord Scores\nEen hoek van 45 graden\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 16 moet het derde antwoordalternatief in zijn geheel geschrapt worden en vervangen worden door: • D (1, 0), E(e,1) a en F 2 (e, 2) a 1 • 2 2 (e 1) (1 e ) a a BE = - + - 1 • 2 2 2 2 (e 2) (2 e ) a a CF = - + - 1 • Uit AD BE CF + = volgt 2 2 2 2 2(e 1) 2(e 2) a a + - = - 1 • Dit geeft 2 1 e 1 e 2 a a + -= - (ofwel 2 e e 2 0 a a - - = ) 1 • Dit geeft (e 1)(e 2) 0 a a + - = 1 • Dus ln(2) a = ( e 1 a = - geeft geen oplossing) 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2024-2-q17",
+      "exam_id": "vwo-wiskunde-b-2024-2",
+      "question_number": 17,
+      "subject": "Wiskunde B",
+      "topic": "Vectoren",
+      "subtopics": [
+        "vector",
+        "richtingsvector",
+        "loodrecht"
+      ],
+      "group_title": "Een hoek van 45 graden",
+      "intro_text": "Gegeven zijn het punt P met coördinaten (9, 27) en de vector.\n\nOok zijn gegeven het punt Q(, ) a b en de vector OQ.\nVoor geldt:.\nEr zijn twee mogelijke posities van Q, zodat geldt:.",
+      "question_text": "Bereken algebraïsch de mogelijke coördinaten van beide posities.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2024-2/fig-p10-01.png",
+        "/exam-assets/vwo-wiskunde-b-2024-2/fig-p10-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voor de coördinaten van Q geldt: a 2 + b 2 = 125",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "cos  ( OP OQ , ) =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "= 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Herleiden tot a + 3 b = 25",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het stelsel  geeft b 2 - 15 b + 50 = 0 (of a 2 - 5 a - 50 = 0 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De mogelijke coördinaten van Q zijn ( 5,10) - en (10, 5)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": " 9 a + 27 b\n9 10 5 5 ×\nHieruit volgt 9 a + 27 b 1\n9 10 5 5 × 2\na + 3 b = 25\n a 2 + b 2 = 125\nof\n- Voor de coördinaten van Q geldt: a 2 + b 2 = 125 (1p)\n  a   b \n- Noem de mogelijke punten Q en 1 Q; als 2 OQ 1 = dan OQ 2 =  (1p)\n b  - a \n  - + a b \n- Q Q 1 2 =  (1p)\n - - a b \n - + a b  9 \n-   ×  = 0 geeft b =- 2 a (1p)\n - - a b  27 \nb =- 2 a\n- Het stelsel  geeft a = 2 25 (1p)\n a 2 + b 2 = 125\n- De mogelijke coördinaten van Q zijn ( 5,10) - en (10, 5) (1p)\nof\n\n- tan(  P ) = 3 (met  P de hoek tussen OP en de positieve x-as) dus\n P = 71,5... (º) 1\n- De richtingscoëfficiënt van de lijn door O en Q (met Q in het eerste\nkwadrant) is tan(  P - 45 ) = 0,5 1\n- Dit geeft b = 2 a (dus de coördinaten van Q zijn (, 2 ) a a met a  0 ) (1p)\n\n- Dit combineren met OQ = 5 5 geeft als eerste mogelijkheid (10, 5) (1p)\n\n- Beide mogelijkheden voor OQ staan loodrecht op elkaar, dus de\nrichtingscoëfficiënt voor de andere mogelijke lijn door O en Q is –2 (of:\ntan(  P + 45 ) =- ) 2 1\n\n- Dit combineren met OQ = 5 5 geeft als tweede mogelijkheid ( 5,10) - (1p)\nof\nVraag Antwoord Scores\n a  1\n- P ligt op de lijn met vectorvoorstelling  =× t  (1p)\n b  3\n- S is de loodrechte projectie van Q op deze lijn, dan geldt (omdat OQS\n\neen gelijkbenige rechthoekige driehoek is en OQ = 5 5 ) dat\n\nOS = 2 1 10 en dus geldt t = 2 1 1\n2 2\n  2 1    - 7 1 \n- Dus OS  2  en OS  2  (1p)\n= 1  L = 1 \n 7   2 \n2 2\n    - 5 \n- OQ = OS + OS L = \n 10 \n(dus mogelijke coördinaten van Q zijn ( 5,10) - ) 1\n  7 1 \n- OS  2  (1p)\nR = 1 \n - 2 \n2\n    10 \n- OQ = OS + OS R =  (dus mogelijke coördinaten van Q zijn (10, 5) ) (1p)\n 5 \nof\nDe richtingsvector van de lijn door O en Q is 1 \n-  (voor zekere waarde\n q\nvan q) 1\n 9  1\n  ×\n  27  q 9 + 27 q\n- cos(   OP OQ,  ) = ofwel 1 2 = (1p)\n2 2 2\n810 × 1 + q 810 × 1 + q\n- Dit herleiden tot 2 q 2 + 3 q - 2 = 0 (1p)\n- Dit geeft q = 0,5 ( q =- voldoet niet) 2 (1p)\n 1 \n- De richtingsvector van de lijn door O en Q is  ; dit combineren\n 0,5 \n\nmet OQ = 5 5 geeft als eerste mogelijke coördinaten van Q ( 5,10) -\n(of (10, 5) ) 1\n- De andere mogelijke coördinaten van Q zijn (10, 5) (of ( 5,10) - ) (1p)\n5 Aanleveren scores\nVerwerk de scores van alle kandidaten per examinator in de applicatie Wolf.\nAccordeer deze gegevens voor Cito uiterlijk op 26 juni.\n6 Bronvermeldingen\nalle figuren Stichting Cito Instituut voor Toetsontwikkeling, 2024\neinde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q12: bij vraag 12 moet in het derde antwoordalternatief, bij de derde deelscore • Hieruit volgt 5,8 r = , dus een vergelijking van c is 2 2 2 ( 5",
+    "aanvulling aanvulling.pdf q16: bij vraag 16 moet het derde antwoordalternatief in zijn geheel geschrapt worden en vervangen worden door: • D (1, 0) , E(e ,1) a en F 2 (e ,"
+  ]
+}

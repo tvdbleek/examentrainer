@@ -1,0 +1,1027 @@
+{
+  "id": "vwo-scheikunde-2018-1",
+  "subject": "Scheikunde",
+  "year": 2018,
+  "period": 1,
+  "title": "VWO Scheikunde 2018 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 1.7,
+  "max_points": 67,
+  "source_url": "https://www.examenblad.nl/2018/vwo/vakken/exacte-vakken/scheikunde-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-scheikunde-2018-1-q01",
+      "exam_id": "vwo-scheikunde-2018-1",
+      "question_number": 1,
+      "subject": "Scheikunde",
+      "topic": "Groene Chemie & Materialen",
+      "subtopics": [
+        "kunststof",
+        "koolstofdioxide"
+      ],
+      "group_title": "De PEF-fles",
+      "intro_text": "Ieder jaar worden grote hoeveelheden PET-frisdrankflessen\ngeproduceerd. Het Nederlandse bedrijf Avantium heeft een proces\nontwikkeld om de kunststof PEF als alternatief voor PET te produceren.\nBij de productie van PEF wordt biomassa als grondstof gebruikt, terwijl\nPET wordt geproduceerd uit aardolie.\nVoor de productie van PEF worden plantaardige monosachariden zoals\nglucose gebruikt. Glucose wordt in een eerste proces omgezet tot HMF.\nUit HMF kunnen verschillende stoffen worden gemaakt die voor de\nchemische industrie bruikbaar zijn. In onderstaand schema zijn enkele\nvan deze stoffen schematisch weergegeven.\nschema\nO\nH3C O O O HO\nH OH\n2 1 7\nO O O O\nO O HO\nHO OH HO H OH\nFDCA HMF O 6\nO\nO O H3C O CH3\nHO OH HO OH\n3 4 5\nBij de omzettingen van glucose tot de bovenstaande reactieproducten\nkomt geen koolstofdioxide vrij in de chemische reacties.",
+      "question_text": "Laat dit zien aan de hand van het schema.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2018-1/fig-p02-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat in moleculen glucose zes C atomen aanwezig zijn",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "notie dat in moleculen HMF en van alle andere stoffen in het schema ook zes C atomen aanwezig zijn (en conclusie dat geen C atomen worden afgesplitst)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn geformuleerd:\nIn moleculen glucose zijn zes C atomen aanwezig. In moleculen HMF en\nvan alle andere stoffen in het schema zijn ook zes C atomen aanwezig. (Bij\nde omzettingen worden dus geen C atomen afgesplitst waardoor in de\nomzettingen geen CO2 kan vrijkomen.)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2018-1-q02",
+      "exam_id": "vwo-scheikunde-2018-1",
+      "question_number": 2,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "ester",
+        "polymeer"
+      ],
+      "group_title": "De PEF-fles",
+      "intro_text": "Een ander gebruik van glucose is vergisting tot bio-ethanol, een proces\ndat kan worden weergegeven met onderstaande reactievergelijking.\nC6H12O6  2 C2H6O + 2 CO2\nDe atoomeconomie van de vergisting van glucose is minder gunstig dan\nde atoomeconomie van de productie van HMF uit glucose. Voor de\nproductie van HMF is geen andere beginstof dan glucose nodig.",
+      "question_text": "Bereken de atoomeconomie van de productie van ethanol uit glucose en\nde atoomeconomie van de productie van HMF uit glucose.\nGebruik Binas-tabel 37H of ScienceData-tabel 1.7.7.\nZowel PET als PEF zijn polyesters. PEF is een copolymeer van\nethaan-1,2-diol en FDCA (zie schema).",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van de juiste molaire massa’s van HMF en glucose",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van de atoomeconomie van de vergisting: de molaire massa van ethanol vermenigvuldigen met 2 en delen door de molaire massa van glucose en vermenigvuldigen met 102(%)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van de atoomeconomie van de vorming van HMF: de molaire massa van HMF delen door de molaire massa van glucose en vermenigvuldigen met 102(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn weergegeven:\n2 × 46,1 2\nEthanol uit glucose: × 10 = 51,2(%)\n180\n126 2\nHMF uit glucose: 180 × 10 = 70,0(%)\nOpmerkingen\n- Fouten in de significantie hier niet aanrekenen.\n- Wanneer de omrekeningen naar percentages zijn weggelaten, dit niet\naanrekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2018-1-q03",
+      "exam_id": "vwo-scheikunde-2018-1",
+      "question_number": 3,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "ester",
+        "structuurformule"
+      ],
+      "group_title": "De PEF-fles",
+      "intro_text": null,
+      "question_text": "Geef een gedeelte van een molecuul PEF in structuurformule weer.\nDit gedeelte moet komen uit het midden van het molecuul en moet\nbestaan uit twee eenheden van beide monomeren.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een juist antwoord kan als volgt zijn weergegeven:",
+          "points": 3,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn weergegeven:\nof\n- de monomeereenheden van ethaan-1,2-diol en FDCA juist en juiste\nafwisseling van twee monomeereenheden van FDCA en twee\nmonomeereenheden van ethaan-1,2-diol 1\n- juiste weergave van de esterbindingen (1p)\n- begin en einde van het fragment weergegeven\nmet ~ O of met – O of met • O\nrespectievelijk met 1\nof\n- de monomeereenheden van ethaan-1,2-diol en FDCA juist en juiste\nafwisseling van twee monomeereenheden van FDCA en twee\nmonomeereenheden van ethaan-1,2-diol 1\n- juiste weergave van de esterbindingen (1p)\n- begin en einde van het fragment weergegeven\nmet ~CH2 of –CH2 of •CH2 respectievelijk met O~ of O– of O• 1\nOpmerking\nWanneer geheel of gedeeltelijk gebruik is gemaakt van juiste schematische\nstructuurformules, dit niet aanrekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2018-1-q04",
+      "exam_id": "vwo-scheikunde-2018-1",
+      "question_number": 4,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "ester"
+      ],
+      "group_title": "De PEF-fles",
+      "intro_text": "Sommige andere stoffen uit het schema kunnen ook worden gebruikt als\nmonomeren voor polyesters. De polymeren zijn dan meestal copolymeren\nvan twee monomeren. Eén stof uit het schema kan echter zonder een\nander monomeer als grondstof dienen voor een polyester.",
+      "question_text": "Geef het nummer van de stof uit het schema die zonder gebruik van een\nander monomeer een polyester kan vormen.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "nummer 3",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "nummer 3\nOpmerking\nWanneer als antwoord ‘nummer 1’ is genoemd, dit goed rekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2018-1-q05",
+      "exam_id": "vwo-scheikunde-2018-1",
+      "question_number": 5,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur"
+      ],
+      "group_title": "De PEF-fles",
+      "intro_text": "Avantium heeft een productieproces ontwikkeld waarbij FDCA met een\nhoog rendement geproduceerd kan worden uit HMF. De productie start\nmet de reactie van HMF met methanol waarbij de stof MMF ontstaat.\nMMF is een ether.\nHMF + methanol  MMF + H2O (reactie 1)\nIn het Avantium-proces wordt MMF vervolgens omgezet tot FDCA volgens\nreactie 2.\nMMF + zuurstof  FDCA + methanol (reactie 2)",
+      "question_text": "Geef de vergelijking van reactie 2. Gebruik structuurformules voor de\nether MMF, FDCA en methanol.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "voor de pijl uitsluitend O2 en de structuurformule van MMF",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "na de pijl uitsluitend de structuurformules van FDCA en methanol",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "bij juiste formules voor en na de pijl juiste coëfficiënten",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn weergegeven:\nIndien de volgende vergelijking is gegeven: 1\n3 O2 + 2 C7H8O3 → 2 C6H4O5 + 2 CH4O\nOpmerkingen\n- Wanneer geheel of gedeeltelijk gebruik is gemaakt van juiste\nschematische structuurformules, dit niet aanrekenen.\n- Wanneer O2 is weergegeven met een structuurformule of een onjuiste\nstructuurformule, dit niet aanrekenen.\n- Wanneer in vraag 3 onderstaande fout is gemaakt in de\nstructuurformule van de monomeereenheid van FDCA\nen in vraag 5 dezelfde fout is gemaakt in de structuurformules van\nMMF en/of FDCA, dit hier niet aanrekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2018-1-q06",
+      "exam_id": "vwo-scheikunde-2018-1",
+      "question_number": 6,
+      "subject": "Scheikunde",
+      "topic": "Groene Chemie & Materialen",
+      "subtopics": [
+        "atoomeconomie",
+        "rendement",
+        "groene chemie"
+      ],
+      "group_title": "De PEF-fles",
+      "intro_text": "Een al langer bekend proces om MMF om te zetten tot FDCA is\nweergegeven in reactie 3.\nMMF + zuurstof  FDCA + H2O + CO2 (reactie 3)\nDe productie van FDCA volgens reacties 1 en 2 heeft een hoger\nrendement dan volgens reacties 1 en 3.\nOok is de productiemethode van Avantium duurzamer als je let op de\nuitgangspunten van de Groene Chemie.\nEen medewerker van Avantium schrijft een artikel voor een breed publiek.\nIn het artikel verwerkt de medewerker twee argumenten op basis van\nuitgangspunten 1 en 2 van de Groene Chemie, zodat duidelijk wordt dat\nhet productieproces van Avantium duurzamer is dan het oude proces.",
+      "question_text": "Geef twee argumenten die de medewerker in het artikel kan opnemen.\nMaak gebruik van Binas-tabel 97F of ScienceData-tabel 38.6.\nNoteer je antwoord als volgt:\n- Op basis van uitgangspunt 1:\n- Op basis van uitgangspunt 2:\nWetenschappers hebben met behulp van modellen de CO2-uitstoot\nberekend tijdens de zogeheten levenscyclus van zowel PET als PEF.\nIn de berekening van deze CO2-levenscyclus-uitstoot wordt uitgegaan van\nde volgende punten:\n1 de CO2-uitstoot van het productieproces en het transport van stoffen.\n2 PET en PEF worden even vaak gerecycled.\n3 de CO2-uitstoot van het verbranden van PET- en PEF-afval.\nDe CO2-uitstoot van de verbranding van PEF (punt 3) wordt buiten\nbeschouwing gelaten als FDCA en ethaan-1,2-diol geheel uit biomassa\nworden gemaakt.\nDe CO2-uitstoot van de verbranding van PET wordt niet buiten\nbeschouwing gelaten.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "een juist argument op basis van uitgangspunt 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "een juist argument op basis van uitgangspunt 2",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn geformuleerd, per uitgangspunt enkele\nvoorbeeldantwoorden:\nOp basis van uitgangspunt 1:\n- Als reacties 1+2 worden opgeteld is te zien dat alleen H2O als\nbijproduct ontstaat. Bij reacties 1+3 komt ook nog CO2 vrij. CO2 is een\nafvalstof (die bijdraagt aan het versterkte broeikaseffect).\n- In het oude proces komt CO2 vrij. CO2 is een afvalstof (die bijdraagt\naan het versterkte broeikaseffect).\n- In reactie 2 komt methanol vrij. Dit is geen afvalstof omdat dit kan\nworden gebruikt in reactie 1 / kan worden verkocht / kan dienen als\nbrandstof.\n- Het rendement van het proces van Avantium is hoger. Dat betekent dat\ner (meer product en) minder afval wordt geproduceerd.\nOp basis van uitgangspunt 2:\n- In het oude proces komt CO2 vrij. Het C atoom van methanol wordt dus\nniet in het product opgenomen.\n- Bij reacties 1+3 komt meer water vrij. De atoomeconomie van reacties\n1+2 is dus beter dan die van 1+3.\n- Bij reacties 1 en 2 komt alleen H2O vrij, terwijl bij 1 en 3 ook nog CO2\nvrijkomt. De atoomeconomie van reacties 1+2 is dus beter dan van\nreacties 1+3.\n- Bij reacties 1+3 is meer zuurstof nodig dan bij reacties 1+2. De\natoomeconomie van reacties 1+2 is dus beter dan van reacties 1+3.\n- Uit de totaalvergelijkingen van de reacties valt op te maken dat bij\nreacties 1+2 minder grondstof nodig is:\n1+2: C6H6O3 + 1½ O2 → C6H4O5 + H2O\n1+3: C6H6O3 + CH4O + 3 O2 → C6H4O5 + 3 H2O + CO2.\nOpmerking\nWanneer als argument op basis van uitgangspunt 1 is geantwoord dat bij\nreacties 1+3 meer water (als afval) vrijkomt, dit als argument goed\nrekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2018-1-q07",
+      "exam_id": "vwo-scheikunde-2018-1",
+      "question_number": 7,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": "De PEF-fles",
+      "intro_text": null,
+      "question_text": "Leg uit waarom de CO2-uitstoot van de verbranding van PEF-afval buiten\nbeschouwing wordt gelaten in de berekening van de CO2-levenscyclus-\nuitstoot als FDCA en ethaan-1,2-diol geheel uit biomassa zijn gemaakt en\nwaarom die bij PET niet buiten beschouwing wordt gelaten.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat bij de verbranding van PEF CO2 vrijkomt die kort geleden is vastgelegd",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "notie dat bij verbranding van PET CO2 vrijkomt die lang geleden is vastgelegd",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn geformuleerd:\nBij de vorming van biomassa is kort geleden (tijdens de fotosynthese) CO2\nvastgelegd. Als PEF wordt verbrand, komt deze CO2 weer vrij (waardoor de\nverbranding van PEF geen bijdrage levert aan het versterkte\nbroeikaseffect). PET is geheel geproduceerd op basis van aardolie. Als PET\nwordt verbrand, komt CO2 vrij die lang geleden is vastgelegd.\nOpmerking\nWanneer het volgende antwoord is gegeven: ‘De CO2-uitstoot van PEF is\n(uiteindelijk) afkomstig uit de korte koolstofkringloop en de CO2-uitstoot\nvan PET niet’, dit goed rekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2018-1-q08",
+      "exam_id": "vwo-scheikunde-2018-1",
+      "question_number": 8,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "polymeer"
+      ],
+      "group_title": "De PEF-fles",
+      "intro_text": "De berekende waarde van de CO2-uitstoot tijdens de levenscyclus van\ngeheel uit biomassa gemaakt PEF is 0,8 ton CO2 per ton polymeer.\nDe berekende waarde van de CO2-uitstoot tijdens de levenscyclus van\nPET is 4,4 ton CO2 per ton polymeer.",
+      "question_text": "Bereken hoeveel ton CO2 per ton PET wordt uitgestoten door het\nproductieproces en het transport van stoffen.\nGebruik C10H8O4 als formule voor (de repeterende eenheid van) PET.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "berekening van het aantal mol PET-eenheden per ton PET: 106 (g ton–1) delen door de molaire massa van de repeterende eenheid van PET",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van het aantal ton CO2 dat vrijkomt bij de verbranding van 1 ton PET: het aantal mol PET-eenheden vermenigvuldigen met 10 en met de molaire massa van CO2 en delen door 106 (ton g–1)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van het aantal ton CO2 dat bij het productieproces en het transport van 1 ton PET vrijkomt: 4,4 (ton) verminderen met het aantal ton CO2 dat per ton PET bij de verbranding vrijkomt",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\n 10 6 44,0 \n4,4 -  × 10 ×  = 2,1 (ton)\n 192 10 6 \nVraag Antwoord Scores\nZijde verven",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2018-1-q09",
+      "exam_id": "vwo-scheikunde-2018-1",
+      "question_number": 9,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "kb"
+      ],
+      "group_title": "Zijde verven",
+      "intro_text": "Zijderupsen spinnen een cocon van zijdevezels waarin ze verpoppen.\nDeze vezels worden al eeuwen gebruikt om er kleding van te produceren.\nIn de zijdevezels zijn twee soorten eiwitten aanwezig: sericine en fibroïne.\nDe sericine vormt de buitenste laag van de vezels. Bij de productie van\nzijdegaren voor kleding wordt de sericine voor een groot deel verwijderd.\nDe fibroïne komt voor in de vorm van vezels die niet alleen zacht maar\nook sterk zijn. Een aantal structuurkenmerken van fibroïne-vezels is in\nfiguur 1 weergegeven.\nfiguur 1\n1.1 gebieden met gestapelde bèta-platen 1.2 heen en weer slingerende\neiwitketen in één bèta-plaat\nrestgroepen Ala (boven vlak)\nrestgroepen Gly (onder vlak)\nIn figuur 1.1 is te zien dat in fibroïne ongeordende stukken eiwitketen\nworden afgewisseld met sterk geordende gebieden. In de geordende\ngebieden zijn telkens ongeveer tien -platen op elkaar gestapeld.\nDe primaire structuur van de eiwitketen in een -plaat in fibroïne kan\nvereenvoudigd worden weergegeven als ~ ( Gly – Ala )n ~.\nIn figuur 1.2 is schematisch met streepjes en bolletjes weergegeven dat\nde restgroepen van Ala zich steeds aan de ene zijde van een -plaat\nbevinden, terwijl de restgroepen van Gly zich aan de andere zijde\nbevinden. Uit figuur 1.2 is op te maken dat de eiwitketen heen en weer\nslingert in een -plaat. De C=O groepen en de N–H groepen van de\naminozuureenheden in de eiwitketen liggen tegenover elkaar. Deze\ngroepen vormen uitsluitend in het vlak van de -plaat waterstofbruggen.\nOp de uitwerkbijlage is een fragment van een -plaat onvolledig\nweergegeven. De eiwitketen in het fragment begint linksboven.\nMet zijn bindingen aangegeven die omhoog wijzen en met zijn\nbindingen aangegeven die naar beneden wijzen.\nOnder het fragment is schematisch ruimtelijk weergegeven hoe de\neiwitketen op en neer gaat in een -plaat.",
+      "question_text": "Maak het fragment op de uitwerkbijlage compleet met de ontbrekende\natomen en atoombindingen. Geef waterstofbruggen aan met\nstippellijntjes.\nBinnen de fibroïne-vezels zijn de ongeordende stukken eiwitketen\ngemakkelijk te vervormen. Hiermee kunnen de elastische eigenschappen\nvan zijde worden verklaard.\nDe geordende gebieden vertonen daarentegen een grote weerstand tegen\nvervormen. Dit kan worden verklaard door de sterke vanderwaalsbinding\ndie tussen de -platen heerst.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2018-1/fig-p05-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2018-1/worksheet-q09.png",
+      "rubric": [
+        {
+          "criterion": "Een juist antwoord kan als volgt zijn weergegeven:",
+          "points": 4,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn weergegeven:\nof\n- in de structuur de afwisseling van Gly en Ala aangegeven door de\nontbrekende H atomen en CH3 groepen juist weer te geven 1\n- alle aan de N atomen ontbrekende H atomen en alle ontbrekende\ndubbelgebonden O atomen weergegeven 1\n- de oriëntatie van de NH en CO groepen juist weergegeven (1p)\n- tenminste twee waterstofbruggen juist aangegeven (1p)\nOpmerkingen\n- Wanneer CH3 groepen ‘naar binnen toe’ zijn weergegeven, dit niet\naanrekenen.\n- Wanneer, behalve juiste waterstofbruggen, ook onjuiste\nwaterstofbruggen zijn weergegeven, de vierde deelscore niet toekennen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2018-1-q10",
+      "exam_id": "vwo-scheikunde-2018-1",
+      "question_number": 10,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": "Zijde verven",
+      "intro_text": null,
+      "question_text": "Geef twee redenen op microniveau waarom tussen de -platen een sterke\nvanderwaalsbinding heerst.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van juiste redenen (twee van de volgende):",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van juiste redenen (twee van de volgende):\n- De β-platen hebben een groot contact-oppervlak.\n- De β-platen hebben een grote massa / zijn grote moleculen.\n- De onderlinge afstand tussen de β-platen is klein.\n- De ketens zijn compact gestapeld / passen precies op elkaar / hebben\neen regelmatige opbouw.\nper juiste reden 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2018-1-q11",
+      "exam_id": "vwo-scheikunde-2018-1",
+      "question_number": 11,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": "Zijde verven",
+      "intro_text": "Uit metingen blijkt dat de -platen in de geordende gebieden een\nregelmatige tussenafstand van afwisselend 0,35 nm en 0,57 nm vertonen.\nDat er tussen de -platen twee verschillende tussenafstanden bestaan,\nkomt door de manier waarop de -platen zijn gestapeld.",
+      "question_text": "Leg uit op welke manier de -platen zijn gestapeld. Geef in je antwoord\naan hoe met deze stapeling kan worden verklaard dat in de geordende\ngebieden twee verschillende tussenafstanden bestaan.\nMaak gebruik van figuur 1.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "de CH3 groepen / de restgroepen van Ala meer ruimte innemen (tussen de β-platen) dan de H atomen / dan de restgroepen van Gly",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "notie dat de β-platen zo zijn gestapeld dat de CH3 groepen van opeenvolgende β-platen telkens naar elkaar wijzen (en de H atomen ook telkens naar elkaar wijzen)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn geformuleerd:\nIn figuur 1.2 is te zien dat op één β-plaat de CH3 groepen / de restgroepen\nvan Ala telkens naar boven steken. De CH3 restgroepen nemen meer ruimte\nin (tussen de β-platen) dan de H atomen / dan de restgroepen van Gly.\nDe twee verschillende tussenafstanden tussen de β-platen ontstaan doordat\nde β-platen zo zijn gestapeld dat de CH3 groepen van opeenvolgende\nβ-platen telkens naar elkaar wijzen (en de H atomen ook telkens naar elkaar\nwijzen).\nIndien een antwoord is gegeven als:\n‘In figuur 1.1 is te zien dat de platen zijn gestapeld als, waar de\nafstand tussen de platen klein is. Als de platen zijn gestapeld als,\nis de afstand tussen de platen groter.’ 1\nIndien een antwoord is gegeven als: ‘Als de platen zijn gestapeld als,\nzitten de platen telkens dicht bij elkaar en dan weer verder weg.’ 0\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2018-1-q12",
+      "exam_id": "vwo-scheikunde-2018-1",
+      "question_number": 12,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": "Zijde verven",
+      "intro_text": "Zijde verven is erg milieubelastend, omdat veel water wordt verbruikt dat\nna gebruik vervuild is met resten van de kleurstoffen. Een groep Indiase\nonderzoekers heeft onderzocht of het mogelijk is de zijderupsen\ngekleurde zijde te laten produceren door hun voedsel te besprenkelen met\nkleurstoffen.\nDe gekozen kleurstoffen behoren tot de zogeheten azoverbindingen. In\nazoverbindingen komt het structuurelement R–N=N–R voor. Hierbij staat\nR voor een fenylgroep. Azoverbindingen kunnen zowel in een cis- als in\neen trans-vorm voorkomen.",
+      "question_text": "Geef de Lewisstructuren van de cis- en de trans-vorm van een\nazoverbinding en leg uit waarom van een azoverbinding zowel een cis- als\neen trans-vorm voorkomt. Gebruik R–N=N–R als notatie voor een\nazoverbinding.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "een cis- en een trans-vorm weergegeven van een deeltje R–N=N–R",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de stikstofatomen voldoen aan de oktetregel",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "er is geen vrije draaibaarheid rond de N=N binding / de N=N binding is star",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn geformuleerd:\nEr is geen vrije draaibaarheid rond de N=N binding. / De N=N binding is\nstar (en aan elk N atoom zijn twee ongelijke groepen gebonden waardoor\nvan azoverbindingen cis- en trans-vormen voorkomen).\nOpmerking\nWanneer bij de groep(en) R ook niet-bindende elektronenparen zijn\nweergegeven, dit niet aanrekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2018-1-q13",
+      "exam_id": "vwo-scheikunde-2018-1",
+      "question_number": 13,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "structuurformule"
+      ],
+      "group_title": "Zijde verven",
+      "intro_text": "Als een rups de kleurstof heeft opgenomen, zal de kleurstof zich in het\nzijdespinsel verdelen over de relatief hydrofiele sericine en de hydrofobe\nfibroïne. Om vooraf te bepalen of een kleurstof overwegend in de sericine\nof in de fibroïne zal worden opgenomen, hebben de onderzoekers van\neen aantal kleurstoffen de verdelingscoëfficiënt bepaald in een tweelagen-\nsysteem van water en de hydrofobe vloeistof octaan-1-ol.\nHierbij was de hypothese dat deze verdelingscoëfficiënt een relatie heeft\nmet de mate van kleuring van beide vezelsoorten sericine en fibroïne.\nDeze verdelingscoëfficiënt Kv kan worden weergegeven als:\n kleurstof \nK = octaan-1-ol\nv  kleurstof \nwater\nDe resultaten van de onderzoekers zijn in onderstaande tabel\nsamengevat. In de tabel staan de structuurformules van de deeltjes zoals\ndie in een oplossing in water voorkomen.\nDe onderzochte kleurstoffen zijn gerangschikt op toenemende Kv.\ntabel\nstof structuurformule Kv\nHO N N SO3\nD1 2·10–2\nO3S N N OH\nO3S N N\nD2 OH 2·10–1\nO3S\nOH\nN N\nD3 2\nSO3\nOH HO SO3\nD4 N N 3\nOH\nD5 N N SO3 4\nOH\nD6 N N N > 102\nN",
+      "question_text": "Geef een verklaring aan de hand van de structuurformules waarom de\nwaarde van Kv van stof D6 groter is dan die van stof D1.\nJe hoeft hierbij geen rekening te houden met de molecuulmassa.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2018-1/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat een hoge waarde van Kv aangeeft dat de kleurstof beter oplost in octaan-1-ol dan in water",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "notie dat D6 meer hydrofoob is doordat in het molecuul geen (negatief) geladen groepen / SO3 – groepen aanwezig zijn",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn geformuleerd:\nEen hoge waarde van Kv geeft aan dat de kleurstof beter oplost in\noctaan-1-ol dan in water. D6 is meer hydrofoob doordat in het molecuul\ngeen (negatief) geladen groepen / SO3 – groepen aanwezig zijn.\nOpmerking\nWanneer het volgende antwoord is gegeven: ‘Een hoge waarde van Kv geeft\naan dat de kleurstof beter oplost in octaan-1-ol dan in water. D6 is meer\nhydrofoob doordat in het molecuul minder OH groepen aanwezig zijn /\ndoordat het molecuul minder waterstofbruggen kan vormen.’, dit goed\nrekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2018-1-q14",
+      "exam_id": "vwo-scheikunde-2018-1",
+      "question_number": 14,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": "Zijde verven",
+      "intro_text": "Het blijkt dat de cocons gekleurd zijn als de stoffen D3, D4 en D5 aan het\nvoedsel van de rupsen worden toegevoegd. De stoffen D1, D2 en D6\ngeven geheel geen kleuring.\nOp basis van de tabel en informatie uit deze opgave kan worden bepaald\nwelke van de kleurstoffen D3, D4 of D5 het meest geschikt is om op deze\nmanier zijdevezels voor textiel te kleuren.",
+      "question_text": "Leg uit welke van de kleurstoffen D3, D4 of D5 het meest geschikt is om\nop deze manier zijdevezels voor textiel te kleuren.\nMaak gebruik van de tabel en eerder in deze opgave verstrekte gegevens.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat het gehalte in de fibroïne-vezels van belang is en dat fibroïne hydrofoob is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn geformuleerd:\nStof D5. Van de cocons wordt alleen de fibroïne gebruikt. Omdat fibroïne\nhydrofoob is, is de meest hydrofobe kleurstof het meest geschikt. Uit de\ntabel blijkt dat D5 de hoogste waarde van Kv heeft / het meest hydrofoob is.\nOpmerking\nWanneer een onjuist antwoord op vraag 14 het consequente gevolg is van\neen onjuist antwoord op vraag 13, dit niet aanrekenen.\nFenolproductie",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2018-1-q15",
+      "exam_id": "vwo-scheikunde-2018-1",
+      "question_number": 15,
+      "subject": "Scheikunde",
+      "topic": "Groene Chemie & Materialen",
+      "subtopics": [
+        "kunststof",
+        "blokschema"
+      ],
+      "group_title": "Fenolproductie",
+      "intro_text": "Fenol (benzenol) is een belangrijke grondstof voor veel synthetische\nproducten, waaronder geneesmiddelen en kunststoffen. Fenol wordt\ngeproduceerd volgens het zogeheten cumeen-proces. Een vereenvoudigd\nblokschema van dit proces staat op de uitwerkbijlage. Uit het blokschema\nkan de totaalvergelijking voor de vorming van fenol volgens het cumeen-\nproces worden afgeleid.",
+      "question_text": "Geef de totaalvergelijking voor de vorming van fenol volgens het cumeen-\nproces. Gebruik structuurformules voor de koolstofverbindingen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "voor de pijl uitsluitend de structuurformules van benzeen en propeen en de formule van zuurstof",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "na de pijl uitsluitend de structuurformules van fenol en propanon en de atoombalans juist",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn weergegeven:\nIndien het volgende antwoord is gegeven 1\nIndien in een overigens juist antwoord H2SO4 voor en na de pijl is\ngenoteerd 1\nOpmerkingen\n- Wanneer geheel of gedeeltelijk gebruik is gemaakt van juiste\nschematische structuurformules, dit niet aanrekenen.\n- Wanneer O2 is weergegeven met een structuurformule of een onjuiste\nstructuurformule, dit niet aanrekenen.\n- Wanneer in een overigens juist antwoord H2SO4 boven de pijl is\ngenoteerd, dit niet aanrekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2018-1-q16",
+      "exam_id": "vwo-scheikunde-2018-1",
+      "question_number": 16,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "evenwicht",
+        "katalysator",
+        "activeringsenergie"
+      ],
+      "group_title": "Fenolproductie",
+      "intro_text": "In reactor 1 (R1) reageert propeen volledig met benzeen. Daarbij ontstaat\ncumeen. In R2 reageert een deel van het gevormde cumeen met zuurstof\ntot cumeenhydroperoxide (CHP), zoals weergegeven in onderstaande\nreactievergelijking.\nO H\nO\nH3C CH CH3 H3C C CH3\nO2\ncumeen CHP\nIn scheidingsruimte 1 (S1) wordt een groot deel van het overgebleven\ncumeen afgescheiden. Het mengsel dat overblijft, bevat\n82,5 massa% CHP en 17,5 massa% cumeen.\nIn R3 wordt CHP grotendeels omgezet tot fenol en propanon. Fenol en\npropanon ontstaan in de molverhouding 1: 1. Hierbij wordt zwavelzuur als\nkatalysator gebruikt. Omdat de reactie in R3 zeer exotherm is, is het\nbelangrijk om de temperatuur in deze reactor nauwkeurig te regelen.\nAls de temperatuur te hoog oploopt, leidt dat namelijk tot\nveiligheidsrisico’s. Tevens ontstaan dan ongewenste nevenproducten.",
+      "question_text": "Geef een mogelijke verklaring waarom de vorming van nevenproducten in\nR3 alleen optreedt bij een hoge temperatuur.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste verklaring zijn:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste verklaring zijn:\n- De reacties die leiden tot nevenproducten hebben mogelijk een hoge\nactiveringsenergie. (Als de activeringsenergie hoog is, is een hogere\ntemperatuur nodig om de reactie te laten verlopen.)\n- De nevenproducten worden mogelijk in een evenwicht gevormd dat bij\nlage temperatuur aan de exotherme kant ligt / dat bij hoge temperatuur\nnaar de endotherme kant verschuift.\n- De reacties die leiden tot nevenproducten zijn mogelijk endotherm.\n- Bij hoge temperatuur kunnen de reactieproducten ontleden / met elkaar\nreageren.\n- Bij hoge temperatuur verlopen reacties sneller, die anders te langzaam\nzijn om een product van enig belang te kunnen produceren.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2018-1-q17",
+      "exam_id": "vwo-scheikunde-2018-1",
+      "question_number": 17,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "evenwicht",
+        "reactiesnelheid",
+        "k"
+      ],
+      "group_title": "Fenolproductie",
+      "intro_text": "Reactor 3 is een buisreactor. Door het grote oppervlak van de buis kan\nR3 goed worden gekoeld. Voordat het mengsel afkomstig uit S1 in R3\nwordt gepompt, wordt nog extra propanon toegevoegd.\nHet toevoegen van propanon aan de instroom in R3 draagt bij aan een\nveilig proces in R3.",
+      "question_text": "Geef twee redenen waarom het toevoegen van propanon aan de instroom\nin R3 bijdraagt aan een veilig proces in R3.\nAan de instroom in R3 wordt extra propanon toegevoegd, zodat in de\nuitstroom van R3 de molverhouding fenol: propanon gelijk is aan\n1,00: 1,50. De molaire massa van propanon is 58,1 g mol–1 en die van\nCHP is 152 g mol–1.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van juiste redenen zijn (twee van de volgende):",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van juiste redenen zijn (twee van de volgende):\n- Het toegevoegde propanon zorgt voor koeling / neemt warmte op.\n- Door het toevoegen van propanon wordt het reactiemengsel verdund\n(waardoor het mengsel minder opwarmt).\n- Door het toevoegen van propanon daalt de reactiesnelheid (waardoor\nper tijdseenheid minder warmte ontstaat).\n- De reactie in R3 is mogelijk een evenwicht. Door propanon toe te\nvoegen verschuift het evenwicht naar links. Dit is de endotherme\nreactie, waardoor warmte wordt opgenomen.\nper juiste reden 1\nOpmerking\nWanneer de volgende reden is gegeven: ‘Door het toevoegen van propanon\nwordt het massapercentage van het explosiegevaarlijke CHP verlaagd.’,\ndeze reden goed rekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2018-1-q18",
+      "exam_id": "vwo-scheikunde-2018-1",
+      "question_number": 18,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": "Fenolproductie",
+      "intro_text": null,
+      "question_text": "Bereken hoeveel ton propanon er aan 1,0 ton van de instroom in R3 moet\nworden toegevoegd om de juiste molverhouding fenol: propanon in de\nuitstroom van R3 te handhaven. Een ton is 103 kg.\nNeem hier aan dat CHP volledig wordt omgezet tot fenol en propanon.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "berekening van het aantal mol CHP per ton mengsel bij de instroom in R3: 1,0 (ton) vermenigvuldigen met 106 (g ton–1) vermenigvuldigen met 82,5(%) en delen door 102(%) en delen door 152 (g mol–1)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "notie dat een halve mol propanon per mol CHP aan de instroom van R3 moet worden toegevoegd (omdat in R3 1 mol propanon wordt gevormd per mol fenol)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van de massa toegevoegde propanon: het aantal mol CHP vermenigvuldigen met het berekende aantal mol propanon per mol CHP dat moet worden toegevoegd en vermenigvuldigen met 58,1 (g mol–1) en de uitkomst delen door 106 (g ton–1)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\n6 82,5\n1,0 10 ⋅ ×\n10 2 58,1\n× ( 1,50 - 1,00 ) × = 0,16 (ton)\n152 10 6\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2018-1-q19",
+      "exam_id": "vwo-scheikunde-2018-1",
+      "question_number": 19,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k",
+        "reactiewarmte"
+      ],
+      "group_title": "Fenolproductie",
+      "intro_text": "Het CHP-gehalte in de uitstroom van R3 wordt voortdurend gecontroleerd.\nEen gehalte hoger dan 2 massa% leidt namelijk tot explosiegevaar in de\nscheidingsruimten die erna komen. Deze controle gebeurt door een klein\ngedeelte van de uitstroom van R3 naar een microreactor te leiden. In de\nmicroreactor reageert het aanwezige CHP volgens dezelfde reactie als in\nR3, waardoor de temperatuur van de vloeistofstroom stijgt. Uit de\ntemperatuurstijging van de vloeistofstroom kan het gehalte CHP in de\nuitstroom van R3 worden berekend. Op een gegeven moment wordt een\ntemperatuurstijging van 7,3 °C gemeten.\nDe soortelijke warmte van een stof kan worden gedefinieerd als het aantal\njoule dat nodig is om 1 g stof 1 K in temperatuur te laten stijgen.",
+      "question_text": "Ga door berekening na of er in dit geval sprake is van explosiegevaar.\nDe reactiewarmte van de reactie is –252 kJ per mol CHP.\nDe soortelijke warmte van de vloeistof is 2,4 J g–1 K–1.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "berekening van de vrijkomende energie, bijvoorbeeld in joule per gram reactiemengsel: 1 (g) vermenigvuldigen met 2,4 (J g–1 K–1) en met 7,3 (K)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van het aantal mol CHP: de vrijgekomen energie delen door 252∙103 (J mol–1)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van het massapercentage CHP en consequente conclusie: het aantal mol CHP vermenigvuldigen met 152 (g mol–1) en delen door 1 (g) (eventueel impliciet) en vermenigvuldigen met 102(%) en consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van juiste antwoorden zijn:\n1 × 2,4 × 7,3\n× 152\n252 10 ⋅ 3 2\n- × 10 = 1,1(%). Het bepaalde massapercentage is\n1\nlager dan 2%, dus er is geen explosiegevaar.\n2 3\n× 252 10 ⋅\n- 152 = 14( C) o. Deze temperatuurstijging is hoger dan\n100 × 2,4\ngemeten, dus er is geen explosiegevaar.\nof\n- berekening van het aantal mol CHP dat maximaal aanwezig mag zijn,\nbijvoorbeeld per 100 gram reactiemengsel: 2 (g) delen door\n152 (g mol–1) 1\n- berekening van de energie die vrijkomt: het aantal mol CHP\nvermenigvuldigen met 252 · 103 (J mol–1) 1\n- berekening van de maximaal toegestane temperatuurstijging en\nconsequente conclusie: de vrijgekomen energie delen door 100 (g) en\ndoor 2,4 (J g–1 K–1) en consequente conclusie 1\nOpmerking\nDe significantie in deze vraag niet beoordelen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2018-1-q20",
+      "exam_id": "vwo-scheikunde-2018-1",
+      "question_number": 20,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur"
+      ],
+      "group_title": "Fenolproductie",
+      "intro_text": "In scheidingsruimten S2, S3 en S4 wordt het mengsel afkomstig uit R3\ngescheiden door destillatie. De kookpunten (p = p0) van de stoffen\nbedragen: propanon (56 °C); cumeen (152 °C); CHP (153 °C);\nfenol (182 °C); zwavelzuur (330 °C).",
+      "question_text": "Leg mede met behulp van het blokschema uit tussen welke grenzen de\ntemperatuur in S2 moet liggen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat zwavelzuur wordt afgescheiden in S2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "noemen van de relevante kookpunten",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn geformuleerd:\nUit het blokschema blijkt dat zwavelzuur wordt gescheiden van cumeen,\nfenol en propanon. De temperatuur moet dus hoger zijn dan 182 °C, want\ndat is hoger dan de kookpunten van cumeen, fenol en propanon. De\ntemperatuur moet lager zijn dan 330 °C / het kookpunt van zwavelzuur.\nIndien juiste waardes zijn gegeven zonder uitleg 1\nOpmerking\nWanneer in een overigens juiste redenering de waardes 183 °C en 329 °C\nals grenzen zijn vermeld, dit niet aanrekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2018-1-q21",
+      "exam_id": "vwo-scheikunde-2018-1",
+      "question_number": 21,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "additie",
+        "structuurformule"
+      ],
+      "group_title": "Fenolproductie",
+      "intro_text": "Op de wereldmarkt stijgt de vraag naar fenol sneller dan de vraag naar\npropanon. Om te voorkomen dat propanon afval wordt, heeft het Japanse\nbedrijf Mitsui een methode ontwikkeld om de ontstane propanon om te\nzetten tot propeen.\nIn een extra reactor (R4) verloopt de additie van waterstof aan de\nC=O groep van het propanon. In een volgende reactor (R5) ontstaan door\neen eliminatiereactie water en propeen uit de in R4 gevormde stof. Na\neen scheidingsstap (S5) wordt het gevormde propeen weer gebruikt in het\ncumeen-proces.",
+      "question_text": "Vul het blokschema op de uitwerkbijlage aan met de methode die Mitsui\nheeft ontwikkeld. Geef ontbrekende blokken en pijlen weer en vermeld\nstofnamen bij de pijlen. Neem aan dat er hierbij geen andere stoffen nodig\nzijn, dat er geen nevenproducten ontstaan en dat de reacties aflopend\nzijn.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2018-1/worksheet-q21.png",
+      "rubric": [
+        {
+          "criterion": "uit het antwoord moet blijken dat propaan-2-ol ontstaat bij de additie van waterstof aan propanon",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "een reactor R4 weergegeven aansluitend op de uitstroom van propanon uit S4 en instroom van waterstof van buiten in R4 en uitstroom van het reactieproduct uit R4 naar R5",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "een reactor R5 weergegeven met uitstroom van water en propeen naar een scheidingsruimte (S5) en uitstroom uit S5 van water naar buiten en een stroom van propeen uit S5 naar R1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "uit het antwoord moet blijken dat geen propeen van buiten hoeft te worden aangevoerd en dat geen propeen wordt afgevoerd naar buiten",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn weergegeven:\nOpmerkingen\n- Wanneer behalve de instroom van propeen in R1 uit S5 ook nog een\ninstroom van buiten is weergegeven dit niet aanrekenen, mits elders in\nhet blokschema een (gedeeltelijke) uitstroom van propanon is\naangegeven.\n- Wanneer in het antwoord bij vraag 15 de structuurformule van\npropanal is gegeven en in vraag 21 bij de uitstroom van R4 naar R5\npropaan-1-ol is aangegeven, dit hier niet aanrekenen.\nVraag Antwoord Scores\nFotonenboer",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2018-1-q22",
+      "exam_id": "vwo-scheikunde-2018-1",
+      "question_number": 22,
+      "subject": "Scheikunde",
+      "topic": "Redox & Elektrochemie",
+      "subtopics": [
+        "redox",
+        "halfreactie"
+      ],
+      "group_title": "Fotonenboer",
+      "intro_text": "Een Nederlandse melkveehouder voorziet sinds 2010 met zonnecellen in\nde eigen energiebehoefte. Voor de opslag van overdag teveel\ngeproduceerde energie is op de boerderij een zogeheten Vanadium\nRedox Flow Battery (VRFB) geplaatst. In deze VRFB worden oplossingen\nmet verschillende vanadiumionen vanuit twee opslagtanks door een\naantal geschakelde elektrochemische cellen gepompt. Dit proces is in de\nfiguur hieronder vereenvoudigd weergegeven met één elektrochemische\ncel. In deze opgave wordt de term vanadiumionen gebruikt voor\n(combinaties van) de deeltjes VO2 +, VO2+, V3+ en V2+.\nIn beide oplossingen is verder alleen opgelost zwavelzuur aanwezig.\nfiguur\nVO2+ V3+\nVO2 + V2+\nH+ SO4 2- membraan H+ SO4 2-\nWanneer de VRFB voor het eerst in gebruik wordt genomen, is van de\ngenoemde vanadiumionen in de linker opslagtank alleen VO2+ aanwezig\nen in de rechter opslagtank alleen V3+. In deze situatie levert de VRFB\ngeen stroom. Doordat in de VRFB selectieve membranen worden\ntoegepast, worden tijdens het opladen en de stroomlevering vrijwel\nuitsluitend H+ ionen doorgelaten.",
+      "question_text": "Geef de vergelijking van beide halfreacties die tijdens het opladen\noptreden. Geef je antwoord als volgt weer:\nlinker halfcel: …\nrechter halfcel: …",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2018-1/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "in de vergelijking van de linker halfcel VO2+ en H2O links van de pijl en VO2 + rechts van de pijl",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "in de vergelijking van de linker halfcel H+/ H3O+ rechts van de pijl en H balans juist",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "in de vergelijking van de rechter halfcel V3+ links van de pijl en V2+ rechts van de pijl",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "in beide vergelijkingen elektronen aan de juiste kant van de pijl en ladingsbalans juist",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "linker halfcel: VO2+ + H2O → VO2 + + 2 H+ + e–\nrechter halfcel: V3+ + e– → V2+\nIndien het volgende antwoord is gegeven: 2\nlinker halfcel: VO2+ + 2 H+ + 2 e– → V2+ + H2O\nrechter halfcel: V3+ + 2 H2O → VO2 + + 4 H+ + 2 e–\nOpmerking\nWanneer vergelijkingen zijn gegeven, die gelden voor de stroomlevering,\nhiervoor maximaal 3 scorepunten toekennen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2018-1-q23",
+      "exam_id": "vwo-scheikunde-2018-1",
+      "question_number": 23,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": "Fotonenboer",
+      "intro_text": null,
+      "question_text": "Leg uit in welke richting de H+ ionen door het membraan passeren tijdens\nhet opladen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat elektroneutraliteit moet gelden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn geformuleerd:\nTijdens het opladen verandert de totale lading van de positieve ionen in de\nlinker halfcel van 2+ naar 3+. In de rechter halfcel verandert de lading van\n3+ naar 2+. Omdat beide oplossingen neutraal moeten blijven, moeten\npositieve ionen van de linker naar de rechter halfcel worden\ngetransporteerd. Omdat alleen H+ ionen het membraan kunnen passeren,\nzullen deze van links naar rechts bewegen.\nIndien een antwoord is gegeven als: ‘In de linker halfcel ontstaan H+ ionen,\ndus de H+ ionen bewegen van links naar rechts.’ 1\nOpmerkingen\n- Wanneer een antwoord is gegeven als: ‘Tijdens het opladen bewegen de\nelektronen van links naar rechts, dus de H+ ionen bewegen van links\nnaar rechts.’, dit goed rekenen.\n- Wanneer een onjuist antwoord op vraag 23 het consequente gevolg is\nvan een onjuist antwoord op vraag 22, dit niet aanrekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2018-1-q24",
+      "exam_id": "vwo-scheikunde-2018-1",
+      "question_number": 24,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": "Fotonenboer",
+      "intro_text": "De VRFB van de fotonenboer is een CellCube type FB 10-100. Het\ntypenummer geeft informatie over de twee belangrijkste kenmerken van\nde VRFB:\n- Het vermogen (de hoeveelheid energie die per seconde kan worden\ngeleverd) bedraagt 10 kJ s–1.\n- De opslagcapaciteit (de maximale hoeveelheid elektrische energie die\nkan worden geleverd) bedraagt 100 kWh.\nHet totale rendement van de omzetting van chemische energie in\nelektrische energie van deze VRFB bedraagt 67%. Bij stroomlevering\ngeeft 1 mol elektronen 1,35·105 J energie af aan het lichtnet.",
+      "question_text": "Bereken hoeveel m3 oplossing voor één opslagtank nodig is om de VRFB\nvoor het eerste gebruik te vullen. Gebruik onder andere de volgende\ngegevens:\n- Vóór het eerste gebruik bedraagt de concentratie van de\nvanadiumionen in de gebruikte oplossingen 1,7 M.\n- Een kWh is 3,6·106 J.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "berekening van de hoeveelheid chemische energie in de VRFB: 100 (kWh) vermenigvuldigen met 3,6·106 (J kWh–1) en met 102(%) en delen door 67(%)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekening van de chemische energie naar het aantal mol vanadiumionen: de hoeveelheid chemische energie delen door 1,35·105 (J mol–1) en vermenigvuldigen met 1 (eventueel impliciet)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van het totale volume vloeistof: het aantal mol vanadiumionen delen door 1,7 (mol L–1) en vermenigvuldigen met 10–3 (m3 L–1)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\n 10 2 \n100 × 3,6 10 ⋅ 6 ×\n \n 67 × 1 \n1,35 10 ⋅ 5\n   \n × 10 - 3 = 2,3 (m3)\n1,7\nOpmerking\nWanneer een onjuist antwoord op vraag 24 het consequente gevolg is van\neen onjuist antwoord op vraag 22, dit niet aanrekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2018-1-q25",
+      "exam_id": "vwo-scheikunde-2018-1",
+      "question_number": 25,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "h3o+"
+      ],
+      "group_title": "Fotonenboer",
+      "intro_text": "Uit onderzoek is gebleken dat onder bepaalde omstandigheden een\nneerslag van de vaste stof V2O5.3H2O ontstaat in de linker opslagtank.\nDeze stof wordt gevormd uit VO2 + ionen en één andere stof. Bij deze\nreactie ontstaat één ander soort deeltje.",
+      "question_text": "Geef de reactievergelijking van de vorming van V2O5.3H2O uit VO2 +.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "2 VO2 +  +  6 H2O  →  V2O5.3H2O (s)  +  2 H3O+",
+          "points": 3,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 VO2 + + 6 H2O → V2O5.3H2O (s) + 2 H3O+\nof\n2 VO2 + + 4 H2O → V2O5.3H2O (s) + 2 H+\n- links van de pijl uitsluitend VO2 + en H2O (1p)\n- rechts van de pijl uitsluitend V2O5.3H2O en H3O+/H+ (1p)\n- bij juiste formules voor en na de pijl juiste coëfficiënten (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2018-1-q26",
+      "exam_id": "vwo-scheikunde-2018-1",
+      "question_number": 26,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "botsing",
+        "k"
+      ],
+      "group_title": "Fotonenboer",
+      "intro_text": "Een andere boer wil een VRFB aanschaffen met een hogere\nopslagcapaciteit en een hogere maximale stroomsterkte dan de\ngenoemde CellCube.\nIn de tabel op de uitwerkbijlage staan vijf aanpassingen die de fabrikant\nkan doen om tegemoet te komen aan de eisen van deze boer.\nUit de tabel valt onder andere op te maken dat een hogere concentratie\nvanadiumionen zorgt voor een toename van de opslagcapaciteit en de\nmaximale stroomsterkte van de VRFB.",
+      "question_text": "Verklaar aan de hand van het botsende-deeltjes-model dat een hogere\nconcentratie vanadiumionen zorgt voor een toename van de maximale\nstroomsterkte van de VRFB.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat het aantal (effectieve) botsingen per seconde toeneemt (als de concentratie vanadiumionen toeneemt)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "notie dat (per seconde) meer elektronen worden opgenomen/afgestaan (waardoor de maximale stroomsterkte toeneemt)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn geformuleerd:\nBij een hogere concentratie vanadiumionen zijn er per seconde meer\n(effectieve) botsingen (op het oppervlak van de elektroden). Hierdoor\nworden (per seconde) meer elektronen opgenomen/afgestaan (waardoor de\nmaximale stroomsterkte toeneemt).\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2018-1-q27",
+      "exam_id": "vwo-scheikunde-2018-1",
+      "question_number": 27,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "base",
+        "kb"
+      ],
+      "group_title": "Fotonenboer",
+      "intro_text": null,
+      "question_text": "Geef in de tabel op de uitwerkbijlage met een kruisje aan welke\naanpassingen een toename van de opslagcapaciteit en/of een toename\nvan de maximale stroomsterkte veroorzaken.\nNeem steeds aan dat de overige factoren geen beperking vormen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2018-1/worksheet-q27.png",
+      "rubric": [
+        {
+          "criterion": "Opmerking",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nDe rij ‘de tanks vergroten’ niet beoordelen.\nveroorzaakt een toename van de\nopslag-capaciteit stroomsterkte\nAanpassing VRFB\n(J) (C s–1)\nde concentratie vanadiumionen\nX X\nverhogen\nmeerdere elektrochemische cellen\nX\naansluiten op dezelfde tanks\nde tanks vergroten\nmembranen gebruiken die de\nX\nionenstroom beter doorlaten\nporeuze elektrodes gebruiken voor\nX\neen groter contactoppervlak\nindien drie rijen juist ingevuld 2\nindien twee rijen juist ingevuld 1\nin alle andere gevallen 0\nOpmerking\nWanneer in de tabel bijvoorbeeld mintekens zijn opgenomen in plaats van\nlege plekken, dit niet aanrekenen.\nToelichting op het vervallen van de rij ‘de tanks vergroten’:\nHet is mogelijk dat een kandidaat de aanpassing ‘de tanks vergroten’\nverkeerd interpreteert. Wanneer de interpretatie is ‘alleen het volume van\nde tanks neemt toe, maar niet het volume van de vloeistof’, zou de\nkandidaat onnodig een scorepunt missen.\n5 Aanleveren scores\nVerwerk de scores van de alfabetisch eerste vijf kandidaten per examinator in de\napplicatie Wolf. Accordeer deze gegevens voor Cito uiterlijk op 29 mei. Meteen\naansluitend op deze datum start Cito met de analyse van de examens.\nOok na 29 mei kunt u nog tot en met 12 juni gegevens voor Cito accorderen. Deze\ngegevens worden niet meer meegenomen in hierboven genoemde analyses, maar\nworden wel meegenomen bij het genereren van de groepsrapportage.\nNa accordering voor Cito kunt u in de webbased versie van Wolf de gegevens nog\nwijzigen om ze vervolgens vrij te geven voor het overleg met de externe corrector.\nDeze optie is relevant als u Wolf ook gebruikt voor uitwisseling van de gegevens met de\nexterne corrector.\ntweede tijdvak\nOok in het tweede tijdvak wordt de normering mede gebaseerd op door kandidaten\nbehaalde scores. Wissel te zijner tijd ook voor al uw tweede-tijdvak-kandidaten de\nscores uit met Cito via Wolf. Dit geldt niet voor de aangewezen vakken.\neinde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": null
+}

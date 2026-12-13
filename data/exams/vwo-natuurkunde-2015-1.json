@@ -1,0 +1,1064 @@
+{
+  "id": "vwo-natuurkunde-2015-1",
+  "subject": "Natuurkunde",
+  "year": 2015,
+  "period": 1,
+  "title": "VWO Natuurkunde 2015 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 0.9,
+  "max_points": 75,
+  "source_url": "https://archief28.sitearchief.nl/archives/sitearchief/20230828000000/https://www.examenblad.nl/examen/natuurkunde-vwo/2015/vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-natuurkunde-2015-1-q01",
+      "exam_id": "vwo-natuurkunde-2015-1",
+      "question_number": 1,
+      "subject": "Natuurkunde",
+      "topic": "Astrofysica",
+      "subtopics": [
+        "ster",
+        "zon"
+      ],
+      "group_title": "Opgave 1  Schrikdraadinstallatie",
+      "intro_text": "Om weilanden af te rasteren wordt vaak schrikdraad gebruikt. In figuur 1\nstaat een schematische tekening van een schrikdraadinstallatie.\nfiguur 1\nzonne-\npaneel\n+\nhoog-\nspannings- -\nbron\nmetalen\npen\nDe hoogspanningsbron zet de schrikdraden met korte pulsen onder\nspanning. Als een dier de schrikdraad aanraakt, krijgt het een schok.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Noem de onderdelen van de stroomkring die dan ontstaat.\n- Leg uit of de installatie energie verbruikt als de schrikdraad niet\naangeraakt wordt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2015-1/fig-p02-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "noemen van ten minste de onderdelen: hoogspanningsbron, schrikdraad, dier, aarde, metalen pen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat er geen gesloten stroomkring is als de draad niet wordt aangeraakt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat dan geen elektrische energie verbruikt wordt",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- De stroomkring bestaat uit de onderdelen: hoogspanningsbron,\n(verbindings)draden, schrikdraad, dier, aarde, metalen pen,\nhoogspanningsbron.\n- Als de draad niet aangeraakt wordt, is er geen gesloten stroomkring en\nloopt er geen stroom. Er wordt dus ook geen elektrische energie\nverbruikt.\nOpmerking\nAls bij de eerste deelvraag (het eerste scorepunt) genoemd worden\npaal en/of lucht: geen scorepunt voor deze deelvraag toekennen.\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 1 toevoegen: Opmerking Als op grond van een correcte fysische redenering wordt geconcludeerd dat wel elektrische energie wordt gebruikt, dit goed rekenen conform algemene regel 3.3. Op pagina 11,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-1-q02",
+      "exam_id": "vwo-natuurkunde-2015-1",
+      "question_number": 2,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "stroomsterkte",
+        "schakeling"
+      ],
+      "group_title": "Opgave 1  Schrikdraadinstallatie",
+      "intro_text": "In de hoogspanningsbron zit een accu die opgeladen wordt door een\nzonnepaneel. (De hoogspanningsbron bevat ook een elektronische\nschakeling die de spanning van de accu omvormt naar hoogspanning.)\nOp een zonnige dag heeft het zonlicht een intensiteit van 0,95 kW m- 2.\nHet zonnepaneel heeft een oppervlakte van 0,84 m2 en een rendement\nvan 13%.\nOp de accu staat: 12 V, 45 Ah. Dit houdt in dat de volledig opgeladen\naccu bij een spanning van 12 V gedurende 1,0 uur een stroom van 45 A\nkan leveren, of gedurende 3,0 uur een stroom van 15 A, enzovoorts.",
+      "question_text": "Bereken in hoeveel tijd een lege accu door het zonnepaneel volledig\nopgeladen kan worden.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat E = UIt met It = 45 Ah",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat η =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: t = 5,2 h ( = 1,9 10 s) ⋅ 4\nvoorbeelden van een berekening:\nmethode 1\nVoor de energie-inhoud van de volledig opgeladen accu geldt:\nE = UIt = 12 45 3600 ⋅ ⋅ = 1,94 10 J ⋅ 6 = 0,54 kWh.\nP elek\nUit η = volgt voor het elektrisch vermogen van de zonnepanelen:\nP zon\nP = 0,13 0,84 0,95 10 ⋅ ⋅ ⋅ 3 = 104 W = 0,104 kW.\nelek\n0,54\nUit E = Pt volgt voor de oplaadtijd: t = = 5,2 h.\n0,104\nP elek\nP zon\nVraag Antwoord Scores\nmethode 2\nP elek\nUit η = volgt voor het elektrisch vermogen dat de zonnepanelen\nP zon\nleveren: P = 0,13 0,84 0,95 10 ⋅ ⋅ ⋅ 3 = 104 W.\nelek\nP 104\nUit P = UI volgt voor de stroomsterkte: I = = = 8,67 A.\nU 12\n45\nDus geldt voor de oplaadtijd: t = = 5,2 h.\n8,67\nP elek\n- inzicht dat η = (1p)\nP zon\n- inzicht dat P = UI met It = 45 Ah (1p)\n- completeren van de berekening (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-1-q03",
+      "exam_id": "vwo-natuurkunde-2015-1",
+      "question_number": 3,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "weerstand"
+      ],
+      "group_title": "Opgave 1  Schrikdraadinstallatie",
+      "intro_text": "Voor een bepaald soort schrikdraad wordt draad van roestvrij staal\ngebruikt met een lengte van 400 m en een diameter van 3,2 mm.",
+      "question_text": "Bereken de weerstand van deze draad.\nDe Europese normen voor elektrische afrasteringen zijn vastgelegd in de\nzogenoemde EN-normen. De vier belangrijkste EN-normen voor een\nschrikdraadinstallatie zijn:",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2015-1/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van R = ρ = 0,72 10 ⋅ Ω m",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat A = π d",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: R = 36 Ω\nvoorbeeld van een berekening:\nρ  met 1 2\nEr geldt: R =, A = π ( d ).\nA 2\n0,72 10 ⋅ - 6 ⋅ 400\nInvullen levert: R = = 36. Ω\n1 - 3 2\nπ ( ⋅ 3,2 10 ⋅ )\n2\nρ  met - 6\nA\n( 1 ) 2\n2\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-1-q04",
+      "exam_id": "vwo-natuurkunde-2015-1",
+      "question_number": 4,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "stroomsterkte",
+        "weerstand"
+      ],
+      "group_title": "Opgave 1  Schrikdraadinstallatie",
+      "intro_text": "1 De onbelaste uitgangsspanning mag niet hoger zijn dan 10 kV.\n2 De duur van één puls mag niet groter zijn dan 10 ms.\n3 De maximale stroomsterkte mag niet meer zijn dan 15 A bij een\nbelastingsweerstand van 100 Ω en van 500 Ω.\n4 De energie in één puls mag niet meer bedragen dan 6 J.\nEen Amerikaanse fabrikant wil zijn schrikdraadinstallatie op de Europese\nmarkt brengen.\nDe spanningspulsen bij verschillende belastingsweerstanden van die\ninstallatie zijn te zien in figuur 2. Met die gegevens is de (P,t)-grafiek\ngemaakt die weergegeven is in figuur 3. De (P,t)-grafiek van figuur 3 geldt\ndus zowel voor de belastingsweerstand van 100 Ω als voor de\nbelastingsweerstand van 500 Ω.\nDe figuren 2 en 3 staan vergroot op de uitwerkbijlage.\nfiguur 2 figuur 3\n10 50\nU (kV) P (kW)\n8 open circuit open circuit open circuit\n40\n6 30\nR= 500 Ω R= 500 Ω R= 500 Ω\n4 20\n2 R=100 Ω R=100 Ω R=100 Ω\n10\n0 0 0\n0,1 0,2 0,3 0 0,1 0,2 0,3\nt (ms) t (ms)",
+      "question_text": "Toon aan met behulp van de figuren op de uitwerkbijlage dat de maximale\nwaarde van de (P,t)-grafiek van figuur 3 juist is voor de\nbelastingsweerstanden van 100 Ω en van 500 Ω.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2015-1/fig-p03-02.png",
+        "/exam-assets/vwo-natuurkunde-2015-1/fig-p03-03.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van P = (of P = UI en U = IR )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "aflezen van de waarden uit figuur 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepalingen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nU 2\nEr geldt: P =. Aflezen van de spanningswaarden in figuur 2 en\nR\ninvullen levert voor het maximale vermogen van de belaste pulsen:\n3 2 3 2\nU 2 ( 4,5 10 ⋅ ) ( 2,0 10 ⋅ )\nP = = ≈ = 40 10 W. ⋅ 3\nR 500 100\n(Dit komt overeen met het maximale vermogen in figuur 3.)\nU 2\nR",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-1-q05",
+      "exam_id": "vwo-natuurkunde-2015-1",
+      "question_number": 5,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "stroomsterkte"
+      ],
+      "group_title": "Opgave 1  Schrikdraadinstallatie",
+      "intro_text": null,
+      "question_text": "Laat met behulp van de figuren op de uitwerkbijlage voor elke van de vier\nEN-normen zien of deze schrikdraadinstallatie eraan voldoet.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "controleren van norm 1 en 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van U = IR / P = I R 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "uitrekenen van de maximale stroomsterkte bij een belasting van 100 Ω",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de energie in één puls overeenkomt met de oppervlakte onder de ( , ) P t -grafiek",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "schatten van de oppervlakte onder de grafiek als 4,7 J (met een marge van 0,5 J)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nIn volgorde van EN-normen:\n1 De onbelaste uitgangsspanning is die van het open circuit. Deze\nbedraagt 8 kV. (Deze voldoet aan de norm.)\n2 De duur van één puls is (minder dan)0,3 ms. (Deze voldoet aan de norm.)\n3 Voor de maximale stroomsterkte bij een belasting van 100 Ω geldt:\nU 2,0 10 ⋅ 3\nI 100 = = = 20 A. (Deze voldoet niet aan de norm.)\nR 100\n(Voor de maximale stroomsterkte bij een belasting van 500 Ω geldt:\nU 4,5 10 ⋅ 3\nI 500 = = = 9,0 A. (Deze voldoet aan de norm.) )\nR 500\n4 De energie in één puls komt overeen met de oppervlakte onder de\n(, ) P t -grafiek. Deze is gelijk aan 4,7 J (met een marge van 0,5 J).\n(Deze voldoet aan de norm.)\nOpmerking\nDe conclusies mogen impliciet zijn en hoeven dus niet expliciet genoemd te\nworden.\nVraag Antwoord Scores\nOpgave 2 Een sprong bij volleybal",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-1-q06",
+      "exam_id": "vwo-natuurkunde-2015-1",
+      "question_number": 6,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "versnelling"
+      ],
+      "group_title": "Opgave 2  Een sprong bij volleybal",
+      "intro_text": "Bij volleybal springt een figuur 1\nspeler vaak uit stand recht\nomhoog. Zie figuur 1.\nDe verticale snelheid van\nhet zwaartepunt van een\nvolleyballer tijdens de afzet\nen de daaropvolgende\nbeweging los van de grond\nis weergegeven in figuur 2.\nTijdens de sprong zijn de\n‘afzetkracht’ en de\nzwaartekracht van belang.\nDe afzetkracht is de kracht\nvan de grond op de\nvolleyballer tijdens de afzet.\nWe verwaarlozen in deze\nopgave de luchtweerstand.\nDe volleyballer heeft een\nmassa van 75 kg.\nFiguur 2 staat vergroot op\nde uitwerkbijlage.",
+      "question_text": "Bepaal met behulp van de\nfiguur op de uitwerkbijlage\nde maximale afzetkracht\nop de volleyballer.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2015-1/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de steilheid van de raaklijn aan het steilste stuk bepaald moet worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van F res = ma met a = ∆",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat F res = F F − z",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: F = 4,5 10 N ⋅ 3 = 4,5 kN\nafzet\nvoorbeeld van een bepaling:\nDe versnelling op t = 0,0 s is gelijk aan de helling van de raaklijn.\n∆ v 4,0 - 2 2\nDit levert: a = = = 50 ms (met een marge van 5 ms-).\n∆ t 0,080\nEr geldt: F res = F F = ma - z. Invullen levert: F afzet - 75 9,81 ⋅ = 75 50. ⋅\nafzet\nDit levert: F = 4,5 10 N ⋅ 3 = 4,5 kN.\nafzet\n∆ v\nt\nafzet\nOpmerking\nAls in de berekening geen rekening gehouden wordt met F: z\nmaximaal 2 scorepunten toekennen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-1-q07",
+      "exam_id": "vwo-natuurkunde-2015-1",
+      "question_number": 7,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "beweging"
+      ],
+      "group_title": "Opgave 2  Een sprong bij volleybal",
+      "intro_text": "figuur 2",
+      "question_text": "Bepaal met behulp van de figuur 4\nop de uitwerkbijlage het v\n(ms-1)\nhoogteverschil van het 2\nzwaartepunt van de volleyballer\ntussen het begin van de afzet 0\nen het hoogste punt. 0,1 0,1 0,1 0,2 0,2 0,2 0,3 0,3 0,3 0,4 0,4 0,4 0,5 0,5 0,5 0,6 0,6 0,6\n-2\nt (s) t (s) t (s)\n-4\nBij de studie bewegingswetenschappen wordt zo’n verticale sprong\nbestudeerd. Daarbij wordt een computermodel gebruikt van een andere\nsprong dan de sprong van figuur 2.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2015-1/fig-p05-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat het hoogteverschil overeenkomt met de oppervlakte onder de grafiek",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de beweging tot het hoogste punt plaatsvindt tussen t = 0,0 s en t = 0,4 s",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: ∆= y 0,64 m (met een marge van 0,03 m)\nvoorbeeld van een bepaling:\nHet hoogteverschil komt overeen met de oppervlakte onder de grafiek.\nDeze oppervlakte is 0,64 m.\nOpmerkingen\n- Als de vraag beantwoord wordt met s = v gem t en het antwoord buiten de\nmarge ligt: maximaal 2 scorepunten toekennen.\n- Als het tweede scorepunt niet gescoord wordt, voor deze vraag\nmaximaal 1 scorepunt toekennen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-1-q08",
+      "exam_id": "vwo-natuurkunde-2015-1",
+      "question_number": 8,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "beweging"
+      ],
+      "group_title": "Opgave 2  Een sprong bij volleybal",
+      "intro_text": "Een sprong bestaat uit een afzet en een beweging los van de grond. Drie\nmomenten van een sprong staan in figuur 3 weergegeven.\nFiguur 3 is niet op schaal\nfiguur 3\nC\nB\nA\nyB\n- In positie A is de springer maximaal door zijn knieën gezakt. Dit\nnoemen we het begin van de sprong.\n- In positie B komt de springer los van de grond.\n- In positie C bevindt de springer zich in het hoogste punt.\nHet afzetten wordt vergeleken met het ontspannen van een gespannen\nveer. Daarbij geldt voor de grootte van de afzetkracht:\nF = Cu = C y ( - y ).\nafzet B\nHierin is: figuur 4a\n- C de veerconstante, model startwaarden\n- u de uitwijking vanaf de (in SI-eenheden)\nevenwichtsstand, Fz =-m * g t = 0\n- y de hoogte van het als (y…..) dan dt = 0,001\nzwaartepunt boven de Fafzet = C * (yB - y)\ngrond, anders y = 0,68\n- yB de hoogte van het ……………. v = 0\nzwaartepunt op het eindals m = 85\nmoment dat de springer Fres = Fafzet + Fz g = 9,81\nloskomt van de grond. a = Fres / m C = 8600\nv = v + a * dt yB = 1,12\nHet computermodel is op twee y = y + v * dt\nmanieren weergegeven in de t = t + dt\nals (……….) dan stop\nfiguren 4a en 4b. Je kunt één\neindals\nvan de twee manieren kiezen.\nIn elk model zijn drie regels\nopengelaten.\nfiguur 4b\ny = 0,68 C = 8600\ny C\nals (......) dan stop\na = Fres/m v = 0\na\nv als (y......) dan\nFafzet = C* (yB-y)\nanders......\nFafzet\nFres = Fafzet + Fz yB\nFz = m*g yB = 1,12\nFz Fres\nm g\n85 9,81 in SI-eenheden\nHet model moet aan de volgende eisen voldoen:\n- De afzetkracht wordt voor alle waarden van y correct beschreven.\n- Op het hoogste punt (positie C in figuur 3) stopt het model.\nFiguur 4a en figuur 4b staan ook op de uitwerkbijlage.",
+      "question_text": "Vul in de figuur op de uitwerkbijlage het model zo aan dat aan\nbovenstaande eisen wordt voldaan. (Kies één van de twee manieren.)",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2015-1/fig-p07-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2015-1/worksheet-q08.png",
+      "rubric": [
+        {
+          "criterion": "voorbeeld van een antwoord:",
+          "points": 3,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nmodel startwaarden\n(in SI-eenheden)\nFz=-m * g t = 0\nals (y < yB) dan dt = 0,001\nFafzet = C * (yB - y)\nanders y = 0,68\nFafzet = 0 v = 0\neindals m = 85\nFres = Fafzet + Fz g = 9,81\na = Fres / m C = 8600\nv = v + a * dt yB = 1,12\ny = y + v * dt\nt = t + dt\nals (v < 0) dan stop\neindals\nof\n- inzicht dat voor y < y B geldt F afzet = C y ( B - y ) (1p)\n- inzicht dat F afzet = 0 voor y > y B (1p)\n- inzicht dat de stopvoorwaarde is v < 0 (1p)\nOpmerking\nAls in plaats van de tekens < en/of > de tekens ≤ en/of ≥ gebruikt worden:\ndit goed rekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-1-q09",
+      "exam_id": "vwo-natuurkunde-2015-1",
+      "question_number": 9,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "energie"
+      ],
+      "group_title": "Opgave 2  Een sprong bij volleybal",
+      "intro_text": "Een wetenschapper wil het model uitbreiden om ook de energieën van\neen springer tijdens zijn sprong te beschrijven. Hierbij wordt de\nbeschikbare energie tijdens de afzet, afzetenergie Eafzet, vergeleken met\nde energie in een gespannen veer.",
+      "question_text": "Welke formule voor de afzetenergie Eafzet moet de wetenschapper\nhiervoor aan het model toevoegen? Gebruik hiervoor de grootheden uit\nhet model.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat geldt E = 1 Cu 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "noteren van E afzet 2 C y B y",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n= 1 ( - ) 2\nE afzet 2 C y B y\nv 2\n= 1 ( - ) 2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-1-q10",
+      "exam_id": "vwo-natuurkunde-2015-1",
+      "question_number": 10,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "energie",
+        "vermogen"
+      ],
+      "group_title": "Opgave 2  Een sprong bij volleybal",
+      "intro_text": "Op de uitwerkbijlage staat een diagram met de resultaten van het\nuitgebreide model van de afzetenergie tegen de tijd weergegeven.",
+      "question_text": "Bepaal met behulp van de figuur op de uitwerkbijlage op welk tijdstip het\nvermogen van de springer maximaal is.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2015-1/worksheet-q10.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat het vermogen correspondeert met de helling van (de raaklijn aan) de grafiek",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: t = 0,09 s\nvoorbeeld van een bepaling:\nHet vermogen correspondeert met de helling van de grafiek.\nHet vermogen is maximaal als de helling het grootst is.\nDit is op t = 0,09 s.\nOpmerking\nAlle tijden en tijdsintervallen tussen t = 0,06 s en t = 0,12 s goed rekenen.\nVraag Antwoord Scores\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 10 toevoegen: Opmerking Voor een correct antwoord zonder toelichting 1 scorepunt toekennen. Op pagina 12,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-1-q11",
+      "exam_id": "vwo-natuurkunde-2015-1",
+      "question_number": 11,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "energie",
+        "kinetisch"
+      ],
+      "group_title": "Opgave 2  Een sprong bij volleybal",
+      "intro_text": "Op de uitwerkbijlage staan in een diagram de zwaarte-energie en de\nafzetenergie van de springer weergegeven.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Bepaal in de figuur op de uitwerkbijlage de grootte van de kinetische\nenergie op t = 0,18 s.\n- Teken in de figuur op de uitwerkbijlage het verloop van de kinetische\nenergie tegen de tijd.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2015-1/worksheet-q11.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat E tot = E z + E afzet + E kin",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "op t = 0,18 s geldt E = k 480 J (met een marge van 20 J)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat op t = 0 s en t = 0,52 s de kinetische energie gelijk is aan 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "tekenen van de grafiek van E k",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- Op t = 0,52 s bevindt de volleyballer zich op het hoogste punt. (Dan is\nde kinetische energie gelijk aan 0.)(De veerenergie is ook gelijk aan 0.)\nDe totale energie is dus gelijk aan 1400 J.\nOp t = 0,18 s geldt: E k = E tot - E z ( - E afzet ) = 1400 - 920 ( 0) - = 480 J.\n- Op t = 0 en op t = 0,52 s is de kinetische energie gelijk aan 0 J.\nDit levert de volgende grafiek voor de kinetische energie:\nOpmerkingen\n- Om het laatste scorepunt te krijgen moet de grafiek omhoog lopen van\nde oorsprong tot het getekende punt voor de kinetische energie op\nt = 0,18 s en moet de kromme enigszins paraboolvormig naar beneden\nlopen tot t = 0,52 s.\n- Als de tweede en derde deelscores niet behaald zijn: de vierde\ndeelscore niet toekennen.\nVraag Antwoord Scores\nOpgave 3 Waterkan\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 11, moet de Opmerking - Om het laatste scorepunt te krijgen moet de grafiek omhoog lopen van de oorsprong tot het getekende punt voor de kinetische energie op t = 0,18 s en moet de kromme enigszins paraboolvormig naar beneden lopen tot t = 0,52 s. vervangen worden door: - Om het laatste scorepunt te krijgen moet de grafiek omhoog lopen van de oorsprong tot het getekende punt voor de kinetische energie op een tijdstip van 0,16 s tot en met 0,18 s en moet de kromme enigszins dalparaboolvormig naar beneden lopen tot t = 0,52 s. Op pagina 19,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-1-q12",
+      "exam_id": "vwo-natuurkunde-2015-1",
+      "question_number": 12,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [],
+      "group_title": "Opgave 3  Waterkan",
+      "intro_text": "Anne heeft een speciale waterkan. figuur 1\nZie figuur 1 en 2. De waterkan kan aan de\nbovenzijde gevuld worden met kraanwater.\nHet kraanwater stroomt dan door een filter met\nactieve kool en wordt op deze manier gefilterd.\nHet valt Anne op dat het filter onder water groter\nlijkt dan boven water. Zie ook figuur 3.\nfiguur 2 figuur 3\nIn figuur 4 is een figuur 4\ndwarsdoorsnede van het\nonderste gedeelte van de water\nwaterkan met het filter\ngetekend, met daarin twee\nlichtstralen vanaf het filter. filter\nFiguur 4 is vergroot\nweergegeven op de\nuitwerkbijlage. 2 1\nHet verdere verloop van\nlichtstraal 1 is daar\ngetekend. De dikte van de glazen wand van de waterkan mag worden\nverwaarloosd.",
+      "question_text": "Bepaal met behulp van de figuur op de uitwerkbijlage de brekingsindex\nvan water.\nLichtstraal 1 komt vanaf een punt op het filter. Uit dit punt komen\nmeerdere lichtstralen. In de figuur op de uitwerkbijlage zijn het punt\n(punt P) en twee van de lichtstralen getekend. Deze lichtstralen lijken na\nbreking uit een ander punt (punt Q) te komen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2015-1/fig-p08-01.png",
+        "/exam-assets/vwo-natuurkunde-2015-1/fig-p08-02.png",
+        "/exam-assets/vwo-natuurkunde-2015-1/fig-p08-03.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2015-1/worksheet-q12.png",
+      "rubric": [
+        {
+          "criterion": "tekenen van de normaal op het brekende oppervlak",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "opmeten van de invalshoek en de brekingshoek (met marges van 3°)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "=",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: n = 1,3\nvoorbeeld van een bepaling:\nDe invals- en brekingshoek kunnen worden bepaald door een raaklijn aan\nhet brekings-oppervlak te tekenen en hierop de normaal te tekenen.\nOpmeten van de invalshoek levert: i = 10. °\nOpmeten van de brekingshoek levert: r = 13. °\nInvullen van de wet van Snellius levert:\nsin i sin 10 ( ° ) 1\n= = → n = 1,3.\nsin r sin 13 ( ° ) n\ngebruik van sin i 1\nsin r n\nOpmerking\nAls voor de uitkomst een waarde kleiner dan 1 gegeven wordt: maximaal\n2 scorepunten toekennen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-1-q13",
+      "exam_id": "vwo-natuurkunde-2015-1",
+      "question_number": 13,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "drachten"
+      ],
+      "group_title": "Opgave 3  Waterkan",
+      "intro_text": null,
+      "question_text": "Voer de volgende opdrachten uit:\n- Construeer de ligging van punt Q.\n- Verklaar waarom het filter onder water breder lijkt dan boven water.\n- Leg uit of er in deze situatie sprake is van een reëel of een virtueel\nbeeld.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2015-1/worksheet-q13.png",
+      "rubric": [
+        {
+          "criterion": "verlengen van de twee lichtstralen en tekenen van punt Q",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat punt Q rechts van P ligt en dat daardoor het filter breder lijkt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "geven van een reden waarom er sprake is van een virtueel beeld",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- De lichtstralen in lucht\nkunnen verlengd worden in\nhet water en lijken dan uit\nhet punt Q te komen.\n- Dit punt Q ligt in de figuur\nrechts van punt P. Dit heeft\ntot gevolg dat het filter onder\nwater breder lijkt dan boven\nwater.\n- Er is dan sprake van een\nvirtueel beeld, omdat de\nlijnen uit punt Q lijken te\nkomen / omdat het beeld niet\ngeprojecteerd kan worden /\nomdat de lichtbundel na\nbreking divergeert / omdat\nhet beeld aan de zelfde kant\nligt als het voorwerp.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-1-q14",
+      "exam_id": "vwo-natuurkunde-2015-1",
+      "question_number": 14,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht"
+      ],
+      "group_title": "Opgave 3  Waterkan",
+      "intro_text": "De waterkan kan ook vanaf de voorkant bekeken worden. Zie figuur 5.\nIn figuur 6 is de kijkrichting aangegeven met de dikke pijl.\nfiguur 5 figuur 6\nIn figuur 6 zijn twee lichtstralen getekend die vanaf de zijkanten van het\nfilter komen.\nHet valt op dat het filter in deze kijkrichting nog breder lijkt dan in de\nkijkrichting van figuur 2 en 3. Anne en Peter geven hiervoor ieder een\nverklaring:\n- Anne zegt dat dit komt doordat in deze kijkrichting de kan meer\ngebogen is.\n- Peter zegt dat dit komt door totale reflectie bij de overgang tussen\nwater en lucht.",
+      "question_text": "Leg voor elk van beide verklaringen uit of die juist of onjuist is.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2015-1/fig-p09-01.png",
+        "/exam-assets/vwo-natuurkunde-2015-1/fig-p09-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de invalshoek in deze situatie groter is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat het verschil tussen de invals- en brekingshoek dan groter is en conclusie",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat bij totale reflectie de lichtstralen niet buiten het water komen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat je zo het beeld niet kunt zien en conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- Door de kleinere kromtestraal van de kan is de invalshoek in deze\nsituatie groter. Hierdoor is het verschil tussen de invals- en\nbrekingshoek ook groter. Daardoor lijkt het filter veel breder te zijn.\nDe verklaring van Anne is dus juist.\n- Bij totale reflectie komen de lichtstralen niet buiten het water en geven\ndus ook geen beeld. De verklaring van Peter is dus niet juist.\nOpmerking\nAls bij de eerste deelvraag als antwoord een opmerking zonder verdere\ntoelichting over grotere lenswerking is gegeven, maximaal 1 scorepunt voor\ndeze deelvraag toekennen.\nOpgave 4 Spankracht in een slingerkoord",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-1-q15",
+      "exam_id": "vwo-natuurkunde-2015-1",
+      "question_number": 15,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "frequentie",
+        "periode",
+        "veer"
+      ],
+      "group_title": "Opgave 4  Spankracht in een slingerkoord",
+      "intro_text": "Sanne onderzoekt met een figuur 1\nkrachtsensor de spankracht Fs\nin het koord van een slinger. αo Fs\nOp t = 0 s laat zij het blokje los\nbij een beginhoek .\n0\nZie figuur 1. Deze figuur is niet\nop schaal. ℓ\nFs\nVoor de opstelling geldt: m\n- slingerlengte  = 40 cm\n- massa m = 50 g.\nDe massa van het koord P Fz\nwordt verwaarloosd.\nDe resultaten van de metingen in het\nonderzoek van Sanne staan in figuur 2.\nfiguur 2\n0,70\nFs (N)\n0,65\n0,60\n0,55\n0,50\n0,45\n0,40\n0\n0 0,2 0,4 0,6 0,8 10 1,2 1,4 1,6 1,8 2,0\nt (s)\nSanne constateert dat de frequentie van spankracht Fs tweemaal zo groot\nis als de slingerfrequentie.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Laat dat zien, met onder andere een berekening.\n- Geef de reden hiervoor.\nSanne gebruikt de waarde van Fs bij t = 0 s in figuur 2 om de\nbeginhoek  te bepalen.\n0",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2015-1/fig-p10-01.png",
+        "/exam-assets/vwo-natuurkunde-2015-1/fig-p10-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van T = π 2 ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van f =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "aflezen van de periode van de spankracht (met een marge van 0,02 s)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "geven van de reden",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n 0,40\n- Voor de slingertijd geldt: T = π 2 = π 2 = 1,27 s → f = 0,79 Hz.\ng 9,81\nAflezen in figuur 2 geeft dat 3 perioden gelijk zijn aan 1,92 s.\n1 1\nDit levert T = 0,64 s. Hieruit volgt: f = = = 1,56 Hz.\nT 0,64\nDit is (ongeveer) twee keer zo groot als de slingerfrequentie.\n- Dit komt doordat in één slingering de spankracht twee keer varieert van\nzijn minimum tot zijn maximum / in de uiterste standen de spankracht\nminimaal is.\ng\n1\nT\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-1-q16",
+      "exam_id": "vwo-natuurkunde-2015-1",
+      "question_number": 16,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht"
+      ],
+      "group_title": "Opgave 4  Spankracht in een slingerkoord",
+      "intro_text": null,
+      "question_text": "Bepaal met deze methode de waarde van  0.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat in het beginpunt geldt: F s = F z cos α 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "aflezen van de spankracht op t = 0 s",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: α = 0 35 °\nvoorbeeld van een bepaling:\nVoor de grootte van de krachten geldt: F s = F z cos. α\nInvullen voor t = 0 s levert: 0,40 = 0,050 9,81cos ⋅ α 0 → α 0 = 35. \nOpmerking\nAls een leerling gebruikmaakt van F s = F z + F mpz: maximaal 1 scorepunt\ntoekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-1-q17",
+      "exam_id": "vwo-natuurkunde-2015-1",
+      "question_number": 17,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "beweging"
+      ],
+      "group_title": "Opgave 4  Spankracht in een slingerkoord",
+      "intro_text": "In het laagste punt P van de beweging geldt voor de grootte van de\nspankracht:\nmv 2\nF = mg + P\ns,P \nHierin is vP de snelheid in punt P.",
+      "question_text": "Leid deze formule af.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat voor de grootte van de krachten in punt P geldt mv 2 F = F = P",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat voor de grootte van de krachten in punt P geldt F res = F s − F z en completeren van de afleiding",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nIn het laagste punt P geldt voor de grootte van de krachten:\nmv 2\nF = F = P, met F = F - F z.\nres mpz  res s\nCombineren levert voor de grootte van de krachten in punt P:\nmv 2\nF = F + F = mg + P.\ns z res \nres mpz \nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-1-q18",
+      "exam_id": "vwo-natuurkunde-2015-1",
+      "question_number": 18,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht"
+      ],
+      "group_title": "Opgave 4  Spankracht in een slingerkoord",
+      "intro_text": null,
+      "question_text": "Bepaal met behulp van figuur 2 de grootte van vP.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat geldt F s,P = 0,67 N (met een marge van 0,01 N)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: v = 1,2 ms - 1\nP\nvoorbeeld van een bepaling:\nIn punt P is de spankracht maximaal. Aflezen in de grafiek levert:\nF s,P = 0,67 N.\nInvullen in de formule levert:\nmv 2 0,050 v 2\nF = mg + P → 0,67 = 0,050 9,81 ⋅ + P → v = 1,2 ms. - 1\ns,P  0,40 P",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-1-q19",
+      "exam_id": "vwo-natuurkunde-2015-1",
+      "question_number": 19,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "massa"
+      ],
+      "group_title": "Opgave 4  Spankracht in een slingerkoord",
+      "intro_text": "In figuur 3 is het resultaat van de metingen tot t = 10 s weergegeven.\nfiguur 3\n0,70\nFs (N)\n0,65\n0,60\n0,55\n0,50\n0,45\n0,40\n0\n0 10 20 30 40 50 60 70 80 90 100\nt (s)\nNa 100 s hangt de massa stil.",
+      "question_text": "Hoe groot is dan de waarde van de spankracht? Licht je antwoord toe.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2015-1/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat in de evenwichtstand geldt F s = F z",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "F = s 0,49 N (met een marge van 0,02 N)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: F = s 0,49 N (met een marge van 0,02 N)\nvoorbeelden van een antwoord:\nmethode 1\nAls de slinger door demping in de evenwichtsstand tot stilstand komt, geldt:\nF s = F z = 0,49 N.\n(Dit is ook te zien in de formule ( v → P 0 ) of via de minimumspankracht:\nF s = F z cos α met α → 0. )\nmethode 2\nExtrapoleren van de grafieken (door de omhullenden door te tekenen naar\nt = 100 s of door de omhullenden te benaderen met rechte lijnen) geeft:\nF = s 0,49 N (met een marge van 0,02 N).\n- extrapoleren van de grafieken (1p)\n- F = s 0,49 N (met een marge van 0,02 N) (1p)\nOpmerking\nAls de kandidaat het gemiddelde neemt van de twee beginwaarden: geen\nscorepunten toekennen.\nVraag Antwoord Scores\nOpgave 5 Tokamak",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-1-q20",
+      "exam_id": "vwo-natuurkunde-2015-1",
+      "question_number": 20,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "magnetisch",
+        "spoel",
+        "elektron"
+      ],
+      "group_title": "магнитными катушками, hetgeen betekent: torusvormige ruimte met",
+      "intro_text": "magnetische spoelen.\nIn het plasma vindt kernfusie plaats. Hierbij ontstaan een heliumkern\nen een neutron uit de fusie van een deuteriumkern  2 \n1H en een\ntritiumkern  3 \n1H.",
+      "question_text": "Bereken de hoeveelheid energie die bij deze reactie vrijkomt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2015-1/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat Δm = m voor − m na met m voor = m D + m T en m na = m He + m n",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekenen van massa naar energie",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: E = 17,590 MeV ( = 2,8182 10 ⋅ - 12 J)\nvoorbeeld van een berekening:\nBij deze reactie wordt massa omgezet in energie.\nEr geldt: Δ m = m voor - m na.\n(Omdat het aantal elektronen in de atomen voor en na de reactie gelijk is,\nkan er in plaats van met kernmassa’s gerekend worden met atoommassa’s.)\nm voor = m D + m T = 2,014102 + 3,016050 = 5,030152 u.\nm na = m He + m n = 4,002603 1,008665 + = 5,011268 u.\nHieruit volgt: ∆ m = 0,018884 u.\nDit levert: E = 0,018884 931,49 ⋅ = 17,590 MeV = 2,8182 10 ⋅ - 12 J.\nOpmerkingen\n- Als het massaverlies negatief genomen wordt: uiteraard goed rekenen.\n- Een uitkomst in 3 tot en met 7 significante cijfers goed rekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-1-q21",
+      "exam_id": "vwo-natuurkunde-2015-1",
+      "question_number": 21,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "energie"
+      ],
+      "group_title": "магнитными катушками, hetgeen betekent: torusvormige ruimte met",
+      "intro_text": "Deuterium komt voor in zeewater. De oceanen bevatten voldoende\ndeuterium om de totale wereldbevolking miljarden jaren van energie te\nvoorzien bij de huidige energiebehoefte.\nTritium komt nauwelijks voor in de natuur. Tritium wordt verkregen door\nlithium-6-kernen te beschieten met neutronen. Bij deze reactie komt naast\néén tritiumkern nog één ander deeltje vrij.",
+      "question_text": "Geef de kernreactievergelijking voor de productie van tritium uit lithium-6.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "één neutron links van de pijl",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "He en T als eindproduct (mits verkregen via kloppende atoomnummers)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "het aantal nucleonen links en rechts gelijk",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n6 Li + 1 n → 4 He + 3 H of Li 6 + n → 4 He + 3 H\n3 0 2 1\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-1-q22",
+      "exam_id": "vwo-natuurkunde-2015-1",
+      "question_number": 22,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "baan"
+      ],
+      "group_title": "магнитными катушками, hetgeen betekent: torusvormige ruimte met",
+      "intro_text": "Het plasma moet een temperatuur hebben van een paar honderd miljoen\nKelvin om de kernen zo dicht bij elkaar te laten komen, dat ze kunnen\nfuseren. Geen enkel materiaal is bestand tegen deze hoge temperatuur.\nOm die reden mag het plasma de reactorwand niet raken en gebruikt men\nzogenoemde ‘magnetische opsluiting’.\nOm magnetische opsluiting van geladen deeltjes te beschrijven, bekijken\nwe een geladen deeltje dat in een magnetisch veld beweegt. Het geladen\ndeeltje komt het magnetisch veld schuin binnen met snelheid v.\nZie figuur 1.\nDe snelheidsvector is te ontbinden in een component evenwijdig aan de\nmagnetische veldlijnen en een component loodrecht op de magnetische\nveldlijnen. In figuur 1 is dit schematisch weergegeven voor punt P.\nHet deeltje gaat in een spiraalvorm bewegen, zoals in figuur 2 is\nweergegeven.\nfiguur 1 figuur 2\n‘2-dimensionaal’ ‘3-dimensionaal’\nB\nB\nv┴ v\nB\nB\nP v//\nP\nB\nB",
+      "question_text": "Voer de volgende opdrachten uit:\n- Leg uit dat het deeltje in een spiraalvorm gaat bewegen.\n- Leg uit of het deeltje positief of negatief geladen is.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2015-1/fig-p13-01.png",
+        "/exam-assets/vwo-natuurkunde-2015-1/fig-p13-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat F loodrecht staat op v⊥ L",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de cirkelbeweging loodrecht op het magneetveld samen met v een spiraalvormige baan oplevert",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van een richtingsregel in figuur 1 en 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- Het magneetveld heeft geen invloed op de snelheidscomponent\nevenwijdig aan het magneetveld. Op de snelheidscomponent loodrecht\nop het magneetveld werkt een Lorentzkracht, waardoor het deeltje (in\ndit vlak) in een cirkel gaat bewegen. Samen met de snelheid in de\nrichting van het magneetveld ontstaat dan een baan in een spiraalvorm.\n- In figuur 1 en 2 is F naar achter gericht en is B naar rechts gericht. L\nVolgens een richtingsregel is de stroomrichting dan naar boven.\nDe snelheid van het deeltje is ook naar boven. Het deeltje is dus een\npositief deeltje.\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 22, bij het 3e scorebolletje, moet het woord: en vervangen worden door: en/of",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-1-q23",
+      "exam_id": "vwo-natuurkunde-2015-1",
+      "question_number": 23,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "baan",
+        "beweging"
+      ],
+      "group_title": "магнитными катушками, hetgeen betekent: torusvormige ruimte met",
+      "intro_text": "In een Tokamak is het magnetisch figuur 3\nveld toroïdaal. Dat wil zeggen dat de\nveldlijnen de vorm van een ring (een\ntorus) hebben.\nDit is schematisch in bovenaanzicht\nweergegeven in figuur 3.\nWe bekijken een deuteriumkern die\nB B B B B B\nbinnen in zo’n magnetisch veld een\nspiraalvormige beweging maakt.\nDe component van de snelheid\nloodrecht op het veld v heeft een\nwaarde van 5,1·106 m s- 1 en de straal\nvan de spiraalbaan bedraagt 0,20 m.",
+      "question_text": "Bereken de sterkte van het magneetveld.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2015-1/fig-p13-03.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat F L = F mpz",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van F L = Bqv",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat F = ⊥",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: B = 0,53 T\nvoorbeeld van een berekening:\nmv 2\nEr geldt: F = F mpz. Invullen levert: Bqv = ⊥.\nL ⊥ r\nmv 2,01 1,66 10 ⋅ ⋅ - 27 ⋅ 5,1 10 ⋅ 6\nOmschrijven levert: B = ⊥ = = 0,53 T.\nqr 1,60 10 ⋅ - 19 ⋅ 0,20\nmv 2\nmpz r",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2015-1-q24",
+      "exam_id": "vwo-natuurkunde-2015-1",
+      "question_number": 24,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "energie",
+        "kinetisch"
+      ],
+      "group_title": "магнитными катушками, hetgeen betekent: torusvormige ruimte met",
+      "intro_text": "Let op: de laatste vraag van dit examen staat op de volgende pagina.\nEr ontsnapt veel energie uit de torus. Enerzijds is dat gewenst, want deze\nenergie wordt omgezet in thermische energie. Dit is de energie die de\ncentrale levert. Anderzijds is dat ongewenst, want er is een hoge\ntemperatuur nodig om het fusieproces op gang te houden. Daarom moet\ner bij de bestaande kleinere Tokamaks energie van buiten toegevoerd\nworden.\nIn Zuid-Frankrijk is de nieuwe Tokamak-ITER in aanbouw, die veel groter\nis dan de bestaande Tokamaks. Alle afstanden in de Tokamak-ITER zijn\neen factor k groter dan bij een bestaande Tokamak. Hierdoor worden ook\nhet volume en de buitenoppervlakte van het plasma groter.\nDe energieproductie is evenredig met het volume van het plasma. Het\nenergieverlies is evenredig met de buitenoppervlakte van het plasma.\nBij de Tokamak-ITER hoeft geen energie van buitenaf te worden\ntoegevoerd om het fusieproces op gang te houden.",
+      "question_text": "Leg uit hoe het komt dat een grotere factor k dit tot gevolg heeft.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat energieproductie toeneemt met k3 en de verliezen toenemen met k2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de uitleg",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nAls alle afstanden in de Tokamak-ITER een factor k groter zijn dan in een\ngewone Tokamak, neemt het volume met factor k3 toe en de\nenergieproductie dus ook. Stralingsverliezen treden op bij het oppervlak en\nhet oppervlak neemt toe met een factor k2.\nDus neemt de energieproductie meer toe dan de verliezen.\n5 Inzenden scores\nVerwerk de scores van de alfabetisch eerste vijf kandidaten per examinator in het\nprogramma WOLF.\nZend de gegevens uiterlijk op 26 mei naar Cito.\nDe normering in het tweede tijdvak wordt mede gebaseerd op door kandidaten behaalde\nscores. Als het tweede tijdvak op uw school wordt afgenomen, zend dan ook van uw\ntweede-tijdvak-kandidaten de deelscores in met behulp van het programma WOLF.\neinde \naanvulling op het correctievoorschrift 2015-1\nnatuurkunde vwo\nCentraal examen vwo\nTijdvak 1\nCorrectievoorschrift\nAan de secretarissen van het eindexamen van de scholen voor vwo\nBij het centraal examen natuurkunde vwo:\nIn het grafisch model op pagina 7 van het opgavenboekje en op pagina 4 van de\nuitwerkbijlage ontbreekt een minteken in de formule Fz = m*g. De formule moet zijn\nFz = - m*g. Dit heeft voor de kandidaten geen invloed op de beantwoording van de\nvragen die over dit model gesteld worden.\nIk verzoek u dit bericht door te geven aan de correctoren natuurkunde vwo.\nHet College voor Toetsen en Examens,\nNamens deze, de voorzitter,\ndrs. P.J.J. Hendrikse\naanvulling op het correctievoorschrift 2015-1\nnatuurkunde vwo\nCentraal examen vwo\nTijdvak 1\nCorrectievoorschrift\nAan de secretarissen van het eindexamen van de scholen voor vwo\nBij het centraal examen natuurkunde vwo:\nOp pagina 5, bij vraag 1 toevoegen:\nOpmerking\nAls op grond van een correcte fysische redenering wordt geconcludeerd dat wel\nelektrische energie wordt gebruikt, dit goed rekenen conform algemene regel 3.3.\nOp pagina 11, bij vraag 10 toevoegen:\nOpmerking\nVoor een correct antwoord zonder toelichting 1 scorepunt toekennen.\nOp pagina 12, bij vraag 11, moet de Opmerking\n- Om het laatste scorepunt te krijgen moet de grafiek omhoog lopen van de oorsprong\ntot het getekende punt voor de kinetische energie op t = 0,18 s en moet de kromme\nenigszins paraboolvormig naar beneden lopen tot t = 0,52 s.\nvervangen worden door:\n- Om het laatste scorepunt te krijgen moet de grafiek omhoog lopen van de oorsprong\ntot het getekende punt voor de kinetische energie op een tijdstip van 0,16 s tot en met\n0,18 s en moet de kromme enigszins dalparaboolvormig naar beneden lopen tot\nt = 0,52 s.\nOp pagina 19, bij vraag 22, bij het 3e scorebolletje, moet het woord:\nen\nvervangen worden door:\nen/of\nIk verzoek u dit bericht door te geven aan de correctoren natuurkunde vwo.\nHet College voor Toetsen en Examens,\nNamens deze, de voorzitter,\ndrs. P.J.J. Hendrikse",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf: parsed (732 chars)",
+    "aanvulling aanvulling_2.pdf q1: bij vraag 1 toevoegen: Opmerking Als op grond van een correcte fysische redenering wordt geconcludeerd dat wel elektrische energie wordt geb",
+    "aanvulling aanvulling_2.pdf q10: bij vraag 10 toevoegen: Opmerking Voor een correct antwoord zonder toelichting 1 scorepunt toekennen. Op pagina 12,",
+    "aanvulling aanvulling_2.pdf q11: bij vraag 11, moet de Opmerking − Om het laatste scorepunt te krijgen moet de grafiek omhoog lopen van de oorsprong tot het getekende punt v",
+    "aanvulling aanvulling_2.pdf q22: bij vraag 22, bij het 3e scorebolletje, moet het woord: en vervangen worden door: en/of"
+  ]
+}

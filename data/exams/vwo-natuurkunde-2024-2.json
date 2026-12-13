@@ -1,0 +1,1167 @@
+{
+  "id": "vwo-natuurkunde-2024-2",
+  "subject": "Natuurkunde",
+  "year": 2024,
+  "period": 2,
+  "title": "VWO Natuurkunde 2024 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 1.6,
+  "max_points": 76,
+  "source_url": "https://www.examenblad.nl/2024/vwo/vakken/exacte-vakken/natuurkunde-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-natuurkunde-2024-2-q01",
+      "exam_id": "vwo-natuurkunde-2024-2",
+      "question_number": 1,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "stroomsterkte",
+        "schakeling"
+      ],
+      "group_title": "Elektrische scooter",
+      "intro_text": "Mees heeft een elektrische scooter figuur 1\naangeschaft om daarmee naar school te\nreizen. Zie figuur 1. In het accupakket\nvan de scooter kan volgens de fabrikant\neen energie van 1,74 kWh opgeslagen\nworden.\nHet opladen van de accu gebeurt met\neen oplader die via een\nelektriciteitskabel aangesloten wordt op\nde netspanning van 230 V. De oplader\nzet de netspanning om naar de\nlaadspanning. Mees plaatst een\nstroommeter tussen het stopcontact en de oplader en meet de\nstoomsterkte tijdens het opladen.\nOp de uitwerkbijlage staat een schematische tekening van het\nstopcontact, de stroommeter en de kabels naar de oplader en scooter.",
+      "question_text": "Maak het schakelschema op de uitwerkbijlage compleet zodat de\nstroommeter de juiste stroomsterkte meet.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2024-2/fig-p02-01.png",
+        "/exam-assets/vwo-natuurkunde-2024-2/fig-p02-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2024-2/worksheet-q01.png",
+      "rubric": [
+        {
+          "criterion": "voorbeeld van een antwoord:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nstroommeter in serie met de oplader geplaatst en schakeling gecompleteerd\nOpmerking\nAls bijvoorbeeld door het tekenen van extra verbindingen een niet-\nwerkende schakeling is ontstaan: geen punten toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-2-q02",
+      "exam_id": "vwo-natuurkunde-2024-2",
+      "question_number": 2,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "energie"
+      ],
+      "group_title": "Elektrische scooter",
+      "intro_text": "Om 15.20 uur sluit Mees de scooter aan op de oplader. Op dat moment is\nde accu nog voor 35% opgeladen. Van het opladen heeft Mees een\n(I,t)-diagram gemaakt, zie figuur 2. Deze figuur staat vergroot op de\nuitwerkbijlage.\nfiguur 2\nVW-1023-a-o\nOm 21.00 uur geeft de scooter aan dat de accu 100% opgeladen is. Mees\nbepaalt hoeveel energie er is gebruikt om de accu op te laden. Hij vindt\n1,3 kWh.",
+      "question_text": "Toon met behulp van de figuur op de uitwerkbijlage aan dat deze waarde\nklopt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2024-2/worksheet-q02.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat geldt E = IU t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat het oppervlak onder de grafiek gelijk is aan I t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nVoor de energie om de accu op te laden geldt E = QU.\nHet oppervlak onder de (I,t)-grafiek geeft de totale lading Q in C. Dit\noppervlak kan bepaald worden met drie rechthoeken:\n1,15 2,0 3600 1,25 2,0 3600 × × + × × + 0,48 1,7 3600 × × = 2,02 10 C × 4.\nInvullen geeft E = 230 2,1 10 × × 4 = 4,65 10 J × 6 = 1,3 kWh.\nOpmerking\nAls de kandidaat de eenheid niet noteert, dit niet aanrekenen.\nVW-1023-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-2-q03",
+      "exam_id": "vwo-natuurkunde-2024-2",
+      "question_number": 3,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "rendement"
+      ],
+      "group_title": "Elektrische scooter",
+      "intro_text": null,
+      "question_text": "Bereken het rendement van het opladen. Noteer je antwoord in het juiste\naantal significante cijfers.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "toepassen van de factor 35%",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "significantie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: = 0,87 ( 87%) =\nvoorbeeld van een antwoord:\nEr is 1,3 kWh nodig om de accu van 35% tot 100% op te laden. Om de accu\nvan 0% tot 100% op te laden is dus 1,3 2,0 kWh nodig.\n0,65 =\nE nuttig 1,74\nHet rendement van het opladen is = = = 0,87.\nE in 2,0\nE nuttig\nE in\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 3 moet voorbeeld van een antwoord: Er is 1,3 kWh nodig om de accu van 35% tot 100% op te laden. Om de accu van 0% tot 100% op te laden is dus 1,3 2,0 kWh 0,65 = nodig. Het rendement van het opladen is nuttig in 1,74 0,87 2,0 E E = = =. • toepassen van de factor 35% 1 • gebruik van nuttig in E E = 1 • completeren van de berekening 1 • significantie 1 vervangen worden door: voorbeeld van een antwoord: Er is 1,3 kWh nodig om de accu van 35% tot 100% op te laden. Om de accu van 0% tot 100% op te laden geldt dus: nodig 1,3 2,0 kWh 0,65 E = =. Het rendement van het opladen is opgeslage",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-2-q04",
+      "exam_id": "vwo-natuurkunde-2024-2",
+      "question_number": 4,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "energie"
+      ],
+      "group_title": "Elektrische scooter",
+      "intro_text": "In het achterwiel van de scooter zit een elektromotor met een maximaal\nvermogen van 1,5 kW. De motor is elektronisch begrensd, waardoor de\nscooter maximaal 25 km h-1 kan rijden.\nMees wil de maximum snelheid van scooter weten als deze onbegrensd\nzou zijn. Hij bepaalt de rol- en luchtweerstandskracht om deze snelheid te\nkunnen bepalen.\nVoor het bepalen van de rolweerstandskracht voert Mees een experiment\nuit. Hij meet bij verschillende beginsnelheden v0 de afstand s die nodig is\nom tot stilstand te komen zonder de remmen te gebruiken. Hij voert de\nmetingen uit op een vlakke, rechte, geasfalteerde weg. Omdat het die dag\neen beetje waait, besluit Mees de metingen ook uit te voeren in\ntegenovergestelde bewegingsrichting. Van zijn metingen heeft hij een\ntabel gemaakt (zie figuur 3).\nfiguur 3\nv - 1 ) s heen (m) s terug (m) s gem (m)\n0 (kmh\n4 4,2 5,2 4,7\n5 6,6 8,0 7,3\n6 8,5 10,0 9,3\n7 10,8 12,8 11,4\n8 14,4 17,0 15,7\n9 18,2 20,1 19,1",
+      "question_text": "Leg uit of Mees op de heenweg wind mee of wind tegen had.\nVW-1023-a-o\nMees breidt de tabel uit met een figuur 4\nkolom voor de kinetische energie. Hij\ngebruikt daarbij de totale massa van\nzichzelf en de scooter samen.\nVervolgens maakt hij een\n( E k, s gem ) -diagram en tekent hij een\ntrendlijn door de eerste meetpunten om de\nrolweerstandskracht 𝐹୵,୰୭୪ te bepalen. Zijn\nresultaat is te vinden in figuur 4.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2024-2/fig-p03-01.png",
+        "/exam-assets/vwo-natuurkunde-2024-2/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat heen s consequent kleiner is dan s terug",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de tegenwind een extra remkracht levert en consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nUit figuur 3 blijkt dat heen s consequent kleiner is dan s terug. De tegenwind\nlevert een extra remkracht, waardoor de remweg korter is bij tegenwind.\nDat betekent dat hij op de heenweg wind tegen had.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-2-q05",
+      "exam_id": "vwo-natuurkunde-2024-2",
+      "question_number": 5,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "energie"
+      ],
+      "group_title": "Elektrische scooter",
+      "intro_text": null,
+      "question_text": "Leg uit waarom Mees alleen de eerste\nmeetpunten kiest voor de trendlijn.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2024-2/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de luchtweerstandskracht zo laag mogelijk moet zijn",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat bij lage kinetische energieën de luchtweerstandskracht klein is",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe luchtweerstandskracht is afhankelijk van de snelheid. Mees gebruikt\nalleen de meetwaarden bij lage kinetische energieën (en dus lage snelheden)\nom de invloed van de luchtweerstandskracht zo klein mogelijk te houden.\nVW-1023-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-2-q06",
+      "exam_id": "vwo-natuurkunde-2024-2",
+      "question_number": 6,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "arbeid",
+        "energie"
+      ],
+      "group_title": "Elektrische scooter",
+      "intro_text": null,
+      "question_text": "Bepaal de grootte van 𝐹୵,୰୭୪. Noteer je\nantwoord in twee significante cijfers.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2024-2/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat F w = =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling en significantie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: F w,rol = 25 N\nvoorbeeld van een antwoord:\nUit de wet van arbeid en kinetische energie volgt dat  W = E k. De arbeid\nwordt hier geleverd door de weerstand: W = F s w. Omschrijven en invullen\nW  E k\ngeeft F w = =.\ns s\nDe steilheid van de trendlijn door de eerste punten van de grafiek geeft\ndaarom de rolweerstandskracht.\n  E  500\nF =  k  = = 25 N\nw,rol   s  20\n gem  trendlijn\nW  E k\ns s",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-2-q07",
+      "exam_id": "vwo-natuurkunde-2024-2",
+      "question_number": 7,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "s-t"
+      ],
+      "group_title": "Elektrische scooter",
+      "intro_text": "Mees vereenvoudigt de formule voor Fw,lucht tot:\nF = k v × 2 (1)\nw, lucht",
+      "question_text": "Leid de eenheid van k af in (grond)eenheden van het SI zoals vermeld in\nBinas-tabel 3a of Sciencedata-tabel 1.3a.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat geldt  k =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat [ ] F = kgms -2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de afleiding",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nF w, lucht\nEr geldt: k =. Invullen van de eenheden voor Fw,lucht en v geeft\nv 2\nkg ms -2 kg\n k = =.\nm s 2 -2 m\n F\n v 2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-2-q08",
+      "exam_id": "vwo-natuurkunde-2024-2",
+      "question_number": 8,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "weerstand"
+      ],
+      "group_title": "Elektrische scooter",
+      "intro_text": "Mees bepaalt de (getals)waarde van de constante k. Hierbij gebruikt hij\neen waarde van 1,2 voor de luchtweerstandscoëfficiënt c. Ook gebruikt w\nhij de schematische tekening van de scooter die is weergegeven op de\nuitwerkbijlage.\nMees vindt voor de constante k een waarde van 0,4.",
+      "question_text": "Toon met behulp van de figuur op de uitwerkbijlage aan dat deze waarde\nklopt.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2024-2/worksheet-q08.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat het frontaal oppervlak volgt uit het oppervlak van de rechterfiguur",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "toepassen van een methode om dit oppervlak te bepalen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat k =  c w A en opzoeken van ρ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nUit de rechterfiguur op de uitwerkbijlage volgt het frontale oppervlak A:\n50 hokjes 0,1 m   0,1 m = 0,5 m. 2\n1 2 - 3\nEr geldt F w,lucht =  c Av w met  = 1,3 kg m voor lucht en c = w 1,2.\n2\n1 1 1,3 1,2 0,5\nOmschrijven en invullen geeft k =  c w A = × × × = 0,4\n2 2\n1\n2\nVW-1023-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-2-q09",
+      "exam_id": "vwo-natuurkunde-2024-2",
+      "question_number": 9,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "vermogen"
+      ],
+      "group_title": "Elektrische scooter",
+      "intro_text": "Mees realiseert zich dat het verband tussen het vermogen dat de scooter\nlevert (Pmotor) en de snelheid van de scooter (v) te beschrijven is met de\nvolgende formule:\nP = F ×+ v k v × 3 (2)\nmotor w,rol\nVW-1023-a-o\nOmdat de bepaling in vraag 8 niet erg nauwkeurig uitgevoerd kan worden,\nlukt het Mees niet om de constante k op meer dan één significant cijfer te\nbepalen. Hij wil nagaan gaan wat hiervan de invloed is op de bepaling van\nde maximale snelheid van zijn scooter als die onbegrensd zou zijn. Met\nbehulp van formule 2 maakt hij figuur 5, waarbij hij voor verschillende\nmogelijke waarden van k het verband tussen P motor en de snelheid\nberekend heeft. Figuur 5 staat ook op de uitwerkbijlage.\nfiguur 5\nMet behulp van figuur 5 kan Mees de ondergrens en bovengrens bepalen\nvan de maximale snelheid van zijn scooter als die onbegrensd zou zijn.",
+      "question_text": "Bepaal met behulp van de figuur op de uitwerkbijlage zowel deze\nondergrens als deze bovengrens, beide in kmh. Noteer je antwoorden -1\nin drie significante cijfers.\nVW-1023-a-o",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2024-2/fig-p05-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2024-2/worksheet-q09.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat k = 0,4 impliceert dat de waarde ligt tussen 0,35 en 0,45",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat bij P = 1,5 10 W × 3 twee snelheden afgelezen moeten worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepalingen en significantie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: ondergrens v = 49,3 (kmh ) -1 (met een marge van 0,7 kmh- ) 1\nbovengrens v = 53,3 (kmh ) -1 (met een marge van 0,7 kmh- ) 1\nvoorbeeld van een antwoord:\nHet vermogen van de motor is 1,5 kW. De bovengrens voor de maximale\nsnelheid is 14,8 m/s = 53,3 km/h en de ondergrens is 13,7 m/s = 49,3 km/h.\nVW-1023-a-c\nVraag Antwoord Scores\nLise Meitner",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-2-q10",
+      "exam_id": "vwo-natuurkunde-2024-2",
+      "question_number": 10,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "straling",
+        "verval",
+        "isotoop"
+      ],
+      "group_title": "Lise Meitner",
+      "intro_text": "figuur 1\nLise Meitner (1878-1968, zie figuur 1) werd\nin totaal 48 maal genomineerd voor een\nNobelprijs, maar kreeg de prijs nooit.\nRond 1910 deed Meitner onderzoek naar de\neigenschappen van β--straling. Ze\ngebruikte hierbij preparaten met thorium.\nHet bestaan van isotopen was in die tijd\nnog niet bekend. Nu weten we dat het\npreparaat niet alleen het instabiele\nThorium-232 bevatte, maar ook alle\nvervalproducten van Thorium-232 (ook wel\nde vervalreeks genoemd). Deze vervalreeks\neindigt bij het stabiele isotoop Pb-208.\nIn de vervalreeks van Th-232 zitten meerdere β--stralers. Meitner was\nvooral geïnteresseerd in twee specifieke β--stralers. Omdat Meitner nog\nniet in staat was om de afzonderlijke isotopen in het preparaat te\nidentificeren, noemde ze deze β--stralers ‘Th-A’ en ‘Th-B’. Zie figuur 2,\nde isotoop ’X’ is een onbekende α-straler.\nfiguur 2\nWat Meitner ‘Thorium A’ noemde blijkt een isotoop van lood te zijn.",
+      "question_text": "Leg dit uit aan de hand van de laatste drie vervalprocessen van de\nvervalreeks in figuur 2.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2024-2/fig-p06-02.png",
+        "/exam-assets/vwo-natuurkunde-2024-2/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat twee isotopen hetzelfde atoomnummer hebben",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht in het effect van α-verval op het atoomnummer",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht in het effect van β--verval op het atoomnummer",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nα-verval leidt tot een afname van twee van het atoomnummer van de\ndochterkern. Bij β--verval neemt het atoomnummer toe met één. Omdat er\ntwee keer β--verval optreedt en een keer α-verval tussen Th-A en 208Pb zal\nhet atoomnummer netto hetzelfde blijven. (Hieruit volgt dat Th-A een\nisotoop is van het element lood.)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-2-q11",
+      "exam_id": "vwo-natuurkunde-2024-2",
+      "question_number": 11,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "verval",
+        "halveringstijd",
+        "activiteit"
+      ],
+      "group_title": "Lise Meitner",
+      "intro_text": "Een aantal van de gebruikte thorium-preparaten wordt nog steeds\nbewaard in het Max Planck Instituut in Berlijn. De activiteit van de twee\nβ--stralers, die beide een halveringstijd hebben van minder dan één dag,\nis in meer dan 100 jaar nauwelijks afgenomen.",
+      "question_text": "Leg uit waardoor de activiteit van de twee β--stralers constant is\ngebleven.\nVW-1023-a-o\nElk van de isotopen in de vervalreeks zendt gammafotonen uit met\nspecifieke energieën. Daardoor straalt een Th-232-preparaat een\nherkenbaar spectrum van gamma-energieën uit. Figuur 3 geeft\nmeetwaarden weer van een Th-232-preparaat.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de halveringstijd van Th-232 heel groot is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de activiteit van Th-232 de activiteit van alle andere isotopen in de vervalreeks bepaalt",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe vervalreeks begint bij Thorium-232. Omdat dit isotoop een heel grote\nhalveringstijd heeft (1,4·1010 j), zullen continu nieuwe β--stralers ontstaan.\nDaardoor blijven de hoeveelheid en de activiteit van de β--stralers constant.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-2-q12",
+      "exam_id": "vwo-natuurkunde-2024-2",
+      "question_number": 12,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "straling",
+        "foton",
+        "gamma"
+      ],
+      "group_title": "Lise Meitner",
+      "intro_text": "figuur 3\nMeitner gebruikte ijzeren plaatjes (dikte 2,5 mm) om haar\nmeetinstrumenten van te maken. Dit materiaal houdt slechts een klein\ngedeelte van de gammafotonen van het preparaat tegen. In figuur 4 is\nvoor ijzer de relatie weergegeven tussen de energie van de\ngammastraling en de halveringsdikte.\nfiguur 4",
+      "question_text": "Bepaal hoeveel procent van de meest doordringende gammafotonen uit\neen Th-232-preparaat wordt tegengehouden door het ijzer.\nVW-1023-a-o\nVoor haar onderzoek naar β--deeltjes ontwierp Meitner de zogenaamde\nmagnetische spectrometer. Zie figuur 5.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2024-2/fig-p07-01.png",
+        "/exam-assets/vwo-natuurkunde-2024-2/fig-p07-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat het de fotonen betreft met de hoogste energie",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "bepalen van een consequente halveringsdikte",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van I = 0   12",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 7(%)\nvoorbeeld van een antwoord:\nDe meest doordringende gammafotonen hebben een energie van 2,63 MeV.\nDe halveringsdikte van straling van 2,63 MeV bij ijzer bedraagt 2,35 cm.\nd\nI  1  d\nVoor de doorgelaten intensiteit geldt: I = 0   12. Omschrijven en\n 2 \nI  1  0,11\ninvullen geeft =   = 0,93. Dus 100 - 93 = 7% van de vrijgekomen\nI 0  2 \nstraling wordt tegengehouden.\nd\nI  1  d\n 2 \nVW-1023-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-2-q13",
+      "exam_id": "vwo-natuurkunde-2024-2",
+      "question_number": 13,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "baan"
+      ],
+      "group_title": "Lise Meitner",
+      "intro_text": "figuur 5\nHet thorium-preparaat is geplaatst bij I in figuur 5. Vervolgens wordt er\neen vacuüm gecreëerd in de spectrometer. De β--straling komt door een\nspleet (II in figuur 5) met hoge snelheid een halfronde ruimte in. Onder\ninvloed van een sterk homogeen magnetisch veld voeren de β--deeltjes\neen eenparige cirkelbeweging uit, waarna ze bij III op een fotogevoelige\nplaat terechtkomen. Op de plaats waar de β--deeltjes het fotogevoelige\nmateriaal treffen, vindt een verkleuring plaats. De verkleuring is een maat\nvoor het aantal deeltjes dat op die locatie de plaat heeft getroffen.\nFiguur 5 staat vereenvoudigd op de uitwerkbijlage.",
+      "question_text": "Voer de volgende opdrachten uit op de uitwerkbijlage:\n- Geef met een pijl de richting aan van de Lorentzkracht die in punt P op\nhet β--deeltje werkt.\n- Geef de richting aan van het magnetisch veld in de spectrometer. Licht\nje keuze toe.\nVW-1023-a-o\nMet haar magnetische spectrometer deed Meitner onderzoek aan de twee\nβ--stralers Th-A en Th-B. In figuur 6 is het meetresultaat van haar\nonderzoek, de fotogevoelige plaat, weergegeven. De linkerkant van de\nplaat bevond zich in de opstelling het dichtst bij de spleet (II in figuur 5).",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2024-2/fig-p08-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2024-2/worksheet-q13.png",
+      "rubric": [
+        {
+          "criterion": "aangeven van de richting van F ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht in de lading van de bètadeeltjes",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van een richtingsregel en consequent aangeven van de richting  van B",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nOp het deeltje in punt P werkt een Lorentzkracht, gericht naar het\nmiddelpunt van de cirkelvormige baan. Uit de richting van het negatief\ngeladen deeltje en met toepassing van een richtingsregel volgt dat het\nmagnetisch veld het papier in gericht is.\nL\nVW-1023-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-2-q14",
+      "exam_id": "vwo-natuurkunde-2024-2",
+      "question_number": 14,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "energie",
+        "impuls"
+      ],
+      "group_title": "Lise Meitner",
+      "intro_text": "figuur 6\nVoor de straal van de cirkelbaan die een bètadeeltje aflegt in de\nspectrometer geldt:\np\nr = (1)\nBq\nHierin is:\n- r de straal van de cirkelbaan\n- p de impuls van het β--deeltje\n- B de sterkte van het magnetisch veld in de spectrometer\n- q de lading van het β--deeltje",
+      "question_text": "Voer de volgende opdrachten uit:\n- Leid formule (1) af met behulp van formules uit het informatieboek.\n- Leg met behulp van formule (1) en figuur 6 uit welke β--straler, Th-A\nof Th-B, de meest energierijke β--deeltjes produceert.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2024-2/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht in F L = F mpz",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van F L = B qv en F mpz =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van p = mv en completeren van de afleiding",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht in het (rechtevenredige) verband tussen p en r (want zowel B als q zijn constant)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat een deeltje met meer energie ook een hogere impuls heeft en consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- Onder invloed van de Lorentzkracht voeren de bètadeeltjes een\ncirkelbeweging uit. De Lorentzkracht levert de middelpuntzoekende\nmv 2\nkracht, waardoor geldt: F L = F mpz, dus Bqv =. Hieruit volgt\nr\nmv p\nr =. Toepassen van p = mv levert r =.\nBq Bq\n- Omdat B en q constant zijn zullen deeltjes met meer energie, en dus met\nmeer impuls, een grotere cirkelbaan beschrijven, en meer naar rechts op\nde fotogevoelige plaat terecht komen. Th-B heeft een grotere straal dan\nTh-A en levert dus de meest energierijke bètadeeltjes.\nmv 2\nr",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-2-q15",
+      "exam_id": "vwo-natuurkunde-2024-2",
+      "question_number": 15,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "energie",
+        "baan"
+      ],
+      "group_title": "Lise Meitner",
+      "intro_text": "In eerdere onderzoeken werd via vergelijkbare experimenten het gedrag\nvan α-deeltjes onderzocht. Hierbij produceerde elke α-straler een dunne\nscherpe lijn. Meitner was daarom erg verrast toen ze geen scherpe lijnen\nwaarnam, maar brede verkleurde gebieden (zie figuur 6). Dit leek direct in\nte gaan tegen de wet van behoud van energie, want Meitner ging ervan uit\ndat er tijdens bètaverval een vaste hoeveelheid energie vrijkwam voor het\nβ--deeltje.\nHet duurde nog vele jaren voordat deze baanbrekende waarnemingen van\nMeitner verklaard konden worden. Bij β--verval ontstaat naast het\nβ--deeltje namelijk nog een tweede deeltje, het neutrino.\nNeutrino’s krijgen tijdens bètaverval niet allemaal dezelfde hoeveelheid\nenergie mee.",
+      "question_text": "Leg uit hoe dit volgt uit de meetresultaten van figuur 6.\nVW-1023-a-o",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat het optreden van de brede banden erop duidt dat niet alle bètadeeltjes dezelfde energie hebben",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de energie van het bètadeeltje en neutrino samen constant moet zijn",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe brede banden in de meetresultaten wijzen er op dat de bètadeeltjes van\neen β--straler niet allemaal dezelfde hoeveelheid energie hebben. Omdat de\ntotale energie die vrijkomt tijdens β--verval constant is en de bètadeeltjes\nniet allemaal dezelfde energie meekrijgen, volgt hieruit dat ook de andere\ndeeltjes niet dezelfde hoeveelheid energie meekrijgen.\nVW-1023-a-c\nVraag Antwoord Scores\nDualiteit",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-2-q16",
+      "exam_id": "vwo-natuurkunde-2024-2",
+      "question_number": 16,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "golflengte",
+        "interferentie"
+      ],
+      "group_title": "Dualiteit",
+      "intro_text": "Een belangrijk principe in de quantumfysica is de golf-deeltjedualiteit.\nIn deze opgave passen we dit dualiteitsprincipe toe op het dubbelspleet-\nexperiment met licht. In dit experiment valt zichtbaar licht met één\ngolflengte op twee smalle spleten en ontstaat op een scherm achter de\nspleten een interferentiepatroon van maxima en minima. Zie figuur 1.\nfiguur 1",
+      "question_text": "Geef de naam van het soort interferentie dat optreedt bij de pijl op het\nscherm in figuur 1.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2024-2/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "voorbeeld van een antwoord:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n(Bij de pijl is een minimum zichtbaar.) Hier treedt destructieve interferentie\nop.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-2-q17",
+      "exam_id": "vwo-natuurkunde-2024-2",
+      "question_number": 17,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "foton",
+        "drachten"
+      ],
+      "group_title": "Dualiteit",
+      "intro_text": "Bij het dubbelspleet-experiment kan het interferentiepatroon alleen\nontstaan als er bij elk van de twee spleten buiging optreedt.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Leg uit in welke orde van grootte de breedte van de spleten maximaal\nmag zijn om het patroon van figuur 1 mogelijk te maken. Kies hierbij\nuit: mm, μm, nm, pm.\n- Geef aan wat je op het scherm zou zien als er geen buiging zou zijn.\nVW-1023-a-o\nEen moderne variant van het dubbelspleetexperiment is het zogenaamde\nkofferexperiment van de Universiteit Twente. Met dit kofferexperiment kan\nbijvoorbeeld tijdens een les natuurkunde geëxperimenteerd worden. De\nkoffer bevat een opstelling met een laser. De laserbundel wordt gericht op\neen filter dat slechts een heel klein gedeelte van de fotonen doorlaat. De\nfotonen die worden doorgelaten gaan vervolgens door een dubbelspleet.\nIn het gebied achter de dubbelspleet tellen 100 detectoren op een rij de\ninkomende fotonen. Zie figuur 2.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de openingen een maximale breedte moeten hebben in de orde van grootte van de golflengte van zichtbaar licht",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente keuze voor μm",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "noemen van het zichtbaar zijn van twee lichtvlekken op het scherm",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- Om de gewenste buiging te krijgen mogen de openingen een maximale\nbreedte hebben in de orde van grootte van de golflengte van het\nzichtbare licht. De orde van grootte van de maximale breedte is μm.\n- (Als er geen buiging optreedt kan er ook geen interferentie\nplaatsvinden.) Zonder interferentie zouden er slechts twee smalle lichte\nvlekken ontstaan op het scherm, recht achter de twee spleten.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-2-q18",
+      "exam_id": "vwo-natuurkunde-2024-2",
+      "question_number": 18,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "energie",
+        "vermogen"
+      ],
+      "group_title": "Dualiteit",
+      "intro_text": "figuur 2\nDe aanwezigheid van de filter zorgt ervoor dat het vermogen van het\nlaserlicht ( = 635 nm ) achter de filter extreem laag is, 5 10 × - 10 W.\nHierdoor zal in de praktijk op elk tijdstip gemiddeld maar één foton te\nvinden zijn in het gebied tussen de filter en de dubbelspleet.",
+      "question_text": "Toon met een berekening aan dat dit klopt.\nVW-1023-a-o\nHet aantal getelde fotonen per detector (nfoton) kan tijdens het experiment\nzichtbaar gemaakt worden in een diagram. Hoe langer het experiment\nduurt, hoe meer fotonen door de spleten zijn gegaan en hoe duidelijker\neen patroon van pieken en dalen in het diagram zichtbaar wordt.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2024-2/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de afstand tussen filter en dubbelspleet vergeleken moet worden met de gemiddelde afstand tussen de fotonen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van E f = , met opzoeken van h",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat N =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat = x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe energie van één foton van 635 nm is gelijk aan\nhc 6,63 10 × - 34 × 3,00 10 × 8\n= = 3,13 10 × - 19 J. Een vermogen van 5 10 × - 10 Js - 1\n 635 10 × - 9\nP 5 10 × - 10\nkomt overeen met N = = = 1,6 10 × 9 fotonen per seconde. Dat\nE 3,13 10 × - 19\nf\ngeeft een gemiddelde afstand tussen twee opeenvolgende fotonen van\nc 3,0 10 × 8\n= = 0,2 m. Deze afstand is in de orde van grootte van / groter\nN 1,6 10 × 9\ndan de afstand tussen filter en dubbelspleet. (Dus de uitspraak klopt.)\nhc\n\nP\nE f\nc\nN\nVW-1023-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-2-q19",
+      "exam_id": "vwo-natuurkunde-2024-2",
+      "question_number": 19,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "foton"
+      ],
+      "group_title": "Dualiteit",
+      "intro_text": "figuur 3\nIn figuur 3 is de situatie weergegeven nadat er 1,0 10 × 10 fotonen zijn\ngedetecteerd. Uit figuur 3 volgt dat de kans (of waarschijnlijkheid) dat een\nfoton in de centrale piek (van detector 43 tot en met detector 55)\nterechtkomt 47% is.",
+      "question_text": "Leg uit hoe je deze kans kunt bepalen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2024-2/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat het aantal getelde fotonen in de centrale piek een optelling is van de telwaarden van de afzonderlijke detectoren in de centrale piek",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat het aantal getelde fotonen in de centrale piek gedeeld moet worden door het totaal aantal gedetecteerde fotonen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe telwaarden van deze detectoren kunnen bij elkaar opgeteld worden. De\nkans dat een foton in de centrale piek terecht komt is gelijk aan deze som\ngedeeld door het totaal aantal van 1,0 10 × 10 fotonen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-2-q20",
+      "exam_id": "vwo-natuurkunde-2024-2",
+      "question_number": 20,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "foton"
+      ],
+      "group_title": "Dualiteit",
+      "intro_text": "Bente is aanwezig bij het kofferexperiment in haar klas. Zij vraagt zich af\nwat er gebeurt wanneer het allereerste foton door de opstelling gaat.\nOmdat het patroon van figuur 3 dan nog moet worden opgebouwd, denkt\nze dat de kans 13% is dat de middelste detectoren (43 tot en met 55) dit\neerste foton detecteren.",
+      "question_text": "Leg uit of Bente gelijk heeft.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de kans om het foton te meten op elk van de detectoren volgt uit de waarschijnlijkheidsverdeling",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat deze waarschijnlijkheidsverdeling vanaf het begin van het experiment vast ligt/ volgt uit het golfkarakter van licht en consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe kans om het foton te meten in de centrale piek volgt uit de\nwaarschijnlijkheidsverdeling. Deze is onafhankelijk van het aantal getelde\nfotonen en is ook al aanwezig bij het allereerste foton. Bente heeft dus geen\ngelijk.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-2-q21",
+      "exam_id": "vwo-natuurkunde-2024-2",
+      "question_number": 21,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "foton",
+        "drachten"
+      ],
+      "group_title": "Dualiteit",
+      "intro_text": "In het kofferexperiment vertoont licht zowel golfgedrag als\ndeeltjesgedrag (golf-deeltjedualiteit).",
+      "question_text": "Voer de volgende opdrachten uit:\n- Geef een voorbeeld van het golfgedrag van licht tijdens het\nkofferexperiment.\n- Geef een voorbeeld van het deeltjesgedrag van licht tijdens het\nkofferexperiment.\nVW-1023-a-o",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "noemen van een voorbeeld van golfgedrag tijdens het kofferexperiment",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "noemen van een voorbeeld van deeltjesgedrag tijdens het kofferexperiment",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- Er ontstaat een interferentiepatroon. Het optreden van dit\ninterferentiepatroon wijst op golfgedrag.\n- Tijdens het kofferexperiment worden fotonen één-voor-één geteld bij de\ndetectoren. Dit discrete gedrag wijst op deeltjesgedrag.\nVW-1023-a-c\nVraag Antwoord Scores\nLatin American Tower",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-2-q22",
+      "exam_id": "vwo-natuurkunde-2024-2",
+      "question_number": 22,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "trilling",
+        "frequentie"
+      ],
+      "group_title": "Latin American Tower",
+      "intro_text": "Op 19 september 1985 trilde de grond onder figuur 1\nMexico-Stad hevig gedurende drie minuten. Vele\ngebouwen stortten in, maar de 182 m hoge Latin\nAmerican Tower (zie figuur 1) doorstond de\naardbeving zonder noemenswaardige schade.\nHetzelfde gold voor de meeste lage gebouwen in de\nstad.\nGebouwen hebben eigenfrequenties die gemeten\nkunnen worden. Wanneer een gebouw tijdens een\naardbeving begint te trillen in zijn laagste\neigenfrequentie (de grondtoon, f grond ), kunnen er\nernstige beschadigingen aan het gebouw optreden.\nDe (u,t)-grafiek in figuur 2 laat een meting zien van de horizontale\nuitwijking van de top van de Latin American Tower na een kleinere\naardbeving dan die van 1985. De toren trilde daarbij in haar grondtoon.\nfiguur 2\nFiguur 2 is vergroot weergegeven op de uitwerkbijlage.",
+      "question_text": "Bepaal met behulp van de figuur op de uitwerkbijlage de frequentie van\nde grondtoon van de Latin American Tower. Noteer je antwoord in drie\nsignificante cijfers.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2024-2/fig-p13-02.png",
+        "/exam-assets/vwo-natuurkunde-2024-2/fig-p13-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2024-2/worksheet-q22.png",
+      "rubric": [
+        {
+          "criterion": "aflezen van de trillingstijd",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van f =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling en significantie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: f grond = 0,274 Hz (met een marge van 0,003 Hz )\nvoorbeeld van een antwoord:\n29,25 1\nEr passen 8 trillingen in 29,25 s. Dat geeft T = = 3,66 s. Uit f =\n8 T\nvolgt f grond = 0,274 Hz.\n1\nT",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-2-q23",
+      "exam_id": "vwo-natuurkunde-2024-2",
+      "question_number": 23,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "versnelling",
+        "beweging"
+      ],
+      "group_title": "Latin American Tower",
+      "intro_text": "Op de uitwerkbijlage is de beweging van de top van de toren in de eerste\nseconden van de meting te zien.",
+      "question_text": "Bepaal met behulp van de figuur op de uitwerkbijlage de gemiddelde\nversnelling van de top van de Latin American Tower in het traject van\nu = 0,20 m naar u = 0 m. Noteer je antwoord in twee significante cijfers.\nVW-1023-a-o\nVoor haar profielwerkstuk onderzoekt Sara het trilgedrag van de Latin\nAmerican Tower. Het trilgedrag van hoge gebouwen laat ook boventonen\nzien.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2024-2/worksheet-q23.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat de helling bepaald moet worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van v =  op t = 0,92 s",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van a gem =, met inzicht dat v = 0 op t = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling en significantie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: a =- ( )0,39 ms -2 (met een marge van 0,03 ms- ) 2\ngem\nvoorbeeld van een antwoord:\nDoor een raaklijn te tekenen kan de snelheid op t = 0,92 s bepaald worden.\n x - 0,20 - 0,20 - 1\nDe steilheid van de raaklijn is = =- 0,36 ms. Voor de\n t 1,48 - 0,36\n v - 0,36 - 2\ngemiddelde versnelling geldt a gem = = =- 0,39 ms.\n t 0,92\n  x \n  t  raaklijn\n v\nt\nVW-1023-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-2-q24",
+      "exam_id": "vwo-natuurkunde-2024-2",
+      "question_number": 24,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid"
+      ],
+      "group_title": "Latin American Tower",
+      "intro_text": "Bij een liniaal die aan één kant is ingeklemd zijn de grond- en boventonen\nte berekenen met:\nv\nf = (2 n - 1) 4 (1)\nl\nHierin is:\n- f de frequentie van de grond- of boventoon\n- n een geheel getal dat verwijst naar de grond- of boventoon\n- v de golfsnelheid\n- l de lengte van de liniaal",
+      "question_text": "Leid formule (1) af met behulp van formules uit het informatieboek.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van l = (2 n - 1) 4  en v =  f",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de afleiding",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n1\nVoor een aan één kant ingeklemde liniaal geldt: l = (2 n - 1) . Substitutie,\n4\nv (2 n - 1). v\nv = f    =, leidt tot l = Dit is om te schrijven tot\nf 4 f\nv\nf = (2 n - 1).\n4 l\n1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-2-q25",
+      "exam_id": "vwo-natuurkunde-2024-2",
+      "question_number": 25,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "frequentie"
+      ],
+      "group_title": "Latin American Tower",
+      "intro_text": "In figuur 3 zijn twee van de gemeten boventonen van de Latin American\nTower weergegeven.\nfiguur 3\nf (Hz)\neerste boventoon van de Latin American Tower 0,654\ntweede boventoon van de Latin American Tower 1,03\nSara formuleert de hypothese dat de verhouding tussen de eerste en de\ntweede boventoon van de Latin American Tower overeenkomt met die van\neen liniaal die aan één kant is ingeklemd.",
+      "question_text": "Toon aan of Sara’s hypothese klopt binnen een marge van 10%.\nVW-1023-a-o\nVan een groot aantal gebouwen zijn zowel de hoogte h als de\ngrondfrequentie fgrond bepaald. In figuur 4 zijn deze meetwaarden uitgezet\nin een grafiek. In de grafiek is ook de trendlijn getekend. Deze geeft het\ngemeten verband weer tussen de grootheden h en f grond.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2024-2/fig-p14-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht in het gebruik van n = 2 en n = 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat v en l constant zijn",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de verhouding van de frequenties uit de formule vergeleken moet worden met de gemeten verhouding",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening en consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nUit formule (1) volgt dat de verhouding tussen de eerste ( n = 2 ) en tweede\n( n = 3 ) boventoon gelijk is aan 3 0,6. Met een marge van 10% moet de\n5 =\ngemeten verhouding dan liggen tussen 0,54 en 0,66. De gemeten\nverhouding is 0,654 0,635. De verhouding van de eerste en tweede\n1,03 =\nboventoon van de Latin American Tower komt dus, binnen de marges,\novereen met die van een liniaal die aan één kant ingeklemd is.\nVW-1023-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-2-q26",
+      "exam_id": "vwo-natuurkunde-2024-2",
+      "question_number": 26,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "frequentie"
+      ],
+      "group_title": "Latin American Tower",
+      "intro_text": "figuur 4 figuur 5\ngrondfrequentie hoogte\n(Hz) (m)\n0,5 96\n1,5 32\n2,5 20\n4,0 12\nSara vermoedt dat de trendlijn in figuur 4 een omgekeerd evenredig\nverband laat zien. Ze bepaalt van een aantal punten op de trendlijn de\ncoördinaten. Haar resultaten zijn in figuur 5 weergegeven. Deze tabel\nstaat ook op de uitwerkbijlage.",
+      "question_text": "Toon met behulp van de tabel op de bijlage aan of de vier punten aan een\nomgekeerd evenredig verband voldoen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2024-2/fig-p15-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2024-2/worksheet-q26.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat bij een omgekeerd evenredig verband f grond h constant is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekenen van de vier waarden en consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nVoor een omgekeerd evenredig verband geldt xy = constant. De ingevulde\ntabel wordt:\ngrondfrequentie hoogte f grond h\n(Hz) (m) - 1\n(ms )\n0,5 96 5·101\n1,5 32 48\n2,5 20 50\n4,0 12 48\nHet product f grond h heeft (binnen de afleesnauwkeurigheid) een constante\nwaarde. Hieruit kan geconcludeerd worden dat er sprake is van een\nomgekeerd evenredig verband.\nOpmerking\nAls de kandidaat de tabelkop in de derde kolom niet invult, dit niet\naanrekenen.\nVW-1023-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2024-2-q27",
+      "exam_id": "vwo-natuurkunde-2024-2",
+      "question_number": 27,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "trilling",
+        "frequentie",
+        "resonantie"
+      ],
+      "group_title": "Latin American Tower",
+      "intro_text": "Tijdens de aardbeving van 1985 begon de zachte bodem onder Mexico-\nStad heftig te trillen. Vooral gebouwen met een hoogte tussen 25 m en\n70 m liepen hierbij grote schade op. Uit dit gegeven kan, met behulp van\nde figuur op de uitwerkbijlage, bepaald worden tussen welke twee\nwaarden de frequentie van de bodemtrillingen waarschijnlijk heeft\ngelegen.",
+      "question_text": "Bepaal met behulp van de figuur op de uitwerkbijlage deze minimum- en\nmaximumfrequentie. Geef in de figuur iedere frequentie aan met een\nverticale lijn.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2024-2/fig-p15-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2024-2/worksheet-q27.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat de grondfrequentie van de (beschadigde) gebouwen moet samenvallen met de frequentie van de bodem",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de minimale grondfrequentie de frequentie is waaronder zich geen gebouwen van 25 m en lager bevinden / dat de maximale grondfrequentie de frequentie is waarboven zich geen gebouwen van 70 m of hoger bevinden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "tekenen van de twee verticale lijnen en completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: minimum = 0,9 Hz (met een marge van 0,2 Hz)\nmaximum = 1,8 Hz (met een marge van 0,2 Hz),\nvoorbeeld van een antwoord:\nDe frequentie waarmee de bodem trilt moet samenvallen met de\ngrondfrequentie van de gebouwen tussen 25 m en 70 m (er moet resonantie\noptreden). Het gebied van grondfrequenties waarbij zowel gebouwen van\n25 m als die van 70 m aanwezig zijn loopt van 0,9 Hz tot 1,8 Hz.\nVW-1023-a-c\n5 Aanleveren scores\nVerwerk de scores van alle kandidaten per examinator in de applicatie Wolf.\nAccordeer deze gegevens voor Cito uiterlijk op 26 juni.\n6 Bronvermeldingen\nElektrische scooter\nalle figuren Stichting Cito Instituut voor Toetsontwikkeling, 2024\nLise Meitner\nfiguur 1 Österreichische Zentralbibliothek für Physik & Fachbereichsbibliothek Chemie\noverige figuren Stichting Cito Instituut voor Toetsontwikkeling, 2024\nDualiteit\nalle figuren Stichting Cito Instituut voor Toetsontwikkeling, 2024\nLatin American Tower\nfiguur 1 Shutterstock ID: 528612772\noverige figuren Stichting Cito Instituut voor Toetsontwikkeling, 2024\nVW-1023-a-c einde \n\n**Aanvulling correctievoorschrift:**\n- bij vraag 27 moet uitkomst: minimum = 0,9 Hz (met een marge van 0,2 Hz) maximum = 1,8 Hz (met een marge van 0,2 Hz) vervangen worden door: uitkomst: minimum tussen 0,4 Hz en 1,1 Hz maximum tussen 1,6 Hz en 3,0 Hz",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q3: bij vraag 3 moet voorbeeld van een antwoord: Er is 1,3 kWh nodig om de accu van 35% tot 100% op te laden. Om de accu van 0% tot 100% op te l",
+    "aanvulling aanvulling.pdf q27: bij vraag 27 moet uitkomst: minimum = 0,9 Hz (met een marge van 0,2 Hz) maximum = 1,8 Hz (met een marge van 0,2 Hz) vervangen worden door: u"
+  ]
+}

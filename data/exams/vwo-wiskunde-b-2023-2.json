@@ -1,0 +1,899 @@
+{
+  "id": "vwo-wiskunde-b-2023-2",
+  "subject": "Wiskunde B",
+  "year": 2023,
+  "period": 2,
+  "title": "VWO Wiskunde B 2023 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 1.7,
+  "max_points": 79,
+  "source_url": "https://www.examenblad.nl/2023/vwo/vakken/exacte-vakken/wiskunde-b-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-b-2023-2-q01",
+      "exam_id": "vwo-wiskunde-b-2023-2",
+      "question_number": 1,
+      "subject": "Wiskunde B",
+      "topic": "Differentiaalrekening",
+      "subtopics": [
+        "raaklijn",
+        "kettingregel",
+        "productregel"
+      ],
+      "group_title": "Gebroken functie",
+      "intro_text": "De functie f wordt gegeven door:\nx 2 - 2 x\nf x ( ) =\nx - 3\nDe lijn l is de raaklijn aan de grafiek van f in O.\nZie de figuur.\nfiguur",
+      "question_text": "Bereken exact de richtingscoëfficiënt van l.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2023-2/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "f ' x ( ) = (of een gelijkwaardige vorm)",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "f ' (0) = 2 (en dit is de gevraagde richtingscoëfficiënt)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "(2 x - 2)( x - 3) -  x 2 - 2 x  × 1\n( x - 3) 2\n3\nOpmerking\nAls in het eerste antwoordelement de productregel, quotiëntregel of\nkettingregel is gebruikt, maar niet correct, mag voor dit antwoordelement\nmaximaal 1 scorepunt worden toegekend op basis van vakspecifieke\nregel 1.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2023-2-q02",
+      "exam_id": "vwo-wiskunde-b-2023-2",
+      "question_number": 2,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "asymptoot"
+      ],
+      "group_title": "Gebroken functie",
+      "intro_text": "De grafiek van f heeft een scheve asymptoot en een verticale asymptoot.\nDeze twee asymptoten snijden elkaar in het punt S.\nDe grafiek van f ondergaat een translatie van 2 naar rechts en b omhoog.\nDe grafiek die zo ontstaat, hoort bij de functie g. De waarde van b is zó\ngekozen dat S op de grafiek van g ligt.",
+      "question_text": "Bereken exact de waarde van b.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "f x ( ) = = x ++ 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De scheve asymptoot heeft vergelijking y = x + (want 1 lim = 0 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De verticale asymptoot heeft vergelijking x = 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus (3,4) S",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er geldt g x ( ) = + b",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Uit (3) g = 4 volgt ( 1 + b = 4 , dus) b = 3 1",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "x 2 - 2 x 3\nx - 3 x - 3\n3\nx  x - 3\n( x - 2) 2 - 2( x - 2)\nx - 2 - 3\n2 2\nof\nx 2 - 2 x 3\n- f x ( ) = = x ++ 1 (1p)\nx - 3 x - 3\n3\n- De scheve asymptoot heeft vergelijking y = x + (want 1 lim = 0 ) (1p)\nx  x - 3\n- De verticale asymptoot heeft vergelijking x = 3 (1p)\n- Dus (3,4) S (1p)\n- Omdat (3, 4) op de grafiek van g ligt, moet (1, 4 - b ) op de grafiek van f\nliggen 1\n- Uit f (1) = 4 - b volgt ( 1 = 4 -, dus) b b = 3 1 (1p)\n2 2\nVraag Antwoord Scores\nSinus en cosinus getransformeerd",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2023-2-q03",
+      "exam_id": "vwo-wiskunde-b-2023-2",
+      "question_number": 3,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "snijpunt"
+      ],
+      "group_title": "Sinus en cosinus getransformeerd",
+      "intro_text": "De functie f wordt gegeven door f x ( ) = 2sin( x - . 1 )\n3\nHet lijnstuk AB verbindt de punten A (12,1)  en B (16,1) .\nDe grafiek van f snijdt dit lijnstuk in meerdere punten.",
+      "question_text": "Bereken exact de x-coördinaten van deze snijpunten.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vergelijking 2sin( x - = moet worden opgelost (met 1 ) 1 3 12  x  16 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft sin( x - = 1 ) 1 , dus x - = 1 1 + k × (met k geheel) of 2 3 2 3 6 x - = 1 5 + k × (met k geheel) 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "x = 1 + k × (met k geheel) of 2 x = 1 1 + k × (met k geheel) 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde waarden zijn x = 12 1 , x = 13 1 , x = 14 1  en x = 15 1 ",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "3 6\n2 6\n2 6 2 6",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2023-2-q04",
+      "exam_id": "vwo-wiskunde-b-2023-2",
+      "question_number": 4,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "domein"
+      ],
+      "group_title": "Sinus en cosinus getransformeerd",
+      "intro_text": "De functie g wordt gegeven door g x ( ) = 2cos( x - 3 + ) 2.\n4\nVoor elke waarde van a snijdt de verticale lijn met vergelijking x = a de\ngrafieken van f en g elk in één punt. Het midden van deze twee punten\nligt voor sommige waarden van a op de x-as. Op het domein [0,2 ]  is dat\nvoor twee waarden van a het geval. Zie figuur 1.\nfiguur 1",
+      "question_text": "Bereken voor welke twee waarden van a dit het geval is. Geef je\neindantwoord in twee decimalen.\nDe functie h wordt gegeven door ( ) h x = f x ( ) +× g x ( ). In figuur 2 zijn de\ngrafieken van f en h weergegeven.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2023-2/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vergelijking 2cos( a - 3 + ) 2 =- 2sin( a -  (of een gelijkwaardige 1 ) 4 3 vergelijking) moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking opgelost kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt het eindantwoord: a = 0,39 of a = 4,59",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nVoor het eindantwoord ‘ x = 0,39 of x = 4,59 ’ geen scorepunten in\nmindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2023-2-q05",
+      "exam_id": "vwo-wiskunde-b-2023-2",
+      "question_number": 5,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "grafiek",
+        "vermenigvuldiging"
+      ],
+      "group_title": "Sinus en cosinus getransformeerd",
+      "intro_text": "figuur 2\nJe kunt de grafiek van h laten ontstaan uit de grafiek van f door middel\nvan meerdere translaties en één vermenigvuldiging ten opzichte van de\nx-as. Neem aan dat dit een vermenigvuldiging is met factor p. Daarbij\ngeldt dat p  0.",
+      "question_text": "Bereken deze waarde van p. Geef je eindantwoord in twee decimalen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2023-2/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Beschrijven hoe de extreme waarden van ( ) h x = f x ( ) +× 3 g x ( ) berekend kunnen worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft (het minimum) 1,948... - en (het maximum) 13,948...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De amplitude van de grafiek van h is ( 13,948... - - 1,948... =) 7,948...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "p = 7,948... , dus het eindantwoord is 3,97 (of: de amplitude van de 2 grafiek van f  is 2, dus het eindantwoord is 3,97)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2\nVraag Antwoord Scores\nProjectie op een lijn",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2023-2-q06",
+      "exam_id": "vwo-wiskunde-b-2023-2",
+      "question_number": 6,
+      "subject": "Wiskunde B",
+      "topic": "Vectoren",
+      "subtopics": [
+        "vector",
+        "richtingsvector",
+        "loodrecht"
+      ],
+      "group_title": "Projectie op een lijn",
+      "intro_text": "Gegeven zijn de punten A( 2, - - 2), B(2, 2) en C (1,8 ) 3 4.\n5 5\nLijn l is de lijn met de vectorvoorstelling:\n x   1  3 \n  =  +× t  \n y   9  - 1 \nHet punt C is de loodrechte projectie van A op lijn l en het punt D is de\nloodrechte projectie van B op lijn l.\nZie de figuur.\nfiguur\nLijnstuk AB is k keer zo lang als lijnstuk CD. Hierin is k een geheel\ngetal.",
+      "question_text": "Bereken exact de waarde van k.",
+      "max_points": 7,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2023-2/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een vectorvoorstelling van de lijn door B en D is   =  +× s ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "+ moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een exacte berekening waaruit volgt dat s = 2 (of t =) 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt D (4,8)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "AB = 2 (2 - - 2) 2 + (2 - - 2) 2 = 32 (of door het gebruik van een 1 1 - - 2 - driehoek)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "CD = 1 - 4 + 8 - 8 =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een exacte berekening waaruit volgt dat k = 5 (dus lijnstuk AB is",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": " x   2  1\n y   2  3\nHet stelsel 2  + s =+ 1 3 t\n 2 3 s = 9 - t\n2  3  2  4  2 160\n5 5 25\nkeer zo lang als lijnstuk CD) 1\nof\n- Een vergelijking van lijn l is x + 3 y = 28 (1p)\n- Een vergelijking van de lijn door B en D is y = 3 x - 4 (1p)\n- Substitutie geeft x + 3(3 x - 4) = 28 (1p)\n- Hieruit volgt x = 4 dus D (4,8) (1p)\n- AB = (2 - - 2) 2 + (2 - - 2) 2 = 32 (of door het gebruik van een\n1 1 - - 2 -driehoek) 1\n 3  2  4  2 160\n- CD = 1 - 4 + 8 - 8 = (1p)\n5 5 25\n- Een exacte berekening waaruit volgt dat k = 5 (dus lijnstuk AB is (5p)\nkeer zo lang als lijnstuk CD) 1\nof\nVraag Antwoord Scores\n- Een vergelijking van de lijn door A en C is y = 3 x + 4 (1p)\n- Een vergelijking van de lijn door B loodrecht op AC is y =- 1 x + 2 2 (1p)\n3 3\n- Voor de x-coördinaat van B', met B' de loodrechte projectie van B op\nAC, geldt 3 x + 4 =- 1 x + 2 2 1\n3 3\n- Dit geeft x =- 2 en dan y = 2 4 (1p)\nB' 5 B' 5\n 2  2  4  2 160\n- BB' = - - 2 + 2 - 2 = (1p)\n5 5 25\n- AB = (2 - - 2) 2 + (2 - - 2) 2 = 32 (of door het gebruik van een\n1 1 - - 2 -driehoek) 1\n- ( BB' = CD; ) een exacte berekening waaruit volgt dat k = 5 (dus lijnstuk\nAB is 5 keer zo lang als lijnstuk CD) 1\nof\n- Een vergelijking van lijn l is x + 3 y = 28 (1p)\n- Een vergelijking van de lijn door A en B is y = x (1p)\n- Voor de x-coördinaat van S geldt x + 3 x = 28; dit geeft Sx = 7 en dan\ny = S 7 1\n- Driehoek ASC is gelijkvormig met driehoek BSD (omdat\n SDB = SCA en  BSD = ASC ) 1\n- Een beredenering op basis van deze gelijkvormigheid waaruit blijkt dat\nAB AS\n= 1\nCD CS\n- AS = (7 - - 2) 2 + (7 - - 2) 2 = 162 (of door het gebruik van een\n 3  2  4  2 810\n1 1 - - 2 -driehoek) en CS = 1 - 7 + 8 - 7 = 1\n5 5 25\n- Een exacte berekening waaruit volgt dat k = 5 (dus lijnstuk AB is (5p)\nkeer zo lang als lijnstuk CD) 1\nof\nVraag Antwoord Scores\nAB\n- ( BB' = CD, dus) k =, met B' de loodrechte projectie van B\nBB'\nop AC 1\n1 BB'\n- = (1p)\nk AB\nBB'\n- AB = cos(  ABB' ) (1p)\nEen richtingsvector van AB is 1   3 \n-  en van BB'   (1p)\n 1  - 1 \n 3  1\n \n - 1  1\n- Er geldt dus cos(  ABB' ) = (1p)\n2 × 10\n 3  1\n \n - 1 = 1 1\n- Beschrijven hoe de vergelijking exact kan worden\n2 × 10 k\nopgelost 1\n- Dit geeft k = 5 (1p)\nVraag Antwoord Scores\nTwee e-machten",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2023-2-q07",
+      "exam_id": "vwo-wiskunde-b-2023-2",
+      "question_number": 7,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "snijpunt"
+      ],
+      "group_title": "Twee e-machten",
+      "intro_text": "De functies f en g worden gegeven door f x = ( ) e x - en 1 g x ( ) = 3 1  - e x - .\nIn de figuur zijn de grafieken van f en g weergegeven.\nfiguur\nDe x-coördinaten van de enige twee snijpunten van de grafieken van\nf en g zijn x = 0 en x = ln(3).",
+      "question_text": "Bewijs dat dit juist is door de vergelijking f x ( ) = g x ( ) exact op te lossen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2023-2/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "f x ( ) = g x ( ) geeft 3e - + x e x - 4 = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Vermenigvuldigen met ex geeft e 2 x - 4e x + 3 = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Substitutie van ex = p geeft p 2 - 4 p + 3 = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt p = of 1 p = 3 , dus x = 0 of x = ln(3)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2023-2-q08",
+      "exam_id": "vwo-wiskunde-b-2023-2",
+      "question_number": 8,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek"
+      ],
+      "group_title": "Twee e-machten",
+      "intro_text": "De grafieken van deze functies sluiten een vlakdeel in. In de figuur is dit\nvlakdeel grijs gemaakt.",
+      "question_text": "Bereken exact de oppervlakte van dit vlakdeel.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De integraal   4 - 3e - x - e x  d x moet worden berekend",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een primitieve van 4 - 3e - x - e x is 4 x + 3e - x - e x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Substitutie van x = ln(3) geeft 4ln(3) - 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Substitutie van x = 0 geeft 2, dus de gevraagde oppervlakte is ( 4ln(3) - 2 - 2 =) 4ln(3) - 4",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "ln 3 \n0",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2023-2-q09",
+      "exam_id": "vwo-wiskunde-b-2023-2",
+      "question_number": 9,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek"
+      ],
+      "group_title": "Twee e-machten",
+      "intro_text": "De functie h wordt gegeven door:\nf x \nh x  =\ng x \nDe grafiek van h heeft één perforatie.",
+      "question_text": "Bereken exact de coördinaten van deze perforatie.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Uit ( ) g x = 0 (of f x = ( ) 0 ) volgt dat voor de x-coördinaat van de perforatie moet gelden: x = 0 (er geldt dan ook f (0) = 0 respectievelijk g (0) = 0 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "h x ( ) = = (of h x ( ) = = )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "lim ( ) h x = = 1 en dit is de y-coördinaat van de perforatie (dus de x  0 lim 3 x  0 3 coördinaten van de perforatie zijn (0, ) ) 1",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "x e x  e x - 1  x e x  1 e - - x \ne - 1 e - 1\n3 1 e  - - x  3 e  x - 1  3 1 e  - - x  3 1 e  - - x \ne x\n3\nVraag Antwoord Scores\nBasketbal",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2023-2-q10",
+      "exam_id": "vwo-wiskunde-b-2023-2",
+      "question_number": 10,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "sin",
+        "cos",
+        "tan"
+      ],
+      "group_title": "Basketbal",
+      "intro_text": "In deze opgave kijken we naar de baan van\neen basketbal, wanneer een speler deze mikt\nop de basket, het cirkelvormige doel. We\ngebruiken hiervoor een wiskundig model,\nwaarbij we de bal als een punt beschouwen.\nWe nemen aan dat de bal vanaf 2,55 meter\nhoogte wordt losgelaten.\nVoor de baan van de bal geldt:\nx t ( ) = v × cos( ) × t\n\n y t ( ) = v × sin( ) ×- t 4,9 t 2 + 2,55\nHierbij geldt:\n- t is de tijd in seconden vanaf het moment van loslaten;\n- x is de horizontale afstand van de bal tot de speler in meters;\n- y is de hoogte van de bal in meters;\n- v is de snelheid in meters per seconde van de bal op het moment van\nloslaten;\n-  is de grootte van de hoek in graden tussen de werprichting en een\nhorizontale lijn op het moment van loslaten.\nDe vorm van de baan is afhankelijk van de parameters v en .\nZie figuur 1, waarin een deel van de baan is getekend.\nfiguur 1\nEen basketballer staat op een horizontale afstand van 6 meter van het\nmidden van de basket. De basket hangt op een hoogte van 3,05 meter.\nDe basketballer gooit de bal met een bepaalde snelheid onder een hoek \nvan 60. In deze situatie geldt:\nx t ( ) = v × cos(60 ) × t\n\n y t ( ) = v × sin(60 ) ×- t 4,9 t 2 + 2,55\nAls de bal op een horizontale afstand van 6 meter vanaf de speler een\nhoogte van 3,05 meter heeft, scoort hij.",
+      "question_text": "Bereken in deze situatie algebraïsch de snelheid v van de bal op het\nmoment van loslaten. Geef je eindantwoord in meters per seconde in één\ndecimaal.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het stelsel  moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "v t×=  ( = 12 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Invullen geeft 3,05 = 12sin(60 ) - 4,9 t 2 + 2,55",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Algebraïsch oplossen geeft t = 1,42... ( t =- 1,42... voldoet niet)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "v = dus de gevraagde snelheid is 8,4 (m/s)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "6 =× v cos(60 ) × t\n 3,05 =× v sin(60 ) ×- t 4,9 t 2 + 2,55\n6\ncos(60 )\n6\ncos(60 ) 1,42... ×\nof\n6 =× v cos(60 ) × t\n- Het stelsel  moet worden opgelost (1p)\n 3,05 =× v sin(60 ) ×- t 4,9 t 2 + 2,55\n6\n- v t×=  ( = 12 ) (1p)\ncos(60 )\n12 12  12 2\n- Dus t =; invullen geeft 3,05 =× v sin(60 ) × - 4,9 × + 2,55 (1p)\nv v v\n 12 2\n- Herleiden tot 0,5 12sin(60 ) - =- 4,9 × (1p)\nv\n- Verder algebraïsch oplossen geeft de gevraagde snelheid 8,4 (m/s)\n( 8,4 - voldoet niet) 1\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2023-2-q11",
+      "exam_id": "vwo-wiskunde-b-2023-2",
+      "question_number": 11,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "sin",
+        "cos",
+        "tan"
+      ],
+      "group_title": "Basketbal",
+      "intro_text": "Op een ander moment staat de basketballer opnieuw op een horizontale\nafstand van 6 meter van het midden van de basket. Hij gooit de bal onder\neen hoek  van 50, nu met een snelheid van 8 meters per seconde.\nIn deze situatie geldt:\nx t ( ) = 8cos(50 ) × t\n\n y t ( ) = 8sin(50 ) ×- t 4,9 t 2 + 2,55\nDe bal gaat dan onder een bepaalde hoek  door de basket. Deze hoek is\nin figuur 2 aangegeven.\nfiguur 2",
+      "question_text": "Bereken algebraïsch de grootte van hoek  in graden. Geef je\neindantwoord als geheel getal.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2023-2/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het tijdstip waarop de bal door de basket gaat, is 6 t = = 1,166...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "x' t = ( ) 8cos(50 ) ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "y' t ( ) = 8sin(50 ) - 9,8 t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "x' (1,166...) = 5,14... en y' (1,166...) =- 5,30...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Uit tan( ) = volgt dat de gevraagde hoek ( )46 -  is",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "8cos(50 ) \n- 5,30...\n5,14...\nof\n- Voor het tijdstip waarop de bal door de basket gaat, geldt\n3,05 = 8sin(50 ) ×- t 4,9 t 2 + 2,55; een algebraïsche berekening waaruit\nvolgt t = 1,162... ( t = 0,08... voldoet niet) 1\n- x' t = ( ) 8cos(50 )  (1p)\n- y' t ( ) = 8sin(50 ) - 9,8 t (1p)\n- x' (1,162...) = 5,14... en y' (1,162...) =- 5,26... (1p)\n- 5,26...\n- Uit tan( ) = volgt dat de gevraagde hoek ( )46 -  is (1p)\n5,14...\nof\nx\n- Er geldt t =  (1p)\n8cos(50 )\n- Voor punten op de baan geldt\n  2\nx x\ny = 8sin(50 ) × - 4,9 ×   + 2,55 1\n8cos(50 )   8cos(50 )  \nd y 8sin(50 )  x\n- = - 9,8 × (1p)\nd x 8cos(50 )   8cos(50 )   2\n d y  8sin(50 )  6\n- Dus   = - 9,8 × (1p)\n d x  8cos(50 )   8cos(50 )   2\nx = 6\n d y \n- Uit tan( ) =  volgt dat de gevraagde hoek ( )46 -  is (1p)\n d x  x = 6\nVraag Antwoord Scores\nAbsolute waarde en wortelfunctie",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2023-2-q12",
+      "exam_id": "vwo-wiskunde-b-2023-2",
+      "question_number": 12,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "wortelfunctie"
+      ],
+      "group_title": "Absolute waarde en wortelfunctie",
+      "intro_text": "De functie f wordt gegeven door f x ( ) =- + 3 x × x + 3 met x -. 3\nDe grafiek van f heeft links van de y-as een top T. Zie figuur 1.\nfiguur 1",
+      "question_text": "Bereken exact de x-coördinaat van punt T.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2023-2/fig-p10-02.png",
+        "/exam-assets/vwo-wiskunde-b-2023-2/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "( Tx  0 , dus bekeken moet worden) f x ( ) =- - 3 x x + 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "f ' x ( ) =- x + 3 - × x",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "f ' x = ( ) 0 geeft - ( x + 3) - 1 x = 0 (of een gelijkwaardige lineaire 2 vergelijking)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt x =-  (en dit is de x-coördinaat van T) 2",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "1\n2 x + 3\nOpmerking\nAls in het tweede antwoordelement de productregel, quotiëntregel of\nkettingregel is gebruikt, maar niet correct, mag voor dit antwoordelement\nmaximaal 1 scorepunt worden toegekend op basis van vakspecifieke\nregel 1.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2023-2-q13",
+      "exam_id": "vwo-wiskunde-b-2023-2",
+      "question_number": 13,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "wortelfunctie"
+      ],
+      "group_title": "Absolute waarde en wortelfunctie",
+      "intro_text": "Lijn k is de lijn door het randpunt P( 3, - - 3) van de grafiek van f en de\noorsprong O.\nLijn k snijdt de grafiek van f rechts van de y-as in het punt S. Zie figuur 2.\nfiguur 2",
+      "question_text": "Bereken exact de x-coördinaat van punt S.\nDe horizontale lijn l heeft vergelijking y =-. Deze lijn heeft twee punten\ngemeenschappelijk met de grafiek van f, namelijk P( 3, - - 3) en (0, - 3).\nHet gebied V wordt ingesloten door de grafiek van f en lijn l. In figuur 3 is\ndit gebied grijs gemaakt.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2023-2/fig-p10-03.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De lijn door O en P heeft vergelijking y = x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( Sx  0 , dus) de vergelijking 3 - + x x + 3 = x moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft  x x + 3  = ( x + 3) , dus x ( x + 3) = ( x + 3)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus x 2 = x + ( 3 x =-  geeft P), dus 3 x 2 - x - 3 = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "x = (of een gelijkwaardige vorm) ( x = voldoet niet)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 2 2 2\n1 + 13 1 - 13\n2 2\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2023-2-q14",
+      "exam_id": "vwo-wiskunde-b-2023-2",
+      "question_number": 14,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "wortelfunctie"
+      ],
+      "group_title": "Absolute waarde en wortelfunctie",
+      "intro_text": "figuur 3\nGebied V wordt gewenteld om lijn l.",
+      "question_text": "Bereken exact de inhoud van het omwentelingslichaam dat zo ontstaat.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2023-2/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het inzicht dat de grafiek van f x + ( ) 3 gewenteld moet worden om de x-as",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De inhoud van het omwentelingslichaam kan berekend worden met 0 2    x x + 3  d x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dat is gelijk aan    x 3 + 3 x 2  d x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een primitieve van x 3 + 3 x 2 is 1 4 + x 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Invullen van de grenzen geeft: de inhoud is 6  3",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "- 3\n0\n- 3\n4 x\n4\nVraag Antwoord Scores\nBoogbrug",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2023-2-q15",
+      "exam_id": "vwo-wiskunde-b-2023-2",
+      "question_number": 15,
+      "subject": "Wiskunde B",
+      "topic": "Differentiaalrekening",
+      "subtopics": [
+        "helling",
+        "maximum"
+      ],
+      "group_title": "Boogbrug",
+      "intro_text": "In Amsterdam komen boogbruggen voor. Zie de foto.\nfoto\nIn een andere stad moet een soortgelijke brug worden gemaakt.\nHet aanzicht van het wegdek, gezien vanaf het water, wordt door het\nvolgende model beschreven:\nf x ( ) = 0,00004 x 4 - 0,012 x 2 + 2,3 met 10 -  x  10\nHierin is x in meters en f x de hoogte van het wegdek in meters ten ( )\nopzichte van het water. In figuur 1 is de grafiek van f weergegeven.\nfiguur 1\nDe ontwerper heeft als eis gesteld dat het hellingspercentage van het\nwegdek maximaal 12% mag zijn. Dit wil zeggen dat de absolute waarde\nvan de helling van f overal kleiner dan of gelijk aan 0,12 moet zijn. Dit kun\nje controleren door te bepalen hoe groot het maximum van de absolute\nwaarde van de helling is.",
+      "question_text": "Onderzoek op algebraïsche wijze of het model aan deze eis voldoet.\nOnder het wegdek wil de ontwerper drie doorgangen maken. In het\nmidden komt een brede doorgang. Daarnaast komt aan beide kanten een\ndoorgang in de vorm van een halve cirkel. We bekijken in de rest van\ndeze opgave alleen de rechter doorgang.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2023-2/fig-p12-01.png",
+        "/exam-assets/vwo-wiskunde-b-2023-2/fig-p12-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "f ' x ( ) = 0,00016 x 3 - 0,024 x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "f '' x ( ) = 0,00048 x 2 - 0,024",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "f '' x = ( ) 0 geeft 0,00048 x = 2 0,024 , dus x = 2 50 , dus x =- 7,07... of x = 7,07... (of x = 50 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "f ' - ( 7,07...) = 0,113... en f ' (7,07...) =- 0,113...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "0,113...  0,12 , dus aan de eis is voldaan",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerkingen\n- Als de kandidaat vermeldt dat de grafiek symmetrisch is ten opzichte\nvan de y-as, dan is het voldoende dat één oplossing van f '' x = ( ) 0\nwordt genoemd (en daarmee verder wordt gerekend).\n- Als alleen voor x = 10 de waarden van f ' x worden vergeleken met ( )\n0,12, voor deze vraag maximaal 2 scorepunten toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2023-2-q16",
+      "exam_id": "vwo-wiskunde-b-2023-2",
+      "question_number": 16,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "middelpunt",
+        "straal"
+      ],
+      "group_title": "Boogbrug",
+      "intro_text": "Het middelpunt M van de doorgang ligt 5 meter rechts van de oorsprong.\nHet punt P p f p (, ( )) is een punt op het wegdek. Om de straal van de\ndoorgang te berekenen houdt de ontwerper rekening met de eis dat het\npunt op het wegdek met de kleinste afstand tot de doorgang zich op\n0,30 meter van de doorgang moet bevinden.\nIn figuur 2 is de doorgang weergegeven die aan deze eis voldoet. In deze\nsituatie geldt:\n- de lengte van lijnstuk PM is minimaal én\n- de lengte van lijnstuk PR is 0,30 meter, waarbij R het snijpunt is van\nPM en de halve cirkel.\nfiguur 2",
+      "question_text": "Bereken de straal MR van de cirkelvormige doorgang in meters. Geef je\neindantwoord in twee decimalen.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2023-2/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De horizontale afstand tussen P en M is p - 5",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De verticale afstand is f p ( ( ) = 0,00004 p 4 - 0,012 p 2 + 2,3 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus MP = ( p - 5) 2 + ( ( )) f p 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe het minimum van deze uitdrukking kan worden bepaald",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit minimum is 2,014...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De maximale straal is dus 1,71 (m)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- De horizontale afstand tussen P en M is p - 5 (1p)\n- De verticale afstand is f p ( ( ) = 0,00004 p 4 - 0,012 p 2 + 2,3 ) (1p)\nf p ( )\n- De richtingscoëfficiënt van MP is dus, dus er moet gelden\np - 5\nf p ( )\n× f ' p ( ) =- 1 (want de raaklijn aan de grafiek van f in P moet\np - 5\nloodrecht op MP staan) 1\n- Beschrijven hoe deze vergelijking kan worden opgelost (1p)\n- Dit geeft p = 5,205... met f p = ( ) 2,004...; hieruit volgt\nMP = (5,205... - 5) 2 + 2,004... 2 = 2,014... 1\n- De maximale straal is dus 1,71 (m) (1p)\nVraag Antwoord Scores\nRechthoek met drie cirkels",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2023-2-q17",
+      "exam_id": "vwo-wiskunde-b-2023-2",
+      "question_number": 17,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "snijpunt",
+        "wortelfunctie"
+      ],
+      "group_title": "Rechthoek met drie cirkels",
+      "intro_text": "In de figuur is een rechthoek ABCD getekend met daarin drie cirkels. Ook\nis de diagonaal BD getekend. Hierdoor ontstaan de driehoeken ABD en\nBCD. Gegeven is verder:\n- de drie cirkels hebben dezelfde straal r;\n- de onderste cirkel heeft middelpunt M en raakt aan elke zijde van\ndriehoek ABD. Deze cirkel raakt zijde BD in het punt F. Er geldt dus\ndat MF loodrecht op zijde BD staat;\n- de bovenste cirkel heeft middelpunt N en raakt aan elke zijde van\ndriehoek BCD. Deze cirkel raakt zijde BD in het punt G. Er geldt dus\ndat NG loodrecht op zijde BD staat;\n- het middelpunt S van de middelste cirkel is het snijpunt van FG en\nMN;\n- de middelste cirkel raakt aan de bovenste en aan de onderste cirkel.\nIn de figuur is vierhoek MFNG figuur\naangegeven. Deze vierhoek is te\nverdelen in twee rechthoekige\ndriehoeken MFG en FNG.",
+      "question_text": "Onderzoek of de oppervlakte van vierhoek MFNG groter dan, kleiner dan\nof gelijk aan de oppervlakte van een van de cirkels is.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2023-2/fig-p14-02.png",
+        "/exam-assets/vwo-wiskunde-b-2023-2/fig-p14-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "MF = r en MS = 2 r (want MN gaat door de punten waar de cirkels elkaar raken)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(De stelling van Pythagoras in driehoek FMS of het gebruik van een 1 - 3 - 2 -driehoek geeft) FS = 3 × r",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oppervlakte van MFNG is ( 2 ××× 1 r 2 3 ×=) r 2 3 r× 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oppervlakte van één cirkel is  r 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "2 3 r × 2  r 2 (of 2 3 ), dus de oppervlakte van vierhoek MFNG is groter dan de oppervlakte van een van de cirkels",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2\nOpmerking\nAls gewerkt wordt met één gekozen waarde van r, en uitgelegd wordt\nwaarom dit geen invloed heeft op de juistheid van de conclusie, hiervoor\ngeen scorepunten in mindering brengen. Als deze uitleg ontbreekt, voor\ndeze vraag maximaal 3 scorepunten toekennen.\n5 Aanleveren scores\nVerwerk de scores van alle kandidaten per examinator in de applicatie Wolf.\nAccordeer deze gegevens voor Cito uiterlijk op 30 juni.\n6 Bronvermeldingen\nGebroken functie\nfiguur Stichting Cito Instituut voor Toetsontwikkeling, 2023\nSinus en cosinus getransformeerd\nalle figuren Stichting Cito Instituut voor Toetsontwikkeling, 2023\nProjectie op een lijn\nfiguur Stichting Cito Instituut voor Toetsontwikkeling, 2023\nTwee e-machten\nfiguur Stichting Cito Instituut voor Toetsontwikkeling, 2023\nBasketbal\nafbeelding Shutterstock 1938831442/ alphaspirit.it\nalle figuren Shutterstock 748412083 Bokica / Shutterstock 6842905, maker: Petar Milevski\nAbsolute waarde en wortelfunctie\nalle figuren Stichting Cito Instituut voor Toetsontwikkeling, 2023\nBoogbrug\nfoto Shutterstock 413041966 / Marina Datsenko\nalle figuren Stichting Cito Instituut voor Toetsontwikkeling, 2023\nRechthoek met drie cirkels\nfiguur Stichting Cito Instituut voor Toetsontwikkeling, 2023\neinde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": null
+}

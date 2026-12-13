@@ -1,0 +1,1105 @@
+{
+  "id": "vwo-natuurkunde-2025-1",
+  "subject": "Natuurkunde",
+  "year": 2025,
+  "period": 1,
+  "title": "VWO Natuurkunde 2025 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 1.3,
+  "max_points": 73,
+  "source_url": "https://www.examenblad.nl/2025/vwo/vakken/exacte-vakken/natuurkunde-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-natuurkunde-2025-1-q01",
+      "exam_id": "vwo-natuurkunde-2025-1",
+      "question_number": 1,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "baan"
+      ],
+      "group_title": "Shorttrack",
+      "intro_text": "Tijdens de Olympische Spelen in figuur 1\n2018 won Suzanne Schulting (zie\nfiguur 1) een gouden medaille op de\nkilometer shorttrack in een tijd van\n1 min 29,80 s.\nVolgens de reglementen van de\nInternationale Schaatsunie heeft een\nshorttrackbaan een lengte van\n111,11 m. Bij de kilometer shorttrack\nschaatst een schaatser negen\nronden.",
+      "question_text": "Bereken de gemiddelde snelheid van Schulting tijdens de race. Noteer je\nantwoord in het juiste aantal significante cijfers.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2025-1/fig-p02-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van v gem ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "significantie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 11,14 ms- 1\nvoorbeeld van een antwoord:\nDe afgelegde afstand is 9 × 111,11 m en de daarvoor benodigde tijd bedraagt\n89,80 s.\n x 999,99 - 1\nDe gemiddelde snelheid is dan: v gem = = = 11,14 ms.\n t 89,80\n= x\nt",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-1-q02",
+      "exam_id": "vwo-natuurkunde-2025-1",
+      "question_number": 2,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "wrijving"
+      ],
+      "group_title": "Shorttrack",
+      "intro_text": "In figuur 2 zijn de doorkomsttijden van Schulting weergegeven. Deze\nfiguur staat ook op de uitwerkbijlage.\nfiguur 2\nOp de eerste drie ronden na schaatste Schulting rondjes met een vrijwel\nconstante snelheid.",
+      "question_text": "Bepaal met behulp van de figuur op de uitwerkbijlage de tijdwinst die\nSchulting zou hebben behaald als zij de hele race met deze snelheid had\ngereden.\nTijdens het schaatsen moet een schaatser twee krachten overwinnen: de\nluchtweerstandskracht en de schuifwrijvingskracht. Voor de\nschuifwrijvingskracht Fw,s tijdens het schaatsen geldt:\nF = f F (1)\nw,s d N\nHierin is:\n- F w,s de schuifwrijvingskracht\n- df de dynamische wrijvingscoëfficiënt\n- F de normaalkracht N",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2025-1/fig-p02-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2025-1/worksheet-q02.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat een rechte lijn door de laatste zeven meetpunten getrokken moet worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "extrapoleren van de lijn en completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 6 s (met een marge van 1 s)\nvoorbeeld van een antwoord:\nDoor de laatste zeven meetpunten kan een rechte lijn worden getrokken,\nomdat de snelheid hier vrijwel constant was. Deze lijn snijdt de t-as bij\nt = 6 s. Dit is dus de tijdwinst die Suzanne zou hebben behaald.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-1-q03",
+      "exam_id": "vwo-natuurkunde-2025-1",
+      "question_number": 3,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "zwaartekracht"
+      ],
+      "group_title": "Shorttrack",
+      "intro_text": "Hieruit volgt dat het nuttige vermogen dat Schulting moet leveren om een\nconstante snelheid v te schaatsen, berekend kan worden met de\nvolgende formule:\nP = f mgv + 1 c A v  3 (2)\nd 2 w",
+      "question_text": "Leid formule (2) af met behulp van formule (1) en formules uit het\ninformatieboek.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van F w,s = f F d N met F N = F z = mg",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van P = Fv met F = F + F F = 1 c  Av 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de afleiding",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nVoor het vermogen dat Schulting ontwikkelt geldt: P = Fv\nBij een constante snelheid geldt: F = F w = F w,s + F w, l\nVoor de luchtweerstandskracht geldt: F = 1 c  Av 2 en voor de\nw, l 2 w\nschuifwrijvingskracht geldt formule (1). Dit geeft: F = f F + 1 c  Av 2\nw d N 2 w\nDe normaalkracht is even groot als de zwaartekracht en dus geldt voor de\nvoorwaartse kracht: F = f mg + 1 c  Av 2\nd 2 w\nInvullen van deze vergelijking in de formule voor het vermogen levert het\ngegeven resultaat: P = Fv =  f mg + 1 c  Av 2  v, dus P = f mgv + 1 c  Av 3\nd 2 w d 2 w\nw,s w, l en w, l 2 w\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-1-q04",
+      "exam_id": "vwo-natuurkunde-2025-1",
+      "question_number": 4,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "zwaartekracht"
+      ],
+      "group_title": "Shorttrack",
+      "intro_text": "De lengte van Suzanne Schulting is figuur 3\n1,70 m en haar massa bedraagt 64 kg.\nZij schaatst in de zogenaamde\nschaatshouding. Deze is schematisch\nweergegeven in figuur 3.\nDe dynamische wrijvingscoëfficiënt\nheeft voor het contactoppervlak tussen\nschaats en ijs een waarde van 0,015.\nDe luchtweerstandscoëfficiënt heeft in\nde schaatshouding een waarde van\n0,80.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Maak met behulp van figuur 1 en 3 een beredeneerde schatting van\nde frontale oppervlakte in de schaatshouding.\n- Bereken daarmee het nuttige vermogen dat Schulting levert bij een\nconstante snelheid van 11,9 m s-1.\nSchaatsers gaan, net als fietsers, altijd schuin figuur 4\ndoor een bocht. Deze beweging is te\nbenaderen als een eenparige cirkelbeweging.\nFiguur 4 is een foto van Schulting in de bocht\ntijdens haar race. Deze figuur is ook\nweergegeven op de uitwerkbijlage. In punt P\noefent Schulting met haar schaats een kracht\nuit op het ijs. De werklijn van de reactiekracht\nvan het ijs op Schulting is weergegeven in de\nfiguur. Deze reactiekracht en de zwaartekracht\nleveren samen de resulterende kracht op\nSchulting.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2025-1/fig-p03-01.png",
+        "/exam-assets/vwo-natuurkunde-2025-1/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "beredeneerd schatten van de breedte tussen 0,4 m en 0,6 m en de hoogte tussen 0,8 m en 1,2 m",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van P = f mgv + 1 c  Av 3 en opzoeken ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de schatting en de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomsten: 0,5 m2\n6 10 W × 2\nvoorbeeld van een antwoord:\n- De frontale oppervlakte van Suzanne kan benaderd worden door een\nrechthoek. De breedte van de rechthoek is de schouderbreedte, volgens\nfiguur 1. Een gemiddelde schouderbreedte is 0,5 m.\nDe verhouding tussen de hoogte en de lichaamslengte in figuur 3 is\nongeveer 4,5 cm: 8 cm. Hieruit volgt dat de hoogte in werkelijkheid\n4,5 1,70 = 1m is. Dit geeft voor de frontale oppervlakte:\n8 ×\nA = 1 × 0,5 = 0,5 m 2.\n- Invullen van alle gegevens in formule (2) levert:\nP = 0,015 64 9,8 11,9 × × × + 1 × 0,80 1,3 0,5 11,9 × × ×   3 = 6 10 W × 2\n2\nd 2 w\nVraag Antwoord Scores\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 4 moet bij de eerste deelscore • beredeneerd schatten van de breedte tussen 0,4 m en 0,6 m en de hoogte tussen 0,8 m en 1,2 m 1 vervangen worden door: • beredeneerd schatten van de breedte tussen 0,3 m en 0,6 m en de hoogte tussen 0,8 m en 1,2 m 1 en Op pagina 10,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-1-q05",
+      "exam_id": "vwo-natuurkunde-2025-1",
+      "question_number": 5,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "zwaartekracht"
+      ],
+      "group_title": "Shorttrack",
+      "intro_text": "De bocht is een deel van een cirkel met een straal van 8,20 m.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Construeer in de figuur op de uitwerkbijlage de resulterende kracht op\nSchulting en bepaal de grootte van deze kracht. Laat alle krachten\naangrijpen in punt P en noteer je antwoord in twee significante cijfers.\n- Bereken met deze kracht de snelheid waarmee Schulting door de\nbocht beweegt.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2025-1/worksheet-q05.png",
+      "rubric": [
+        {
+          "criterion": "inzicht in de richting van F res",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de constructie",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van F z = mg , completeren van de bepaling en significantie",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat F res = F mpz en gebruik van F mpz =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 6,9 × 10 2 N (met een marge van 0,3 × 10 2 N )\n9,4 ms- 1\nvoorbeeld van een antwoord:\n-\nDe zwaartekracht is F z = mg = 64 9,81 × = 628 N.\nUit de verhouding van de lengte van de vectoren volgt dan dat de\n4,4 2\nresulterende kracht gelijk is aan: × 628 = 691 = 6, 9 1 × 0 N\n4, 0\n- De resulterende kracht levert de middelpuntzoekende kracht en dus\nmv 2\ngeldt: F res = F mpz =. Omschrijven en invullen levert:\nr\nF r s e r 691 8,20 × - 1\nv = = = 9,4 ms\nm 64\nmv 2\nr\nVraag Antwoord Scores\nGeluidssnelheid",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-1-q06",
+      "exam_id": "vwo-natuurkunde-2025-1",
+      "question_number": 6,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "frequentie",
+        "golflengte",
+        "resonantie"
+      ],
+      "group_title": "Geluidssnelheid",
+      "intro_text": "In deze opgave worden twee experimenten besproken om de\ngeluidssnelheid te bepalen: één voor de geluidssnelheid in lucht en één\nvoor de geluidssnelheid in water.\nfiguur 1\nGeluidssnelheid in lucht\nOm de geluidssnelheid in lucht te\nbepalen wordt een hoge buis gevuld\nmet water. Zie figuur 1.\nDe bovenkant van de buis is open.\nDaarboven trilt een stemvork met een\nfrequentie f. Via een kraantje onderaan\nde buis loopt de buis langzaam leeg.\nNa enige tijd bereikt de waargenomen\ngeluidssterkte een maximum. Er treedt\ndan resonantie op. Vervolgens neemt de\ngeluidssterkte weer af, waarna een tijdje\nlater een tweede maximum wordt\nbereikt.\nDe gemeten afstanden h1 en h2 horen bij\nde waterniveaus waarbij resonantie\noptreedt.",
+      "question_text": "Leid een formule af waarmee je de geluidssnelheid v kunt berekenen uit f,\nh1 en h2.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2025-1/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de afstand tussen beide resonantieniveaus gelijk is aan 1 2 ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van v =  f",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de afleiding",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: v = 2( h 2 - h 1) f\nvoorbeeld van een antwoord:\nDe afstand tussen de resonantieniveaus komt overeen met een halve\ngolflengte: h - h = 1 . Dus = 2( h - h ).\n2 1 2 2 1\nDe geluidssnelheid is dan: v =  f = 2 ( h 2 - h 1 ) f.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-1-q07",
+      "exam_id": "vwo-natuurkunde-2025-1",
+      "question_number": 7,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "golflengte",
+        "resonantie",
+        "geluid"
+      ],
+      "group_title": "Geluidssnelheid",
+      "intro_text": "De buik, die bij resonantie bij het open uiteinde van de buis ontstaat, ligt\nop enige afstand L  buiten de buis.",
+      "question_text": "Leg uit hoe je met de resultaten van dit experiment L  kunt bepalen.\nGeluidssnelheid in water\nVoor het bepalen van de geluidssnelheid in water worden een\nonderwatermicrofoon en een onderwaterluidspreker in een bak water\ngedompeld. In figuur 2 is de opstelling schematisch weergegeven. De\nluidspreker wordt aangesloten op een toongenerator.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de afstand tussen de bovenste buik en het eerste resonantieniveau gelijk is aan 1 4 ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat  1 h - h  gelijk is aan 1 4 ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de uitleg",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe afstand tussen de bovenste buik en het eerste maximum is gelijk aan\n1 4 . De afstand tussen de resonantieniveaus komt overeen met een halve\ngolflengte: h - h = 1 . Dus: 1 = 1  h - h .\n2 1 2 4 2 2 1\nVoor geldt dus: L  L = 1  - h. (Dus:  L = 1  h - h  - h = 1 h - 3 h.)\n4 1 2 2 1 1 2 2 2 1\n2 2 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-1-q08",
+      "exam_id": "vwo-natuurkunde-2025-1",
+      "question_number": 8,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "frequentie",
+        "periode",
+        "geluid"
+      ],
+      "group_title": "Geluidssnelheid",
+      "intro_text": "figuur 2\nIn figuur 3 is het signaal weergegeven van de toongenerator. De\nhorizontale as is ingesteld op 100 μs/cm.\nfiguur 3",
+      "question_text": "Bepaal zo nauwkeurig mogelijk de frequentie van de toongenerator.\nNoteer je antwoord in drie significante cijfers.\nIn eerste instantie bevindt de microfoon zich direct voor de luidspreker.\nVervolgens wordt de afstand steeds groter gemaakt. Het microfoonsignaal\nverschuift daarbij steeds verder naar rechts, terwijl het luidsprekersignaal\ngelijk blijft. Alleen het geluid dat de microfoon rechtstreeks bereikt is\nweergegeven. Eventuele reflecties zijn weggefilterd.\nFiguur 4 toont de signalen op het moment dat de afstand tussen\nluidspreker en microfoon 24 cm is. Tijdens het verplaatsen van de\nmicrofoon is het microfoonsignaal nog niet in fase geweest met het\nsignaal van de toongenerator.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2025-1/fig-p06-01.png",
+        "/exam-assets/vwo-natuurkunde-2025-1/fig-p06-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de tijdsduur van drie periodes bepaald moet worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van f =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling en significantie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 2,38 kHz (met een marge van 0,02 kHz)\nvoorbeeld van een antwoord:\nOm de frequentie zo nauwkeurig te bepalen moet T bepaald worden aan de\nhand van zoveel mogelijk, dus drie, periodes. Deze beslaan in het\noscilloscoopbeeld 12,6 cm, dus T is gelijk aan:\n12,6 100 10 × × - 6\nT = = 4,20 10 × - 4 s.\n3\n1 3\nDe frequentie is dan: f = T = 2,38 10 Hz ×.\n1\nT\nVraag Antwoord Scores\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 8 moet bij de eerste deelscore • inzicht dat de tijdsduur van drie periodes bepaald moet worden 1 vervangen worden door: • inzicht dat de tijdsduur van minimaal 2,5 periodes bepaald moet worden 1 Toelichting: Om het antwoord in drie significante cijfers te kunnen geven, moeten de benodigde gegevens in minimaal drie significante cijfers bepaald of opgezocht worden. Dat betekent dat de te meten tijdsduur minimaal 10,0 cm in het oscilloscoopbeeld moet beslaan. en VW-1023-a-25-1-c-A1 Op pagina 15,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-1-q09",
+      "exam_id": "vwo-natuurkunde-2025-1",
+      "question_number": 9,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "energie"
+      ],
+      "group_title": "Geluidssnelheid",
+      "intro_text": "figuur 4",
+      "question_text": "Bepaal de geluidssnelheid die volgt uit figuur 4. Noteer je antwoord in\ntwee significante cijfers.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2025-1/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de tijd tussen twee bij elkaar horende pieken van de toongenerator en de microfoon bepaald moet worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van s = vt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling en significantie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 1,4 × 10 3 ms- 1 (met een marge van 0,1 10 ms- × 3 1 )\nvoorbeeld van een antwoord:\nHet tijdverschil tussen een piek bij de toongenerator en de bijbehorende\npiek bij de microfoon is 1,7 hokje. Dat komt overeen met 0,17 ms. In deze\ntijd legt het signaal een afstand van 24 cm af. De geluidssnelheid is dan\ns 0,24 3 - 1\nv = = = 1,4 10 ms ×.\nt 1,7 10 × - 4\nVraag Antwoord Scores\nOpslag van energie",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-1-q10",
+      "exam_id": "vwo-natuurkunde-2025-1",
+      "question_number": 10,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "energie",
+        "baan"
+      ],
+      "group_title": "Opslag van energie",
+      "intro_text": "Karel en Bas doen voor hun profielwerkstuk een onderzoek naar\nalternatieve manieren van energieopslag. Ze vinden op internet een\nfilmpje waarbij zwaarte-energie gebruikt wordt om energie op te slaan: er\nis een kabelbaan waaraan grote bakken hangen waarin grind vervoerd\nkan worden. Zie figuur 1.\nfiguur 1\nWanneer duurzame energiebronnen meer elektrische energie produceren\ndan nodig is, wordt deze overtollige energie gebruikt om grind naar boven\nte verplaatsen. Op de momenten dat er extra elektrische energie nodig is,\nwordt dit grind gebruikt om de kabelbaan aan te drijven. Deze laat weer\neen dynamo draaien waarmee elektrische energie wordt opgewekt.\nKarel en Bas schatten dat de hoogte van de kabelbaan 65 m is en dat de\nmaximale hoeveelheid grind die naar boven gebracht kan worden\n1200 ton is. Ze willen de hoeveelheid energie die de kabelbaan kan\nopslaan vergelijken met een standaard AA-batterij (1,5 V) die een\ncapaciteit van 2200 mAh heeft. De capaciteit geeft aan hoe lang de\nbatterij een bepaalde stroomsterkte kan leveren.",
+      "question_text": "Leg uit dat mAh een eenheid is van elektrische lading.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2025-1/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat C = As",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de uitleg",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe eenheid van elektrische lading C is gelijk aan As. Omdat h, net als s,\nook een eenheid van tijd is, is Ah ook een eenheid van elektrische lading,\nen dus mAh ook.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-1-q11",
+      "exam_id": "vwo-natuurkunde-2025-1",
+      "question_number": 11,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "energie",
+        "baan"
+      ],
+      "group_title": "Opslag van energie",
+      "intro_text": null,
+      "question_text": "Voer de volgende opdrachten uit:\n- Bereken de hoeveelheid elektrische energie die een AA-batterij bevat.\n- Bereken hoeveel AA-batterijen de kabelbaan volgens Karel en Bas\nmaximaal kan vervangen.\nKarel en Bas besluiten voor hun profielwerkstuk een miniatuurkabelbaan\nte ontwerpen. Ze bouwen langs de trap op school een simpele kabelbaan\ndie bestaat uit 46 bakjes. Van deze 46 bakjes bevinden zich steeds 36\nbakjes langs het schuine gedeelte: 18 bakjes bewegen omhoog en 18\nnaar beneden. De overige 10 bakjes bevinden zich op de vlakke\ngedeelten bovenaan en onderaan de trap. In figuur 2 is de kabelbaan\nschematisch gegeven. Deze figuur is niet op schaal.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat E el = UIt / gebruik van U =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening van de energie-inhoud van een AA- batterij",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van E z = mgh",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening van het aantal batterijen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomsten: 1,2 × 10 4 J\n6,4 10 × 4 (batterijen)\nvoorbeeld van een antwoord:\n- Voor de elektrische energie in de batterij geldt: E el = UIt, met\nIt = 2200 mAh. Invullen van de gegevens levert:\nE = 1,5 2200 × × 10 - 3 × 3600 = 1,19 10 × 4 J.\nel\n- Voor de zwaarte-energie, die wordt opgeslagen, geldt:\nE = mgh = 1200 × 10 3 × 9,81 6 × 5 = 7,65 1 × 0 8 J.\nz\n7,65 10 × 8\nDe kabelbaan kan dus maximaal = 6,4 × 1 0 4 batterijen\n1,19 × 10 4\nvervangen.\n E\nQ\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-1-q12",
+      "exam_id": "vwo-natuurkunde-2025-1",
+      "question_number": 12,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "energie"
+      ],
+      "group_title": "Opslag van energie",
+      "intro_text": "figuur 2\nEerst onderzoeken Karel en Bas hoe ze met de kabelbaan elektrische\nenergie kunnen opwekken. Daarvoor hebben ze een systeem gemaakt dat\nelk bakje, dat bovenaan langskomt, vult met 140 gram zand. Onderaan\nworden de bakjes weer automatisch geleegd.\nDe kabelbaan drijft een dynamo aan waar Karel en Bas lampjes op\naansluiten. De dynamo blijkt genoeg elektrische energie te leveren om\nvier lampjes van 1,2 W goed te laten branden. Zolang Karel en Bas de\nbakjes blijven vullen beweegt de kabelbaan met een snelheid van\n2,6 ms-. 1",
+      "question_text": "Bereken met behulp van de gegevens in figuur 2 het rendement waarmee\nzwaarte-energie wordt omgezet naar elektrische energie.\nKarel en Bas gebruiken een zelfgemaakte dynamo, waarvan het\nbovenaanzicht schematisch is weergegeven in figuur 3. Op de draaischijf\nvan de dynamo zijn zes magneten bevestigd. De noordpolen van de\nmagneten zijn gearceerd en met een N aangegeven.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2025-1/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van P = en van E z = mgh",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van s = vt met s de lengte langs de trap",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 0,12 (of 12%)\nvoorbeelden van een antwoord:\nmethode 1:\nVoor de afname van de zwaarte-energie van één bakje geldt:\nE z = mgh = 0,140 × 9,81 3,96 × = 5,439 J.\ns 6,51\nHet naar beneden bewegen van een bakje duurt: t = = = 2,5 s.\nv 2,6\nDus het vermogen dat de kabelbaan per bakje levert is:\n5,439\nP z = = 2,17 W, dus 39,1 W voor de 18 bakjes die tegelijkertijd naar\n2,5\nbeneden bewegen.\nHet opgenomen vermogen van de lampjes is 4,8 W, dus voor het rendement\nP el 4,8\ngeldt: = = = 0,12.\nP z 39,1\nE\nt\neP l\nP z\nof\nVraag Antwoord Scores\nmethode 2:\nHet omgezette vermogen zP is het vermogen dat de zwaartekracht levert op\nde 18 gevulde bakjes die naar beneden bewegen. Hiervoor geldt: P z = F z, . v\n \nHierin is F z,  = F z cos (  ), met  de hoek tussen F z en v. Deze is gelijk\nh\naan de hoek tussen de helling en de verticaal, dus cos( = ).\ns\nEr geldt dus P = F v cos( ) = F v h, dus\nz z z s\n3,96\nP = z 18 0,140 9,81 2,6 × × × × = 39,1 W.\n6,51\nHet opgenomen vermogen van de lampjes is 4,8 W, dus voor het rendement\nP el 4,8\ngeldt: = = = 0,12.\nP z 39,1\n- gebruik van P = Fv (1p)\nh\n- inzicht dat F z,  = F z cos (  ) en cos( = ) (1p)\ns\nP el\n- inzicht dat = (1p)\nP z\n- completeren van de berekening (1p)\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-1-q13",
+      "exam_id": "vwo-natuurkunde-2025-1",
+      "question_number": 13,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "energie",
+        "baan"
+      ],
+      "group_title": "Opslag van energie",
+      "intro_text": "figuur 3\nKarel en Bas meten de spanning van de dynamo gedurende enige tijd. Zie\nfiguur 4. Tijdens deze meting heeft de kabelbaan een andere snelheid dan\nbij de vorige vraag.\nfiguur 4",
+      "question_text": "Bepaal met behulp van de figuren 3 en 4 de snelheid waarmee de\nkabelbaan nu beweegt. Noteer je antwoord in twee significante cijfers.\nKarel en Bas onderzoeken hoe de grootte en de frequentie van de\nopgewekte spanning gevarieerd kunnen worden. Op de uitwerkbijlage\nstaan mogelijke aanpassingen aan de kabelbaan met dynamo.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2025-1/fig-p10-01.png",
+        "/exam-assets/vwo-natuurkunde-2025-1/fig-p10-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht in het verband tussen het aantal pieken en het aantal omwentelingen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat s = π d en gebruik van s = vt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling en significantie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 0,93 ms- (met een marge van 1 0,01ms- ) 1\nvoorbeeld van een antwoord:\nEén periode in figuur 4 is het signaal van één magneet, dus een\nomwenteling van de dynamo duurt zes periodes. Uit figuur 4 is te bepalen\ndat drie periodes 0,54 seconde duren, dus een hele omloop duurt 1,08\nseconde.\nDe kabel legt dan een afstand af van s = π d = π 0,32 × = 1,01m\ns 1,01 - 1\nDe snelheid is dus v = = = 0,93 ms.\nt 1,08",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-1-q14",
+      "exam_id": "vwo-natuurkunde-2025-1",
+      "question_number": 14,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "energie",
+        "baan"
+      ],
+      "group_title": "Opslag van energie",
+      "intro_text": null,
+      "question_text": "Geef in de tabel op de uitwerkbijlage voor elke aanpassing aan welk effect\ndeze heeft op:\n- de grootte van de opgewekte spanning\n- de frequentie van de opgewekte spanning",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2025-1/worksheet-q14.png",
+      "rubric": [
+        {
+          "criterion": "Effect op de",
+          "points": 3,
+          "notes": null
+        }
+      ],
+      "model_answer": "Effect op de\nEffect op de grootte\nAanpassing frequentie van de\nvan de spanning\nspanning\nde kabelbaan sneller neemt toe neemt toe\nlaten bewegen\nhet aantal windingen neemt toe blijft gelijk\nvan de spoel vergroten\nhet aantal magneten op blijft gelijk neemt toe\nde draaischijf vergroten\nper juiste rij 1\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 14 moet de laatste rij het aantal magneten op de draaischijf vergroten blijft gelijk neemt toe vervangen worden door: het aantal magneten op de draaischijf vergroten blijft gelijk / neemt toe neemt toe Toelichting: Spanning kan geïnterpreteerd worden als de effectieve spanning. In dat geval neemt de spanning toe als het aantal magneten toeneemt.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-1-q15",
+      "exam_id": "vwo-natuurkunde-2025-1",
+      "question_number": 15,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "schakeling",
+        "spoel"
+      ],
+      "group_title": "Opslag van energie",
+      "intro_text": "Karel en Bas willen met behulp van hun zelfgemaakte kabelbaan een\nsmartphone opladen. Zoals in figuur 4 te zien is, is de opgewekte\nspanning een wisselspanning. Dit betekent dat de spanning voortdurend\nvan teken wisselt, met als gevolg dat de stroom ook voortdurend van\nrichting verandert. Dat is voor het opladen van een smartphone een\nprobleem, omdat hiervoor een zogenaamde gelijkstroom nodig is. Dat wil\nzeggen dat de stroom altijd in dezelfde richting door de smartphone loopt.\nOm de stroom gelijk te richten maken Karel en Bas een schakeling met\nvier diodes. In figuur 5 staan drie mogelijke schakelingen getekend.\nfiguur 5\nA B C",
+      "question_text": "Geef aan welke van de drie schakelingen in figuur 5 de juiste is.\nTenslotte willen Karel en Bas hun opstelling gebruiken voor de opslag van\nenergie, dus om elektrische energie om te zetten in zwaarte-energie. De\ndynamo wordt dan een elektromotor. Ze sluiten een computer aan op de\nkabelbaan waarmee ze de spanning over de spoel kunnen regelen.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2025-1/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Antwoord: B",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Antwoord: B",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-1-q16",
+      "exam_id": "vwo-natuurkunde-2025-1",
+      "question_number": 16,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "energie",
+        "baan"
+      ],
+      "group_title": "Opslag van energie",
+      "intro_text": "In figuur 6 staat het (U,t)-diagram weergegeven van de spanning\nwaarmee Karel en Bas een stilstaande kabelbaan op gang brengen.\nfiguur 6",
+      "question_text": "Voer de volgende opdrachten uit:\n- Leg uit waarom er een wisselspanning nodig is.\n- Leg uit waarom de frequentie van de wisselspanning in het begin moet\ntoenemen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2025-1/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht in het afwisselend aantrekken en afstoten van de magneten",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht in het verband tussen de snelheid van de kabelbaan en de frequentie van de wisselspanning",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nIn eerste instantie moet een magneet door de spoel aangetrokken worden.\nNa passage moet deze echter worden afgestoten. Het is dus noodzakelijk\nom een wisselspanning te gebruiken.\nOmdat de magneet steeds sneller beweegt, duurt het naar de spoel toe en\nvan de spoel af bewegen steeds korter. Het is dus noodzakelijk om de\nfrequentie van de wisselspanning toe te laten nemen.\nVraag Antwoord Scores\nLycopeen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-1-q17",
+      "exam_id": "vwo-natuurkunde-2025-1",
+      "question_number": 17,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "foton",
+        "absorptie"
+      ],
+      "group_title": "Lycopeen",
+      "intro_text": "Lycopeen ( C H ) is een rode kleurstof die bijvoorbeeld in tomaten 40 56\nvoorkomt. Een lycopeenmolecuul bestaat onder meer uit een lange keten\nvan 22 koolstofatomen. Zie figuur 1.\nfiguur 1\nHet absorptiespectrum van lycopeen staat afgebeeld in figuur 2.\nfiguur 2\nDe dubbele bindingen in de lange keten tussen de punten P en Q in\nfiguur 1 leveren de zogenaamde π-elektronen. Deze elektronen kunnen\nvrij bewegen tussen P en Q. We beschouwen het lycopeenmolecuul\ndaarom als een één-dimensionale energieput, gevuld met 22\nπ-elektronen. We nemen aan dat de lengte van de put gelijk is aan de\nafstand L, de afstand tussen P en Q langs de keten. Dus L is 21 keer zo\nlang als de gemiddelde afstand van 1,4 × 10 - 10 m tussen twee\nkoolstofatomen in de keten. Op basis hiervan kan de grootste golflengte\nberekend worden die door het molecuul geabsorbeerd kan worden.",
+      "question_text": "Toon met een berekening aan dat deze maximale golflengte groter is dan\nde waarde die volgt uit figuur 2.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2025-1/fig-p13-01.png",
+        "/exam-assets/vwo-natuurkunde-2025-1/fig-p13-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat in de grondtoestand de energieniveaus 1 t/m 11 bezet zijn",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van E f = E m - E n",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van E = n 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van E f =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening en vergelijken met figuur 2",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 1,24 10 nm × 3\nvoorbeeld van een antwoord:\nVoor de lengte L geldt: L = 21 × 1,4 10 × - 10 2,94 10 = × - 9 m.\nEr zijn in totaal 22 vrije elektronen. Dat betekent dat in de grondtoestand de\neerste elf niveaus bezet zijn. Voor de energie van het foton met de\nmaximale golflengte geldt dan:\nh 2 h 2 h 2\nE = E = E - E = 1 2 2 - 11 2 = 23.\nf n 12 11 8 mL 2 8 mL 2 8 mL 2\n(6,626 10 × - 34 2 )\nInvullen geeft: E = 23 = 1,6 10 × - 19 J.\nf 8 9,11 10 × × - 31 × (2,94 10 × - 9 2 )\nhc\nVoor de fotonenergie geldt: E f =. Invullen en uitwerken levert dan:\n\nhc 6,626 10 × - 34 × 3,00 10 × 8\n = = = 1,24 10 × - 6 m = 1,24 10 nm. × 3\nE 1,603 10 × - 19\nf\nDe horizontale as van figuur 2 loopt tot 560 nm. (De berekende golflengte\nis groter dan dit maximum, dus de maximale golflengte is groter dan de\nwaarde die volgt uit figuur 2.)\nh 2\nn 8 mL 2\nhc\n\nOpmerking\nAls de kandidaat de berekende golflengte vergelijkt met de golflengte die\nhoort bij de absorptiepiek bij 505 nm, dit niet aanrekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-1-q18",
+      "exam_id": "vwo-natuurkunde-2025-1",
+      "question_number": 18,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "energie"
+      ],
+      "group_title": "Lycopeen",
+      "intro_text": "Een mogelijke verklaring voor het verschil tussen de berekende en de\ngemeten golflengte is dat de effectieve putlengte, waarin de elektronen\nkunnen bewegen, niet gelijk is aan L.",
+      "question_text": "Leg uit of de effectieve putlengte volgens deze verklaring groter of kleiner\nis dan L.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de energie van het foton groter moet zijn / inzicht dat de energieovergang in de energieput groter moet zijn",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie over de effectieve putlengte",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe gemeten golflengte is kleiner dan de berekende. De energie van het\nfoton is dan dus groter. De lengte van de energieput moet dan kleiner zijn.\n(En dus is de effectieve putlengte kleiner dan de afstand L)\nStikstof-13",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-1-q19",
+      "exam_id": "vwo-natuurkunde-2025-1",
+      "question_number": 19,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "halveringstijd",
+        "kern"
+      ],
+      "group_title": "Stikstof-13",
+      "intro_text": "Stikstof-13 kan gebruikt worden als tracer voor opnames van het hart\ntijdens een PET-scan. Doordat stikstof-13 een korte halveringstijd heeft,\nmoet het voor een onderzoek ter plekke gemaakt worden. Dit doet men\ndoor zuurstof-16 te beschieten met een proton. Hierbij ontstaan\nstikstof-13 en een ander deeltje.",
+      "question_text": "Geef de kernreactievergelijking voor de productie van stikstof-13.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "alleen zuurstof en proton links van de pijl en stikstof rechts van de pijl",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "deeltje rechts van de pijl consequent met de atoomnummers",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "aantal nucleonen links en rechts gelijk",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n16 O + 1 H  13 N + 4 He\n8 1 7 2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-1-q20",
+      "exam_id": "vwo-natuurkunde-2025-1",
+      "question_number": 20,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "activiteit",
+        "alfa"
+      ],
+      "group_title": "Stikstof-13",
+      "intro_text": "Voor het onderzoek wordt een hoeveelheid stikstof-13 geïnjecteerd met\neen activiteit van 0,74 GBq. Voordat de opname gemaakt kan worden\nmoet het stikstof-13 voldoende opgenomen zijn door het hart. Op het\nmoment dat de opname gemaakt kan worden is de activiteit nog\n0,56 GBq.",
+      "question_text": "Bereken hoe lang na het injecteren van de stikstof-13 de opname is\ngemaakt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van A = A 0 ×  12",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "opzoeken van de halveringstijd van stikstof-13",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 4,0 min\nvoorbeeld van een antwoord:\nt\n 1  t\nVoor de activiteit geldt: A = A 0 ×  12. Invullen van de gegevens levert:\n 2 \nt\n8 8  1  9,97\n5,6 10 × = 7,4 10 × × . Uitwerken levert: t = 4,0 min.\n 2 \nt\n 1  t\n 2 \nVraag Antwoord Scores\nH-alfafilter",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-1-q21",
+      "exam_id": "vwo-natuurkunde-2025-1",
+      "question_number": 21,
+      "subject": "Natuurkunde",
+      "topic": "Astrofysica",
+      "subtopics": [
+        "zon",
+        "planck",
+        "wien"
+      ],
+      "group_title": "H-alfafilter",
+      "intro_text": "Verreweg het meeste licht dat we waarnemen van de zon wordt\nuitgezonden vanuit de laag van de zon die fotosfeer heet. De\nplanckkromme hiervan is weergegeven in figuur 1.\nfiguur 1",
+      "question_text": "Bepaal de temperatuur van de fotosfeer volgens figuur 1.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2025-1/fig-p15-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "bepalen van  tussen 4 8 , × 1 0 - 7 m en 5,3 10 × - 7 m",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van  max T = k W",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 5,7 × 10 3 K\nvoorbeeld van een antwoord:\nHet maximum van de stralingskromme ligt bij 5 1, × 1 0 - 7 m. Invullen in de\nk 2,90 × 10 - 3\nwet van Wien levert: T = W = = 5,7 × 10 3 K.\n 5,1 × 10 - 7\nmax\nmax",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-1-q22",
+      "exam_id": "vwo-natuurkunde-2025-1",
+      "question_number": 22,
+      "subject": "Natuurkunde",
+      "topic": "Astrofysica",
+      "subtopics": [
+        "zon",
+        "temperatuur"
+      ],
+      "group_title": "H-alfafilter",
+      "intro_text": "figuur 2\nOp foto’s van de zon zijn zogenaamde\nzonnevlekken te zien. Zie figuur 2. In zo’n\nzonnevlek is de uitgestraalde intensiteit van\nde fotosfeer 16 keer zo klein als buiten een\nzonnevlek.",
+      "question_text": "Beredeneer hoeveel keer zo laag de\ntemperatuur van de fotosfeer in een\nzonnevlek is ten opzichte van de\ntemperatuur van de fotosfeer daarbuiten.\nDe relatief dunne laag in de zon boven de fotosfeer heet de chromosfeer.\nZie figuur 3. De chromosfeer is een gasvormige laag die vooral bestaat uit\nwaterstof.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2025-1/fig-p15-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van P =  AT 4",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat I =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de redenering",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 2,0 keer zo laag\nvoorbeeld van een antwoord:\nVolgens de wet van Stefan-Boltzmann is het uitgezonden vermogen\nevenredig met AT. De intensiteit is het vermogen per oppervlakte- 4\neenheid, dus is de uitgezonden intensiteit evenredig met T. 4\nDe uitgezonden intensiteit in een zonnevlek is 16 = 2,0 4 keer zo klein als\ndaarbuiten, dus de temperatuur is 2,0 keer zo laag.\nbron\nP\nA",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-1-q23",
+      "exam_id": "vwo-natuurkunde-2025-1",
+      "question_number": 23,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "alfa",
+        "absorptie"
+      ],
+      "group_title": "H-alfafilter",
+      "intro_text": "figuur 3\nDe chromosfeer is onder normale omstandigheden heel moeilijk\nwaarneembaar doordat deze wordt overstraald door de veel fellere\nfotosfeer. Om de chromosfeer te kunnen waarnemen wordt een\nzogenaamd Hα-filter gebruikt. Dit laat alleen golflengtes door in een klein\ngolflengtegebied rond 656,28 nm. Deze golflengte komt voor in het\nemissiespectrum van de chromosfeer, terwijl het spectrum van de\nfotosfeer hier een absorptielijn heeft.\nDe Hα-golflengte komt overeen met een overgang in het\nenergieniveauschema van waterstof",
+      "question_text": "Geef aan bij welke overgang deze golflengte hoort:",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2025-1/fig-p16-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Antwoord: C",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Antwoord: C",
+      "is_multiple_choice": true,
+      "options": [
+        "A tussen de grondtoestand en de eerste aangeslagen toestand",
+        "B tussen de grondtoestand en de tweede aangeslagen toestand",
+        "C tussen de eerste aangeslagen toestand en de tweede aangeslagen toestand",
+        "D tussen de tweede aangeslagen toestand en de derde aangeslagen toestand"
+      ],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-1-q24",
+      "exam_id": "vwo-natuurkunde-2025-1",
+      "question_number": 24,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "golflengte",
+        "interferentie",
+        "fase"
+      ],
+      "group_title": "H-alfafilter",
+      "intro_text": "Een Hα-filter bevat een zogenaamd etalon. Een etalon bestaat uit twee\nplaatjes met half doorlatende spiegels die evenwijdig aan elkaar zijn\nopgesteld, op enige afstand van elkaar. Wanneer een lichtstraal invalt,\nkan deze worden gereflecteerd tussen de twee plaatjes. Bij de meeste\ngolflengtes vindt daarbij destructieve interferentie plaats. Sommige\ngolflengtes zullen door het filter juist wél doorgelaten worden. Zie figuur 4.\nfiguur 4\nBij een etalon in een Hα-filter vallen de lichtstralen vrijwel loodrecht in op\nde eerste plaat (de hoek in de tekening is in figuur 4 overdreven\nweergegeven). Bij elke reflectie treedt er een zogenaamde fasesprong op.\nDat wil zeggen dat de gereduceerde fase van de lichtstraal verandert met\n½, maar omdat dit in het etalon telkens een even aantal keren plaatsvindt\nhoef je hiermee geen rekening te houden.\nDe afstand d tussen beide plaatjes bepaalt welke golflengtes doorgelaten\nworden. Voor deze golflengtes geldt:\n= 2 d (1)\nn\nHierin is n een geheel getal",
+      "question_text": "Leg met behulp van figuur 4 uit dat deze formule klopt.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2025-1/fig-p17-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat het weglengteverschil een geheel aantal golflengtes is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de uitleg",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nVoor de golflengtes die worden doorgelaten geldt dat er constructieve\ninterferentie optreedt. Het weglengteverschil tussen de verschillende\nlichtstralen is dus een geheel aantal malen de golflengte: 2d = n.\nOmschrijven levert: = 2 d.\nn\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-1-q25",
+      "exam_id": "vwo-natuurkunde-2025-1",
+      "question_number": 25,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "energie"
+      ],
+      "group_title": "H-alfafilter",
+      "intro_text": "Let op: de laatste vraag van dit examen staat op de volgende pagina.\nBij een Hα-filter is het etalon zo afgesteld dat de golflengte van 656,28 nm\nmaximaal wordt doorgelaten. Dit is echter niet de enige golflengte die\nwordt doorgelaten. De doorlaatcurve van een etalon laat nooit slechts één\npiek zien, maar altijd een serie van pieken. Zie de doorgetrokken grafiek\nin figuur 5. Elke piek van deze grafiek correspondeert met een andere\nwaarde van n in formule (1).\nfiguur 5\nOm alleen de Hα-golflengte zichtbaar te maken wordt een etalon\ngecombineerd met een tweede filter. Dit is een standaardfilter dat een\nrelatief groot gebied rondom een vaste golflengte doorlaat. In figuur 5 is\nde doorlaatcurve van dit tweede filter aangegeven met de onderbroken\nlijn.\nDe breedte die de doorlaatcurve van het tweede filter maximaal mag\nhebben, hangt af van de onderlinge afstand tussen de pieken,   n, in de\ndoorlaatcurve van het etalon.\nVan een bepaald etalon is de onderlinge afstand tussen de platen d gelijk\naan 42,0 μm.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Bereken voor dit etalon de waarde van n die hoort bij de Hα-piek.\n- Bereken de grootte van   n in deze situatie.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2025-1/fig-p18-02.png",
+        "/exam-assets/vwo-natuurkunde-2025-1/fig-p18-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van formule (1)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening van n",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat   n =  n -  n+1 /   n =  n-1 -  n",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening van   n",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: n = 128\n  n = 5 nm\nvoorbeeld van een antwoord:\nInvullen van formule (1) geeft: 2 42,0 10 × × - 6 = 656,28 10 × - 9.\nn\n2 × 42,0 10 × - 6\nDus n = = 128.\n656,2 8 × 10 - 9\nVoor de golflengte van de volgende piek geldt\n2 d 2 42,0 10 × × - 6\n = = = 651 nm. Dus  = n 656 - 651 = 5 nm.\nn + 1 129\n5 Aanleveren scores\nVerwerk de scores van de alfabetisch eerste vijf kandidaten per examinator in de\napplicatie Wolf. Cito gebruikt deze gegevens voor de analyse van de examens.\nOm de gegevens voor dit doel met Cito uit te wisselen dient u ze uiterlijk op 30 mei te\naccorderen.\nOok na 30 mei kunt u nog tot en met 11 juni gegevens voor Cito accorderen. Deze\ngegevens worden niet meer meegenomen in de hierboven genoemde analyses, maar\nworden wel meegenomen bij het genereren van de groepsrapportage.\nNa accordering voor Cito kunt u in Wolf de gegevens nog wijzigen om ze vervolgens vrij\nte geven voor het overleg met de externe corrector. Deze optie is relevant als u Wolf\nook gebruikt voor uitwisseling van de gegevens met de externe corrector.\ntweede tijdvak\nOok in het tweede tijdvak wordt de normering mede gebaseerd op door kandidaten\nbehaalde scores. Wissel te zijner tijd ook voor al uw tweede-tijdvak-kandidaten de\nscores uit met Cito via Wolf. Dit geldt niet voor de aangewezen vakken.\n6 Bronvermeldingen\nShorttrack\nfiguur 1 Shutterstock ID: 1340340362\nfiguur 4 Shutterstock ID: 1340340398\noverige figuren Stichting Cito Instituut voor Toetsontwikkeling, 2025\nGeluidssnelheid\nalle figuren Stichting Cito Instituut voor Toetsontwikkeling, 2025\nOpslag van energie\nfiguur 1 https://www.youtube.com/watch?v=G3nz_kU604s, Energy Cache 50kW Installation (1:25\nminuut)\noverige figuren Stichting Cito Instituut voor Toetsontwikkeling, 2025\nLycopeen\nalle figuren Stichting Cito Instituut voor Toetsontwikkeling, 2025\nH-alfafilter\nfiguur 2 Shutterstock ID: 20712595\noverige figuren Stichting Cito Instituut voor Toetsontwikkeling, 2025\neinde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q4: bij vraag 4 moet bij de eerste deelscore • beredeneerd schatten van de breedte tussen 0,4 m en 0,6 m en de hoogte tussen 0,8 m en 1,2 m 1 ve",
+    "aanvulling aanvulling.pdf q8: bij vraag 8 moet bij de eerste deelscore • inzicht dat de tijdsduur van drie periodes bepaald moet worden 1 vervangen worden door: • inzicht",
+    "aanvulling aanvulling.pdf q14: bij vraag 14 moet de laatste rij het aantal magneten op de draaischijf vergroten blijft gelijk neemt toe vervangen worden door: het aantal m"
+  ]
+}

@@ -1,0 +1,1127 @@
+{
+  "id": "vwo-natuurkunde-2026-1",
+  "subject": "Natuurkunde",
+  "year": 2026,
+  "period": 1,
+  "title": "VWO Natuurkunde 2026 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 2.2,
+  "max_points": 76,
+  "source_url": "https://www.examenblad.nl/2026/vwo/vakken/exacte-vakken/natuurkunde-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-natuurkunde-2026-1-q01",
+      "exam_id": "vwo-natuurkunde-2026-1",
+      "question_number": 1,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "versnelling"
+      ],
+      "group_title": "Botsproef",
+      "intro_text": "Ongeveer 75 jaar geleden onderzocht John Stapp de effecten van grote\nversnellingen op het menselijk lichaam. In een van zijn experimenten zat\nhij op een stoel, met een veiligheidsriem over zijn heupen. De stoel hing\naan een lange kabel. De stoel werd uit de evenwichtsstand getrokken en\nvervolgens vanuit stilstand losgelaten. Zie figuur 1. Bij het laagste punt\nwerd een botsing nagebootst. Dit deed men door een andere kabel aan de\nachterkant van de stoel aan te spannen, waardoor de stoel plotseling\nvertraagde.\nfiguur 1\nDe snelheid van de stoel vlak voor de botsing (het aanspannen van de\nkabel) is 4,0 m s- 1.",
+      "question_text": "Bereken op welke hoogte h boven het laagste punt de stoel is losgelaten.\nVerwaarloos daarbij de wrijvingskracht.\nAya heeft op internet een film van het experiment van Stapp gevonden.\nFiguur 2 toont een beeldje uit de film.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2026-1/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat  E z =-  ( ) E k",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van E = mgh en E = 1 mv 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: h = 0,82 m\nvoorbeeld van een antwoord:\nZwaarte-energie wordt omgezet in kinetische energie. Dus er geldt:\n E z =-  ( ) E k. Invullen van de formules voor deze energieën geeft:\n1 v 2 1 × 2\n= 1 2 = 2 = 2 4,0 =\nmgh 2 mv, dus h 0,82 m.\ng 9,81\nz k 2\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 1 moet de volgende opmerking worden toegevoegd: Opmerking Als de kandidaat de gevraagde hoogte heeft berekend via de bewegingsvergelijkingen en/of met behulp van de gemiddelde snelheid bij een vrije val: maximaal 1 scorepunt toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-1-q02",
+      "exam_id": "vwo-natuurkunde-2026-1",
+      "question_number": 2,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "beweging"
+      ],
+      "group_title": "Botsproef",
+      "intro_text": "figuur 2\nDe film werd gemaakt om de beweging met behulp van videometen te\nonderzoeken. Daarom is er op de achtergrond in figuur 2 een gestreepte\nbalk met een totale lengte van 1 yard (= 0,91 m) geplaatst. Ook zijn er\ntwee markeringen aangebracht:\n- M, op de zitting van de stoel;\n- S, op de schouder van Stapp.\nAya analyseert de beweging van de markeringen M en S. Daarvoor\nvergroot zij de filmbeeldjes en meet daarin met een liniaal. De vergroting\nvan het beeldje uit figuur 2 staat op de uitwerkbijlage. Daar is ook het\nassenstelsel aangegeven dat Aya gekozen heeft. Uit haar metingen\nberekent zij de werkelijke horizontale positie x en werkelijke verticale\npositie y van de markeringen ten opzichte van de oorsprong.",
+      "question_text": "Schat met de figuur op de uitwerkbijlage tot op hoeveel cm nauwkeurig\nAya de werkelijke positie van een markering kan bepalen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2026-1/fig-p04-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2026-1/worksheet-q02.png",
+      "rubric": [
+        {
+          "criterion": "schatten van de meetnauwkeurigheid op het beeldje tussen 0,5 en 2 mm",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: = x 2 cm\nvoorbeeld van een antwoord:\nIn de vergroting van het beeldje op de uitwerkbijlage kan de positie van een\nmarkering op 1 millimeter nauwkeurig bepaald worden. De balk is daar\n45 mm lang, en dat komt overeen met 0,91 m. De nauwkeurigheid van de\n1\npositiebepaling is dus 0,91 × = 0,02 m = 2 cm.\n45",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-1-q03",
+      "exam_id": "vwo-natuurkunde-2026-1",
+      "question_number": 3,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [],
+      "group_title": "Botsproef",
+      "intro_text": "Aya zet de posities van de markeringen M en S uit in een (y,x)-diagram.\nDit diagram is weergegeven in figuur 3. In het diagram zijn enkele\nmeetpunten genummerd. Beeldje 0 komt overeen met het moment van de\nbotsing. S en M bevinden zich dan recht boven elkaar bij x = 0. De film is\nopgenomen met 50 beeldjes per seconde.\nAya concludeert uit figuur 3 dat S zich na de botsing gedurende 0,34 s\nrechts van x = 0 bevindt.",
+      "question_text": "Leg met een berekening uit hoe zij deze tijdsduur heeft bepaald.\nfiguur 3",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2026-1/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "berekenen van het tijdsinterval tussen twee beeldjes",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat = t aantal beeldjes × T en completeren",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe tijd T tussen twee opgenomen beeldjes is 1 0,020 s. Uit het\n50 =\n(y,x)-diagram blijkt dat markering S zich gedurende 17 opeenvolgende\nbeeldjes rechts van x = 0 bevindt. De bijbehorende tijdsduur is\n= t 17 0,020 × = 0,34 s.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-1-q04",
+      "exam_id": "vwo-natuurkunde-2026-1",
+      "question_number": 4,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "beweging"
+      ],
+      "group_title": "Botsproef",
+      "intro_text": "figuur 4\nFiguur 4 toont beeldje 0 en beeldje 5. Hier is te zien dat de schouder na\nde botsing ten opzichte van de stoel beweegt. De beweging van\nmarkering S ten opzichte van markering M duurt volgens Aya 0,34 s.",
+      "question_text": "Leg met behulp van figuur 3 uit of Aya gelijk heeft.\nMet behulp van software voor videometen bepaalt Aya voor ieder beeldje\nde snelheid vx van markering S in horizontale richting. In figuur 5 is vx\nuitgezet tegen de tijd t. Figuur 5 staat ook op de uitwerkbijlage.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2026-1/fig-p05-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de snelheden van M en S op t = 0,34 s vergeleken moeten worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nUit de onderlinge afstand tussen de meetpunten in figuur 3 volgt dat de\nsnelheid van markering S rond meetpunt 17 / rond het tijdstip t = 0,34 s\ngroter is dan de snelheid van markering M. Op t = 0,34 s beweegt S dus nog\nsteeds ten opzichte van M. (Aya heeft ongelijk.)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-1-q05",
+      "exam_id": "vwo-natuurkunde-2026-1",
+      "question_number": 5,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "beweging"
+      ],
+      "group_title": "Botsproef",
+      "intro_text": "figuur 5\nAya bekijkt het deel van de beweging waarin S vertraagt, tot aan het\nmoment dat de bewegingsrichting omkeert.",
+      "question_text": "Bepaal met behulp van het diagram op de uitwerkbijlage de gemiddelde\nhorizontale vertraging van S tijdens dit deel van de beweging. Noteer je\nantwoord in twee significante cijfers.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2026-1/fig-p06-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2026-1/worksheet-q05.png",
+      "rubric": [
+        {
+          "criterion": "gebruik van a gem =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "bepalen van de tijdsduur van het begin van de vertraging tot aan het omkeerpunt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling en significantie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: a =- ( )50 ms - 2 (met een marge van 6 m s- 2)\nx,gem\nvoorbeeld van een antwoord:\nVlak voor het begin van de vertraging is de snelheid vx= 4,0 m s- 1. Het\nvertragen tot aan het omkeerpunt bij vx= 0 duurt van t = 0,040 s tot\n v 0 - 4,0 - 2\nt = 0,120 s, dus t = 0,080 s. Hieruit volgt a x,gem = = =- 50 ms.\n t 0,080\n(De gemiddelde vertraging is 50 m s- 2).\n v\nt\nVraag Antwoord Scores\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 5 moet de volgende opmerking worden toegevoegd: Opmerking Bij deze vraag hoeven de significanties van de uit figuur 5 bepaalde waarden van vx, t, ∆vx en ∆t niet beoordeeld te worden. en Op pagina 10,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-1-q06",
+      "exam_id": "vwo-natuurkunde-2026-1",
+      "question_number": 6,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "arbeid"
+      ],
+      "group_title": "Botsproef",
+      "intro_text": "Door de experimenten van Stapp kwam er aandacht voor de vraag hoe\ninzittenden van een personenauto beschermd kunnen worden tegen de\ngrote vertraging bij een botsing. Men zag in dat de kinetische energie van\nde inzittenden zo geleidelijk mogelijk moet worden omgezet. De\nvertraging tijdens het afremmen is in dat geval constant. Voor de\nhorizontale vertraging ax geldt dan:\nv 2\na = b (1)\nx 2 s\nHierin is:\n- vb de horizontale snelheid vlak voor de botsing;\n- s de lengte van de remweg in horizontale richting.",
+      "question_text": "Leid formule (1) af.\nfiguur 6",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2026-1/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van W = E met E = 1 mv 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van W = F s ×",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van F = m a ×",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de afleiding",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeelden van een antwoord:\nmethode 1\nTijdens het vertragen geldt: W = E k.\nHierin is W de arbeid die door de (horizontale component van de)\nremkracht Frem wordt verricht.\nEr geldt W = F rem × en s F rem = m a × x.\nInvullen in W = E geeft: m a × × s = 1 mv 2 - 1 mv 2.\nk x 2 x,eind 2 x,begin\nMet vx,eind = 0 en vx,begin = vb en door de massa weg te delen volgt hieruit\nv 2\na ×=- s ( ) 1 v 2. De vertraging tijdens het afremmen is a = b.\nx 2 b x 2 s\nk k 2\nmethode 2\n v x\nDe horizontale vertraging tijdens het afremmen is gelijk aan a x =. Met\nt\nbv\nvx,eind = 0 en vx,begin = vb volgt hieruit a x =.\nt\nv begin + v eind 2s\nUit s = v gem  en t v gem = volgt = t.\n2 v b\nv v v 2\nVoor de horizontale vertraging ax geldt dus: a = b = b = b.\nx  t   2 s\n2 s\n \n v b \n v\n- gebruik van a = (1p)\nt\n- inzicht dat s = v gem  t (1p)\n- inzicht dat v = 1 v (1p)\ngem 2 b\n- completeren van de afleiding (1p)\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-1-q07",
+      "exam_id": "vwo-natuurkunde-2026-1",
+      "question_number": 7,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid"
+      ],
+      "group_title": "Botsproef",
+      "intro_text": "Uit de figuren 3 en 5 blijkt dat de schouder van Stapp na de botsing eerst\nnog met constante snelheid bewoog, en vanaf ongeveer x = 20 cm begon\nte vertragen.\nTegenwoordig zijn driepuntsgordels in personenauto’s verplicht. Zie\nfiguur 6. De driepuntsgordel wordt steeds strak tegen het lichaam\ngetrokken. De elastische schouderband van een bepaald type\ndriepuntsgordel kan over een horizontale afstand van 18 cm uitrekken.\nAya beweert dat de horizontale vertraging ax van de schouder van Stapp\nkleiner geweest zou zijn als hij deze driepuntsgordel had gebruikt in\nplaats van de veiligheidsriem.",
+      "question_text": "Leg met behulp van formule (1) uit of Aya gelijk heeft.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de remafstand van de schouder van Stapp kleiner is dan de uitrekking van de schouderband",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat a  s- 1 / gebruik van formule (1)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nUit figuur 3 blijkt dat de vertraging van de schouder plaatsvindt over een\n(horizontale) remafstand s = 0,33 - 0,20 = 0,13 m. Deze remafstand is\nkleiner dan de uitrekking van de schouderband van de driepuntsgordel.\nVolgens formule (1) is ax kleiner bij een grotere remafstand s. De\nvertraging zou bij gebruik van de driepuntsgordel dus kleiner geweest zijn\ndan bij gebruik van de veiligheidsriem. (Aya heeft gelijk.)\nrem\nOpmerking\nHet eerste scorepunt kan ook behaald worden als de remafstand wordt\ngeschat met behulp van figuur 5.\nVraag Antwoord Scores\nElektriciteitspracticum",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-1-q08",
+      "exam_id": "vwo-natuurkunde-2026-1",
+      "question_number": 8,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "weerstand",
+        "ohm"
+      ],
+      "group_title": "Elektriciteitspracticum",
+      "intro_text": "Een ohmse weerstand van 60  wordt figuur 1\nmet twee meetsnoeren aangesloten op\neen voedingskastje. Zie figuur 1. Beide\nsnoeren hebben een cilindervormige\nkoperen kern met een diameter van\n0,80 mm en een lengte van 140 cm.\nDe weerstand van de twee meetsnoeren\nis kleiner dan de onnauwkeurigheid in de\nwaarde van de ohmse weerstand.",
+      "question_text": "Toon dit aan.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2026-1/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht in de grootte van de onnauwkeurigheid in de opgegeven waarde van de ohmse weerstand",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van = met opzoeken van ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van A = 1 d 2 of A = π r 2 met r = 1 d",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe waarde van de ohmse weerstand is tot op ()0,5  bekend.\nRA  l\nVoor de weerstand R van een draad geldt =  R =. De soortelijke\nl A\nweerstand van koper is  = 17 10 × - 9  m en de doorsnede van de\nmeetsnoeren is A = 1 π d 2 = 1 π (0,80 10 × × - 3 2 ) = 5,03 10 × - 7 m 2.\n4 4\n17 10 × - 9 × 1,40\nDe weerstand van de twee meetsnoeren is R = 2 × = 0,095 .\n5,03 10 × - 7\n(De weerstand van de twee meetsnoeren is dus kleiner dan de\nonnauwkeurigheid in de waarde van de ohmse weerstand.)\nRA\nl\n4 π 2\nVraag Antwoord Scores\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 8 moet de volgende opmerking worden toegevoegd: Opmerking Als de kandidaat de weerstand van één draad heeft berekend kan het scorepunt voor completeren van de berekening nog behaald worden. NB a. Als het werk al naar de tweede corrector is gezonden, past de tweede corrector deze aanvulling op het correctievoorschrift toe in zowel de eigen toegekende scores als in de door de eerste corrector toegekende scores en meldt deze wijziging aan de eerste corrector. De tweede corrector vermeldt daarbij dat deze late wijziging een gevolg is van de aanvulling door het CvTE. b. Als eerste en twee",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-1-q09",
+      "exam_id": "vwo-natuurkunde-2026-1",
+      "question_number": 9,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "stroomsterkte",
+        "weerstand"
+      ],
+      "group_title": "Elektriciteitspracticum",
+      "intro_text": "De weerstand van de meetsnoeren wordt hierna verwaarloosd.\nDe schakeling wordt volgens het schema figuur 2\nin figuur 2 uitgebreid met nog twee\nweerstanden. Bij gelijke ohmse\nweerstanden (R1 = R2 = R3) geldt in de\nschakeling van figuur 2:\nU R 3 = 2 U R 1 (1)",
+      "question_text": "Leid dit verband af.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2026-1/fig-p08-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de stroomsterkte door R3 tweemaal zo groot is als door R1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van U = IR",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de afleiding",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeelden van een antwoord:\nmethode 1\nAangezien de weerstanden gelijk zijn, verdeelt de stroom zich gelijk over\nde parallelle takken met R1 en R2. Dus is de stroomsterkte door R3 twee\nmaal zo groot als door R1. Er geldt U = IR dus U R 3 = I R 3 = 2 I R 1 = 2 U R 1.\nmethode 2\nDe vervangingsweerstand van het parallelle deel in de schakeling is 1 2 R.\nDe weerstanden in de serieschakeling verhouden zich dus als\nR 1 R 1\nparallel = 2 =. De spanningen verhouden zich op dezelfde manier, dus\nR 3 R 2\nU parallel 1\n=. Omdat U parallel = U R 1 ( = U R 2 ) volgt hieruit U R 3 = 2 U R 1.\nU R 3 2\n- inzicht dat de vervangingsweerstand van de parallelschakeling\ntweemaal zo klein is als R3 1\nU parallel R parallel\n- inzicht dat = (1p)\nU R 3 R 3\n- completeren van de afleiding (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-1-q10",
+      "exam_id": "vwo-natuurkunde-2026-1",
+      "question_number": 10,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "weerstand",
+        "schakeling"
+      ],
+      "group_title": "Elektriciteitspracticum",
+      "intro_text": "De weerstanden worden vervangen figuur 3\ndoor drie gelijke gloeilampjes, zie\nfiguur 3. Op de lampjes staat:\n12 V; 2,4 W.\nDe voedingsspanning is ingesteld op\n18 V. Als de lampjes zich net zo zouden\ngedragen als de ohmse weerstanden in\nfiguur 2, dan zou er volgens formule (1)\neen spanning van 12 V over lampje L3\nstaan. L3 zou dan precies goed branden.\nGloeilampjes gedragen zich echter als\nPTC’s.",
+      "question_text": "Leg uit of L3 in de schakeling van figuur 3 op een te hoog of op een te\nlaag vermogen brandt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2026-1/fig-p08-03.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de weerstand van een lampje / PTC hoger is bij een hogere temperatuur",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat L3 een hogere temperatuur heeft dan L1 en L2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie over het vermogen van L3",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe weerstand van een PTC neemt toe als de temperatuur toeneemt. De\nstroom door L3 is groter dan die door L1 (en L2). Daarom heeft L3 een\nhogere temperatuur en dus een grotere weerstand. Hierdoor staat over L3\neen groter deel van de totale spanning dan volgens formule (1) (dus meer\ndan 12 V). Het lampje L3 brandt op een te hoog vermogen.\nVraag Antwoord Scores\nCepheïden",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-1-q11",
+      "exam_id": "vwo-natuurkunde-2026-1",
+      "question_number": 11,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "baan",
+        "beweging"
+      ],
+      "group_title": "Cepheïden",
+      "intro_text": "De parallaxmethode is een manier om de afstand tot een ster te bepalen.\nDoor de beweging van de aarde rond de zon lijkt de positie van een nabije\nster te verschuiven ten opzichte van verder weg gelegen sterren. Na een\nperiode van een half jaar is de schijnbare verplaatsing maximaal. Zie\nfiguur 1.\nfiguur 1\nHoek p in figuur 1 wordt de parallax genoemd. Hoe groter de afstand d tot\nde ster, des te kleiner is de parallax. Rond het jaar 1900 was de kleinste\nparallax die kon worden gemeten 3×10- 5 graad. Afstanden in de\nordegrootte van 1018 m en groter waren toen nog niet te onderscheiden.",
+      "question_text": "Toon dit aan.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2026-1/fig-p09-01.png",
+        "/exam-assets/vwo-natuurkunde-2026-1/fig-p09-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat tan( ) p =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "opzoeken van de baanstraal van de aarde",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nr\nEr geldt: tan( ) p =, waarbij r gelijk is aan de baanstraal van de aarde.\nd\nHieruit volgt bij een minimale parallax van 3×10- 5 ° dat de maximale\nafstand die nog kan worden bepaald gelijk is aan\n1,5 10 × 11\nd = = 2,9 10 × 17 (m).\ntan(3 10 × - 5 )\n(Afstanden van de ordegrootte 1018 m en meer konden niet onderscheiden\nworden.)\nr\nd\nOpmerking\nWanneer de kandidaat de sinus gebruikt in plaats van de tangens:\ngoedrekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-1-q12",
+      "exam_id": "vwo-natuurkunde-2026-1",
+      "question_number": 12,
+      "subject": "Natuurkunde",
+      "topic": "Astrofysica",
+      "subtopics": [
+        "ster",
+        "temperatuur"
+      ],
+      "group_title": "Cepheïden",
+      "intro_text": "figuur 2\nOmstreeks 1910 onderzocht Henrietta Leavitt (zie figuur 2) een bepaald\ntype sterren: de Cepheïden. De stralingsintensiteit van deze sterren\nvarieert met een constante periode T van enkele dagen tot enkele weken.\nDe Cepheïden zijn vernoemd naar de heldere ster Delta Cephei, waarvan\nals eerste werd vastgesteld dat de stralingsintensiteit periodiek verandert.\nFiguur 3 laat hedendaagse metingen zien van de waargenomen\nstralingsintensiteit I van Delta Cephei.\nfiguur 3\nUit andere metingen blijkt dat de oppervlaktetemperatuur van Delta\nCephei tijdens één periode varieert tussen 5,5·103 K en 6,8·103 K. De\nwaargenomen variatie van de stralingsintensiteit komt overeen met de\nverwachte variatie op basis van de oppervlaktetemperaturen.",
+      "question_text": "Toon dit aan.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2026-1/fig-p10-01.png",
+        "/exam-assets/vwo-natuurkunde-2026-1/fig-p10-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "aflezen van Imin en Imax met een marge van 0,02×10- 9 W m- 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat I  P en P  T 4",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nAflezen van de minimale en de maximale intensiteit in figuur 3 geeft\nI = 0,46 10 × - 9 Wm - 2 en I = 1,10 10 × - 9 Wm - 2. De intensiteit varieert\nmin max\nmet een factor 1,10 2,39.\n0,46 =\nVoor de stralingsintensiteit van een ster geldt I  P  T 4, met Pbron het\nbron\nstralingsvermogen en T de oppervlaktetemperatuur van de ster. Ten gevolge\nvan de variatie van de temperatuur zal de stralingsintensiteit dus variëren\n 3  4\n6,8 10 ×\nmet een factor     = 2,34.\n5,5 10 × 3\n \n(De variatie in de waargenomen stralingsintensiteit komt overeen met de\nverwachte variatie op basis van de oppervlaktetemperaturen.)\nbron bron\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-1-q13",
+      "exam_id": "vwo-natuurkunde-2026-1",
+      "question_number": 13,
+      "subject": "Natuurkunde",
+      "topic": "Astrofysica",
+      "subtopics": [
+        "ster",
+        "zon",
+        "melkweg"
+      ],
+      "group_title": "Cepheïden",
+      "intro_text": "Sterren zijn niet gelijkmatig verdeeld over het heelal, maar gegroepeerd in\neen groot aantal sterrenstelsels. De Kleine Magelhaense Wolk (KMW) is\neen sterrenstelsel dat in de buurt van ons eigen melkwegstelsel ligt. Zie\nfiguur 4. Henrietta Leavitt ontdekte in de KMW ruim twintig Cepheïden.\nfiguur 4\nLeavitt bepaalde van iedere Cepheïde in de KMW de maximale\nstralingsintensiteit Imax en de periode T. Vervolgens zette zij de logaritme\nvan Imax uit tegen de logaritme van T. Zie figuur 5.\nfiguur 5\nTot Leavitts verrassing werd een lineair verband tussen log(Imax) en\nlog(T) zichtbaar. Het verband is te beschrijven met de formule:\nlog( I max ) = a × log( ) T + log( ) C (1)\nHierin is:\n- Imax de gemeten maximale stralingsintensiteit in W m- 2\n- T de periode in dagen\n- a een constante (zonder eenheid)\n- C een constante in W m- 2\nHet diagram uit figuur 5 staat vergroot op de uitwerkbijlage.",
+      "question_text": "Voer de volgende opdrachten uit met het diagram op de uitwerkbijlage:\n- Bepaal de grootte van a in formule (1). Noteer je antwoord in twee\nsignificante cijfers.\n- Toon aan dat voor de KMW geldt: C = 1,5×10- 14 W m- 2.\nLeavitt vond ook voor Cepheïden in een ander sterrenstelsel een lineair\nverband tussen log(Imax) en log(T). Daarbij was alleen de waarde van de\nconstante C anders. Zij concludeerde dat de constante a voor alle\nCepheïden in het heelal hetzelfde is, en dat C alleen afhangt van de\nafstand van de Cepheïde tot de aarde. Tegenwoordig noemt men\nformule (1) de ‘wet van Leavitt’.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2026-1/fig-p11-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2026-1/worksheet-q13.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat a bepaald kan worden uit de steilheid van de trendlijn",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling van a en significantie",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "aflezen van het snijpunt van de trendlijn met de verticale as / invullen van a en coördinaten van een punt op de trendlijn in formule (1)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling van C",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: a = 0,81 (met een marge van 0,01)\nvoorbeeld van een bepaling:\n- a komt overeen met de steilheid van het lineaire verband.\n- 12,61 - - 13,50\nDeze steilheid is gelijk aan a = = 0,81.\n1,50 - 0,40\n- log(C) komt overeen met het snijpunt van de trendlijn met de verticale\nas. Dit snijpunt ligt bij - 13,82 dus log  C =- 13,82, en\nC = 10 - 13,82 = 1,5 10 × - 14 (W m - 2 ). / Invullen van a = 0,81 en de\ncoördinaten van het punt (0,40;- 13,50) in formule (1) geeft\n- 13,50 = 0,81 0,40 × + log( ) C  log( ) C =- 13,82 en\nC = 10 - 13,82 = 1,5 10 × - 14 (W m - 2 ).\nOpmerking\nOok als de kandidaat de deelvragen in omgekeerde volgorde heeft\nbeantwoord kunnen alle scorepunten behaald worden.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-1-q14",
+      "exam_id": "vwo-natuurkunde-2026-1",
+      "question_number": 14,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "veer"
+      ],
+      "group_title": "Cepheïden",
+      "intro_text": "Leavitt kon haar wet ontdekken doordat zij metingen deed aan meerdere\nCepheïden in twee verschillende sterrenstelsels. Dit was niet gelukt als ze\nde gegevens van Cepheïden op willekeurige plekken in het heelal in het\ndiagram had uitgezet.",
+      "question_text": "Leg dit uit.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de afstanden van willekeurige Cepheïden tot de aarde verschillend zijn / dat bij willekeurige Cepheïden de waarde van C verschillend is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de gegevens daardoor niet op één rechte lijn liggen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeelden van een antwoord:\nmethode 1\nVan Cepheïden op willekeurige plekken in het heelal is de afstand tot de\naarde verschillend. Daarbij horen verschillende waardes van de\nconstante C, waardoor de gegevens van willekeurig gekozen Cepheïden niet\nop één rechte lijn terecht kunnen komen (en er geen conclusie over a en C\ngetrokken kan worden).\nmethode 2\nAlle Cepheïden in een sterrenstelsel bevinden zich op ongeveer dezelfde\nafstand van de aarde. Daarmee is de waarde van C voor deze Cepheïden bij\nbenadering gelijk, waardoor de gegevens van deze Cepheïden op één rechte\nlijn terecht komen (en er een conclusie over a en C getrokken kan worden).\n- inzicht dat de afstand van alle Cepheïden in een sterrenstelsel tot de\naarde vrijwel gelijk is 1\n- inzicht dat de gegevens daardoor op één rechte lijn liggen (1p)\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-1-q15",
+      "exam_id": "vwo-natuurkunde-2026-1",
+      "question_number": 15,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "straling",
+        "drachten"
+      ],
+      "group_title": "Cepheïden",
+      "intro_text": "Uit de wet van Leavitt volgt dat Cepheïden met dezelfde periode hetzelfde\nstralingsvermogen Pbron uitzenden. Bij gelijke periodes hangt de\nwaargenomen maximale intensiteit Imax van een Cepheïde dus alleen af\nvan zijn afstand tot de aarde.\nIn figuur 4 is te zien dat de ster Delta Cephei veel dichter bij de aarde ligt\ndan de KMW. Omstreeks 1930 was men in staat om de afstand tot Delta\nCephei met de parallaxmethode te bepalen: deze is 8,4·1018 m. Met dit\ngegeven en de wet van Leavitt kon men vervolgens ook de afstand tot de\nveel verder weg gelegen KMW bepalen.\nOp de uitwerkbijlage is figuur 3 afgebeeld. Ook zijn de data uit figuur 5\ndaar nogmaals weergegeven, nu op logaritmisch papier. Voor Delta\nCephei geldt: Imax = 1,1×10- 9 W m- 2.",
+      "question_text": "Voer de volgende opdrachten uit met de figuren op de uitwerkbijlage:\n- Bepaal de periode T van Delta Cephei. Noteer je antwoord in dagen\nen in twee significante cijfers.\n- Bepaal hiermee de afstand tussen de aarde en de KMW. Noteer je\nantwoord in twee significante cijfers.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2026-1/worksheet-q15.png",
+      "rubric": [
+        {
+          "criterion": "bepalen van T tussen 5,2 en 5,6 dagen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequent bepalen van de intensiteit in de KMW",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van de kwadratenwet",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling van de afstand en beide significanties",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomsten: T = 5,4 d\nd = 1,1 10 × 21 m (met een marge van 0,1×1021 m)\nvoorbeeld van een antwoord:\n- Uit aflezen in de (I,t)-grafiek volgt dat de periode van Delta Cephei\ngelijk is aan T = 5,4 d.\n- Een Cepheïde in de KMW die dezelfde periode heeft als Delta Cephei\nen op de trendlijn ligt, heeft een waargenomen maximale intensiteit\nI = 5,9 10 × - 14 Wm - 2.\nmax\nVolgens de wet van Leavitt heeft de Cepheïde in de KMW hetzelfde\nstralingsvermogen Pbron als Delta Cephei. Voor de waargenomen\nP bron\nintensiteit geldt de kwadratenwet: I =. Hieruit volgt dat\n4π r 2\nI r 2 I\nDelta Cephei = KMW  r = Delta Cephei × r, dus\nI r 2 KMW I Delta Cephei\nKMW Delta Cephei KMW\n1,1 10 × - 9\nr = × 8,4 10 × 18 = 1,1 10 × 21 m.\nKMW 5,9 10 × - 14\nVraag Antwoord Scores\nMorpho didius",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-1-q16",
+      "exam_id": "vwo-natuurkunde-2026-1",
+      "question_number": 16,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "foton",
+        "absorptie"
+      ],
+      "group_title": "Morpho didius",
+      "intro_text": "De Morpho didius is een vlinder waarvan de vleugels felblauw zijn.\nOnderzoekers hebben verschillende hypotheses opgesteld over de\noorzaak van deze kleur. Een van de hypotheses is dat de vleugels een\npigment bevatten. Een pigment is een chemische stof waarvan de\nmoleculen licht met bepaalde golflengtes absorberen. Een pigment dat\nfotonen met een energie van 2,1 eV absorbeert, heeft een felblauwe tint.\nEen bepaald natuurlijk pigment bestaat uit moleculen met een lengte van\n1,27 nm. Acht elektronen bewegen vrij over de gehele lengte van het\nmolecuul. De energieniveaus van die elektronen kunnen berekend worden\nmet het model van een oneindig diepe eendimensionale energieput. De\nverdeling van de elektronen over de energieniveaus waarbij de totale\nenergie minimaal is, noemen we de grondtoestand van het molecuul.",
+      "question_text": "Toon met een berekening aan dat de kleinst mogelijke energieopname\nvanuit de grondtoestand van dit molecuul overeenkomt met de\nabsorptie-energie van een blauw pigment.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2026-1/fig-p13-01.png",
+        "/exam-assets/vwo-natuurkunde-2026-1/fig-p13-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van E f = E m - E n met m = n + 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat n = 4",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van E n = met opzoeken van h en de elektronmassa",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n(Elk energieniveau kan volgens het uitsluitingsprincipe van Pauli maximaal\ntwee elektronen bevatten.) In de grondtoestand zijn de eerste vier\nenergieniveaus gevuld. De kleinst mogelijke energieopname komt overeen\nmet de overgang van een elektron van n = 4 naar n = 5. Bij deze overgang\nabsorbeert het molecuul een foton met een energie E f = E 5 - E 4.\nn h 2 2\nMet E n = volgt hieruit:\n8 mL 2\nh 2 (6,626 10 × - 34 2 )\nE = (5 2 - 4 ) 2 = 9 × = 3,36 10 × - 19 J = 2,1 eV.\nf 8 mL 2 8 9,109 10 × × - 31 × (1,27 10 × - 9 2 )\n(Dit komt overeen met de absorptie-energie van een blauw pigment.)\nn h 2 2\n8 mL 2\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-1-q17",
+      "exam_id": "vwo-natuurkunde-2026-1",
+      "question_number": 17,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "frequentie",
+        "golflengte",
+        "interferentie"
+      ],
+      "group_title": "Morpho didius",
+      "intro_text": "Kleur kan ook verklaard worden uit de oppervlaktestructuur van een\nmateriaal. Figuur 1 toont een elektronenmicroscoopfoto van de doorsnede\nvan de vleugel. Het oppervlak is bedekt met smalle verticale richels die\nieder weer opgebouwd zijn uit horizontale lamellen. In figuur 2 is de\ndoorsnede van één richel schematisch weergegeven.\nfiguur 1 figuur 2\nLicht dat loodrecht op de opengeklapte vleugel valt, gaat gedeeltelijk door\nde lamellen heen en wordt gedeeltelijk teruggekaatst op de grensvlakken\ntussen de lamellen en lucht. In figuur 3 is dit schematisch weergegeven\nvoor twee achtereenvolgende lamellen.\nfiguur 3\nIn het materiaal van de lamellen is de voortplantingssnelheid van licht\n1,5 keer kleiner dan in lucht. De frequentie van het licht is onafhankelijk\nvan het materiaal. In lucht heeft blauw licht een golflengte van 480 nm.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Bepaal het faseverschil dat ontstaat tussen blauw licht dat terugkaatst\nop lamel 1 en blauw licht dat terugkaatst op lamel 2.\n- Verklaar hiermee de blauwe kleur van de vlinder.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2026-1/fig-p14-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van   =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "in rekening brengen van de factor 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat  lamel =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling van  ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat er sprake is van constructieve interferentie van blauw licht",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst:   = 1,0\nvoorbeeld van een antwoord:\n- Vergeleken met lichtgolven die direct op lamel 1 terugkaatsen, moeten\nlichtgolven die terugkaatsen op lamel 2 heen en terug door lamel 1 en\ndoor de luchtlaag tussen lamel 1 en 2. Het faseverschil dat hierdoor\n x lamel  x lucht 2 d lamel 2 d lucht\nontstaat is gelijk aan   = + = +.\n lamel  lucht  lamel  lucht\nUit v =  f (met f constant) volgt dat de golflengte in een lamel 1,5 keer\n480\nkleiner is dan in lucht, dus  lamel = = 320 nm.\n1,5\n2 80 × 2 120 ×\nHet faseverschil dat ontstaat is   = + = 1,0.\n320 480\n- Er is sprake van constructieve interferentie, waardoor de blauwe kleur\nversterkt wordt (en lichtgolven met andere golflengtes juist uitdoven).\n x\n\n lucht\n1,5",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-1-q18",
+      "exam_id": "vwo-natuurkunde-2026-1",
+      "question_number": 18,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "tralie"
+      ],
+      "group_title": "Morpho didius",
+      "intro_text": "Wanneer de vleugel onder een hoek wordt bekeken, heeft hij nog steeds\neen blauwe tint. Dit blijkt ook uit figuur 4, waarin een meting is afgebeeld\nvan de intensiteit van het teruggekaatste blauwe licht als functie van de\nhoek waaronder men de vleugel waarneemt.\nfiguur 4 figuur 5\nDe twee buitenste maxima in figuur 4 kunnen niet verklaard worden vanuit\nde lamellenstructuur, maar wel vanuit de regelmatige lijnstructuur van de\nrichels op de vleugel. Deze is te zien in figuur 1 en in de schematische\ndoorsnede in figuur 5. De lijnstructuur werkt als een tralie voor het\nteruggekaatste licht.\nHet diagram uit figuur 4 staat vergroot op de uitwerkbijlage.",
+      "question_text": "Bepaal met behulp van het diagram op de uitwerkbijlage het aantal richels\nper centimeter op de vleugel. Noteer je antwoord in twee significante\ncijfers.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2026-1/fig-p14-02.png",
+        "/exam-assets/vwo-natuurkunde-2026-1/fig-p14-03.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2026-1/worksheet-q18.png",
+      "rubric": [
+        {
+          "criterion": "gebruik van d × sin  n = n × ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat n = 1 en aflezen van 1 tussen 48° en 52°",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling en significantie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 1,6 10 (cm × 4 - 1 )\nvoorbeeld van een antwoord:\nUit het diagram op de uitwerkbijlage blijkt dat het eerste-orde-maximum\nvoor het blauwe licht bij 50° ligt.\nVolgens de tralieformule geldt bij dit eerste-orde-maximum:\n480\nd × sin(50) =× 1 . Hieruit volgt d = = 627nm.\nsin(50)\n1 6 - 1 × 4\nHet aantal richels is = 1,6 10 m ×, dus 1,6 10 per cm.\n627 10 × - 9\nOpmerking\nBij een opgemeten hoek van 48o is de uitkomst 1,5×104 (cm-1).\nVraag Antwoord Scores\nLinac",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-1-q19",
+      "exam_id": "vwo-natuurkunde-2026-1",
+      "question_number": 19,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "straling",
+        "foton",
+        "röntgen"
+      ],
+      "group_title": "Linac",
+      "intro_text": "In ziekenhuizen past men uitwendige bestraling toe om tumoren te\nbehandelen. Het apparaat dat hiervoor wordt gebruikt noemt men een\nLinac. Het bevat een lineaire deeltjesversneller waarin elektronen worden\nversneld. Daarna zijn er twee mogelijkheden:\n- de tumor wordt direct bestraald met de elektronenbundel;\n- met de elektronen worden röntgenfotonen geproduceerd waarmee\nvervolgens de bestraling wordt gedaan.\nDe eerste methode is niet voor alle tumoren geschikt.",
+      "question_text": "Leg uit aan welke voorwaarde een tumor moet voldoen om de eerste\nmethode te kunnen toepassen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2026-1/fig-p15-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat het doordringend vermogen van elektronen klein is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie over de ligging van de tumor",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nHet doordringend vermogen van elektronen is klein. De tumor moet bij het\ngebruik van een elektronenbundel dicht onder de huid liggen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-1-q20",
+      "exam_id": "vwo-natuurkunde-2026-1",
+      "question_number": 20,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "energie",
+        "baan"
+      ],
+      "group_title": "Linac",
+      "intro_text": "Om een röntgenbundel te vormen, bevat de Linac behalve de versneller\nnog drie andere essentiële onderdelen:\n- een afbuigmagneet om de elektronenbundel te richten en te\nfocusseren;\n- een trefplaatje waarin de energie van de elektronen wordt omgezet in\nröntgenfotonen;\n- een of meer filters om een gelijkmatige bestraling van de tumor\nmogelijk te maken.\nFiguur 1 toont deze onderdelen in een schematische tekening.\nfiguur 1\nDe elektronen moeten na het versnellen naar de behandeltafel worden\nafgebogen. Dit wordt gedaan met de afbuigmagneet. Figuur 2 toont de\nbaan van een elektron dat met de gemiddelde snelheid in punt P het\nhomogene magneetveld binnenkomt. Het doorloopt een deel van een\ncirkelbaan en verlaat het magneetveld weer bij Q. Het magneetveld staat\nloodrecht op het papier.\nfiguur 2 figuur 3\nVoor de baanstraal van een elektron in het magneetveld geldt:\nmv\nr = (1)\nBq",
+      "question_text": "Leid formule (1) af met behulp van formules uit het informatieboek.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2026-1/fig-p16-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat F mpz = F L",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van F = en F L = Bqv",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de afleiding",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nVoor een geladen deeltje dat in een magneetveld beweegt geldt:\nmv 2 mv\nF = F  = Bqv. Hieruit volgt r =.\nmpz L r Bq\nmv 2\nmpz r",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-1-q21",
+      "exam_id": "vwo-natuurkunde-2026-1",
+      "question_number": 21,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "baan"
+      ],
+      "group_title": "Linac",
+      "intro_text": "In de praktijk hebben de elektronen niet allemaal dezelfde snelheid en\nheeft de elektronenbundel een bepaalde breedte. Een evenwijdig\ninvallende elektronenbundel blijkt daardoor na het afbuigen uit elkaar te\nlopen. Zie figuur 3.\nOp de uitwerkbijlage is figuur 2 nog twee keer weergegeven voor\nelektronen die op een andere hoogte in de bundel of met een andere\nbeginsnelheid het magneetveld binnenkomen.",
+      "question_text": "Teken in beide figuren op de uitwerkbijlage de baan die het elektron volgt\ndoor het magneetveld heen en na het verlaten van het magneetveld.\nOm ervoor te zorgen dat de elektronenbundel na het afbuigen evenwijdig\nblijft, gebruikt men in de praktijk een ander magneetveld, dat inhomogeen\nis. De elektronen doorlopen hierin een bocht van 270 graden. In figuur 4\nzijn de banen van een snel en een langzaam elektron in dit veld getekend.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2026-1/worksheet-q21.png",
+      "rubric": [
+        {
+          "criterion": "in de linker figuur buigt het elektron in het magneetveld over meer dan 90af",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "in de rechter figuur buigt het elektron in het magneetveld over minder dan 90 af",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "buiten het magneetveld buigen de elektronen niet verder af",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-1-q22",
+      "exam_id": "vwo-natuurkunde-2026-1",
+      "question_number": 22,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "elektron",
+        "veld"
+      ],
+      "group_title": "Linac",
+      "intro_text": "figuur 4 figuur 5\nIn tekening I en II van figuur 5 is het magneetveld het papier in gericht,\nen in tekening III en IV het papier uit.",
+      "question_text": "Leg uit welk magneetveld in figuur 5 (I, II, III of IV) geschikt is om de\nelektronen de banen van figuur 4 te laten volgen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2026-1/fig-p17-01.png",
+        "/exam-assets/vwo-natuurkunde-2026-1/fig-p17-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "bepalen van de richting van B met een relevante richtingregel",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht in het verband tussen r en B",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente keuze van het plaatje",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nUit een richtingregel voor B, I en FL volgt dat het magneetveld loodrecht\nhet papier uit komt. De straal van de elektronbaan wordt kleiner in de\nrichting naar rechtsboven. Hieruit volgt dat het magneetveld daar groter is.\nPlaatje IV geeft een geschikt magneetveld weer.\nOpmerking\nHet derde scorepunt mag alleen worden toegekend als er zowel over de\nrichting van het magneetveld als over de sterkte van het magneetveld een\nuitleg is gegeven.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-1-q23",
+      "exam_id": "vwo-natuurkunde-2026-1",
+      "question_number": 23,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "straling",
+        "foton",
+        "röntgen"
+      ],
+      "group_title": "Linac",
+      "intro_text": "De smalle elektronenbundel die uit de afbuigmagneet komt, valt op het\ntrefplaatje. De grafiek van figuur 6 toont het röntgenspectrum dat ontstaat\nbij een elektronenbundel die versneld is tot 4,1 MeV.\nfiguur 6\nIn figuur 6 is te zien dat er geen röntgenfotonen zijn met een golflengte\nkleiner dan 0,30 pm.",
+      "question_text": "Verklaar dit met behulp van een berekening.\nOmdat de stralingsdosis over het te bestralen gebied constant moet zijn,\nwil men dat de intensiteit van de bundel röntgenfotonen overal hetzelfde\nis. Dit is bij de originele bundel niet het geval, zie figuur 7. Daarom\nmonteert men zogenaamde collimators en flattening filters in het\napparaat. Zie figuur 8.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2026-1/fig-p17-03.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van E f = waarbij Ef = 4,1 MeV / = 0,30 pm",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening van  of Ef",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente verklaring van het ontbreken van fotonen met  <  0,30 pm",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nhc\nUit E f = volgt dat de golflengte van een röntgenfoton met een energie\n\nvan 4,1 MeV gelijk is aan\nhc 6,63 10 × - 34 × 3,00 10 × 8\n = = = 3,03 10 × - 13 m = 0,30 pm.\nE 4,1 10 × 6 × 1,60 10 × - 19\nf\nHet röntgenfoton kan niet méér energie hebben dan de energie van een\nelektron. De golflengte van 0,30 pm is dus de kleinst mogelijke golflengte\nvan de röntgenfotonen.\nhc\n\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-1-q24",
+      "exam_id": "vwo-natuurkunde-2026-1",
+      "question_number": 24,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "energie",
+        "s-t"
+      ],
+      "group_title": "Linac",
+      "intro_text": "figuur 7 figuur 8\nEen collimator houdt alle fotonen in het figuur 9\nbuitenste deel van de bundel tegen. Een\nflattening filter moet in het middelste deel van\nde bundel zoveel fotonen absorberen dat de\nintensiteit daar overal even groot wordt.\nFiguur 9 toont een voorbeeld van een\nflattening filter dat voor dit doel ontworpen is.\nOntwerpers willen een kegelvormig flattening\nfilter ontwikkelen waarbij de intensiteit na het\nfilter overal 38% van de maximale intensiteit\nin de originele bundel is. Ze nemen aan dat de gemiddelde fotonenergie\noveral in de röntgenbundel gelijk is aan 2,0 MeV. Het filter wordt gemaakt\nvan ijzer.",
+      "question_text": "Bereken de dikte die het flattening filter in het midden van de bundel moet\nhebben.\nIn figuur 10 is te zien dat de intensiteit na plaatsing van het kegelvormige\nfilter toch niet over de hele bundel gelijk is. De aanname dat de\ngemiddelde fotonenergie overal in de bundel hetzelfde is, is kennelijk niet\njuist.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2026-1/fig-p18-01.png",
+        "/exam-assets/vwo-natuurkunde-2026-1/fig-p18-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van I = 0   12 met opzoeken van d",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: d = 2,9 cm\nvoorbeeld van een berekening:\nd\nI  1  d\nEr geldt I = 0   12. Uit Binas-tabel 28F of ScienceData-tabel 5.9 volgt\n 2 \ndat de halveringsdikte van ijzer voor fotonen met een energie van 2,0 MeV\n 1  d /2,1\ngelijk is aan d = 2,1cm. Oplossen van de vergelijking 0,38 = \n12  2 \nlog(0,38)\ngeeft d = 2,1 × = 2,9 cm.\nlog( ) 1\n2\nd\nI  1  d\n 2  12\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-1-q25",
+      "exam_id": "vwo-natuurkunde-2026-1",
+      "question_number": 25,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "straling",
+        "foton",
+        "alfa"
+      ],
+      "group_title": "Linac",
+      "intro_text": "figuur 10\nOp de uitwerkbijlage staat figuur 10 met daarboven een doorsnede van\nhet kegelvormige filter.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Leg uit of de gemiddelde fotonenergie in het midden van de bundel\ngroter of kleiner is dan die aan de randen.\n- Schets binnen het gestippelde kader op de uitwerkbijlage een vorm\nvan het flattening filter waarmee een meer homogene bundel ontstaat,\nzonder extra verlies aan gemiddelde intensiteit.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2026-1/fig-p19-02.png",
+        "/exam-assets/vwo-natuurkunde-2026-1/fig-p19-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2026-1/worksheet-q25.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat er meer straling wordt doorgelaten bij een hogere fotonenergie",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat het aangepaste flattening filter rond het midden dikker moet zijn dan het oorspronkelijke filter",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de aanpassing van de dikte van het filter in de buurt van de rand tegengesteld is aan die in het midden",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- In het midden van het filter wordt meer straling doorgelaten dan\nverwacht. (Dit betekent dat het doordringend vermogen hier groter is.)\nDe energie van de fotonen is hier dus gemiddeld groter dan 2,0 MeV.\n-\n5 Aanleveren scores\nVerwerk de scores van de alfabetisch eerste vijf kandidaten per examinator in de\napplicatie Wolf. Cito gebruikt deze gegevens voor de analyse van de examens.\nOm de gegevens voor dit doel met Cito uit te wisselen dient u ze uiterlijk op 22 mei te\naccorderen.\nOok na 22 mei kunt u nog tot en met 10 juni gegevens voor Cito accorderen. Deze\ngegevens worden niet meer meegenomen in de hierboven genoemde analyses, maar\nworden wel meegenomen bij het genereren van de groepsrapportage.\nNa accordering voor Cito kunt u in Wolf de gegevens nog wijzigen om ze vervolgens vrij\nte geven voor het overleg met de externe corrector. Deze optie is relevant als u Wolf\nook gebruikt voor uitwisseling van de gegevens met de externe corrector.\nTweede tijdvak\nOok in het tweede tijdvak wordt de normering mede gebaseerd op door kandidaten\nbehaalde scores. Wissel te zijner tijd ook voor al uw tweede-tijdvak-kandidaten de\nscores uit met Cito via Wolf. Dit geldt niet voor de aangewezen vakken.\n6 Bronvermeldingen\nBotsproef\nalle figuren Stichting Cito Instituut voor Toetsontwikkeling, 2026\nElektriciteitspracticum\nalle figuren Stichting Cito Instituut voor Toetsontwikkeling, 2026\nCepheïden\nfiguur 2 Photo by Margaret Harwood, courtesy of AIP Emilio Segrè Visual Archives,\nPhysics Today Collection, Shapley Collection\noverige figuren Stichting Cito Instituut voor Toetsontwikkeling, 2026\nMorpho didius\nfiguur 1 Shinya Yoshioka, Osaka University\noverige figuren Stichting Cito Instituut voor Toetsontwikkeling, 2026\nLinac\nalle figuren Stichting Cito Instituut voor Toetsontwikkeling, 2026\neinde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q1: bij vraag 1 moet de volgende opmerking worden toegevoegd: Opmerking Als de kandidaat de gevraagde hoogte heeft berekend via de bewegingsverg",
+    "aanvulling aanvulling_2.pdf q5: bij vraag 5 moet de volgende opmerking worden toegevoegd: Opmerking Bij deze vraag hoeven de significanties van de uit figuur 5 bepaalde waa",
+    "aanvulling aanvulling_2.pdf q8: bij vraag 8 moet de volgende opmerking worden toegevoegd: Opmerking Als de kandidaat de weerstand van één draad heeft berekend kan het score"
+  ]
+}

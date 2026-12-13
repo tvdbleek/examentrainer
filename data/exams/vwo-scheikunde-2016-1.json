@@ -1,0 +1,948 @@
+{
+  "id": "vwo-scheikunde-2016-1",
+  "subject": "Scheikunde",
+  "year": 2016,
+  "period": 1,
+  "title": "VWO Scheikunde 2016 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 1.6,
+  "max_points": 69,
+  "source_url": "https://archief28.sitearchief.nl/archives/sitearchief/20230828000000/https://www.examenblad.nl/examen/scheikunde-vwo-2/2016/vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-scheikunde-2016-1-q01",
+      "exam_id": "vwo-scheikunde-2016-1",
+      "question_number": 1,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "structuurformule",
+        "asymmetrisch",
+        "spiegelbeeld"
+      ],
+      "group_title": "Nitromusks",
+      "intro_text": "Muskus is een belangrijke geur die onderdeel uitmaakt van vrijwel alle\nparfums. Al ver voor het begin van onze jaartelling werd er gehandeld in\nmuskus. Door het geringe aanbod was natuurlijke muskus altijd uiterst\nkostbaar. De belangrijkste geurstof in muskus is O\nmuscon, een stof met de molecuulformule C16H30O.\nDe structuurformule van muscon is hiernaast\nCH3\nschematisch weergegeven. muscon",
+      "question_text": "Geef aan of er spiegelbeeldisomeren mogelijk zijn bij muscon.\nLicht je antwoord toe aan de hand van bovenstaande schematische\nstructuurformule.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat in muscon een asymmetrisch C atoom voorkomt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "het juiste C atoom als asymmetrisch aangegeven en conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- Het koolstofatoom met de methylgroep is een asymmetrisch\nkoolstofatoom, dus er zijn (twee) spiegelbeeldisomeren.\n- Het C atoom met de CH3 heeft 4 verschillende groepen, dus er zijn\n(twee) spiegelbeeldisomeren.\nIndien een antwoord is gegeven als “Een molecuul muscon heeft geen\ninwendig spiegelvlak dus er is sprake van spiegelbeeldisomerie” 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2016-1-q02",
+      "exam_id": "vwo-scheikunde-2016-1",
+      "question_number": 2,
+      "subject": "Scheikunde",
+      "topic": "Groene Chemie & Materialen",
+      "subtopics": [
+        "e-factor",
+        "rendement",
+        "lewis"
+      ],
+      "group_title": "Nitromusks",
+      "intro_text": "De productie van synthetische muscon is nooit van de grond gekomen.\nHet rendement van de voorgestelde bereidingswijzen was steeds erg\nlaag, mede vanwege het grote aantal tussenstappen. Ook kwamen\ngoedkopere vervangers voor muscon beschikbaar: de nitromusks.\nDe nitromusks zijn eenvoudig te bereiden uit goedkope grondstoffen.\nZo kan muskxyleen (MX) worden bereid in slechts twee stappen die in\nfiguur 1 zijn weergegeven.\nfiguur 1\nCH CH3 CH CH3\nCH CH3 1\n+ CH CH2 C\nCH CH3\nCH CH3 (CH3)3 (CH C CH CH3\nCH CH3 CH CH3\n2 O2N NO2\n+ 3 HNO3 + 3 H2O\n(CH3)3 (CH C CH CH3 (CH3)3 (CH C CH CH3\nNO2\nmuskxyleen\nIn stap 1 uit figuur 1 laat men 1,3-dimethylbenzeen reageren met\nmethylpropeen. Deze omzetting heeft een rendement van 75%.\nVervolgens laat men de ontstane stof na zuivering reageren met\ngeconcentreerd salpeterzuur tot MX en water. Deze tweede stap heeft\neen rendement van 88%.",
+      "question_text": "Bereken de E-factor voor deze bereiding van MX uit\n1,3-dimethylbenzeen. De molaire massa van MX bedraagt 297,3 g mol–1.\nNeem aan dat bij de zuivering geen stof verloren gaat.\nMX hecht goed aan textiel, waardoor de geur lang blijft hangen. MX is\nhydrofoob. Daarom is het opmerkelijk dat MX goed hecht aan\nbijvoorbeeld katoen. Katoen bestaat vooral uit cellulose. Van katoen is\nbekend dat het goed water kan binden. Het blijkt dat de binding aan\nkatoen vooral door de in MX aanwezige ~NO2 groepen plaatsvindt.\nMet behulp van Lewisstructuren kan worden verklaard waarom MX goed\nhecht aan katoen. Op de uitwerkbijlage die bij dit examen hoort, zijn een\nnitrogroep van MX en een gedeelte van een molecuul cellulose\nschematisch en onvolledig weergegeven.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste berekening zijn:",
+          "points": 4,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste berekening zijn:\n75 75 88\n106,2 + 56,10 + × 3 × 63,013 - × × 297,3\n10 2 10 2 10 2\n= 0,55\n75 88\n× × 297,3\n10 2 10 2\nof\n10 2 10 2 10 2\n× × ( 106,2 + 56,10 ) + × 63,013 × 3 - 297,3\n88 75 88 = 0,55\n297,3\n- uitgaande van 1 mol methylpropeen, berekening van de ‘massa\nwerkelijke opbrengst product (=MX)’: 297,3 (g mol–1)\nvermenigvuldigen met 75(%) en delen door 102(%) en\nvermenigvuldigen met 88(%) en delen door 102(%) 1\n- berekening van de hiervoor benodigde massa salpeterzuur: de molaire\nmassa van salpeterzuur (bijvoorbeeld via Binas-tabel 98:\n63,013 g mol–1) vermenigvuldigen met 75(%) en delen door 102(%) en\nvermenigvuldigen met 3 1\n- berekening van de ‘massa beginstoffen’: de molaire massa van\n1,3-dimethylbenzeen (via Binas-tabel 99: 106,2 g mol–1) optellen bij de\nmolaire massa van methylpropeen (via Binas-tabel 99: 56,10 g mol–1)\nen optellen bij de gevonden massa salpeterzuur 1\n- rest van de berekening: de ‘massa werkelijke opbrengst product’\naftrekken van de ‘massa beginstoffen’ en de uitkomst delen door de\n‘massa werkelijke opbrengst product’ 1\nof\nVraag Antwoord Scores\n- uitgaande van de vorming van 1 mol MX, berekening van de benodigde\nmassa 1,3-dimethylbenzeen en methylpropeen: de molaire massa van\n1,3-dimethylbenzeen (via Binas-tabel 99: 106,2 g mol–1) optellen bij de\nmolaire massa van methylpropeen (via Binas-tabel 99: 56,10 g mol–1)\nen de uitkomst vermenigvuldigen met 102(%) en delen door 88(%) en\nvermenigvuldigen met 102(%) en delen door 75(%) 1\n- berekening van de voor de vorming van 1 mol MX benodigde massa\nsalpeterzuur: de molaire massa van salpeterzuur (bijvoorbeeld via\nBinas-tabel 98: 63,013 g mol–1) vermenigvuldigen met 102(%) en delen\ndoor 88(%) en vermenigvuldigen met 3 1\n- berekening van de ‘massa beginstoffen’: de berekende massa\n1,3-dimethylbenzeen en methylpropeen optellen bij de berekende massa\nsalpeterzuur 1\n- rest van de berekening: de ‘massa werkelijke opbrengst product’ (= de\nmassa van 1 mol MX) aftrekken van de ‘massa beginstoffen’ en het\nresultaat delen door de ‘massa werkelijke opbrengst product’ 1\nOpmerking\nWanneer in de berekening is uitgegaan van het uitgangspunt dat water niet\nals afvalstof hoeft te worden beschouwd, leidend tot de uitkomst dat de\nE-factor 0,37 bedraagt, dit goed rekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2016-1-q03",
+      "exam_id": "vwo-scheikunde-2016-1",
+      "question_number": 3,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "kb"
+      ],
+      "group_title": "Nitromusks",
+      "intro_text": null,
+      "question_text": "Geef op de uitwerkbijlage de Lewisstructuur van de nitrogroep van MX en\nde bovenste OH groep van cellulose. Geef in de tekening formele en\npartiële ladingen aan. De weergegeven Lewisstructuren moeten voldoen\naan de oktetregel.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2016-1/worksheet-q03.png",
+      "rubric": [
+        {
+          "criterion": "juiste Lewisstructuur van de nitrogroep",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "juiste Lewisstructuur van de bovenste OH groep van cellulose",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de formele en partiële ladingen juist weergegeven",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn weergegeven:\nOpmerkingen\n- Wanneer in het antwoord ook nog een δ– op het O-atoom in de N=O\ngroep is weergegeven, dit niet aanrekenen.\n- Wanneer een juiste waterstofbrug is getekend, dit niet beoordelen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2016-1-q04",
+      "exam_id": "vwo-scheikunde-2016-1",
+      "question_number": 4,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "evenwicht",
+        "k"
+      ],
+      "group_title": "Nitromusks",
+      "intro_text": "Het bleek dat nitromusks kunnen worden aangetoond in oppervlaktewater\nen in het vetweefsel van vissen en mensen. Omdat nitromusks ervan\nworden verdacht kankerverwekkend te zijn, is het gebruik sterk\nteruggedrongen.\nUit kwalitatief onderzoek aan vissen bleek dat MX wordt opgenomen uit\nhet water via de huid, waarna het zich in het onderhuids vetweefsel\nophoopt.\nOnderzoekers stelden de hypothese op dat MX de huid in beide\nrichtingen kan passeren. Het verdelingsevenwicht van MX in het water en\nin het vetweefsel kan worden voorgesteld als:\nMX (aq)  MX (vet)",
+      "question_text": "Beschrijf welk onderzoek moet worden uitgevoerd om de hypothese te\ntoetsen. Geef ook aan welke uitkomst van dit onderzoek de hypothese\nzou bevestigen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat vissen die al MX hebben opgenomen, in water met een lagere [MX (aq)] / zonder MX moeten worden gehouden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "notie dat [MX (vet)] moet dalen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nHoud vissen die al MX (in het vetweefsel) hebben opgenomen in water met\neen lagere [MX (aq)] / zonder MX en meet na enige tijd weer de\n[MX (vet)]. In het geval van een evenwicht zou [MX (vet)] moeten dalen.\nOpmerking\nWanneer een antwoord is gegeven als: “Men moet (meerdere keren) een\nandere concentratie MX in het water kiezen en [MX] in het vetweefsel\nmeten. In geval van een evenwicht moet K steeds dezelfde waarde hebben”,\ndit goed rekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2016-1-q05",
+      "exam_id": "vwo-scheikunde-2016-1",
+      "question_number": 5,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "evenwicht",
+        "k"
+      ],
+      "group_title": "Nitromusks",
+      "intro_text": "Op basis van modelproeven leidden de onderzoekers af dat de waarde\nvan de evenwichtsconstante K van bovengenoemd evenwicht ongeveer\n4·103 moest bedragen. Om deze waarde te toetsen, werd een kwantitatief\nonderzoek aan vissen uitgevoerd. In een aquarium werden vissen\nblootgesteld aan een constant gehalte MX van 22,5 nanogram MX per\nliter. Men stelde vast dat [MX (vet) ] in het vetweefsel van de vissen\naanvankelijk snel steeg, maar zich na enige tijd stabiliseerde bij\n105 microgram MX per liter vet.",
+      "question_text": "Ga met behulp van een berekening na of deze waarde redelijk in\novereenstemming is met de voorspelde waarde van K.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "juiste evenwichtsvoorwaarde, bijvoorbeeld genoteerd als: [ MX vet ( ) ] K = (eventueel reeds gedeeltelijk ingevuld)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "invullen gehalte in gelijke eenheden en conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn genoteerd:\n105 × 10 - 6\nK = = 4,67 10 ⋅ 3\n22,5 × 10 - 9\nDat is redelijk in overeenstemming met de voorspelde waarde 4·103.\n[ MX aq ( ) ]\nOpmerking\nWanneer op basis van een juiste berekening de conclusie wordt getrokken\ndat de berekende waarde afwijkt van de voorspelde waarde, dit niet\naanrekenen.\nVraag Antwoord Scores\nHeet",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2016-1-q06",
+      "exam_id": "vwo-scheikunde-2016-1",
+      "question_number": 6,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "kb"
+      ],
+      "group_title": "Heet",
+      "intro_text": "Voor het snijden van ijzeren voorwerpen\nzoals spoorrails worden snijbranders\ngebruikt. In een snijbrander wordt vrijwel\naltijd acetyleen (ethyn, C2H2) gebruikt in\ncombinatie met zuivere zuurstof. Met\ndeze ethyn-zuurstofvlam kan een\nvlamtemperatuur van ruim boven het\nsmeltpunt van ijzer worden bereikt.\nAndere koolwaterstoffen zoals ethaan\n(C2H6) zijn onbruikbaar voor het snijden\nvan ijzer door een te lage vlamtemperatuur.\nDe temperatuur die een vlam maximaal kan bereiken, hangt vooral af van\ntwee factoren:\n- de reactiewarmte van de verbranding van de brandstof;\n- welke verbrandingsproducten ontstaan en in welke hoeveelheden.\nAls aangenomen wordt dat ethyn volledig verbrandt, ontstaan\nkoolstofdioxide en waterdamp. Wanneer verlies van energie naar de\nomgeving wordt verwaarloosd, wordt de vrijkomende energie uitsluitend\ngebruikt om koolstofdioxide en waterdamp te verwarmen. Met behulp van\nde reactiewarmte van de verbranding (de verbrandingswarmte) van ethyn\nen de soortelijke warmtes van koolstofdioxide en water kan de\ntemperatuurstijging van het gasmengsel berekend worden. Bij volledige\nverbranding van ethyn zou de maximale temperatuur van de vlam boven\n7·103 K liggen.\nDe soortelijke warmte van een stof kan worden gedefinieerd als het aantal\njoule dat nodig is om 1 g stof 1 K in temperatuur te laten stijgen.",
+      "question_text": "Laat met behulp van een berekening zien dat bij volledige verbranding\nvan ethyn een temperatuurstijging van meer dan 7·103 K wordt bereikt.\nNeem aan dat alle energie wordt gebruikt om de ontstane waterdamp en\nkoolstofdioxide te verwarmen. Maak onder andere gebruik van de\nvolgende gegevens:\n- de verbrandingswarmte van ethyn waarbij water als waterdamp\nvrijkomt, bedraagt –1,26·106 J mol–1;\n- de soortelijke warmte van waterdamp bedraagt 2,8 J g–1 K–1;\n- de soortelijke warmte van koolstofdioxidegas bedraagt 1,3 J g–1 K–1.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2016-1/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "kloppende reactievergelijking / per mol ethyn ontstaat 2 mol CO2 en 1 mol H2O",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van het aantal J K–1 dat door CO2 is opgenomen: de soortelijke warmte van CO2 vermenigvuldigen met 2 (mol) en met de molaire massa van CO2 (bijvoorbeeld via Binas-tabel 98: 44,010 g mol–1)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van het aantal J K–1 dat door H2O is opgenomen: de soortelijke warmte van H2O vermenigvuldigen (met 1 (mol) en) met de molaire massa van H2O (bijvoorbeeld via Binas-tabel 98: 18,015 g mol–1)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van de temperatuurstijging: de verbrandingswarmte van 1 mol ethyn vermenigvuldigen met –1 (eventueel impliciet) en de uitkomst delen door de som van het door H2O en CO2 opgenomen aantal J K–1 (en conclusie)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nC2H2 + 2,5 O2 → 2 CO2 + H2O / per mol ethyn ontstaat 2 mol CO2 en\n1 mol H2O. De temperatuurstijging bedraagt\n-- ( 1,26 10 ) ⋅ 6\n= 7,6 10 K ⋅ 3 (dat is meer dan 7·103 K).\n1,3 × 2 × 44,010 + 2,8 × 1 × 18,015\nIndien een antwoord is gegeven met als uitkomst –7,6·103 K, zonder\nconclusie 3\nOpmerkingen\n- De significantie hier niet beoordelen.\n- Wanneer de volgende berekening op basis van waarden uit Binas is\ngegeven, dit niet aanrekenen\n-- ( 1,26 10 ) ⋅ 6\n= 1,2 10 K ⋅ 4.\n0,82 × 2 × 44,010 + 2,0 × 1 × 18,015\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2016-1-q07",
+      "exam_id": "vwo-scheikunde-2016-1",
+      "question_number": 7,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "evenwicht",
+        "k"
+      ],
+      "group_title": "Heet",
+      "intro_text": "De berekende waarde van de temperatuur van de ethyn-zuurstofvlam is\nveel hoger dan de temperatuur die in werkelijkheid gehaald wordt. De\ngrote afwijking tussen de berekende en de gemeten vlamtemperatuur kan\nworden verklaard uit de chemische eigenschappen van onder andere\nwaterdamp.\nAls waterdamp wordt verhit, blijkt water namelijk te ontleden in waterstof\nen zuurstof. In diagram 1 is weergegeven welk percentage van de\nwatermoleculen is ontleed afhankelijk van de temperatuur.\ndiagram 1\npercentage 80\nwater ontleed\n(%) 60\n40\n20\n0\n1500 2000 2500 3000 3500\ntemperatuur (K)\nTussen 2000 K en 3500 K is de ontleding van waterdamp een evenwicht.",
+      "question_text": "Geef de evenwichtsvoorwaarde van dit evenwicht en leg met behulp van\ndiagram 1 uit hoe de waarde van de evenwichtsconstante K verandert als\nde temperatuur stijgt.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2016-1/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "K= 2 2",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "notie dat het evenwicht 2 H2O    2 H2  +  O2 bij hogere temperatuur naar rechts verschuift",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n[ H ] 2 × [ O ]\n- K= 2 2. Uit het diagram blijkt dat bij hogere temperatuur het\n[ H O ] 2\n2\nevenwicht 2 H2O  2 H2 + O2 naar rechts verschuift. De waarde\nvan K neemt dus toe naarmate de temperatuur stijgt.\np 2 × p\n- K= H 2 O 2. Uit het diagram blijkt dat bij hogere temperatuur de p\np 2 H 2\nH O 2\nen de p O stijgen (en de p H O daalt). De waarde van K neemt dus toe\n2 2\nnaarmate de temperatuur stijgt.\n[ H ] 2 × [ O ]\n[ H O ] 2\n2\nof\np 2 × p\n- K= H 2 O 2 (2p)\np 2\nH O 2\n- notie dat bij hogere temperatuur de p H en de p O stijgen (en de p H O\n2 2 2\ndaalt) 1\n- conclusie (1p)\nIndien in een overigens juist antwoord de evenwichtsvoorwaarde\n[ H ] 2 + [ O ]\nK= 2 2 is gegeven 3\n[ H O ] 2\n2\nIndien in een overigens juist antwoord de evenwichtsvoorwaarde\n[ H ] × [ O ]\nK= 2 2 is gegeven 3\n[ H O ]\n2\nIndien in een overigens juist antwoord de evenwichtsvoorwaarde\nK= H [ ] [ 2 O ] is gegeven 2\n2 2\nVraag Antwoord Scores\nOpmerkingen\n- Wanneer een antwoord is gegeven als\n[ ] 2 × [ O ]\n“ K= H 2 2.Uit het diagram blijkt dat bij hogere temperatuur de\n[ H O ] 2\n2\n[H2] en de [O2] stijgen (en de [H2O] daalt). De waarde van K neemt\ndus toe naarmate de temperatuur stijgt”, dit goed rekenen.\n- Wanneer een juiste redenering is gegeven op basis van het evenwicht\n2 H2 + O2  2 H2O, leidend tot de conclusie dat de waarde van K\ndaalt, dit goed rekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2016-1-q08",
+      "exam_id": "vwo-scheikunde-2016-1",
+      "question_number": 8,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k",
+        "reactiewarmte"
+      ],
+      "group_title": "Heet",
+      "intro_text": "Uit metingen blijkt dat bij de reactie van ethyn met zuurstof vooral\nkoolstofmonoöxide en waterstof worden gevormd.",
+      "question_text": "Bereken de reactiewarmte per mol ethyn van de reactie waarbij ethyn met\nzuurstof reageert tot koolstofmonoöxide en waterstof.\nGebruik Binas-tabel 57.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "juiste reactievergelijking / per mol ethyn ontstaat 2 mol CO",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "juiste verwerking van de vormingswarmtes van ethyn (via Binas-tabel 57B) – ( +2,27·105) (J mol–1) en van CO (via Binas-tabel 57A) –1,105·105 (J mol–1)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "rest van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juiste berekening leidt tot de uitkomst –4,48·105 (J per mol ethyn).\nC2H2 + O2 → 2 CO + H2 / per mol ethyn ontstaat 2 mol CO.\n∆E = – ( +2,27·105) + 2 × ( –1,105·105) = –4,48·105 (J mol–1).\nIndien in een overigens juist antwoord de factor 105 niet is opgenomen 2\nIndien een berekening is gegeven, leidend tot het antwoord\n+4,48·105 (J mol–1) 2\nIndien een berekening is gegeven, leidend tot de antwoorden\n+0,06·105 (J mol–1) of –0,06·105 (J mol–1) 1\nOpmerking\nWanneer voor de berekening van de reactiewarmte een berekening is\ngegeven als ∆E = – ( +2,27) + 2 × ( –1,105) = –4,48·105 (J mol–1),\ndit goed rekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2016-1-q09",
+      "exam_id": "vwo-scheikunde-2016-1",
+      "question_number": 9,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "kb"
+      ],
+      "group_title": "Heet",
+      "intro_text": "Op basis van de aanname dat de verbrandingsproducten van de ethyn-\nzuurstofvlam CO en H2 zijn, kan worden berekend dat dan een\ntemperatuurstijging van ruim 3·103 K bereikt wordt.\nDe temperatuurstijging die kan worden bereikt met een ethaan-\nzuurstofvlam, waarbij ook CO en H2 ontstaan, is lager dan van de ethyn-\nzuurstofvlam.\nDit wordt onder andere veroorzaakt doordat bij de ethaan-zuurstofvlam\nmeer mol gas moet worden verwarmd. Ook is de reactiewarmte lager.\nOp de uitwerkbijlage bij dit examen zijn twee energiediagrammen\nweergegeven. Hierin zijn de energieniveaus van de niet-ontleedbare\nstoffen en de reactieproducten al aangegeven.",
+      "question_text": "Maak op de uitwerkbijlage de energiediagrammen voor beide reacties af\nzodat duidelijk wordt waarom de reactiewarmte van de ethaan-\nzuurstofvlam lager is dan die van de ethyn-zuurstofvlam.\nGebruik Binas-tabel 57B.\nGeef in de diagrammen het volgende aan:\n- de ontbrekende energieniveaus van de beginstoffen;\n- de molecuulformules en coëfficiënten van de reacties.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2016-1/worksheet-q09.png",
+      "rubric": [
+        {
+          "criterion": "het energieniveau van de beginstoffen van de ethaan-zuurstofvlam weergegeven, lager dan het energieniveau van de niet-ontleedbare stoffen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "het energieniveau van de beginstoffen van de ethyn-zuurstofvlam weergegeven, hoger dan het energieniveau van de niet-ontleedbare stoffen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "juiste bijschriften bij alle energieniveaus",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn weergegeven:\nVraag Antwoord Scores\nBiogasfabricage uit afval\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 9, moet de derde deelscore • juiste bijschriften bij alle energieniveaus 1 worden vervangen door: • juiste bijschriften bij de begin- en eindniveaus 1 en moet de volgende opmerking worden toegevoegd: Opmerking Wanneer een onjuist antwoord op vraag 9 het consequente gevolg is van een onjuist antwoord op vraag 8, dit niet opnieuw aanrekenen. Op pagina 12,\n- bij vraag 9 moeten altijd 3 scorepunten worden toegekend, ongeacht of er wel of geen antwoord gegeven is, en ongeacht het gegeven antwoord. Toelichting Uit het grote aantal meldingen dat over deze vraag is binnengekomen bij het CvTE valt op te maken dat docenten op grond van verschillende (wetenschappelijke) overtuigingen tot een verschillende beoordeling van vraag en correctievoorschrift komen. Leerlingen mogen daarvan niet de dupe worden, evenmin mag het correctiewerk hierdoor worden vertraagd of verstoord. Om die reden heeft het CvTE besloten tot deze aanpassing in het correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2016-1-q10",
+      "exam_id": "vwo-scheikunde-2016-1",
+      "question_number": 10,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k",
+        "reactiewarmte"
+      ],
+      "group_title": "Biogasfabricage uit afval",
+      "intro_text": "Methaan uit aardgas levert in Nederland per jaar ongeveer 1,5·1018 J aan\nenergie. In 2007 werd in het rapport “Vol gas vooruit!” het doel gesteld dat\nop korte termijn 3,0% van deze energie wordt geleverd door biogas.\nBiogas ontstaat wanneer biomassa door een mengsel van bacteriën wordt\nafgebroken onder zuurstofarme omstandigheden. De hoofdbestanddelen\nvan biogas zijn koolstofdioxide en methaan.\nDe reactiewarmte bij de verbranding van biogas bedraagt gemiddeld\n–2,0·107 J m–3. Deze energiewaarde kan vooral worden toegeschreven\naan het aanwezige methaan.\nHieronder is een reactievergelijking voor het totale proces van de vorming\nvan biogas uit biomassa weergegeven. Voor biomassa wordt de\nverhoudingsformule CcHhOoNnSs gebruikt.\nCcHhOoNnSs + y H2O → x CH4 + n NH3 + s H2S + (c-x) CO2\nx = 0,125 4 ( c + h - 2 o - 3 n + 2 s )\ny = 0,250 4 ( c - h - 2 o + 3 n + 2 s )\nEen bepaalde fractie biomassa kan worden voorgesteld met de volgende\nverhoudingsformule: C38H60O26N3.",
+      "question_text": "Bereken hoeveel ton van deze biomassa moet worden vergist tot biogas\nom bovengenoemde doelstelling te bereiken. Maak onder andere gebruik\nvan de volgende gegevens:\n- de molaire massa van C38H60O26N3 bedraagt 975 g mol–1;\n- biogas bevat 46 vol% methaan;\n- het molair volume bedraagt 2,4·10–2 m3 mol–1.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "berekening van het ten doel gestelde aantal m3 biogas: 3,0(%) delen door 102(%) en vermenigvuldigen met 1,5·1018 (J) en delen door 2,0·107 (J m–3)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van het aantal mol methaan aanwezig in het gevonden aantal m3 biogas: het aantal m3 biogas vermenigvuldigen met 46(%) en delen door 102(%) en delen door 2,4·10–2 (m3 mol–1)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van x uit de reactievergelijking",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van het aantal mol biomassa dat nodig is: het gevonden aantal mol methaan delen door x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van het benodigde aantal ton biomassa: het aantal mol biomassa vermenigvuldigen met 975 g mol–1 en delen door 106 (ton g–1)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juiste berekening leidt tot de uitkomst 2,2·106 (ton).\n3,0 1,5 10 × ⋅ 18\n10 2 46\n×\n2,0 10 ⋅ 7 10 2\n2,4 10 ⋅ - 2 1\n× 975 × = 2,2 10 ⋅ 6 (ton)\n18,9 10 6\nIndien de waarde van x niet is berekend met behulp van de gegeven\nreactievergelijking, maar een gekozen waarde ongelijk aan 1 is 4\nOpmerking\nWanneer een berekening is gegeven als\n3,0 1,5 10 × ⋅ 18\n10 2\n8,9 10 ⋅ 5 1\n× 975 × = 2,6 10 ⋅ 6 (ton), dit goed rekenen.\n18,9 10 6\nVraag Antwoord Scores\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 10, moet Indien de waarde van x niet is berekend met behulp van de gegeven reactievergelijking, maar een gekozen waarde ongelijk aan 1 is 4 worden vervangen door: Indien in een overigens juist antwoord de waarde van x niet is berekend met behulp van de gegeven reactievergelijking, maar een gekozen waarde ongelijk aan 1 is 4 VW-1028-a-16-1-c-A Op pagina 17,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2016-1-q11",
+      "exam_id": "vwo-scheikunde-2016-1",
+      "question_number": 11,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "structuurformule",
+        "hydrolyse",
+        "eiwit"
+      ],
+      "group_title": "Biogasfabricage uit afval",
+      "intro_text": "Biomassa bestaat voornamelijk uit koolhydraten, vetten en eiwitten. De\nvorming van biogas uit biomassa gebeurt in vier stappen. Deze stappen\nverlopen tegelijkertijd.\nStap 1: hydrolyse. Tijdens deze stap worden de koolhydraten, eiwitten en\nvetten met behulp van enzymen buiten de bacteriecellen afgebroken tot\nsuikers, aminozuren, vetzuren en glycerol. De producten van de hydrolyse\nworden door bacteriën opgenomen.",
+      "question_text": "Geef de reactievergelijking in structuurformules voor de hydrolyse van het\neiwitfragment ~ Ala – Ser – Met tot ~ Ala en de losse aminozuren.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "voor de pijl juiste weergave van de peptidebindingen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "voor en na de pijl juiste weergave van de restgroepen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "voor de pijl 2 H2O en na de pijl juiste weergave van de aminogroepen en de zuurgroepen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "voor en na de pijl het begin van het eiwitfragment weergegeven met",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn weergegeven:\n3\nOpmerkingen\n-\n- Wanneer in een overigens juist antwoord de C/N uiteindes zijn\nomgewisseld, dit goed rekenen.\n- Wanneer na de pijl ~Ala is genoteerd in plaats van de volledige\nstructuurformule van ~Ala, dit niet aanrekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2016-1-q12",
+      "exam_id": "vwo-scheikunde-2016-1",
+      "question_number": 12,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "alcohol",
+        "eiwit"
+      ],
+      "group_title": "Biogasfabricage uit afval",
+      "intro_text": "Stap 2: verzuring. De in stap 1 gevormde stoffen worden in de bacteriën\nomgezet tot zuren en alcoholen. Hierbij ontstaan tevens waterstof en\nkoolstofdioxide. Als bijproducten worden ammoniak en waterstofsulfide\n(H2S) gevormd.",
+      "question_text": "Geef aan uit welke soort(en) stof(fen) die na stap 1 aanwezig zijn in het\nreactiemengsel, ammoniak en waterstofsulfide kunnen worden gevormd.\nLicht je antwoord toe.\nStap 3: azijnzuurvorming. Zogenoemde azijnzuurvormende bacteriën\nzetten de in stap 2 gevormde zuren en alcoholen met water om tot\nethaanzuur en waterstof. Als in een zuur of alcohol een oneven aantal\nC atomen aanwezig is, ontstaat hierbij tevens CO2. Bij een even aantal\nC atomen ontstaat geen CO2. De reacties in stap 3 kunnen worden\nvoorgesteld als evenwichtsreacties.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juist antwoord zijn:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- Suikers, vetzuren en glycerol bevatten alleen C, H en O atomen, dus ze\n(H2S en NH3) zijn gevormd uit aminozuren.\n- Aminozuren zijn de enige stoffen die S en N atomen bevatten.\nIndien een antwoord is gegeven als: „Eiwitten, want eiwitten zijn de enige\nstoffen die S en N atomen bevatten” 1\nIndien een antwoord is gegeven als: „Aminozuren” 1\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2016-1-q13",
+      "exam_id": "vwo-scheikunde-2016-1",
+      "question_number": 13,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "evenwicht",
+        "k"
+      ],
+      "group_title": "Biogasfabricage uit afval",
+      "intro_text": null,
+      "question_text": "Geef de reactievergelijking voor de omzetting van hexaanzuur in stap 3.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "C6H12O2  +  4 H2O    3 C2H4O2  +  4 H2",
+          "points": 3,
+          "notes": null
+        }
+      ],
+      "model_answer": "C6H12O2 + 4 H2O  3 C2H4O2 + 4 H2\nof\nCH3(CH2)4COOH + 4 H2O  3 CH3COOH + 4 H2\n- C6H12O2/CH3(CH2)4COOH links van het evenwichtsteken en\nC2H4O2/CH3COOH rechts van het evenwichtsteken en C balans juist 1\n- H2O links van het evenwichtsteken en H2 rechts van het\nevenwichtsteken en O balans juist 1\n- bij juiste stoffen voor en na de pijl de H balans juist (1p)\nIndien een reactievergelijking is gegeven als\nC6H13COOH + 6 H2O  3 C2H4O2 + 7 H2 + CO2 2\nOpmerkingen\n- Wanneer in een overigens juist antwoord in plaats van een\nevenwichtsteken een reactiepijl is gebruikt, dit goed rekenen.\n- Wanneer een juist antwoord in structuurformules is weergegeven, dit\ngoed rekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2016-1-q14",
+      "exam_id": "vwo-scheikunde-2016-1",
+      "question_number": 14,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "ph",
+        "buffer"
+      ],
+      "group_title": "Biogasfabricage uit afval",
+      "intro_text": "In stap 4 wordt door methaanvormende bacteriën ten slotte methaan en\nCO2 gevormd. Hierbij verbruiken ze het in stap 2 gevormde waterstof.\nIn sommige bronnen van biomassa, zoals havenslib, zijn veel sulfaationen\naanwezig. De aanwezigheid van sulfaat-afbrekende bacteriën in een\nreactor kan dan de methaanproductie verminderen. Deze bacteriën\nverbruiken namelijk het aanwezige waterstof om sulfaationen om te zetten\ntot H2S. De vergelijking van de halfreactie van het sulfaation is hieronder\nweergegeven.\nSO4 2– + 10 H+ + 8 e– → H2S + 4 H2O",
+      "question_text": "Leid met behulp van de vergelijkingen van de halfreacties de totale\nreactievergelijking af voor deze bacteriële omzetting van SO4 2– tot H2S.\nGebruik Binas-tabel 48.\nHet gevormde H2S en het tevens aanwezige HS– zijn bij een hoge\nconcentratie giftig voor de methaanvormende bacteriën.\nOm het remmende effect van H2S en HS– op de methaanproductie te\nonderzoeken werd in een laboratoriumopstelling de methaanproductie van\nmethaanvormende bacteriën bepaald na toevoeging van verschillende\nhoeveelheden Na2S. Dit experiment werd uitgevoerd bij drie pH-waarden,\ndie met behulp van buffers werden ingesteld. De overige omstandigheden\nwerden constant gehouden. In diagram 1 is het resultaat van de metingen\nweergegeven.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "juiste vergelijking van de halfreactie van H2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "juiste optelling van beide vergelijkingen van de halfreacties en wegstrepen van H+ voor en na de pijl",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "H2 → 2 H+ + 2 e– (× 4)\nSO4 2– + 10 H+ + 8 e– → H2S + 4 H2O (× 1)\n4 H2 + SO4 2– + 2 H+ → H2S + 4 H2O\nIndien slechts een antwoord is gegeven als\n5 H2 + SO4 2– → H2S + 4 H2O 0\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2016-1-q15",
+      "exam_id": "vwo-scheikunde-2016-1",
+      "question_number": 15,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "ph",
+        "h3o+"
+      ],
+      "group_title": "Biogasfabricage uit afval",
+      "intro_text": "diagram 1\nactiviteit 100\nmethaanvorming\n(%) 80\npH = 6,35\n60 pH = 7,10\n*\n40 * pH = 7,95\n20 *\n0\n0 0,200 0,600 1,000 1,400\nNa2S toegevoegd (g L-1)\nBij de gebruikte pH-waarden worden de opgeloste S2– ionen volledig\nomgezet tot H2S en HS–.\nIn de oplossing stelt zich het volgende evenwicht in:\nH2S + H2O  H3O+ + HS–",
+      "question_text": "Leg met behulp van diagram 1 uit welk deeltje de methaanvorming het\nsterkst remt: H2S of HS–.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2016-1/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat uit het diagram blijkt dat (bij gelijke hoeveelheden Na2S) het proces meer wordt geremd bij lagere pH",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "notie dat het evenwicht tussen H2S en HS– bij lagere pH verschuift in de richting van H2S",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn geformuleerd:\nUit het diagram blijkt dat (bij gelijke hoeveelheden Na2S) het proces meer\nwordt geremd bij lagere pH. In een oplossing met lagere pH is meer H3O+\naanwezig. In een oplossing bij lagere pH zal het evenwicht tussen H2S en\nHS– dus meer verschuiven in de richting van H2S. Dus H2S remt de\nmethaanvorming het sterkst.\nIndien een antwoord is gegeven als: “Uit het diagram blijkt dat (bij gelijke\nhoeveelheden Na2S) het proces meer wordt geremd bij lagere pH. In een\noplossing met lagere pH is meer H3O+ aanwezig. Deze H3O+ is ontstaan\ndoordat (het zuur) H2S veel H+ heeft afgestaan. Er is dus meer HS–\naanwezig dan H2S. Dus HS– remt de methaanvorming het sterkst” 2\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2016-1-q16",
+      "exam_id": "vwo-scheikunde-2016-1",
+      "question_number": 16,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "ph",
+        "kz",
+        "h3o+"
+      ],
+      "group_title": "Biogasfabricage uit afval",
+      "intro_text": "Bij pH = 7,10 is een afname van 50% van de methaanvorming gemeten\nna het toevoegen van 0,20 g Na2S per liter. Berekend kan worden dat dan\nde concentratie H2S 0,041 g L–1 bedraagt.\nBij pH = 7,95 is dezelfde afname van de methaanvorming gemeten na het\ntoevoegen van 0,90 g Na2S per liter. Hoewel in deze proef meer Na2S is\ntoegevoegd, is er toch ongeveer evenveel H2S aanwezig als in de\ngenoemde proef bij pH = 7,10.",
+      "question_text": "Bereken hoeveel gram H2S per liter in de reactor bij pH = 7,95 aanwezig\nis, wanneer 0,90 g Na2S per liter is toegevoegd (T = 298 K, p = p0).\nNeem aan dat het H2S in de reactor geheel is opgelost in water.\n99,999999999% zuiver silicium",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste berekening zijn:",
+          "points": 5,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste berekening zijn:\n1 0,90 - 2\n- × × 34,081 = 4,4 10 ⋅ (g)\n8,9 10 ⋅ 8 78,045\n1 + -\n10 7,95\nof\n- 7,95  0,90  0,90 - 7,95\n10 ×  - x  × 10\n 78,045  78,045 - 2\nK z = levert × 34,081 = 4,4 10 ⋅ (g)\nx 10 - 7,95 + 8,9 10 ⋅ - 8\n- berekening van de [H3O+]: 10–pH (1p)\n- juiste evenwichtsvoorwaarde, bijvoorbeeld genoteerd als:\n[H O ][HS ] + -\n3 = K (eventueel reeds gedeeltelijk ingevuld) 1\n[H S] z\n2\n[HS ] -\n- uitwerken van de berekening tot = 7 93, (eventueel impliciet) en\n[H S] 2\nomwerken naar het aandeel H2S van de totale molariteit ‘S’:\n1\n[H S] 2 = deel van de totale molariteit ‘S’ 1\n8 93,\n- berekening van de totale molariteit ‘S’ (is gelijk aan het aantal mol\nNa2S per liter): 0,90 (g) delen door de molaire massa van Na2S\n(bijvoorbeeld via Binas-tabel 98: 78,045 g mol–1) 1\n- berekening van het aantal g H2S per liter: het gevonden aandeel H2S\nvermenigvuldigen met de gevonden totale molariteit ‘S’ en met de\nmolaire massa van H2S (bijvoorbeeld via Binas-tabel 98:\n34,081 g mol–1) 1\nof\n- berekening van de [H3O+]: 10–pH (1p)\n- juiste evenwichtsvoorwaarde, bijvoorbeeld genoteerd als:\n[H O ][HS ] + -\n3 = K (eventueel reeds gedeeltelijk ingevuld) 1\n[H S] z\n2\n- berekening van het aantal mol Na2S per liter: 0,90 (g) delen door de\nmolaire massa van Na2S (bijvoorbeeld via Binas-tabel 98:\n78,045 g mol–1) 1\n- notie dat in de Kz de [H2S] op x gesteld kan worden en [HS–] op\n“het aantal mol Na2S – x ” en uitwerken van x 1\n- berekening van het aantal g H2S per liter: x vermenigvuldigen met de\nmolaire massa van H2S (bijvoorbeeld via Binas-tabel 98:\n34,081 g mol–1) 1\nVraag Antwoord Scores\n99,999999999% zuiver silicium",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2016-1-q17",
+      "exam_id": "vwo-scheikunde-2016-1",
+      "question_number": 17,
+      "subject": "Scheikunde",
+      "topic": "Groene Chemie & Materialen",
+      "subtopics": [
+        "blokschema",
+        "afval"
+      ],
+      "group_title": "Biogasfabricage uit afval",
+      "intro_text": "Chips voor elektronica worden gemaakt van dunne ronde schijven zeer\nzuiver silicium, wafers genoemd. Het benodigde silicium wordt gewonnen\nuit de steensoort kwartsiet. Hieruit kan silicium worden verkregen met een\nzuiverheid van ruim 98%. Dit wordt metallurgical-grade silicium (MGS)\ngenoemd. MGS dient als grondstof voor de bereiding van electronical\ngrade silicium (EGS), dat een zuiverheid heeft van 99,999999999%.\nHet productieproces van EGS uit MGS staat in de uitwerkbijlage die bij dit\nexamen hoort in een onvolledig blokschema weergegeven.\nIn reactor R1 reageert MGS met HCl. Hierbij wordt het silicium uit MGS\nomgezet tot SiHCl3 en waterstof. Het HCl reageert hierbij volledig.",
+      "question_text": "Geef de vergelijking voor de reactie van Si (uit MGS) en HCl tot SiHCl3\nen waterstof.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "uitsluitend Si en HCl voor de pijl en uitsluitend SiHCl3 en H2 na de pijl",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "bij juiste stoffen voor en na de pijl juiste coëfficiënten",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Si + 3 HCl → SiHCl3 + H2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2016-1-q18",
+      "exam_id": "vwo-scheikunde-2016-1",
+      "question_number": 18,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": "Biogasfabricage uit afval",
+      "intro_text": "Behalve SiHCl3 en waterstof ontstaan nog allerlei andere\nreactieproducten in R1. De voornaamste reactieproducten en hun\nkookpunten staan vermeld in tabel 1. De siliciumverbindingen die in R1\nworden gevormd, hebben verschillende kookpunten. Dit kan worden\nverklaard aan de hand van de sterkte van de bindingen tussen de\nmoleculen. Tussen de moleculen van een aantal van de in tabel 1\ngenoemde stoffen is een dipool-dipoolbinding aanwezig. Deze binding\nwordt veroorzaakt door de aanwezigheid van één of meer polaire Si–Cl\natoombindingen.\ntabel 1\nAtoomsoorten in Kookpunt Reactieproduct na Kookpunt\nMGS (K) reactie met HCl (K)\nSi 3538 SiH3Cl 243\nSiH2Cl2 281\nSiHCl3 306\nSiCl4 331\nAl 2792 AlCl3 466\nFe 3134 FeCl2 1296\nFeCl3 589",
+      "question_text": "Leg uit bij welke van de in tabel 1 genoemde siliciumverbindingen dipool-\ndipoolbindingen tussen de moleculen aanwezig zijn in de zuivere stof.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2016-1/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat het siliciumatoom in deze stoffen een 4 omringing / tetraëderstructuur heeft",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "notie dat de effecten van de polaire bindingen elkaar niet opheffen bij SiHCl3, SiH2Cl2 en SiH3Cl en conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een goed antwoord is:\n(De Si–Cl binding is een polaire atoombinding en de Si–H binding is geen\npolaire atoombinding). Het siliciumatoom in deze stoffen heeft een\n4 omringing/ tetraëderstructuur. Bij SiHCl3, SiH2Cl2 en SiH3Cl valt het\ncentrum van de partiële ladingen op de chlooratomen niet samen met de\npartiële lading op het siliciumatoom (en bij SiCl4 wel). Tussen moleculen\nSiHCl3, SiH2Cl2 en SiH3Cl zijn dus dipool-dipoolbindingen aanwezig.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2016-1-q19",
+      "exam_id": "vwo-scheikunde-2016-1",
+      "question_number": 19,
+      "subject": "Scheikunde",
+      "topic": "Groene Chemie & Materialen",
+      "subtopics": [
+        "rendement",
+        "afval"
+      ],
+      "group_title": "Biogasfabricage uit afval",
+      "intro_text": null,
+      "question_text": "Leg uit welke soort binding(en) tussen de moleculen van de\nsiliciumverbindingen de grootste bijdrage levert (leveren) aan de hoogte\nvan het kookpunt.\nDe in R1 ontstane stoffen AlCl3, FeCl2 en FeCl3 worden in R1 al direct\nafgevoerd als afval. Het mengsel van gassen en vloeistoffen dat overblijft,\nwordt in S1 gedestilleerd bij 308 K. In alle destillatiestappen in dit proces\nkomt (komen) de stof(fen) met het laagste kookpunt boven uit de\ndestillatiekolom.\nIn S2 wordt het uit S1 afkomstige mengsel gedestilleerd bij 303 K,\nwaardoor zeer zuiver SiHCl3 wordt verkregen.\nIn reactor R2 wordt het SiHCl3 met waterstof weer omgezet tot gasvormig\nsilicium en HCl. In R2 vindt dus de omgekeerde reactie plaats van R1.\nHet silicium rijpt hierbij op een kristallisatiekern van zeer zuiver silicium.\nZo ontstaat een staaf vast silicium (EGS).\nSiHCl3 reageert in R2 echter ook met het in R2 gevormde HCl, waarbij\nSiCl4 en H2 ontstaan. In R2 reageert niet al het SiHCl3 met H2, waardoor\nslechts een rendement van 30% wordt behaald.\nIn S3 wordt het gasmengsel afkomstig uit S2 en R2 gebracht. In S3\nworden waterstof en HCl gescheiden van de siliciumverbindingen. De\nsiliciumverbindingen worden weer teruggevoerd in het proces.\nIn S4 worden waterstof en HCl van elkaar gescheiden, waarna ze elk\nworden teruggevoerd in het proces.\nHet SiCl4 afkomstig uit S1 wordt niet teruggevoerd in het proces.\nIn het proces wordt geen H2 van buiten aangevoerd.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat stoffen met een dipool-dipoolbinding tussen de moleculen een hoger kookpunt kunnen hebben dan stoffen (met vergelijkbare molecuulmassa) met alleen vanderwaalsbindingen tussen de moleculen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "notie dat de kookpunten toenemen naarmate de molecuulmassa toeneemt en conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn geformuleerd:\nBij SiHCl3, SiH2Cl2 en SiH3Cl zijn behalve de vanderwaalsbinding ook\ndipool-dipoolbindingen aanwezig. Als tussen moleculen een dipool-\ndipoolbinding aanwezig is, geeft dat een verhoging van het kookpunt. Als\nhier de dipool-dipoolbinding bepalend zou zijn voor de hoogte van het\nkookpunt, zou het kookpunt van de stof SiHCl3 hoger kunnen zijn dan dat\nvan SiCl4. De kookpunten nemen echter toe naarmate de molecuulmassa\ntoeneemt. Dat wijst erop dat de vanderwaalsbinding bepalend is voor de\nhoogte van het kookpunt.\nOpmerking\nWanneer een onjuist antwoord op vraag 20 het consequente gevolg is van\neen onjuist antwoord op vraag 19, dit niet opnieuw aanrekenen.\nVraag Antwoord Scores\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 19, moet de opmerking Wanneer een onjuist antwoord op vraag 20 het consequente gevolg is van een onjuist antwoord op vraag 19, dit niet opnieuw aanrekenen. worden vervangen door: Wanneer een onjuist antwoord op vraag 19 het consequente gevolg is van een onjuist antwoord op vraag 18, dit niet opnieuw aanrekenen. Op pagina 18,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2016-1-q20",
+      "exam_id": "vwo-scheikunde-2016-1",
+      "question_number": 20,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "kz",
+        "kb"
+      ],
+      "group_title": "Biogasfabricage uit afval",
+      "intro_text": null,
+      "question_text": "Vul het blokschema op de uitwerkbijlage aan door in het blokschema de\nontbrekende pijlen te tekenen. Geef bij alle pijlen de ontbrekende\nstofstromen aan met de volgende nummers:\n1 SiH3Cl 4 SiCl4\n2 SiH2Cl2 5 H2\n3 SiHCl3 6 HCl",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2016-1/worksheet-q20.png",
+      "rubric": [
+        {
+          "criterion": "uitstroom van 1,2,3,4,5 uit R1 naar S1 en uitstroom van 1,2,3,5 van boven uit S1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "uitstroom van 1,2,5 boven uit S2 naar buiten en naar S3 en uitstroom van 3 onder uit S2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "uitstroom van 5,6 boven uit S3 en uitstroom van 1,2,3,4 onder uit S3 naar (de instroom van) R1/S1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "uitstroom van 5 boven uit S4 naar R2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "uitstroom van 6 onder uit S4 naar (de instroom in) R1",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn weergegeven:\n5,6 S4\n1,2,5\n1,2,5 S3 5\n1,2,3,5 S2 3,4,5,6\n3 5\nR2\nSi (MGS) 1,2,3,4,5 S1\nR1 Si (EGS) 1,2,3,4\nHCl\nafval 4\n6\nIndien in een overigens juist antwoord uit het antwoord blijkt dat geen HCl\nvan buiten hoeft te worden aangevoerd 4\nOpmerking\nWanneer in een overigens juist antwoord geen enkele spui is aangegeven of een\nspui op een andere plek is aangegeven, hiervoor geen scorepunt in mindering\nbrengen.\nOp pagina 19, bij vraag 23, moet\nEen juiste berekening leidt tot de uitkomst 6·10–8 (mol L–1).\nworden vervangen door:\nEen juiste berekening leidt tot de uitkomst 1·10–7 (mol L–1).\nNB\na. Als het werk al naar de tweede corrector is gezonden, past de tweede corrector\ndeze aanvulling op het correctievoorschrift toe in zowel de eigen toegekende scores als\nin de door de eerste corrector toegekende scores en meldt deze wijziging aan de eerste\ncorrector. De tweede corrector vermeldt daarbij dat deze late wijziging een gevolg is van\nde aanvulling door het CvTE.\nb. Als eerste en tweede corrector al overeenstemming hebben bereikt over de scores\nvan de kandidaten, past de eerste corrector deze aanvulling op het correctievoorschrift\ntoe en meldt de hierdoor ontstane wijziging in de scores aan de tweede corrector. De\neerste corrector vermeldt daarbij dat deze late wijziging een gevolg is van de aanvulling\ndoor het CvTE.\nHet CvTE is zich ervan bewust dat dit leidt tot enkele aanvullende handelingen van\nadministratieve aard. Deze extra werkzaamheden zijn in het belang van een goede\nbeoordeling van de kandidaten.\nIk verzoek u dit bericht door te geven aan de correctoren scheikunde vwo.\nHet College voor Toetsen en Examens,\nNamens deze, de voorzitter,\ndrs. P.J.J. Hendrikse\n2e aanvulling op het correctievoorschrift 2016-1\nscheikunde\nCentraal examen vwo\nTijdvak 1\nCorrectievoorschrift\nAan de secretarissen van het eindexamen van de scholen voor vwo\nBij het centraal examen scheikunde vwo:\nOp pagina 11, bij vraag 9\nmoeten altijd 3 scorepunten worden toegekend, ongeacht of er wel of geen antwoord\ngegeven is, en ongeacht het gegeven antwoord.\nToelichting\nUit het grote aantal meldingen dat over deze vraag is binnengekomen bij het CvTE valt\nop te maken dat docenten op grond van verschillende (wetenschappelijke)\novertuigingen tot een verschillende beoordeling van vraag en correctievoorschrift\nkomen. Leerlingen mogen daarvan niet de dupe worden, evenmin mag het correctiewerk\nhierdoor worden vertraagd of verstoord. Om die reden heeft het CvTE besloten tot deze\naanpassing in het correctievoorschrift.\nNB\na. Als het werk al naar de tweede corrector is gezonden, past de tweede corrector\ndeze aanvulling op het correctievoorschrift toe in zowel de eigen toegekende scores als\nin de door de eerste corrector toegekende scores en meldt deze wijziging aan de eerste\ncorrector. De tweede corrector vermeldt daarbij dat deze late wijziging een gevolg is van\nde aanvulling door het CvTE.\nb. Als eerste en tweede corrector al overeenstemming hebben bereikt over de scores\nvan de kandidaten, past de eerste corrector deze aanvulling op het correctievoorschrift\ntoe en meldt de hierdoor ontstane wijziging in de scores aan de tweede corrector. De\neerste corrector vermeldt daarbij dat deze late wijziging een gevolg is van de aanvulling\ndoor het CvTE.\nc. Als de aanvulling niet is verwerkt in de naar Cito gezonden WOLF-scores, voert Cito\ndezelfde wijziging door die de correctoren op de verzamelstaat doorvoeren. Dit dient om\nde onderzoeksgegevens gelijk te trekken aan de gegevens zoals die, na wijziging, in de\nschooladministratie voorkomen.\nHet CvTE is zich ervan bewust dat dit leidt tot enkele aanvullende handelingen van\nadministratieve aard. Deze extra werkzaamheden zijn in het belang van een goede\nbeoordeling van de kandidaten.\nIk verzoek u dit bericht door te geven aan de correctoren scheikunde vwo.\nHet College voor Toetsen en Examens,\nNamens deze, de voorzitter,\ndrs. P.J.J. Hendrikse\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 20, moet het gehele beoordelingsmodel worden vervangen door: 20 maximumscore 5 Een juist antwoord kan als volgt zijn weergegeven: R1 Si (MGS) S1 S2 R2 Si (EGS) S4 afval 6 1,2,3,4,5 3 4 1,2,3,5 S3 3,4,5,6 5,6 1,2,3,4 1,2,5 5 5 HCl 1,2,5 • uitstroom van 1,2,3,4,5 uit R1 naar S1 en uitstroom van 1,2,3,5 van boven uit S1 1 • uitstroom van 1,2,5 boven uit S2 naar buiten en naar S3 en uitstroom van 3 onder uit S2 1 • uitstroom van 5,6 boven uit S3 en uitstroom van 1,2,3,4 onder uit S3 naar (de instroom van) R1/S1 1 • uitstroom van 5 boven uit S4 naar R2 1 • uitstroom van 6 onder uit S4 naa",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2016-1-q21",
+      "exam_id": "vwo-scheikunde-2016-1",
+      "question_number": 21,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "evenwicht",
+        "k"
+      ],
+      "group_title": "Biogasfabricage uit afval",
+      "intro_text": "Het silicium (EGS) dat volgens dit proces ontstaan is, is nog niet\nbruikbaar als materiaal voor computerchips. De kristalstructuur bevat nog\nte veel onregelmatigheden.\nEen van de meest schadelijke verontreinigingen in silicium voor chips is\nhet element boor. De aanwezigheid van deeltjes boor heeft invloed op de\nroosteropbouw en de geleidbaarheid van het silicium.",
+      "question_text": "Geef twee aspecten waarom de aanwezigheid van boor gevolgen heeft\nvoor de roosteropbouw van het silicium.\nOm het gevormde EGS nog verder te zuiveren wordt het omgesmolten via\nhet Czochralski-proces.\nMen laat een kristal zeer zuiver silicium, de zogeheten kiem,\nneer op een hoeveelheid gesmolten EGS. Aan het oppervlak\nvan de kiem stolt het silicium. Door het geheel langzaam\nomhoog te trekken, ontstaan uiteindelijk lange staven zeer\nzuiver silicium. Dit silicium is geschikt voor toepassing in\ncomputerchips.\nHet stollingsproces zorgt voor extra zuivering van het silicium. De extra\nzuivering is te verklaren door de verschillende oplosbaarheden van een\nonzuiverheid in vast en vloeibaar silicium. Aan het grensvlak tussen vast\nen vloeibaar silicium stelt zich namelijk een verdelingsevenwicht in.\nDe waarde van de evenwichtsconstante K voor dit verdelingsevenwicht\nkan worden berekend volgens:\nC s\nK =\nC l\nHierin is Cs de concentratie in mol L–1 van de onzuiverheid in vast silicium\nen Cl de concentratie van de onzuiverheid in vloeibaar silicium.\nVoor enkele onzuiverheden in silicium zijn de waarden van K vermeld in\ntabel 2.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2016-1/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat B een andere/kleinere atoomstraal heeft dan Si (waardoor de atomen op andere onderlinge afstand komen te liggen dan in zuiver Si)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "notie dat B een andere covalentie heeft dan Si (waardoor mogelijk andere bindingshoeken in het rooster ontstaan)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nDe atoomstraal van B (88 pm) is anders/kleiner dan van Si (117 pm),\n(waardoor de atomen op andere onderlinge afstand komen te liggen dan in\nzuiver Si.)\nDaarnaast heeft Boor covalentie 3 en silicium covalentie 4. (Als een B\natoom drie atoombindingen vormt met omringende Si atomen, ontstaan\nandere bindingshoeken dan in zuiver Si).\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2016-1-q22",
+      "exam_id": "vwo-scheikunde-2016-1",
+      "question_number": 22,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": "Biogasfabricage uit afval",
+      "intro_text": "tabel 2\nElement Al As B C Cu Fe Sb\nK 2.10–3 3.10–1 8.10–1 7.10–2 4.10–6 8.10–6 2.10–2\nUit tabel 2 is af te leiden hoe groot het gedeelte van een aanwezige\nverontreiniging is, dat in het vaste silicium terechtkomt.",
+      "question_text": "Leg uit van welk element uit tabel 2 het grootste gedeelte wordt\nverwijderd uit het silicium als gevolg van het Czochralski-proces.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2016-1/fig-p11-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat een lage waarde van K betekent dat de concentratie van een element in vast silicium laag is vergeleken bij de concentratie in vloeibaar silicium",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn geformuleerd:\nEen lage waarde van K betekent dat de concentratie van een element in vast\nsilicium laag is vergeleken bij de concentratie in vloeibaar silicium. Koper\nheeft de laagste waarde van K, dus zal van koper het grootste gedeelte\nworden verwijderd uit het silicium.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2016-1-q23",
+      "exam_id": "vwo-scheikunde-2016-1",
+      "question_number": 23,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "base"
+      ],
+      "group_title": "Biogasfabricage uit afval",
+      "intro_text": "Het silicium dat in het Czochralskiproces wordt ingevoerd, bevat minder\ndan 1 deeltjes-ppb boor. Eén deeltjes-ppb is één deeltje onzuiverheid per\n109 deeltjes. Een nadeel van het Czochralskiproces is dat voor een goede\nkwaliteit van de siliciumstaven, niet al het vloeibare silicium kan worden\ngekristalliseerd. Dit komt doordat gedurende het proces, de concentratie\nvan de vervuiling in het vloeibare silicium stijgt.",
+      "question_text": "Bereken vanaf welke concentratie in mol L–1 boor in vloeibaar silicium het\ngehalte boor in de siliciumstaaf boven de 1,0 deeltjes-ppb komt.\nDe dichtheid van vast silicium bij de smelttemperatuur bedraagt\n2,2·103 kg m–3.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "omrekening van de dichtheid van silicium naar de molariteit silicium (in zuiver silicium): de dichtheid van Si delen door de molaire massa van Si (via Binas-tabel 99: 28,09 g mol–1)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van de molariteit boor in vast silicium: de molariteit Si delen door 1,0·109",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van de molariteit boor in vloeibaar silicium: de molariteit boor in vast Si delen door K",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juiste berekening leidt tot de uitkomst 6·10–8 (mol L–1).\n  2,2 × 10 3  \n   \n  28,09  \n 1,0 10 ⋅ 9 \n \n  = 1 10 ⋅ - 7 (mol L–1)\n8 10 ⋅ - 1\n5 Inzenden scores\nVerwerk de scores van de eerste vijf kandidaten per examinator in het programma\nWOLF.\nZend de gegevens uiterlijk op 26 mei naar Cito.\nDe normering in het tweede tijdvak wordt mede gebaseerd op door kandidaten behaalde\nscores. Als het tweede tijdvak op uw school wordt afgenomen, zend dan ook van uw\ntweede-tijdvak-kandidaten de deelscores in met behulp van het programma WOLF.\neinde \naanvulling op het correctievoorschrift 2016-1\nscheikunde\nCentraal examen vwo\nTijdvak 1\nCorrectievoorschrift\nAan de secretarissen van het eindexamen van de scholen voor vwo\nBij het centraal examen scheikunde vwo:\nOp pagina 11, bij vraag 9, moet de derde deelscore\nworden vervangen door:\nen\nmoet de volgende opmerking worden toegevoegd:\nOpmerking\nWanneer een onjuist antwoord op vraag 9 het consequente gevolg is van een onjuist antwoord\nop vraag 8, dit niet opnieuw aanrekenen.\nOp pagina 12, bij vraag 10, moet\nIndien de waarde van x niet is berekend met behulp van de gegeven\nreactievergelijking, maar een gekozen waarde ongelijk aan 1 is 4\nworden vervangen door:\nIndien in een overigens juist antwoord de waarde van x niet is berekend met\nbehulp van de gegeven reactievergelijking, maar een gekozen waarde\nongelijk aan 1 is 4\nOp pagina 17, bij vraag 19, moet de opmerking\nWanneer een onjuist antwoord op vraag 20 het consequente gevolg is van een onjuist\nantwoord op vraag 19, dit niet opnieuw aanrekenen.\nworden vervangen door:\nWanneer een onjuist antwoord op vraag 19 het consequente gevolg is van een onjuist\nantwoord op vraag 18, dit niet opnieuw aanrekenen.\nOp pagina 18, bij vraag 20, moet het gehele beoordelingsmodel worden vervangen door:\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 23, moet Een juiste berekening leidt tot de uitkomst 6·10–8 (mol L–1). worden vervangen door: Een juiste berekening leidt tot de uitkomst 1·10–7 (mol L–1). NB a. Als het werk al naar de tweede corrector is gezonden, past de tweede corrector deze aanvulling op het correctievoorschrift toe in zowel de eigen toegekende scores als in de door de eerste corrector toegekende scores en meldt deze wijziging aan de eerste corrector. De tweede corrector vermeldt daarbij dat deze late wijziging een gevolg is van de aanvulling door het CvTE. b. Als eerste en tweede corrector al overeenstemming he",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q9: bij vraag 9, moet de derde deelscore • juiste bijschriften bij alle energieniveaus 1 worden vervangen door: • juiste bijschriften bij de beg",
+    "aanvulling aanvulling.pdf q10: bij vraag 10, moet Indien de waarde van x niet is berekend met behulp van de gegeven reactievergelijking, maar een gekozen waarde ongelijk a",
+    "aanvulling aanvulling.pdf q19: bij vraag 19, moet de opmerking Wanneer een onjuist antwoord op vraag 20 het consequente gevolg is van een onjuist antwoord op vraag 19, dit",
+    "aanvulling aanvulling.pdf q20: bij vraag 20, moet het gehele beoordelingsmodel worden vervangen door: 20 maximumscore 5 Een juist antwoord kan als volgt zijn weergegeven: ",
+    "aanvulling aanvulling.pdf q23: bij vraag 23, moet Een juiste berekening leidt tot de uitkomst 6·10–8 (mol L–1). worden vervangen door: Een juiste berekening leidt tot de u",
+    "aanvulling aanvulling.pdf: scoring/erratum adjustment detected",
+    "aanvulling aanvulling_2.pdf q9: bij vraag 9 moeten altijd 3 scorepunten worden toegekend, ongeacht of er wel of geen antwoord gegeven is, en ongeacht het gegeven antwoord. "
+  ]
+}

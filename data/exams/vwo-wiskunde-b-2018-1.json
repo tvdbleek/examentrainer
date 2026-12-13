@@ -1,0 +1,864 @@
+{
+  "id": "vwo-wiskunde-b-2018-1",
+  "subject": "Wiskunde B",
+  "year": 2018,
+  "period": 1,
+  "title": "VWO Wiskunde B 2018 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 0.9,
+  "max_points": 73,
+  "source_url": "https://www.examenblad.nl/2018/vwo/vakken/exacte-vakken/wiskunde-b-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-b-2018-1-q01",
+      "exam_id": "vwo-wiskunde-b-2018-1",
+      "question_number": 1,
+      "subject": "Wiskunde B",
+      "topic": "Vectoren",
+      "subtopics": [
+        "baan"
+      ],
+      "group_title": "Bewegend punt",
+      "intro_text": "De beweging van een punt P figuur\nwordt gegeven door de volgende y\nbewegingsvergelijkingen:\n x t ( ) =- 1 t 2\n\n y t ( ) = (1 + t ) 2\nA\nIn de figuur is de baan van P\nweergegeven.\nO x\nDe baan van P snijdt de y-as in de oorsprong O en in punt A.\nZie de figuur.",
+      "question_text": "Bereken exact de snelheid waarmee P door punt A gaat.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2018-1/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "( 1 − t 2 = 0 geeft t = − of 1 t = ; ( 1) 1 y − = 0 , dus) bij punt A hoort 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "t = − 2 t t = 2(1 + t )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "  = − 2 en   = 4",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De snelheid is ( ( 2) − 2 + 4 2 = ) 2 5 (of 20 )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "t =\nd x en d y\nd d\n d x   d y \n d t  t = 1  d t  t = 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2018-1-q02",
+      "exam_id": "vwo-wiskunde-b-2018-1",
+      "question_number": 2,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [],
+      "group_title": "Bewegend punt",
+      "intro_text": "Voor elke waarde van t bevindt P zich op de kromme met vergelijking:\n( x + y ) 2 = 4 y",
+      "question_text": "Bewijs dit.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "x + y = − 1 t 2 + + 1 2 t + t 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "x + y = 2(1 + t ) (of x + y = 2 + 2 t )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( x + y ) 2 = 4(1 + t ) 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "4 y = 4(1 + t ) 2 (dus is ( x + y ) 2 = 4 y )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Te bewijzen is (1 - t 2 + (1 + t ) ) 2 2 = 4(1 + t ) 2 (1p)\n(voor elke waarde van t)\n- 1 - t 2 + (1 + t ) 2 = 2 + 2 t (1p)\n- (2 + 2 ) t 2 = 4 + 8 t + 4 t 2 (1p)\n- 4(1 + t ) 2 = 4 + 8 t + 4 t 2 (dus is ( x + y ) 2 = 4 y ) (1p)\nVraag Antwoord Scores\nLijn door de toppen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2018-1-q03",
+      "exam_id": "vwo-wiskunde-b-2018-1",
+      "question_number": 3,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek"
+      ],
+      "group_title": "Lijn door de toppen",
+      "intro_text": "Voor elke waarde van a met a  0 wordt de functie af gegeven door\nf ( ) x = x e a x.\na\nDe afgeleide functie ( ) = e ax + ax e ax.\naf ' wordt gegeven door af ' x\nIn figuur 1 zie je voor een aantal waarden van a de grafiek van af.\n1\nOok is de lijn l met vergelijking y = x weergegeven.\ne\nfiguur 1\ny\nl\nO x\nVoor elke waarde van a met a  0 heeft de grafiek van af precies één\ntop.",
+      "question_text": "Bewijs dat deze top op lijn l ligt.\nDe functie F is gegeven door: a\n1 ax 1 ax\nF ( ) x = x e - e\na a a 2\nF is een primitieve van a af.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2018-1/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "af ' x = ( ) 0 geeft e ax ( 1 + ax ) = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( e ax ≠ 0 ) dus 1 + ax = 0 , dus (voor de x-coördinaat van de top geldt) 1 x = −",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor de y -coördinaat van de top geldt y = f a  −  = − ⋅",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "⋅− (dus de top ligt op lijn l)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "a\n 1  1 e - 1\n a  a\nDit is gelijk aan 1 1\ne a\nof\n- af ' x = ( ) 0 geeft e ax ( 1 + ax ) = 0 (1p)\n- ( e ax ≠ 0 ) dus 1 + ax = 0, dus (voor de x-coördinaat van de top geldt)\n1\nx = - 1\na\n1 1\n- Uit x = - volgt a = - (1p)\na x\n-⋅ 1 x\nx 1\n- Invullen in af geeft y = x e = x (dus de top ligt op lijn l) (1p)\ne\nof\n1 ax = 1\n- af ( ) x = x geeft e ( x = 0 voldoet niet) (1p)\ne e\n1\n- Dus ax = -, dus 1 x = - (1p)\na\na ⋅- 1 a ⋅- 1\n 1  a 1 a\n- af '  -  = e + a ⋅- e (1p)\n a  a\n- Dit is gelijk aan e - 1 - e - 1 = 0 (dus de top ligt op lijn l) (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2018-1-q04",
+      "exam_id": "vwo-wiskunde-b-2018-1",
+      "question_number": 4,
+      "subject": "Wiskunde B",
+      "topic": "Differentiaalrekening",
+      "subtopics": [
+        "afgeleide",
+        "maximum",
+        "kettingregel"
+      ],
+      "group_title": "Lijn door de toppen",
+      "intro_text": null,
+      "question_text": "Bewijs dat F inderdaad een primitieve van a af is.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(Er moet gelden: F ' x ( ) = f ( ) x ;) de afgeleide van eax is eax a ×",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De afgeleide van is e × a = e",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Toepassen van de productregel geeft F ' x a ( ) = e + x a × e - e = x e a a a ( = af ( ) x )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "a a\n1 eax 1 ax 1 ax\na 2 a 2 a\n1 ax 1 ax 1 ax ax\nOpmerking\nAls een kandidaat bij het differentiëren de kettingregel beide keren niet of niet correct heeft\ntoegepast, dan geen scorepunten toekennen voor het eerste en tweede antwoordelement.\nIk verzoek u dit bericht door te geven aan de correctoren wiskunde B vwo.\nNamens het College voor Toetsen en Examens,\ndrs. P.J.J. Hendrikse,\nvoorzitter\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 4 moet het gegeven antwoord geschrapt worden. Het gehele antwoord moet vervangen worden door: 4 maximumscore 3 • (Er moet gelden: ( ) ( ) a a F ' x f x =;) de afgeleide van eax is eax a × 1 • De afgeleide van 2 1 eax a is 2 1 1 e e ax ax a a a × = 1 • Toepassen van de productregel geeft 1 1 1 ( ) e e e e ax ax ax ax a F ' x x a x a a a = + × - = ( ( ) af x = ) 1 Opmerking Als een kandidaat bij het differentiëren de kettingregel beide keren niet of niet correct heeft toegepast, dan geen scorepunten toekennen voor het eerste en tweede antwoordelement.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2018-1-q05",
+      "exam_id": "vwo-wiskunde-b-2018-1",
+      "question_number": 5,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "grafiek",
+        "snijpunt"
+      ],
+      "group_title": "Lijn door de toppen",
+      "intro_text": "Voor 1f geldt f x 1( ) = x ex. In figuur 2 is de grafiek van 1f getekend, en ook\nlijn l. Het vlakdeel tussen lijn l en de grafiek van 1f is grijs gemaakt.\nfiguur 2\ny\nf1 l\nO x",
+      "question_text": "Bereken exact de oppervlakte van het grijze vlakdeel.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2018-1/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "x e = x geeft x = 0 of e = e , dus x = 0 of x = − 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde oppervlakte is gelijk aan ∫ x − x e x d x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "e x is 2e x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "x − x e is x − x e + e",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oppervlakte is gelijk aan 1 − − ( = − 1 )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "x 1 x - 1\ne\n0  1 \n \n-  e \n1\nEen primitieve van 1 1 2\nEen primitieve van 1 x 1 2 x x\ne 2e\n1 2 5\n2e e 2e\nof\nx 1 x - 1\n- x e = x geeft x = 0 of e = e, dus x = 0 of x = - 1 (1p)\ne\n0\n- De gevraagde oppervlakte is gelijk aan het verschil van -∫ x e d x x en de\n- 1\noppervlakte van driehoek OPQ met P het snijpunt van l en de grafiek\nvan 1f en Q de loodrechte projectie van P op de x-as 1\n1\n- ( f - 1 ( 1) = -, dus) de gevraagde oppervlakte is gelijk aan\ne\n0 1 1\n- ∫ x e d x x - ⋅⋅ 1 1\n- 2 e\n1\n- Een primitieve van ex x is e x x - e x, dus de gevraagde oppervlakte is\nx x 0 1 1\ngelijk aan -  x e - e  - ⋅⋅ 1 1\n  - 1 2 e\n2 1 5\n- De oppervlakte is gelijk aan 1 - - ( = - 1 ) (1p)\ne 2e 2e\nVraag Antwoord Scores\nZwaartepunt en rakende cirkels",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2018-1-q06",
+      "exam_id": "vwo-wiskunde-b-2018-1",
+      "question_number": 6,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "middelpunt",
+        "straal"
+      ],
+      "group_title": "Zwaartepunt en rakende cirkels",
+      "intro_text": "Gegeven is cirkel c met middelpunt M (14, 8) en straal 10. Deze cirkel\nsnijdt de x-as in de punten A en B met x  x. Zie figuur 1.\nA B\nIn A bevindt zich een puntmassa met massa 3, in B een puntmassa met\nmassa 1 en in M een puntmassa met massa 2.\nfiguur 1\ny\nc\nM\nA B\nO x",
+      "question_text": "Bereken exact de coördinaten van het zwaartepunt van deze drie\npuntmassa’s.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2018-1/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een vergelijking van c is ( x − 14 ) 2 + ( y − 8 ) 2 = 10 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De vergelijking ( x − 14 ) 2 + ( 0 − 8 ) 2 = 10 2 moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Uit ( x − 14 ) 2 = 36 volgt voor A: x = 8 en voor B: x = 20",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor het zwaartepunt Z geldt OZ = 3 ⋅  + 1 ⋅   + 2 ⋅  ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De coördinaten zijn ( 12, 2 2 )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "  8  20   14 \n6  0 6  0  6  8 \n3\nof\n- AP 2 + PM 2 = AM 2, waarbij P de loodrechte projectie van M op de\nx-as is 1\n- Dus AP + 2 8 2 = 10 2, waaruit volgt AP ( = BP ) = 6 (1p)\n- Hieruit volgt voor A: x ( = 14 -) 6 = en voor B: x ( 8 = 14 + 6 ) = 20 (1p)\n  8  20   14 \n- Voor het zwaartepunt Z geldt OZ = 3 ⋅  + 1 ⋅   + 2 ⋅   (1p)\n6  0 6  0  6  8 \n- De coördinaten zijn ( 12, 2 2 ) (1p)\n3\nof\n- PM = 8 en AM = 10, waarbij P de loodrechte projectie van M op de\nx-as is; dus driehoek APM is een 3-4-5-driehoek 1\n- Hieruit volgt AP ( = BP ) = 6 (1p)\n- Hieruit volgt voor A: x ( = 14 -) 6 = en voor B: x ( 8 = 14 + 6 ) = 20 (1p)\n  8  20   14 \n- Voor het zwaartepunt Z geldt OZ = 3 ⋅  + 1 ⋅   + 2 ⋅   (1p)\n6  0 6  0  6  8 \n- De coördinaten zijn ( 12, 2 2 ) (1p)\n3\nOpmerkingen\n- De vectoren mogen ook genoteerd worden als (8, 0), (20, 0) en (14, 8).\n 12 \n- Als het eindantwoord genoteerd wordt als  2 , voor deze vraag\n 2 3 \nmaximaal 4 scorepunten toekennen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2018-1-q07",
+      "exam_id": "vwo-wiskunde-b-2018-1",
+      "question_number": 7,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "middelpunt",
+        "straal"
+      ],
+      "group_title": "Zwaartepunt en rakende cirkels",
+      "intro_text": "De cirkel d met middelpunt N raakt de y-as in de oorsprong O en raakt\ncirkel c zoals weergegeven in figuur 2. Deze figuur staat ook op de\nuitwerkbijlage.\nfiguur 2\ny\nc\nM\nO N x\nd",
+      "question_text": "Bereken exact de straal van cirkel d. Je kunt hierbij gebruikmaken van de\nfiguur op de uitwerkbijlage.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2018-1/fig-p06-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-b-2018-1/worksheet-q07.png",
+      "rubric": [
+        {
+          "criterion": "MN = r + 10 , waarbij r de straal van cirkel d is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "NP = 14 −, waarbij P de loodrechte projectie van M op de x-as is r",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "MP = 8 , dus geldt ( 14 − r ) 2 + 8 2 = ( r + 10 ) 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Herleiden tot een lineaire vergelijking als 260 − 28 r = 20 r + 100",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Oplossen geeft straal 3 1",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "3\nMaxima en minima",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2018-1-q08",
+      "exam_id": "vwo-wiskunde-b-2018-1",
+      "question_number": 8,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek"
+      ],
+      "group_title": "Maxima en minima",
+      "intro_text": "De functie f wordt gegeven door f x ( ) = 6sin( ) x - cos(2 ) x.\nDe grafiek van f heeft oneindig veel toppen.",
+      "question_text": "Bereken exact de x-coördinaten van alle toppen van de grafiek van f.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "f ' x ( ) = 6cos( ) x + 2sin(2 ) x",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "2sin(2 ) x = 4sin( )cos( ) x x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "f ' x = ( ) 0 geeft 2cos( ) (3 x ⋅ + 2sin( )) x = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "3 + 2sin( ) x = 0 geeft sin( ) x = − 1 1 ; deze vergelijking heeft geen 2 oplossingen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "cos( ) x = 0 geeft x = 1 π + k ⋅π (met k geheel)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2\nOpmerking\nAls een kandidaat bij het differentiëren de kettingregel niet of niet correct\nheeft toegepast, voor deze vraag maximaal 4 scorepunten toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2018-1-q09",
+      "exam_id": "vwo-wiskunde-b-2018-1",
+      "question_number": 9,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "sin",
+        "tan"
+      ],
+      "group_title": "Maxima en minima",
+      "intro_text": "Een van de toppen is het punt P 1 1 -, 5 .\n2\nDe grafiek van f is symmetrisch ten opzichte van de verticale lijn door P.\nBoven P wordt een horizontaal lijnstuk van lengte 2 geplaatst, waarvan de\neindpunten op de grafiek van f liggen. Zie de figuur.\nfiguur\ny\nx = 1 ϖ 1 _\n2\nO x\nP",
+      "question_text": "Bereken de afstand van P tot het horizontale lijnstuk. Rond je\neindantwoord af op twee decimalen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2018-1/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het lijnstuk zit op hoogte f (1 1 π − 1) (of f (1 1 π + 1) )",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "f (1 1 π − 1) = − 3,657...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( 3,657... − −−= 5 1,342... dus) de gevraagde afstand is 1,34",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 2\n2\nof\n- De vergelijking f x ( ) = f x ( + 2) (of f x ( ) = f x ( - 2) ) moet worden\nopgelost 1\n- Beschrijven hoe de vergelijking f x ( ) = f x ( + 2) kan worden opgelost (1p)\n- Dat geeft ( x = 3,712... met) y = - 3,657... (andere oplossingen voldoen\nniet) 1\n- ( 3,657... - --= 5 1,342... dus) de gevraagde afstand is 1,34 (1p)\nOpmerking\nVoor het eerste antwoordelement van het eerste alternatief uitsluitend\n0 of 2 scorepunten toekennen.\nVraag Antwoord Scores\nSheffield Winter Garden",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2018-1-q10",
+      "exam_id": "vwo-wiskunde-b-2018-1",
+      "question_number": 10,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek"
+      ],
+      "group_title": "Sheffield Winter Garden",
+      "intro_text": "Voor elke waarde van k met k  0 wordt de functie kf gegeven door:\n1 kx - kx\nkf ( ) x = (e + e )\n2 k\nDe grafiek van kf wordt een kettinglijn genoemd.\nOp de grafiek van kf worden twee punten P en Q met gelijke y-coördinaat\ngekozen. De lengte van het deel van de kettinglijn tussen P en Q noemen\nwe l. De top T van de kettinglijn ligt op de y-as. De afstand van T tot de\nhorizontale lijn PQ noemen we d. Zie figuur 1.\n8 d\nEr geldt: k = figuur 1\nl 2 - 4 d 2\ny\nP Q\nIn figuur 1 is voor k = 0,7, x =- en 3\nP\nx Q = 3 het bijbehorende deel van de kettinglijn\ngetekend.\nd",
+      "question_text": "Bereken voor de situatie van figuur 1 de lengte\nvan het deel van de kettinglijn tussen P en Q. f0,7\nRond je eindantwoord af op twee decimalen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2018-1/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "d = f 0,7 (3) − f 0,7 (0)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "d = 4,49...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De vergelijking 0,7 = moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(Dit geeft l = 11,491... dus) de gevraagde lengte is 11,49",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "8 4,49... ⋅\nl 2 -⋅ 4 4,49... 2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2018-1-q11",
+      "exam_id": "vwo-wiskunde-b-2018-1",
+      "question_number": 11,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "logaritme"
+      ],
+      "group_title": "Sheffield Winter Garden",
+      "intro_text": "T\n-3 O 3 x\nAls het deel van de grafiek van kf foto\ntussen P en Q wordt gespiegeld in\nde x-as en vervolgens omhoog wordt\ngeschoven, ontstaat een boog.\nBij de bouw van de Sheffield Winter\nGarden, een in 2003 geopende\nplantenkas, is gebruikgemaakt van\ndergelijke bogen. Zie de foto.\nDe ontwerpers hebben een tekening figuur 2\ngemaakt van het vooraanzicht van het\ngebouw. Dit vooraanzicht bestaat uit\nacht bogen. Zie figuur 2. In de rest van\ndeze opgave kijken we naar de\ngrootste boog. Deze boog is in figuur 2\ndikker gedrukt.\nVoor de grootste boog in deze tekening geldt:\n- de lengte van de boog is 49,63 meter;\n- het hoogste punt van de boog bevindt zich 20,51 meter boven de\ngrond.\nBij deze grootste boog gaan we een functievoorschrift opstellen.\nWe kiezen daartoe een assenstelsel waarbij de x-as door de onderste\npunten van de boog gaat en de top van de boog op de y-as ligt.\nDe eenheden langs de assen zijn meters.\nIn dit assenstelsel wordt de boog weergegeven door de grafiek van een\nfunctie h.\nDe grafiek van deze functie h ontstaat door de grafiek van een functie kf\nte spiegelen in de x-as en de beeldgrafiek vervolgens omhoog te\nschuiven.\nEr is precies één waarde van k waarvoor de beeldgrafiek de juiste lengte\nen hoogte heeft.",
+      "question_text": "Stel een functievoorschrift op van h. Rond de getallen in je eindantwoord\naf op twee decimalen.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2018-1/fig-p09-01.png",
+        "/exam-assets/vwo-wiskunde-b-2018-1/fig-p09-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "h x ( ) = − f k ( ) x + (voor een zekere waarde van c) c",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "k = ( = 0,21... )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Bij de beeldgrafiek van de grafiek van f 0,21... na spiegeling in de x-as hoort de functie g x ( ) = − 2,37...(e 0,21... x + e − 0,21... x ) 1 0,21... x − 0,21... x (of g x ( ) = − (e + e ) )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "g (0) = − 4,75...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De top ligt op hoogte 20,51, dus een functievoorschrift van h is h x ( ) = 25,27 − 2,38(e 0,21 x + e − 0,21 x )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "8 20,51 ⋅\n49,63 2 -⋅ 4 20,51 2\n2 0,21... ⋅\n(of een gelijkwaardige uitdrukking)\nOpmerking\nAls in het eindantwoord ook e op twee decimalen (correct) wordt afgerond,\nhiervoor geen scorepunten in mindering brengen.\nVraag Antwoord Scores\nNatuurlijke logaritme van de wortel",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2018-1-q12",
+      "exam_id": "vwo-wiskunde-b-2018-1",
+      "question_number": 12,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "inverse"
+      ],
+      "group_title": "Natuurlijke logaritme van de wortel",
+      "intro_text": "De functie f wordt gegeven door f x ( ) = ln  x .\nDeze functie heeft een inverse functie f inv. Er geldt: f inv ( ) x = e x 2.",
+      "question_text": "Bewijs dat inderdaad geldt f inv ( ) x = e x 2.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2018-1/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(Voor een punt ( ,x y op de grafiek van ) f inv geldt) x = ln ( y )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus ex = y",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt f inv( ) x = ( ) ex , dus f ( ) x = e x",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 inv 2\nof\n- (Voor een punt (,x y op de grafiek van ) f inv geldt) x = ln ( y ) (1p)\n- ( x = ln ( y 1 2 ), dus) x = 1 ( ) y, dus 2 x = ln ( ) y (1p)\n2 ln\n- Hieruit volgt f inv ( ) x = e x 2 (1p)\nof\n- f is de samengestelde functie van y = x en y = ln( ) x (1p)\n- f inv is dus de samengestelde functie van y = ex en y = x 2 (1p)\n2 inv 2\n- Hieruit volgt f inv( ) x = ( ) ex, dus f ( ) x = e x (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2018-1-q13",
+      "exam_id": "vwo-wiskunde-b-2018-1",
+      "question_number": 13,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "logaritme"
+      ],
+      "group_title": "Natuurlijke logaritme van de wortel",
+      "intro_text": "De grafiek van f inv wordt ten opzichte van de x-as met factor 1\n2\nvermenigvuldigd. Zo ontstaat de grafiek van de functie g.\nElke verticale lijn rechts van de y-as snijdt de grafiek van f in één punt en\nde grafiek van g in één punt. Het lijnstuk tussen deze twee punten heeft\neen lengte die afhangt van de plaats van de verticale lijn. Zie de figuur.\nfiguur\ny\ng\nf\nO x",
+      "question_text": "Bereken de minimale lengte van het lijnstuk. Rond je eindantwoord af op\ndrie decimalen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2018-1/fig-p10-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De lengte van het lijnstuk is g x ( ) − f x ( )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "g x = ( ) 1 ⋅ e x 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe het minimum van g x ( ) − f x ( ) berekend kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De minimale lengte van het lijnstuk is 1,512",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2018-1-q14",
+      "exam_id": "vwo-wiskunde-b-2018-1",
+      "question_number": 14,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "logaritme"
+      ],
+      "group_title": "Natuurlijke logaritme van de wortel",
+      "intro_text": "De functie h wordt gegeven door:\nln  x \nh x ( ) =\nln( ) x\nDe grafiek van h heeft rechts van de y-as één perforatie.",
+      "question_text": "Bereken exact de coördinaten van deze perforatie.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het bepalen van de x-coördinaat van de perforatie: uit ln( ) x = 0 volgt x = (en er geldt 1 ln ( 1 ) = 0 ) of: uit ln ( x = ) 0 volgt x = (en er geldt 1 ln 1 ( ) = 0 ) of: uit ln( ) x = 0 en ln ( x = ) 0 volgt x = 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er geldt ln ( x 1 2 ) = 1 ln ( ) x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(Voor x ≠ en 1 x > 0 ) geldt ( ) h x ( = ) = 2 = 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De coördinaten van de perforatie zijn dus ( 1, 1 )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2\nln ( x 1 2 ) 1\nln ( ) x\nln ( ) x ln ( ) x 2\n2\nVraag Antwoord Scores\nVierkant onder grafiek",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2018-1-q15",
+      "exam_id": "vwo-wiskunde-b-2018-1",
+      "question_number": 15,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek"
+      ],
+      "group_title": "Vierkant onder grafiek",
+      "intro_text": "1\nVoor x  0 wordt de functie f gegeven door f x ( ) =.\nx\nIn de figuur is de grafiek van f getekend. Onder de grafiek is een vierkant\ngetekend met twee zijden evenwijdig aan de x-as en twee zijden\nevenwijdig aan de y-as.\nfiguur\ny\nf\nO 1 x\nHet vierkant heeft linksonder hoekpunt (1, 0). Het hoekpunt rechtsboven\nligt op de grafiek van f.",
+      "question_text": "Bereken exact de lengte van de zijde van het vierkant.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2018-1/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er moet gelden f (1 + p ) = p , met p de lengte van de zijde van het vierkant",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "1 = p geeft p 2 + p −= 1 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft p = −± 1 1 4 +",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De lengte van de zijde is − 1 + 1 5 (of −+ 1 5 ) ( − 1 − 1 5 voldoet niet)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "1 p +\n2\n2 2 2 2 2\nof\n- Er moet gelden f q ( ) = q -, met q de x-coördinaat van het hoekpunt 1\nrechtsonder 1\n- 1 = q - geeft 1 q 2 - q -= 1 0 (1p)\nq\n- Dit geeft q = 1 ± 1 4 + (1p)\n2\n- q -= 1 1 ± 1 4 + -, dus de lengte van de zijde is 1 - 1 + 1 5 (of -+ 1 5 )\n2 2 2 2\n( - 1 - 1 5 voldoet niet) 1\n2 2\nof\n- De diagonaal van het vierkant door het hoekpunt rechtsboven ligt op de\nlijn met vergelijking y = x - 1 1\n- Voor de x-coördinaat van het hoekpunt rechtsboven geldt x -= 1 1,\nx\nofwel x 2 - x -= 1 0 1\n- Dit geeft x = 1 ± 1 4 + (1p)\n2\n- x -= 1 1 ± 1 4 + -, dus de lengte van de zijde is 1 - 1 + 1 5 (of -+ 1 5 )\n2 2 2 2\n( - 1 - 1 5 voldoet niet) 1\n2 2\nVraag Antwoord Scores\nTwee vierkanten op een kwartcirkel",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2018-1-q16",
+      "exam_id": "vwo-wiskunde-b-2018-1",
+      "question_number": 16,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "middelpunt",
+        "lijnstuk"
+      ],
+      "group_title": "Twee vierkanten op een kwartcirkel",
+      "intro_text": "Gegeven zijn de punten A(1, 0) en B(0,1). Punt C bevindt zich op de\nkwartcirkel door A en B met middelpunt O(0, 0). Op de lijnstukken AC en\nBC worden twee vierkanten ADEC en BCFG getekend. Zie figuur 1.\nfiguur 1\ny G\nF E\nB\nC\nD\nt\nO A x\nDe grootte van hoek AOC (in radialen) noemen we t, met 0  t 1 π.\n2\nPunt C heeft dus coördinaten (cos( ), sin( )) t t.\nEr is een waarde van t waarvoor de oppervlakte van vierkant ADEC twee\nkeer zo groot is als de oppervlakte van vierkant BCFG.",
+      "question_text": "Bereken deze waarde van t. Rond je eindantwoord af op twee decimalen.\n\nIn figuur 2 is de situatie van figuur 1 uitgebreid met vector OF.\nDeze figuur staat vergroot op de uitwerkbijlage.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2018-1/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er moet gelden AC 2 = 2 ⋅ BC 2 (of AC = 2 ⋅ BC )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "AC 2 = (1 cos( )) − t 2 + (sin( )) t 2 (of een gelijkwaardige uitdrukking, zoals 2 − 2cos( )t )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "BC 2 = (cos( )) t 2 + (1 sin( )) − t 2 (of een gelijkwaardige uitdrukking, zoals 2 − 2sin( )t )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe de vergelijking (1 cos( )) − t 2 + (sin( )) t 2 = 2((cos( )) t 2 + (1 sin( )) ) − t 2 (voor 0 < < t 1 π) 2 opgelost kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "t ≈ 0,93",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Er moet gelden AC 2 = 2 ⋅ BC 2 (of AC = 2 ⋅ BC ) (1p)\n- AC 2 = + -⋅⋅⋅ 1 1 2 1 1 cos( ) t = 2 - 2cos( ) t (1p)\n- BC 2 = + -⋅⋅⋅ 1 1 2 1 1 cos( 1 π - t ) = 2 - 2cos( 1 π - t ) (1p)\n2 2\n- Beschrijven hoe de vergelijking 2 - 2cos( ) t = 2 (2 ⋅ - 2cos( 1 π - t )) (voor\n2\n0 < < t 1 π) opgelost kan worden 1\n2\n- t ≈ 0,93 (1p)\nof\n- Er moet gelden AC 2 = 2 ⋅ BC 2 (of AC = 2 ⋅ BC ) (1p)\n1 AC\n- sin( 1 t ) = 2, ofwel sin( 1 )t = 1 AC, dus AC = 2sin( 1 t ) (1p)\n2 OC 2 2 2\n1 BC\n- sin( 1 ∠ BOC ) = 2, ofwel sin( ( 1 1 π - t )) = 1 BC, dus\n2 OC 2 2 2\nBC = 2sin( 1 π - 1 t ) 1\n4 2\n- Beschrijven hoe de vergelijking (2sin( 1 t )) 2 = 2 (2sin( ⋅ 1 π - 1 t )) 2 (voor\n2 4 2\n0 < < t 1 π) opgelost kan worden 1\n2\n- t ≈ 0,93 (1p)\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2018-1-q17",
+      "exam_id": "vwo-wiskunde-b-2018-1",
+      "question_number": 17,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "sin",
+        "cos"
+      ],
+      "group_title": "Twee vierkanten op een kwartcirkel",
+      "intro_text": "figuur 2\ny G\nF\nE\nB\nC\nD\nt\nO A x\n  1 sin( ) - t + cos( ) t \nVoor elke waarde van t met 0  t 1 π geldt: OF = \n2 sin( ) t + cos( ) t\n ",
+      "question_text": "Bewijs dit. Je kunt hierbij gebruikmaken van de figuur op de\nuitwerkbijlage.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2018-1/fig-p12-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-b-2018-1/worksheet-q17.png",
+      "rubric": [
+        {
+          "criterion": "OF = OC + CF",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "CB = OB − OC =  −   =  ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( CF is het beeld van CB bij een rotatie over 90 − ° , dus)   1 sin( ) − t  CF =  ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "OF =   +   =  ",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "  \n    0  cos( ) t   - cos( ) t \n 1  sin( ) t   1 sin( ) - t \n \n cos( ) t \n  cos( ) t   1 sin( ) - t   1 sin( ) - t + cos( ) t \n sin( ) t   cos( ) t   sin( ) t + cos( ) t \nof\n- x F = x C + ( x F - x C ) = x C + ( y B - y C ) (1p)\n- x F = cos( ) 1 sin( ) t + - t (1p)\n- y F = y C + ( y F - y C ) = y C + ( x C - x B ) (1p)\n\n- y F = sin( ) t + cos( ) t (dus de formule voor OF is juist) (1p)\n5 Aanleveren scores\nVerwerk de scores van de alfabetisch eerste vijf kandidaten per examinator in de\napplicatie Wolf. Accordeer deze gegevens voor Cito uiterlijk op 23 mei. Meteen\naansluitend op deze datum start Cito met de analyse van de examens.\nOok na 23 mei kunt u nog tot en met 12 juni gegevens voor Cito accorderen. Deze\ngegevens worden niet meer meegenomen in hierboven genoemde analyses, maar\nworden wel meegenomen bij het genereren van de groepsrapportage.\nNa accordering voor Cito kunt u in de webbased versie van Wolf de gegevens nog\nwijzigen om ze vervolgens vrij te geven voor het overleg met de externe corrector.\nDeze optie is relevant als u Wolf ook gebruikt voor uitwisseling van de gegevens met de\nexterne corrector.\ntweede tijdvak\nOok in het tweede tijdvak wordt de normering mede gebaseerd op door kandidaten\nbehaalde scores. Wissel te zijner tijd ook voor al uw tweede-tijdvak-kandidaten de\nscores uit met Cito via Wolf. Dit geldt niet voor de aangewezen vakken.\neinde \naanvulling op het correctievoorschrift 2018-1\nwiskunde B vwo\nCentraal examen vwo\nTijdvak 1\nCorrectievoorschrift\nAan de secretarissen van het eindexamen van de scholen voor vwo,\nBij het centraal examen wiskunde B vwo:\nOp pagina 6, bij vraag 4 moet het gegeven antwoord geschrapt worden. Het gehele\nantwoord moet vervangen worden door:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q4: bij vraag 4 moet het gegeven antwoord geschrapt worden. Het gehele antwoord moet vervangen worden door: 4 maximumscore 3 • (Er moet gelden: ",
+    "aanvulling aanvulling.pdf: scoring/erratum adjustment detected"
+  ]
+}

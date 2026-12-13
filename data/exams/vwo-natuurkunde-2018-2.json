@@ -1,0 +1,1103 @@
+{
+  "id": "vwo-natuurkunde-2018-2",
+  "subject": "Natuurkunde",
+  "year": 2018,
+  "period": 2,
+  "title": "VWO Natuurkunde 2018 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 1.0,
+  "max_points": 76,
+  "source_url": "https://www.examenblad.nl/2018/vwo/vakken/exacte-vakken/natuurkunde-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-natuurkunde-2018-2-q01",
+      "exam_id": "vwo-natuurkunde-2018-2",
+      "question_number": 1,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "energie",
+        "massa",
+        "vermogen"
+      ],
+      "group_title": "Mechanische doping",
+      "intro_text": "Begin 2016 werd in de wielrennerij ‘mechanische doping’ ontdekt: in het\nframe van een racefiets zaten een elektromotortje en een accu verborgen.\nZie figuur 1.\nfiguur 1\nelektromotor\nschakelaartje\ntrapas\nHet motortje is via tandwielen met de trapas verbonden. Het kan aangezet\nworden met een schakelaartje aan het stuur.\nHet elektromotortje moet minstens figuur 2\neen half uur lang een vermogen\nAccu\nvan 250 W leveren.\nStel dat het rendement van het Spanning per cel (V) 3,6-3,7\nelektromotortje 80% is. Energiedichtheid (Wh kg- 1) 190\nIn figuur 2 staat een tabel met Dichtheid (103 kg m- 3) 3,0\ngegevens van de accu.",
+      "question_text": "Bereken met behulp van gegevens in de tabel het minimale volume van\nde accu.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2018-2/fig-p03-04.png",
+        "/exam-assets/vwo-natuurkunde-2018-2/fig-p03-01.png",
+        "/exam-assets/vwo-natuurkunde-2018-2/fig-p03-02.png",
+        "/exam-assets/vwo-natuurkunde-2018-2/fig-p03-03.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat E = Pt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "in rekening brengen van het rendement",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat m =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van ρ =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: V = 2,7 10 ⋅ - 4 m 3\nvoorbeeld van een berekening:\nEr geldt: E nuttig = Pt = 250 0,5 ⋅ = 125 Wh.\nE nuttig 125\nDus geldt: E in = = = 156 Wh.\nη 0,80\nDe batterij heeft een energiedichtheid van 190 Wh kg-1.\n156\nDus geldt voor de massa van de batterij: m = = 0,822 kg.\n190\nm 0,822 - 4 3 3\nDus geldt voor het volume: V = = = 2,7 10 ⋅ m = 0,27 dm.\nρ 3,0 10 ⋅ 3\nEnergie\nEnergiedichtheid\nm\nV\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-2-q02",
+      "exam_id": "vwo-natuurkunde-2018-2",
+      "question_number": 2,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "golflengte",
+        "veer"
+      ],
+      "group_title": "Mechanische doping",
+      "intro_text": "Om erachter te komen figuur 3\nwie gebruikmaakt van\ndeze mechanische\ndoping maakt men tijdens\nde race met een\nthermografische camera\neen opname. Zie figuur 3.\nDaarin is bij de pijl te\nzien dat in het frame iets\nzit dat net zo warm is als\nde kuiten van de\nwielrenner.",
+      "question_text": "Leg met behulp van een berekening en met Tabel 19B van Binas of\nTabel 5.1.c van Sciencedata uit voor welke soort straling deze camera\ngevoelig is.\nEen andere manier om sneller vooruit te komen is met behulp van\nelektromagneten. In de velg van een kunststof achterwiel zijn\n24 elektromagneten weggewerkt. Zie figuur 4.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2018-2/fig-p03-05.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "schatten van de temperatuur tussen 293 K en 315 K",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van de wet van Wien",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening en het antwoord",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nEr geldt: λ max T = k W. De temperatuur van de kuit zal ongeveer 300 K zijn.\nDus geldt voor de maximale golflengte:\nk 2,90 10 ⋅ - 3\nλ = w → λ = = 9,7 10 ⋅ - 6 m.\nmax T max 3,0 10 ⋅ 2\nDit is infrarood. (Hiervoor is de camera gevoelig.)\nOpmerkingen\n- In deze vraag significantie uiteraard niet aanrekenen.\n- Bij het derde scorepunt ‘warmtestraling’ goed rekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-2-q03",
+      "exam_id": "vwo-natuurkunde-2018-2",
+      "question_number": 3,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "stroomsterkte",
+        "weerstand"
+      ],
+      "group_title": "Mechanische doping",
+      "intro_text": "figuur 4\nDe elektromagneten staan in serie en zijn aangesloten op de batterij in de\nvelg, die een spanning van 1,5 V levert. De batterij heeft een capaciteit\nvan 2,3 Ah. (Dit houdt in dat de volledig opgeladen batterij gedurende\n1,0 uur een stroom van 2,3 A kan leveren, of gedurende 2,0 uur een\nstroom van 1,15 A, enzovoort.)\nDe elektromagneten bestaan uit koperdraad met een diameter van\n0,50 mm. In elke elektromagneet is 3,0 m koperdraad gebruikt.",
+      "question_text": "Bereken hoe lang de elektromagneten werken op de batterij als die in het\nbegin volledig opgeladen is. (Verwaarloos de lengte van de draden tussen\nde elektromagneten.)",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2018-2/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van R = ρ  met ρ = 16,8 10 ⋅ − 9 Ω m",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van A = 1 π d 2 of van A = π r 2 met r = 1 d",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van I =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat t =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: t = 9,4 h\nvoorbeeld van een berekening:\nVoor de weerstand van één elektromagneet geldt:\n - 9 3,0\nR = ρ = 16,8 10 ⋅ = 0,257. Ω\nA π (0,25 10 ⋅ - 3 2 )\nDus geldt voor de totale weerstand: R totaal = 24 0,257 ⋅ = 6,16. Ω\nU 1,5\nVoor de stroomsterkte geldt: I = = = 0,243 A.\nR 6,16\nC 2,3\nDus geldt voor de gebruikstijd: t = = = 9,4 h.\nI 0,243\nA\n4 2\nU\nR\nC\nI\nOpmerking\nDe waarde 16,8 10 ⋅ - 9 Ω m zoals gebruikt voor de soortelijke weerstand\nstaat in ScienceData. Als de kandidaat in plaats daarvan 17 10 ⋅ - 9 Ω m heeft\ngebruikt zoals gegeven in Binas, dit uiteraard goed rekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-2-q04",
+      "exam_id": "vwo-natuurkunde-2018-2",
+      "question_number": 4,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "magnetisch",
+        "inductie",
+        "spoel"
+      ],
+      "group_title": "Mechanische doping",
+      "intro_text": "In de buizen van het frame (zie figuur 4) zijn de spoelen K en L\nverborgen. Spoel K vangt het magneetveld op van de elektromagneten.\nOp grond van het signaal van spoel K zorgt het computertje ervoor dat\nspoel L iedere keer op het juiste moment een stroomstoot krijgt, zodat de\nelektromagneet in de velg bij spoel L een zetje krijgt.",
+      "question_text": "Hoe heet het verschijnsel waardoor in spoel K een signaal opgewekt\nwordt?\nIn figuur 5 staan twee elektromagneten uit de velg samen met spoel L\nafgebeeld met de veldlijnen van de elektromagneten. De pijl rechts geeft\nde bewegingsrichting van de spoelen in het wiel aan. Figuur 5 staat ook\nop de uitwerkbijlage.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "antwoord: (elektromagnetische) inductie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "antwoord: (elektromagnetische) inductie\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-2-q05",
+      "exam_id": "vwo-natuurkunde-2018-2",
+      "question_number": 5,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "magnetisch",
+        "spoel",
+        "veld"
+      ],
+      "group_title": "Mechanische doping",
+      "intro_text": "figuur 5\nN\nZ A\nspoel L bewegings-\nrichting\nC\nN B\nZ",
+      "question_text": "Voer de volgende opdrachten uit:\n- Geef in de figuur op de uitwerkbijlage in de punten A, B en C met een\npijl de richting van de magnetische veldlijnen aan.\n- Geef in de figuur op de uitwerkbijlage met een pijl de stroomrichting in\nspoel L aan.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2018-2/fig-p05-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2018-2/worksheet-q05.png",
+      "rubric": [
+        {
+          "criterion": "juiste richting van de pijl in punt A",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "juiste richting van de pijl in punt B",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "juiste richting van de pijl in punt C",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "stroomrichting in spoel L consequent aan de richting in C",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-2-q06",
+      "exam_id": "vwo-natuurkunde-2018-2",
+      "question_number": 6,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spoel",
+        "veld"
+      ],
+      "group_title": "Mechanische doping",
+      "intro_text": null,
+      "question_text": "Leg uit waarom de frequentie waarmee spoel L stroomstoten krijgt\naangepast moet kunnen worden.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de spoel alleen een magneetveld moet geven bij een bepaalde stand van de elektromagneten",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat bij een grotere / kleinere snelheid de stroom in spoel L sneller / langzamer aan en uit moet gaan",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nSpoel L moet een magneetveld geven op het moment dat de tussenruimte\nter hoogte van de spoel is, op andere momenten moet er geen magneetveld\nzijn. Dus bij een grotere / kleinere snelheid moet de stroom sneller /\nlangzamer aan- en uitgaan (en moet de frequentie dus aangepast worden).\nGravitron",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-2-q07",
+      "exam_id": "vwo-natuurkunde-2018-2",
+      "question_number": 7,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "wrijving",
+        "massa"
+      ],
+      "group_title": "Gravitron",
+      "intro_text": "Figuur 1 toont de kermisattractie Gravitron. Hierbij nemen de passagiers\nplaats in een soort ton die gaat draaien. De passagiers blijven vanaf een\nbepaald toerental aan de wand van de ton ‘plakken’. Zie figuur 2.\nfiguur 1 figuur 2\nIn figuur 3 staat voor een rit in de Gravitron het toerental (het aantal\nomwentelingen per minuut) uitgezet tegen de tijd. De Gravitron heeft op\nde plaats waar de passagiers zich bevinden een diameter van 6,4 m.\nFiguur 3 staat ook op de uitwerkbijlage.\nfiguur 3\n25\ntoerental\n(min-1)\n20\n15\n10\n5\n0\n0 20 40 60 80 100 120 140 160 180 200 220\nt (s)\nEen passagier die in de Gravitron rondjes draait, legt tijdens de rit een\naanzienlijke afstand af langs de cirkelbaan.",
+      "question_text": "Bepaal deze afstand met behulp van de figuur op de uitwerkbijlage.\nIn figuur 4 is schematisch een passagier getekend figuur 4\nin de Gravitron. De passagier heeft een massa van\n71 kg en ligt tegen de schuine wand van de ton.\nDe Gravitron staat nog stil. Om te begrijpen hoe de\nkrachten werken, gaan we uit van het volgende model:\n- De kracht van de vloer op de passagier staat Z\nevenwijdig aan de wand.\n- De wrijvingskracht stellen we op nul.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2018-2/fig-p07-01.png",
+        "/exam-assets/vwo-natuurkunde-2018-2/fig-p06-01.png",
+        "/exam-assets/vwo-natuurkunde-2018-2/fig-p06-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2018-2/worksheet-q07.png",
+      "rubric": [
+        {
+          "criterion": "omrekenen van toerental naar omloopfrequentie (in s−) of omlooptijd 1 (in s) / van tijd naar minuten",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "vaststellen van het aantal omwentelingen (met een marge van 5 omwentelingen)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van omtrek = π of van omtrek d = π met 2 r r = 1 d",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: s = 1,3 10 m ⋅ 3\nvoorbeeld van een bepaling:\n(Het toerental van 22 (min-1) komt overeen met een 22\n60 omwentelingen per\nseconde.)\nUit de oppervlakte onder het diagram van figuur 3 volgt het aantal\nomwentelingen tijdens een rit. Hiervoor geldt:\n1 22 22 1 22\nn = ⋅ ⋅ 40 + ⋅ 140 + ⋅ ⋅ 30 = 64 omwentelingen.\n2 60 60 2 60\nVoor de afstand die de passagier dan aflegt, geldt:\ns = n ( π d ) = 64 ⋅π⋅ 6,4 = 1,3 10 m. ⋅ 3\n2\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-2-q08",
+      "exam_id": "vwo-natuurkunde-2018-2",
+      "question_number": 8,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "zwaartekracht"
+      ],
+      "group_title": "Gravitron",
+      "intro_text": "Figuur 4 staat vergroot op de uitwerkbijlage. Daarin is 70˚\nde zwaartekracht aangegeven met een vectorpijl. Op\nde passagier werken nog twee andere krachten.",
+      "question_text": "Construeer de grootte en de richting van die twee\nandere krachten op de passagier. Laat in de tekening de krachten\naangrijpen in punt Z.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2018-2/fig-p07-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2018-2/worksheet-q08.png",
+      "rubric": [
+        {
+          "criterion": "gebruik van F z = mg",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "tekenen van de twee andere krachten",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "toepassen van de schaalfactor",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van het antwoord",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nVoor de zwaartekracht op de passagier geldt: F z = mg = 71 9,81 ⋅ = 697 N.\nDit is aangegeven in de figuur met een pijl van 7,0 cm lengte.\nDe vectorpijl van de kracht van de vloer op de passagier is 6,6 cm lang.\nDus geldt voor de grootte van deze kracht:\nF = 6,6 697 ⋅ = 6,6 10 N ⋅ 2 (met een marge van 0,4 10 N). ⋅ 2\nz// 7,0\nAnaloog geldt voor de kracht loodrecht op de wand:\nF ⊥= 2,4 697 ⋅ = 2,4 10 N ⋅ 2 (met een marge van 0,4 10 N). ⋅ 2\nz 7,0\nVraag Antwoord Scores\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 8 moet het voorbeeld van een antwoord en het scoringsvoorschrift • gebruik van zF mg = 1 • tekenen van de twee andere krachten 1 • toepassen van de schaalfactor 1 • completeren van het antwoord 1 vervangen worden door: • inzicht dat er een component van de zwaartekracht loodrecht op de wand werkt 2 • consequente constructie van de ontbinding van zF in twee componenten 2 Opmerking De naamlabels bij de geconstrueerde krachten mogen genegeerd worden. Toelichting: Door de aard van de vraagstelling moeten leerlingen alleen een constructie maken. Er is niet gevraagd naar de bepaling van de",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-2-q09",
+      "exam_id": "vwo-natuurkunde-2018-2",
+      "question_number": 9,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "beweging"
+      ],
+      "group_title": "Gravitron",
+      "intro_text": "Als de Gravitron begint te draaien, verandert de normaalkracht van de\nwand op de passagier.",
+      "question_text": "Leg uit dat die normaalkracht groter wordt.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat er een middelpuntzoekende kracht nodig is bij draaiing",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de middelpuntzoekende kracht geleverd wordt door (de horizontale component van) de normaalkracht",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nAls de Gravitron draait, is er een middelpuntzoekende kracht nodig om de\npassagier in de cirkelbeweging te houden. Deze kracht wordt geleverd door\n(de horizontale component van) de normaalkracht. (In een draaiende\nGravitron zal de normaalkracht dus groter moeten worden.)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-2-q10",
+      "exam_id": "vwo-natuurkunde-2018-2",
+      "question_number": 10,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "wrijving",
+        "massa"
+      ],
+      "group_title": "Gravitron",
+      "intro_text": "In werkelijkheid is er natuurlijk wel wrijvingskracht. Tijdens de rit halen\nveel passagiers allerlei capriolen uit tegen de wand. Zo kan een passagier\nook ondersteboven tegen de wand gaan hangen. Zie figuur 5. Deze figuur\nis niet op schaal.\nfiguur 5\nA B\n70˚\nEen passagier probeert in de draaiende Gravitron zijn hoofd op te lichten\nvan de wand met het hoofd boven (A) en met het hoofd beneden (B).",
+      "question_text": "Voer de volgende opdrachten uit:\n- Toon aan dat bij constante omlooptijd T voor de middelpuntzoekende\nkracht op een voorwerp met massa m in een cirkelbaan met straal r\n4  2 mr\ngeldt: F =.\nmpz 2\nT\n- Leg hiermee uit in welke situatie, A of B, het meer moeite kost om het\nhoofd op te lichten van de wand.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2018-2/fig-p07-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat F mpz = en v =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van het antwoord",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de straal van de baan groter is in de stand met het hoofd boven (situatie A)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nmv 2 2 π r\n- Voor de middelpuntzoekende kracht geldt: F mpz = met v =.\nr T\n4 π 2 mr\nDit levert: F mpz =.\nT 2\n- Als de straal van de baan groter is, is de benodigde\nmiddelpuntzoekende kracht ook groter. Als het hoofd boven is (situatie\nA), is de straal van de baan groter en zal het voor de passagier dus meer\nmoeite kosten het hoofd op te lichten.\nmv 2 2 r π\nr T\nVraag Antwoord Scores\nKleurstoflaser",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-2-q11",
+      "exam_id": "vwo-natuurkunde-2018-2",
+      "question_number": 11,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "golflengte",
+        "amplitude",
+        "interferentie"
+      ],
+      "group_title": "worden heen en weer kaatsende fotonen laserruimte",
+      "intro_text": "geproduceerd.\nBij laserwerking ontstaat een lawine van fotonen doordat reeds aanwezige\nfotonen aangeslagen moleculen dwingen om zelf fotonen uit te zenden.\nHet oorspronkelijke foton is daarbij identiek aan het geproduceerde foton:\nze hebben dezelfde fase en dezelfde golflengte. Hierdoor heeft een laser\neen hogere intensiteit dan een gewone lichtbron, die fotonen produceert\ndie niet dezelfde fase hebben.\nIn figuren 2a en 2b zijn een aantal individuele lichtgolven geschetst van\nrespectievelijk een gewone lichtbron en een laser.\nfiguur 2a figuur 2b\nOok als de amplitude van de individuele golven gelijk is, is de totale\namplitude (en dus de intensiteit) van het laserlicht groter dan die van de\ngewone lichtbron.",
+      "question_text": "Leg uit hoe dit komt aan de hand van de figuren 2a en 2b.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2018-2/fig-p08-02.png",
+        "/exam-assets/vwo-natuurkunde-2018-2/fig-p08-03.png",
+        "/exam-assets/vwo-natuurkunde-2018-2/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de lichtgolven in figuur 2b in fase zijn",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat bij een laser wel en bij een gewone lichtbron geen constructieve interferentie optreedt",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n(Alle fotonen in de laserruimte zijn identiek en de individuele golven\nhebben dus (gereduceerd) faseverschil nul.) Door constructieve\ninterferentie worden de amplitudes bij elkaar opgeteld en wordt de totale\namplitude en dus de laserintensiteit groot. Dit is niet zo bij een gewone\nlichtbron, omdat er zonder een vast faseverschil geen constructieve\ninterferentie optreedt.\nOpmerkingen\n- Als de kandidaat (gedeeltelijke) destructieve interferentie bij een\ngewone lichtbron noemt: goed rekenen.\n- Het begrip constructieve interferentie hoeft niet genoemd te worden.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-2-q12",
+      "exam_id": "vwo-natuurkunde-2018-2",
+      "question_number": 12,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "straling",
+        "absorptie"
+      ],
+      "group_title": "E absorptie emissie 40",
+      "intro_text": "30\n20\n10\n0450 500 550 600 650 700\ngolflengte (nm)\n(g)",
+      "question_text": "Leg uit waarom het emissiespectrum naar rechts verschoven is.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2018-2/fig-p09-01.png",
+        "/exam-assets/vwo-natuurkunde-2018-2/fig-p09-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat ∆ E bij emissie kleiner is dan bij absorptie",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat ∆ E omgekeerd evenredig is met λ",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nhc\nEr geldt: ∆ E =. Bij emissie is ∆ E door het (stralingsloze) energieverlies\nλ\nkleiner geworden ten opzichte van ∆ E bij absorptie.\nDat betekent dat λ groter is geworden.\n(Dat wil zeggen dat de piek meer naar het rechts verschoven is.)\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-2-q13",
+      "exam_id": "vwo-natuurkunde-2018-2",
+      "question_number": 13,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "energie",
+        "massa"
+      ],
+      "group_title": "E absorptie emissie 40",
+      "intro_text": "Een Rhodamine-6G-molecuul kan men ook beschrijven met een\neenvoudig model van een eendimensionale energieput waarin\n22 elektronen opgesloten zijn. Hierbij zijn een aantal energieniveaus\n(n-waarden) steeds gevuld met twee elektronen per niveau. Samen vormt\ndit de grondtoestand (g).\nAls het molecuul door absorptie van een foton aangeslagen wordt, gaat\néén elektron van de hoogste bezette n-waarde naar de volgende\nn-waarde.\n× (12 2 - 11 ) 2 × h\nDan geldt voor de lengte van de energieput: L =.\n8 mc\nHierin is:\n- λ de golflengte die vereist is om het molecuul aan te slaan;\n- h de constante van Planck;\n- m de massa van een elektron;\n- c de lichtsnelheid.",
+      "question_text": "Leid deze formule af gebruikmakend van formules uit een tabellenboek.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2018-2/fig-p09-03.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de absorptie de overgang n = 11 → n = 12 betreft",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van E n =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat ∆ E =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de afleiding",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe grondtoestand heeft 22 elektronen. De hoogste n-waarde is dus:\n22\nn = = 11. De laagste onbezette toestand wordt daarmee n = 12.\n2\nDus geldt: Δ E = E 12 - E 11.\nn h 2 2\nVoor de energie van een toestand geldt: E n = 2.\n8 mL\n( 12 2 - 11 2 ) h 2\nInvullen levert: ∆ E = E 12 - E 11 =.\n8 mL 2\nhc\nEr geldt: Δ E =.\nλ\nλ ⋅ (12 2 - 11 ) 2 ⋅ h\nOmschrijven levert: L =.\n8 mc\nn h 2 2\n8 mL 2\nhc\nλ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-2-q14",
+      "exam_id": "vwo-natuurkunde-2018-2",
+      "question_number": 14,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "absorptie"
+      ],
+      "group_title": "E absorptie emissie 40",
+      "intro_text": "Figuur 4 geeft de structuur van figuur 4\nRhodamine 6G weer. De waarde L 1,70 nm\nkomt bij benadering overeen met N\nde waarde in figuur 4.",
+      "question_text": "Toon dit aan met een berekening. H3C CH3\nN S N+\nCH3 CH3",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2018-2/fig-p09-04.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat λ = 5,6 10 ⋅ − 7 m (met een marge van 0,2 10 ⋅ − 7 m )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van de formule en opzoeken van m, c en h",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nAflezen voor de linkerpiek in figuur 3b levert: λ = 5,6 10 ⋅ - 7 m (met een\nmarge van 0,2 10 ⋅ - 7 m ).\n5,6 10 ⋅ - 7 ⋅ 23 6,63 10 ⋅ ⋅ - 34\nInvullen levert: L = = 2,0 10 ⋅ - 9 m = 2,0 nm.\n8 9,11 10 ⋅ ⋅ - 31 ⋅ 3,00 10 ⋅ 8\n(Dit komt bij benadering overeen met de waarde in figuur 4.)\nOpmerkingen\n- De kandidaat mag de rechterpiek, de linkerpiek of het gemiddelde\naflezen.\n- In deze vraag significantie uiteraard niet aanrekenen.\nVraag Antwoord Scores\nOntspannen lopen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-2-q15",
+      "exam_id": "vwo-natuurkunde-2018-2",
+      "question_number": 15,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "massa"
+      ],
+      "group_title": "Ontspannen lopen",
+      "intro_text": "Daniël en Lotte willen met een eenvoudig model de loopsnelheid bepalen\ndie energetisch het voordeligst is.\nDaartoe laten ze 25 proefpersonen met elk een verschillende snelheid op\neen loopband lopen. Zie figuur 1.\nVan elke proefpersoon wordt de massa bepaald en het vermogen dat hij\nlevert tijdens het lopen.\nfiguur 1 figuur 2\n450\nP\n(W) 400\n350\n300\n250\n200\n150\n100\n50\n0\n0 0,5 1,0 1,5 2,0 2,5 3,0\nv (m s-1)\nDe proefpersonen hebben allemaal een verschillende massa m, en dat\nheeft een storende invloed op de resultaten. Zie figuur 2. Om het effect\nvan de massa te elimineren en daardoor de meetresultaten onderling\nbeter te kunnen vergelijken, rekenen Lotte en Daniël alle vermogens om\n P\nnaar een genormaliseerd vermogen: P =.\nm\nZe veronderstellen dat P alleen afhangt van de snelheid.",
+      "question_text": "Leg uit of het verband tussen P en m dan recht evenredig of omgekeerd\nevenredig is.\nBij het lopen van volwassenen gaan Daniël en Lotte in hun eenvoudige\nmodel uit van de volgende aannames:\n- er is een constant vermogen nodig om recht overeind te staan;\n- de netto spierkracht die nodig is voor de voortbeweging is recht\nevenredig met de snelheid.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2018-2/fig-p10-01.png",
+        "/exam-assets/vwo-natuurkunde-2018-2/fig-p10-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat P onafhankelijk is van de massa",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "conclusie dat P recht evenredig is met de massa",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nHet genormaliseerde vermogen P is onafhankelijk van de massa.\nOmdat P = mP , geldt de aanname dat het geleverde vermogen P\nrecht evenredig is met de massa m.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-2-q16",
+      "exam_id": "vwo-natuurkunde-2018-2",
+      "question_number": 16,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "beweging"
+      ],
+      "group_title": "Ontspannen lopen",
+      "intro_text": "Met deze uitgangspunten volgt voor het genormaliseerde vermogen van\neen volwassene die met een snelheid v loopt, de formule:\nP  = pv 2 + q.",
+      "question_text": "Leg dit uit.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat P  = P + P",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van P = Fv",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van het antwoord",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nHet vermogen om recht overeind te staan is onafhankelijk van de snelheid\nen dus gelijk aan de constante q: P stil = q.\nVoor de voortbeweging geldt dat de netto spierkracht evenredig is met de\nsnelheid: F = pv, zodat P = Fv = pv 2.\nbew\nOpgeteld: P  = P + P = pv 2 + q.\nbew stil\nbew stil",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-2-q17",
+      "exam_id": "vwo-natuurkunde-2018-2",
+      "question_number": 17,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "energie",
+        "vermogen"
+      ],
+      "group_title": "Ontspannen lopen",
+      "intro_text": "In figuur 3 staat het genormaliseerde vermogen P van de proefpersonen\nuitgezet tegen v 2. Deze figuur staat ook op de uitwerkbijlage.\nfiguur 3\n~ P 6\n(W kg-1)\n5\n4\n3\n2\n1\n0\n0 1 2 3 4 5 6 7\nv2 (m2 s-2)\nOm de benodigde energie te kunnen leveren, gebruiken de proefpersonen\nchemische energie uit voedsel. Lotte en Daniël nemen aan dat dit met een\nrendement van 20% gaat. Zij volgen een proefpersoon van 80 kg, die\ngedurende 1,0 uur loopt met een snelheid van 7,0 km h- 1.",
+      "question_text": "Bepaal aan de hand van figuur 3 hoeveel chemische energie deze\nproefpersoon daarvoor volgens het model aan voedsel moet\nbinnenkrijgen.\nNiet alleen het genormaliseerd vermogen P maar ook de stapgrootte S,\nblijkt af te hangen van de snelheid v.\nVoor het aantal stappen per seconde geldt:\nv\nf =.\nS",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2018-2/worksheet-q17.png",
+      "rubric": [
+        {
+          "criterion": "uitrekenen van 2v in de eenheid m s− 2 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "aflezen van P in figuur 3 met een marge van 0,2 W kg− 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat P = mP ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van E nuttig = PT",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: E = 5,6 10 J ⋅ 6\nin\nvoorbeeld van een bepaling:\n2\n2  7,0  - 2 - 2\nEr geldt: v =   = 3,78 m s.\n 3,6 \nAflezen in figuur 3 geeft: P  = 3,90 W kg - 1.\nEr geldt: P = mP  = 80 3,90 ⋅ = 312 W.\nEr geldt: E = Pt = 312 3600 ⋅ = 1,12 10 J. ⋅ 6\nnuttig\n1,12 10 ⋅ 6\nDus geldt: E = = 5,6 10 J. ⋅ 6\nin 0,20\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-2-q18",
+      "exam_id": "vwo-natuurkunde-2018-2",
+      "question_number": 18,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "energie",
+        "beweging"
+      ],
+      "group_title": "Ontspannen lopen",
+      "intro_text": "Bewegingswetenschappers kijken bij inspanning bij lopen niet naar de\ngeleverde energie per seconde, maar naar de geleverde energie per\nafgelegde meter. Voor deze grootheid geldt de uitdrukking:\nP \nR =.\nv\nDe resultaten van dit model zijn weergegeven in de figuren 4a en 4b.\nfiguur 4a\nf\n(Hz)\n1,8\n1,5\n1,2\n0\n0 0,5 1,0 1,5 2,0 2,5\nv (m s-1)\nfiguur 4b\n2,5\nR\n(J kg-1 m-1)\n2,0\n1,5\n0\n0 0,5 1,0 1,5 2,0 2,5\nv (m s-1)",
+      "question_text": "Bepaal met behulp van de figuren 4a en 4b de optimale stapgrootte van\neen proefpersoon die de minimale energie per afgelegde meter R levert.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2018-2/fig-p12-01.png",
+        "/exam-assets/vwo-natuurkunde-2018-2/fig-p12-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "aflezen van v bij het minimum van R en bepalen van de overeenkomstige waarde van f",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat S =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: S = 0,76 m (met een marge van 0,08 m)\nvoorbeeld van een bepaling:\nDe optimale stapgrootte komt overeen bij het minimum in R.\nDit minimum ligt in figuur 4b bij v = 1,25 m s - 1. Aflezen bij deze snelheid\nin figuur 4a levert: f = 1,65 Hz.\nv 1,25\nHieruit volgt: S = = = 0,76 m.\nf 1,65\nv\nf\nWijnfraude opsporen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-2-q19",
+      "exam_id": "vwo-natuurkunde-2018-2",
+      "question_number": 19,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "straling",
+        "activiteit",
+        "isotoop"
+      ],
+      "group_title": "Wijnfraude opsporen",
+      "intro_text": "Om na te gaan of het jaartal op het etiket van een\nwijnfles klopt met de inhoud van de fles, zijn\nverschillende methodes mogelijk.\nBij methode 1 wordt gekeken naar de activiteit van\nde β-straling van de isotopen in de wijn. Maar\ndaarvoor moet de fles geopend worden.\nBij oude dure wijn wil je de fles niet openmaken. Dan\nkan men met methode 2 kijken naar de γ-straling van\nCs-137. Deze isotoop komt pas sinds 1950 voor in de\natmosfeer ten gevolge van kernproeven. Vanaf die\ntijd is er Cs-137 in de wijndruiven terechtgekomen.\nover methode 1\nIn wijn komen de radioactieve isotopen C-14, O-15 en H-3 voor. De\nactiviteit van deze isotopen in wijn is gemeten als de wijn de fles in gaat\nen dus bekend. Bij een fles wijn waar op het etiket staat dat deze 5 jaar\noud is, wil men uit de afname van de activiteit afleiden hoe oud deze wijn\nwerkelijk is. Voor deze methode is alleen H-3 geschikt.",
+      "question_text": "Leg uit waarom voor deze methode alleen H-3 geschikt is, met behulp van\ngegevens uit het tabellenboek. Geef daartoe aan waarom de twee andere\nisotopen niet geschikt zijn.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2018-2/fig-p14-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "opzoeken van de halveringstijden van de drie isotopen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "aangeven dat de halveringstijd van C-14 te groot is en die van O-15 te klein is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "conclusie dat de halveringstijd van H-3 meetbare veranderingen in de activiteit geeft",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n2t van C-14 is 5730 jaar. Dit is te lang, dan is er na 5 jaar nog geen 1\nmeetbare verandering in activiteit.\n2t van O-15 is 122 seconde. Dit is te kort, na 5 jaar is er geen activiteit 1\nmeer.\n2t van H-3 is 12,3 jaar. Dit is goed, na 5 jaar is er meetbaar verschil. 1\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-2-q20",
+      "exam_id": "vwo-natuurkunde-2018-2",
+      "question_number": 20,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "straling",
+        "verval",
+        "kern"
+      ],
+      "group_title": "Wijnfraude opsporen",
+      "intro_text": "In figuur 1 is het verband uitgezet van het product van de dichtheid\n(in g cm- ) en de dracht R (in cm) tegen de energie van het β-deeltje. 3\nfiguur 1 10-1\nρR\n(g cm-2)\n10-2\n10-3\n10-4\n10-5\n10-6\n0,001 0,01 0,1 1\nE (MeV)\nDoor het glas van een wijnfles met een dikte van 3,5 mm komt geen\nβ-straling van H-3.",
+      "question_text": "Toon dat aan met behulp van figuur 1 en een berekening van de dracht.\nover methode 2 figuur 2\nBij de tweede methode kijkt men 137\nCs\nnaar Cs-137, dat vervalt onder 55\nuitzending van β-deeltjes. 0,51 MeV (95%) β-\n95% van de kernen van Cs-137\nvervalt naar een metastabiele\n1,17 MeV (5%) β-\ntoestand, waarna het onder γ\nuitzending van een γ-foton de\ngrondtoestand bereikt. Zie figuur 2.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2018-2/fig-p15-01.png",
+        "/exam-assets/vwo-natuurkunde-2018-2/fig-p14-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "opzoeken van de energie van de β-straling van H-3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "aflezen van de bijbehorende waarde van ρ R (met een marge van 1 10 gcm− ⋅ 4 2 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "opzoeken van de minimale waarde voor de dichtheid van glas",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe energie van de β-straling van H-3 bedraagt 0,018 MeV.\nAflezen in de grafiek van figuur 1 geeft ρ R = 4 10 ⋅ - 4 g cm - 2.\nEr geldt: ρglas = 2,5 g cm-3 of hoger.\nDus geldt voor de maximale waarde van de dracht:\n4 10 ⋅ - 4\nR = = 1,6 10 ⋅ - 4 cm.\n2,5\n(Dit is veel minder dan de dikte van het glas. Dus komt er geen β-straling\ndoor het glas.)\nOpmerking\nIn deze vraag significantie uiteraard niet aanrekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-2-q21",
+      "exam_id": "vwo-natuurkunde-2018-2",
+      "question_number": 21,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "verval"
+      ],
+      "group_title": "Wijnfraude opsporen",
+      "intro_text": null,
+      "question_text": "Geef de vergelijking van het meest voorkomende verval van Cs-137 naar\nde grondtoestand.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2018-2/fig-p15-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "elektron en γ-foton rechts van de pijl",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Ba-137 als eindproduct",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "aantal nucleonen links en rechts gelijk",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n-\n137 Cs → 137 Ba + 0 e + 0 γ( + ν )\n55 56 - 1 0 e\nOpmerking\nDe vervalvergelijking mag ook in twee stappen gegeven worden.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-2-q22",
+      "exam_id": "vwo-natuurkunde-2018-2",
+      "question_number": 22,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "energie"
+      ],
+      "group_title": "Wijnfraude opsporen",
+      "intro_text": null,
+      "question_text": "Bereken de golflengte van het γ-foton.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2018-2/fig-p15-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat E gelijk is aan 1,17 f − 0,51 MeV",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van E f =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: λ = 1,9 10 ⋅ - 12 m\nvoorbeeld van een berekening:\nVoor de energie van het γ-foton geldt:\nE = 1,17 - 0,51 = 0,66 MeV = 0,66 1,602 10 ⋅ ⋅ - 13 = 1,06 10 ⋅ - 13 J.\nf\nhc 6,63 10 ⋅ - 34 ⋅ 3,00 10 ⋅ 8\nDan geldt voor de golflengte: λ = = = 1,9 10 ⋅ - 12 m.\nE 1,06 10 ⋅ - 13\nf\nhc\nλ\nOpmerking\nAls het eerste scorepunt niet behaald is, kan het derde scorepunt wel\nbehaald worden.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-2-q23",
+      "exam_id": "vwo-natuurkunde-2018-2",
+      "question_number": 23,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "straling",
+        "activiteit"
+      ],
+      "group_title": "Wijnfraude opsporen",
+      "intro_text": "De activiteit van de γ-straling van een groot aantal Franse wijnen waarvan\nhet productiejaar met zekerheid was vastgesteld, is gemeten. Om de\nmeetwaarden te kunnen vergelijken zijn de gemeten activiteiten\nomgerekend alsof alles gemeten is op 1 januari 2000. Zie figuur 3.\nfiguur 3\n1200\nactiviteit\nvan 137Cs\n(mBq L-1)\n1000\n800\n600\n400\n200\n0\n1950 1960 1970 1980 1990 2000\nOp het etiket van een wijnfles (75 cL) staat dat de wijn uit 1960 komt.\nHalverwege 2018 meet men de activiteit van de γ-straling van Cs-137 van\ndie fles wijn.",
+      "question_text": "Bepaal wat de verwachte activiteit van Cs-137 (γ-straling) van die fles wijn\nis als die echt uit 1960 komt.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2018-2/fig-p15-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van A = 0   2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "opzoeken van de halveringstijd van Cs-137",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat 18,5 jaar geleden de activiteit gelijk was aan 400 mBq L−(met een marge van 1 10 mBq L−) 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: A = 2,0 10 mBq ⋅ 2 = 0,20 Bq\nvoorbeeld van een bepaling:\nUit figuur 3 volgt dat een fles wijn uit 1960 in 2000 een activiteit had van\n400 mBq L. - Halverwege 2018 is dus 18,5 jaar later. 1\n2t van Cs-137 bedraagt 30 jaar. 1\nDus geldt voor de activiteit van de wijn halverwege 2018:\nt 18,5\n 1  t 1  1  30 2 - 1\nA = A 0   2 = 400   = 2,6 10 mBq L. ⋅\n 2   2 \nDus geldt voor een fles van 75 cL: A = 2,0 10 mBq ⋅ 2 = 0,20 Bq.\nt\nA  1  t 1\n 2 \nOpmerking\nAls de kandidaat voor het tijdsverschil 18 jaar neemt: niet aanrekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-2-q24",
+      "exam_id": "vwo-natuurkunde-2018-2",
+      "question_number": 24,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht"
+      ],
+      "group_title": "Wijnfraude opsporen",
+      "intro_text": "Als bij een test van een fles wijn de omgerekende activiteit 50 mBq L- 1\nbedraagt, is niet exact vast te stellen uit welk jaar die wijn komt.",
+      "question_text": "Geef de reden waarom.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van zF = mg",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe omgerekende activiteit per liter was in meerdere jaren gelijk aan\n50 mBq L. - 1\n5 Aanleveren scores\nVerwerk de scores van alle kandidaten per examinator in de applicatie Wolf.\nAccordeer deze gegevens voor Cito uiterlijk op 25 juni.\neinde \naanvulling op het correctievoorschrift 2018-2\nnatuurkunde vwo\nCentraal examen vwo\nTijdvak 2\nCorrectievoorschrift\nAan de secretarissen van het eindexamen van de scholen voor vwo,\nBij het centraal examen natuurkunde vwo:\nOp pagina 9, bij vraag 8 moet het voorbeeld van een antwoord en het\nscoringsvoorschrift\nvervangen worden door:\nOpmerking\nDe naamlabels bij de geconstrueerde krachten mogen genegeerd worden.\nToelichting:\nDoor de aard van de vraagstelling moeten leerlingen alleen een constructie maken. Er is\nniet gevraagd naar de bepaling van de grootte van deze krachten.\nen\nOp pagina 13, vraag 17, moet de vierde deelscore\n- gebruik van E nuttig = PT (1p)\nvervangen worden door:\n- gebruik van E = Pt en toepassen van de factor 0,20 (1p)\nNB\na. Als het werk al naar de tweede corrector is gezonden, past de tweede corrector\ndeze aanvulling op het correctievoorschrift toe in zowel de eigen toegekende scores als\nin de door de eerste corrector toegekende scores en meldt deze wijziging aan de eerste\ncorrector. De tweede corrector vermeldt daarbij dat deze late wijziging een gevolg is van\nde aanvulling door het CvTE.\nb. Als eerste en tweede corrector al overeenstemming hebben bereikt over de scores\nvan de kandidaten, past de eerste corrector deze aanvulling op het correctievoorschrift\ntoe en meldt de hierdoor ontstane wijziging in de scores aan de tweede corrector. De\neerste corrector vermeldt daarbij dat deze late wijziging een gevolg is van de aanvulling\ndoor het CvTE.\nHet CvTE is zich ervan bewust dat dit leidt tot enkele aanvullende handelingen van\nadministratieve aard. Deze extra werkzaamheden zijn in het belang van een goede\nbeoordeling van de kandidaten.\nIk verzoek u dit bericht door te geven aan de correctoren natuurkunde vwo.\nNamens het College voor Toetsen en Examens,\ndrs. P.J.J. Hendrikse,\nvoorzitter",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q8: bij vraag 8 moet het voorbeeld van een antwoord en het scoringsvoorschrift • gebruik van zF mg = 1 • tekenen van de twee andere krachten 1 •"
+  ]
+}

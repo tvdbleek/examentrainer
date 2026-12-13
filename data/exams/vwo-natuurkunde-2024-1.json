@@ -632,7 +632,7 @@
           "notes": null
         }
       ],
-      "model_answer": "voorbeelden van een antwoord:\nmethode 1\nDe (weerstand van de) batterij en (die van) de spoel staan in serie. De\nstroomsterktes door beide weerstanden zijn dus gelijk. Omdat P i  P spoel\nmoet ook gelden U i  U spoel. De spanningen in een serieschakeling\nverhouden zich als de weerstanden. Hieruit volgt dat R i  R spoel.\n(Ri is dus het grootst.)\nof\nmethode 2\nVoor het vermogen geldt P = I 2 R. De (weerstand van de) batterij en (die\nvan) de spoel staan in serie, dus de stroomsterktes door beide weerstanden\nzijn gelijk. Dus P is evenredig met R. Omdat P i  P spoel moet dus ook\ngelden dat R i  R spoel. (Ri is dus het grootst.)\n- inzicht dat P = I 2 R / gebruik van P = UI en U = IR (1p)\n- inzicht dat de stroomsterktes gelijk zijn (1p)\n- consequente conclusie (1p)\nVraag Antwoord Scores\nTemperatuurbepaling in een kernfusiereactor",
+      "model_answer": "voorbeelden van een antwoord:\nmethode 1\nDe (weerstand van de) batterij en (die van) de spoel staan in serie. De\nstroomsterktes door beide weerstanden zijn dus gelijk. Omdat P i  P spoel\nmoet ook gelden U i  U spoel. De spanningen in een serieschakeling\nverhouden zich als de weerstanden. Hieruit volgt dat R i  R spoel.\n(Ri is dus het grootst.)\nof\nmethode 2\nVoor het vermogen geldt P = I 2 R. De (weerstand van de) batterij en (die\nvan) de spoel staan in serie, dus de stroomsterktes door beide weerstanden\nzijn gelijk. Dus P is evenredig met R. Omdat P i  P spoel moet dus ook\ngelden dat R i  R spoel. (Ri is dus het grootst.)\n- inzicht dat P = I 2 R / gebruik van P = UI en U = IR (1p)\n- inzicht dat de stroomsterktes gelijk zijn (1p)\n- consequente conclusie (1p)\nVraag Antwoord Scores\nTemperatuurbepaling in een kernfusiereactor\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 14 moet de volgende Opmerking worden toegevoegd: Opmerking Als de kandidaat gebruikt maakt van 2 P U R =, met U over beide weerstanden gelijk, maximaal één scorepunt toekennen. en Op pagina 15,",
       "is_multiple_choice": false,
       "options": [],
       "copyright_restricted": false
@@ -645,7 +645,8 @@
       "topic": "Straling & Materie",
       "subtopics": [
         "kern",
-        "kernfusie"
+        "foton",
+        "gamma"
       ],
       "group_title": "Temperatuurbepaling in een kernfusiereactor",
       "intro_text": "In een kernfusiereactor is het mogelijk om twee lichte atoomkernen te\nlaten fuseren tot één zwaardere atoomkern. Hierbij komt veel energie vrij.\nDeuterium (H-2) en een tweede atoomkern kunnen gefuseerd worden tot\neen He-4 kern en een neutron.",
@@ -674,7 +675,7 @@
           "notes": null
         }
       ],
-      "model_answer": "voorbeeld van een antwoord:\n2 H + 3 H  4 He + 1 n\n1 1 2 0",
+      "model_answer": "voorbeeld van een antwoord:\n2 H + 3 H  4 He + 1 n\n1 1 2 0\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 15 moeten de volgende Opmerkingen worden toegevoegd: Opmerkingen - Als de kandidaat rechts van de pijl een gammafoton noteert, dit niet aanrekenen. - Als de kandidaat andere extra deeltjes noteert, maximaal twee scorepunten toekennen.",
       "is_multiple_choice": false,
       "options": [],
       "copyright_restricted": false
@@ -1082,5 +1083,9 @@
       "options": [],
       "copyright_restricted": false
     }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q14: bij vraag 14 moet de volgende Opmerking worden toegevoegd: Opmerking Als de kandidaat gebruikt maakt van 2 P U R = , met U over beide weerst",
+    "aanvulling aanvulling.pdf q15: bij vraag 15 moeten de volgende Opmerkingen worden toegevoegd: Opmerkingen − Als de kandidaat rechts van de pijl een gammafoton noteert, dit"
   ]
 }

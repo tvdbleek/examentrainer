@@ -174,6 +174,7 @@ class Exam(BaseModel):
     is_official_cse: bool
     contexts: List[ExamContext] = Field(default_factory=list)
     questions: List[Question] = Field(..., min_length=1)
+    diagnostics: Optional[List[str]] = None
 
     @model_validator(mode="after")
     def validate_exam_invariants(self) -> "Exam":
@@ -184,7 +185,12 @@ class Exam(BaseModel):
                 f"exam.max_points ({self.max_points})"
             )
         seen_ids: set[str] = set()
-        ctx_ids = {c.id for c in self.contexts}
+        seen_ctx_ids: set[str] = set()
+        for c in self.contexts:
+            if c.id in seen_ctx_ids:
+                raise ValueError(f"Duplicate context id '{c.id}' in exam '{self.id}'")
+            seen_ctx_ids.add(c.id)
+        ctx_ids = seen_ctx_ids
         for q in self.questions:
             if q.subject != self.subject:
                 raise ValueError(
@@ -222,15 +228,24 @@ class QuestionProgress(BaseModel):
     canvas_annotation_data_url: Optional[str] = None
 
 
+QuestionSortOrder = Literal[
+    "difficulty_asc",
+    "difficulty_desc",
+    "year_desc",
+    "year_asc",
+]
+
+
 class ExamGeneratorConfig(BaseModel):
     subject: Subject
-    mode: Literal["custom", "balanced"]
+    mode: Literal["custom", "balanced", "topic_practice"]
     topics: List[str] = Field(..., min_length=1)
     difficulty_range: Tuple[int, int]
-    target_question_count: Optional[int] = Field(default=None, ge=1, le=40)
+    target_question_count: Optional[int] = Field(default=None, ge=1)
     target_points: Optional[int] = Field(default=None, ge=1)
     exclude_completed: Optional[bool] = None
     seed: Optional[Union[str, int]] = None
+    sort_order: Optional[QuestionSortOrder] = None
 
     @model_validator(mode="after")
     def validate_config(self) -> "ExamGeneratorConfig":
@@ -239,6 +254,12 @@ class ExamGeneratorConfig(BaseModel):
             raise ValueError(
                 f"difficulty_range must satisfy 1 <= min <= max <= 10, got {self.difficulty_range}"
             )
+        if self.mode in ("custom", "balanced") and self.target_question_count is not None:
+            if self.target_question_count > 40:
+                raise ValueError(
+                    f"target_question_count must be <= 40 for mode '{self.mode}', "
+                    f"got {self.target_question_count}"
+                )
         valid_topics = set(SUBJECT_TOPICS[self.subject])
         invalid = [t for t in self.topics if t not in valid_topics]
         if invalid:

@@ -1,0 +1,1430 @@
+{
+  "id": "vwo-biologie-2025-1",
+  "subject": "Biologie",
+  "year": 2025,
+  "period": 1,
+  "title": "VWO Biologie 2025 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 1.3,
+  "max_points": 67,
+  "source_url": "https://www.examenblad.nl/2025/vwo/vakken/exacte-vakken/biologie-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-biologie-2025-1-q01",
+      "exam_id": "vwo-biologie-2025-1",
+      "question_number": 1,
+      "subject": "Biologie",
+      "topic": "Celbiologie & Stofwisseling",
+      "subtopics": [
+        "cel",
+        "mitochondri",
+        "atp"
+      ],
+      "group_title": "Slangengifklieren uit het lab",
+      "intro_text": "Wereldwijd sterven jaarlijks ruim 100.000 mensen door beten van giftige\nslangen. Het team van Hans Clevers van het Hubrecht Instituut in Utrecht\nis erin geslaagd om minigifklieren te kweken in het laboratorium. Hierdoor\nkan het eenvoudiger worden om antiserum tegen slangengif te\nproduceren.\nGifklieren van slangen zijn aangepaste speekselklieren. Slangengif bevat\neen mix van verschillende eiwitten die een prooi kunnen verlammen en\nverteren. Als een slang bijt, trekt de compressie-spier rond de gifklier\nsamen, waardoor het gif via een afvoerbuisje door de giftand\n(afbeelding 1) in de prooi terechtkomt.\nafbeelding 1\nDe gifklier met afvoerbuisje bestaat uit drie typen cellen: epitheelcellen,\nmitochondria-rijke zuurproducerende cellen en gifproducerende cellen.\nHieronder staan uitspraken over de gifklier en het afvoerbuisje.\n1 De gifklier is een exocriene klier.\n2 De mitochondria-rijke cellen produceren ATP voor de cellen van de\ncompressie-spier.\n3 De binnenkant van het afvoerbuisje bestaat voornamelijk uit\nepitheelcellen.",
+      "question_text": "Schrijf de nummers 1, 2 en 3 onder elkaar. Noteer erachter of de\nbijbehorende uitspraak juist of onjuist is.\nDe gifproducerende cellen bevatten een groot aantal ribosomen en een\ngroot golgi-systeem.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2025-1/fig-p02-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "1 juist",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "1 juist\n2 onjuist\n3 juist\nindien drie nummers correct 2\nindien twee nummers correct 1\nindien minder dan twee nummers correct 0",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2025-1-q02",
+      "exam_id": "vwo-biologie-2025-1",
+      "question_number": 2,
+      "subject": "Biologie",
+      "topic": "Celbiologie & Stofwisseling",
+      "subtopics": [
+        "cel"
+      ],
+      "group_title": "Slangengifklieren uit het lab",
+      "intro_text": null,
+      "question_text": "Licht toe wat in de gifproducerende cellen de functie is van\n- het grote aantal ribosomen;\n- het grote golgi-systeem.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2025-1/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "aan ribosomen de synthese van eiwitten/gif plaatsvindt.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "in het golgi-systeem eiwitten/gifmoleculen hun definitieve vorm (door modificatie) krijgen. / het golgi-systeem zorgt voor transport (van eiwitten/gif) naar buiten de cel.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Uit het antwoord moet blijken dat",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2025-1-q03",
+      "exam_id": "vwo-biologie-2025-1",
+      "question_number": 3,
+      "subject": "Biologie",
+      "topic": "Celbiologie & Stofwisseling",
+      "subtopics": [
+        "cel"
+      ],
+      "group_title": "Slangengifklieren uit het lab",
+      "intro_text": "Na een beet van een giftige slang is het afbeelding 2\nheel belangrijk dat een antiserum wordt\ntoegediend. Voor het maken van zo’n\nantiserum worden slangen gemolken\n(afbeelding 2). Het verkregen gif wordt\nsterk verdund en vervolgens ingespoten\nbij ‘productiedieren’, bijvoorbeeld\npaarden of schapen. Bij die dieren komt\ndan een immuunreactie op gang,\nwaarna de antistoffen uit het\nbloedplasma geïsoleerd kunnen\nworden.",
+      "question_text": "Door welke afweercellen worden deze antistoffen geproduceerd?",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2025-1/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Antwoord: C",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Antwoord: C",
+      "is_multiple_choice": true,
+      "options": [
+        "A door macrofagen",
+        "B door ‘natural killer’-cellen (NK-cellen)",
+        "C door plasmacellen",
+        "D door T-helpercellen"
+      ],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2025-1-q04",
+      "exam_id": "vwo-biologie-2025-1",
+      "question_number": 4,
+      "subject": "Biologie",
+      "topic": "Celbiologie & Stofwisseling",
+      "subtopics": [
+        "cel"
+      ],
+      "group_title": "Slangengifklieren uit het lab",
+      "intro_text": "Tegen het gif van elke slangensoort moet een specifiek antiserum\ngeproduceerd worden.",
+      "question_text": "Verklaar dit op moleculair niveau.\nDe Utrechtse onderzoekers gebruikten voor het kweken van de\nminigifkliertjes de gifklieren van negen verschillende soorten slangen. De\nonderzoekers maakten cellen los uit het weefsel van de gifklier en\nbrachten deze in een voedingsmedium met groeifactoren. Bepaalde cellen\ngingen zich delen en vormden spontaan bolletjes (afbeelding 3). Na een\nweek begonnen de cellen van elk bolletje zich te differentiëren tot\nverschillende celtypen, waaronder gifproducerende cellen. De bolletjes\nontwikkelden zich tot blaasjes die organoïden genoemd worden\n(doorsnede in afbeelding 4).",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2025-1/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "voorbeelden van een juist antwoord:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeelden van een juist antwoord:\n- Het antiserum werkt alleen als het ruimtelijk past op het gif van een\nbepaalde slangensoort.\n- De antistoffen moeten kunnen binden aan de gifstoffen van een\nbepaalde slangensoort.\n- Elke slangensoort heeft ander gif, er moet dus voor elke slangensoort\neen ander antiserum worden gemaakt dat zich kan hechten aan dat gif.\nOpmerkingen\n- Het antwoord van de kandidaat moet ingaan op de binding tussen\ngif(moleculen) en antistof/antiserum(-moleculen).\n- Als de kandidaat in het antwoord uitgaat van maar één gifstof in het gif\nvan een slangensoort, dit niet aanrekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2025-1-q05",
+      "exam_id": "vwo-biologie-2025-1",
+      "question_number": 5,
+      "subject": "Biologie",
+      "topic": "Celbiologie & Stofwisseling",
+      "subtopics": [
+        "cel"
+      ],
+      "group_title": "Slangengifklieren uit het lab",
+      "intro_text": "afbeelding 3 afbeelding 4\nDit was de eerste keer dat het wetenschappers lukte om organoïden te\nkweken uit stamcellen van reptielen.",
+      "question_text": "Licht toe welk gegeven uit de tekst in het kader erop wijst dat er\nstamcellen bij de losgemaakte cellen zaten.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Uit het antwoord moet blijken dat stamcellen / de cellen (van de bolletjes)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Uit het antwoord moet blijken dat stamcellen / de cellen (van de bolletjes)\nzich kunnen differentiëren. / dat stamcellen / de cellen (van de bolletjes)\nzich kunnen ontwikkelen tot verschillende celtypen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2025-1-q06",
+      "exam_id": "vwo-biologie-2025-1",
+      "question_number": 6,
+      "subject": "Biologie",
+      "topic": "Celbiologie & Stofwisseling",
+      "subtopics": [
+        "cel",
+        "mrna"
+      ],
+      "group_title": "Slangengifklieren uit het lab",
+      "intro_text": "De onderzoekers vergeleken het mRNA van de organoïden met:\n- het mRNA uit gifproducerende cellen van een gifklier;\n- het mRNA uit cellen van de alvleesklier van dezelfde slangensoort.\nNa dit onderzoek trokken zij de conclusie dat de organoïden\nminigifkliertjes zijn.",
+      "question_text": "Beschrijf de resultaten van dit onderzoek.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "het mRNA(-profiel) / de genexpressie van de minigifklier(cellen) overeenkomt met dat/die van de gewone gifklieren.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "het mRNA(-profiel) / de genexpressie verschilt van dat/die van de alvleesklier(cellen).",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Uit het antwoord moet blijken dat",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2025-1-q07",
+      "exam_id": "vwo-biologie-2025-1",
+      "question_number": 7,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen"
+      ],
+      "group_title": "Slangengifklieren uit het lab",
+      "intro_text": "De onderzoekers willen een biobank oprichten met daarin bevroren\ngifklier-organoïden van vele soorten giftige slangen.\nHieronder staan uitspraken over de voordelen van zo’n biobank.\n1 Er hoeven dan minder gifslangen gemolken te worden.\n2 Het is dan niet meer noodzakelijk om dieren te gebruiken voor het\nmaken van een antiserum.\n3 Een antiserum is dan direct beschikbaar.",
+      "question_text": "Schrijf de nummers 1, 2 en 3 onder elkaar. Noteer erachter of de\nbijbehorende uitspraak juist of onjuist is.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "1 juist",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "1 juist\n2 onjuist\n3 onjuist\nindien drie nummers correct 2\nindien twee nummers correct 1\nindien minder dan twee nummers correct 0\nHoe planten overstroming overleven",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2025-1-q08",
+      "exam_id": "vwo-biologie-2025-1",
+      "question_number": 8,
+      "subject": "Biologie",
+      "topic": "Celbiologie & Stofwisseling",
+      "subtopics": [
+        "cel",
+        "diffusie"
+      ],
+      "group_title": "Hoe planten overstroming overleven",
+      "intro_text": "Door klimaatverandering zullen rivieren vaker overstromen, waardoor\noogsten verloren zullen gaan. Dit komt doordat de meeste landbouw-\ngewassen slecht bestand zijn tegen overstroming. Maar er zijn ook\nplantensoorten die beter bestand zijn tegen overstroming. Onderzoekers\nvan de Universiteit Utrecht hebben onderzocht hoe dat komt.\nWanneer landplanten in een natte bodem staan, levert dit vooral\nproblemen op voor de wortels. Normaal nemen de wortels zuurstof op uit\nluchtholten in de bodem. Bij overstroming zijn deze holten echter gevuld\nmet water.\nOverstroming van de bodem leidt tot verminderde zuurstofopname door\nde wortels.",
+      "question_text": "Leg dit uit aan de hand van een factor uit de wet van Fick.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2025-1/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "het gevolg van een overstroming voor (cellen van) wortels",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de daarbij passende verandering van een factor uit de wet van Fick",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeelden van een juist antwoord:\n- In water is minder zuurstof opgelost dan in de lucht, waardoor het\nconcentratieverschil met de wortelcellen kleiner is.\n- Doordat de bodem is gevuld met water, wordt de afstand tot de lucht\ndx groter.\n- Normaal maakt de wortel veel contact met de lucht. Bij een\noverstroming is het contactoppervlak tussen lucht en wortels kleiner:\nde A wordt kleiner. Er is dus minder diffusie van zuurstof mogelijk.\n- De diffusieconstante voor water is lager: de zuurstof diffundeert minder\nsnel door het water dan door de lucht.\nOpmerkingen\n- Het tweede scorepunt alleen toekennen als het eerste scorepunt is\nbehaald.\n- Het antwoord “ Δ c wordt kleiner” of “de concentratiegradiënt wordt\nΔ x\nkleiner”, goed rekenen als ten minste een van de twee factoren uit de\nbreuk juist is toegelicht.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2025-1-q09",
+      "exam_id": "vwo-biologie-2025-1",
+      "question_number": 9,
+      "subject": "Biologie",
+      "topic": "Celbiologie & Stofwisseling",
+      "subtopics": [
+        "cel"
+      ],
+      "group_title": "Hoe planten overstroming overleven",
+      "intro_text": "Door het zuurstoftekort in de wortels zal het transport van water naar de\nbladeren afnemen.",
+      "question_text": "Leg uit hoe transport van water naar de bladeren afneemt als gevolg van\nhet zuurstoftekort in de cellen van de wortels.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2025-1/fig-p05-01.png",
+        "/exam-assets/vwo-biologie-2025-1/fig-p05-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(door het zuurstofgebrek in de wortelcellen) de ATP-productie afneemt, / (aerobe) dissimilatie afneemt,",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(waardoor) het actief transport afneemt, / de (actieve) opname van ionen/mineralen afneemt,",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(waardoor) er minder wateropname/osmose plaatsvindt / de worteldruk afneemt (waardoor het transport van water naar de bladeren afneemt).",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Uit het antwoord moet blijken dat",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2025-1-q10",
+      "exam_id": "vwo-biologie-2025-1",
+      "question_number": 10,
+      "subject": "Biologie",
+      "topic": "Celbiologie & Stofwisseling",
+      "subtopics": [
+        "cel",
+        "enzym",
+        "transcriptie"
+      ],
+      "group_title": "Hoe planten overstroming overleven",
+      "intro_text": "De Utrechtse biologen deden onderzoek afbeelding 1\nnaar het effect dat het plantenhormoon\nethyleen (etheen) heeft als planten door\noverstroming onder water komen te staan.\nIn hun onderzoek aan de zandraket\n(Arabidopsis thaliana, afbeelding 1)\ntoonden ze aan dat ethyleen de plant in\noverlevingsmodus brengt, waardoor de\nplant beter bestand wordt tegen\nzuurstofgebrek.\nEthyleen is een stof die snel kan\nverdampen. Als planten volledig onder\nwater staan, blijkt ethyleen zich op te\nhopen in de plant.",
+      "question_text": "Noteer via welk onderdeel van het blad het meeste ethyleen ontsnapt als\nde plant niet onder water staat.\nBepaalde transcriptiefactoren, de zogenoemde ERF7’s (ethyleen-respons-\nfactoren), sturen het proces aan dat een plant in de overlevingsmodus\nbrengt. Zolang stikstofoxide (NO) en zuurstof aanwezig zijn, worden de\nERF7’s afgebroken door het enzym PRT6.\nDe onderzoekers ontdekten dat ethyleenophoping leidt tot een toename\nvan de concentratie phytoglobine1 (PGB1) in de cellen van de\ngroeipunten van de stengels en worteltoppen. PGB1 bindt stikstofoxide,\nwaardoor de overstroomde plant in overlevingsmodus komt.\nDe onderzoekers hebben een model opgesteld (afbeelding 2) van het\nmoleculaire mechanisme dat de cel in overlevingsmodus brengt.\nIn afbeelding 2 zijn de toename van de concentratie ethyleen en PGB1,\nen de toename van overlevingsprocessen bij volledige overstroming\nweergegeven met een pijltje ( ). De overlevingsmodusgenen zijn\naangegeven met OMG. De afbeelding is niet compleet: bij drie stoffen en\neen proces in de cel staat een vakje met een nummer.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2025-1/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(via de) huidmondjes/stomata",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "(via de) huidmondjes/stomata",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2025-1-q11",
+      "exam_id": "vwo-biologie-2025-1",
+      "question_number": 11,
+      "subject": "Biologie",
+      "topic": "Celbiologie & Stofwisseling",
+      "subtopics": [],
+      "group_title": "Hoe planten overstroming overleven",
+      "intro_text": "afbeelding 2",
+      "question_text": "Schrijf de nummers 1 tot en met 4 onder elkaar. Geef achter elk nummer\nmet een pijltje aan of het bijbehorende proces of de concentratie van de\nbijbehorende stof bij volledige overstroming toeneemt (↑) of afneemt (↓).",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "1 ↑ / neemt toe",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "1 ↑ / neemt toe\n2 ↓ / neemt af\n3 ↓ / neemt af\n4 ↑ / neemt toe\nindien vier nummers correct 2\nindien drie nummers correct 1\nindien minder dan drie nummers correct 0",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2025-1-q12",
+      "exam_id": "vwo-biologie-2025-1",
+      "question_number": 12,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen",
+        "mutatie"
+      ],
+      "group_title": "Hoe planten overstroming overleven",
+      "intro_text": "De onderzoekers konden dit moleculaire mechanisme achterhalen door\nonderzoek te doen aan mutante zandraketplanten. Bij deze planten zijn\nverschillende delen van het proces om in de overlevingsmodus te komen,\ngeblokkeerd.\nDe onderzoekers gebruikten de volgende typen zandraketplanten:\n- planten met een mutatie waardoor een bepaalde ERF7 niet werkzaam\nis: de ERF7-mutanten\n- planten met een mutatie waardoor het enzym PRT6 niet werkzaam is:\nde PRT6-mutanten\n- wildtype-planten (zonder de mutaties)\nDe onderzoekers plaatsten de planten in een ruimte waarin deze eerst\nwerden blootgesteld aan lucht met ethyleen (nabootsing ethyleen-\nophoping) of aan lucht zonder ethyleen (controle-voorbehandeling).\nVervolgens stelden ze alle planten vier uur lang bloot aan lucht zonder\nzuurstof. Daarna werd de overleving van de worteltoppen van de planten\nbepaald (afbeelding 3).\nafbeelding 3\nHieronder staan uitspraken over de resultaten in afbeelding 3.\n1 De worteltoppen van het wildtype zijn beter bestand tegen\nzuurstofgebrek na een voorbehandeling met ethyleen.\n2 Zowel met als zonder ethyleen-voorbehandeling is er bij ERF7-\nmutanten minder overleving van de worteltoppen dan bij wildtype-\nplanten.\n3 Het enzym PRT6 verhoogt de overleving bij volledige overstroming.",
+      "question_text": "Schrijf de nummers 1, 2 en 3 onder elkaar. Noteer erachter of de\nbijbehorende uitspraak wel of niet ondersteund wordt door de resultaten\nin afbeelding 3.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2025-1/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "1 wel",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "1 wel\n2 niet\n3 niet\nindien drie nummers correct 2\nindien twee nummers correct 1\nindien minder dan twee nummers correct 0",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2025-1-q13",
+      "exam_id": "vwo-biologie-2025-1",
+      "question_number": 13,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen"
+      ],
+      "group_title": "Hoe planten overstroming overleven",
+      "intro_text": "De onderzoekers hopen de opgedane kennis te kunnen gebruiken om\ndoor middel van genetische modificatie landbouwgewassen te\nbeschermen tegen overstromingen. Met genetische modificatie kunnen in\nlandbouwgewassen de volgende veranderingen worden aangebracht:\n1 het PGB1-gen knock-out maken\n2 cisgene PGB1-genen toevoegen\n3 genen voor ethyleenproductie knock-out maken\n4 cisgene genen voor ethyleenproductie toevoegen",
+      "question_text": "Noteer de nummers van de twee veranderingen die landbouwgewassen\nbeter bestand zouden kunnen maken tegen overstroming.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(alleen de nummers) 2 en 4",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "(alleen de nummers) 2 en 4\nDe nijlpaarden van Pablo Escobar",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2025-1-q14",
+      "exam_id": "vwo-biologie-2025-1",
+      "question_number": 14,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen"
+      ],
+      "group_title": "De nijlpaarden van Pablo Escobar",
+      "intro_text": "Toen de beruchte drugsbaron Pablo Escobar in 1993 was doodgeschoten,\nlegde de Colombiaanse regering beslag op zijn landgoed en\nprivédierentuin. De meeste dieren kregen een ander onderkomen, maar\nde nijlpaarden werden aan hun lot overgelaten, met grote gevolgen voor\nde aquatische ecosystemen in Colombia.\nRond 1980 haalde Escobar vier nijlpaarden (Hippopotamus amphibius,\nafbeelding 1) uit Zuid-Afrika. Na 1993 nam de populatie op het landgoed\nsterk in grootte toe en verspreidde zich vanuit daar over het uitgestrekte\nmerengebied langs de rivier de Magdalena.\nNijlpaarden zijn semi-aquatische herbivoren: overdag verblijven ze in het\nwater, ’s nachts verlaten ze het water om te gaan grazen.\nafbeelding 1\nIn 2019 is de groei van de Colombiaanse nijlpaardenpopulatie in kaart\ngebracht en is er een voorspelling gemaakt van de groei van de populatie\nin de komende jaren. In afbeelding 2 geven gesloten bolletjes de\nwaargenomen aantallen weer, en open bolletjes de voorspelde aantallen.\nIn 2019 waren er tussen de 65 en 80 nijlpaarden.\nafbeelding 2\nHieronder staan uitspraken over de populatiegroei van de nijlpaarden\n(afbeelding 2).\n1 De invloed van dichtheidsafhankelijke factoren neemt af naarmate de\npopulatie groter wordt.\n2 De sterke groei is mogelijk doordat er een passende niche aanwezig\nis.\n3 Als de groei zich zo doorzet, zal het aantal in 2080 tussen de 13.000\nen 15.000 zijn.",
+      "question_text": "Schrijf de nummers 1, 2 en 3 onder elkaar. Noteer erachter of de\nbijbehorende uitspraak juist of onjuist is.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "1 onjuist",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "1 onjuist\n2 juist\n3 onjuist\nindien drie nummers correct 2\nindien twee nummers correct 1\nindien minder dan twee nummers correct 0\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2025-1-q15",
+      "exam_id": "vwo-biologie-2025-1",
+      "question_number": 15,
+      "subject": "Biologie",
+      "topic": "Regeling & Waarneming (Zenuwstelsel/Hormonen)",
+      "subtopics": [
+        "oog",
+        "oor"
+      ],
+      "group_title": "De nijlpaarden van Pablo Escobar",
+      "intro_text": "In Afrika veroorzaken droge perioden een hoge sterfte onder nijlpaarden.\nIn Colombia zijn er geen ernstige droogteperioden. De populatiegrootte\nzal daar waarschijnlijk op termijn gereguleerd worden door biotische\nfactoren.",
+      "question_text": "Licht aan de hand van een voorbeeld toe hoe een biotische factor de\ngroei van de populatie nijlpaarden in Colombia zou kunnen beperken.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "voorbeelden van een juist antwoord:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeelden van een juist antwoord:\n- Er breekt een ziekte uit, waardoor dieren sterven.\n- Door voedselgebrek overleven er minder jongen.\n- Door concurrentie is er minder voedsel voor nijlpaarden beschikbaar,\nwaardoor nijlpaarden minder vruchtbaar zijn.\n- Door jacht gaan er dieren dood.\nOpmerking\nAan het antwoord predatie met een bijpassende toelichting, het scorepunt\ntoekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2025-1-q16",
+      "exam_id": "vwo-biologie-2025-1",
+      "question_number": 16,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen"
+      ],
+      "group_title": "De nijlpaarden van Pablo Escobar",
+      "intro_text": "Doordat de nijlpaardenpopulatie in Colombia afstamt van slechts vier\nindividuen, is de genenpool van deze populatie anders dan die van\npopulaties in Afrika.",
+      "question_text": "Noteer de biologische term voor deze vorm van genetic drift.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "stichtereffect / founder effect",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "stichtereffect / founder effect\nOpmerking\nAan het antwoord bottleneck effect of flessenhalseffect geen scorepunt\ntoekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2025-1-q17",
+      "exam_id": "vwo-biologie-2025-1",
+      "question_number": 17,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "soortvorming"
+      ],
+      "group_title": "De nijlpaarden van Pablo Escobar",
+      "intro_text": "Sommige wetenschappers denken dat de populatie nijlpaarden in\nColombia zich zal ontwikkelen tot een aparte soort.",
+      "question_text": "Is dat een voorbeeld van sympatrische soortvorming of van allopatrische\nsoortvorming? Licht je antwoord toe.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "allopatrische (soortvorming), met een toelichting waaruit blijkt dat er een",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "allopatrische (soortvorming), met een toelichting waaruit blijkt dat er een\n(ruimtelijke) scheiding / geen contact is tussen de populaties (in Afrika en\nColombia)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2025-1-q18",
+      "exam_id": "vwo-biologie-2025-1",
+      "question_number": 18,
+      "subject": "Biologie",
+      "topic": "Celbiologie & Stofwisseling",
+      "subtopics": [
+        "fotosynthese",
+        "enzym"
+      ],
+      "group_title": "De nijlpaarden van Pablo Escobar",
+      "intro_text": "Nijlpaarden worden ‘ecosystem engineers’ genoemd, omdat zij water- en\nlandecosystemen ingrijpend beïnvloeden. Grote grazers zoals nijlpaarden\nkunnen successie in landecosystemen tegengaan doordat ze de vestiging\nen/of groei van pioniersoorten en climaxsoorten beïnvloeden.",
+      "question_text": "Beschrijf – aan de hand van een voorbeeld – hoe nijlpaarden de\nsuccessie kunnen tegengaan. Geef hierbij aan hoe climaxsoorten worden\nbeïnvloed.\nNijlpaarden eten op het land, maar poepen in het water. Ecologen wilden\nweten wat het effect hiervan is op ecosystemen in Colombia. Ze deden\nonderzoek in meren met nijlpaarden en in meren zonder nijlpaarden.\nDe ecologen bepaalden daar van kleine organische moleculen:\n- de verhouding tussen de koolstofisotopen 13C en 12C\n- de verhouding tussen de stikstofisotopen 15N en 14N\nDe verhouding 13C/12C verschilt tussen plantensoorten als gevolg van een\nverschil in fotosynthese. In gematigde streken zijn de meeste\nplantensoorten C3-planten. Het CO2-fixerende enzym van C3-planten\nbindt voornamelijk CO2 met de lichtere koolstofisotoop.\nC4-planten groeien alleen op land, en komen vaker voor in tropische\ngebieden zoals in Afrika en Colombia. Deze planten maken gebruik van\neen CO2-fixerend enzym dat minder onderscheid maakt tussen de twee\nisotopen.\nUit de verhouding 15N/14N van organische stoffen is af te leiden van welk\ntrofisch niveau deze stoffen afkomstig zijn.\nIn afbeelding 3 is de relatie tussen de verhouding 13C/12C en de\nverhouding 15N/14N weergegeven op drie trofische niveaus in twee\nvoedselketens: een voedselketen gebaseerd op C3-planten en een\nvoedselketen gebaseerd op C4-planten.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2025-1/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "een juist voorbeeld",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "een beschrijving waaruit blijkt dat er een negatieve invloed is op de groei/vestiging/overleving van climaxsoorten",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeelden van een juist antwoord:\n- Doordat nijlpaarden bij het grazen ook jonge boompjes eten, kunnen\ndie climaxsoorten niet groot worden.\n- Doordat nijlpaarden de bodem verdichten, kunnen climaxsoorten zich\nniet vestigen.\n- Nijlpaarden voeren nutriënten af, waardoor er vooral groeiplaatsen zijn\nwaar climaxsoorten minder goed groeien.\n- Nijlpaarden vertrappen de vegetatie, waardoor climaxsoorten niet\nkunnen overleven.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2025-1-q19",
+      "exam_id": "vwo-biologie-2025-1",
+      "question_number": 19,
+      "subject": "Biologie",
+      "topic": "Celbiologie & Stofwisseling",
+      "subtopics": [
+        "enzym"
+      ],
+      "group_title": "De nijlpaarden van Pablo Escobar",
+      "intro_text": "afbeelding 3\nHet CO2-fixerende enzym van C3-planten bindt CO2, waardoor een C3-\nmolecuul gevormd wordt.",
+      "question_text": "Noteer de naam van dit C3-molecuul. Gebruik je informatieboek.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "glycerinezuur-3-fosfaat/3-glycerinezuurfosfaat",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "glycerinezuur-3-fosfaat/3-glycerinezuurfosfaat\nOpmerking\nAan het antwoord glycerinezuur, glycerinezuur-1,3-difosfaat\nof (3-)glyceraldehyde-3-fosfaat, het scorepunt toekennen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2025-1-q20",
+      "exam_id": "vwo-biologie-2025-1",
+      "question_number": 20,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen"
+      ],
+      "group_title": "De nijlpaarden van Pablo Escobar",
+      "intro_text": "Organismen die hoger in de voedselketen staan, bevatten relatief meer\n15N.",
+      "question_text": "Welk van de volgende processen kan dit verklaren?\nAminozuren met 14N worden relatief …",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Antwoord: A",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Antwoord: A",
+      "is_multiple_choice": true,
+      "options": [
+        "A vaker afgebroken.",
+        "B vaker omgezet in andere aminozuren.",
+        "C minder vaak uitgescheiden.",
+        "D minder vaak gevormd bij de stikstofassimilatie."
+      ],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2025-1-q21",
+      "exam_id": "vwo-biologie-2025-1",
+      "question_number": 21,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen"
+      ],
+      "group_title": "De nijlpaarden van Pablo Escobar",
+      "intro_text": "De resultaten van de bepalingen van de verhouding 13C/12C en de\nverhouding 15N/14N in de Colombiaanse meren zijn weergegeven in\nafbeelding 4. Elk bolletje geeft het gemiddelde aan van watermonsters die\ngenomen zijn in een bepaald meer.\nafbeelding 4",
+      "question_text": "Beredeneer dat de metingen (afbeelding 4) een ondersteuning zijn voor\nde hypothese dat de nijlpaarden plantaardig materiaal van het land naar\nhet water verplaatsen.\nMet de toename van het aantal nijlpaarden neemt ook de concentratie\norganische stoffen in het water toe. De verwachting is dat op den duur\neutrofiëring zal ontstaan. In een tweede onderzoek werd gedurende 24\nuur de zuurstofconcentratie in het water gemeten in meren met\nnijlpaarden en in meren zonder nijlpaarden. In afbeelding 5 zijn de\nresultaten van twee meren met en twee meren zonder nijlpaarden\nweergegeven.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2025-1/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "de verhouding 13C/12C in meren met nijlpaarden hoog is / hoger is dan in meren zonder nijlpaarden.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "dat (waarschijnlijk) veroorzaakt wordt door materiaal afkomstig van C4- planten (van het land uit uitwerpselen van nijlpaarden).",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Uit het antwoord moet blijken dat",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2025-1-q22",
+      "exam_id": "vwo-biologie-2025-1",
+      "question_number": 22,
+      "subject": "Biologie",
+      "topic": "Regeling & Waarneming (Zenuwstelsel/Hormonen)",
+      "subtopics": [
+        "oor"
+      ],
+      "group_title": "De nijlpaarden van Pablo Escobar",
+      "intro_text": "afbeelding 5",
+      "question_text": "Verklaar waardoor in de meren met nijlpaarden het verloop van de\nO2-concentratie\n- ’s nachts anders is dan in meren zonder nijlpaarden;\n- overdag anders is dan in meren zonder nijlpaarden.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2025-1/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "’s nachts meer afbraak van organische stoffen plaatsvindt / ’s nachts meer afbraak door reducenten/bacteriën plaatsvindt (waarbij O2 wordt verbruikt).",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(meer voedingsstoffen aanwezig zijn voor algen/planten zodat) overdag meer fotosynthese plaatsvindt (en er daardoor meer O2-productie is).",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Uit het antwoord moet blijken dat in meren met nijlpaarden",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2025-1-q23",
+      "exam_id": "vwo-biologie-2025-1",
+      "question_number": 23,
+      "subject": "Biologie",
+      "topic": "Ecologie & Duurzaamheid",
+      "subtopics": [
+        "biodiversiteit",
+        "eutrofiëring"
+      ],
+      "group_title": "De nijlpaarden van Pablo Escobar",
+      "intro_text": "Wetenschappers veronderstellen dat de nijlpaarden ook de biodiversiteit\nin het gebied zullen beïnvloeden.\nHieronder staan gevolgen van de aanwezigheid van nijlpaarden.\n1 Nijlpaarden concurreren met inheemse soorten zoals zeekoeien,\nrivierschildpadden en otters.\n2 Nijlpaarden creëren meer verschillende habitats in de rivier.\n3 Er zijn nijlpaardkadavers aanwezig.\n4 Er treedt eutrofiëring op.",
+      "question_text": "Schrijf de nummers 1 tot en met 4 onder elkaar. Noteer erachter of het\nbijbehorende gevolg de biodiversiteit wel of niet zal verhogen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "1 niet",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "1 niet\n2 wel\n3 wel\n4 niet\nindien vier nummers correct 2\nindien drie nummers correct 1\nindien minder dan drie nummers correct 0\nOnderzoek naar pijnbeleving",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2025-1-q24",
+      "exam_id": "vwo-biologie-2025-1",
+      "question_number": 24,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen",
+        "mutatie",
+        "stamboom"
+      ],
+      "group_title": "Onderzoek naar pijnbeleving",
+      "intro_text": "Het team van neurobioloog John Wood onderzoekt families waarin een\nafwijkende pijnbeleving veel voorkomt. In 2018 beschreef Wood een\nerfelijke aandoening in de familie Marsili die ongevoelig maakt voor pijn.\nDe aandoening kreeg de naam Marsili-syndroom. Het onderzoek van\nWood kan bijdragen aan de ontwikkeling van nieuwe medicijnen voor het\nbehandelen van chronische pijn.\nLetizia Marsili dacht dat ze gewoon stoer en sterk was: pijn, ijskou en\nbloedhete oppervlakken deden haar niets. Ook haar moeder Maria en vier\nandere leden van hun familie zijn nauwelijks gevoelig voor pijn, hitte en\nextreme kou. Wood en zijn team onderzochten Letizia en haar familie. Ze\nanalyseerden het genoom van alle familieleden en vonden de oorzaak:\neen zeer zeldzame mutatie in het ZFHX2-gen, gelegen op chromosoom\n14. Ze noemden deze mutatie de Marsili-mutatie.\nIn afbeelding 1 is de stamboom van de familie van Letizia weergegeven.\nafbeelding 1",
+      "question_text": "Beredeneer dat uit de informatie in de tekst en de stamboom blijkt dat de\nMarsili-mutatie\n- autosomaal overerft;\n- en zeer waarschijnlijk dominant overerft.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2025-1/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "de mutatie autosomaal is, omdat deze op chromosoom 14 ligt.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de mutatie (zeer waarschijnlijk) dominant is, omdat anders de drie (aangetrouwde) mannen (die het fenotype niet hebben) alle drie drager zouden zijn (en dat is zeer onwaarschijnlijk als het zo zeldzaam is).",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Uit het antwoord moet blijken dat\nOpmerking\nAls de kandidaat uit de stamboom afleidt dat het niet X-chromosomaal kan\nzijn, het eerste scorepunt niet toekennen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2025-1-q25",
+      "exam_id": "vwo-biologie-2025-1",
+      "question_number": 25,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen",
+        "mutatie"
+      ],
+      "group_title": "Onderzoek naar pijnbeleving",
+      "intro_text": "Maria’s ouders voelden wel gewoon pijn. Ergens voor of tijdens het leven\nvan Maria is er een moment geweest dat de Marsili-mutatie in een cel is\nontstaan.\nHieronder staan drie perioden.\n1 de periode waarin de geslachtscellen zijn gevormd waaruit Maria is\nontstaan\n2 de periode van de klievingsdelingen van de zygote waaruit Maria zich\nheeft ontwikkeld\n3 de periode na Maria’s geboorte",
+      "question_text": "Schrijf de nummers 1, 2 en 3 onder elkaar. Noteer erachter of de Marsili-\nmutatie wel of niet in de bijbehorende periode kan zijn ontstaan.\nNa bijvoorbeeld een botbreuk ervaren mensen met een normale\npijnbeleving eerst een stekende pijn en daarna een zeurende pijn. De\npijnsignalen bij stekende pijn worden doorgegeven door Aδ-sensorische\nneuronen; bij zeurende pijn door C-sensorische neuronen. In tabel 1 zijn\nenkele eigenschappen gegeven van deze twee typen neuronen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2025-1/fig-p14-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "1 wel",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "1 wel\n2 wel\n3 niet\nindien drie nummers correct 2\nindien twee nummers correct 1\nindien minder dan twee nummers correct 0",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2025-1-q26",
+      "exam_id": "vwo-biologie-2025-1",
+      "question_number": 26,
+      "subject": "Biologie",
+      "topic": "Regeling & Waarneming (Zenuwstelsel/Hormonen)",
+      "subtopics": [
+        "neuron",
+        "oor"
+      ],
+      "group_title": "Onderzoek naar pijnbeleving",
+      "intro_text": "tabel 1\nAδ-sensorische C-sensorische\nneuronen neuronen\ntype pijn stekende pijn zeurende pijn\ndiameter uitlopers (µm) 1-5 0,2-2\ngeleidingssnelheid (m/s) 6-30 0,5-2\nonderdeel P aanwezig afwezig\nBehalve de kleine diameter van de uitlopers is ook de afwezigheid van\nonderdeel P bepalend voor de trage geleidingssnelheid van de\nC-sensorische neuronen bij zeurende pijn.",
+      "question_text": "Noteer de naam van onderdeel P.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "myeline(schede) / cellen van Schwann",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "myeline(schede) / cellen van Schwann\nOpmerking\nAan het antwoord insnoering van Ranvier, het scorepunt toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2025-1-q27",
+      "exam_id": "vwo-biologie-2025-1",
+      "question_number": 27,
+      "subject": "Biologie",
+      "topic": "Regeling & Waarneming (Zenuwstelsel/Hormonen)",
+      "subtopics": [
+        "oor"
+      ],
+      "group_title": "Onderzoek naar pijnbeleving",
+      "intro_text": "Maria brak eens haar enkel bij een val. Ze voelde wel een steek, maar ze\nhad er verder geen last van. Alleen vanwege de zwelling bezocht ze haar\nhuisarts.",
+      "question_text": "Hoeveel tijd zit er bij mensen met een normale pijnbeleving minimaal\ntussen het begin van de stekende pijn van een enkelbreuk, en het begin\nvan de zeurende pijn erna? Ga uit van een lengte van de sensorische\nuitlopers van 1,0 meter.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2025-1/fig-p14-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Antwoord: A",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Antwoord: A",
+      "is_multiple_choice": true,
+      "options": [
+        "A ongeveer 0,3 seconden",
+        "B ongeveer 0,5 seconden",
+        "C ongeveer 1,8 seconden",
+        "D ongeveer 2,0 seconden"
+      ],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2025-1-q28",
+      "exam_id": "vwo-biologie-2025-1",
+      "question_number": 28,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen",
+        "mutatie",
+        "fenotype"
+      ],
+      "group_title": "Onderzoek naar pijnbeleving",
+      "intro_text": "De leden van de familie Marsili zijn ongevoelig voor zeurende pijn doordat\nhun C-sensorische neuronen anders werken als gevolg van een\npuntmutatie in het ZFHX2-gen. Het ZFHX2-eiwit is een transcriptiefactor.\nDoor de puntmutatie komen in de C-sensorische neuronen bepaalde\ngenen die betrokken zijn bij de verwerking van pijnsignalen minder tot\nexpressie.\nIn afbeelding 2 is een doorsnede van het ruggenmerg weergegeven. De\ndrie letters (P, Q en R) geven plaatsen aan waar zich cellichamen van\nneuronen bevinden.\nafbeelding 2",
+      "question_text": "- Op welke plaats of plaatsen is het ZFHX2-gen aanwezig?\n- Op welke plaats of plaatsen leidt een afwijkende genexpressie van het\nZFHX2-gen tot het Marsili-fenotype?\nNoteer je antwoord als volgt:\ngen aanwezig in:...\nafwijkende genexpressie in:...",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2025-1/fig-p15-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(gen aanwezig in) P, Q en R",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(afwijkende genexpressie in alleen) Q",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2025-1-q29",
+      "exam_id": "vwo-biologie-2025-1",
+      "question_number": 29,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen",
+        "mutatie",
+        "evolutie"
+      ],
+      "group_title": "Onderzoek naar pijnbeleving",
+      "intro_text": "In tabel 2 is de aminozuurvolgorde van het ZFHX2-eiwit rondom de\nMarsili-mutatie bij de mens en bij verschillende diersoorten weergegeven.\ntabel 2\nmens met Marsili-mutatie QVWFQNTRAREKKGQFRSTP\nmens zonder de mutatie QVWFQNTRARERKGQFRSTP\nchimpansee QVWFQNTRARERKGQFRSTP\nhond QVWFQNTRARERKGQFRSTP\nhuismuis QVWFQNTRARERKGQFRSTP\nDe Marsili-mutatie bevindt zich in een deel van het gen waarin normaal\ngeen genetische variatie aanwezig is.",
+      "question_text": "Beredeneer waardoor dit deel van het ZFHX2-gen in de loop van de\nevolutie hetzelfde is gebleven.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2025-1/fig-p15-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "het organisme niet goed reageert op lichaamsschade/pijn als het ZFHX2-gen (hier) gemuteerd raakt, / het organisme niet goed reageert op lichaamsschade/pijn als het ZFHX2-eiwit niet goed functioneert,",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(waardoor) de overlevingskans/fitness / het voortplantingssucces kleiner is (en de mutatie wordt weggeselecteerd).",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Uit het antwoord moet blijken dat\nof\n- een organisme zonder mutatie van het ZFHX2-gen beter reageert op\nlichaamsschade/pijn (dan een organisme met mutatie), / een\norganisme beter reageert op lichaamsschade/pijn als het ZFHX2-eiwit\nfunctioneert (dan een organisme waarbij dat niet zo is), 1\n- (waardoor) de overlevingskans/fitness / het voortplantingssucces\ngroter is (dan bij een organisme met de mutatie). 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2025-1-q30",
+      "exam_id": "vwo-biologie-2025-1",
+      "question_number": 30,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen",
+        "mutatie",
+        "fenotype"
+      ],
+      "group_title": "Onderzoek naar pijnbeleving",
+      "intro_text": "Het onderzoeksteam concludeerde na onderzoek aan huismuizen waarbij\nde Marsili-mutatie was aangebracht, dat de puntmutatie inderdaad het\nafwijkende fenotype veroorzaakt.",
+      "question_text": "Welke puntmutatie is bij de huismuizen aangebracht in de coderende\nstreng van het ZFHX2-gen?",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2025-1/fig-p16-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Antwoord: C",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Antwoord: C",
+      "is_multiple_choice": true,
+      "options": [
+        "A C → A",
+        "B C → T",
+        "C G → A",
+        "D G → T John Wood heeft meer families opgespoord waarin een afwijkende pijnbeleving voorkomt. Hij vond families met leden die bij de geringste warmte extreme pijn ervaren; deze aandoening heet IEM (inherited erythromelalgia). Ook vond hij families met leden die juist helemaal geen pijn ervaren; deze aandoening wordt CIP genoemd (congenital insensitivity to pain). Beide aandoeningen worden veroorzaakt door een puntmutatie in het SCN9A-gen dat codeert voor een bepaald type Na+-kanaaltje dat aanwezig is in C-sensorische neuronen. Toen bekend was hoe een mutatie de pijn bij IEM veroorzaakt, kon naar een stof gezocht worden die het Na+-kanaaltje zo beïnvloedt dat het CIP-fenotype wordt nagebootst."
+      ],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2025-1-q31",
+      "exam_id": "vwo-biologie-2025-1",
+      "question_number": 31,
+      "subject": "Biologie",
+      "topic": "Regeling & Waarneming (Zenuwstelsel/Hormonen)",
+      "subtopics": [
+        "neuron",
+        "oor"
+      ],
+      "group_title": "Onderzoek naar pijnbeleving",
+      "intro_text": "Bij leden van één van de hierboven beschreven families openen de\nNa+-kanaaltjes in de C-sensorische neuronen zich bij een kleinere stijging\nvan de membraanpotentiaal dan normaal.",
+      "question_text": "Is de drempelpotentiaal van deze Na+-kanaaltjes hoger of lager dan\nnormaal? En hebben deze personen de aandoening CIP of IEM?\ndrempelpotentiaal aandoening",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Antwoord: D",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Antwoord: D",
+      "is_multiple_choice": true,
+      "options": [
+        "A hoger CIP",
+        "B hoger IEM",
+        "C lager CIP",
+        "D lager IEM"
+      ],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2025-1-q32",
+      "exam_id": "vwo-biologie-2025-1",
+      "question_number": 32,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen",
+        "mutatie",
+        "genotype"
+      ],
+      "group_title": "Onderzoek naar pijnbeleving",
+      "intro_text": "Als een mutatie tot gevolg heeft dat een eiwit niet meer goed functioneert,\nheet dit functieverlies, zoals bij CIP. Er is sprake van functiewinst als door\neen mutatie een eiwit zodanig verandert dat het een nieuwe of versterkte\nwerking heeft, zoals bij IEM. Bij heterozygote genotypen wordt het type\novererving van deze mutaties duidelijk.",
+      "question_text": "Erft een functieverlies-mutatie gewoonlijk dominant of recessief over? En\neen functiewinst-mutatie?\nfunctieverlies-mutatie functiewinst-mutatie",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Antwoord: C",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Antwoord: C",
+      "is_multiple_choice": true,
+      "options": [
+        "A dominant dominant",
+        "B dominant recessief",
+        "C recessief dominant",
+        "D recessief recessief"
+      ],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2025-1-q33",
+      "exam_id": "vwo-biologie-2025-1",
+      "question_number": 33,
+      "subject": "Biologie",
+      "topic": "Regeling & Waarneming (Zenuwstelsel/Hormonen)",
+      "subtopics": [
+        "neuron",
+        "oor"
+      ],
+      "group_title": "Onderzoek naar pijnbeleving",
+      "intro_text": "Een stof die Na+-kanaaltjes in C-sensorische neuronen blokkeert, zou een\npijnstillend medicijn zijn voor mensen met IEM en voor mensen met\nandere vormen van chronische pijn. Het is relatief eenvoudig om een stof\nte ontwerpen die de porie van het Na+-kanaaltje blokkeert. Het probleem\nis echter dat deze porie gelijk is aan de poriën van andere typen\nNa+-kanaaltjes, zoals de Na+-kanaaltjes in het hart.",
+      "question_text": "Welke aandoening zou dan door deze stof veroorzaakt kunnen worden?",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Antwoord: B",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Antwoord: B\nVraag Antwoord Scores\nHistamine-intoxicatie",
+      "is_multiple_choice": true,
+      "options": [
+        "A een hartinfarct",
+        "B een hartritmestoornis",
+        "C een lekkende hartklep"
+      ],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2025-1-q34",
+      "exam_id": "vwo-biologie-2025-1",
+      "question_number": 34,
+      "subject": "Biologie",
+      "topic": "Celbiologie & Stofwisseling",
+      "subtopics": [
+        "enzym"
+      ],
+      "group_title": "Histamine-intoxicatie",
+      "intro_text": "In 2018 meldden enkele personeelsleden van een ziekenhuis zich bij de\nspoedeisende hulp. Een alerte arts herkende de symptomen van\nhistamine-intoxicatie. Waarschijnlijk hadden ze dit opgelopen door het\neten van een bedorven tonijnsalade in het personeelsrestaurant.\nHistamine-intoxicatie kan ontstaan bij mensen die bedorven voedsel\nhebben gegeten dat veel histamine bevat. Bacteriën, in bijvoorbeeld\ntonijnsalade, zetten de stof histidine om in histamine met behulp van het\nenzym histidine-decarboxylase (afbeelding 1).\nIn het menselijk lichaam is histamine een mediator bij allergische reacties.\nDe symptomen bij histamine-intoxicatie zijn benauwdheid, een rode huid,\nhartkloppingen en koorts.\nafbeelding 1\nDe omzetting van histidine vindt vooral plaats boven de 4 °C.",
+      "question_text": "Geef een verklaring op moleculair niveau waardoor enzymreacties onder\ndeze temperatuur nauwelijks plaatsvinden.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2025-1/fig-p17-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Uit het antwoord moet blijken dat enzymen dan te weinig (effectieve)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Uit het antwoord moet blijken dat enzymen dan te weinig (effectieve)\nbotsingen hebben met substraatmoleculen. / dat de kans dat enzymen aan\nsubstraatmoleculen binden kleiner is. / dat de beweging van moleculen te\ntraag is.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2025-1-q35",
+      "exam_id": "vwo-biologie-2025-1",
+      "question_number": 35,
+      "subject": "Biologie",
+      "topic": "Celbiologie & Stofwisseling",
+      "subtopics": [
+        "cel",
+        "membraan"
+      ],
+      "group_title": "Histamine-intoxicatie",
+      "intro_text": "Histamine-intoxicatie kan optreden na het eten van bedorven voedsel dat\nveel histidine bevat, zoals vis en kaas.",
+      "question_text": "Verklaar dat histidine vooral in eiwitrijke producten aanwezig is.\nOp de membraan van gladde spiercellen in de bronchiolen is de\nhistaminereceptor H1 (H1-receptor, afbeelding 2) aanwezig. Rechts in\nafbeelding 2 is de signaalcascade weergegeven die na binding van\nhistamine aan de H1-receptor leidt tot samentrekking van de gladde\nspiercel.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2025-1/fig-p18-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Uit het antwoord moet blijken dat histidine een aminozuur is.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Uit het antwoord moet blijken dat histidine een aminozuur is.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2025-1-q36",
+      "exam_id": "vwo-biologie-2025-1",
+      "question_number": 36,
+      "subject": "Biologie",
+      "topic": "Celbiologie & Stofwisseling",
+      "subtopics": [],
+      "group_title": "Histamine-intoxicatie",
+      "intro_text": "afbeelding 2\nBij signaalcascades spelen second messengers een belangrijke rol.\nHieronder staan moleculen die zijn betrokken bij de signaalcascade.\n1 H1-receptor\n2 histamine\n3 IP3\n4 GDP",
+      "question_text": "Schrijf de nummers 1 tot en met 4 onder elkaar. Noteer erachter of het\nbijbehorende molecuul wel of niet als second messenger dient in deze\nsignaalcascade.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "1 niet",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "1 niet\n2 niet\n3 wel\n4 niet\nindien vier nummers correct 2\nindien drie nummers correct 1\nindien minder dan drie nummers correct 0",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2025-1-q37",
+      "exam_id": "vwo-biologie-2025-1",
+      "question_number": 37,
+      "subject": "Biologie",
+      "topic": "Regeling & Waarneming (Zenuwstelsel/Hormonen)",
+      "subtopics": [
+        "oor",
+        "spier",
+        "ademhaling"
+      ],
+      "group_title": "Histamine-intoxicatie",
+      "intro_text": "De zieke personeelsleden hadden onder andere last van benauwdheid.\nDe benauwdheid wordt veroorzaakt doordat histamine het glad\nspierweefsel in de bronchiolen laat samentrekken. Tijdens de\nbenauwdheid neemt de ademhalingsfrequentie toe doordat het\nademcentrum wordt gestimuleerd.",
+      "question_text": "Leg uit hoe samentrekking van het glad spierweefsel in de bronchiolen\nleidt tot de stimulering van het ademcentrum.\nIn de gladde spiercellen rond de slagadertjes is een ander type\nhistaminereceptoren aanwezig: de H2-receptoren. Binding van histamine\naan H2-receptoren laat deze gladde spiercellen ontspannen.\nBij histamine-intoxicatie wordt de bloeddruk van de patiënt bepaald.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(door samentrekking van glad spierweefsel) de bronchiolen nauwer worden, / er minder lucht (per tijdseenheid) doorstroomt, / de ventilatie afneemt,",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(waardoor) in het bloed de CO2-concentratie toeneemt, / de pH afneemt, / de O2-concentratie afneemt,",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(waardoor) (chemo)receptoren een signaal doorgeven (zodat het ademcentrum wordt gestimuleerd).",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Uit het antwoord moet blijken dat",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2025-1-q38",
+      "exam_id": "vwo-biologie-2025-1",
+      "question_number": 38,
+      "subject": "Biologie",
+      "topic": "Regeling & Waarneming (Zenuwstelsel/Hormonen)",
+      "subtopics": [
+        "oor",
+        "bloeddruk"
+      ],
+      "group_title": "Histamine-intoxicatie",
+      "intro_text": null,
+      "question_text": "Welke bloeddruk is passend bij dit effect van histamine?",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Antwoord: A",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Antwoord: A",
+      "is_multiple_choice": true,
+      "options": [
+        "A 80/40 mmHg (11/5 kPa)",
+        "B 120/80 mmHg (16/11 kPa)",
+        "C 160/120 mmHg (21/16 kPa)"
+      ],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2025-1-q39",
+      "exam_id": "vwo-biologie-2025-1",
+      "question_number": 39,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen"
+      ],
+      "group_title": "Histamine-intoxicatie",
+      "intro_text": "Twee andere symptomen van histamine-intoxicatie zijn koorts en een\nsterker doorbloede en daardoor rode huid. Deze symptomen zijn\ntegenstrijdig.",
+      "question_text": "Verklaar dat het effect van een sterker doorbloede huid tegengesteld is\naan het ontstaan van koorts.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Uit het antwoord moet blijken dat bij een rode huid (er meer bloed wordt",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Uit het antwoord moet blijken dat bij een rode huid (er meer bloed wordt\nvervoerd door de huid zodat) het lichaam meer warmte kwijtraakt (en er bij\nkoorts juist warmte wordt vastgehouden/geproduceerd).",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2025-1-q40",
+      "exam_id": "vwo-biologie-2025-1",
+      "question_number": 40,
+      "subject": "Biologie",
+      "topic": "Celbiologie & Stofwisseling",
+      "subtopics": [
+        "cel"
+      ],
+      "group_title": "Histamine-intoxicatie",
+      "intro_text": "De personeelsleden met de histamine-intoxicatie kregen clemastine-\ntabletten. Clemastine blokkeert de H1-receptoren. In de tabel staan\nenkele farmacologische eigenschappen van dit medicijn.\nmaximale werking binnen 5 tot 7 uur na inname\nwerkingsduur tot 12 uur na inname\nresorptie volledig\ntijdsduur tot maximale 2 tot 4 uur na inname\nconcentratie in het bloed\nopname uit de darmen vanaf 30 minuten na inname\nafbraak in sterke mate in de lever",
+      "question_text": "Is anderhalf uur na inname de clemastine-concentratie in de leverader\nhoger of lager dan die in de poortader? En is de clemastine-concentratie\nin de leverslagader dan hoger of lager dan die in de poortader?\nin leverader in leverslagader",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2025-1/fig-p19-01.png",
+        "/exam-assets/vwo-biologie-2025-1/fig-p19-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Antwoord: D",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Antwoord: D\n5 Aanleveren scores\nVerwerk de scores van de alfabetisch eerste vijf kandidaten per examinator in de\napplicatie Wolf. Cito gebruikt deze gegevens voor de analyse van de examens.\nOm de gegevens voor dit doel met Cito uit te wisselen dient u ze uiterlijk op 30 mei te\naccorderen.\nOok na 30 mei kunt u nog tot en met 11 juni gegevens voor Cito accorderen. Deze\ngegevens worden niet meer meegenomen in de hierboven genoemde analyses, maar\nworden wel meegenomen bij het genereren van de groepsrapportage.\nNa accordering voor Cito kunt u in Wolf de gegevens nog wijzigen om ze vervolgens vrij\nte geven voor het overleg met de externe corrector. Deze optie is relevant als u Wolf\nook gebruikt voor uitwisseling van de gegevens met de externe corrector.\ntweede tijdvak\nOok in het tweede tijdvak wordt de normering mede gebaseerd op door kandidaten\nbehaalde scores. Wissel te zijner tijd ook voor al uw tweede-tijdvak-kandidaten de\nscores uit met Cito via Wolf. Dit geldt niet voor de aangewezen vakken.\n6 Bronvermeldingen\nSlangengifklieren uit het lab\nafbeelding 1 Stock Vector ID: 1032767239 poison snake infographic vector. gritsalak karalak\nafbeelding 2 Stock Photo ID: 1780209878 milking the most dangerous snake in the world. storytold\nafbeelding 3, 4 Yorick Post et al. Snake Venom Gland Organoids. Cell, ArticleVolume 180, Issue 2p233-\n247.e21January 23, 2020\nHoe planten overstroming overleven\nafbeelding 1 By Original uploader was Brona at en.wikipedia. User:Roepers at nl.wikipedia -\nTransferred from en.wikipedia to Commons by Million_Moments. CC BY-SA 3.0,\nhttps://commons.wikimedia.org/w/index.php?curid=3668208\nafbeelding 2 Stichting Cito Instituut voor Toetsontwikkeling, 2025\nafbeelding 3 Stichting Cito Instituut voor Toetsontwikkeling, 2025\nDe nijlpaarden van Pablo Escobar\nafbeelding 1 Stock Photo ID: 1351698167 hippopotamus in Colombia. Memo Ossa\nafbeelding 2 Stichting Cito Instituut voor Toetsontwikkeling, 2025\nafbeelding 3 Merav Ben-David, Elizabeth A. Flaherty. Stable isotopes in mammalian research: a\nbeginner’s guide. Journal of Mammalogy, Volume 93, Issue 2, 30 April 2012, Pages 312–\n328, en Stock Vector ID: 1400789702 Salix Amplifolia shrub or tree growing up to 8 m tall,\nthe leaves up to 11 cm long, oval in shape, wavy along the edges, and hairy to woolly in\ntexture with shiny upper surfaces, vintage line drawing. Morphart Creation\nafbeelding 4 Stichting Cito Instituut voor Toetsontwikkeling, 2025\nafbeelding 5 Stichting Cito Instituut voor Toetsontwikkeling, 2025\nOnderzoek naar pijnbeleving\nafbeelding 1 Stichting Cito Instituut voor Toetsontwikkeling, 2025\nafbeelding 2 Stock Vector ID: 74226298 Cross section of the spinal cord. Alila Medical Media\nHistamine-intoxicatie\nafbeelding 1 Stichting Cito Instituut voor Toetsontwikkeling, 2025\nafbeelding 2 Stichting Cito Instituut voor Toetsontwikkeling, 2025\neinde ",
+      "is_multiple_choice": true,
+      "options": [
+        "A hoger hoger",
+        "B hoger lager",
+        "C lager hoger",
+        "D lager lager"
+      ],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": null
+}

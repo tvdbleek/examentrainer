@@ -1,0 +1,1071 @@
+{
+  "id": "vwo-natuurkunde-2017-1",
+  "subject": "Natuurkunde",
+  "year": 2017,
+  "period": 1,
+  "title": "VWO Natuurkunde 2017 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 0.9,
+  "max_points": 73,
+  "source_url": "https://archief28.sitearchief.nl/archives/sitearchief/20230828000000/https://www.examenblad.nl/examen/natuurkunde-vwo-2/2017/vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-natuurkunde-2017-1-q01",
+      "exam_id": "vwo-natuurkunde-2017-1",
+      "question_number": 1,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "weerstand",
+        "schakeling"
+      ],
+      "group_title": "Zonvolgsysteem",
+      "intro_text": "Tammo en Jelle hebben voor hun figuur 1\nprofielwerkstuk een ‘zonvolgsysteem’\ngemaakt. Dit is een opstelling met een\nzonnepaneel dat meedraait met de zon,\nzodat het zonnepaneel steeds loodrecht\nop de invallende zonnestralen staat. Het\nzonvolgsysteem bevat onder andere\ntwee exact dezelfde LDR’s\n(light dependent resistor) met\ndaartussen een schotje.\nZie figuur 1 en figuur 2.\nAls de zon niet recht boven de twee\nLDR’s staat, valt er een schaduw van\nhet schotje op één van de twee LDR’s.\nZie figuur 3.\nfiguur 2 figuur 3\nschotje schotje\nLDR1 LDR2 LDR1 LDR2\ninvallend zonlicht invallend zonlicht\nbegin een tijdje later\nTammo en Jelle plaatsen de twee figuur 4\nLDR’s in een schakeling met een A\nelektromotor die de opstelling met\nhet zonnepaneel kan laten draaien.\nHet schakelschema van het R1 = 50Ω R2 = 50Ω\nzonvolgsysteem staat in figuur 4.\nOm de schakeling te testen laten +\nU = 7,5V - B M C\nze op beide LDR’s evenveel licht\nvallen, zodat de weerstand van\nbeide LDR’s gelijk is. LDR1 LDR2",
+      "question_text": "Leg uit dat er in dit geval geen\nelektrische stroom door de motor\nloopt. D\nIn deze situatie levert de voeding een elektrische stroom van 100 mA.\nDe grootte van de weerstand van één zo’n LDR als functie van de\nverlichtingssterkte E in lux staat in figuur 5 weergegeven.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2017-1/fig-p02-05.png",
+        "/exam-assets/vwo-natuurkunde-2017-1/fig-p02-01.png",
+        "/exam-assets/vwo-natuurkunde-2017-1/fig-p02-02.png",
+        "/exam-assets/vwo-natuurkunde-2017-1/fig-p02-03.png",
+        "/exam-assets/vwo-natuurkunde-2017-1/fig-p02-04.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat beide parallelle takken identiek zijn / inzicht in de symmetrie van de schakeling",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat U AB = U AC of U DB = U DC",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe twee parallelle takken ABD en ACD zijn identiek. Dus staat er geen\nspanning over de motor en loopt er geen stroom door de motor.\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 1 toevoegen: Opmerking Als de kandidaat geen uitleg geeft aan de hand van de schakeling, geen scorepunten toekennen. en Op pagina 8,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-1-q02",
+      "exam_id": "vwo-natuurkunde-2017-1",
+      "question_number": 2,
+      "subject": "Natuurkunde",
+      "topic": "Astrofysica",
+      "subtopics": [
+        "ster",
+        "zon"
+      ],
+      "group_title": "Zonvolgsysteem",
+      "intro_text": "figuur 5\n0,7\nRLDR\n(kΩ)\n0,6\n0,5\n0,4\n0,3\n0,2\n0,1\n0\n0 20 40 60 80 100 120\nE ( · 103 lux)",
+      "question_text": "Bepaal de verlichtingssterkte op een LDR in deze situatie.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2017-1/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van U = IR met I = 1 I",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat R T = R 1 + R LDR",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: verlichtingssterkte E = 39 10 lux ⋅ 3 (met een marge van 2 10 lux ⋅ 3 )\nvoorbeelden van een bepaling:\nmethode 1\nOmdat door de hoofdkring een stroom loopt van 100 mA, loopt door elke\ntak een stroom van 50 mA. Voor elke tak geldt: U T = I R T T.\nInvullen levert: 7,5 = 50 10 ⋅ - 3 R.\nT\nDit geeft: R = T 150. Ω\nEr geldt: R T = R 1 + R LDR.\nDit levert: R LDR = 100 Ω= 0,10 k. Ω\nAflezen in figuur 3 geeft: verlichtingssterkte E = 39 10 lux. ⋅ 3\nLDR 2 bron\nof\nVraag Antwoord Scores\nmethode 2\nOmdat door de hoofdkring een stroom loopt van 100 mA, loopt door elke\ntak een stroom van 50 mA.\nVoor weerstand R1 geldt: U = I R = 50 10 ⋅ - 3 ⋅ 50 = 2,5 V.\nR 1 R 1 1\nDan geldt voor LDR1: U LDR = U - U R = 7,5 - 2,5 = 5,0 V.\n1\nU LDR 5,0\nDan geldt: R LDR = = = 100 Ω= 0,10 k. Ω\nI 50 10 ⋅ - 3\nAflezen in figuur 3 geeft: verlichtingssterkte E = 39 10 lux. ⋅ 3\n- gebruik van U = IR met I = 1 I (1p)\nLDR 2 bron\n- inzicht dat U T = U 1 + U LDR (1p)\n- completeren van de bepaling (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-1-q03",
+      "exam_id": "vwo-natuurkunde-2017-1",
+      "question_number": 3,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "stroomsterkte",
+        "weerstand"
+      ],
+      "group_title": "Zonvolgsysteem",
+      "intro_text": "Tammo en Jelle zetten het zonvolgsysteem met het zonnepaneel en de\ntwee LDR’s loodrecht op het zonlicht. Door het draaien van de aarde valt\ner na verloop van tijd een schaduw van het schotje op LDR2, zoals\nweergegeven in figuur 3. De richting van de stroom tussen B en C bepaalt\nwelke kant de elektromotor op draait.",
+      "question_text": "Leg uit of de stroom in de schakeling van B naar C door de motor loopt of\nandersom.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat bij minder licht de weerstand van LDR2 groter wordt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat U BD < U CD",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de uitleg",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeelden van een antwoord:\nmethode 1\nAls er minder licht op LDR2 valt, neemt de weerstand van LDR2 toe (en dus\nneemt U AC af). Er geldt dus: U BD < U CD, (oftewel U AB > U AC. )(Dus geldt:\nU BC < 0. ) Dus loopt de stroom van punt C naar punt B.\nof\nmethode 2\nAls er minder licht op LDR2 valt, neemt de weerstand van LDR2 toe en dus\nook U LDR. Voor de kring BCDB geldt: U BC + U LDR + U LDR = 0.\n2 1 2\nAangezien nu geldt: U LDR < U LDR en de tekens van die spanningen\n1 2\ntegengesteld zijn, geldt U BC < 0.\nDus loopt de stroom van punt C naar punt B.\n- inzicht dat bij minder licht de weerstand van LDR2 groter wordt (1p)\n- toepassen van de spanningswet van Kirchhof op kring BCDB (1p)\n- completeren van de uitleg (1p)\nOpmerking\nAan een redenering die er (impliciet) van uitgaat dat I AB = I AC, het tweede\nen derde scorepunt beide niet toekennen.\nVraag Antwoord Scores\nCessna\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 3 moeten altijd 3 scorepunten worden toegekend, ongeacht of er wel of geen antwoord gegeven is, en ongeacht het gegeven antwoord. Toelichting: Het antwoord in het correctievoorschrift gaat uit van een spanningsdeling over de twee serieweerstanden in de rechtertak (R2 en R 2 LDR ). Deze redenering is alleen juist als de stroomsterkte in beide weerstanden gelijk is, dus ófwel als de motor een zeer grote weerstand heeft ófwel wanneer uitgegaan wordt van een infinitesimale verandering van R 2 LDR ten opzichte van de evenwichtssituatie. In feite wordt hier dus een benadering vereist: een",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-1-q04",
+      "exam_id": "vwo-natuurkunde-2017-1",
+      "question_number": 4,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "zwaartekracht"
+      ],
+      "group_title": "Cessna",
+      "intro_text": "In figuur 1 staat een foto van een Cessna, een eenmotorig vliegtuig.\nfiguur 1\nIn tabel 1 staan gegevens van deze Cessna.\ntabel 1 figuur 2\nCessna Flucht Flift\nlengte 7,3 m\nspanwijdte 10,7 m\nα\nhoogte 3,0 m\ntankinhoud 75 L\nFw,lucht Fm\nkruissnelheid 198 km h- 1\n(constant) = 55,0 m s- 1\nmax. vliegbereik 678 km\nmax. motorvermogen 100 pk (hp)\nFz\nVliegen\nOp een horizontaal rechtdoor vliegend vliegtuig werken drie krachten:\nde zwaartekracht Fz, de motorkracht Fm en de kracht die de lucht op het\nvliegtuig uitoefent: Flucht. Deze Flucht hangt af van de stand van de\nvleugels. Flucht kan ontbonden worden in twee componenten. De\ncomponent tegengesteld aan de vliegrichting is gelijk aan Fw,lucht.\nDe component loodrecht op de vliegrichting wordt liftkracht Flift genoemd.\nFlucht maakt een hoek α met Flift.\nZie figuur 2. Deze figuur is niet op schaal.\nDeze Cessna vliegt met zijn kruissnelheid op een constante hoogte.\nHet motorvermogen is dan 70% van het maximale motorvermogen. De\nbeladen Cessna heeft op dat moment een massa van 710 kg.",
+      "question_text": "Bereken de grootte van hoek α in deze situatie.\nDe formule voor de liftkracht Flift is:\nF = 1  A C v 2\nlift 2 vleugel lift",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2017-1/fig-p04-01.png",
+        "/exam-assets/vwo-natuurkunde-2017-1/fig-p04-02.png",
+        "/exam-assets/vwo-natuurkunde-2017-1/fig-p04-03.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat F lift = F z = mg",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekenen van pk naar W en toepassen van de factor 0,70",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat P = F v m met F m = F w,lucht",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat tan α =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: α = 7,8 °\nvoorbeeld van een berekening:\nIn verticale richting geldt: F = F = mg = 710 9,81 ⋅ = 6,965 10 N. ⋅ 3\nlift z\nDe motorkracht kan berekend worden met behulp van het vermogen:\nP = 0,70 100 pk ⋅ = 0,70 100 7,457 10 ⋅ ⋅ ⋅ 2 = 5,220 10 W. ⋅ 4\nm\nP 5,220 10 ⋅ 4\nEr geldt: P = F v m. Dus geldt: F = m = = 9,49 10 N. ⋅ 2\nm m v 55\nIn de horizontale richting geldt: F = F = 9,49 10 N. ⋅ 2\nw,lucht m\nF 9,49 10 ⋅ 2\nVoor hoek α geldt: tan α = w,lucht = = 0,136.\nF 6,965 10 ⋅ 3\nlift\nHieruit volgt: α = 7,8. °\nF w,lucht\nF lift\nOpmerking\nAls het vermogen in pk als kracht gebruikt wordt, het derde en vijfde\nscorepunt niet toekennen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-1-q05",
+      "exam_id": "vwo-natuurkunde-2017-1",
+      "question_number": 5,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid"
+      ],
+      "group_title": "Cessna",
+      "intro_text": "Hierin is:\n- ρ de dichtheid van lucht;\n- Avleugel de vleugeloppervlakte: de onderoppervlakte van beide\nvoorvleugels samen;\n- Clift de liftcoëfficiënt;\n- v de snelheid ten opzichte van de lucht.",
+      "question_text": "Leid met behulp van deze formule de eenheid van Clift af.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "invullen van de eenheden van de grootheden in de formule",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat geldt N = kg ms− 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van het antwoord en consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n1 2 2F lift\nF lift = ρ A vleugel C lift v geeft: C lift =\n2 ρ A v 2\nvleugel\n  F lift  \nDus geldt:   C lift   =.\n[ ] ρ ⋅  A  ⋅ [ ] v 2\n vleugel \nN N kg m s - 2\nOfwel:   C lift   = = = = 1.\n- 3 2 - 1 2 kg m s - 2 kg m s - 2\nkg m ⋅ m ⋅ ( m s )\nDus Clift heeft geen eenheid / heeft de eenheid 1.\nOpmerking\nAls een kandidaat het tweede scorepunt niet behaalt, mag het derde\nscorepunt niet toegekend worden.\nVraag Antwoord Scores\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 5 het beoordelingsmodel vervangen door: voorbeeld van een antwoord: 2 1 lift vleugel lift 2 F A C v  = geeft: lift lift 2 vleugel 2F C A v  = Dus geldt:   lift lift 2 vleugel. F C A v      =       × ×   Ofwel:   2 lift 2 2 2 3 2 1 N N kg m s 1. kg m s kg m s kg m m m s C - - - - -   = = = =           × × invullen van de eenheden van de grootheden in de formule 1 completeren van het antwoord en consequente conclusie 2 Toelichting: Het oorspronkelijke antwoord kan op grond van de gebruikte vraagstelling niet geëist worden. en VW-1023-a-17-1-c-A Op pagi",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-1-q06",
+      "exam_id": "vwo-natuurkunde-2017-1",
+      "question_number": 6,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid"
+      ],
+      "group_title": "Cessna",
+      "intro_text": "Op de uitwerkbijlage staan op schaal een zij-, boven- en vooraanzicht\ngetekend van de Cessna.",
+      "question_text": "Bepaal met behulp van de figuur op de uitwerkbijlage en tabel 1 de\ngrootte van Clift voor de Cessna op kruissnelheid.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2017-1/worksheet-q06.png",
+      "rubric": [
+        {
+          "criterion": "gebruik van F = 1 ρ A C v 2 met 1,2 kg m − 3 < ρ < 1,4 kg m − 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "schatten van de vleugeloppervlakte op de uitwerkbijlage tussen 20 cm2 en 26 cm2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van de schaalfactor",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: C lift = 0,26\nvoorbeeld van een bepaling:\nDe vleugeloppervlakte in cm2 van de Cessna kan geschat worden aan de\nhand van de figuur op de uitwerkbijlage: A ≈ 2 5,5 2,1 ⋅ ⋅ = 23 cm. 2\nvleugel\nDe spanwijdte van 10,7 m komt overeen met een lengte in de figuur van\n13,9 cm.\n1,0 m in werkelijkheid komt dus overeen met 13,9 1,30 cm in de figuur.\n10,7 =\nDus 1 m2 in werkelijkheid komt overeen met 1 1,3 ⋅ 2 = 1,69 cm. 2\n23 2\nDus geldt voor de vleugeloppervlakte: A vleugel = = 13,6 m.\n1,69\nIn verticale richting geldt: F = F = mg = 710 9,81 ⋅ = 6,97 10 N. ⋅ 3\nlift z\nVoor de liftcoëfficiënt geldt dan:\n2 F 2 6,97 10 ⋅ ⋅ 3\nC = lift = = 0,26.\nlift ρ A v 2 1,293 13,6 55,0 ⋅ ⋅ 2\nvleugel\nlift 2 vleugel lift\nOpmerkingen\n- Het gebruik van de schaalfactor mag impliciet gebeuren.\n- Als een fout gemaakt wordt in de eenheid van C lift: niet aanrekenen.\n- Als de vleugeloppervlakte in drie significante cijfers is bepaald en de\nuitkomst in vier significante cijfers is gegeven: goed rekenen.\n- Als de lengte van het zijaanzicht met het staartstuk is bepaald en dit\nleidt tot een andere uitkomst: niet aanrekenen.\nVraag Antwoord Scores\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 6 de eerste deelscore vervangen door: • gebruik van 2 1 lift vleugel lift 2 F A C v  = met 3 3 1,0 kg m 1,4 kg m  - -   1 Toelichting: Een kandidaat die gebruik maakt van de Tabel 30F van Binas vindt de waarde van 3 1,0 kg m-. en Op pagina 11,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-1-q07",
+      "exam_id": "vwo-natuurkunde-2017-1",
+      "question_number": 7,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "beweging"
+      ],
+      "group_title": "Cessna",
+      "intro_text": "Om een bocht te maken, laat de figuur 3\npiloot het vliegtuig een beetje Flift\noverhellen naar één kant.\nHierbij verandert de grootte\nvan de liftkracht niet.\nZie figuur 3 voor een\ntekening in vooraanzicht.\nDeze figuur staat ook op de\nuitwerkbijlage.\nAls de piloot daarbij verder\nniets aanpast, gebeuren er\ntwee dingen met het\nvliegtuig:\n- het maakt een bocht,\n- het verliest hoogte.",
+      "question_text": "Leg met behulp van de figuur\nop de uitwerkbijlage voor\nbeide uit wat de\nnatuurkundige oorzaak is.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2017-1/fig-p05-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2017-1/worksheet-q07.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat er een resulterende kracht is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de horizontale component hiervan optreedt als middelpuntzoekende kracht / zorgt dat het vliegtuig een bocht maakt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de verticale component zorgt dat het vliegtuig hoogte verliest",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe twee gegeven krachten geven een resulterende kracht (die schuin naar\nbeneden gericht is).\nDe horizontale component van de resulterende kracht treedt op als\nmiddelpuntzoekende kracht (waardoor het vliegtuig een bocht maakt / in\neen cirkelbeweging komt).\nDe verticale component van de resulterende kracht zorgt ervoor dat het\nvliegtuig daalt.\nOpmerking\nDe term ‘middelpuntzoekende kracht’ hoeft niet per se genoemd te worden.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-1-q08",
+      "exam_id": "vwo-natuurkunde-2017-1",
+      "question_number": 8,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "wrijving",
+        "baan",
+        "beweging"
+      ],
+      "group_title": "Cessna",
+      "intro_text": "Fz\nStarten\nOm inzicht te krijgen in de beweging van de Cessna op de startbaan\nwordt een vereenvoudigd model gemaakt. Bij dat model gelden de\nvolgende aannamen:\n- gedurende de hele start is het motorvermogen constant,\n- gedurende de hele start is de rolwrijving constant.\nHet model is weergegeven in figuur 4.\nDe formules en de startwaarden van het grafisch model zijn gelijk aan die\nvan het tekstmodel. Daarom worden die in het grafisch model niet\nweergegeven.\nfiguur 4\nMODEL STARTWAARDEN\nin SI-eenheden\nFz = m·g Frol = 910\nFlift = klift·(v - vwind)2 klift = 5,68\nFw,lucht = kw·(v - vwind)2 kw = 0,913\nFw = Fw,lucht + Frol vwind = +5\nAls Flift > Fz dan stop Eindals m = 710\nPnetto = Pm - Fw·v g = 9,81\nEk = ………. Pm= 74000\nv = 2 Ek / m × Ek = 0\nds = v·dt v = 0\ns = s + ds s = 0\nt = t + dt t = 0\ndt = 0,001\nFz\nPm g\nm\nEk\nFw Pnetto v\nFwlucht\nFlift s\nFrol v_wind\nkw klift\nStopconditie:\nFlift > Fz\nVerder is het model niet compleet. De modelregel voor Ek is niet ingevuld.",
+      "question_text": "Schrijf op de uitwerkbijlage de hele modelregel voor Ek.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2017-1/worksheet-q08.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat Ek verandert met Pnetto·dt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat Ek toeneemt",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nEk = Ek + Pnetto·dt",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-1-q09",
+      "exam_id": "vwo-natuurkunde-2017-1",
+      "question_number": 9,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "wrijving"
+      ],
+      "group_title": "Cessna",
+      "intro_text": "In het model staat de factor  v - v wind. ",
+      "question_text": "Voer de volgende opdrachten uit over het model van figuur 4:\n- Geef de reden dat gewerkt wordt met  v - v  en niet met v.\nwind\n- Leg uit of in het model sprake is van tegenwind of van meewind.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat er sprake is van de snelheid van het vliegtuig ten opzichte van lucht",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de factor ( v − v ) kleiner wordt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- Er moet gerekend worden met de snelheid van het vliegtuig ten\nopzichte van lucht.\n- De windsnelheid vwind in het model is positief gekozen. De factor\n( v - v ) zal dientengevolge kleiner zijn (dan zonder wind). (Dus is de\nwind\nsnelheid van het vliegtuig ten opzichte van de wind kleiner / de grootte\nvan de (lucht)wrijvingskracht en/of de liftkracht kleiner.)\nDus is er sprake van meewind.\nwind\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-1-q10",
+      "exam_id": "vwo-natuurkunde-2017-1",
+      "question_number": 10,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "baan"
+      ],
+      "group_title": "Cessna",
+      "intro_text": "In figuur 5 staat het (s,t)-diagram van de startende Cessna op de\nstartbaan in twee situaties: met windstil weer (A) en met een tegenwind\nvan 10 m s- 1 (B). In figuur 6 staat een gedeeltelijke vergroting van\nfiguur 5.\nfiguur 5\n600\ns (m)\n500\n400\n300\nA\n200\n100\nB\n0\n0 2 4 6 8 10 12 14 16 18 20 22\nt (s)\nfiguur 6\n200\ns (m)\nA\n100\nB\n0\n0 2 4 6 8\nt (s)\nOp de uitwerkbijlage staat het (v,t)-diagram van de startende Cessna op\nde startbaan dat uit het model volgt, met daarin de grafiek voor situatie A.",
+      "question_text": "Teken in het (v,t)-diagram op de uitwerkbijlage de grafiek voor situatie B.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2017-1/fig-p07-01.png",
+        "/exam-assets/vwo-natuurkunde-2017-1/fig-p07-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2017-1/worksheet-q10.png",
+      "rubric": [
+        {
+          "criterion": "de grafiek begint bij v = 0 ms − 1 en eindigt bij v = 25 ms − 1 (met een marge van 1 ms−) 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de grafiek begint bij t = 0 s en eindigt bij t = 5,4 s (met een marge van 0,2 s)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de grafiek loopt onder grafiek A met dezelfde vorm",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nSirius B als Quantumsysteem\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 10 toevoegen: Opmerking Als de grafiek wel door het punt 1 ( 5,4 s, 25 ms ) t v - = = gaat, maar daar niet stopt, maximaal 2 scorepunten toekennen. en Op pagina 15,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-1-q11",
+      "exam_id": "vwo-natuurkunde-2017-1",
+      "question_number": 11,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "elektron"
+      ],
+      "group_title": "gigantisch atoom met 1057 elektronen!",
+      "intro_text": "Het continue emissiespectrum van Sirius B heeft de grootste intensiteit bij\nλ = 115 nm.",
+      "question_text": "Bereken de temperatuur van Sirius B.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2017-1/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van λ max T = k W",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: T = 2,52 10 K ⋅ 4\nvoorbeeld van een berekening:\nλ T = k → 115 10 ⋅ - 9 T = 2,898 10 ⋅ - 3 → T = 2,52 10 K. ⋅ 4\nmax W\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-1-q12",
+      "exam_id": "vwo-natuurkunde-2017-1",
+      "question_number": 12,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "kern",
+        "drachten"
+      ],
+      "group_title": "gigantisch atoom met 1057 elektronen!",
+      "intro_text": "Sirius B bestaat uit een plasma: een verzameling losse kernen en vrije\nelektronen. Hij bestaat vooral uit 12 6C en 16 8O met een mantel van 4 2He.\nVoor het aantal elektronen in Sirius B geldt: N = 6 10. × 56\ne",
+      "question_text": "Voer de volgende opdrachten uit:\n- Geef de reden dat het aantal elektronen Ne in Sirius B de helft is van\nhet aantal kerndeeltjes.\n- Laat hiermee en met de gegevens uit het artikel met een berekening\nzien dat de orde van grootte van N klopt. e",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat alle betrokken kernen evenveel protonen als neutronen hebben",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat N e = en opzoeken van de massa van de zon",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- Er zijn bij alle genoemde kernen evenveel protonen als neutronen (en\nbij elk proton hoort één elektron.)\n- (De massa van een elektron is te verwaarlozen ten opzichte van de\nmassa van een kerndeeltje.)\nM 2 10 ⋅ 30\nEr geldt dan: N = zon = ≈ 6 10. ⋅ 56\ne m + m 2 1,67 10 ⋅ ⋅ - 27\np n\nM zon\nm p + m n\nOpmerking\nAls de berekening is geëindigd met de uitkomst 10: goed rekenen. 57",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-1-q13",
+      "exam_id": "vwo-natuurkunde-2017-1",
+      "question_number": 13,
+      "subject": "Natuurkunde",
+      "topic": "Quantumwereld & Relativiteit",
+      "subtopics": [
+        "quantum",
+        "put"
+      ],
+      "group_title": "gigantisch atoom met 1057 elektronen!",
+      "intro_text": "Het volume van Sirius B is gelijk aan 8,1 10 × 20 m. 3 De elektronen in\nSirius B zitten dicht op elkaar. Om de gemiddelde onderlinge afstand d te\nschatten stellen we het volume dat één elektron inneemt gelijk aan d. 3\nDan geldt voor de gemiddelde onderlinge afstand: d =× 1 10 - 12 m.",
+      "question_text": "Toon aan met een berekening dat dan geldt: d =× 1 10 - 12 m.\nOmdat de elektronen in Sirius B zo dicht op elkaar zitten, is er een\nvereenvoudigd quantummodel opgesteld: alle elektronen van Sirius B\nbevinden zich in een één-dimensionale energieput met L = 5,8 10 m. × 6",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat V = N d 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nEr geldt: V = N d 3 → 8,1 10 ⋅ 20 = 6 10 ⋅ 56 ⋅ d 3 → d = ⋅ 1 10 - 12 m.\ne\ne\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-1-q14",
+      "exam_id": "vwo-natuurkunde-2017-1",
+      "question_number": 14,
+      "subject": "Natuurkunde",
+      "topic": "Quantumwereld & Relativiteit",
+      "subtopics": [
+        "quantum",
+        "put"
+      ],
+      "group_title": "gigantisch atoom met 1057 elektronen!",
+      "intro_text": "In dit quantummodel wordt Sirius B dus beschouwd als één gigantisch\natoom. Net als bij een gewoon atoom kunnen niet alle elektronen\nhetzelfde energieniveau bezetten: hoe meer elektronen er zijn, des te\nmeer energieniveaus bezet zijn. Voor het quantumgetal n dat hoort bij het\nhoogst bezette energieniveau van Sirius B geldt: n = 8,4 10. × 18\nmax\nDe elektronen zijn in dit model te beschrijven als golven met een\n2. L\ndebroglie-golflengte waarvoor de formule geldt: =\nB n",
+      "question_text": "Voer de volgende opdrachten uit:\n- Leid deze formule af.\n- Bereken de minimale debroglie-golflengte van elektronen in Sirius B.\n- Leg daarmee uit dat Sirius B terecht beschouwd wordt als een\nquantumsysteem.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat in de lengte L van de energieput een geheel aantal halve golflengtes past",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van λ = B met n = n max",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "constatering dat de minimale debroglie-golflengte in de orde van grootte van de onderlinge afstand is",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- In de lengte L van de energieput past een geheel aantal halve\ngolflengtes. Dus geldt: L = n λ 1. Omschrijven levert de gegeven\n2\nformule.\n2 L 2 5,8 10 ⋅ ⋅ 6\n- Invullen levert: λ = = = 1,4 10 ⋅ - 12 m.\nB,min n 8,4 10 ⋅ 18\nmax\n- Deze minimale debroglie-golflengte is in de orde van grootte van de\nonderlinge afstand d = ⋅ 1 10 - 12 m. (Dus zijn er quantumeffecten door\noverlap van golven.)\n2L\nn\nOpmerking\nIn deze vraag hoeft uiteraard geen rekening gehouden te worden met\nsignificantie.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-1-q15",
+      "exam_id": "vwo-natuurkunde-2017-1",
+      "question_number": 15,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "energie",
+        "kinetisch"
+      ],
+      "group_title": "gigantisch atoom met 1057 elektronen!",
+      "intro_text": "Met het quantummodel zijn model-energie-berekeningen gemaakt. De\nresultaten zijn weergegeven in figuur 1. Deze figuur staat vergroot\nweergegeven op de uitwerkbijlage.\nEk,Q de quantumfysische figuur 1\nkinetische energie. 80\nDeze is gelijk aan\nde som van de 60 60\nE\nelektron-energieën ( · 1042 J)\nvan alle gevulde 40 40\nEk,Q Ek,Q Ek,Q\nenergieniveaus.\n20 20\nEg de gravitatie-\nenergie. 0 0\nEtot de totale energie. 0 2 4 6 8 10 10 10 12 12 12 14 14 14 16 16 16\n-20 -20 Etot Etot Etot\nEr geldt: r ( · 106 m) r ( · 106 m) r ( · 106 m)\n-40 -40 Eg Eg Eg\nE tot = E g + E k,Q.\n-60 -60\nDe grootte van Sirius B is met dit quantummodel te bepalen.",
+      "question_text": "Voer daartoe de volgende opdrachten uit:\n- Geef de reden dat de totale quantumfysische kinetische energie Ek,Q\ntoeneemt als de straal van Sirius B kleiner wordt.\n- Geef aan wat dit betekent voor een mogelijke ineenstorting van\nSirius B.\n- Bepaal met behulp van de figuur op de uitwerkbijlage de straal van\nSirius B die uit dit model volgt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2017-1/fig-p09-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2017-1/worksheet-q15.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat de energieën in een energieput toenemen als de afmetingen van de energieput kleiner worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de ster zich verzet tegen ineenstorting door toenemende Ek,Q",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "aflezen van de straal bij het minimum van Etot",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van antwoord:\nh 2\n- (Er geldt: E = n 2 ) De energie van elk niveau en daarmee de som\nn 2.\n8 mL\nvan alle energieën neemt toe als L afneemt.\n- Als de ster door de gravitatie-energie E zou krimpen, wordt L kleiner g\nen daarmee neemt E k,Q toe. Hierdoor zal de ster zich (steeds meer)\nverzetten tegen ineenstorting.\n- De meest stabiele (evenwichts)situatie zal optreden bij het minimum\nvan de totale energie E tot.\nDit is bij een straal van 6 10 m ⋅ 6 (met een marge van 1 10 m ⋅ 6 ).\nVraag Antwoord Scores\nProtonenweegschaal?",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-1-q16",
+      "exam_id": "vwo-natuurkunde-2017-1",
+      "question_number": 16,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "trilling",
+        "frequentie",
+        "golflengte"
+      ],
+      "group_title": "Protonenweegschaal?",
+      "intro_text": "Onderzoekers beweren dat ze een ‘weegschaal’ hebben ontwikkeld, die\neen enkel proton kan wegen. De weegschaal bestaat uit een nanobuisje\ndat aan twee zijden is vastgeklemd en trilt als een staande golf.\nZie figuur 1. Deze figuur is niet op schaal. Als een deeltje aan het buisje\nvasthecht, verandert de trillingstijd. Hieruit is de massa van dat deeltje te\nbepalen.\nHet nanobuisje is opgebouwd uit koolstofatomen die in een\nhoningraatstructuur zijn geordend. Zie figuur 2. De massa van het\nvastgeklemde nanobuisje bedraagt 6,2 10 × - 22 kg.\nfiguur 1 figuur 2\nfiguur 3\n150 nm\n1,7 nm\nIn figuur 3 staat de ‘weegschaal’ schematisch getekend met de\nbijbehorende afmetingen in de evenwichtsstand en de uiterste standen\nvan de staande golf. Het buisje trilt met de grondfrequentie van 1,86 GHz.",
+      "question_text": "Bepaal de golfsnelheid in het nanobuisje.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2017-1/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat in de grondfrequentie geldt:  = 1 2 λ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van v = λ f",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: v = 558 ms - 1\nvoorbeeld van een bepaling:\nIn de grondfrequentie geldt:  = 1 2. λ\nHieruit volgt voor de golflengte: λ = 2  = 2 150 10 ⋅ ⋅ - 9 = 300 10 ⋅ - 9 m.\nVoor de golfsnelheid geldt dan: v = λ f = 300 10 ⋅ - 9 ⋅ 1,86 10 ⋅ 9 = 558 ms. - 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-1-q17",
+      "exam_id": "vwo-natuurkunde-2017-1",
+      "question_number": 17,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "frequentie",
+        "golflengte",
+        "resonantie"
+      ],
+      "group_title": "Protonenweegschaal?",
+      "intro_text": "Als één of meer deeltjes aan het nanobuisje vasthechten, verandert de\nresonantiefrequentie van het buisje. Voor de frequentieverandering stellen\nde onderzoekers de volgende formule op:\n-  m\n= f × f 0\n2 m nano\nHierin is:\n- f0 grondfrequentie van het nanobuisje vóór vasthechten (in Hz);\n- Δf de frequentieverandering ten opzichte van f0 (in Hz);\n- Δm de massa van de aangehechte deeltjes (in kg);\n- mnano de massa van het nanobuisje (in kg).\nUit de formule is op te maken dat de resonantiefrequentie afneemt als er\néén of meer deeltjes aan het nanobuisje vasthechten.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Geef aan hoe uit de gegeven formule volgt dat de\nresonantiefrequentie afneemt.\n- Leg uit of de golfsnelheid groter wordt, kleiner wordt of gelijk blijft als\neen deeltje vasthecht aan het nanobuisje.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de afname blijkt uit het minteken in de formule",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de golflengte constant blijft",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van het antwoord",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- De afname in resonantiefrequentie blijkt uit het minteken in de formule.\n- De resonantiefrequentie neemt af. De golflengte in het nanobuisje\nverandert niet (de lengte van het nanobuisje blijft immers gelijk). Dus\nzal de golfsnelheid afnemen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-1-q18",
+      "exam_id": "vwo-natuurkunde-2017-1",
+      "question_number": 18,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "massa"
+      ],
+      "group_title": "Protonenweegschaal?",
+      "intro_text": "Om de weegschaal te ‘ijken’ laat men eerst één molecuul en daarna meer\nmoleculen naftaleen (C10H8) aan het buisje vasthechten. De massa van\neen molecuul naftaleen bedraagt 128 u. Gedurende een meettijd van\nongeveer 10 seconde bepalen de onderzoekers een aantal keer per\nseconde Δf. De resultaten gaven zij weer in figuur 4. Met vijf pijlen zijn vijf\nmomenten aangegeven waarop een extra naftaleenmolecuul vasthecht.\nfiguur 4 figuur 5\n∆f ∆f\n(MHz) 0 (MHz)\n0\n-0,5\n-1,0 C10H8\n-0,5\n-1,5\n0 1 2 3 4 5 6 7 8 9 0 50 100 150\nt (s) x (nm)\nOp tijdstip t = 8,8 s zijn er in totaal 5 naftaleenmoleculen vastgehecht.",
+      "question_text": "Laat zien of op dit tijdstip de gemeten Δf overeenkomt met de Δf die uit de\nformule volgt.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2017-1/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van ∆= f ⋅ f 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekenen van de massa van het molecuul van u naar kg",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "aflezen van de grafiek en consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nVoor de massa van een naftaleenmolecuul geldt:\nm = 128 1,66 10 ⋅ ⋅ - 27 = 2,12 10 ⋅ - 25 kg.\nC H 10 8\nInvullen in de formule levert:\n-∆ m -⋅ 5 2,12 10 ⋅ - 25\n∆= f ⋅ f = ⋅ 1,86 10 ⋅ 9 = - 1,6 10 Hz. ⋅ 6\n2 m 0 2 6,2 10 ⋅ ⋅ - 22\nnano\nDit komt overeen met de waarde in de grafiek op t = 8,8 s.\n-∆ m\n2 m nano\nOpmerking\nIn deze vraag hoeft uiteraard geen rekening gehouden te worden met\nsignificantie.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-1-q19",
+      "exam_id": "vwo-natuurkunde-2017-1",
+      "question_number": 19,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "frequentie"
+      ],
+      "group_title": "Protonenweegschaal?",
+      "intro_text": "In figuur 4 is te zien dat niet alle stapjes in Δf even groot zijn.\nIn figuur 5 staat de frequentieverandering Δf uitgezet tegen de positie x\nvan één naftaleenmolecuul op het nanobuisje.",
+      "question_text": "Leg met behulp van figuur 5 uit waarom de stapjes van Δf in figuur 4 niet\neven groot zijn.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht in de betekenis van figuur 5",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de moleculen op verschillende plaatsen op het buisje vasthechten",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nIn figuur 5 is te zien dat de frequentieverandering afhankelijk is van de\nplaats waar het naftaleenmolecuul vasthecht op het nanobuisje. Als dit meer\nbij de uiteinden van het buisje plaatsvindt, zal ∆f kleiner zijn.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-1-q20",
+      "exam_id": "vwo-natuurkunde-2017-1",
+      "question_number": 20,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "massa"
+      ],
+      "group_title": "Protonenweegschaal?",
+      "intro_text": "In figuur 4 is te zien dat de metingen van deze weegschaal ‘ruis’ hebben.\nRuis is een continue (kleine) variatie in de waarden door\nmeetonnauwkeurigheden. Zo is tot t = 3 s de waarde van Δf niet constant.\nMet deze ‘weegschaal’ willen de wetenschappers de massa bepalen van\néén enkel proton.",
+      "question_text": "Laat zien of de massa van één enkel proton met deze opstelling gemeten\nkan worden. Tip: bepaal hiertoe de nauwkeurigheid waarmee er gemeten\nmoet worden om de massa van één enkel proton te kunnen bepalen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2017-1/worksheet-q20.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat in de formule voor Δm de protonmassa gebruikt moet worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat ∆ een factor 128 kleiner wordt / berekenen van f ∆ voor f één proton",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "vergelijken van deze frequentieverandering met de ruis en conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe massa van een proton is een factor 128 kleiner dan de massa van een\nnaftaleenmolecuul. Dus is ∆ook dezelfde factor kleiner. f\n- 3,2 10 ⋅ 5\nDit geeft voor ∆ van één proton: f ∆= f = - 2,5 10 Hz. ⋅ 3\n128\nDeze ∆ is (veel) kleiner dan de ruis (variatie) in de frequentieverandering. f\nDe massa van één enkel proton is dus niet meetbaar.\nInwendige bestraling",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-1-q21",
+      "exam_id": "vwo-natuurkunde-2017-1",
+      "question_number": 21,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "verval",
+        "isotoop"
+      ],
+      "group_title": "zit daarbij in kleine, 4,5 mm lange, holle titaniumnaaldjes die permanent in de",
+      "intro_text": "tumor achterblijven.\nVoor de productie van I-125 beschiet men Xe-124 met neutronen. De\nisotoop die daarbij ontstaat, vervalt tot I-125.",
+      "question_text": "Geef de beide reactievergelijkingen die leiden tot de vorming van I-125.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2017-1/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat bij de eerste reactie het neutron links van de pijl staat en dat Xe-125 (met een gammafoton) gevormd wordt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de tweede reactie met I-125 als eindproduct",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "kloppende reactievergelijkingen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n124 Xe + 1 n → 125 Xe ( + γ en 0 ) 125 Xe → 125 I + 0 e ( +υ )\n54 0 54 0 54 53 1 e\nOpmerking\nAls de tweede reactievergelijking met K-vangst opgesteld is: goed rekenen.\nVraag Antwoord Scores\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 21 een tweede opmerking toevoegen: Opmerking Als de kandidaat in de eerste reactievergelijking meerdere neutronen links van de pijl zet en de reactievergelijkingen daarna juist uitwerkt met I-125 als eindproduct, dit ook goed rekenen. Toelichting: De kans op dergelijke reacties is erg klein, maar theoretisch mogelijk binnen de kennis die de kandidaat moet hebben. Daarom een dergelijke reactievergelijking de kandidaat niet aanrekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-1-q22",
+      "exam_id": "vwo-natuurkunde-2017-1",
+      "question_number": 22,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "verval",
+        "halveringstijd",
+        "activiteit"
+      ],
+      "group_title": "zit daarbij in kleine, 4,5 mm lange, holle titaniumnaaldjes die permanent in de",
+      "intro_text": "Bij het verval van I-125 worden γ-fotonen uitgezonden met een\ngemiddelde energie van 28 keV, die geabsorbeerd worden door de tumor.\nDe naaldjes worden tijdens een operatie in de tumor geplaatst.\nZe worden 10 dagen vóór de operatie door een bedrijf in de Verenigde\nStaten geproduceerd. Op het moment van de operatie moet de activiteit\nvan het I-125 in één naaldje 17 MBq zijn.",
+      "question_text": "Bereken de massa I-125 in kg die daartoe tijdens de productie in één\nnaaldje moet worden aangebracht.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "uitkomst: m = 2,9 10 ⋅ − 11 (kg)",
+          "points": 5,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: m = 2,9 10 ⋅ - 11 (kg)\nvoorbeelden van een berekening:\nmethode 1\nln 2\nEr geldt: A = N. Voor I-125 geldt: t = 1 59 dag.\nt 1 2\n2\n6 ln 2 14\nInvullen levert: 17 10 ⋅ = 59 24 3600 N → N = 1,25 10. ⋅\n⋅ ⋅\nt\nt 10\nEr geldt: N = N ⋅ ( ) 1 1 2 → 1,25 10 ⋅ 14 = N ⋅ ( ) 1 59 → N = 1,41 10. ⋅ 14\n0 2 0 2 0\nDan geldt: m = N ⋅ M = 1,41 10 ⋅ 14 ⋅ 124,9 1,66 10 ⋅ ⋅ - 27 = 2,9 10 ⋅ - 11 kg.\n0\nof\nmethode 2\nt\nt 1\nEr geldt: A = A ⋅ ( ) 1 2. Voor I-125 geldt: t = 59 dag.\n0 2 1 2\nt\nt 10\nInvullen levert: A = A ⋅ ( ) 1 1 2 → 17 10 ⋅ 6 = A ⋅ ( ) 1 59 → A = 19,1 10. ⋅ 6\n0 2 0 2 0\nln 2\nEr geldt: A = N.\nt 1\n2\n6 ln 2 14\nInvullen levert: 19,1 10 ⋅ = 59 24 3600 N 0 → N 0 = 1,41 10. ⋅\n⋅ ⋅\nDan geldt: m = N ⋅ M = 1,41 10 ⋅ 14 ⋅ 124,9 1,66 10 ⋅ ⋅ - 27 = 2,9 10 ⋅ - 11 kg.\n0\nln 2\n- gebruik van A = N (1p)\nt 1\n2\nt t\nt 1 t\n- gebruik van N = N ⋅ ( ) 1 2 of A = A ⋅ ( ) 1 1 2 (1p)\n0 2 0 2\n- de halveringstijd van I-125 in s (1p)\n- inzicht dat m = N 0 ⋅ M (1p)\n- completeren van de berekening (1p)\nOpmerkingen\n- Voor de massa van I-125 mag ook 125 u gebruikt worden.\n- Als een kandidaat het aantal deeltjes en de activiteit aan elkaar\ngelijkstelt, vervallen de eerste en de laatste deelscore.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-1-q23",
+      "exam_id": "vwo-natuurkunde-2017-1",
+      "question_number": 23,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "activiteit",
+        "dosis"
+      ],
+      "group_title": "zit daarbij in kleine, 4,5 mm lange, holle titaniumnaaldjes die permanent in de",
+      "intro_text": "In figuur 1 staat de figuur 1\nopgebouwde dosis in de tumor 300\nuitgezet tegen de tijd. Theo en D\n(Gy)\nLoes bespreken figuur 1. 250\nLoes zegt dat de activiteit van\nde naaldjes na een jaar 200\nmaximaal is, terwijl Theo stelt\ndat de naaldjes na een jaar 150\njuist hun activiteit hebben\nverloren. 100",
+      "question_text": "Leg op grond van figuur 1 uit\nwie er gelijk heeft. 50",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2017-1/fig-p12-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de activiteit evenredig is met de afgeleide van de grafiek",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeelden van een antwoord:\nmethode 1\nDe activiteit is evenredig met de dosistoename per eenheid van tijd, en dus\nmet de afgeleide van de gegeven grafiek. Na één jaar is deze afgeleide, en\ndus ook de activiteit, vrijwel nul. Theo heeft gelijk.\nof\nmethode 2\nNa ongeveer een jaar is kennelijk alle energie door de tumor geabsorbeerd.\nDit houdt in dat de bron de activiteit verloren heeft. Theo heeft gelijk.\n- inzicht dat na ongeveer een jaar vrijwel alle energie geabsorbeerd is (1p)\n- consequente conclusie (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-1-q24",
+      "exam_id": "vwo-natuurkunde-2017-1",
+      "question_number": 24,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "straling",
+        "dosis"
+      ],
+      "group_title": "zit daarbij in kleine, 4,5 mm lange, holle titaniumnaaldjes die permanent in de",
+      "intro_text": "0\n0 50 100 150 200 250 300 350\nt (dag)\nIn figuur 2 wordt de tumor nader bekeken.\nfiguur 2\nLegenda:\n3 omtrek van de tumor\n1 dosis 290 Gy\n2 2 dosis 145 Gy\n3 dosis 72,5 Gy\n1 I-125 naaldjes\n1\n2\n3\nDe getallen rechts in de figuur geven de afstand in centimeters aan.\nUit de figuur is af te lezen dat de tumor (zie de getrokken lijn) afmetingen\nheeft van ongeveer 5 cm bij 3 cm.\nEr zijn 3 isodoselijnen weergegeven. Een isodoselijn is een lijn die door\npunten met gelijke stralingsdosis gaat.\nIn figuur 2 is te zien dat de isodoselijnen dicht bij de tumor grillig van vorm\nzijn en verder weg meer op een cirkel lijken.",
+      "question_text": "Geef hiervoor de verklaring.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2017-1/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "voorbeelden van een antwoord:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeelden van een antwoord:\n- Op korte afstand bepaalt de plaatsing van de losse naaldjes de vorm van\nde isodoselijnen.\n- Op grote afstand bepaalt het totaal van de naaldjes de vorm van de\nisodoselijnen.\ninzicht dat op korte afstand de exacte plaatsing van de staafjes het patroon\nbepaalt / dat op grote afstand het totaal van de naaldjes het patroon bepaalt 1\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2017-1-q25",
+      "exam_id": "vwo-natuurkunde-2017-1",
+      "question_number": 25,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "straling",
+        "verval",
+        "foton"
+      ],
+      "group_title": "zit daarbij in kleine, 4,5 mm lange, holle titaniumnaaldjes die permanent in de",
+      "intro_text": "Drie leerlingen doen een uitspraak.\n- Erik zegt dat de stralingsintensiteit van binnen naar buiten afneemt\nzowel vanwege de kwadratenwet als door absorptie in het weefsel.\n- Myrthe stelt dat de niet-geabsorbeerde fotonen geen schade aan de\ntumor toebrengen.\n- Frank zegt dat de tumor nog steeds radioactief is ten gevolge van\nI-125, ook als dat helemaal vervallen is.",
+      "question_text": "Geef op de uitwerkbijlage met kruisjes voor elke leerling aan of die gelijk\nof ongelijk heeft.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2017-1/worksheet-q25.png",
+      "rubric": [
+        {
+          "criterion": "antwoord:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "antwoord:\nnaam uitspraak gelijk ongelijk\nErik zegt dat de stralingsintensiteit van binnen\nnaar buiten afneemt zowel vanwege de\nX\nkwadratenwet als door absorptie in het\nweefsel.\nMyrthe stelt dat de niet-geabsorbeerde fotonen\nX\ngeen schade aan de tumor toebrengen.\nFrank zegt dat de tumor nog steeds radioactief is\nten gevolge van I-125, ook als dat X\nhelemaal vervallen is.\nindien drie rijen juist 2\nindien twee rijen juist 1\nindien minder dan twee rijen juist 0\n5 Aanleveren scores\nVerwerk de scores van de alfabetisch eerste vijf kandidaten per examinator in de\napplicatie Wolf. Accordeer deze gegevens voor Cito uiterlijk op 23 mei.\nOok na 23 mei kunt u nog tot 14 juni gegevens voor Cito accorderen. Alle gegevens die\nvóór 14 juni zijn geaccordeerd, worden meegenomen bij het genereren van de\ngroepsrapportage.\nNa accordering voor Cito kunt u in de webbased versie van Wolf de gegevens nog\nwijzigen om ze vervolgens vrij te geven voor het overleg met de externe corrector.\nDeze optie is relevant als u Wolf ook gebruikt voor uitwisseling van de gegevens met de\nexterne corrector.\ntweede tijdvak\nOok in het tweede tijdvak wordt de normering mede gebaseerd op door kandidaten\nbehaalde scores. Wissel te zijner tijd ook voor al uw tweede-tijdvak-kandidaten de\nscores uit met Cito via Wolf.\neinde \naanvulling op het correctievoorschrift 2017-1\nnatuurkunde vwo\nCentraal examen vwo\nTijdvak 1\nCorrectievoorschrift\nAan de secretarissen van het eindexamen van de scholen voor vwo\nBij het centraal examen natuurkunde vwo:\nOp pagina 5, bij vraag 1 toevoegen:\nOpmerking\nAls de kandidaat geen uitleg geeft aan de hand van de schakeling, geen scorepunten\ntoekennen.\nen\nOp pagina 8, bij vraag 5 het beoordelingsmodel vervangen door:\nvoorbeeld van een antwoord:\n1 2 2F lift\nF lift =  A vleugel C lift v geeft: C lift =\n2  A v 2\nvleugel\n  F lift  \nDus geldt:   C lift   =.\n  ×  A  ×  v 2\n vleugel \nN N  kg m s - 2 \nOfwel:   C lift   = =   = = 1.  \n- 3 2 - 1 2 kg m s - 2 kg m s - 2\nkg m × m ×  m s   \ninvullen van de eenheden van de grootheden in de formule 1\ncompleteren van het antwoord en consequente conclusie 2\nToelichting:\nHet oorspronkelijke antwoord kan op grond van de gebruikte vraagstelling niet geëist\nworden.\nen\nOp pagina 9, bij vraag 6 de eerste deelscore vervangen door:\n- gebruik van F = 1  A C v 2 met 1,0 kg m - 3    1,4 kg m - 3 (1p)\nlift 2 vleugel lift\nToelichting:\nEen kandidaat die gebruik maakt van de Tabel 30F van Binas vindt de waarde van\n1,0 kg m-. 3\nen\nOp pagina 11, bij vraag 10 toevoegen:\nOpmerking\nAls de grafiek wel door het punt ( t = 5,4 s, v = 25 ms ) - 1 gaat, maar daar niet stopt,\nmaximaal 2 scorepunten toekennen.\nen\nOp pagina 15, bij vraag 21 een tweede opmerking toevoegen:\nOpmerking\nAls de kandidaat in de eerste reactievergelijking meerdere neutronen links van de pijl\nzet en de reactievergelijkingen daarna juist uitwerkt met I-125 als eindproduct, dit ook\ngoed rekenen.\nToelichting:\nDe kans op dergelijke reacties is erg klein, maar theoretisch mogelijk binnen de kennis\ndie de kandidaat moet hebben. Daarom een dergelijke reactievergelijking de kandidaat\nniet aanrekenen.\nIk verzoek u dit bericht door te geven aan de correctoren natuurkunde vwo.\nHet College voor Toetsen en Examens,\nNamens deze, de voorzitter,\ndrs. P.J.J. Hendrikse\ntweede aanvulling op het correctievoorschrift 2017-1\nnatuurkunde vwo\nCentraal examen vwo\nTijdvak 1\nCorrectievoorschrift\nAan de secretarissen van het eindexamen van de scholen voor vwo\nBij het centraal examen natuurkunde vwo:\nOp pagina 6, bij vraag 3 moeten altijd 3 scorepunten worden toegekend, ongeacht of er\nwel of geen antwoord gegeven is, en ongeacht het gegeven antwoord.\nToelichting:\nHet antwoord in het correctievoorschrift gaat uit van een spanningsdeling over de twee\nserieweerstanden in de rechtertak (R2 en R LDR ).\n2\nDeze redenering is alleen juist als de stroomsterkte in beide weerstanden gelijk is, dus\nófwel als de motor een zeer grote weerstand heeft ófwel wanneer uitgegaan wordt van\neen infinitesimale verandering van R LDR ten opzichte van de evenwichtssituatie.\n2\nIn feite wordt hier dus een benadering vereist: een redenering als ware het twee losse\nparallelle takken met ieder twee weerstanden in serie en de bijbehorende\nspanningsdeling.\nDeze benadering kan niet van kandidaten verwacht worden.\nEen exacte redenering over de richting van de stroomsterkte door de motor dan wel\nover de spanning over LDR vereist toepassing van de wetten van Kirchhoff, waarbij\n2\nminimaal vier gekoppelde vergelijkingen opgelost moeten worden.\nOok dat kan niet van kandidaten worden verwacht.’\nNB\na. Als het werk al naar de tweede corrector is gezonden, past de tweede corrector\ndeze aanvulling op het correctievoorschrift toe in zowel de eigen toegekende scores als\nin de door de eerste corrector toegekende scores en meldt deze wijziging aan de eerste\ncorrector. De tweede corrector vermeldt daarbij dat deze late wijziging een gevolg is van\nde aanvulling door het CvTE.\nb. Als eerste en tweede corrector al overeenstemming hebben bereikt over de scores\nvan de kandidaten, past de eerste corrector deze aanvulling op het correctievoorschrift\ntoe en meldt de hierdoor ontstane wijziging in de scores aan de tweede corrector. De\neerste corrector vermeldt daarbij dat deze late wijziging een gevolg is van de aanvulling\ndoor het CvTE.\nc. Als de aanvulling niet is verwerkt in de naar Cito gezonden WOLF-scores, voert Cito\ndezelfde wijziging door die de correctoren op de verzamelstaat doorvoeren. Dit dient om\nde onderzoeksgegevens gelijk te trekken aan de gegevens zoals die, na wijziging, in de\nschooladministratie voorkomen.\nHet CvTE is zich ervan bewust dat dit leidt tot enkele aanvullende handelingen van\nadministratieve aard. Deze extra werkzaamheden zijn in het belang van een goede\nbeoordeling van de kandidaten.\nIk verzoek u dit bericht door te geven aan de correctoren natuurkunde vwo.\nHet College voor Toetsen en Examens,\nNamens deze, de voorzitter,\ndrs. P.J.J. Hendrikse",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q1: bij vraag 1 toevoegen: Opmerking Als de kandidaat geen uitleg geeft aan de hand van de schakeling, geen scorepunten toekennen. en Op pagina ",
+    "aanvulling aanvulling.pdf q5: bij vraag 5 het beoordelingsmodel vervangen door: voorbeeld van een antwoord: 2 1 lift vleugel lift 2 F A C v  = geeft: lift lift 2 vleugel",
+    "aanvulling aanvulling.pdf q6: bij vraag 6 de eerste deelscore vervangen door: • gebruik van 2 1 lift vleugel lift 2 F A C v  = met 3 3 1,0 kg m 1,4 kg m  - -   1 Toel",
+    "aanvulling aanvulling.pdf q10: bij vraag 10 toevoegen: Opmerking Als de grafiek wel door het punt 1 ( 5,4 s , 25 ms ) t v - = = gaat, maar daar niet stopt, maximaal 2 scor",
+    "aanvulling aanvulling.pdf q21: bij vraag 21 een tweede opmerking toevoegen: Opmerking Als de kandidaat in de eerste reactievergelijking meerdere neutronen links van de pij",
+    "aanvulling aanvulling_2.pdf q3: bij vraag 3 moeten altijd 3 scorepunten worden toegekend, ongeacht of er wel of geen antwoord gegeven is, en ongeacht het gegeven antwoord. "
+  ]
+}

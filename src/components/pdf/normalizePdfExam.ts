@@ -41,14 +41,14 @@ export function isGeneratedExamPayload(
 export function normalizePdfExam(payload: GeneratedExam | Exam): NormalizedPdfExam {
   if (isGeneratedExamPayload(payload)) {
     const restrictedContextIds = new Set<string>();
-    const contextMap = new Map<string, ExamContext>();
+    const unrestrictedPayloadContexts = new Map<string, ExamContext>();
 
     // Index both restricted and unrestricted contexts from payload.contexts
     for (const ctx of payload.contexts ?? []) {
       if (ctx.copyright_restricted) {
         restrictedContextIds.add(ctx.id);
-      } else if (!contextMap.has(ctx.id)) {
-        contextMap.set(ctx.id, ctx);
+      } else if (!unrestrictedPayloadContexts.has(ctx.id)) {
+        unrestrictedPayloadContexts.set(ctx.id, ctx);
       }
     }
 
@@ -60,19 +60,72 @@ export function normalizePdfExam(payload: GeneratedExam | Exam): NormalizedPdfEx
     for (const q of sorted) {
       if (q.copyright_restricted) continue;
       if (q.context?.copyright_restricted) continue;
-      if (q.context_id && restrictedContextIds.has(q.context_id)) continue;
-
-      if (q.context && !q.context.copyright_restricted && !contextMap.has(q.context.id)) {
-        contextMap.set(q.context.id, q.context);
+      if (
+        !q.context &&
+        q.context_id &&
+        restrictedContextIds.has(q.context_id)
+      ) {
+        continue;
       }
 
       filtered.push(q);
     }
 
-    const safeQuestions: NormalizedPdfQuestion[] = filtered.map((q, idx) => ({
-      ...q,
-      displayNumber: idx + 1,
-    }));
+    // Disambiguate colliding raw context IDs across distinct exam_ids
+    const examsByContextId = new Map<string, Set<string>>();
+    for (const q of filtered) {
+      const rawCtxId = q.context ? q.context.id : q.context_id;
+      if (rawCtxId) {
+        const examSet = examsByContextId.get(rawCtxId) ?? new Set<string>();
+        examSet.add(q.exam_id);
+        examsByContextId.set(rawCtxId, examSet);
+      }
+    }
+    const collidingContextIds = new Set<string>();
+    for (const [ctxId, examSet] of examsByContextId.entries()) {
+      if (examSet.size > 1) {
+        collidingContextIds.add(ctxId);
+      }
+    }
+
+    const contextMap = new Map<string, ExamContext>();
+    for (const [id, ctx] of unrestrictedPayloadContexts.entries()) {
+      if (!collidingContextIds.has(id)) {
+        contextMap.set(id, ctx);
+      }
+    }
+
+    const safeQuestions: NormalizedPdfQuestion[] = filtered.map((q, idx) => {
+      const rawCtxId = q.context ? q.context.id : q.context_id;
+      const shouldDisambiguate = Boolean(rawCtxId && collidingContextIds.has(rawCtxId));
+      const resolvedCtxId =
+        rawCtxId && shouldDisambiguate && !rawCtxId.startsWith(`${q.exam_id}::`)
+          ? `${q.exam_id}::${rawCtxId}`
+          : (rawCtxId ?? null);
+
+      const sourceCtx =
+        q.context && !q.context.copyright_restricted
+          ? q.context
+          : rawCtxId
+            ? (unrestrictedPayloadContexts.get(rawCtxId) ?? null)
+            : null;
+
+      if (sourceCtx && !sourceCtx.copyright_restricted) {
+        const normalizedCtx =
+          resolvedCtxId && resolvedCtxId !== sourceCtx.id
+            ? { ...sourceCtx, id: resolvedCtxId }
+            : sourceCtx;
+        if (!contextMap.has(normalizedCtx.id)) {
+          contextMap.set(normalizedCtx.id, normalizedCtx);
+        }
+      }
+
+      return {
+        ...q,
+        context_id: resolvedCtxId,
+        displayNumber: idx + 1,
+      };
+    });
 
     const totalPoints = safeQuestions.reduce((sum, q) => sum + q.max_points, 0);
 

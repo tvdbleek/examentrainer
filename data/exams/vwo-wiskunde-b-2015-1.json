@@ -1,0 +1,847 @@
+{
+  "id": "vwo-wiskunde-b-2015-1",
+  "subject": "Wiskunde B",
+  "year": 2015,
+  "period": 1,
+  "title": "VWO Wiskunde B 2015 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 1.4,
+  "max_points": 77,
+  "source_url": "https://archief28.sitearchief.nl/archives/sitearchief/20230828000000/https://www.examenblad.nl/examen/wiskunde-b-vwo/2015/vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-b-2015-1-q01",
+      "exam_id": "vwo-wiskunde-b-2015-1",
+      "question_number": 1,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "wortelfunctie"
+      ],
+      "group_title": "Wortelfuncties",
+      "intro_text": "In de figuur zijn de grafieken getekend van de functies f en g gegeven\ndoor f x ( ) = x en g x ( ) = 1 x. Verder zijn de lijnen getekend met\n2\nvergelijkingen x = a en x = 4, met 0  a  4.\nfiguur\ny x = a x = 4\nf\ng\nO x\nIn de figuur zijn twee vlakdelen grijs gemaakt. Het ene grijze vlakdeel\nwordt begrensd door de grafieken van f en g en de lijn met vergelijking\nx = a. Het andere grijze vlakdeel wordt begrensd door de grafiek van g,\nde x-as en de lijnen met vergelijkingen x = a en x = 4.",
+      "question_text": "Bereken exact voor welke waarde van a deze vlakdelen gelijke oppervlakte\nhebben.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2015-1/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(De grafieken van f  en g snijden elkaar in (0, 0) dus) er moet gelden: a 4 a 4 ∫ ( x − 1 x ) d x = ∫ 1 x d x (ofwel ∫ 1 x d x = ∫ 1 x d x )",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Een primitieve van 1 x is 1 3 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Invullen van de grenzen geeft 1 a 3 2 = 8 − 1 a 3 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft a = 3 2 4",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus a = 3 16 (of een gelijkwaardige uitdrukking)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 2 2 2\n0 a 0 a\n2 3 x\n3 3 3\nof\n- Wegens f x ( ) = 2 ⋅ g x ( ) zijn de begrensde vlakdelen links van x = a\neven groot en rechts van x = a ook, dus moeten de vier begrensde\nvlakdelen even groot zijn 1\na 4 a 4\n- Er moet gelden: ∫ x d x = 1 ⋅ ∫ x d x (of ∫ x d x = ∫ x d x ) (1p)\n2\n0 0 0 a\n- Een primitieve van x is 2 3 2 (1p)\n3 x\n- Invullen van de grenzen geeft 2 a = 3 2 1 ⋅ 16 (of 2 a 3 2 = 16 - 2 a 3 2 ) (1p)\n3 2 3 3 3 3\n- Dit geeft a = 3 2 4 (1p)\n- Dus a = 3 16 (of een gelijkwaardige uitdrukking) (1p)\nof\na a\n- De oppervlakte van het ene vlakdeel is ( ∫ x - 1 x ) d x = ∫ 1 x x d (1p)\n2 2\n0 0\na a\n1  1 3  1 3\n- ∫ x x d = x 2 = a 2 (1p)\n2  3  0 3\n0\n4\n- De oppervlakte van het andere vlakdeel is ∫ 1 x d x (1p)\n2\na\n4 4\n1  1 3  8 1 3\n- ∫ x x d = x 2 = - a 2 (1p)\n2  3  a 3 3\na\n- 1 a 3 2 = 8 - 1 a 3 2 geeft a = 3 2 4 (1p)\n3 3 3\n- Dus a = 3 16 (of een gelijkwaardige uitdrukking) (1p)\nVraag Antwoord Scores\nCirkels en lijnstuk",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2015-1-q02",
+      "exam_id": "vwo-wiskunde-b-2015-1",
+      "question_number": 2,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "middelpunt",
+        "straal"
+      ],
+      "group_title": "Cirkels en lijnstuk",
+      "intro_text": "Over de cirkel met middelpunt (0, 0) en straal 1 beweegt een punt A met\nbewegingsvergelijkingen:\n x t ( ) = sin t\n met 0  t 2\n y t ( ) = cos t\nOver de cirkel met middelpunt (0, 0) en straal 2 beweegt een punt B met\nbewegingsvergelijkingen:\n x t ( ) = 2sin(2 ) t\n met 0  t 2\n y t ( ) = 2cos(2 ) t\nIn de figuren 1 en 2 zijn de twee cirkels en het lijnstuk AB getekend voor\nde tijdstippen t = 0 en t = 2.\nfiguur 1 figuur 2\nt = 0 t = 2\ny y\n2 B 2\n1 A 1\n-2 -1 O 1 2 x -2 -1 O 1 2 x\nA\n-1 -1\nB\n-2 -2\nOp de tijdstippen waarop B zich op de x-as bevindt, bevindt A zich op de\nlijn met vergelijking y = x of op de lijn met vergelijking y =-. x",
+      "question_text": "Bewijs dit.\nIn figuur 3 is het lijnstuk AB getekend op een tijdstip waarop het horizontaal is\nen boven de x-as ligt.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2015-1/fig-p04-01.png",
+        "/exam-assets/vwo-wiskunde-b-2015-1/fig-p04-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er geldt: cos(2 ) t = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft t = 1 π of t = 3 π of t = 5 π of t = 7 π",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "x ( 1 π = ) sin( 1 π = ) cos( 1 π = ) y ( 1 π ) ( = 1 2) , A 4 4 4 A 4 2 x ( 3 π = ) sin( 3 π = − ) cos( 3 π = − ) y ( 3 π ) ( = 1 2) , A 4 4 4 A 4 2 x ( 5 π = ) sin( 5 π = ) cos( 5 π = ) y ( 5 π ) ( = − 1 2) en A 4 4 4 A 4 2 x ( 7 π = ) sin( 7 π = − ) cos( 7 π = − ) y ( 7 π ) ( = − 1 2) A 4 4 4 A 4 2 (, dus A bevindt zich op deze tijdstippen op de lijn met vergelijking y = x of op de lijn met vergelijking y = −) x",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "4 4 4 4\nof\n- Er geldt: cos(2 ) t = 0 (1p)\n- Dit geeft cos 2 t - sin 2 t = 0 (1p)\n- Dus (cos t - sin )(cos t t + sin ) t = 0 (1p)\n- Hieruit volgt cos t = sin t of cos t = - sin t (1p)\n- Dus A ligt op de lijn met vergelijking y = x of op de lijn met\nvergelijking y = - x 1\nOpmerking\nAls bij de eerste werkwijze hierboven niet voor alle vier waarden van t de\njuistheid van de bewering is aangetoond, dan per ontbrekende situatie\n1 scorepunt in mindering brengen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2015-1-q03",
+      "exam_id": "vwo-wiskunde-b-2015-1",
+      "question_number": 3,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "lijnstuk",
+        "coördinaten"
+      ],
+      "group_title": "Cirkels en lijnstuk",
+      "intro_text": "figuur 3\ny\n2\n1 A\nB\n-2 -1 O 1 2 x\n-1\n-2\nEr zijn twee tijdstippen waarop het lijnstuk AB horizontaal is en onder de\nx-as ligt.",
+      "question_text": "Bereken voor één van deze tijdstippen de coördinaten van A, afgerond op\néén decimaal, en teken het bijbehorende lijnstuk AB in de figuur op de\nuitwerkbijlage.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2015-1/fig-p05-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-b-2015-1/worksheet-q03.png",
+      "rubric": [
+        {
+          "criterion": "Er moet gelden: 2cos(2 ) t = cos t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een oplossing behorende bij een negatieve y-coördinaat is t ≈ 2,21 (of t ≈ 4,08 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De coördinaten van A zijn dan (ongeveer) (0,8; –0,6) (of (–0,8; –0,6))",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De coördinaten van B zijn dan (ongeveer) (–1,9; –0,6) (of (1,9; –0,6)) (of een correcte beredenering waaruit de juiste ligging van B volgt)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een mogelijke tekening van lijnstuk AB (zie hieronder de twee mogelijkheden)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Er moet gelden: 2cos(2 ) t = cos t (1p)\n- Hieruit volgt 2(2cos 2 t - 1) = cos t (1p)\n2 1 ± 33\n- 4cos t - cos t - 2 = 0 geeft cos t = met als negatieve oplossing\n8\ncos t ≈- 0,6 1\n- De coördinaten van A zijn dan (ongeveer) (0,8; –0,6) (of (–0,8; –0,6)) (1p)\n- De coördinaten van B zijn dan (ongeveer) (–1,9; –0,6) (of (1,9; –0,6))\n(of een correcte beredenering waaruit de juiste ligging van B volgt) 1\n- Een mogelijke tekening van lijnstuk AB (zie hieronder de twee\nmogelijkheden) 1\nVraag Antwoord Scores\nHelderheid van sterren",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2015-1-q04",
+      "exam_id": "vwo-wiskunde-b-2015-1",
+      "question_number": 4,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "exponentieel"
+      ],
+      "group_title": "Helderheid van sterren",
+      "intro_text": "Aan de sterrenhemel bevinden zich heldere en minder heldere sterren. De\nhelderheid van een ster werd in de oudheid reeds aangegeven met een\ngetal, de magnitude van de ster. Zeer heldere sterren kregen\nmagnitude 1. Nauwelijks zichtbare sterren kregen magnitude 6. Een kleine\nwaarde betekent dus een grote helderheid. In deze opgave is m de\nmagnitude.\nTegenwoordig meet men de hoeveelheid licht die van een ster wordt\nontvangen. De helderheid van een ster wordt dan vaak uitgedrukt in lux\n(een eenheid voor verlichtingssterkte). In deze opgave is L de helderheid\nin lux.\nIn de tabel staan voor een aantal helderheden de waarden van m en L.\ntabel\nm 1,0 2,0 3,0 4,0 5,0 6,0\n1,0 10- × 6 4,0 10- × 7 1,6 10- × 7 6,3 10- × 8 2,5 10- × 8 1,0 10- × 8\nL\nTussen L en m bestaat een exponentieel verband van de vorm\nL = 10p qm +.",
+      "question_text": "Leid uit de tabelgegevens bij m = 1,0 en m = 6,0 af dat p =- 5,6 en\nq =- 0,4.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2015-1/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Invullen van m = en 1 L = 10 − 6 in L = 10 p qm + geeft p + q = − 6",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Invullen van m = 6 en L = 10 − 8 in L = 10 p qm + geeft p + 6 q = − 8",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijkingen kunnen worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "p = − 5,6 en q = − 0,4",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n1,0 10 ⋅ - 8\n- Uit de tabelgegevens volgt voor de groeifactor g: g 5 = = 10 - 2 (1p)\n1,0 10 ⋅ - 6\n- Dit geeft g = 10 - 0,4, dus geldt: L = b ⋅ 10 - 0,4 m (1p)\n- Bijvoorbeeld 1,0 10 ⋅ - 6 = b ⋅ 10 - 0,4 1 ⋅ geeft b = 10 - 5,6 (1p)\n- L = 10 - 5,6 ⋅ 10 - 0,4 m = 10 - 5,6 0,4 - m (, dus p = - 5,6 en q = - 0,4 ) (1p)\nof\n- Beschrijven hoe met de GR met behulp van exponentiële regressie een\nverband tussen L en m kan worden bepaald 1\n- Het verband is L = b g ⋅ m met b ≈ 2,51 10 ⋅ - 6 en g ≈ 0,40 (of\nnauwkeuriger) 1\n- Dit geeft log b = - 5,6 en log g = - 0,4 (1p)\n- Dus L = 10 - 5,6 ⋅ (10 - 0,4 ) m = 10 - 5,6 0,4 - m (, dus p = - 5,6 en q = - 0,4 ) (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2015-1-q05",
+      "exam_id": "vwo-wiskunde-b-2015-1",
+      "question_number": 5,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [],
+      "group_title": "Helderheid van sterren",
+      "intro_text": "Voor L geldt dus: L = 10 - 5,6 0,4 - m.\nIn het sterrenbeeld Steenbok bevindt zich een optische dubbelster: twee\nsterren die met het blote oog als één object worden waargenomen. Na\nmeting blijkt dat voor de ene ster geldt m = 4,30 en voor de andere ster\nm = 3,58. De waarde van L van de optische dubbelster is de som van de\nL-waarden van de afzonderlijke sterren.",
+      "question_text": "Bereken de magnitude van de optische dubbelster. Rond je antwoord af\nop één decimaal.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Bij m = 4,30 hoort L ≈ 4,79 10 ⋅ − 8 (of L = 10 − 7,32 ) en bij m = 3,58 hoort L ≈ 9,29 10 ⋅ − 8 (of L = 10 − 7,032 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor de twee sterren samen geldt: L ≈ 1,41 10 ⋅ − 7",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe de vergelijking 1,41 10 ⋅ − 7 = 10 − 5,6 0,4 − m kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 3,1",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2015-1-q06",
+      "exam_id": "vwo-wiskunde-b-2015-1",
+      "question_number": 6,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "omgekeerd"
+      ],
+      "group_title": "Helderheid van sterren",
+      "intro_text": "L is omgekeerd evenredig met het kwadraat van de afstand x (in meters)\nC\nvan de ster tot de aarde: L =, waarbij C een constante is.\nx 2\nEr geldt het volgende verband:\nm x ( ) =- 14,0 - 2,5log C + 5,0log x",
+      "question_text": "Bewijs dit.\nMomenteel is de afstand x van de ster Aldebaran tot de aarde\n6,3 10 × 17 meter. Deze afstand neemt toe met 1,7 10 × 12 meter per jaar, dus\nd x 12\nt = 1,7 10 × m/j. Door deze verwijdering verandert ook de helderheid van\nd\nde ster en dus ook de magnitude m.\nDe snelheid waarmee m verandert kan worden berekend met de afgeleide\nvan m als functie van de tijd t (in jaren).\nVoor deze afgeleide d m\ngeldt:\nd t\nd m d m d x\n= ×\nd t d x d t",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "10 =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "− 5,6 0,4 − m = log  ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "− 5,6 0,4 − m = log C − 2log x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "14,0 + m = − 2,5log C + 5,0log x en dus m = − 14,0 − 2,5log C + 5,0log x (of m x ( ) = − 14,0 − 2,5log C + 5,0log x )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "- 5,6 0,4 - m C\nx 2\n C \n x 2 \nof\n- 5,6 0,4 - m C\n- 10 = (1p)\nx 2\n C \n- - 5,6 0,4 - m = log   (1p)\n x 2 \n C \n- m = - 14,0 - 2,5log   (1p)\n x 2 \n- m = - 14,0 - 2,5 log ( C - 2log x ) = - 14,0 - 2,5log C + 5,0log x\n(of m x ( ) = - 14,0 - 2,5log C + 5,0log x ) 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2015-1-q07",
+      "exam_id": "vwo-wiskunde-b-2015-1",
+      "question_number": 7,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "tan"
+      ],
+      "group_title": "Helderheid van sterren",
+      "intro_text": null,
+      "question_text": "Bereken met behulp van differentiëren de snelheid waarmee de\nmagnitude m van Aldebaran op dit moment verandert.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "=",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor de gegeven waarde van x geldt: x =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "= ⋅ 1,7 10 ⋅ ≈ 5,9 10 ⋅ (of nauwkeuriger) (per jaar)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "d m 5,0\nd x x ⋅ ln10\nd m 5,0\nd 6,3 10 ⋅ 17 ⋅ ln10\nd m 5,0 12 - 6\nd t 6,3 10 ⋅ 17 ⋅ ln10\nOpmerking\nAls d m\nd x foutief berekend wordt waarbij een constante term met C blijft\nstaan en deze daarna op correcte wijze tot in het eindantwoord wordt\nmeegenomen, dan maximaal 2 scorepunten voor deze vraag toekennen.\nVraag Antwoord Scores\nGelijke hoeken",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2015-1-q08",
+      "exam_id": "vwo-wiskunde-b-2015-1",
+      "question_number": 8,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "middelpunt"
+      ],
+      "group_title": "Gelijke hoeken",
+      "intro_text": "Gegeven is cirkel c met middelpunt M. Op deze cirkel liggen de punten\nA en B zo, dat door A, B en M een cirkel d met middelpunt N gaat, waarbij\nN buiten c ligt.\nPunt S ligt op cirkel d op de boog buiten cirkel c.\nZie figuur 1. Deze figuur staat ook op de uitwerkbijlage.\nfiguur 1\nB\nc\nS\nM N\nd\nA\nEr geldt  ASM = BSM.",
+      "question_text": "Bewijs dit.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2015-1/fig-p08-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-b-2015-1/worksheet-q08.png",
+      "rubric": [
+        {
+          "criterion": "MA = MB (; cirkel)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Boog MA = boog MB (dus ∠ ANM = ∠ BNM ); boog en koorde",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "∠ ASM = 1 ∠ ANM = 1 ∠ BNM = ∠ BSM ; omtrekshoek",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 2\nof\n- MA = MB (; cirkel) en NA = NB (; cirkel) (en MN = MN ) (1p)\n- ∆ ANM ≅∆ BNM; ZZZ (1p)\n- Hieruit volgt ∠ ANM = ∠ BNM (1p)\n- ∠ ASM = 1 ∠ ANM = 1 ∠ BNM = ∠ BSM; omtrekshoek (1p)\n2 2\nof\n- ∠ ASM = ∠ ABM; constante hoek (1p)\n- ∠ ABM = ∠ BAM; gelijkbenige driehoek (1p)\n- ∠ BAM = ∠ BSM; constante hoek (1p)\n- Dus ∠ ASM = ∠ BSM (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2015-1-q09",
+      "exam_id": "vwo-wiskunde-b-2015-1",
+      "question_number": 9,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "lijnstuk"
+      ],
+      "group_title": "Gelijke hoeken",
+      "intro_text": "De hierboven beschreven situatie geldt ook in figuur 2. Punt S is nu zo\ngekozen dat lijnstuk AS door N gaat. Het snijpunt van AS en cirkel c is het\npunt C. Figuur 2 staat ook op de uitwerkbijlage.\nfiguur 2\nB\nc S\nM\nN\nC\nd\nA",
+      "question_text": "Bewijs dat  AMC = ASB.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2015-1/fig-p08-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-b-2015-1/worksheet-q09.png",
+      "rubric": [
+        {
+          "criterion": "∠ AMS = 90 ° ; Thales",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "∠ ASM = 1 ∠ ASB (vorige vraag)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "∠ MAS = 90 °− 1 ∠ ASB ; hoekensom driehoek",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "MC = MA (; cirkel), dus ∠ MCA = ∠ MAC = 90 °− 1 ∠ ASB ; gelijkbenige 2 driehoek",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "∠ AMC = 180 °−⋅ 2 (90 °− 1 ∠ ASB ) = ∠ ASB ; hoekensom driehoek",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2\n2\n2\nof\n- ∠ MCA + ∠ MAC = 180 °-∠ AMC; hoekensom driehoek\nen MC = MA (; cirkel), dus ∠ MCA = 1 (180 °-∠ AMC ) = 90 °- 1 ∠ AMC;\n2 2\ngelijkbenige driehoek 1\n- ∠ MCS = 180 °- (90 °- 1 ∠ AMC ) = 90 °+ 1 ∠ AMC; gestrekte hoek (1p)\n2 2\n- ∠ AMS = 90 °, dus ∠ SMC = 90 °-∠ AMC; Thales (1p)\n- ∠ CSM = 180 °- (90 °+ 1 ∠ AMC ) - (90 °-∠ AMC ) = 1 ∠ AMC; hoekensom\n2 2\ndriehoek 1\n- ∠ ASB = 2 ⋅∠ 1 AMC = ∠ AMC (vorige vraag) (1p)\n2\nVraag Antwoord Scores\nGelijke hellingen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2015-1-q10",
+      "exam_id": "vwo-wiskunde-b-2015-1",
+      "question_number": 10,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "domein"
+      ],
+      "group_title": "Gelijke hellingen",
+      "intro_text": "Voor elke a met - 1 π  a  1 π wordt de functie af gegeven door\n2 2\naf ( ) x = sin x × sin( x - a met domein  ) 0, π. \nDe afgeleide functie van af kan worden geschreven als\naf ' x ( ) = sin(2 x - a ).",
+      "question_text": "Bewijs dit.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "af ' x ( ) = cos x ⋅ sin( x − a ) + sin x ⋅ cos( x − a )",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Dan volgt af ' x ( ) = sin( x + x − a ) = sin(2 x − a )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- af ( ) x = - 1 (cos(2 x - a ) - cos ) a (1p)\n2\n- af ' x ( ) = - 1 ( 2sin(2 - x - a )) = sin(2 x - a ) (2p)\n2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2015-1-q11",
+      "exam_id": "vwo-wiskunde-b-2015-1",
+      "question_number": 11,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "domein"
+      ],
+      "group_title": "Gelijke hellingen",
+      "intro_text": "De functie g is gegeven door ( ) g x = sin x met domein  0, π. \nIn de figuur zijn de grafieken van g en f 1 getekend.\n6π\nfiguur\ny\n1\ng\nf1_ ϖ\n6\nO ϖ x\nDeze twee grafieken raken elkaar in een punt met x = 2 3 π. In dat punt is\nde helling van beide grafieken dus gelijk. Er zijn nog twee andere\nwaarden van x waarvoor de helling van de grafiek van f 1 gelijk is aan de\n6π\nhelling van de grafiek van g.",
+      "question_text": "Bewijs dat deze x-waarden 2 3 π van elkaar verschillen.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2015-1/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Als de hellingen gelijk zijn, dan geldt: sin(2 x − 1 π = ) cos x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft sin(2 x − 1 π = ) sin( 1 π − x )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft 2 x − 1 π = 1 π − x + k ⋅π 2 of 2 x − 1 π = π − ( 1 π − x ) + k ⋅π 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Op [0, ] π zijn de oplossingen x = 2 π of x = 2 π of x = 8 π",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "(Het raakpunt ligt bij x = 2 π en dus geldt voor het gevraagde verschil:) 3 8 π − 2 π = 2 π",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "6\n6 2\n6 2 6 2\n9 3 9\n9 9 3\nHardheid",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2015-1-q12",
+      "exam_id": "vwo-wiskunde-b-2015-1",
+      "question_number": 12,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "middelpunt",
+        "straal"
+      ],
+      "group_title": "Hardheid",
+      "intro_text": "De functie f wordt gegeven door f x ( ) = 25 - x 2. De grafiek van f is een\nhalve cirkel met middelpunt O(0, 0) en straal 5.\n2 5\nVoor de functie f geldt: 1 +  f ' x ( )  =\n25 - x 2",
+      "question_text": "Bewijs dit.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2015-1/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "f ' x ( ) = (25 − x ) ⋅− 2 x ( = − )",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "( f ' x ( )) 2 =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "1 ( + f ' x ( )) 2 = + 1 =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "1 ( + f ' x ( )) = =",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "- 1\n1 2 2 x\n2 2\n25 - x\nx 2\n25 - x 2\nx 2 25\n25 - x 2 25 - x 2\n2 25 5\n25 - x 2 2\n25 - x",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2015-1-q13",
+      "exam_id": "vwo-wiskunde-b-2015-1",
+      "question_number": 13,
+      "subject": "Wiskunde B",
+      "topic": "Integraalrekening",
+      "subtopics": [
+        "integraal",
+        "oppervlakte"
+      ],
+      "group_title": "Hardheid",
+      "intro_text": "In figuur 1 is de grafiek van f getekend. We bekijken het deel van de\ngrafiek tussen x = 5 - h en x = 5. Door dit gedeelte te wentelen om de\nx-as ontstaat het bolsegment met dikte h. Zie figuur 2.\nfiguur 1 figuur 2\ny\n5\nf\n-5 O 5-h 5 x\nh\nVoor de grijs gemaakte oppervlakte A van het bolsegment, dus zonder de\noppervlakte van de cirkelvormige linkerkant, geldt:\n5\nA = 2π ×  f x ( ) × 1 + ( f ' x ( )) d 2 x\n5 - h\nMet behulp van deze integraal kan exact worden berekend dat A = 10π h.",
+      "question_text": "Bewijs dat A = 10π h.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2015-1/fig-p10-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "f x ( ) ⋅ 1 ( + f ' x ( )) = 25 − x ⋅ = 5",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een primitieve van 5 is 5x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "[ 5 x ] 5 25 − (25 − 5 ) h = 5 h , dus A = 2π 5 ⋅ h = 10π h",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 2 5\n25 - x 2\n5 -= h\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2015-1-q14",
+      "exam_id": "vwo-wiskunde-b-2015-1",
+      "question_number": 14,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "middelpunt",
+        "afstand"
+      ],
+      "group_title": "Hardheid",
+      "intro_text": "De formule A = 10π h voor de oppervlakte van een bolsegment bewijst zijn\nnut bij de methode die de Zweed Brinell ontwikkelde voor het bepalen van\nde hardheid van materialen. Bij deze methode wordt gebruik gemaakt van\neen massieve bolvormige kogel die een diameter van 10 mm heeft. De\nkogel wordt met kracht tegen het te testen materiaal gedrukt, waardoor er\nin het materiaal een indruk in de vorm van een bolsegment ontstaat. De\noppervlakte van dat bolsegment hangt af van de hardheid van het\nmateriaal en de kracht waarmee wordt gedrukt.\nDeze kracht mag niet zo groot zijn dat de kogel vervormt of voor meer dan\nde helft in het materiaal wordt gedrukt.\nIn de praktijk wordt bij de hardheidsmeting volgens Brinell de\ndiameter d (in mm) van de cirkelvormige rand van de indruk gemeten. In\nfiguur 3 is een dwarsdoorsnede getekend van een kogel met diameter\n10 mm die een stukje in het materiaal is gedrukt. De diepte van de indruk\nis h (in mm).\nfiguur 3\n10\nh\nd\nMet behulp van figuur 3 kan het volgende verband tussen h en d worden\ngevonden:\n10 - 100 - d 2\nh =\n2",
+      "question_text": "Bewijs de juistheid van deze formule.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2015-1/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(5 − h ) 2 + ( 1 d ) 2 = 5 2 (of 1 d = f (5 − h ) = 25 − (5 − h ) 2 )",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "h 2 − 10 h + 1 d 2 = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "h = =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "h = voldoet niet (omdat de kogel niet verder dan 5 mm 2 in het materiaal mag worden gedrukt)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 2\n4\n10 ± ( 10) - 2 -⋅⋅ 4 1 1 d 2 ± - 2\n4 10 100 d\n2 1 ⋅ 2\n10 + 100 - d 2\nof\n- De afstand van het middelpunt van de bol tot de oorspronkelijke\nbovenkant van het materiaal is 5 2 - ( 1 d ) 2 2\n2\n- 25 - ( 1 d ) 2 + h = 5 (1p)\n2\n100 - d 2\n- Dit geeft h = 5 - (1p)\n4\n10 - 100 - d 2\n- Dus h = (1p)\n2\nof\n- (10 - 2 ) h 2 + d 2 = 10 2 (2p)\n- 4 h 2 - 40 h + d 2 = 0 (1p)\n40 ± ( 40) - 2 -⋅⋅ 4 4 d 2 10 ± 100 - d 2\n- h = = (1p)\n2 4 ⋅ 2\n10 + 100 - d 2\n- h = voldoet niet (omdat de kogel niet verder dan 5 mm\n2\nin het materiaal mag worden gedrukt) 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2015-1-q15",
+      "exam_id": "vwo-wiskunde-b-2015-1",
+      "question_number": 15,
+      "subject": "Wiskunde B",
+      "topic": "Integraalrekening",
+      "subtopics": [
+        "oppervlakte"
+      ],
+      "group_title": "Hardheid",
+      "intro_text": "De hardheid volgens Brinell wordt aangeduid als HB. Deze hardheid\nwordt bepaald met de formule:\nHB = 0,102 F ×\nA\nHierbij is F de kracht in newton (N) waarmee wordt gedrukt en A de\noppervlakte van het bolsegment dat in het materiaal is gedrukt in mm2.\nBij een hardheidsmeting wordt de kogel met een kracht van 29 400 N in\nhet te testen materiaal gedrukt.",
+      "question_text": "Bereken voor welke waarde van d de hardheid HB van het materiaal 340\nis. Rond je antwoord af op één decimaal.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Uit 340 = volgt A = 8,82 (mm2)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Uit 8,82 = 10 h π volgt h ≈ 0,28 (mm) (of h = π )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er geldt: 0,28 = (of 4,72 2 + ( 1 d ) 2 = 5 2 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (ongeveer) 3,3 (mm)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "0,102 29400 ⋅\nA\n8,82\n10\n10 - 100 - d 2\n2 2\nVraag Antwoord Scores\nRaken aan een cirkel",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2015-1-q16",
+      "exam_id": "vwo-wiskunde-b-2015-1",
+      "question_number": 16,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "middelpunt"
+      ],
+      "group_title": "Raken aan een cirkel",
+      "intro_text": "Gegeven zijn twee halve lijnen k en l vanuit punt A en een cirkel met\nmiddelpunt M die zowel k als l raakt. De raakpunten van k en l aan de\ncirkel zijn respectievelijk B en C. Zie figuur 1.\nUit de congruentie van driehoek ABM en driehoek ACM volgt dat AM\nbissectrice is van hoek BAC.\nfiguur 1 figuur 2\nl l\nE D m\nC C\nM M\nA B k A\nB k\nIn figuur 2 is de situatie van figuur 1 uitgebreid. Lijn m is evenwijdig aan k\nen raakt de cirkel in punt D. De lijnen l en m snijden elkaar in punt E.\nUit de congruentie van driehoek ECM en driehoek EDM volgt dat EM\nbissectrice is van hoek CED. Figuur 2 staat ook op de uitwerkbijlage.",
+      "question_text": "Bewijs dat  AME = 90 .",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2015-1/fig-p12-02.png",
+        "/exam-assets/vwo-wiskunde-b-2015-1/fig-p12-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-b-2015-1/worksheet-q16.png",
+      "rubric": [
+        {
+          "criterion": "∠ MEA = 1 ∠ DEA en ∠ MAE = 1 ∠ BAE (; bissectrice)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "∠ BAE = ∠ AEP met P op m, links van E; Z-hoeken",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "∠ DEA + ∠ BAE = ∠ DEA + ∠ AEP = 180 ° ; gestrekte hoek",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus ∠ MEA + ∠ MAE = 1 ( ∠ DEA + ∠ BAE ) = 1 ⋅ 180 ° = 90 °",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "∠ AME = 180 °− 90 ° = 90 °; hoekensom driehoek",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 2\n2 2\nof\n- MB ⊥ k, dus MB ⊥ m; raaklijn, F-hoeken (1p)\n- MB ⊥ m en MD ⊥ m; raaklijn, dus B, M en D liggen op één lijn,\ndus ∠ BMD = 180 ° 1\n- ∆ ABM ≅∆ ACM (gegeven), dus ∠ AMB = ∠ AMC en\n∆ ECM ≅∆ EDM (gegeven), dus ∠ EMC = ∠ EMD 2\n- ∠ AME = ∠ AMC + ∠ EMC = 1 ∠ BMD = 90 ° (1p)\n2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2015-1-q17",
+      "exam_id": "vwo-wiskunde-b-2015-1",
+      "question_number": 17,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "middelpunt",
+        "parabool"
+      ],
+      "group_title": "Raken aan een cirkel",
+      "intro_text": "In figuur 3 zijn weer twee halve lijnen k en l vanuit punt A getekend. De\nhoek tussen k en l is scherp. Tussen deze halve lijnen ligt een punt F.\nOok is de parabool getekend die brandpunt F en richtlijn k heeft. Door F\nkunnen twee cirkels worden getekend die zowel k als l raken. Een van\ndeze cirkels is getekend. Figuur 3 staat vergroot op de uitwerkbijlage.\nfiguur 3\nl\nF\nA\nk",
+      "question_text": "Teken in de figuur op de uitwerkbijlage het middelpunt N van de andere\ncirkel. Licht je werkwijze toe.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2015-1/fig-p12-03.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-b-2015-1/worksheet-q17.png",
+      "rubric": [
+        {
+          "criterion": "Als N het middelpunt van de cirkel is dan geldt: NF = d( N k , ) , dus N ligt op de getekende parabool (; afstand punt tot lijn, parabool)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Ook geldt: d( N k , ) = d( N l , ) , dus N ligt op de bissectrice van k en l (; afstand punt tot lijn, bissectrice)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus N is het (linker)snijpunt van de bissectrice van k en l en de parabool",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het tekenen van N",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "5 Inzenden scores\nVerwerk de scores van de alfabetisch eerste vijf kandidaten per examinator in het\nprogramma WOLF.\nZend de gegevens uiterlijk op 26 mei naar Cito.\nDe normering in het tweede tijdvak wordt mede gebaseerd op door kandidaten behaalde\nscores. Als het tweede tijdvak op uw school wordt afgenomen, zend dan ook van uw\ntweede-tijdvak-kandidaten de deelscores in met behulp van het programma WOLF.\neinde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": null
+}

@@ -1,0 +1,848 @@
+{
+  "id": "vwo-wiskunde-b-2026-2",
+  "subject": "Wiskunde B",
+  "year": 2026,
+  "period": 2,
+  "title": "VWO Wiskunde B 2026 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 1.8,
+  "max_points": 74,
+  "source_url": "https://www.examenblad.nl/2026/vwo/vakken/exacte-vakken/wiskunde-b-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-b-2026-2-q01",
+      "exam_id": "vwo-wiskunde-b-2026-2",
+      "question_number": 1,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek"
+      ],
+      "group_title": "Rondom een top",
+      "intro_text": "Voor x  0 wordt de functie f gegeven door f x ( ) =- x 3 + 1 1 x.\n2\nHet punt A ( 1 2, 1 2) is de top van de grafiek van f.\n2 2\nDe lijn k met vergelijking y = x snijdt de grafiek van f in de oorsprong O\nen in A.\nDe lijn l is de verticale lijn door A.\nHet gebied V is de driehoek die wordt ingesloten door k, l en de positieve\nx-as.\nHet gebied W ligt rechts van l en wordt ingesloten door l, de grafiek van\nf en de positieve x-as.\nIn figuur 1 zijn beide gebieden grijs weergegeven.\nfiguur 1",
+      "question_text": "Onderzoek op exacte wijze of V en W gelijke oppervlakte hebben.\nVoor p  wordt de functie g gegeven door p g ( ) x = x + px -.\np\nDe grafiek van g heeft een knik. Voor één waarde van p bevindt deze p\nknik zich in punt A. Zie figuur 2.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2026-2/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De oppervlakte van V is 1 × 1 2 × 1 2 = 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "- x 3 + 1 1 x = 0 geeft ( x = 0 of) - x 2 + 1 1 = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "- x 2 + 1 1 = 0 geeft x = 1 1 (en x =- 1 1 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oppervlakte van W is  - x 3 + 1 1 x d x (of   - x 3 + 1 1 x  d x )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een primitieve van - x 3 + 1 1 x is - 1 x 4 + 3 x 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Grenzen invullen geeft oppervlakte W = 1 (dus V en W hebben gelijke 4 oppervlakte)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 2 2 4\n2 2\n2 2 2\n1 1 2 1 1 2\n2 2\n1 2 2 1 2 2\n2 4 4",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2026-2-q02",
+      "exam_id": "vwo-wiskunde-b-2026-2",
+      "question_number": 2,
+      "subject": "Wiskunde B",
+      "topic": "Differentiaalrekening",
+      "subtopics": [
+        "helling"
+      ],
+      "group_title": "Rondom een top",
+      "intro_text": "figuur 2\nEr geldt: in dit geval is de hoek die de knik maakt 90.",
+      "question_text": "Bewijs dit.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2026-2/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De knik bevindt zich bij x = 1 2 (en y = 1 2 ), dus p× 1 2 - = 1 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft p = 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In de knik zijn de hellingen (in het linker- en rechterdeel) 1 - 2 en 1 + 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(1 - 2)(1 + 2) =-  (dus de hoek die de knik maakt is 90) 1",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 2 2\nof\n- In de knik zijn de hellingen (in het linker- en rechterdeel) 1 - p en 1 + p (1p)\n- De hoek die de knik maakt is 90 als (1 - p )(1 + p ) =- 1 (1p)\n- Dit is (voor p  0 ) gelijkwaardig met p = 2 (1p)\n- Dit is het geval als de knik zich in A bevindt, want 2 × 1 2 - = 1 0 (1p)\n2\nVraag Antwoord Scores\nPerforaties",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2026-2-q03",
+      "exam_id": "vwo-wiskunde-b-2026-2",
+      "question_number": 3,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek"
+      ],
+      "group_title": "Perforaties",
+      "intro_text": "De functie f wordt gegeven door:\n2sin( ) 1 x -\nf x  =\n4sin ( ) 1 2 x -\nVoor 0  x  heeft de grafiek van f twee perforaties.",
+      "question_text": "Bereken exact de coördinaten van deze twee perforaties.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorwaarde voor een perforatie is dat de teller én de noemer gelijk zijn aan 0, dus sin( ) x = 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "sin( ) x = 1 als x = 1 en x = 5",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "f x  = =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "lim f x  = lim 2sin( ) 1 = en lim f x  = lim 2sin( ) 1 = , dus x  1 x  1 x + 2 x  5 x  5 x + 2 6 6 6 6 de coördinaten van de perforaties zijn ( π, ) en 1 1 ( π, ) 5 1",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2\n2 6 π 6 π\n2sin( ) 1 x - 2sin( ) 1 x -\n4sin ( ) 1 2 x -  2sin( ) 1 x -  2sin( ) 1 x + \n1 1 1 1\n6 2 6 2\nVraag Antwoord Scores\nThermosflessen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2026-2-q04",
+      "exam_id": "vwo-wiskunde-b-2026-2",
+      "question_number": 4,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "sin",
+        "tan"
+      ],
+      "group_title": "Thermosflessen",
+      "intro_text": "Een thermosfles heeft een dubbele wand. Hierdoor\nblijft een vloeistof die in een thermosfles wordt\nbewaard langere tijd warm of juist koud.\nDe vloeistoftemperatuur T in een volledig gevulde\nen afgesloten thermosfles kan worden berekend\nmet de formule:\nT t ( ) = A + ( T - A ) e ct × -\n0\nHierbij geldt:\n- t is de tijd in uren nadat de thermosfles werd afgesloten.\n- T t is de vloeistoftemperatuur in oC na t uur. ( )\n- T is de vloeistoftemperatuur in oC bij 0 t = 0.\n- A is de constante omgevingstemperatuur in oC.\n- c is een constante die afhangt van de kwaliteit van de thermosfles.\nOm 9.00 uur ’s ochtends wordt een volledig met vloeistof gevulde\nthermosfles afgesloten en in een ruimte geplaatst.\nDe vloeistoftemperatuur in de fles is op dat moment 87 oC.\nDe omgevingstemperatuur in de ruimte is constant.\nDe vloeistoftemperatuur in de fles is om 11.30 uur 67 oC en om 14.00 uur\n53 oC.\nMet bovenstaande gegevens kan een stelsel vergelijkingen worden\nopgesteld. Dit stelsel kan vervolgens worden herleid tot een vergelijking\nmet één variabele.",
+      "question_text": "Stel deze vergelijking op en bereken vervolgens met behulp van deze\nvergelijking de temperatuur in oC van de vloeistof om 15.00 uur. Geef je\neindantwoord als geheel getal.\nBij een test worden twee thermosflessen van verschillende merken gevuld\nmet een vloeistof met een temperatuur van 95 oC en in een ruimte\ngeplaatst. Na verloop van tijd is de vloeistof in beide thermosflessen\nafgekoeld tot de constante omgevingstemperatuur van 20 oC.\nDe formule voor de vloeistoftemperatuur in de thermosfles van het merk\nIsomax is:\n( ) = 20 + 75 e × - 0,2 t\nIT t",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2026-2/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De gegevens invullen geeft het stelsel ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt het stelsel ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Herleiden tot een vorm zonder A geeft =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oplossing van deze vergelijking is c = 0,14...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft A = 20,33... ( oC)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De temperatuur om 15.00 uur is 49 ( oC)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": " 67 = A + (87 - A )e - × c 2,5\n 53 = A + (87 - A )e - × c 5\n A - A × e - 2,5 c = 67 - 87e - 2,5 c\n A - A × e - 5 c = 53 - 87e - 5 c\n67 - 87e - 2,5 c 53 - 87e - 5 c\n1 e - - 2,5 c 1 e - - 5 c\nof\n 67 = A + (87 - A )e - × c 2,5\n- De gegevens invullen geeft het stelsel  (1p)\n 53 = A + (87 - A )e - × c 5\n 67 - A - 2,5 c\n= e\n 87 - A\n- Hieruit volgt het stelsel  (1p)\n 53 - A - 5 c\n= e\n  87 - A\n67 - A 2 53 - A\n =\n- Herleiden tot een vorm zonder c geeft   (1p)\n 87 - A  87 - A\n- De oplossing van deze vergelijking is A = 20,33... ( oC) (1p)\n53 - 20,33... - 5 c\n- Oplossen van de vergelijking = e geeft c = 0,14... (1p)\n87 - 20,33...\n- De temperatuur om 15.00 uur is 49 ( oC) (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2026-2-q05",
+      "exam_id": "vwo-wiskunde-b-2026-2",
+      "question_number": 5,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "grafiek"
+      ],
+      "group_title": "Thermosflessen",
+      "intro_text": "De formule voor de vloeistoftemperatuur in de thermosfles van het merk\nTherm is:\nT ( ) t = 20 + 75 e × - 0,15 t\nTh\nIn de figuur zijn de grafieken van IT en Th T weergegeven.\nfiguur\nDe leverancier beweert dat het maximale temperatuurverschil van de\nvloeistoffen in beide flessen vrijwel niet merkbaar is.",
+      "question_text": "Bereken algebraïsch dit maximale temperatuurverschil in oC. Geef je\neindantwoord als geheel getal.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2026-2/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voor het temperatuurverschil V geldt V t ( ) = 75e - 0,15 t - 75e - 0,2 t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "V ' t ( ) =- 0,15 75e × - 0,15 t - - 0,2 75e × - 0,2 t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Uit V ' t = ( ) 0 volgt 15e - 0,2 t = 11,25e - 0,15 t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft e = ( = 0,75 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt t =- × ln(0,75) ( = 5,7... )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het maximale temperatuurverschil is 8 ( oC)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "- 0,05 t 11,25\n15\n1\n0,05\nVraag Antwoord Scores\nEvenwijdige vectoren en zwaartepunt",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2026-2-q06",
+      "exam_id": "vwo-wiskunde-b-2026-2",
+      "question_number": 6,
+      "subject": "Wiskunde B",
+      "topic": "Vectoren",
+      "subtopics": [
+        "vector",
+        "plaatsvector"
+      ],
+      "group_title": "Evenwijdige vectoren en zwaartepunt",
+      "intro_text": "Gegeven zijn de punten A (5 - p,2 ) p, B (2, ) p p en C (5,5).\n \nIn figuur 1 zijn voor drie waarden van p de vectoren CA en CB\nweergegeven.\nfiguur 1\nLegenda:\npositie 1\npositie 2\npositie 3\n \nVoor positie 2 zijn CA en CB evenwijdig en hebben ze een tegengestelde\nrichting.\n \nEr is een vierde positie, waarvoor de vectoren CA en CB ook evenwijdig\nzijn. In dat geval hebben de vectoren gelijke richting.",
+      "question_text": "Bereken algebraïsch de waarde van p bij deze vierde positie. Geef je\neindantwoord in twee decimalen.\nIn A en in B bevinden zich puntmassa’s met massa 2 en in C bevindt zich\neen puntmassa met massa 1.\nBij elke waarde van p hoort een positie van het zwaartepunt Z van de drie\npuntmassa’s. Deze zwaartepunten liggen op de lijn l.\nIn figuur 2 zijn voor een zekere waarde van p de posities van de\npuntmassa’s A, B en C en het bijbehorende zwaartepunt Z weergegeven.\n  \nOok zijn voor deze waarde van p de plaatsvectoren OA, OB en OC en\nde lijn l weergegeven.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2026-2/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "CA =  en CB = ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "=",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit herleiden tot een kwadratische vergelijking zoals 5 p 2 - 25 p + 25 = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft p = (of p = 1,381... ) en p = (of p = 3,618... )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een toelichting waaruit volgt dat voor p = 1,38 de vectoren gelijke richting hebben",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "  - p    2 p - 5 \n 2 p - 5   p - 5 \nDe vectoren zijn evenwijdig als 2 p - 5 p - 5\n- p 2 p - 5\n5 - 5 5 + 5\n2 2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2026-2-q07",
+      "exam_id": "vwo-wiskunde-b-2026-2",
+      "question_number": 7,
+      "subject": "Wiskunde B",
+      "topic": "Vectoren",
+      "subtopics": [
+        "vector",
+        "plaatsvector"
+      ],
+      "group_title": "Evenwijdige vectoren en zwaartepunt",
+      "intro_text": "figuur 2\nEr is een waarde van p waarvoor de x-coördinaat van het zwaartepunt\ngelijk is aan de y-coördinaat van het zwaartepunt.",
+      "question_text": "Bereken in dat geval exact de coördinaten van het zwaartepunt.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2026-2/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De wegingsfactoren van de plaatsvectoren OA , OB en OC zijn respectievelijk 2 5 , 2 5 en 1 5",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "OZ = 2 × + 2 × +× 1 =  5 ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Uit 3 + 2 p =+ 1 6 p volgt p = 2 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De coördinaten zijn (4, 4)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "  \n  5 - p   2 p   5  3 + 2 p \n5   5   5   6 \n 2 p   p   5  1 + p \n5\n5 5 2\nof\n  \n- De wegingsfactoren van de plaatsvectoren OA, OB en OC zijn\nrespectievelijk 2 5, 2 5 en 1 5 1\n  5 - p   2 p   5  3 + 2 p \n- OZ = 2 × + 2 × +× 1 =  5  (1p)\n5   5   5   6 \n 2 p   p   5  1 + p \n5\n- De lijn l gaat door het punt (3,1) en heeft richtingscoëfficiënt 3, dus een\nvergelijking van l is y = 3 x - 8 1\n- Ook geldt y = x, dus de coördinaten zijn (4, 4) (1p)\nof\n- De wegingsfactoren van de puntmassa’s A, B en C zijn respectievelijk\n5, 2 2 5 en 1 5 1\n- Een correcte berekening van de coördinaten van het zwaartepunt voor\ntwee verschillende waarden van p. Bijvoorbeeld: voor p = 0 geldt\nZ = (( 2 ×+ 5 2 ×+× 0 1 5, 2 ×+ 0 2 ×+ 0 1 × 5) = )(3,1) en voor p = 5 geldt\n5 5 5 5 5 5\nZ = (( 2 ×+ 0 2 × 10 +× 1 5, 2 × 10 + 2 ×+× 5 1 5) )(5,7) = 1\n5 5 5 5 5 5\n x   3  1\n- Een vectorvoorstelling van l is   =  + t  (1p)\n y   1  3\n- Uit 3 +=+ t 1 3 t volgt t =, dus de coördinaten zijn (4, 4) 1 (1p)\nVraag Antwoord Scores\nDraaierig",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2026-2-q08",
+      "exam_id": "vwo-wiskunde-b-2026-2",
+      "question_number": 8,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "sin",
+        "cos"
+      ],
+      "group_title": "Draaierig",
+      "intro_text": "Punt P beweegt volgens de bewegingsvergelijkingen:\n x t ( ) = sin( ) t - cos(3 ) t\n voor 0  t 2π\n y t ( ) = cos( ) t + sin(3 ) t\nHierbij is t de tijd in seconden. De baan van P is weergegeven in figuur 1.\nfiguur 1\nOp zes tijdstippen bevindt P zich op de y-as.",
+      "question_text": "Bereken exact deze tijdstippen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2026-2/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Uit ( ) x t = 0 volgt sin( ) t = cos(3 ) t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "sin( ) t = sin(3 t + 1 π)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "t = 3 t + 1 π + k × 2π of t = π -  3 t + 1 π  +× k 2π",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "t = 3 4 π , t = 1 π 3 , t = 1 8 π , t = 8 π 5 , t = 1 π 1 en t = 1 π 5",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2\n2 2\n4 8 8",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2026-2-q09",
+      "exam_id": "vwo-wiskunde-b-2026-2",
+      "question_number": 9,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "sin",
+        "cos"
+      ],
+      "group_title": "Draaierig",
+      "intro_text": "Op de tijdstippen t = 1 2 π en t = π gaat P door het punt (1, –1).\nIn (1, –1) snijdt de baan zichzelf onder een bepaalde hoek.",
+      "question_text": "Bereken op algebraïsche wijze deze hoek in graden. Geef je\neindantwoord als geheel getal.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "x' t ( ) = cos( ) t + 3sin(3 ) t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "y' t ( ) =- sin( ) t + 3cos(3 ) t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": " 2  =   en   =  ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "cos  = = 0,6",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft = 53( ) ",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": " x' ( π) 1   - 3   x'  π   - 1 \n y' ( π) 1  - 1 y'  π - 3\n 2       \n - 3  - 1 \n  × \n - 1  - 3 \n - 3   - 1 \n  ×  \n - 1   - 3 \nof\n- x' t ( ) = cos( ) t + 3sin(3 ) t (1p)\n- y' t ( ) =- sin( ) t + 3cos(3 ) t (1p)\n- De richtingscoëfficiënten van de raaklijnen aan de baan in (1,–1) zijn\ny' ( π) 1 - 1 y' (π) - 3\n2 1\nx' ( π) 1 =- en 3 x' (π) =- 1\n2\n- Dit geeft de hoeken 18,4...( ) en 71,5...( ) (1p)\n- De baan snijdt zichzelf onder een hoek van 53( ) (1p)\nVraag Antwoord Scores\nMinimale lengte en grenswaarde",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2026-2-q10",
+      "exam_id": "vwo-wiskunde-b-2026-2",
+      "question_number": 10,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "vermenigvuldiging"
+      ],
+      "group_title": "Minimale lengte en grenswaarde",
+      "intro_text": "De functie f wordt gegeven door f x ( ) = x 2 × ln( 1 x ) en de functie g door\n2\ng x ( ) = x 2 × ln( ) x.\nIn de figuur zijn de grafieken van f en g weergegeven.\nfiguur\nPunt A ( 2, - 2 ) is de top van de grafiek van f. Punt B is de top van de\ne e\ngrafiek van g.\nDoor A en B worden vierkanten getekend waarvan de zijden evenwijdig\nzijn met de x-as en y-as. In de figuur zijn twee voorbeelden getekend van\nzo’n vierkant.\nDe lengtes van de zijde van alle mogelijke vierkanten zijn niet even groot.",
+      "question_text": "Bereken algebraïsch de lengte van de zijde van het kleinst mogelijke\nvierkant. Geef je eindantwoord in vier decimalen.",
+      "max_points": 7,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2026-2/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De afgeleide van x is 2x en de afgeleide van ln( ) 2 x is 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "g' x ( ) x 2 x ln( ) x x 2 x ln( ) x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor de x-coördinaat van B geldt 1 2ln( ) + x = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft ln( ) x =- , dus x = B (of 0,60…)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "y B =   =- (of y B = g (0,60...) =- 0,18... )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De horizontale afstand tussen de toppen is 1 (of 0,60…) en de e verticale afstand is 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde lengte is 0,6065",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "x\n= 2 1 × + × = + ×\nx\n1 1\n2 e\ng  1  1\n e  2e\n2e (of 0,55…)\nof\n- Als op de grafiek van f een vermenigvuldiging met 1 2 ten opzichte\nvan de y-as wordt toegepast, ontstaat de grafiek die hoort bij de\nvergelijking y = (2 ) x 2 × ln( 1 × 2 ) x 1\n2\n- (2 ) x 2 × ln( 1 × 2 ) x = 4 × x 2 × ln( ) x (1p)\n2\n- Als op de grafiek van y = 4 × x 2 × ln( ) x een vermenigvuldiging met 1\n4 ten\nopzichte van de x-as wordt toegepast, ontstaat de grafiek van g 1\n1 1 1\n- Dus x B = × x A = (of x B = × x A = 0,60... ) (1p)\n2 e 2\n1 1 1\n- y B = × y A =- (of y B = × y A =- 0,18... ) (1p)\n4 2e 4\n- De horizontale afstand tussen de toppen is 1 (of 0,60…) en de\ne\nverticale afstand is 3 1\n2e (of 0,55…)\n- De gevraagde lengte is 0,6065 (1p)\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2026-2-q11",
+      "exam_id": "vwo-wiskunde-b-2026-2",
+      "question_number": 11,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "wortelfunctie",
+        "gebroken"
+      ],
+      "group_title": "Minimale lengte en grenswaarde",
+      "intro_text": "g x ( )\nDe functie h is gegeven door h x ( ) =.\nf x ( )\nVoor toenemende waarden van x nadert ( ) h x tot een grenswaarde.",
+      "question_text": "Bereken exact deze grenswaarde.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "h x ( ) = = = (voor x  0 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "lim = lim ln( )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(De grenswaarde is) lim = = 1",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "x 2 × ln( ) x ln( ) x ln( ) x\nx 2 × ln( 1 x ) ln( 1 x ) ln( ) 1 + ln( ) x\n2 2 2\nln( ) x\nln( ) x ln( ) x\nx  ln( ) 1 + ln( ) x x  1 ln( ) x\n2 2 +\nln( ) x ln( ) x\n1 1\nx  ln( ) 1 0 1 +\n2 + 1\nln( ) x\nVraag Antwoord Scores\nEen gebroken wortelfunctie",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2026-2-q12",
+      "exam_id": "vwo-wiskunde-b-2026-2",
+      "question_number": 12,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "wortelfunctie"
+      ],
+      "group_title": "Een gebroken wortelfunctie",
+      "intro_text": "3\nDe functie f wordt gegeven door f x ( ) =.\nx\nOp de grafiek van f liggen de punten A (1, 3) en B (9,1).\nIn figuur 1 zijn de grafiek van f en het lijnstuk AB weergegeven.\nfiguur 1\nEr is een punt tussen A en B op de grafiek van f waarin de helling van de\ngrafiek van f gelijk is aan de helling van lijnstuk AB. De x-coördinaat van\ndat punt kan worden geschreven als q p, met p en q gehele getallen.",
+      "question_text": "Bereken exact een mogelijke waarde van p en van q.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2026-2/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "f ' x ( ) =- (of f ' x ( ) =- 1,5 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "=-",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe de vergelijking - =- exact kan worden 2x x 4 opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een exacte berekening waaruit volgt x = 3 36 (dus mogelijke waarden zijn p = 36 en q =) 3",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "3 x- 1,5\n2 x x\nDe helling van lijnstuk AB is 1 3 - 1\n9 1 - 4\n3 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2026-2-q13",
+      "exam_id": "vwo-wiskunde-b-2026-2",
+      "question_number": 13,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "transformatie"
+      ],
+      "group_title": "Een gebroken wortelfunctie",
+      "intro_text": "V is het gebied dat wordt begrensd door de horizontale lijn door A, de\nverticale lijn door B en de grafiek van f. In figuur 2 is V grijs weergegeven.\nfiguur 2\nAls V wordt gewenteld om de x-as ontstaat een omwentelingslichaam.",
+      "question_text": "Bereken algebraïsch de inhoud van dit omwentelingslichaam. Geef je\neindantwoord als een geheel getal.\nOp de grafiek van f worden twee transformaties toegepast (dat kan op\nverschillende manieren). Het resultaat van deze twee transformaties is de\ngrafiek van de functie g die door de punten A en C gaat, waarbij C de\nloodrechte projectie van B op de x-as is. In figuur 3 is deze situatie\nweergegeven.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2026-2/fig-p12-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De inhoud is  (of  )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit is gelijk aan π 9  - dx (of π   9 -  dx )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een primitieve van 9 - is 9 x - 9ln( ) x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord 164",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "9 9\nπ 3 2 -  f x ( )  2 d x π  3 2 -  f x ( )  2  d x\n1 1\n9 9 9  9 \nx  x \n1 1\n9\nx\nof\n- Als de rechthoek met zijden AD en CD, met C en D de loodrechte\nprojecties van B respectievelijk A op de x-as, om de x-as wordt\ngewenteld, is de inhoud van de cilinder π 3 × 2 ×= 8 72π 1\n- Als het vlakdeel binnen deze rechthoek onder de grafiek van f om de\n 9  9 9\nx-as wordt gewenteld is de inhoud  π  f x ( )  2 d x =  π d x\n   \n  x\n1 1\n9  9 \n(of π    dx ) 1\n x \n1\n- Een primitieve van 9 (1p)\nx is 9ln( )x\n- Het antwoord 164 (1p)\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2026-2-q14",
+      "exam_id": "vwo-wiskunde-b-2026-2",
+      "question_number": 14,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "transformatie",
+        "vermenigvuldiging"
+      ],
+      "group_title": "Een gebroken wortelfunctie",
+      "intro_text": "figuur 3",
+      "question_text": "Geef deze twee transformaties in de juiste volgorde.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2026-2/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De translatie 1 naar beneden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De vermenigvuldiging ten opzichte van de x-as met 1 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De volgorde: eerst de translatie en dan de vermenigvuldiging",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2\nof\n3 a\n- Een mogelijke vorm van het functievoorschrift van g is g x ( ) = + b\nx\nmet 3 a + b = 3 en a + b = 0 1\n- Dit geeft a = 1 1 en b =- 1 1 (1p)\n2 2\n- Dus eerst de vermenigvuldiging ten opzichte van de x-as met 1 en dan 1\n2\nde translatie 1 naar beneden 1 1\n2\nof\n3\n- Een mogelijke vorm van het functievoorschrift van g is g x ( ) = + b\nax\nmet 3 3\n+ b = 3 en + b = 0 1\na 9 a\n- Dit geeft a = 4 en b =- 1 1 (1p)\n9 2\n- Dus een vermenigvuldiging ten opzichte van de y-as met 9 4 en een\ntranslatie 1 naar beneden, waarbij de volgorde niet uitmaakt 1 1\n2\nOpmerking\nAls in de uitwerking volgens het eerste antwoordalternatief alleen de\ncorrecte translatie wordt genoemd, mag alleen het eerste scorepunt worden\ntoegekend.\nVraag Antwoord Scores\nTwee cirkels",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2026-2-q15",
+      "exam_id": "vwo-wiskunde-b-2026-2",
+      "question_number": 15,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "middelpunt",
+        "straal"
+      ],
+      "group_title": "Twee cirkels",
+      "intro_text": "Gegeven is een cirkel 1c met straal 1r en middelpunt O.\nLijn k raakt 1c in een punt A met positieve coördinaten en snijdt de\npositieve x-as in punt M zo dat  AMO = 30 .\nM is het middelpunt van een cirkel 2c met straal 2r, waarbij 2 r  r.\n1\nLijn l gaat door O en raakt 2c in punt B met positieve y-coördinaat.\nZie figuur 1.\nfiguur 1\nLijn l snijdt 1c in punt C en lijn k snijdt 2c in punt D.\nPunt E is de loodrechte projectie van C op de x-as.\nPunt F is de loodrechte projectie van D op de x-as.\nDe driehoeken OBM en OEC zijn gelijkvormig.\nEr geldt: CE = DF = 1 r.\n2 2",
+      "question_text": "Bewijs dat inderdaad CE = DF = 1 r.\n2 2\nNeem in het vervolg van deze opgave 1 r = en M (8, 0).",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2026-2/fig-p14-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "DF = r × sin(30 ) = 1 r (of driehoek DMF is een 1 - 2 - 3 driehoek, dus 2 2 2 DF = 1 r )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Uit de gelijkvormigheid van de driehoeken OBM en OEC volgt OM BM =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "OM = = 2 r 1 (of driehoek OAM is een 1 - 2 - 3 driehoek, dus sin(30 )  OM = 2 r 1 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Invullen in OM = geeft = 2 , dus CE = 1 r (dus OC CE r CE 2 2 1 CE = DF = 1 r )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 2\nOC CE\nr 1\nBM 2r 1 r\n2 2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2026-2-q16",
+      "exam_id": "vwo-wiskunde-b-2026-2",
+      "question_number": 16,
+      "subject": "Wiskunde B",
+      "topic": "Integraalrekening",
+      "subtopics": [
+        "oppervlakte"
+      ],
+      "group_title": "Twee cirkels",
+      "intro_text": "Omdat CE en DF even lang zijn, is EFDC een rechthoek. Zie figuur 2.\nfiguur 2\nDe oppervlakte van rechthoek EFDC hangt af van 2r. Voor één waarde\nvan 2r is deze oppervlakte maximaal.",
+      "question_text": "Bereken de maximale oppervlakte van rechthoek EFDC. Geef je\neindantwoord in twee decimalen.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2026-2/fig-p15-02.png",
+        "/exam-assets/vwo-wiskunde-b-2026-2/fig-p15-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "In driehoek OEC is OC = 4 (en CE = 1 r ), dus 2 2 OE = 4 2 - ( 1 r ) 2 (= 16 - 1 r 2 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In driehoek FMD is DM = r (en DF = 1 r ), dus 2 2 2 MF = r 2 - ( 1 r ) 2 = 1 r 3 (of MF = r ×  )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft EF = 8 - 16 - 1 r 2 - 1 r 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het maximum van  8 - 16 - 1 r 2 - 1 r 3  × 1 r moet worden bepaald",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een toelichting waaruit volgt dat de gevraagde oppervlakte 2,56 is",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 2 4 2\n2 2 2 2 2 2 cos(30( ))\n4 2 2 2\n4 2 2 2 2 2\n5 Aanleveren scores\nVerwerk de scores van alle kandidaten per examinator in de applicatie Wolf.\nAccordeer deze gegevens voor Cito uiterlijk op 22 juni.\n6 Bronvermeldingen\nAlle figuren Stichting Cito Instituut voor Toetsontwikkeling, 2026\neinde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": null
+}

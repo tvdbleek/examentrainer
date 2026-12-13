@@ -1,0 +1,882 @@
+{
+  "id": "vwo-scheikunde-2021-1",
+  "subject": "Scheikunde",
+  "year": 2021,
+  "period": 1,
+  "title": "VWO Scheikunde 2021 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 1.4,
+  "max_points": 63,
+  "source_url": "https://www.examenblad.nl/2021/vwo/vakken/exacte-vakken/scheikunde-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-scheikunde-2021-1-q01",
+      "exam_id": "vwo-scheikunde-2021-1",
+      "question_number": 1,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "polymeer",
+        "structuurformule"
+      ],
+      "group_title": "‘Groene’ verf?",
+      "intro_text": "Om textiel te verven, worden pigmenten gebruikt die slecht in water\noplossen. Deze pigmenten zijn apolaire vaste stoffen die zich tijdens het\nverven hechten aan het oppervlak van de textielvezels. Met een vezel\nwordt in deze opgave een bundel polymeerketens bedoeld.\nOmdat het verven plaatsvindt in water, worden emulgatoren gebruikt om\nde pigmenten te mengen met het water. Na afloop van het verven komen\ndeze milieubelastende emulgatoren in het afvalwater terecht.\nHet Nederlandse bedrijf DyeCoo heeft een verftechniek ontwikkeld waarbij\ngeen afvalwater vrijkomt. In het proces wordt superkritisch CO2 gebruikt\nals oplosmiddel. Superkritisch CO2 is CO2 dat bij T = 120 °C is\nsamengeperst tot p = 300 bar. In deze opgave mag je aannemen dat het\nCO2 zich dan als een vloeistof gedraagt.\nHet superkritisch CO2 is ook apolair, zodat de pigmenten in superkritisch\nCO2 oplossen zonder gebruik van emulgatoren.",
+      "question_text": "Geef de structuurformule van CO2 en leg daarmee uit dat CO2 een\napolaire stof is.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "de structuurformule van CO2 lineair weergegeven",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "een CO2-molecuul is symmetrisch, waardoor het geen dipoolmoment heeft / apolair is / waardoor de zwaartepunten van de partiële ladingen samenvallen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nDe structuurformule is O = C = O.\nEen CO2-molecuul is symmetrisch, waardoor een CO2-molecuul geen\ndipoolmoment heeft / apolair is / waardoor de zwaartepunten van de\npartiële ladingen samenvallen.\nOpmerking\nWanneer in de structuurformule ook (on)juiste niet-bindende\nelektronenparen en/of partiële ladingen zijn weergegeven, dit niet\naanrekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-1-q02",
+      "exam_id": "vwo-scheikunde-2021-1",
+      "question_number": 2,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "ester",
+        "polymeer"
+      ],
+      "group_title": "‘Groene’ verf?",
+      "intro_text": "De verftechniek van DyeCoo is vooral geschikt voor het verven van\npolyester kledingmateriaal. Als het CO2 in contact komt met polyester,\nzwellen de vezels op. Dit komt doordat de CO2-moleculen tussen de\napolaire polymeerketens dringen.\nEen gevolg van het opzwellen is dat een sterkere kleuring van polyester\nkan worden verkregen dan met de op water gebaseerde verfmethode.",
+      "question_text": "Geef aan waarom het opzwellen van de polyestervezels tot gevolg heeft\ndat een sterkere kleuring van het polyester kan worden verkregen.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juist antwoord zijn:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- De pigmentmoleculen kunnen nu ook tussen de polymeerketens worden\nopgenomen.\n- Het pigment hecht nu niet alleen aan het oppervlak van de vezels, maar\nook ‘binnenin’.\n- Er is meer ruimte voor de pigmentmoleculen tussen de polymeerketens.\n- Het contactoppervlak is toegenomen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-1-q03",
+      "exam_id": "vwo-scheikunde-2021-1",
+      "question_number": 3,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "kb",
+        "oh-"
+      ],
+      "group_title": "‘Groene’ verf?",
+      "intro_text": "Wanneer het polyester enige tijd is behandeld met de pigment-oplossing,\nwordt het polyester gescheiden van de pigment-oplossing.\nHet mengsel van superkritisch CO2 en het overgebleven pigment wordt\ngescheiden, zodat het pigment kan worden hergebruikt.",
+      "question_text": "Leg uit hoe men het superkritisch CO2 van het overgebleven pigment kan\nscheiden.\nVW-1028-a-o\nHet proces van DyeCoo is met een aantal aanpassingen ook te gebruiken\nvoor katoen. Het katoen wordt dan voorbehandeld met een oplossing van\nmethanol in superkritisch CO2. Hierdoor zwelt het katoen op. Daarna\nwordt een stroom superkritisch CO2 met een zogeheten reactief pigment\ndoorgeleid.\nEen reactief pigment wordt gevormd door een geschikt pigment te laten\nreageren met dichloortriazine. Het gevormde reactieve pigment reageert\nvervolgens met het katoen. Deze reactie is op de uitwerkbijlage\nschematisch en onvolledig weergegeven.\nDe reactie van het reactieve pigment met katoen is een substitutiereactie.\nHet O-atoom van een OH-groep van katoen valt als nucleofiel aan op één\nvan de twee C-atomen waaraan een Cl-atoom is gebonden.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "de druk moet worden verlaagd",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "juiste toelichting",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nDe druk moet (flink) verlaagd worden. Het CO2 zal gasvormig worden (en\nhet pigment zal overblijven).\nOpmerking\nWanneer een antwoord is gegeven als: ‘De temperatuur moet worden\nverhoogd. / Het mengsel moet worden ingedampt/gedestilleerd/verwarmd.\nHet CO2 zal gasvormig worden (en het pigment zal overblijven).’, dit goed\nrekenen.\nVW -1028-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-1-q04",
+      "exam_id": "vwo-scheikunde-2021-1",
+      "question_number": 4,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "kb"
+      ],
+      "group_title": "‘Groene’ verf?",
+      "intro_text": null,
+      "question_text": "Maak de reactievergelijking op de uitwerkbijlage compleet.\nGebruik schematische structuurformules zoals op de uitwerkbijlage.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2021-1/worksheet-q04.png",
+      "rubric": [
+        {
+          "criterion": "rechts van de pijl de juiste weergave van de binding van het O-atoom van een OH-groep van cellulose aan het reactieve pigment",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "rechts van de pijl de rest van de structuurformule van het ‘cellulose- pigment’ juist en rechts van de pijl H–Cl / H+ en Cl– en alle coëfficiënten gelijk aan 1",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nOpmerkingen\n- Wanneer een juiste reactievergelijking is gegeven waarin twee of drie\nmoleculen van het reactieve pigment reageren, dit niet aanrekenen.\n- Wanneer na de pijl de cellulose-eenheid met een onjuiste ruimtelijke\nconfiguratie is weergegeven, dit niet aanrekenen.\n- Wanneer H–Cl is weergegeven als HCl, dit niet aanrekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-1-q05",
+      "exam_id": "vwo-scheikunde-2021-1",
+      "question_number": 5,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "kb",
+        "oh-"
+      ],
+      "group_title": "‘Groene’ verf?",
+      "intro_text": "Het reactieve pigment wordt in ondermaat toegevoegd ten opzichte van\nde OH-groepen in het katoen. Wanneer methanol ook tijdens het verven\nwordt bijgemengd, blijkt dat het percentage pigmentmoleculen dat aan het\nkatoen is gebonden, terugloopt.",
+      "question_text": "Leg uit dat het percentage gebonden pigmentmoleculen lager is wanneer\nmethanol ook tijdens het verven aanwezig is in het mengsel.\nVW-1028-a-o\nVW-1028-a-o",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat methanol een OH-groep bevat",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "het reactieve pigment reageert met de methanol in plaats van met de cellulose-eenheden",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nMethanol bevat (net als cellulose) een OH-groep. Hierdoor reageert een\ndeel van de moleculen van het reactieve pigment met methanol. Er zijn dan\nminder moleculen van het pigment beschikbaar voor de reactie met het\nkatoen (omdat het reactieve pigment in ondermaat wordt toegevoegd).\nVW-1028-a-c\nVraag Antwoord Scores\nChloropreenfabriek",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-1-q06",
+      "exam_id": "vwo-scheikunde-2021-1",
+      "question_number": 6,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "additie",
+        "structuurformule",
+        "isomeer"
+      ],
+      "group_title": "Chloropreenfabriek",
+      "intro_text": "Chloropreen is de beginstof voor de productie van\nneopreen. Neopreen is een synthetisch rubber. De\nstructuurformule van chloropreen is hiernaast\nweergegeven.\nChloropreen wordt in een aantal stappen gemaakt.\nDe eerste stap is de additie-reactie van buta-1,3-dieen met chloor. Daarbij\nontstaat onder andere 3,4-dichloorbut-1-een (3,4-DCB). Het mechanisme\nvoor de vorming van 3,4-DCB is weergegeven in mechanisme 1.\nIn stap 1 van mechanisme 1 wordt een cyclisch chlorinium-ion gevormd.\nVan dit ion kunnen ook twee niet-cyclische structuurisomeren worden\ngevormd. Op de uitwerkbijlage is de Lewisstructuur van een niet-cyclische\nstructuurisomeer weergegeven, dit is structuurisomeer 1.\nDe andere niet-cyclische structuurisomeer is structuurisomeer 2. Van dit\ndeeltje kunnen twee grensstructuren worden gegeven. Deze\ngrensstructuren zijn op de uitwerkbijlage onvolledig weergegeven. In\nbeide grensstructuren heeft telkens één C-atoom geen volledig oktet.\nMet behulp van de grensstructuren van structuurisomeer 2 kan worden\nverklaard dat in stap 2 behalve 3,4-DCB ook 1,4-DCB\n(1,4-dichloorbut-2-een) wordt gevormd.",
+      "question_text": "Maak op de uitwerkbijlage beide grensstructuren van structuurisomeer 2\ncompleet.\n- Geef het Cl-atoom en de ontbrekende elektronenparen weer.\n- Geef de formele lading(en) weer.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2021-1/fig-p05-01.png",
+        "/exam-assets/vwo-scheikunde-2021-1/fig-p05-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2021-1/worksheet-q06.png",
+      "rubric": [
+        {
+          "criterion": "het chlooratoom gebonden aan C4/C1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de elektronenparen juist en de formele ladingen juist",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nOpmerking\nWanneer niet-bindende elektronenparen op het Cl-atoom onjuist zijn\nweergegeven, dit niet aanrekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-1-q07",
+      "exam_id": "vwo-scheikunde-2021-1",
+      "question_number": 7,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": "Chloropreenfabriek",
+      "intro_text": "Van het gevormde 1,4-DCB bestaan twee stereo-isomeren, namelijk\ncis-1,4-DCB en trans-1,4-DCB. Een leerling doet een voorstel voor het\nmechanisme voor het ontstaan van 1,4-DCB. Dit voorstel is in\nmechanisme 2 weergegeven.\nVW-1028-a-o\nHet blijkt dat het gevormde 1,4-DCB voor 19% uit de cis-vorm en voor\n81% uit de trans-vorm bestaat.",
+      "question_text": "Leg uit dat mechanisme 2 geen verklaring biedt voor de waargenomen\nverhouding van de stereo-isomeren bij de vorming van 1,4-DCB uit chloor\nen buta-1,3-dieen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2021-1/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "het gevormde chlorinium-ion is (volgens mechanisme 2) cyclisch / heeft al een cis-oriëntatie",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- Het gevormde chlorinium-ion is (volgens mechanisme 2) cyclisch /\nheeft al een cis-oriëntatie. In de tweede stap zal dan naar verwachting\ncis- in plaats van trans-1,4-DCB worden gevormd.\n- Omdat het merendeel van het gevormde 1,4-DCB de trans-configuratie\nheeft, zou in mechanisme 2 een C = C-binding moeten worden\nverbroken zodat er vrije draaibaarheid ontstaat. In mechanisme 2 is er\ngeen reactiestap waardoor dit mogelijk wordt.\nof\n- notie dat dan een C = C-binding moet worden verbroken zodat er vrije\ndraaibaarheid ontstaat 1\n- notie dat er in mechanisme 2 geen reactiestap is waardoor dit mogelijk\nwordt 1\nVW-1028-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-1-q08",
+      "exam_id": "vwo-scheikunde-2021-1",
+      "question_number": 8,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "evenwicht",
+        "k"
+      ],
+      "group_title": "Chloropreenfabriek",
+      "intro_text": "Op de uitwerkbijlage bij vraag 10 is het onvolledige blokschema van de\nproductie van chloropreen weergegeven. In reactor 1 (R1) reageert\nbuta-1,3-dieen met chloor. Het mengsel van 1,4-DCB en 3,4-DCB wordt\nna een scheidingsstap (S1) als vloeistofmengsel naar reactor 2 (R2)\ngevoerd. In R2 treedt evenwicht 1 op.\n1,4-DCB  3,4-DCB (evenwicht 1)\nDe temperatuur in R2 ligt tussen 125 °C en 150 °C. De temperatuur is zo\ngekozen dat eenvoudig een zo hoog mogelijke opbrengst aan 3,4-DCB\nkan worden bereikt.\nBij de druk in R2 is het kookpunt van 3,4-DCB 119 °C. De kookpunten van\ncis-1,4-DCB en trans-1,4-DCB liggen boven 152 °C.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Geef de evenwichtsvoorwaarde voor evenwicht 1. Houd hierbij\nrekening met de omstandigheden die heersen in R2.\n- Leg uit dat onder deze omstandigheden een zo hoog mogelijke\nopbrengst aan 3,4-DCB kan worden bereikt.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "juiste evenwichtsvoorwaarde (eventueel met faseaanduiding)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "het evenwicht kan naar rechts aflopen omdat 3,4-DCB kan worden afgescheiden van 1,4-DCB / omdat 3,4-DCB kan worden afgetapt",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- In dit temperatuurgebied is 3,4-DCB gasvormig en 1,4-DCB vloeibaar.\nDat betekent dat K = [3,4-DCB]. Om een zo hoog mogelijke opbrengst\naan 3,4-DCB te verkrijgen, moet het evenwicht naar rechts aflopen. Dat\nkan door 3,4-DCB uit het evenwicht te verwijderen.\nOmdat 3,4-DCB gasvormig is, kan het makkelijk worden afgescheiden\nvan 1,4-DCB / kan het makkelijk worden afgetapt uit R2.\n- In dit temperatuurgebied is 1,4-DCB vloeibaar. Het gevormde 3,4-DCB\nlost op in 1,4-DCB, dus K = [3,4-DCB (opgelost)]. Om een zo hoog\nmogelijke opbrengst aan 3,4-DCB te verkrijgen, moet het evenwicht\nnaar rechts aflopen. In dit temperatuurgebied verdampt het 3,4-DCB uit\nhet mengsel en kan het makkelijk worden afgescheiden van\n1,4-DCB / kan het makkelijk worden afgetapt uit R2.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-1-q09",
+      "exam_id": "vwo-scheikunde-2021-1",
+      "question_number": 9,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "ph",
+        "kb"
+      ],
+      "group_title": "Chloropreenfabriek",
+      "intro_text": "In reactor 3 (R3) reageert ten slotte 3,4-DCB met natronloog tot\nchloropreen en een oplossing van natriumchloride. Op de uitwerkbijlage is\nhet mechanisme van deze reactie onvolledig weergegeven.",
+      "question_text": "Voer op de uitwerkbijlage de volgende opdrachten uit:\n- Maak de reactievergelijking compleet.\n- Geef de niet-bindende elektronenparen en formele lading(en) weer.\n- Geef met pijlen weer hoe elektronenparen worden verplaatst tijdens\nde reactie.\nVW-1028-a-o\nHet gehele productieproces is hieronder samengevat.\n- Chloor en buta-1,3-dieen worden als gas in R1 geleid, waar 3,4-DCB\nen 1,4-DCB en nevenproducten worden gevormd. De omzetting van\nchloor en buta-1,3-dieen in R1 is niet volledig.\n- Het mengsel afkomstig uit R1 is vloeibaar en wordt naar\nscheidingsruimte 1 (S1) geleid. In S1 wordt stikstof door het mengsel\ngeblazen waardoor het ongereageerde chloor en buta-1,3-dieen uit de\nvloeistofstroom worden verwijderd. Het gasmengsel van stikstof,\nchloor en buta-1,3-dieen wordt boven uit S1 teruggeleid naar R1. Om\nophoping van stikstof in het systeem te voorkomen wordt een deel van\ndeze recycle-stroom afgetapt.\nDe vloeistofstroom uit S1 wordt naar R2 geleid.\n- In R2 wordt 1,4-DCB onvolledig omgezet tot 3,4-DCB. Uit R2 komen\ntwee stofstromen. De ene stroom, met uitsluitend 3,4-DCB, wordt\ndoorgevoerd naar R3.\n- De andere stroom uit R2 bevat 1,4-DCB en de nevenproducten. Deze\nstroom wordt doorgevoerd naar een destilleerkolom (S2) waar\nhet 1,4-DCB wordt afgescheiden en teruggeleid naar R2.\nDe nevenproducten worden als vloeistofstroom afgevoerd.\n- In R3 reageert ten slotte 3,4-DCB met een overmaat natronloog tot\nchloropreen en een oplossing van natriumchloride. Het chloropreen\nverlaat R3 als gasstroom.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2021-1/worksheet-q09.png",
+      "rubric": [
+        {
+          "criterion": "rechts van de pijl als enige extra deeltje Cl genoteerd",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de niet-bindende elektronenparen juist en de formele lading juist",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de pijlen juist",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nVW-1028-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-1-q10",
+      "exam_id": "vwo-scheikunde-2021-1",
+      "question_number": 10,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "kb"
+      ],
+      "group_title": "Chloropreenfabriek",
+      "intro_text": null,
+      "question_text": "Maak het blokschema op de uitwerkbijlage compleet.\n- Teken S2.\n- Teken de ontbrekende pijlen en noteer de ontbrekende stoffen bij de\npijlen.\n- Geef de stofstromen in het schema weer met de volgende cijfers:\n1 buta-1,3-dieen 6 natriumchloride-oplossing\n2 chloor 7 natronloog\n3 chloropreen 8 nevenproducten\n4 3,4-DCB 9 stikstof\n5 1,4-DCB\n- Cijfers voor de verschillende stofstromen kunnen meerdere malen\nvoorkomen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2021-1/worksheet-q10.png",
+      "rubric": [
+        {
+          "criterion": "de stofstromen van 1, 2 en 9 juist weergegeven als een recycle van S1 naar R1 en met spui",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de stofstromen van 3 en 4 juist",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "S2 weergegeven (eventueel als reactor) en de stofstromen van 5 en 8 juist",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de stofstromen van 6 en 7 juist",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nOpmerkingen\n- De plaatsing van de uitstroom van de stofstromen 5 en 8 afkomstig uit\nS2 niet beoordelen.\n- Wanneer de stofstromen 6 en 7 afkomstig uit R3 zijn weergegeven met\ntwee pijlen, het vierde scorepunt niet toekennen.\n- Wanneer als enige fout tussen S1 en R2 geen stoffen zijn genoteerd,\nhiervoor maximaal 1 scorepunt in mindering brengen.\nVW-1028-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-1-q11",
+      "exam_id": "vwo-scheikunde-2021-1",
+      "question_number": 11,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": "Chloropreenfabriek",
+      "intro_text": "Het rendement van de omzetting van buta-1,3-dieen tot 3,4-DCB in R1 en\nR2 bedraagt in totaal 70%. Het rendement van de omzetting van 3,4-DCB\ntot chloropreen in R3 bedraagt 93%.\nHet molair volume van een gas onder de heersende omstandigheden is\n2,45·10–2 m3 mol–1.",
+      "question_text": "Bereken hoeveel m3 chloor minimaal nodig is voor de productie van\n1,0 ton chloropreen. Een ton is 103 kg.\nGeef de uitkomst in het juiste aantal significante cijfers.\nVW-1028-a-o",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste berekening zijn:",
+          "points": 5,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste berekening zijn:\n1,0  10 6 10 2 10 2\n   1  2,45 10 × - 2 = 4,3 10 (m ) × 2 3\n88,5 93 70\nof\n1,0  10 6\nEr is = 1,13 10 (mol) × 4 chloropreen per ton.\n88,5\n10 2 10 2\nEr is dus 1,13 10 × 4    1 = 1,74 10 (mol) × 4 chloor nodig.\n93 70\nHet volume chloor is 1,74 10 × 4  2,45 10 × - 2 = 4,3 10 (m ). × 2 3\n- omrekening van een ton naar de chemische hoeveelheid chloropreen (1p)\n- gebruik van de molverhouding chloropreen: chloor = 1: 1 (eventueel\nimpliciet) 1\n- omrekening naar de chemische hoeveelheid Cl2 (1p)\n- omrekening naar het volume in m3 Cl2 met behulp van het molair\nvolume 1\n- de uitkomst van de berekening gegeven in twee significante cijfers (1p)\nIJzerstapeling",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-1-q12",
+      "exam_id": "vwo-scheikunde-2021-1",
+      "question_number": 12,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "base"
+      ],
+      "group_title": "IJzerstapeling",
+      "intro_text": "Hemochromatose of ijzerstapeling is een erfelijke ziekte waarbij te veel\nijzerionen uit de darminhoud worden opgenomen terwijl het lichaam niet in\nstaat is de overmaat aan ijzerionen uit te scheiden. Deze ziekte wordt\nvaak veroorzaakt door een mutatie in het gen dat codeert voor het eiwit\nHFE. HFE speelt een rol bij de opname van ijzerionen.\nBij de synthese van HFE wordt in eerste instantie mRNA gevormd dat\nbestaat uit 2727 basen. De eerste 221 basen spelen echter geen rol bij de\nsynthese van HFE. Het startcodon begint pas bij base nummer 222. Dit is\ntevens het codon voor het aminozuur met nummer 1.\nHieronder is een deel van de mRNA-volgorde bij mensen zonder en\nmensen met hemochromatose weergegeven. De mutatie treedt op bij\nbase nummer 1066.\nMet behulp van de 1-lettersymbolen van aminozuren kan men dit soort\nmutaties vereenvoudigd weergeven. Zo kan een mutatie waarbij op\nplaats 86 van een eiwit een glutaminezuur-eenheid is ingebouwd in plaats\nvan een glutamine-eenheid, worden weergeven als Q86E.",
+      "question_text": "Leid met behulp van het gegeven voorbeeld af wat de notatie is van de\nhierboven beschreven mutatie die hemochromatose veroorzaakt.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2021-1/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "bepaling van het nummer van het triplet dat verschilt (282)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente bepaling van het triplet (UGC resp. UAC)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente bepaling van de aminozuren (cysteïne resp. tyrosine)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente notatie van de mutatie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\n1066 - 221 2\nHet nummer van het triplet volgt uit = 281. De mutatie betreft\n3 3\ndus de tweede/middelste base van het triplet met nummer 282.\nDat zijn de tripletten UGC (gezond) respectievelijk UAC (ziek).\nDeze tripletten coderen voor cysteïne (C) respectievelijk tyrosine (Y).\nDe mutatie kan dus worden weergegeven met C282Y.\nVW-1028-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-1-q13",
+      "exam_id": "vwo-scheikunde-2021-1",
+      "question_number": 13,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "amine",
+        "structuurformule",
+        "eiwit"
+      ],
+      "group_title": "IJzerstapeling",
+      "intro_text": "De uit de darminhoud opgenomen ijzerionen\nkomen in het bloed terecht. Daar worden deze\nionen gebonden door het eiwit transferrine en\nworden zo getransporteerd naar de lever en\nnaar de plaatsen waar de productie van rode\nbloedlichaampjes plaatsvindt. Het binden en\nafstaan van de ijzerionen door transferrine is\nafhankelijk van de pH. Daarbij zijn de\nrestgroepen van de aminozuren Tyr, Asp en\nHis betrokken. Hiernaast is schematisch\nweergegeven hoe een Fe3+-ion in een molecuul\ntransferrine is gebonden.\nBij de pH van bloed (7,4) zijn Fe3+-ionen sterk gebonden aan transferrine.\nOp de plaatsen in het lichaam waar transferrine de gebonden Fe3+-ionen\nmoet afstaan, is de pH aanzienlijk lager. De Fe3+-ionen komen dan vrij uit\nde moleculen transferrine.",
+      "question_text": "Leg uit dat bij lage pH Fe3+-ionen vrijkomen uit de moleculen transferrine.\nVW-1028-a-o\nPatiënten met hemochromatose kunnen worden behandeld met\ndesferrioxamine, een stof die in opgeloste vorm met behulp van een\ninfuus wordt toegediend. Desferrioxamine bindt Fe3+. Via de nieren wordt\nde ontstane verbinding uitgescheiden.\nEen molecuul desferrioxamine ontstaat uit één molecuul ethaanzuur (E),\ntwee moleculen butaandizuur (B) en drie moleculen van een stof A.\nDe structuurformule van stof A is hieronder weergegeven.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2021-1/fig-p09-01.png",
+        "/exam-assets/vwo-scheikunde-2021-1/fig-p08-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "bij lagere pH (dan 7,4) worden H+-ionen gebonden door de restgroepen van de aminozuureenheden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "rest van de uitleg",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- Als de pH lager wordt (dan 7,4), worden H+-ionen gebonden door de\nrestgroepen van de aminozuureenheden.\nHierdoor worden de restgroepen van Tyr en Asp neutraal. / Hierdoor\nneemt de aantrekking van het Fe3+-ion met de restgroepen af.\n- Als de pH lager wordt (dan 7,4), worden H+-ionen gebonden door de\nrestgroepen van de aminozuureenheden.\nHierdoor wordt de restgroep van His positief geladen. / Hierdoor wordt\nhet Fe3+-ion afgestoten.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-1-q14",
+      "exam_id": "vwo-scheikunde-2021-1",
+      "question_number": 14,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "amine",
+        "structuurformule"
+      ],
+      "group_title": "IJzerstapeling",
+      "intro_text": "Deze zes moleculen worden in de volgorde A – B – A – B – A – E\ngekoppeld. Daarbij worden alleen C–N-bindingen gevormd. Per ontstane\nC–N-binding wordt één molecuul water afgesplitst.",
+      "question_text": "Geef de structuurformule van het fragment ~ B – A – E van een molecuul\ndesferrioxamine.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2021-1/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juist antwoord zijn:",
+          "points": 3,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\nof\n- juiste plaats en structuur van de butaandizuurrest (1p)\n- juiste plaats en structuur van de ethaanzuurrest (1p)\n- rest van de structuurformule juist (1p)\nIndien een antwoord is gegeven als 2\nVW-1028-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-1-q15",
+      "exam_id": "vwo-scheikunde-2021-1",
+      "question_number": 15,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "ph",
+        "buffer",
+        "h3o+"
+      ],
+      "group_title": "IJzerstapeling",
+      "intro_text": "Om te onderzoeken of iemand hemochromatose heeft, wordt\nbloedonderzoek gedaan. Voor het onderzoek is een bufferoplossing\nbereid. Deze oplossing is bereid door per liter achtereenvolgens\n0,338 mol NaHCO3 en 3,4·10–2 mol waterstofchloride (HCl) op te lossen.\nIn de uiteindelijke oplossing zijn onder andere deeltjes H2CO3 en HCO3 –\naanwezig.",
+      "question_text": "Bereken de pH van de uiteindelijke oplossing. Neem hierbij aan dat geen\ngasvormig CO2 uit de oplossing ontwijkt.\nGeef de uitkomst in het juiste aantal significante cijfers.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste berekening zijn:",
+          "points": 5,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste berekening zijn:\n 4,5 10 × - 7  3,4 10 × - 2 \npH =- log   = 7,30\n0,338 - 3,4 10 × - 2\n \nof\n(HCl vormt H3O+, dat volledig reageert met HCO3 – tot H2CO3.)\nIn de oplossing is dus per liter 3,4 10 (mol) × - 2 H2CO3 aanwezig.\nPer liter is er dan nog 0,338 - 3,4 10 × - 2 = 3,04 10 (mol) × - 1 HCO3 – over.\n[H O ][HCO ] + - K [H CO ]\nK = 3 3 (ofwel[H O ] + = z 2 3 )\nz [H CO ] 3 [HCO ] -\n2 3 3\n4,5 10 × - 7  3,4 10 × - 2\n[H O ] + = = 5,03 10 (mol L ) × - 8 - 1\n3 3,04 10 × - 1\npH =- log (5,03 10 ) × - 8 = 7,30\n- juiste evenwichtsvoorwaarde (eventueel reeds gedeeltelijk ingevuld) (1p)\n- inzicht dat  H CO  = 3,4 10 × –2 ( mol L ) –1 en berekening van de [HCO3 –] (1p)\n2 3\n- berekening van de [H3O+] (1p)\n- omrekening naar de pH (1p)\n- de uitkomst van de berekening gegeven in twee decimalen (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-1-q16",
+      "exam_id": "vwo-scheikunde-2021-1",
+      "question_number": 16,
+      "subject": "Scheikunde",
+      "topic": "Redox & Elektrochemie",
+      "subtopics": [
+        "batterij"
+      ],
+      "group_title": "IJzerstapeling",
+      "intro_text": "Van een patiënt wordt bloed afgenomen, waarna het bloedserum wordt\nafgescheiden van de rode bloedlichaampjes. Het bloedserum bevat alle\ntransferrine. Bij het vaststellen of iemand hemochromatose heeft, is onder\nandere de vrije ijzerbindende capaciteit CF van belang. Dit is het aantal\nmol Fe3+ dat per liter bloedserum nog aan het transferrine kan worden\ngebonden.\nBij gezonde mensen bevat het bloedserum gemiddeld 3,0 g transferrine\nper liter en is gemiddeld 30% van de bindingsplaatsen van het transferrine\nbezet met Fe3+-ionen. Per molecuul transferrine kunnen twee Fe3+-ionen\nworden gebonden. De molaire massa van transferrine is 8,0·104 g mol–1.",
+      "question_text": "Bereken met behulp van de bovenstaande gegevens de gemiddelde CF\nin mol L–1 bij gezonde mensen.\nVW-1028-a-o",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste berekening zijn:",
+          "points": 3,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste berekening zijn:\n3,0 10 2 - 30\n 2  = 5,3 10 (mol L ) × - 5 - 1\n8,0 10 × 4 10 2\nof\n3,0 - 5 - 1\nEr is = 3,75 10 (mol L ) × transferrine.\n8,0 10 × 4\nDat kan maximaal 3,75 10 × - 5  2 = 7,50 10 (mol) × - 5 Fe3+ binden.\n10 2 - 30\nDe CF is 7,50 10 × - 5  = 5,3 10 (mol L ). × - 5 - 1\n10 2\n- omrekening per liter serum van de massa naar de chemische\nhoeveelheid transferrine 1\n- omrekening naar de chemische hoeveelheid Fe3+ die daaraan maximaal\nkan worden gebonden per liter serum 1\n- omrekening naar de CF in mol L–1 (1p)\nVW-1028-a-c\nVraag Antwoord Scores\nSuikerbatterij",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-1-q17",
+      "exam_id": "vwo-scheikunde-2021-1",
+      "question_number": 17,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k",
+        "reactiewarmte"
+      ],
+      "group_title": "Suikerbatterij",
+      "intro_text": "Een suikerbatterij maakt gebruik van glucose als energiebron.\nIn de eerste suikerbatterij die is gemaakt, werd glucose met behulp van\nenzymen geoxideerd tot onder andere ethaanzuur.\nDe totaalvergelijking van deze omzetting is hieronder weergegeven.\nC6H12O6 + 2 O2  2 CO2 + 2 H2O + 2 CH3COOH\nDe maximale energie per mol glucose die in een batterij vrij kan komen, is\ngelijk aan de verbrandingsenergie van glucose, dat is de energie die\nvrijkomt bij de volledige verbranding.\nDe vormingswarmte van glucose is –12,61·105 J mol–1.",
+      "question_text": "Bereken hoeveel procent van de maximale energie vrijkomt wanneer\nglucose in deze suikerbatterij wordt omgezet.\n- Het gevormde water komt vrij als vloeistof.\n- Gebruik Binas-tabel 56 en 57 of ScienceData-tabel 8.7.a en 9.2.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2021-1/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste berekening zijn:",
+          "points": 4,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste berekening zijn:\n-   - 12,61 10 × 5   +  2 -  3,94 10 × 5  +- 2  2,86 10 × 5  +- 2  4,84 10 × 5  \n    2 =\n5 10 37,89(%)\n- 28,16 10 ×\nof\nDe reactiewarmte van de reactie in de batterij is\n- E begin + E eind =\n-   - 12,61 10 × 5   +  2 -  3,94 10 × 5  + 2 -  2,86 10 × 5  + 2 -  4,84 10 × 5  \n   \n= - 10,67 10 (J per mol glucose). × 5\nHet percentage is  - 10,67 10 × 5\n 10 2 = 37,89(%).\n - 28,16 10 × 5\n- juiste absolute waarden van de vormingswarmtes van alle stoffen (1p)\n- verwerking van de coëfficiënten (1p)\n- berekening van de reactiewarmte per mol glucose (1p)\n- omrekening naar het percentage (1p)\nOpmerking\nWanneer een berekening is gegeven als:\n-    - 12,61    +   2 -  3,94  +- 2  2,86  +- 2  4,84  \n 10 2 = 37,89(%), dit goed\n- 28,16\nrekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-1-q18",
+      "exam_id": "vwo-scheikunde-2021-1",
+      "question_number": 18,
+      "subject": "Scheikunde",
+      "topic": "Redox & Elektrochemie",
+      "subtopics": [
+        "halfreactie",
+        "batterij"
+      ],
+      "group_title": "Suikerbatterij",
+      "intro_text": "Een groep onderzoekers heeft een batterij ontwikkeld waarbij de\npolysacharide maltodextrine volledig werd omgezet tot CO2 en H2O.\nMaltodextrine is opgebouwd uit glucose-monomeereenheden en kan\nworden weergegeven als H–(C6H10O5)n–OH met 3 < n < 20.\nVoor de volledige omzetting van maltodextrine tot CO2 en H2O hebben de\nonderzoekers enzymen uit verscheidene micro-organismen gebruikt.\nIn de figuur is de gebruikte opstelling vereenvoudigd weergegeven.\nMet reacties I, II en III zijn de verlopende (half)reacties bij stroomlevering\nschematisch aangegeven.\nfiguur\nDoor de (half)reacties I t/m III wordt de maltodextrine uiteindelijk volledig\nomgezet. Elektronen komen uitsluitend vrij in reactie II.\nVW-1028-a-o\nReactie I: maltodextrine reageert met een deeltje dat in de oplossing\naanwezig is. Dit deeltje wordt in deze opgave weergegeven met H–Pi.\nHierbij ontstaat onder andere glucose-6-fosfaat (C6H11O5–Pi). De keten\nvan maltodextrine wordt in reactie I één glucose-eenheid korter.\nDe vergelijking van reactie I is hieronder gegeven.\nH–(C6H10O5)n–OH + H–Pi  C6H11O5–Pi + H–(C6H10O5)n-1–OH\nReactie II: in een halfreactie wordt C6H11O5–Pi omgezet tot onder andere\nribulose-5-fosfaat (C5H9O4–Pi).",
+      "question_text": "Geef met behulp van de figuur de vergelijking voor halfreactie II.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "links van de pijl C6H11O5–Pi en H2O en rechts van de pijl C5H9O4–Pi en CO2 en de O-balans juist",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "rechts van de pijl H+ en de H-balans juist",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "rechts van de pijl e– en de ladingsbalans juist",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "C6H11O5–Pi + H2O  C5H9O4–Pi + CO2 + 4 H+ + 4 e–\nOpmerking\nWanneer de kandidaat de vergelijking geeft van een halfreactie die\novereenkomt met een halfreactie uit het informatieboek, hiervoor geen\nscorepunten toekennen.\nVW-1028-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-1-q19",
+      "exam_id": "vwo-scheikunde-2021-1",
+      "question_number": 19,
+      "subject": "Scheikunde",
+      "topic": "Redox & Elektrochemie",
+      "subtopics": [
+        "batterij"
+      ],
+      "group_title": "Suikerbatterij",
+      "intro_text": "Reactie III: het ontstane C5H9O4–Pi wordt weer omgezet tot\nC6H11O5–Pi en H–Pi. Het C5H9O4–Pi is hierbij de enige bron van\nkoolstofatomen.",
+      "question_text": "Geef met behulp van de figuur de vergelijking voor reactie III.\nVW-1028-a-o",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "links van de pijl C5H9O4–Pi en H2O en rechts van de pijl C6H11O5–Pi en H–Pi",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de elementbalans juist bij uitsluitend de juiste formules links en rechts van de pijl",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "6 C5H9O4–Pi + H2O  5 C6H11O5–Pi + H–Pi\nMarquis-reagens voor alkaloïden",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-1-q20",
+      "exam_id": "vwo-scheikunde-2021-1",
+      "question_number": 20,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur"
+      ],
+      "group_title": "Marquis-reagens voor alkaloïden",
+      "intro_text": "De politie controleert regelmatig op bezit\nvan harddrugs. Voor een snelle test is\nonder andere het Marquis-reagens\nontwikkeld. Aan een zakje van dit reagens\nvoegt men wat van het te onderzoeken\nmonster toe. Als het monster drugs bevat,\nontstaat een kenmerkende kleur.\nHet Marquis-reagens wordt bereid door oplossingen van zwavelzuur en\nmethanal te mengen in de volumeverhouding 20: 1,0.\nIn de tabel staan enkele gegevens van de gebruikte oplossingen.\ntabel\ngehalte dichtheid\n(massa%) (g mL–1)\nzwavelzuur-oplossing 98 1,84\nmethanal-oplossing 37 1,09",
+      "question_text": "Bereken de molverhouding tussen methanal en zwavelzuur in Marquis-\nreagens.\nNoteer de verhouding als volgt: zwavelzuur: methanal = ……: 1,0.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2021-1/fig-p12-02.png",
+        "/exam-assets/vwo-scheikunde-2021-1/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste berekening zijn:",
+          "points": 4,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste berekening zijn:\n98 37\n20  1,84  1,0  1,09 \n10 2 10 2: = 27: 1\n98,1 30,0\nZwavelzuur: methanal = 27: 1,0\nof\n98\nEr is dan 20  1,84  = 36,1 (g) zwavelzuur en\n10 2\n37\n1,0  1,09  = 0,403 (g) methanal.\n10 2\n36,1\nDat komt overeen met 98,1 = 0,368 (mol) zwavelzuur en\n0,403 - 2\n= 1,34 10 (mol) × methanal.\n30,0\n0,368\nDe verhouding is dus zwavelzuur: methanal = = 27: 1,0.\n1,34 10- × 2\n- de molaire massa’s juist (1p)\n- omrekening van de gebruikte volumes naar de massa’s van zwavelzuur\nen methanal 1\n- omrekening naar de chemische hoeveelheid van beide stoffen (1p)\n- omrekening naar de molverhouding en juist weergeven van het\nantwoord 1\nof\nVW-1028-a-c\nVraag Antwoord Scores\n98\n20  1,84 \n10 2\nEr is dan = 0,368 (mol) zwavelzuur en\n98,1\n37\n1,0  1,09 \n10 2 - 2\n= 1,34 10 (mol) × methanal.\n30,0\n0,368\nDe verhouding is dus zwavelzuur: methanal = = 27: 1,0.\n1,34 10- × 2\n- de molaire massa’s juist (1p)\n- omrekening van het gebruikte volume naar de chemische hoeveelheid\nzwavelzuur 1\n- omrekening van het gebruikte volume naar de chemische hoeveelheid\nmethanal 1\n- omrekening naar de molverhouding en juist weergeven van het\nantwoord 1\nVW-1028-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-1-q21",
+      "exam_id": "vwo-scheikunde-2021-1",
+      "question_number": 21,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "base",
+        "kb"
+      ],
+      "group_title": "Marquis-reagens voor alkaloïden",
+      "intro_text": "Marquis-reagens wordt voornamelijk gebruikt om alkaloïden van elkaar te\nonderscheiden. Veel alkaloïden zijn afgeleid van een aminozuur.\nIn de figuur zijn drie alkaloïden weergegeven die zijn ontstaan uit het\naminozuur tyrosine. De oorspronkelijke structuur van tyrosine is nog in de\ndrie structuren te herkennen.\nfiguur\nOp de uitwerkbijlage is de structuurformule van morfine nogmaals\nweergegeven.",
+      "question_text": "Omcirkel op de uitwerkbijlage het deel van het molecuul morfine dat van\nhet aminozuur tyrosine afkomstig is.\nNeem aan dat alle C-atomen van tyrosine in morfine zijn opgenomen.\nVW-1028-a-o\nIn alle alkaloïden zijn stikstofatomen aanwezig. Als zo’n stikstofatoom een\nniet-bindend elektronenpaar heeft, kan het atoom een H+-ion binden\nwaardoor het alkaloïde als base kan reageren.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2021-1/fig-p12-03.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2021-1/worksheet-q21.png",
+      "rubric": [
+        {
+          "criterion": "de juiste koolstofatomen aangegeven",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de juiste overige atomen aangegeven",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nIndien het volgende antwoord is gegeven 1\nOpmerking\nWanneer een antwoord is gegeven als:, dit goed rekenen.\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 21, moet Opmerking Wanneer een antwoord is gegeven als:, dit goed rekenen. worden vervangen door: Opmerkingen - Wanneer de kandidaat achterliggende C-atomen heeft omcirkeld, dit niet beoordelen. - Wanneer een antwoord is gegeven als:, dit goed rekenen. en VW-1028-a-21-1-c-A Op pagina 17,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-1-q22",
+      "exam_id": "vwo-scheikunde-2021-1",
+      "question_number": 22,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "base"
+      ],
+      "group_title": "Marquis-reagens voor alkaloïden",
+      "intro_text": null,
+      "question_text": "Leg uit welke van de drie alkaloïden uit de figuur niet als base reageert.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "het stikstofatoom in berberine is positief geladen / heeft geen niet- bindend elektronenpaar / heeft een 4-omringing",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berberine kan geen H+ opnemen / kan niet als base reageren",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nHet stikstofatoom in berberine is positief geladen / heeft geen niet-bindend\nelektronenpaar / heeft een 4-omringing. Berberine kan daarom geen H+\nopnemen / kan niet als base reageren.\nVW-1028-a-c\nVraag Antwoord Scores\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 22 moet Een voorbeeld van een juist antwoord is: Het stikstofatoom in berberine is positief geladen / heeft geen niet-bindend elektronenpaar / heeft een 4-omringing. Berberine kan daarom geen H+ opnemen / kan niet als base reageren. • het stikstofatoom in berberine is positief geladen / heeft geen niet-bindend elektronenpaar / heeft een 4-omringing 1 • berberine kan geen H+ opnemen / kan niet als base reageren 1 worden vervangen door: Een voorbeeld van een juist antwoord is: Het stikstofatoom in berberine is positief geladen / heeft geen niet-bindend elektronenpaar / heeft vier binde",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-1-q23",
+      "exam_id": "vwo-scheikunde-2021-1",
+      "question_number": 23,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "base",
+        "kb"
+      ],
+      "group_title": "Marquis-reagens voor alkaloïden",
+      "intro_text": "Heroïne en morfine geven beide met Marquis-reagens een paars-violette\nkleur. Om toch onderscheid te kunnen maken tussen deze twee stoffen,\nvoert men nog een ander experiment uit.\nEr treedt nu een reactie op, waarbij in moleculen van beide stoffen het\nH-atoom op C1 wordt vervangen door een NO2-groep. Morfine geeft nu\neen oranje kleur en heroïne een gele kleur.\nDe oorzaak van dit kleurverschil wordt toegeschreven aan het optreden\nvan een intramoleculaire interactie die bij morfine wel en bij heroïne niet\noptreedt. Deze interactie kan worden opgevat als een waterstofbrug\nwaarbij een O-atoom van de NO2-groep is betrokken.\nOp de uitwerkbijlage is een deel van het molecuul van de omgezette\nmorfine weergegeven. Hierbij zijn de bindende elektronenparen in de\nNO2-groep onvolledig weergegeven.",
+      "question_text": "Voer op de uitwerkbijlage de volgende opdrachten uit:\n- Geef de bindende elektronenparen in de NO2-groep weer.\n- Geef de formele en partiële lading(en) aan.\n- Geef de waterstofbrug weer met een stippellijn.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2021-1/fig-p13-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2021-1/worksheet-q23.png",
+      "rubric": [
+        {
+          "criterion": "de bindende elektronenparen juist en de formele en partiële ladingen juist",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de waterstofbrug tussen een van de O-atomen van de NO2-groep en het H-atoom van de OH-groep",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nOpmerkingen\n- Wanneer het volgende antwoord is gegeven, dit goed rekenen:\n- Wanneer in de ~NO2-groep (on)juiste niet-bindende elektronenparen\nen/of partiële ladingen zijn weergegeven, dit niet aanrekenen.\nVW-1028-a-c\n5 Aanleveren scores\nVerwerk de scores van de alfabetisch eerste vijf kandidaten per examinator in de\napplicatie Wolf. Cito gebruikt deze gegevens voor de analyse van de examens.\nOm de gegevens voor dit doel met Cito uit te wisselen dient u ze uiterlijk op 4 juni te\naccorderen.\nOok na 4 juni kunt u nog tot en met 9 juni gegevens voor Cito accorderen. Deze\ngegevens worden niet meer meegenomen in de hierboven genoemde analyses, maar\nworden wel meegenomen bij het genereren van de groepsrapportage.\nNa accordering voor Cito kunt u in Wolf de gegevens nog wijzigen om ze vervolgens vrij\nte geven voor het overleg met de externe corrector. Deze optie is relevant als u Wolf\nook gebruikt voor uitwisseling van de gegevens met de externe corrector.\n6 Bronvermeldingen\nMarquis-reagens voor alkaloïden foto: https://www.sirchie.com\nVW-1028-a-c einde \naanvulling op het correctievoorschrift 2021-1\nscheikunde vwo\nCentraal examen vwo\nTijdvak 1\nCorrectievoorschrift\nAan de secretarissen van het eindexamen van de scholen voor vwo,\nBij het centraal examen scheikunde vwo:\nOp pagina 17, bij vraag 21, moet\nOpmerking\nWanneer een antwoord is gegeven als:, dit goed rekenen.\nworden vervangen door:\nOpmerkingen\n- Wanneer de kandidaat achterliggende C-atomen heeft omcirkeld, dit niet beoordelen.\n- Wanneer een antwoord is gegeven als:, dit goed rekenen.\nen\nOp pagina 17, bij vraag 22 moet\nEen voorbeeld van een juist antwoord is:\nHet stikstofatoom in berberine is positief geladen / heeft geen niet-bindend\nelektronenpaar / heeft een 4-omringing. Berberine kan daarom geen H+ opnemen / kan\nniet als base reageren.\n- het stikstofatoom in berberine is positief geladen / heeft geen niet-bindend\nelektronenpaar / heeft een 4-omringing 1\n- berberine kan geen H+ opnemen / kan niet als base reageren (1p)\nworden vervangen door:\nEen voorbeeld van een juist antwoord is:\nHet stikstofatoom in berberine is positief geladen / heeft geen niet-bindend\nelektronenpaar / heeft vier bindende elektronenparen. Berberine kan daarom geen\nH+ opnemen / kan niet als base reageren.\n- berberine (1p)\n- juiste toelichting (1p)\nIk verzoek u dit bericht door te geven aan de correctoren scheikunde vwo.\nNamens het College voor Toetsen en Examens,\ndrs. P.J.J. Hendrikse,\nvoorzitter",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q21: bij vraag 21, moet Opmerking Wanneer een antwoord is gegeven als: , dit goed rekenen. worden vervangen door: Opmerkingen - Wanneer de kandid",
+    "aanvulling aanvulling.pdf q22: bij vraag 22 moet Een voorbeeld van een juist antwoord is: Het stikstofatoom in berberine is positief geladen / heeft geen niet-bindend elek"
+  ]
+}

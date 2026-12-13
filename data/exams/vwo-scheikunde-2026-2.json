@@ -1,0 +1,993 @@
+{
+  "id": "vwo-scheikunde-2026-2",
+  "subject": "Scheikunde",
+  "year": 2026,
+  "period": 2,
+  "title": "VWO Scheikunde 2026 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 1.6,
+  "max_points": 64,
+  "source_url": "https://www.examenblad.nl/2026/vwo/vakken/exacte-vakken/scheikunde-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-scheikunde-2026-2-q01",
+      "exam_id": "vwo-scheikunde-2026-2",
+      "question_number": 1,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "alkaan"
+      ],
+      "group_title": "Fischer-Tropsch",
+      "intro_text": "In de jaren 20 van de vorige eeuw ontwikkelden de Duitse geleerden\nFischer en Tropsch een proces om synthesegas om te zetten tot vloeibare\nbrandstoffen. Synthesegas is een gasmengsel van koolstofmono-oxide en\nwaterstof. Bij de zogeheten Fischer-Tropsch-reactie ontstaan diverse\nkoolwaterstoffen, vooral alkanen. Als bijproduct ontstaat alleen water.",
+      "question_text": "Geef de reactievergelijking voor de vorming van een alkaan via de\nFischer-Tropsch-reactie. Gebruik CnH2n + 2 als algemene formule van een\nalkaan.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "links van de pijl CO en H2 en rechts van de pijl CnH2n + 2 en H2O",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de C-balans en de O-balans juist",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de H-balans juist bij uitsluitend de juiste formules voor en na de pijl",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "n CO + (2n + 1) H2  CnH2n + 2 + n H2O",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-2-q02",
+      "exam_id": "vwo-scheikunde-2026-2",
+      "question_number": 2,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": "Fischer-Tropsch",
+      "intro_text": "De benodigde koolstofmono-oxide en waterstof kunnen uit allerlei\ngrondstoffen worden bereid, zoals kolen, aardgas of biomassa.\nBiomassa moet worden voorbewerkt, bijvoorbeeld door het te verhitten,\nwaardoor het gehalte koolstof stijgt. In figuur 1 is een schema gegeven\nvan de energiestromen tijdens het verhitten van biomassa.\nfiguur 1",
+      "question_text": "Bereken het energierendement van deze omzetting van biomassa tot\nbewerkte biomassa.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2026-2/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de totale energie-inhoud die de reactor ingaat moet worden bepaald",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "rest van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\nDe biomassa heeft een energie-inhoud van 15.450 kJ. Deze wordt\nvermeerderd met 110 kJ door verhitting.\n10690\n= = 0,687 ( 68,7%) =\n15450 + 110\nOpmerking\nAls bij de berekening van het energierendement uitsluitend de uitgaande\nenergiestromen zijn gebruikt, dit goed rekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-2-q03",
+      "exam_id": "vwo-scheikunde-2026-2",
+      "question_number": 3,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "evenwicht",
+        "k",
+        "endotherm"
+      ],
+      "group_title": "Fischer-Tropsch",
+      "intro_text": "De bewerkte biomassa wordt vervolgens met lucht omgezet tot een\ngasmengsel dat onder andere koolstofmono-oxide en waterstof bevat.\nIn figuur 2 is een onvolledig blokschema weergegeven van een fabriek die\nmet behulp van de Fischer-Tropsch-reactie stoffen zoals nafta en diesel\nproduceert.\nfiguur 2\nIn reactor 1 (R1) treden de Fischer-Tropsch-reactie en evenwicht 1 op.\nCO (g) + H2O (g) CO2 (g) + H2 (g) (evenwicht 1)\nVan evenwicht 1 is de reactiewarmte van de reactie naar rechts\n– 4,1·104 J per mol CO. De verhouding tussen de stoffen CO en H2 in de\nstofstroom die R1 verlaat, kan worden geoptimaliseerd door de\nomstandigheden in de reactor te variëren. Door de temperatuur te\nveranderen, kan via evenwicht 1 meer of juist minder H2 gevormd worden.",
+      "question_text": "Leg uit of de temperatuur verhoogd of verlaagd moet worden om\nevenwicht 1 meer naar rechts te laten verschuiven.\nDe reacties in R1 verlopen niet volledig. Een nadeel van de Fischer-\nTropsch-reactie is dat in R1 een mengsel ontstaat waarin zich alkanen\nbevinden met één tot zeer veel koolstofatomen per molecuul. Dit mengsel\nwordt met C1+ aangeduid.\nIn scheidingsruimte 2 (S2) wordt de fractie alkanen met vijf of meer dan\nvijf koolstofatomen per molecuul (C5+) afgescheiden van de rest van het\nreactiemengsel. De rest van het mengsel, waarin zich onder andere de\nalkanen bevinden met 1 tot en met 4 C-atomen per molecuul (C1 - C4),\nwordt doorgevoerd naar scheidingsruimte 4 (S4). In S4 wordt het mengsel\nafkomstig uit S2 gescheiden met behulp van extractie. Dit wordt gedaan\nomdat een scheiding van de stoffen door afkoeling van het mengsel niet\nhet gewenste resultaat geeft. Het extractiemiddel dat wordt gebruikt, is\nniet opgenomen in het blokschema.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2026-2/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de reactie naar rechts (van evenwicht 1) exotherm is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- (De reactiewarmte is negatief.) De reactie naar rechts is (dus) exotherm.\nOm evenwicht 1 naar rechts te laten verschuiven, moet de temperatuur\ndus worden verlaagd.\n- Bij verhogen van de temperatuur verschuift een evenwicht naar de\nendotherme kant. / Bij verlagen van de temperatuur verschuift een\nevenwicht naar de exotherme kant. (De reactiewarmte is negatief.) De\ntemperatuur moet dus worden verlaagd om evenwicht 1 naar rechts te\nlaten verschuiven.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-2-q04",
+      "exam_id": "vwo-scheikunde-2026-2",
+      "question_number": 4,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": "Fischer-Tropsch",
+      "intro_text": null,
+      "question_text": "Leg uit, met behulp van de kookpunten van de betrokken stoffen, dat deze\nscheiding in S4 inderdaad niet kan worden uitgevoerd door afkoeling van\nhet mengsel.\n- Gebruik informatie uit het blokschema;\n- Neem hierbij aan dat het kookpunt van CO2 195 K is;\n- Gebruik je informatieboek.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "relevante kookpunten verwerkt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente uitleg",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nDe kookpunten van C1 - C4 liggen tussen 112 K en 261 K. Die van CO en\nH2 nog lager. Het kookpunt van CO2 ligt tussen de kookpunten van de\nstoffen in de fractie C1 - C4. (Het is dus onmogelijk om CO2 door middel\nvan afkoeling van de fractie C1 - C4 te scheiden.)\nOpmerking\nEen antwoord als het volgende goedrekenen:\nOm de scheiding in S4 te realiseren, moeten CO2 en H2O als gezamenlijke\nstofstroom worden verkregen. (Het kookpunt van CO2 en het kookpunt van\nH2O moeten dus beide hoger of beide lager liggen dan de kookpunten van\nde stoffen in de andere fractie.) Het kookpunt van H2O ligt hoger dan de\nandere kookpunten, maar het kookpunt van CO2 niet. (Het is dus\nonmogelijk om deze scheiding door middel van afkoeling uit te voeren.)\nVraag Antwoord Scores\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 4 moet Een voorbeeld van een juist antwoord is: De kookpunten van C1 - C4 liggen tussen 112 K en 261 K. Die van CO en H2 nog lager. Het kookpunt van CO2 ligt tussen de kookpunten van de stoffen in de fractie C1 - C4. (Het is dus onmogelijk om CO2 door middel van afkoeling van de fractie C1 - C4 te scheiden.) vervangen worden door: Een voorbeeld van een juist antwoord is: De kookpunten van C1 - C4 liggen tussen 112 K en 273 K. Die van CO en H2 zijn nog lager. Het kookpunt van CO2 ligt tussen de kookpunten van de stoffen in de fractie C1 - C4. (Het is dus onmogelijk om CO2 door middel",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-2-q05",
+      "exam_id": "vwo-scheikunde-2026-2",
+      "question_number": 5,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "katalysator",
+        "k",
+        "endotherm"
+      ],
+      "group_title": "Fischer-Tropsch",
+      "intro_text": "De fractie C1 - C4 afkomstig uit S4 wordt in reactor 3 (R3) met behulp van\nzuurstof geheel omgezet tot waterstof en koolstofmono-oxide. R3 is niet in\nhet blokschema opgenomen. De fractie C5+ afkomstig uit S2 ondergaat in\nreactor 2 (R2) een reactie die hydrocracking wordt genoemd. Tijdens\nhydrocracking worden C–C-bindingen in de alkanen verbroken. Hierbij\nontstaan onder andere onverzadigde koolwaterstoffen. Vervolgens\nworden in dezelfde reactor de ontstane onverzadigde koolwaterstoffen\nmet waterstof onder invloed van een katalysator omgezet tot alkanen. Op\nde uitwerkbijlage is het energiediagram voor de vorming van propaan uit\npropeen (R2) tweemaal onvolledig weergegeven: met en zonder\nkatalysator.",
+      "question_text": "Voer op de uitwerkbijlage de volgende opdrachten uit:\n- Leg uit of deze vorming van propaan uit propeen een exotherme of\neen endotherme reactie is. Gebruik Binas-tabel 57 of\nScienceData-tabel 9.2.\n- Teken de ontbrekende energieniveaus met bijbehorende bijschriften\nzodat duidelijk wordt wat de invloed van de katalysator is.\nDoor de reacties in R2 ontstaat uiteindelijk een mengsel dat weer kan\nworden aangeduid met C1+. In S3 wordt het mengsel afkomstig uit R2\ngescheiden in vier fracties. De fractie C1 - C4 wordt teruggevoerd in het\nproces. De fracties C5 - C11 en C12 - C20 worden verkocht als nafta en\ndiesel. Van de fractie C21+ wordt een deel verkocht en de rest wordt\nteruggevoerd in het proces. In het blokschema ontbreekt een aantal\nstofstromen. Ook ontbreekt R3.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2026-2/worksheet-q05.png",
+      "rubric": [
+        {
+          "criterion": "juiste uitleg of de omzetting een exotherme of endotherme reactie is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente weergave van het energieniveau van propaan ten opzichte van propeen en waterstof, inclusief bijschriften",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "het energieniveau van de overgangstoestand als hoogste energieniveau getekend en die in de figuur met katalysator lager getekend dan het energieniveau van de overgangstoestand zonder katalysator, inclusief bijschriften",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste uitleg zijn:\n- De vormingswarmte van propaan is –1,04·105 (J mol–1) en de\nvormingswarmte van propeen is +0,20·105 (J mol–1), dus de reactie is\nexotherm.\n- De vormingswarmte van propeen is positief en die van propaan is\nnegatief, dus de omzetting is een exotherme reactie.\n- De reactiewarmte voor de vorming van propaan uit propeen is negatief,\ndus de reactie is exotherm.\nVoorbeelden van een juiste tekening zijn:\nOpmerkingen\n- Als in plaats van propaan C3H8 of ‘reactieproduct’ is genoteerd als\nbijschrift, dit niet aanrekenen.\n- Als meer dan één bijschrift is vergeten of onjuist is aangegeven, dit\nslechts eenmaal aanrekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-2-q06",
+      "exam_id": "vwo-scheikunde-2026-2",
+      "question_number": 6,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "kb"
+      ],
+      "group_title": "Fischer-Tropsch",
+      "intro_text": null,
+      "question_text": "Maak op de uitwerkbijlage het blokschema compleet.\n- Teken R3.\n- Teken de ontbrekende pijlen en noteer de ontbrekende stofnamen die\ndaarbij horen. Houd daarbij rekening met terugvoer van stoffen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2026-2/worksheet-q06.png",
+      "rubric": [
+        {
+          "criterion": "het blok voor R3 weergegeven aansluitend op de juiste uitstroom uit S4 en de instroom van uitsluitend O2 van buiten naar R3 weergegeven",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de uitstroom van uitsluitend C1 - C4 van S3 naar (de instroom van) R3 weergegeven",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "terugvoer van een deel van C21+ naar (de instroom van) R2 weergegeven en terugvoer van uitsluitend CO en H2 uit R3 naar (de instroom van) R1/S1 weergegeven",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nOpmerking\nAls de recycle van C21+ van S3 naar S2 is weergegeven en de recycle van\nC1 - C4 van S3 naar de instroom van S4 is weergegeven, dit slechts eenmaal\naanrekenen.\nVraag Antwoord Scores\nDNA-analyse",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-2-q07",
+      "exam_id": "vwo-scheikunde-2026-2",
+      "question_number": 7,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "base"
+      ],
+      "group_title": "DNA-analyse",
+      "intro_text": "Voor het monitoren van infectieziekten en het ontwikkelen van vaccins\nwordt gebruikgemaakt van analysetechnieken. Hiermee kan de volgorde\nvan de basenparen in het DNA van bijvoorbeeld virussen worden bepaald.\nIn een van de stappen wordt dubbelstrengs-DNA omgezet tot\nenkelstrengs-DNA.",
+      "question_text": "Noem de twee soorten bindingen die hierbij tussen de DNA-strengen\nworden verbroken.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2026-2/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "vanderwaalsbinding(en)/molecuulbinding(en)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "waterstofbrug(gen)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls in plaats van waterstofbrug(gen) dipool-dipoolbinding(en) is/zijn\ngenoemd, dit goedrekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-2-q08",
+      "exam_id": "vwo-scheikunde-2026-2",
+      "question_number": 8,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "base"
+      ],
+      "group_title": "DNA-analyse",
+      "intro_text": "In figuur 1 is weergegeven hoe men bij zo’n DNA-analyse te werk gaat.\nfiguur 1\nDe stappen van de DNA-analyse in figuur 1 zijn hieronder beschreven:\n1 Het DNA van het te onderzoeken monster wordt vermenigvuldigd tot\nmiljoenen kopieën DNA.\n2 Deze kopieën DNA worden verdeeld over vier verschillende\nreageerbuisjes en door behandeling met hitte enkelstrengs gemaakt.\n3 In deze reageerbuisjes zitten ook de basen A, C, T en G. Behalve\ndeze basen bevatten de buisjes ook één speciaal soort base: een\ndideoxy-base (dd). Elk buisje bevat een andere dd-base: ddA, ddT,\nddC of ddG. In elk buisje wordt de matrijsstreng gebruikt om een\nnieuwe coderende streng te maken.\n4 Zodra een dd-base wordt gekoppeld aan een groeiende coderende\nstreng, stopt de groei van deze streng. De coderende strengen die zo\nontstaan, hebben alle mogelijke lengtes.\n5 Van elk buisje wordt het ontstane dubbelstrengs-DNA weer omgezet\ntot enkelstrengs-DNA. Dit enkelstrengs-DNA wordt op lengte\ngescheiden. Uit het resultaat van de scheiding is de DNA-volgorde af\nte lezen van de coderende streng.\nDe concentratie van een dd-base moet bij deze methode ongeveer 100x\nzo groot zijn als de concentratie gewone basen (A, C, T en G). Bij veel\nlagere of veel hogere concentraties dd-base leidt de analyse van een\nDNA-monster niet tot het gewenste resultaat.",
+      "question_text": "Leg uit dat bij de beschreven methode een veel hogere concentratie\ndd-base niet leidt tot het gewenste resultaat.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de kans dat dd-base wordt ingebouwd te groot is / dat er dan vooral dd-base zal worden ingebouwd",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat hierdoor (te) korte fragmenten ontstaan / niet het gehele DNA-fragment kan worden geanalyseerd",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- Wanneer de concentratie van een dd-base te hoog is (ten opzichte van\nA, C, T en G), is de kans dat een dd-base wordt ingebouwd te groot,\nwaardoor er uitsluitend kortere fragmenten ontstaan / waardoor niet het\ngehele fragment kan worden geanalyseerd.\n- Wanneer de concentratie van een dd-base te hoog is (ten opzichte van\nA, C, T en G), zal bij de aangroei van DNA vooral dd-base worden\ningebouwd. De aangroei van DNA zal dan voornamelijk stoppen bij de\neerste keer/keren dat het nucleotide moet worden ingebouwd. Je zult\ndus niet het hele DNA kunnen analyseren.\nVraag Antwoord Scores\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 8 moeten altijd 2 scorepunten worden toegekend, ongeacht of er wel of geen antwoord gegeven is, en ongeacht het gegeven antwoord. Toelichting: Deze neutralisatie wordt gedaan vanwege onjuiste informatie in de opgavetekst. We kunnen niet uitsluiten dat kandidaten vanwege deze onjuiste informatie in de war zijn geraakt. Er staat: ‘De concentratie van een dd-base moet bij deze methode ongeveer 100x zo groot zijn als de concentratie gewone basen (A, C, T en G).’ Dit had moeten zijn: ‘De concentratie van de gewone basen (A, C, T en G) moet bij deze methode ongeveer 100x zo groot zijn als",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-2-q09",
+      "exam_id": "vwo-scheikunde-2026-2",
+      "question_number": 9,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "amide",
+        "polymeer",
+        "structuurformule"
+      ],
+      "group_title": "DNA-analyse",
+      "intro_text": "De fragmenten coderend DNA die worden gebruikt in stap 5 zijn negatief\ngeladen. Onder invloed van elektrische spanning worden de fragmenten\nop lengte gescheiden in een polyacrylamide-gel. Deze gel bevat een\nnetwerkpolymeer van methyleen-bis-acrylamide (BIS) en acrylamide. Zie\nfiguur 2. Het monomeer BIS zorgt voor de vorming van crosslinks.\nfiguur 2",
+      "question_text": "Teken de structuurformule van een gedeelte van de polyacrylamide-gel.\n- Dit gedeelte moet komen uit het midden van het polymeer en moet zijn\ngevormd uit één eenheid BIS en twee eenheden acrylamide.\n- In de structuurformule moet duidelijk worden hoe twee ketens door\nmiddel van een crosslink zijn verbonden.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2026-2/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "de vier C=C-bindingen zijn omgezet tot C–C-bindingen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de zijgroepen juist en een crosslink getekend",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de uiteindes van de keten juist weergegeven, bijvoorbeeld met ~ en de rest van de structuurformule juist",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-2-q10",
+      "exam_id": "vwo-scheikunde-2026-2",
+      "question_number": 10,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "polymeer"
+      ],
+      "group_title": "DNA-analyse",
+      "intro_text": "In de gel zijn ruimtes tussen de ketens van het netwerkpolymeer. De\nDNA-fragmenten bewegen hier doorheen. Het percentage BIS in het\nnetwerkpolymeer bepaalt hoe groot deze ruimtes zijn. De\nDNA-fragmenten die gescheiden moeten worden kunnen lang of kort zijn.\nAfhankelijk van de lengte van deze DNA-fragmenten is een ander\npercentage BIS te adviseren.",
+      "question_text": "Leg uit of voor een goede scheiding van lange DNA-fragmenten een\nrelatief hoog of een relatief laag percentage BIS moet worden gebruikt bij\nhet maken van het netwerkpolymeer.\nTijdens de analyse van een DNA-monster is na stap 2 het volgende\nmatrijs-DNA verkregen:",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2026-2/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat voor het scheiden van grote fragmenten grote openingen nodig zijn in het netwerk / een open netwerkstructuur nodig is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- Om lange fragmenten goed te kunnen scheiden, moeten de ruimtes in\nhet netwerk groot zijn. (Er moeten dus weinig crosslinks aanwezig zijn\nin het netwerk.) Het percentage BIS moet dus relatief laag zijn.\n- (BIS zorgt voor het vormen van de netwerkstructuur.) Voor het\nscheiden van lange fragmenten is een vrij open netwerk nodig, dus het\npercentage BIS moet relatief laag zijn.\n- Veel BIS in het polymeer zorgt voor een zeer dicht netwerk (omdat er\ndan veel crosslinks zijn). Om lange fragmenten te kunnen scheiden,\nmoet er dus een relatief laag percentage BIS worden gebruikt (want\nanders zijn de ruimtes tussen de ketens te klein).\nOpmerking\nEen antwoord als het volgende goedrekenen:\nOm lange DNA-fragmenten te scheiden moeten er minder crosslinks zijn,\nzodat het DNA beter door de gel kan bewegen. Het percentage BIS moet\ndus relatief laag zijn.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-2-q11",
+      "exam_id": "vwo-scheikunde-2026-2",
+      "question_number": 11,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "base"
+      ],
+      "group_title": "DNA-analyse",
+      "intro_text": "matrijs-DNA start AGCCTGGCGACCATCGAG\nAan dit monster is in stap 3 behalve A, C, T en G ook ddG toegevoegd.\nVanaf de ‘start’ wordt tegen de matrijs-streng een coderende streng\ngevormd. In figuur 3 is het resultaat weergegeven van de scheiding van\ndeze coderende strengen (stap 5).\nfiguur 3",
+      "question_text": "Geef de basevolgorde van de coderende streng van het fragment met\nnummer 2 in figuur 3.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2026-2/fig-p09-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juist antwoord is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nTCGddG\nindien het matrijs-DNA is afgelezen tot de 2e G en dit fragment is omgezet\nnaar coderend DNA, leidend tot de code TCGGA(dd)C 1\nindien in plaats van het op een na kortste fragment, het op een na langste\nfragment is afgelezen, leidend tot de code TCGGACCGCTG(dd)G 1\nindien het matrijs-DNA van rechts naar links is afgelezen tot de 2e G,\nleidend tot de code: CTCGAT(dd)G 1\nOpmerkingen\n- Als het antwoord TCGG is gegeven, dit goedrekenen.\n- Als het antwoord van achter naar voren is genoteerd, zoals (dd)GGCT\nis gegeven, dit goedrekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-2-q12",
+      "exam_id": "vwo-scheikunde-2026-2",
+      "question_number": 12,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "base"
+      ],
+      "group_title": "DNA-analyse",
+      "intro_text": "Door middel van DNA-analyse kan gemonitord worden of er bij een virus\nmutaties optreden in het DNA. Met behulp van de 1-lettersymbolen van\naminozuren kan men dit soort mutaties vereenvoudigd weergeven. Zo\ngeeft bijvoorbeeld de notatie ‘V408M’ een mutatie weer waarbij op plaats\n408 van een eiwit een valine-eenheid is vervangen door een methionine-\neenheid. Bij het monitoren van het Cowpox-virus werd een mutatie\ngevonden die is weergegeven in figuur 4.\nfiguur 4\nDe code voor het aminozuur met nummer 1 begint bij het basenpaar met\nnummer 1. Figuur 4 toont de coderende streng van het DNA.",
+      "question_text": "Leid met behulp van het gegeven voorbeeld af wat de notatie is van de\nmutatie in figuur 4.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2026-2/fig-p09-03.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "bepaling van het nummer van het triplet dat verschilt (851)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "bepaling van het triplet",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente bepaling van de aminozuren (serine resp. tyrosine) en consequente notatie van de mutatie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nHet nummer van het triplet volgt uit 2552 = 850 2.\n3 3\nDe mutatie betreft dus triplet 851.\nDe tweede/middelste base van het triplet verschilt, dus het zijn de tripletten\nTCT (cowpox) en TAT (cowpox met mutatie).\nDeze tripletten leiden op het mRNA tot de codons voor serine (UCU)\nrespectievelijk tyrosine (UAU).\nDe mutatie kan worden weergegeven met S851Y.\nVraag Antwoord Scores\nPolydopamine",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-2-q13",
+      "exam_id": "vwo-scheikunde-2026-2",
+      "question_number": 13,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "amine",
+        "polymeer",
+        "structuurformule"
+      ],
+      "group_title": "Polydopamine",
+      "intro_text": "Polydopamine is een polymeer dat hecht aan bijna alle mogelijke\noppervlakken, zelfs in waterig milieu.\nDe synthese van het monomeer dopamine is vereenvoudigd in een\nblokschema weergegeven. Zie figuur 1. De structuurformules van enkele\nstoffen die in de synthese voorkomen, zijn onder het blokschema\nweergegeven.\nfiguur 1",
+      "question_text": "Geef de molecuulformules van stof X en van stof Y.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2026-2/fig-p10-02.png",
+        "/exam-assets/vwo-scheikunde-2026-2/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "X = NH3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Y = CO2",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-2-q14",
+      "exam_id": "vwo-scheikunde-2026-2",
+      "question_number": 14,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "amine",
+        "structuurformule",
+        "spiegelbeeld"
+      ],
+      "group_title": "Polydopamine",
+      "intro_text": "Op de uitwerkbijlage zijn de structuurformules van enkele stoffen uit het\nproces weergegeven.",
+      "question_text": "Voer op de uitwerkbijlage de volgende opdrachten uit:\n- Geef per stof aan of stereo-isomerie niet of wel mogelijk is. Doe dit\ndoor steeds ‘niet’ of ‘wel’ te omcirkelen.\n- Als stereo-isomerie wel mogelijk is, geef dan aan welke vorm van\nstereo-isomerie dat is.\nCatechol wordt nu voornamelijk geproduceerd door de petrochemische\nindustrie. Vlaamse wetenschappers hebben echter ontdekt dat catechol in\neen eenstapsreactie geproduceerd kan worden uit ferulazuur. Zie figuur 2.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2026-2/fig-p11-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2026-2/worksheet-q14.png",
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juist antwoord is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nstof stereo-isomerie\nwel\nniet\nnamelijk: ……………………\nwel\nniet\nnamelijk:\nspiegelbeeldisomerie\n/optische isomeren\nwel\nniet\nnamelijk: ……………………\nindien drie stoffen juist 2\nindien twee stoffen juist 1\nindien een of geen stof juist 0",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-2-q15",
+      "exam_id": "vwo-scheikunde-2026-2",
+      "question_number": 15,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "kb"
+      ],
+      "group_title": "Polydopamine",
+      "intro_text": "figuur 2\nFerulazuur bevindt zich in de afvalstromen van de verwerkingsprocessen\nvan rijst, tarwe en maïs. Ferulazuur reageert bij 250 °C onder hoge druk\nmet water tot catechol, methanol, koolstofdioxide en ethanal. De\nvergelijking van deze reactie is onvolledig weergegeven op de\nuitwerkbijlage.",
+      "question_text": "Maak op de uitwerkbijlage deze vergelijking compleet. Gebruik\nstructuurformules.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2026-2/worksheet-q15.png",
+      "rubric": [
+        {
+          "criterion": "na de pijl de structuurformules van methanol en CO2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "na de pijl de structuurformule van ethanal en de elementbalans juist",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-2-q16",
+      "exam_id": "vwo-scheikunde-2026-2",
+      "question_number": 16,
+      "subject": "Scheikunde",
+      "topic": "Groene Chemie & Materialen",
+      "subtopics": [
+        "e-factor",
+        "rendement"
+      ],
+      "group_title": "Polydopamine",
+      "intro_text": "De omzetting van ferulazuur (C10H10O4) tot catechol (C6H6O2) heeft een\nE-factor van 2,0.",
+      "question_text": "Bereken het rendement van deze reactie. Neem hierbij aan dat ferulazuur\nen water in de molverhouding van de reactievergelijking uit vraag 15\naanwezig zijn.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste berekening zijn:",
+          "points": 3,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste berekening zijn:\nmassa beginstoffen - massa theoretische opbrengst product  rendement\nE =\nmassa theoretische opbrengst product  rendement\nStel het rendement op x.\nDe E-factor is dan 194 + 2 18,0  - 110 x\n= 2,0.\n110 x\nHieruit volgt dat 220 x = 230 - 110 x.\nEn x = 0,697 ( = 70%).\nof\nmassa beginstoffen - massa werkelijke opbrengst product\nE =\nmassa werkelijke opbrengst product\nStel massawerkelijke opbrengst product op x.\nmassa beginstoffen - x dus 194 + 2 18,0  - x\nDe E-factor is dan = 2,0 = 2,0\nx x\n2,0 x = 230 - x\n230\nx = = 76,7.\n3,0\n76,7\nHet rendement is = 0,697 ( = 70%).\n110\n- de molaire massa’s juist (1p)\n- het rendement / de massa product per mol op x stellen en verwerking in\nde formule van de E-factor 1\n- rest van de berekening (1p)\nOpmerking\nAls een onjuist antwoord op vraag 16 het consequente gevolg is van een\nonjuist antwoord op vraag 15, dit niet aanrekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-2-q17",
+      "exam_id": "vwo-scheikunde-2026-2",
+      "question_number": 17,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "base",
+        "ph",
+        "poh"
+      ],
+      "group_title": "Polydopamine",
+      "intro_text": "Polydopamine kan op het oppervlak van een voorwerp worden\naangebracht, door het voorwerp in contact te brengen met een oplossing\nvan onder andere dopamine en de stof Tris. Tris is een zwakke base. In\ndeze oplossing treedt evenwicht 1 op.\nTris + H2O OH– + Tris-H+ (evenwicht 1)\nDe oplossing met Tris heeft een pH van 8,5. De waarde van de Kb van\nTris is 1,2 · 10‒6.",
+      "question_text": "Bereken hoeveel procent van de aanwezige deeltjes Tris en\nTris-H+ aanwezig is in de vorm van Tris.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "berekening van de [OH‒]",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de evenwichtsvoorwaarde, eventueel reeds gedeeltelijk ingevuld",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "uitwerken van de berekening tot bijvoorbeeld [Tris-H ] + = 0 379 , (eventueel impliciet)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekening naar het percentage",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\npOH = 14,00 - 8,50 = 5,50 dus\n[OH ] - = 10 - 5,50 = 3,16 10 (mol L ). × - 6 - 1\n- +\nK = [OH ][Tris-H ]\nb [Tris]\n[Tris-H ] + 1 2 10, × - 6\nDe molverhouding = = 0 379,\n[Tris] 3 16 10, × - 6\n1 2\nHet percentage Tris is 1  10 = 72(%).\n0,379 +\n[Tris]\nof\n[H O ] + = 10 - 8,50 = 3,16 10 (mol L ) × - 9 - 1\n3\n1,0 10 × - 14\nK = = 8,3 10 × - 9\nz 1,2 10 × - 6\n[H O ] + [Tris]\nK = 3\nz [T ris-H ] +\n[Tris] 8 33 10, × - 9\nDe molverhouding = = 2 64,\n[Tris-H ] + 3 16 10, × - 9\n2,64 2\nHet percentage Tris is 1  10 = 72(%).\n2,64 +\n- berekening van [H3O+] en de berekening van Kz (1p)\n- de evenwichtsvoorwaarde, eventueel reeds gedeeltelijk ingevuld (1p)\n- uitwerken van de berekening tot bijvoorbeeld\n[Tris]\n+= 2 64, (eventueel impliciet) 1\n[Tris-H ]\n- omrekening naar het percentage (1p)\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-2-q18",
+      "exam_id": "vwo-scheikunde-2026-2",
+      "question_number": 18,
+      "subject": "Scheikunde",
+      "topic": "Redox & Elektrochemie",
+      "subtopics": [
+        "redox",
+        "halfreactie"
+      ],
+      "group_title": "Polydopamine",
+      "intro_text": "Polydopamine heeft een complexe structuur die nog niet geheel is\nopgehelderd. In figuur 3 zijn twee reacties in het vormingsproces van\npolydopamine vereenvoudigd weergegeven: een redoxreactie en een\nringsluiting.\nfiguur 3\nDe vergelijking van de halfreactie waarbij stof P wordt omgezet tot stof Q\nis hieronder weergegeven.\n(C8H9O2N)n + 2n OH–  (C8H7O2N)n + 2n H2O + 2n e‒\nVoor de omzetting van stof P tot stof Q is zuurstof nodig. Zuurstof wordt\nhierbij omgezet tot waterstofperoxide (H2O2).",
+      "question_text": "Voer de volgende opdrachten uit:\n- Geef de vergelijking van de halfreactie van zuurstof tot\nwaterstofperoxide.\n- Geef de totaalvergelijking van de redoxreactie.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2026-2/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juist antwoord zijn:",
+          "points": 3,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\nO2 + 2 H2O + 2 e‒  H2O2 + 2 OH- ( n)\n(C8H9O2N)n + 2n OH–  (C8H7O2N)n + 2n H2O + 2n e‒ ( 1)\n(C8H9O2N)n + n O2  (C8H7O2N)n + n H2O2\nof\nO2 + 2 H+ + 2 e‒  H2O2 ( n)\n(C8H9O2N)n + 2n OH–  (C8H7O2N)n + 2n H2O + 2n e‒ ( 1)\n(C8H9O2N)n + n O2  (C8H7O2N)n + n H2O2\n- juiste halfreactie van zuurstof (1p)\n- de halfreacties consequent opgeteld (1p)\n- (indien van toepassing H+ en OH– gecombineerd tot H2O en) gelijke\ndeeltjes voor en na de pijl tegen elkaar weggestreept 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-2-q19",
+      "exam_id": "vwo-scheikunde-2026-2",
+      "question_number": 19,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "kb"
+      ],
+      "group_title": "Polydopamine",
+      "intro_text": "De ringsluiting verloopt in een aantal stappen. In de eerste stap wordt de\nvijfring gevormd. In deze stap speelt een grensstructuur van de\nmonomeereenheid in stof Q een belangrijke rol.\nIn deze grensstructuur heeft uitsluitend het koolstofatoom waaraan het\nstikstofatoom gaat binden een formele lading van 1+. Hierdoor kan het\nstikstofatoom optreden als nucleofiel deeltje. Deze grensstructuur is\nonvolledig weergegeven op de uitwerkbijlage.",
+      "question_text": "Maak op de uitwerkbijlage de lewisstructuur van deze grensstructuur\ncompleet:\n- Geef ook formele ladingen aan.\n- Alleen het koolstofatoom met de formele lading voldoet niet aan de\noctetregel.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2026-2/worksheet-q19.png",
+      "rubric": [
+        {
+          "criterion": "formele lading van 1+ op het juiste koolstofatoom",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "niet-bindende elektronenparen consequent met de getekende bindingen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "formele lading van 1− op het zuurstofatoom consequent met de getekende bindingen en met de plaatsing van niet-bindende elektronenparen, en de rest van de structuurformule juist",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-2-q20",
+      "exam_id": "vwo-scheikunde-2026-2",
+      "question_number": 20,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "oh-"
+      ],
+      "group_title": "Polydopamine",
+      "intro_text": "Polydopamine (stof R) hecht zowel aan hydrofiele als aan hydrofobe\noppervlakken.",
+      "question_text": "Leg uit dat polydopamine aan hydrofiele oppervlakken hecht.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "polydopamine(moleculen) bevat(ten) OH-groepen/NH-groepen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "polydopamine(moleculen) vormt/vormen waterstofbruggen / polydopamine(moleculen) is/zijn polair/hydrofiel",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nPolydopamine(moleculen) bevat(ten) OH-groepen/NH-groepen. Deze\ngroepen vormen waterstofbruggen met (hydrofiele groepen op het\noppervlak). / Deze groepen zijn polair/hydrofiel (en binden dus het\noppervlak).\nVraag Antwoord Scores\nAlternatieve brandstoffen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-2-q21",
+      "exam_id": "vwo-scheikunde-2026-2",
+      "question_number": 21,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "kb"
+      ],
+      "group_title": "Alternatieve brandstoffen",
+      "intro_text": "Vrachtwagens die goederen vervoeren rijden vaak op fossiele\nbrandstoffen. In het onderzoek naar alternatieven is ook de verbranding\nvan fijnverdeelde metalen onderzocht.\nIn de figuur op de uitwerkbijlage zijn de energiedichtheid (kWh dm–3) en\nde energie-inhoud per massa-eenheid (kWh kg–1) van verschillende\nbrandstoffen weergegeven.\nAlternatieve brandstoffen die momenteel worden onderzocht, zijn onder\nandere waterstof en ijzer. De energie-inhoud van ijzer is 7,4·106 J kg–1.\nIn de figuur op de uitwerkbijlage ontbreekt nu nog het punt van Fe.",
+      "question_text": "Voer de volgende opdrachten uit:\n1 Bereken van ijzer de energie-inhoud in kWh kg–1 en de\nenergiedichtheid in kWh dm–3 (T = 293 K).\n- Gebruik hierbij 1,0 Wh = 3,6·103 J.\n2 Teken op de uitwerkbijlage het punt van Fe in de grafiek.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "omrekening van de gegeven energie-inhoud in J Kg–1 naar de energiedichtheid",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "verwerking van de dichtheid van ijzer",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequent plaatsen van het punt, met marges horizontaal ± 0,5 kWh kg–1 en verticaal ± 0,5 kWh dm–3",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\n7,4 10 × 6\nDe energie-inhoud is = 2,06 (kWh kg ) - 1\n3,6 10 × 6\nDe energiedichtheid is 2,06  7,87 = 1,6 10 (kWh dm ). × 1 - 3\nVraag Antwoord Scores\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 21 moet • omrekening van de gegeven energie-inhoud in J Kg–1 naar de energiedichtheid 1 • verwerking van de dichtheid van ijzer 1 • consequent plaatsen van het punt, met marges horizontaal ± 0,5 kWh kg–1 en verticaal ± 0,5 kWh dm–3 1 vervangen worden door: • omrekening van de gegeven energie-inhoud in J kg–1 naar de energie-inhoud in kWh kg–1 1 • omrekening naar de energiedichtheid in kWh dm–3 1 • consequent plaatsen van het punt, met marges horizontaal ± 0,5 kWh kg–1 en verticaal ± 0,5 kWh dm–3 1 NB a. Als het werk al naar de tweede corrector is gezonden, past de tweede corrector de",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-2-q22",
+      "exam_id": "vwo-scheikunde-2026-2",
+      "question_number": 22,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "kb"
+      ],
+      "group_title": "Alternatieve brandstoffen",
+      "intro_text": "Als een vrachtwagen rijdt op een alternatieve brandstof, moet worden\nvoldaan aan twee belangrijke eisen:\nEis 1 Het benodigde volume van de brandstoftank mag niet te groot zijn,\nwant dan blijft er te weinig ruimte voor een vracht over.\nEis 2 De benodigde massa brandstof mag niet te groot zijn, want dan\nkost het vervoer van de brandstof zelf veel extra energie.",
+      "question_text": "Leg uit aan de hand van de figuur op de uitwerkbijlage of volgens deze\neisen diesel of zink de beste brandstof is. Betrek beide eisen in je\nantwoord.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "juiste vergelijking op basis van een van de twee eisen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "juiste vergelijking op basis van de andere eis en conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- Bij gelijk volume leveren diesel en zink ongeveer evenveel energie.\nZink levert veel minder energie per kilogram, dus je hebt een grotere\nmassa zink nodig dan diesel. Dus diesel is de beste brandstof.\n- Bij gelijke geleverde energie is het benodigde volume van diesel iets\ngroter, maar de massa diesel is veel kleiner. Dus diesel is de beste\nbrandstof.\nOpmerking\nHet volgende antwoord goedrekenen:\nVoor eis 1 zijn beide brandstoffen gelijk. Bij diesel is de energie-inhoud\ngroter, dus eis 2 komt er beter uit. Diesel is dus de beste brandstof.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-2-q23",
+      "exam_id": "vwo-scheikunde-2026-2",
+      "question_number": 23,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k",
+        "reactiewarmte"
+      ],
+      "group_title": "Alternatieve brandstoffen",
+      "intro_text": "Bij het gebruik van metalen als brandstof voor vrachtwagens bestaat de\nmogelijkheid om het verbrandingsafval te recyclen, namelijk door het\nmetaaloxide met waterstof te laten reageren. De optimale temperatuur\nvoor de reactie van ijzer(III)oxide (Fe2O3) met waterstof ligt tussen 970 K\nen 1120 K.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Geef de vergelijking van de reactie van ijzer(III)oxide met waterstof tot\nijzer en één andere stof.\n- Bereken de reactiewarmte in joule per mol gevormd ijzer. Gebruik de\nwaardes van de vormingswarmtes uit je informatieboek.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juist antwoord is:",
+          "points": 3,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nFe2O3 + 3 H2  2 Fe + 3 H2O\n1 3 5 5 - 1\n(  8,24 -  2,42) 10 × = 0,49 10 (J mol ) ×\n2 2\nof\nFe2O3 + 3 H2  2 Fe + 3 H2O\n 1  5  \n- E begin + E eind =-  - 8,24 10 × \n 2 \n 3 5  5 - 1\n+  - ( 2,42 10 ) ×  = 0,49 10 (J mol ) ×\n 2 \n- de vergelijking van de reactie (1p)\n- absolute waardes van de vormingswarmtes en verwerking van de\ncoëfficiënten 1\n- rest van de berekening (1p)\nOpmerking\nDe volgende berekening goedrekenen:\n1 3 5 - 1\n 8,24 -  2,42 = 0,49 10 (J mol ) ×\n2 2\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-2-q24",
+      "exam_id": "vwo-scheikunde-2026-2",
+      "question_number": 24,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k",
+        "reactiewarmte"
+      ],
+      "group_title": "Alternatieve brandstoffen",
+      "intro_text": "Let op: de laatste vragen van dit examen staan op de volgende pagina.\nWaterstof kan op industriële schaal worden geproduceerd door elektrolyse\nvan water. Een andere manier om waterstof te maken gaat via stoom-\nreforming van methaan. Hierbij treden twee reacties op:\nreactie 1\nCH4 + H2O CO + 3 H2 reactiewarmte: + 206 kJ per mol CH4\nreactie 2\nCO + H2O CO2 + H2 reactiewarmte: – 41 kJ per mol CO\nAls eindproducten uit deze reactie worden uitsluitend CO2 en H2\nverkregen. Bij stoom-reforming komt in totaal per kilogram waterstof\n9,0 kg CO2 vrij. Een gedeelte daarvan komt vrij als product van reactie 2.\nHoeveel dit is, kan worden afgeleid uit de reactieverhoudingen in reacties\n1 en 2. Er wordt echter ook nog extra CO2 uitgestoten. Deze extra uitstoot\nvan CO2 wordt door andere processen veroorzaakt.",
+      "question_text": "Bereken de massa in kilogram CO2 die vrijkomt door andere processen bij\nde productie van 1,0 kg waterstof. Noteer de uitkomst in het juiste\naantal significante cijfers.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "verwerking van de molaire massa’s van H2 en CO2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "verwerking van de molverhouding uit reacties 1 en 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "rest van de berekening",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "significantie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\n1,0 10  3\nDe chemische hoeveelheid waterstof is = 4,95 10 (mol). × 2\n2,02\n4,95 10 × 2\nHierbij komt = 1,24 10 (mol) × 2 CO2 vrij.\n4\nDe CO2-uitstoot is 1,24 10 × 2  44,0 10  - 3 = 5,45 (kg).\nDus de CO2-uitstoot door andere processen is 9,0 - 5,45 = 3,6 (kg).",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-2-q25",
+      "exam_id": "vwo-scheikunde-2026-2",
+      "question_number": 25,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k",
+        "endotherm",
+        "reactiewarmte"
+      ],
+      "group_title": "Alternatieve brandstoffen",
+      "intro_text": "Een groot deel van de extra CO2-uitstoot bij stoom-reforming kan worden\nverklaard met behulp van de gegeven reactiewarmtes.",
+      "question_text": "Leg uit hoe de extra CO2-uitstoot bij stoom-reforming kan worden\nverklaard. Dit kan eventueel aan de hand van een berekening.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2026-2/fig-p14-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de netto reactie-energie positief is / dat de reactie endotherm is / dat de reactie energie kost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De benodigde energie wordt opgewekt met koolstofhoudende brandstoffen. / met brandstoffen die CO2-uitstoot veroorzaken. / met fossiele brandstoffen.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- De totale reactiewarmte is een positief getal / is positief. De benodigde\nenergie wordt opgewekt met koolstofhoudende brandstoffen.\n- 206 – 41 = 165 kJ/mol\nDe benodigde energie wordt opgewekt met koolstofhoudende\nbrandstoffen / met brandstoffen die CO2-uitstoot veroorzaken.\n- Het is netto een endotherm proces. / Het proces kost energie.\nEr zijn fossiele brandstoffen nodig om in de energiebehoefte te\nvoorzien.\n5 Aanleveren scores\nVerwerk de scores van alle kandidaten per examinator in de applicatie\nWolf. Accordeer deze gegevens voor Cito uiterlijk op 22 juni.\n6 Bronvermeldingen\nAlle figuren: Stichting Cito Instituut voor Toetsontwikkeling, 2026\neinde  einde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q4: bij vraag 4 moet Een voorbeeld van een juist antwoord is: De kookpunten van C1 - C4 liggen tussen 112 K en 261 K. Die van CO en H2 nog lager",
+    "aanvulling aanvulling.pdf q8: bij vraag 8 moeten altijd 2 scorepunten worden toegekend, ongeacht of er wel of geen antwoord gegeven is, en ongeacht het gegeven antwoord. ",
+    "aanvulling aanvulling.pdf q21: bij vraag 21 moet • omrekening van de gegeven energie-inhoud in J Kg–1 naar de energiedichtheid 1 • verwerking van de dichtheid van ijzer 1 "
+  ]
+}

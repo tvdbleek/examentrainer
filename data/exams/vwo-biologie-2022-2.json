@@ -1,0 +1,1543 @@
+{
+  "id": "vwo-biologie-2022-2",
+  "subject": "Biologie",
+  "year": 2022,
+  "period": 2,
+  "title": "VWO Biologie 2022 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 1.3,
+  "max_points": 71,
+  "source_url": "https://www.examenblad.nl/2022/vwo/vakken/exacte-vakken/biologie-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-biologie-2022-2-q01",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 1,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen",
+        "dna",
+        "chromosoom"
+      ],
+      "group_title": "NIPT",
+      "intro_text": "De NIPT, de niet-invasieve prenatale test, is sinds 2017 voor alle\nzwangere vrouwen in Nederland beschikbaar. Na bloedafname bij de\nvrouw wordt met deze test het risico op afwijkingen van het aantal\nchromosomen bij het ongeboren kind vastgesteld.\nBij de NIPT worden DNA-fragmenten onderzocht die in het bloedplasma\nvan de moeder aanwezig zijn (ccfDNA). Dit ccfDNA is afkomstig van\nafgestorven cellen van zowel de moeder als de foetus. Het ccfDNA van de\nmoeder is voornamelijk afkomstig van afgestorven witte bloedcellen. Het\nccfDNA van de foetus komt via de placenta in de bloedbaan van de\nmoeder terecht. Het DNA wordt door lichaamseigen enzymen in het\nbloedplasma van de moeder geknipt tot fragmenten.\nIn afbeelding 1 is de baarmoeder met foetus en een gedeelte van de\nplacenta rond 10 weken zwangerschap weergegeven.\nafbeelding 1\nIn afbeelding 1 zijn drie plaatsen met een nummer aangegeven.",
+      "question_text": "Schrijf de nummers 1, 2 en 3 onder elkaar en noteer erachter of de cellen\nop de betreffende plaats van de foetus of van de moeder zijn.\nRond de elfde week van de zwangerschap is ongeveer 10% van het\nccfDNA afkomstig van de foetus (foetale fractie). Daarmee is er genoeg\nfoetaal ccfDNA om de NIPT te kunnen uitvoeren.\nNa bloedafname bij de moeder worden de DNA-fragmenten uit het\nbloedplasma geïsoleerd en gezuiverd. Na vermeerdering van de\nfragmenten wordt van elk fragment vastgesteld van welk chromosoom het\nafkomstig is. Zo kan van elk chromosoom worden bepaald hoeveel\nfragmenten aanwezig zijn en welk percentage van het totaal deze\nfragmenten vormen. Als het percentage fragmenten van een bepaald\nchromosoom groter is dan normaal kan dit wijzen op een extra kopie van\ndit chromosoom bij de foetus.\nIn Nederland wordt alleen gerapporteerd of er een verhoogde kans is op\neen trisomie van chromosoom 13 (syndroom van Patau), van\nchromosoom 18 (syndroom van Edwards) of van chromosoom 21\n(syndroom van Down). Het risico op deze vormen van trisomie is namelijk\nhet grootst. Trisomie ontstaat doordat bij een van de ouders een fout is\nopgetreden tijdens de meiose bij de vorming van de geslachtscellen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2022-2/fig-p03-01.png",
+        "/exam-assets/vwo-biologie-2022-2/fig-p02-01.png",
+        "/exam-assets/vwo-biologie-2022-2/fig-p02-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "1 moeder",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "1 moeder\n2 moeder\n3 foetus\nindien drie nummers correct 2\nindien twee nummers correct 1\nindien minder dan twee nummers correct 0",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2022-2-q02",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 2,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "dna"
+      ],
+      "group_title": "NIPT",
+      "intro_text": null,
+      "question_text": "Noteer de naam van de techniek waarmee een kleine hoeveelheid DNA\nwordt vermeerderd.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "PCR / polymerase-kettingreactie(-techniek)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "PCR / polymerase-kettingreactie(-techniek)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2022-2-q03",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 3,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "chromosoom"
+      ],
+      "group_title": "NIPT",
+      "intro_text": "Een vrouw die 11 weken zwanger is, laat de NIPT afnemen. In het\nbloedmonster zijn in totaal 1 miljoen fragmenten van chromosoom 21\naangetroffen. Uit de test blijkt dat er geen chromosomale afwijking is.",
+      "question_text": "Hoeveel fragmenten van chromosoom 21 zouden er ongeveer zijn\naangetroffen als deze vrouw in verwachting was van een kind met\ntrisomie 21?",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Antwoord: A",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Antwoord: A",
+      "is_multiple_choice": true,
+      "options": [
+        "A 1.050.000",
+        "B 1.150.000",
+        "C 1.200.000",
+        "D 1.500.000"
+      ],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2022-2-q04",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 4,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen",
+        "dna",
+        "chromosoom"
+      ],
+      "group_title": "NIPT",
+      "intro_text": "Het is in Nederland wettelijk verboden het biologisch geslacht van het\nkind mee te delen bij de uitslag van de NIPT.",
+      "question_text": "Verklaar dat uit de NIPT informatie kan worden verkregen over het\nbiologisch geslacht van de foetus.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "voorbeelden van een juist antwoord:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeelden van een juist antwoord:\n- Als er DNA van het Y-chromosoom gevonden is, is het een jongetje.\n- Als er alleen maar fragmenten van het X-chromosoom aanwezig zijn, is\nhet een meisje.\n- De hoeveelheid DNA van de geslachtschromosomen wijst op een\nmannelijk of op een vrouwelijk embryo.\n- Bij de NIPT wordt ook gekeken of fragmenten afkomstig zijn van de\ngeslachtschromosomen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2022-2-q05",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 5,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen",
+        "chromosoom"
+      ],
+      "group_title": "NIPT",
+      "intro_text": "Tijdens de zwangerschap kunnen ook andere afwijkingen bij het kind\naanwezig zijn. Enkele van die afwijkingen zijn:\n1 een groeiachterstand als gevolg van een rokende moeder\n2 syndroom van Turner, waarbij bij meisjes slechts één X-chromosoom\naanwezig is per cel",
+      "question_text": "Welk van deze afwijkingen zou kunnen worden aangetoond met de NIPT?",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Antwoord: C",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Antwoord: C",
+      "is_multiple_choice": true,
+      "options": [
+        "A geen van beide",
+        "B alleen 1",
+        "C alleen 2",
+        "D zowel 1 als 2 De NIPT kan een vals negatief resultaat opleveren; er is dan wel een trisomie, maar dit blijkt niet uit de test. De kans op een vals negatief resultaat is groot als de foetale fractie te laag is. Hieronder zijn drie situaties beschreven. 1 De vrouw heeft een hoog percentage witte bloedcellen in haar bloed als gevolg van een orgaantransplantatie. 2 De vrouw is zwanger van een eeneiige tweeling. 3 De vrouw is zwanger van een twee-eiige tweeling."
+      ],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2022-2-q06",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 6,
+      "subject": "Biologie",
+      "topic": "Regeling & Waarneming (Zenuwstelsel/Hormonen)",
+      "subtopics": [
+        "oog",
+        "oor"
+      ],
+      "group_title": "NIPT",
+      "intro_text": null,
+      "question_text": "Schrijf de nummers 1, 2 en 3 onder elkaar en noteer erachter of de\nbetreffende situatie wel of niet leidt tot een verhoogde kans op een vals\nnegatief resultaat als gevolg van een lagere foetale fractie.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "1 wel",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "1 wel\n2 niet\n3 wel\nindien drie nummers correct 2\nindien twee nummers correct 1\nindien minder dan twee nummers correct 0\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2022-2-q07",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 7,
+      "subject": "Biologie",
+      "topic": "Regeling & Waarneming (Zenuwstelsel/Hormonen)",
+      "subtopics": [
+        "oog",
+        "oor"
+      ],
+      "group_title": "NIPT",
+      "intro_text": "Als uit de NIPT blijkt dat er een verhoogde kans is op een chromosomale\nafwijking, wordt verder onderzoek gedaan. Vaak wordt er dan gekozen\nvoor een vlokkentest.\nBij een vlokkentest wordt via de vagina een kleine hoeveelheid\nplacentaweefsel afgenomen. Tijdens deze ingreep wordt met een\nechoapparaat bepaald hoe de placenta en de foetus liggen. De echo\nwordt gemaakt vanaf de buikzijde.\nOmdat de geluidsgolven uit het echoapparaat niet door botweefsel heen\nkunnen, wordt aan de vrouw gevraagd om te zorgen dat zij tijdens het\nonderzoek een volle blaas heeft (afbeelding 2).\nafbeelding 2",
+      "question_text": "Licht toe hoe bij een lege blaas de baarmoeder minder goed in beeld kan\nkomen.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2022-2/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Uit het antwoord moet blijken dat (bij een lege blaas) de baarmoeder",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Uit het antwoord moet blijken dat (bij een lege blaas) de baarmoeder\n(gedeeltelijk) achter het schaambeen komt te liggen (waardoor deze\nminder goed zichtbaar is op de echo).\nDe fipronilcrisis in de pluimveesector",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2022-2-q08",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 8,
+      "subject": "Biologie",
+      "topic": "Regeling & Waarneming (Zenuwstelsel/Hormonen)",
+      "subtopics": [
+        "neurotransmitter",
+        "oor"
+      ],
+      "group_title": "De fipronilcrisis in de pluimveesector",
+      "intro_text": "In 2017 werd de pluimveesector in Nederland en België getroffen door de\nfipronilcrisis. Voor de bestrijding van vogelmijt waren stallen van\nlegkippen gereinigd met het verboden middel fipronil. Deze stof was door\nde Nederlandse Voedsel- en Warenautoriteit (NVWA) aangetroffen in\neieren en in producten waarin eieren verwerkt worden. Miljoenen eieren\nwerden uit de supermarkten gehaald en vernietigd.\nDe vogelmijt (Dermanyssus gallinae, afbeelding 1) voedt zich vooral\n’s nachts met het bloed van rustende en slapende vogels, waaronder\nkippen.\nafbeelding 1\nIn Nederland is op veel pluimveebedrijven vogelmijt aanwezig. Dit leidt tot\neconomische schade omdat een door vogelmijt besmette kip minder\neieren legt. De huid van een besmette kip wordt bleek (te zien aan de\nkam op de kop) en de kip vermagert.",
+      "question_text": "- Verklaar waardoor besmetting met vogelmijt leidt tot het bleek worden\nvan de huid van de kip.\n- Verklaar waardoor besmetting met vogelmijt leidt tot vermagering van\nde kip.\nDe toxiciteit van het bestrijdingsmiddel fipronil berust op het blokkeren\nvan de GABAA-receptoren van geleedpotigen zoals vogelmijt. GABAA-\nreceptoren zijn chloride-kanalen en bevinden zich in het centraal\nzenuwstelsel. GABAA-receptoren komen ook voor bij gewervelden, maar\nlijken bij deze groep een minder grote affiniteit voor fipronil te hebben dan\nde receptoren bij geleedpotigen.\nAfbeelding 2 toont een GABAA-receptor. Als de neurotransmitter GABA\naan deze receptor bindt, gaat het chloridekanaal open en stromen\nchloride-ionen de cel in. Fipronil verhindert de binding van GABA aan de\nreceptor, waardoor het chloridekanaal gesloten blijft.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2022-2/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "voor een juiste verklaring van het bleek worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "voor een juiste verklaring van het vermageren",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeelden van een juist antwoord:\n- De kip krijgt een bleke huid doordat de vogelmijten bloed van de kip\ngebruiken.\nDe kip vermagert doordat de kip voedingsstoffen uit haar vetweefsel\ngebruikt om te zorgen dat er weer meer bloedcellen gemaakt worden.\n- Vogelmijten drinken bloed, waardoor de kip een tekort aan rode\nbloedcellen heeft zodat de huid minder doorbloed wordt en er bleker\nuitziet.\nDe kippen verliezen met het bloed veel energie en vallen dus af.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2022-2-q09",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 9,
+      "subject": "Biologie",
+      "topic": "Regeling & Waarneming (Zenuwstelsel/Hormonen)",
+      "subtopics": [
+        "neuron",
+        "oor"
+      ],
+      "group_title": "De fipronilcrisis in de pluimveesector",
+      "intro_text": "afbeelding 2",
+      "question_text": "Wordt door binding van fipronil aan de GABAA-receptor de\ndrempelpotentiaal van het postsynaptisch membraan sneller of minder\nsnel bereikt? En leidt binding van fipronil tot excitatie of tot inhibitie van\nhet postsynaptisch neuron?",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2022-2/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Antwoord: A",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Antwoord: A",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2022-2-q10",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 10,
+      "subject": "Biologie",
+      "topic": "Regeling & Waarneming (Zenuwstelsel/Hormonen)",
+      "subtopics": [
+        "neuron",
+        "oor"
+      ],
+      "group_title": "De fipronilcrisis in de pluimveesector",
+      "intro_text": "drempelpotentiaal invloed op postsynaptisch neuron\nA sneller bereikt excitatie\nB sneller bereikt inhibitie\nC minder snel bereikt excitatie\nD minder snel bereikt inhibitie\nDe Duitse warenautoriteit publiceerde cijfers over eieren die afkomstig\nwaren uit België. Er werden hoeveelheden fipronil gemeten van 0,0031 tot\n1,2 mg/kg.\nVolgens de normwaarden mag een kortdurende blootstelling aan fipronil\nbij mensen niet boven de 0,009 mg/kg lichaamsgewicht komen.\nOver de gemeten hoeveelheden werden in de media diverse beweringen\ngedaan door toxicologen. Een citaat:\n“Een kind dat 10 kilo weegt en 1 ei binnenkrijgt, zit net op de uiterste\nwaarde voor acute toxische effecten.”",
+      "question_text": "- Noteer de berekening waarop deze bewering is gebaseerd, uitgaande\nvan een ei van 75 gram.\n- Geef een argument waaruit blijkt dat deze bewering niet altijd waar is.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2022-2/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "voor een juiste berekening",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "voor een juist argument",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeelden van een juiste berekening:\n- 1 ei (van 75 gram met 1,2 mg/kg fipronil) bevat 0,075 x 1,2 = 0,09 mg\nfipronil en dat is (voor een kind van 10 kg) precies de norm van 0,009\nmg/kg\n- 0,075 x 1,2 = 0,09 en 0,009 x 10 = 0,09\nvoorbeelden van een juist argument:\n- Niet elk ei bevat 1,2 mg/kg fipronil.\n- Misschien eet het kind ook andere ei-houdende producten.\n- Een ei kan zwaarder zijn dan 75 gram.\n- Niet alle fipronil wordt in het lichaam opgenomen.\n- Bij dit soort grenzen wordt altijd een veilige marge genomen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2022-2-q11",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 11,
+      "subject": "Biologie",
+      "topic": "Regeling & Waarneming (Zenuwstelsel/Hormonen)",
+      "subtopics": [
+        "oor"
+      ],
+      "group_title": "De fipronilcrisis in de pluimveesector",
+      "intro_text": "Naast de norm voor kortdurende blootstelling wordt ook een andere norm\ngehanteerd: de aanvaardbare dagelijkse inname (ADI) van 0,0002 mg/kg\nlichaamsgewicht die iedere dag geconsumeerd kan worden zonder dat er\neffecten op de gezondheid optreden.",
+      "question_text": "Geef een argument waarom deze norm strenger is dan de norm voor\nkortdurende blootstelling.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "voorbeelden van een juist antwoord:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeelden van een juist antwoord:\n- Bij een langdurige dagelijkse opname vindt ophoping van fipronil\nplaats.\n- Fipronil wordt langzaam afgebroken, er kan dus bij langdurige\nblootstelling te veel fipronil in het lichaam komen.\n- Fipronil wordt niet uitgescheiden, waardoor accumulatie plaatsvindt.\n- Blootstelling aan een bepaalde concentratie kan kleine schade\nopleveren die bij langdurige blootstelling niet hersteld kan worden.\n- Er komt bij langdurige blootstelling in totaal veel meer gif binnen,\nwaardoor effecten op de gezondheid zich opstapelen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2022-2-q12",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 12,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen"
+      ],
+      "group_title": "De fipronilcrisis in de pluimveesector",
+      "intro_text": "Bestrijdingsmiddelen tegen vogelmijt blijken vaak minder effectief te zijn\ndoordat niet op alle schuilplekken van de mijt voldoende van het middel\nterechtkomt. Een sub-letale dosis – een concentratie waarbij geen sterfte\nvan de vogelmijt optreedt – zou de ontwikkeling van een populatie\nvogelmijt die resistent is tegen fipronil kunnen versnellen.",
+      "question_text": "Leg uit hoe het opnemen van een sub-letale dosis fipronil door\nvogelmijten de ontwikkeling van resistentie versnelt.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "er vogelmijten zijn die bepaalde genetische eigenschappen hebben waardoor ze beter bestand zijn tegen fipronil / er genetische variatie bestaat in de mate waarin vogelmijten fipronil verdragen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(waardoor) vogelmijten die beter bestand zijn tegen fipronil zich meer voortplanten (waardoor op termijn de populatie vogelmijten resistent kan worden)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Uit het antwoord moet blijken dat",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2022-2-q13",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 13,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen",
+        "dna"
+      ],
+      "group_title": "De fipronilcrisis in de pluimveesector",
+      "intro_text": "Een mogelijk alternatief voor fipronil bij de bestrijding van vogelmijt is de\n‘warmte-stookmethode’. Bij deze methode wordt de lege stal een aantal\ndagen verhit tot een temperatuur van ongeveer 45 °C.\nOver het werkingsmechanisme van deze methode worden de volgende\nbeweringen gedaan:\n1 Door deze temperatuurverhoging denatureert DNA.\n2 Door deze temperatuurverhoging denatureren eiwitten.",
+      "question_text": "Welk van deze beweringen kan juist zijn?",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Antwoord: C",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Antwoord: C\nBruinvis werd rivierbewoner",
+      "is_multiple_choice": true,
+      "options": [
+        "A geen van beide",
+        "B alleen 1",
+        "C alleen 2",
+        "D zowel 1 als 2"
+      ],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2022-2-q14",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 14,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen",
+        "dna"
+      ],
+      "group_title": "Bruinvis werd rivierbewoner",
+      "intro_text": "De Indische bruinvis die in de Chinese rivier de Yangtze (Chang Jiang)\nvoorkomt, leefde oorspronkelijk in zee. Door het genoom van deze\nwalvisachtige te analyseren hebben wetenschappers inzicht gekregen in\nde evolutionaire geschiedenis van deze diersoort.\nHet genoom van de bruinvis (Neophocaena asiaeorientalis) werd\ngesequencet met de shotgun-sequencing-techniek. Bij deze techniek\nwordt het DNA uit een weefsel geïsoleerd en willekeurig in kleine stukken\ngeknipt. Vervolgens wordt van deze fragmenten de basenvolgorde\nbepaald. Door overlappende delen van de fragmenten met behulp van\ngeavanceerde software te combineren wordt de basenvolgorde van de\ncomplete DNA-ketens afgeleid. In afbeelding 1 is dit voor een deel van\neen DNA-keten getoond.\nafbeelding 1\nEen deel van het gen dat codeert voor de β-keten van hemoglobine van\nde Indische bruinvis uit de Yangtze is hieronder weergegeven.\n5′-AAGTTGGTGGTGAGGCCCTGGGCAGGCTGCTGGTTGTCTACCCC\nTGGACTCAG-3′\nHieronder zijn drie resultaten van shotgun-sequencing weergegeven\nwaarmee de bovenstaande sequentie kon worden afgeleid.\nfragment 1 5′-AAGTTGGTGGTGAGGCCCTG-3′\nfragment 2 5′-GCTGGTTGTCTACCCCTGGACTCAG-3′\nfragment 3 5′-CAGCAGCCTGCCCAGGGCCTCA-3′",
+      "question_text": "Geef in de uitwerkbijlage door middel van arcering voor ieder fragment\naan welk deel van de basenvolgorde ermee is vastgesteld.\nDe shotgun-sequencing-techniek wordt toegepast om een volledig\ngenoom in beeld te brengen. Wanneer het DNA veel repeterende\nsequenties bevat, is deze techniek echter minder geschikt.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2022-2/fig-p08-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-biologie-2022-2/worksheet-q14.png",
+      "rubric": [
+        {
+          "criterion": "de juist ingevulde tabel:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "de juist ingevulde tabel:\nindien drie fragmenten correct 2\nindien twee fragmenten correct 1\nindien minder dan twee fragmenten correct 0",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2022-2-q15",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 15,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen",
+        "dna"
+      ],
+      "group_title": "Bruinvis werd rivierbewoner",
+      "intro_text": null,
+      "question_text": "Geef een verklaring waardoor bij shotgun-sequencing de aanwezigheid\nvan veel repeterende delen kan leiden tot onjuiste resultaten.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "voorbeelden van een juist antwoord:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeelden van een juist antwoord:\n- Fouten kunnen worden gemaakt door het combineren van\nverschillende fragmenten met dezelfde repeterende sequenties.\n- Er zullen ook fragmenten bestaan uit alleen repeterende delen. Het\naantal herhalingen is dan lastig vast te stellen.\n- Repeterende nucleotidensequenties komen op verschillende plaatsen\nin het DNA voor.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2022-2-q16",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 16,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen",
+        "stamboom"
+      ],
+      "group_title": "Bruinvis werd rivierbewoner",
+      "intro_text": "Nadat het genoom van de Indische bruinvis was ontrafeld, gebruikten de\nonderzoekers de basenvolgorde van een aantal genen om de\nverwantschap met andere zoogdieren in beeld te brengen. Deze\nevolutionaire stamboom is weergegeven in afbeelding 2.\nafbeelding 2\nNaar aanleiding van deze evolutionaire stamboom worden de volgende\nuitspraken gedaan:\n1 De Indische bruinvis heeft een recentere gemeenschappelijke\nvoorouder met de Chinese vlagdolfijn dan met de tuimelaar.\n2 De voorouders van de huidige walvisachtigen trokken waarschijnlijk\nminder dan 60 miljoen jaar geleden vanuit land naar zee.\n3 Ongeveer 20 miljoen jaar geleden ontstonden genetische verschillen\ntussen voorouders van de Indische bruinvis en voorouders van de\ntuimelaar.",
+      "question_text": "Schrijf de nummers 1, 2 en 3 onder elkaar en noteer erachter of de\nbetreffende uitspraak juist of onjuist is.\nIn afbeelding 3 is te zien dat er verschillende populaties Indische\nbruinvissen leven in de Yangtze (N. a. asiaeorientalis) en in de Gele Zee\nen Zuid-Chinese Zee (N. a. sunameri).",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2022-2/fig-p10-01.png",
+        "/exam-assets/vwo-biologie-2022-2/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "1 onjuist",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "1 onjuist\n2 juist\n3 juist\nindien drie nummers correct 2\nindien twee nummers correct 1\nindien minder dan twee nummers correct 0",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2022-2-q17",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 17,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen",
+        "dna"
+      ],
+      "group_title": "Bruinvis werd rivierbewoner",
+      "intro_text": "afbeelding 3\nDe onderzoekers vonden verschillen tussen het DNA van de Yangtze-\nbruinvissen en dat van de zoutwater-bruinvissen, onder andere in een gen\ndat betrokken is bij ADH-gereguleerde waterresorptie.\nIn afbeelding 4 is een schema van deze regeling weergegeven waarin op\nzes plaatsen nog een keuze moet worden gemaakt.\nafbeelding 4\nhypofyse /\ndoorlaatbaarheid\nhypothalamus\ninname osmotische glomeruli / reabsorptie\ngeeft\nvan zoet  waarde   verzamelbuisjes  neemt\nmeer / minder\nwater stijgt / daalt wordt toe / af\nADH af aan\ngroter / kleiner\nhet bloed",
+      "question_text": "Maak in de uitwerkbijlage dit schema af door bij de zes\nkeuzemogelijkheden steeds het juiste woord te omcirkelen.\nDe onderzoekers ontdekten ook een opvallend verschil in een gen dat is\nbetrokken bij het transport van ureum in de nieren. Bij de zoutwater-\nbruinvissen draagt uitscheiding van ureum bij aan het handhaven van hun\nosmotische waarde.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2022-2/fig-p10-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-biologie-2022-2/worksheet-q17.png",
+      "rubric": [
+        {
+          "criterion": "voor hypofyse en verzamelbuisjes",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "voor daalt, minder, kleiner, af",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "het juist ingevuld schema:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2022-2-q18",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 18,
+      "subject": "Biologie",
+      "topic": "Regeling & Waarneming (Zenuwstelsel/Hormonen)",
+      "subtopics": [
+        "oog",
+        "oor"
+      ],
+      "group_title": "Bruinvis werd rivierbewoner",
+      "intro_text": null,
+      "question_text": "Is het milieu waarin zoutwaterbruinvissen leven hypertoon of hypotoon?\nEn hoe verandert de verhoogde uitscheiding van ureum de osmotische\nwaarde van het interne milieu?",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Antwoord: B",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Antwoord: B",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2022-2-q19",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 19,
+      "subject": "Biologie",
+      "topic": "Regeling & Waarneming (Zenuwstelsel/Hormonen)",
+      "subtopics": [
+        "oog",
+        "oor"
+      ],
+      "group_title": "Bruinvis werd rivierbewoner",
+      "intro_text": "omgeving is door uitscheiding ureum wordt\nosmotische waarde interne milieu\nA hypertoon verhoogd\nB hypertoon verlaagd\nC hypotoon verhoogd\nD hypotoon verlaagd\nDe onderzoekers vonden grote verschillen tussen het genoom van de\nYangtze-bruinvissen en dat van de zoutwater-bruinvissen. Daarom stellen\nze dat er sprake is van twee aparte soorten: Neophocaena asiaeorientalis\nen Neophocaena sunameri.",
+      "question_text": "Beschrijf hoe uit bruinvissen die in zee leefden bij de monding van de\nYangtze een aparte soort kon ontstaan in het zoete water van die rivier.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "er (bij bruinvissen die bij de monding van de Yangtze leefden, toevallige) mutaties optraden / genetische variatie aanwezig was (waardoor sommige individuen beter aangepast waren aan het zoetwatermilieu)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de individuen (met gunstige mutaties) in zoet water (meer) nakomelingen kregen / een grotere fitness hadden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(reproductieve) isolatie optrad / er geen voortplanting meer optrad met individuen uit zee (waardoor aparte soorten konden ontstaan)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Uit het antwoord moet blijken dat\nWarkruid verbindt planten",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2022-2-q20",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 20,
+      "subject": "Biologie",
+      "topic": "Celbiologie & Stofwisseling",
+      "subtopics": [
+        "cel"
+      ],
+      "group_title": "Warkruid verbindt planten",
+      "intro_text": "Onderzoek van Saima Shahid, onderzoeker aan de universiteit van\nPennsylvania, heeft aangetoond dat warkruid specifieke micro-RNA’s\naanmaakt om de afweer van de gastheerplant te verstoren.\nWarkruid (Cuscuta sp.) is een geslacht van afbeelding 1\neenjarige parasitaire planten. Deze planten\nnemen voedingstoffen op uit de vaatbundels\nvan hun gastheerplant met behulp van\nspeciale organen: de haustoria. Warkruid heeft\ngeen bladeren en nauwelijks bladgroen. De\nplanten zijn vaak geel, oranje of rood van\nkleur. Hierdoor hebben de planten tot de\nverbeelding sprekende volksnamen zoals\nduivelsnaaigaren of heksengaren. Afbeelding 1\nis een foto van een brandnetelplant die is\ngeïnfecteerd met warkruid.\nVier stofwisselingsprocessen zijn:\n1 calvincyclus\n2 citroenzuurcyclus\n3 lichtreactie\n4 oxidatieve fosforylering\nDoor hun parasitaire levenswijze vindt in de cellen van warkruid een\naantal van deze processen niet of nauwelijks plaats.",
+      "question_text": "Welk van deze processen vindt of welke van deze processen vinden niet\nof nauwelijks plaats in cellen van warkruid? Noteer het nummer of de\nnummers.\nWarkruid maakt micro-RNA’s (miRNA) met een lengte van 22 nucleotiden\ndie via de haustoria de gastheerplant binnenkomen. Door middel van\nRNA-interferentie (RNAi) veroorzaken deze miRNA’s verminderde\nexpressie van bepaalde genen (target-genen) in de gastheerplant,\nwaardoor de afweer van deze plant tegen warkruid wordt verminderd.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2022-2/fig-p13-01.png",
+        "/exam-assets/vwo-biologie-2022-2/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "1 en 3",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "1 en 3\nindien alleen de twee juiste nummers 2\nindien alleen één juist nummer 1\nindien alleen de twee juiste nummers en één onjuist nummer 1\nin alle andere gevallen 0",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2022-2-q21",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 21,
+      "subject": "Biologie",
+      "topic": "Celbiologie & Stofwisseling",
+      "subtopics": [
+        "cel"
+      ],
+      "group_title": "Warkruid verbindt planten",
+      "intro_text": null,
+      "question_text": "Hoe beïnvloeden de miRNA’s de expressie van target-genen in de cellen\nvan de gastheerplant?",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2022-2/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Antwoord: B",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Antwoord: B\nVraag Antwoord Scores",
+      "is_multiple_choice": true,
+      "options": [
+        "A Er vindt alleen minder transcriptie plaats.",
+        "B Er vindt alleen minder translatie plaats.",
+        "C Er vindt zowel minder transcriptie als minder translatie plaats."
+      ],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2022-2-q22",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 22,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen",
+        "mutatie"
+      ],
+      "group_title": "Warkruid verbindt planten",
+      "intro_text": "Op sommige planten waarvan de target-genen gemuteerd zijn, groeit\nwarkruid veel beter dan op wildtype-planten.",
+      "question_text": "Welk gevolg hebben deze mutaties waardoor warkruid beter kan groeien?\nDe mutatie heeft tot gevolg dat …",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2022-2/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Antwoord: A",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Antwoord: A\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 22 moet naast antwoord A ook voor antwoord B een scorepunt worden toegekend. Toelichting: De target-genen in de gastheer zouden mogelijk genen kunnen zijn die betrokken zijn bij de productie van mi-RNA (of si-RNA) van de gastheerplant, dat een rol speelt bij de interactie met de parasiet. Hiermee is alternatief B een mogelijk goed antwoord. NB a. Als het werk al naar de tweede corrector is gezonden, past de tweede corrector deze aanvulling op het correctievoorschrift toe in zowel de eigen toegekende scores als in de door de eerste corrector toegekende scores en meldt deze wijziging a",
+      "is_multiple_choice": true,
+      "options": [
+        "A de gastheerplant bepaalde afweereiwitten niet meer aanmaakt.",
+        "B de gastheerplant minder miRNA’s produceert.",
+        "C de miRNA’s niet meer kunnen binden aan het RNA."
+      ],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2022-2-q23",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 23,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen"
+      ],
+      "group_title": "Warkruid verbindt planten",
+      "intro_text": "Shahid onderzocht RNA-interferentie van het SEOR1-gen bij een\nzandraket (Arabidopsis thaliana) die met warkruid geïnfecteerd was. Het\nSEOR1-gen is een gen dat codeert voor een eiwit dat het verlies van\nsuikers uit vaatbundels tegengaat na een beschadiging van de plant.",
+      "question_text": "Verklaar dat het functioneel is dat warkruid de expressie van het SEOR1-\ngen remt.\nIn een serie experimenten door Duitse en Chinese onderzoekers werd\naangetoond dat de infectie met warkruid niet altijd alleen maar negatieve\ngevolgen heeft voor de gastheerplant.\nAls een plant wordt aangevreten door insecten gaat de plant jasmijnzuur\naanmaken. Jasmijnzuur dient als signaalstof om de afweer in andere\ndelen van de plant te activeren. Warkruid zou het jasmijnzuur mogelijk\nkunnen doorgeven van een aangevreten plant naar andere planten.\nIn experimenten werden zandraketten en een tabaksplant (Nicotiana\ntabacum) met elkaar verbonden door warkruid (afbeelding 2). Van\nplant 1 liet men de bladeren aanvreten door rupsen. Na twee dagen\nwerden er ook rupsen op de bladeren van de tabaksplant geplaatst. Drie\ndagen daarna werd van de rupsen op de tabaksplant de groei bepaald\n(afbeelding 3). Als controle werd hetzelfde experiment uitgevoerd zonder\ndat de eerste zandraket werd aangevreten door rupsen.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2022-2/fig-p14-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Uit het antwoord moet blijken dat er (door de remming van de expressie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Uit het antwoord moet blijken dat er (door de remming van de expressie\nvan het SEOR1-gen) meer suikers beschikbaar zijn voor warkruid.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2022-2-q24",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 24,
+      "subject": "Biologie",
+      "topic": "Regeling & Waarneming (Zenuwstelsel/Hormonen)",
+      "subtopics": [
+        "oor"
+      ],
+      "group_title": "Warkruid verbindt planten",
+      "intro_text": "afbeelding 2\nafbeelding 3\nUit de resultaten werd geconcludeerd dat signaalstoffen van een\ngastheerplant kunnen worden doorgeven naar andere planten. Om aan te\ntonen dat het transport via warkruid plaatsvindt moet een tweede controle-\nexperiment worden uitgevoerd.",
+      "question_text": "- Beschrijf dit controle-experiment.\n- Geef aan wat er met dit controle-experiment moet worden uitgesloten.\nIn afbeelding 4 zijn houtvaten en bastvaten in verschillende organen met\nnummers aangegeven.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "voor een juiste beschrijving van het tweede controle-experiment",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "voor een juiste omschrijving van wat hierbij wordt uitgesloten",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeelden van een juist antwoord:\n- Het tweede controle-experiment is een proef waarbij er geen\nwarkruidverbinding is tussen de tabaksplant en de zandraket met de\nrups. Daarmee kan worden uitgesloten dat signaalstoffen via een\nandere route bij de tabaksplant komen.\n- De tabaksplant wordt in een luchtdicht afgesloten ruimte geplaatst en\nstaat alleen via het warkruid in verbinding met plant 1. Zo kan worden\nuitgesloten dat signaalstoffen door de lucht de tabaksplant bereiken.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2022-2-q25",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 25,
+      "subject": "Biologie",
+      "topic": "Regeling & Waarneming (Zenuwstelsel/Hormonen)",
+      "subtopics": [
+        "oor"
+      ],
+      "group_title": "Warkruid verbindt planten",
+      "intro_text": "afbeelding 4\nIn afbeelding 5 is een vereenvoudigde weergave van de opzet van het\nexperiment weergegeven. In de afbeelding zijn twee plaatsen aangegeven\nmet P en Q. Op deze plaatsen wordt jasmijnzuur door de bastvaten\ngetransporteerd.\nafbeelding 5",
+      "question_text": "Schrijf de letters P en Q onder elkaar en noteer erachter welk nummer uit\nafbeelding 4 de bastvaten aangeeft op de betreffende plaats.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2022-2/fig-p15-02.png",
+        "/exam-assets/vwo-biologie-2022-2/fig-p15-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "P = 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Q = 6",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2022-2-q26",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 26,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen"
+      ],
+      "group_title": "Warkruid verbindt planten",
+      "intro_text": "De onderzoekers stellen in hun onderzoeksartikel:\n“Verbindingen door warkruid maken het mogelijk voor individuele planten\nom informatie uit te wisselen binnen plantengemeenschappen. Op deze\nmanier zou parasitisme door warkruid voordelen kunnen bieden aan de\ngastheerplanten. Warkruid kan zelf ook van deze informatie-uitwisseling\nprofiteren.”",
+      "question_text": "Leg uit hoe warkruid profiteert van het doorgeven van informatie aan\nandere planten.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gastheerplanten zich hierdoor beter kunnen beschermen (tegen vraat)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "waardoor warkruid meer voedingsstoffen tot zijn beschikking heeft",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Uit het antwoord moet blijken dat\nof\n- warkruid jasmijnzuur niet zelf hoeft te maken (1p)\n- (waardoor) warkruid is beschermd tegen insectenvraat (1p)\nGene drive voor malariabestrijding",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2022-2-q27",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 27,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen",
+        "evolutie"
+      ],
+      "group_title": "Gene drive voor malariabestrijding",
+      "intro_text": "Jaarlijks krijgen meer dan 200 miljoen mensen malaria en sterven er bijna\neen miljoen mensen aan. Onderzoekers proberen vanuit verschillende\ninvalshoeken methoden te ontwikkelen om deze ziekte uit te bannen. Een\nnieuwe techniek is het genetisch veranderen van de malariamug.\nMalaria bij de mens wordt veroorzaakt door vijf verschillende soorten van\nhet geslacht Plasmodium. Dit zijn eencellige eukaryoten die worden\novergedragen door geïnfecteerde vrouwelijke muggen, vooral van het\ngeslacht Anopheles. De muggen hebben geen voordeel of nadeel van een\ninfectie met Plasmodium.\nDe levenscyclus van Plasmodium vindt gedeeltelijk plaats in de\nmalariamug en gedeeltelijk in de mens (afbeelding 1).\nafbeelding 1\n1 Sporozoïeten vermenigvuldigen zich in levercellen van de mens en\nontwikkelen zich tot merozoïeten.\n2 Merozoïeten komen vrij en infecteren rode bloedcellen.\n3 Merozoïeten vermenigvuldigen zich in de rode bloedcellen en komen\nvrij. Bij het vrijkomen ontstaan ziektesymptomen en worden nieuwe\nrode bloedcellen geïnfecteerd.\n4 Een klein deel van de merozoïeten ontwikkelt zich tot gametocyten.\n5 Gametocyten komen terecht in een muggendarm.\n6 In de geïnfecteerde mug versmelten de gameten tot zygoten. Deze\nzygoten ontwikkelen zich tot sporozoïeten die naar de speekselklier\nvan de mug migreren.\nIn de afgelopen miljoenen jaren heeft zowel de mug als Plasmodium\nveranderingen ondergaan.",
+      "question_text": "Noteer de naam van het proces waarin de mug en Plasmodium steeds\nbeter aan elkaar aangepast raken.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "co-evolutie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "co-evolutie",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2022-2-q28",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 28,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen"
+      ],
+      "group_title": "Gene drive voor malariabestrijding",
+      "intro_text": "Tussen de organismen die bij malaria zijn betrokken, zijn symbiotische\nrelaties te onderscheiden.",
+      "question_text": "- Van welke vorm van symbiose is er sprake tussen mug en\nPlasmodium?\n- Van welke vorm van symbiose is er sprake tussen Plasmodium en\nmens?",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "commensalisme",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "parasitisme",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2022-2-q29",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 29,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen"
+      ],
+      "group_title": "Gene drive voor malariabestrijding",
+      "intro_text": "In zeldzame gevallen kan Plasmodium ook van mens tot mens\novergedragen worden.",
+      "question_text": "Noteer een situatie waarin dit kan gebeuren.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "voorbeelden van een juist antwoord:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeelden van een juist antwoord:\n- via een bloedtransfusie\n- via orgaantransplantatie\n- via besmette injectienaalden\n- tijdens de zwangerschap",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2022-2-q30",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 30,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen"
+      ],
+      "group_title": "Gene drive voor malariabestrijding",
+      "intro_text": "Een persoon is in zijn rechterhand geprikt door een malariamug en is\ndaardoor besmet geraakt met Plasmodium. Binnen een paar minuten zijn\ner sporozoïeten aanwezig in de lever.",
+      "question_text": "Kunnen er dan sporozoïeten aanwezig zijn in de darmslagader van deze\npersoon? En hoeveel keer zijn de sporozoïeten minimaal door het hart\ngegaan voordat ze in de lever terechtkwamen?",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Antwoord: C",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Antwoord: C",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2022-2-q31",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 31,
+      "subject": "Biologie",
+      "topic": "Celbiologie & Stofwisseling",
+      "subtopics": [
+        "cel"
+      ],
+      "group_title": "Gene drive voor malariabestrijding",
+      "intro_text": "in darmslagader? aantal keer door het hart\nA ja 0 keer\nB ja 1 keer\nC ja 2 keer\nD nee 0 keer\nE nee 1 keer\nF nee 2 keer\nPlasmodium heeft verschillende strategieën ontwikkeld om de effectiviteit\nvan de menselijke immuunrespons te verminderen. Twee voorbeelden\nhiervan zijn:\n1 Bij infectie met Plasmodium zijn de rijping en activiteit van macrofagen\nverminderd.\n2 Doordat de eiwitten aan de buitenkant van Plasmodium steeds\nveranderen, wordt Plasmodium niet herkend door bepaalde\nafweercellen.",
+      "question_text": "Welk van deze voorbeelden beïnvloedt de werking van het specifieke\n(verworven) immuunsysteem?",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Antwoord: D",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Antwoord: D",
+      "is_multiple_choice": true,
+      "options": [
+        "A geen van beide",
+        "B alleen 1",
+        "C alleen 2",
+        "D zowel 1 als 2 De afweer tegen Plasmodium wordt verder bemoeilijkt doordat geïnfecteerde levercellen meestal niet worden herkend door cytotoxische T-cellen. Sporozoïeten in levercellen onderdrukken namelijk de aanmaak van MHC-I-moleculen."
+      ],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2022-2-q32",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 32,
+      "subject": "Biologie",
+      "topic": "Celbiologie & Stofwisseling",
+      "subtopics": [
+        "cel"
+      ],
+      "group_title": "Gene drive voor malariabestrijding",
+      "intro_text": null,
+      "question_text": "Beschrijf hoe MHC-I-moleculen mogelijk maken dat geïnfecteerde cellen\nherkend worden door cytotoxische T-cellen.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Uit het antwoord moet blijken dat (door middel van MHC-I) antigenen /",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Uit het antwoord moet blijken dat (door middel van MHC-I) antigenen /\nfragmenten van de ziekteverwekker gepresenteerd worden (waardoor\nbepaalde cytotoxische T-cellen kunnen binden).",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2022-2-q33",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 33,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen"
+      ],
+      "group_title": "Gene drive voor malariabestrijding",
+      "intro_text": "De belangrijkste symptomen na een Plasmodium-infectie zijn griepachtige\nverschijnselen en koorts, soms gevolgd door ernstige complicaties. De\nkoorts heeft vaak een periodiek optredend verloop. Afhankelijk van de\nsoort Plasmodium kan koorts eens in de twee dagen, eens in de drie\ndagen of eens in de vier dagen optreden. In de periode tussen twee\nkoortsaanvallen vermenigvuldigt Plasmodium zich.",
+      "question_text": "Welke fase in de levenscyclus van Plasmodium bepaalt de lengte van de\nkoortsvrije periode?",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Antwoord: B",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Antwoord: B",
+      "is_multiple_choice": true,
+      "options": [
+        "A vermenigvuldiging van sporozoïeten in levercellen",
+        "B vermenigvuldiging van merozoïeten in rode bloedcellen",
+        "C ontwikkeling van merozoïeten tot gametocyten",
+        "D vermenigvuldiging van sporozoïeten in de darm van de mug"
+      ],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2022-2-q34",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 34,
+      "subject": "Biologie",
+      "topic": "Regeling & Waarneming (Zenuwstelsel/Hormonen)",
+      "subtopics": [
+        "oog",
+        "oor"
+      ],
+      "group_title": "Gene drive voor malariabestrijding",
+      "intro_text": "Een verhoogde afbraak van rode bloedcellen kan leiden tot een gele\ngelaatskleur (geelzucht). Bij malariapatiënten speelt er een andere factor\ndie, in combinatie met de verhoogde afbraak van rode bloedcellen, het\noptreden van geelzucht verergert.",
+      "question_text": "- Verklaar hoe een verhoogde afbraak van rode bloedcellen leidt tot\ngeelzucht.\n- Noteer wat de andere factor is die de geelzucht verergert.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2022-2/fig-p18-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "bilirubine / (afbraakproducten van) hemoglobine terechtkomt in de huid/weefsels",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(bij patiënten met malaria) de lever is aangetast (waardoor de uitscheiding van bilirubine is verminderd)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Uit het antwoord moet blijken dat\nOpmerking\nAls de kandidaat antwoordt dat bij malariapatiënten de gele kleur eerder\nzichtbaar is doordat de huid bleek is als gevolg van de afbraak van de rode\nbloedcellen, het scorepunt niet toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2022-2-q35",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 35,
+      "subject": "Biologie",
+      "topic": "Celbiologie & Stofwisseling",
+      "subtopics": [
+        "mrna"
+      ],
+      "group_title": "Gene drive voor malariabestrijding",
+      "intro_text": "Wetenschappers van het Imperial College in Londen wilden met behulp\nvan genetische modificatie vrouwtjesmuggen (Anopheles gambiae)\nonvruchtbaar maken door het DSX-gen uit te schakelen. Het autosomale\nDSX-gen bepaalt samen met de geslachtschromosomen het geslacht bij\nmalariamuggen.\nDe wetenschappers construeerden een genconstruct en brachten dit in bij\nmuggenembryo’s in het DSX-gen. In afbeelding 2 is het pre-mRNA van\nhet DSX-gen bij mannetjes en bij vrouwtjes weergegeven. Met een pijl is\nde plaats aangegeven waar het genconstruct is ingebracht.\nafbeelding 2\nHet DSX-gen bepaalt de geslachtelijke ontwikkeling van de mug tot\nmannetje of tot vrouwtje. Het DSX-eiwit bij mannetjes is anders dan het\nDSX-eiwit bij vrouwtjes.",
+      "question_text": "Waardoor ontstaat het verschil tussen het DSX-eiwit bij mannetjes en\nvrouwtjes?",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Antwoord: B",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Antwoord: B",
+      "is_multiple_choice": true,
+      "options": [
+        "A door een verschil in promotor",
+        "B door een verschil in splicing",
+        "C door een verschil in transcriptiefactoren"
+      ],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2022-2-q36",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 36,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen"
+      ],
+      "group_title": "Gene drive voor malariabestrijding",
+      "intro_text": "Het ingebouwde genconstruct bevat onder andere het GFP-gen. Dit\ncodeert voor een eiwit (green fluorescent protein) dat in uv-licht groen\noplicht.",
+      "question_text": "Verklaar waarom de onderzoekers een GFP-gen in het construct hebben\ningebouwd.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2022-2/fig-p19-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Uit het antwoord moet blijken dat hierdoor zichtbaar is of de muggen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Uit het antwoord moet blijken dat hierdoor zichtbaar is of de muggen\nsuccesvol gemodificeerd zijn / dat hierdoor de muggen geselecteerd\nkunnen worden die succesvol gemodificeerd zijn.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2022-2-q37",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 37,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen",
+        "dna",
+        "genotype"
+      ],
+      "group_title": "Gene drive voor malariabestrijding",
+      "intro_text": "Toen de gemodificeerde muggen volwassen waren, werden ze onderling\ngekruist om homozygote en heterozygote nakomelingen te verkrijgen. De\nvrouwtjes die homozygoot waren voor het gemodificeerde DSX-gen\nhadden veranderde monddelen en geslachtsdelen zodat zij niet meer\nkonden steken en geen eitjes meer konden leggen. De heterozygote\nvrouwtjes waren nog wel vruchtbaar.\nVan de nakomelingen werd het genotype voor dit gen vastgesteld met\nbehulp van gel-elektroforese. Hiervoor werd een stuk DNA van het\nDSX-gen gebruikt waarbinnen de insertie-plaats van het genconstruct ligt.\nVoorafgaand aan de gel-elektroforese werd dit stuk DNA vermeerderd.\nBij gel-elektroforese migreren kleine fragmenten sneller door een gel dan\ngrote. In afbeelding 3 is het resultaat van de gel-elektroforese\nweergegeven.\nafbeelding 3\nIn afbeelding 3 zijn DNA-monsters van drie vrouwtjes aangegeven met de\nnummers 1, 2 en 3.",
+      "question_text": "Noteer het nummer van het monster dat DNA van een onvruchtbaar\nvrouwtje bevat.\nOm ervoor te zorgen dat onvruchtbaarheid zich snel kan verspreiden in de\nmuggenpopulatie, werd in een vervolgexperiment het genconstruct in het\nDSX-gen uitgebreid met een ‘gene drive’. De gene drive zorgt ervoor dat\nhet construct (gene-drive-construct) zichzelf kan kopiëren naar het\nhomologe chromosoom (afbeelding 4).",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2022-2/fig-p20-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(nummer) 1",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "(nummer) 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2022-2-q38",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 38,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen",
+        "chromosoom"
+      ],
+      "group_title": "Gene drive voor malariabestrijding",
+      "intro_text": "afbeelding 4\nBij de modificatie van de muggenembryo’s kwam het gene-drive-construct\nmeestal alleen terecht op een van de twee homologe chromosomen. Toen\nde muggen volwassen werden, kopieerde het gene-drive-construct zich –\nin de cellen waaruit de geslachtscellen ontstaan – naar het homologe\nchromosoom.\nOver de embryo’s waarbij het gene-drive-construct succesvol was\ningebracht, worden de volgende uitspraken gedaan:\n1 Deze embryo’s zijn meestal heterozygoot voor het gene-drive-\nconstruct.\n2 Alleen vrouwtjes zullen het gene-drive-construct door kunnen geven\naan hun nakomelingen.",
+      "question_text": "Welke uitspraak is juist?",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Antwoord: B",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Antwoord: B\nVraag Antwoord Scores",
+      "is_multiple_choice": true,
+      "options": [
+        "A geen van beide",
+        "B alleen 1",
+        "C alleen 2",
+        "D zowel 1 als 2 Als de genetisch veranderde muggen in het milieu losgelaten worden, hebben zij invloed op de wildtype-populatie. In afbeelding 5 zijn de diagrammen 1 en 2 weergeven, die de mogelijke ontwikkeling van de muggenpopulatie na toepassen van een gene drive laten zien."
+      ],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2022-2-q39",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 39,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen"
+      ],
+      "group_title": "Gene drive voor malariabestrijding",
+      "intro_text": "afbeelding 5",
+      "question_text": "Noteer welk diagram van toepassing zal zijn nadat muggen met dit gene-\ndrive-construct in het milieu zijn losgelaten. Verklaar het verloop van dit\ndiagram.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2022-2/fig-p21-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Uit het antwoord moet blijken dat diagram 2 bij deze situatie (waarbij",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Uit het antwoord moet blijken dat diagram 2 bij deze situatie (waarbij\nmuggen met dit gene-drive-construct in het milieu zijn losgelaten) van\ntoepassing is omdat (door de gene drive) er steeds meer onvruchtbare\nmuggen ontstaan waardoor de populatiegrootte sterk afneemt / waardoor\nhet aantal nakomelingen steeds minder wordt.\nMosselen voorkomen vissterfte",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2022-2-q40",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 40,
+      "subject": "Biologie",
+      "topic": "Ecologie & Duurzaamheid",
+      "subtopics": [
+        "ecosysteem",
+        "consument",
+        "reducent"
+      ],
+      "group_title": "Mosselen voorkomen vissterfte",
+      "intro_text": "Wetenschappers hebben de relatie onderzocht tussen eutrofiëring en\nmosselen. Zij deden metingen in Limfjorden, een fjord in Denemarken.\nHet zoute water in Limfjorden is erg voedselrijk. Daardoor kan in de\nzomermaanden de netto primaire productie van het fytoplankton tot wel\n1000 mg C per m2 per dag zijn. Fytoplankton is voedsel voor de\nmosselen, die vastzitten op de bodem en harde oppervlakken. In\nLimfjorden wordt jaarlijks zo’n 100.000 ton mosselen geoogst.\nIn Limfjorden is weinig getijdenbeweging, waardoor menging tussen\noppervlaktewater en water van grotere diepte alleen optreedt als het hard\nwaait. Menging is belangrijk voor de groei van zowel het fytoplankton als\nde mosselen.\nHoewel de netto primaire productie van het ecosysteem van Limfjorden\nvele malen hoger is dan dat van gematigd bos, wordt in het ecosysteem\nvan Limfjorden netto veel minder CO2 vastgelegd dan in de meeste\nbossen.",
+      "question_text": "Leg uit dat in het ecosysteem van Limfjorden netto weinig CO2 wordt\nvastgelegd.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2022-2/fig-p22-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "een (groot) gedeelte (van de fytoplankton-biomassa) wordt afgebroken door reducenten / wordt opgenomen door consumenten",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "waarbij CO2 vrijkomt / waarbij organische stoffen worden afgebroken/gedissimileerd",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeelden van een juist antwoord:\n- Een groot gedeelte van de primaire productie wordt opgenomen door\nconsumenten die de biomassa weer omzetten in energie.\n- Reducenten breken de biomassa van het fytoplankton af waardoor de\nCO2 weer vrijkomt.\nUit het antwoord moet blijken dat\nOpmerking\nAls de kandidaat antwoordt dat om CO2 vast te leggen, biomassa moet\nworden opgeslagen in bijvoorbeeld hout, het eerste scorepunt toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2022-2-q41",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 41,
+      "subject": "Biologie",
+      "topic": "Genetica & Evolutie",
+      "subtopics": [
+        "gen"
+      ],
+      "group_title": "Mosselen voorkomen vissterfte",
+      "intro_text": "Om de ontwikkeling van de hoeveelheid fytoplankton in Limfjorden in\nbeeld te brengen, zijn gedurende twintig dagen dagelijks watermonsters\ngenomen. In deze watermonsters is de chlorofyl-A-concentratie bepaald\n(afbeelding 1).\nafbeelding 1\nEen bepaling van de chlorofyl-A-concentratie in een watermonster geeft\neen betere schatting van de hoeveelheid fytoplankton dan een bepaling\nvan de biomassa in hetzelfde watermonster.",
+      "question_text": "Licht dit toe.\nOp dagen met veel wind deelt fytoplankton zich sneller dan op windstille\ndagen. Behalve de wind is ook de diepte waarop het fytoplankton zich\nbevindt van invloed op de toename ervan. In afbeelding 2 is de\ndelingssnelheid van fytoplankton in Limfjorden weergegeven op\nverschillende dieptes en onder verschillende weersomstandigheden.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2022-2/fig-p22-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "chlorofyl-A een fotopigment is / chlorofyl-A bij fotosynthese betrokken is / chlorofyl-A niet voorkomt bij ander/dierlijk plankton",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "dat bij biomassabepaling ook niet-fytoplankton / alle organismen worden meegenomen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Uit het antwoord moet blijken dat",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2022-2-q42",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 42,
+      "subject": "Biologie",
+      "topic": "Regeling & Waarneming (Zenuwstelsel/Hormonen)",
+      "subtopics": [
+        "oor"
+      ],
+      "group_title": "Mosselen voorkomen vissterfte",
+      "intro_text": "afbeelding 2",
+      "question_text": "- Geef een verklaring voor de invloed van de wind op de\ndelingssnelheid van het fytoplankton.\n- Geef een verklaring voor het verschil in delingssnelheid op\nverschillende dieptes.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2022-2/fig-p23-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(onder invloed van de wind) door vermenging meer mineralen beschikbaar komen (voor de voortgezette assimilatie) / meer CO2 beschikbaar komt (voor de fotosynthese)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "er aan de oppervlakte meer licht is / meer fotosynthese kan optreden (waardoor de groeisnelheid hoger is)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Uit het antwoord moet blijken dat\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-biologie-2022-2-q43",
+      "exam_id": "vwo-biologie-2022-2",
+      "question_number": 43,
+      "subject": "Biologie",
+      "topic": "Ecologie & Duurzaamheid",
+      "subtopics": [
+        "stikstof",
+        "populatie",
+        "eutrofiëring"
+      ],
+      "group_title": "Mosselen voorkomen vissterfte",
+      "intro_text": "Afbeelding 3 toont een eenvoudig afbeelding 3\nschema van de stikstofkringloop in\nLimfjorden.\nWaterbloei, een overmatige groei\nvan fytoplankton, kan optreden bij\neutrofiëring van het\noppervlaktewater. Als het\nfytoplankton afsterft, kan door de\nafbraak van dat fytoplankton\nmassale vissterfte optreden.\nIn Limfjorden kan de\nmosselpopulatie deze gevolgen van\neutrofiëring verminderen, vooral als\ner veel wind is.",
+      "question_text": "- Verklaar waardoor de afbraak van fytoplankton leidt tot vissterfte.\n- Licht toe hoe de invloed van mosselen deze vissterfte tegengaat.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-biologie-2022-2/fig-p23-03.png",
+        "/exam-assets/vwo-biologie-2022-2/fig-p23-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(door het afsterven van fytoplankton) de activiteit van / het aantal reducenten toeneemt, waardoor het zuurstofgehalte afneemt (wat leidt tot vissterfte)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de mosselpopulatie (een deel van het) detritus/fytoplankton eet / de mosselpopulatie een overmaat aan fytoplankton voorkomt (waardoor het zuurstofverbruik door reducenten minder toeneemt)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Uit het antwoord moet blijken dat\n5 Aanleveren scores\nVerwerk per examinator in de applicatie Wolf:\n- de scores van de alfabetische eerste vijf kandidaten voor wie het tweede-tijdvak-\nexamen de eerste afname is én\n- de scores van alle herkansende kandidaten.\nCito gebruikt beide gegevens voor de analyse van de examens. Om de gegevens voor\ndit doel met Cito uit te wisselen dient u ze uiterlijk op 22 juni te accorderen.\nOok na 22 juni kunt u nog tot en met 30 juni gegevens voor Cito accorderen. Deze\ngegevens worden niet meer meegenomen in de hierboven genoemde analyses, maar\nworden wel meegenomen bij het genereren van de groepsrapportage.\nNa accordering voor Cito kunt u in Wolf de gegevens nog wijzigen om ze vervolgens vrij\nte geven voor het overleg met de externe corrector. Deze optie is relevant als u Wolf\nook gebruikt voor uitwisseling van de gegevens met de externe corrector.\nderde tijdvak\nOok in het derde tijdvak wordt de normering mede gebaseerd op door kandidaten\nbehaalde scores. Wissel te zijner tijd ook voor al uw derde-tijdvak-kandidaten de scores\nuit met Cito via Wolf. Dit geldt niet voor de aangewezen vakken.\n6 Bronvermeldingen\nNIPT\nafbeelding 1 rechtenvrije stockillustratie; Placenta; door Alila Medical Media\nafbeelding 2 rechtenvrije stockvector-ID: 149006000; Illustratie van het vrouwelijke\nvoortplantingssysteem; door BlueRingMedia\nDe fipronilcrisis in de pluimveesector\nafbeelding 1 http://library.wur.nl/WebQuery/wurpubs/fulltext/35928\nafbeelding 2 bewerkt naar: http://www.pharmacology.us/ContentPics/634546288086850239GABA\nreceptor.jpg\nBruinvis werd rivierbewoner\nafbeelding 1 bewerkt naar: https://www.csus.edu/indiv/r/rogersa/bio181/seqshotgun.pdf\nafbeelding 2 bewerkt naar: Zhou, X., Guang, X., Sun, D. et al. Population genomics of finless\nporpoises reveal an incipient cetacean species adapted to freshwater. Nat Commun 9,\n1276 (2018). https://doi.org/10.1038/s41467-018-03722-x\nWarkruid verbindt planten\nafbeelding 1 foto: Hans Hillewaert CC BY-SA 3.0\nafbeelding 2, 3 Shahid, S., Kim, G., Johnson, N. et al. MicroRNAs from the parasitic plant Cuscuta\ncampestris target host messenger RNAs. Nature 553, 82–85 (2018).\nhttps://doi.org/10.1038/nature25027\nzandraket:\nhttps://commons.wikimedia.org/wiki/Category:Arabidopsis_thaliana#/media/File:201108_A\nrabidopsis_thaliana.png\ntabaksplant:\nrechtenvrije stockvector-ID: 378682324 Tobacco plant (Nicotiana tabacum). Botanical\nhand-drawn vector illustration; door Foxyliam\nafbeelding 4 1: rechtenvrije stockfoto-ID: 1620749101; Cross-section leaf Plant of under the\nmicroscope for classroom education. door Rattiya Thongdumhyu\n2: rechtenvrije stockfoto-ID: 1212332740; Cross section of root of dicotyledon plant under\nlight microscope. It show detail of vascular tissue bundle, xylem, phloem, cortex and\nepidermis. Concept for education, school, laboratory, university; door Dhujmontra\n3: rechtenvrije stockfoto-ID: 463616777 Cross section Stem,Typical Dicot: door Rattiya\nThongdumhyu\nafbeelding 5 zandraket:\nhttps://commons.wikimedia.org/wiki/Category:Arabidopsis_thaliana#/media/File:201108_A\nrabidopsis_thaliana.png\ntabaksplant:\nrechtenvrije stockvector-ID: 378682324 Tobacco plant (Nicotiana tabacum). Botanical\nhand-drawn vector illustration; door Foxyliam\nrups:\nrechtenvrije stockvector-ID: 1251003499; caterpillar vector icon. caterpillar sign on white\nbackground. caterpillar icon for web and app; door Lenin Graphics\nGene drive voor malariabestrijding\nafbeelding 1 rechtenvrije stockvector-ID: 1358577914; The life cycle of Plasmodium, the causative\nagent of malaria; door Emre Terim\nafbeelding 2, 3 bewerkt naar: Faber, N.R., McFarlane, G.R., Gaynor, R.C. et al. Novel combination of\nCRISPR-based gene drives eliminates resistance and localises spread. Sci Rep 11, 3719\n(2021). https://doi.org/10.1038/s41598-021-83239-4\nafbeelding 4 bewerkt naar: eLife 2014;3:e03401 DOI: 10.7554/eLife.03401\nafbeelding 5 bewerkt naar: Charles Godfray et al. Pathway to Deployment of Gene Drive Mosquitoes\nas a Potential Biocontrol Tool for Elimination of Malaria in Sub-Saharan Africa:\nRecommendations of a Scientific Working Group. The American journal of tropical\nmedicine and hygiene 98(6_Suppl):1-49 (2018); https://doi.org/10.4269/ajtmh.18-0083\neinde \naanvulling op het correctievoorschrift 2022-2\nbiologie vwo\nCentraal examen vwo\nTijdvak 2\nCorrectievoorschrift\nAan de secretarissen van het eindexamen van de scholen voor vwo,\nBij het centraal examen biologie vwo:\nOp pagina 9 van het correctievoorschrift, bij vraag 22 moet naast antwoord A\nook voor antwoord B een scorepunt worden toegekend.\nToelichting:\nDe target-genen in de gastheer zouden mogelijk genen kunnen zijn die betrokken zijn bij\nde productie van mi-RNA (of si-RNA) van de gastheerplant, dat een rol speelt bij de\ninteractie met de parasiet. Hiermee is alternatief B een mogelijk goed antwoord.\nNB\na. Als het werk al naar de tweede corrector is gezonden, past de tweede corrector\ndeze aanvulling op het correctievoorschrift toe in zowel de eigen toegekende scores als\nin de door de eerste corrector toegekende scores en meldt deze wijziging aan de eerste\ncorrector. De tweede corrector vermeldt daarbij dat deze late wijziging een gevolg is van\nde aanvulling door het CvTE.\nb. Als eerste en tweede corrector al overeenstemming hebben bereikt over de scores\nvan de kandidaten, past de eerste corrector deze aanvulling op het correctievoorschrift\ntoe en meldt de hierdoor ontstane wijziging in de scores aan de tweede corrector. De\neerste corrector vermeldt daarbij dat deze late wijziging een gevolg is van de aanvulling\ndoor het CvTE.\nHet CvTE is zich ervan bewust dat dit leidt tot enkele aanvullende handelingen van\nadministratieve aard. Deze extra werkzaamheden zijn in het belang van een goede\nbeoordeling van de kandidaten.\nIk verzoek u dit bericht door te geven aan de correctoren biologie vwo.\nNamens het College voor Toetsen en Examens,\ndrs. P.J.J. Hendrikse,\nvoorzitter",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q22: bij vraag 22 moet naast antwoord A ook voor antwoord B een scorepunt worden toegekend. Toelichting: De target-genen in de gastheer zouden mo"
+  ]
+}

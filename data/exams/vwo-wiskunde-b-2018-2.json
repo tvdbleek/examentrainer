@@ -1,0 +1,818 @@
+{
+  "id": "vwo-wiskunde-b-2018-2",
+  "subject": "Wiskunde B",
+  "year": 2018,
+  "period": 2,
+  "title": "VWO Wiskunde B 2018 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 1.8,
+  "max_points": 77,
+  "source_url": "https://www.examenblad.nl/2018/vwo/vakken/exacte-vakken/wiskunde-b-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-b-2018-2-q01",
+      "exam_id": "vwo-wiskunde-b-2018-2",
+      "question_number": 1,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie"
+      ],
+      "group_title": "Loodrecht in de perforatie",
+      "intro_text": "- + 2 2 x + 1\nDe functie f is gegeven door f x ( ) =.\nx\n2\nOok is gegeven de functie h door h x ( ) =.\n1 + x + 1\nVoor x  0 geldt: f x ( ) = h x ( )",
+      "question_text": "Bewijs dat voor x  0 geldt: f x ( ) = h x ( )",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2018-2/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "f x ( ) = = ⋅",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus f x ( ) =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft = ( = h x ( ) ) (voor x ≠ 0 )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "-+ 2 2 x + 1 -+ 2 2 x + 1 2 + 2 x + 1\nx x 2 + 2 x + 1\n-+ 4 4( x + 1)\nx (2 + 2 x + 1)\n4 x 2\n2 (1 x + x + 1) 1 + x + 1\nof\n2 1 - x + 1\n- h x ( ) = ⋅ (voor x ≠ 0 ) (1p)\n1 + x + 1 1 - x + 1\n2(1 - x + 1)\n- Dus h x ( ) = (voor x ≠ 0 ) (1p)\n1 - x - 1\nDit geeft 2 - 2 x + 1 -+ 2 2 x + 1\n- = ( = f x ( ) ) (voor x ≠ 0 ) (1p)\n- x x\nof\n- Als moet gelden f x ( ) = h x ( ) (voor x ≠ 0 ), dan moet gelden\n( 2 -+ 2 x + 1) (1 ⋅ + x + 1) = 2 x (voor x ≠ 0 ) 1\n- ( 2 -+ 2 x + 1) (1 ⋅ + x + 1) = 2( 1 -+ x + 1) (1 ⋅ + x + 1) (1p)\n- 2( 1 -+ x + 1) (1 ⋅ + x + 1) = 2( 1 -+ x + 1) = 2 x (dus f x ( ) = h x ( ) ) (voor\nx ≠ 0 ) 1\nof\n- Als moet gelden f x ( ) = h x ( ) (voor x ≠ 0 ), dan moet gelden\n( 2 -+ 2 x + 1) (1 ⋅ + x + 1) = 2 x (voor x ≠ 0 ) 1\n- ( 2 -+ 2 x + 1) (1 ⋅ + x + 1) = -- 2 2 x + + 1 2 x + + 1 2( x + 1) (1p)\n- Dit is gelijk aan 2x (dus f x ( ) = h x ( ) ) (voor x ≠ 0 ) (1p)\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2018-2-q02",
+      "exam_id": "vwo-wiskunde-b-2018-2",
+      "question_number": 2,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "snijpunt"
+      ],
+      "group_title": "Loodrecht in de perforatie",
+      "intro_text": "4 x 2 + x\nVerder is de functie g gegeven door g x ( ) =.\nx\nEr is een lijn k die voor x  0 samenvalt met de grafiek van g.\nIn figuur 1 zijn de grafieken van f en g weergegeven.\nPunt P(0,1) is de perforatie van beide grafieken.\nIn figuur 2 zijn de grafiek van h en lijn k weergegeven en ook hun snijpunt P.\nfiguur 1 figuur 2\ny y\ng k\nP f P\nh\nO x O x\nEr geldt:\nde grafieken van f en g staan in hun perforatie P loodrecht op elkaar als\nde grafiek van h en lijn k in hun snijpunt P loodrecht op elkaar staan.",
+      "question_text": "Bewijs dat de grafieken van f en g in hun perforatie P loodrecht op elkaar\nstaan.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2018-2/fig-p03-02.png",
+        "/exam-assets/vwo-wiskunde-b-2018-2/fig-p03-03.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "h' x ( ) = ⋅ (of een gelijkwaardige uitdrukking)",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "h' (0) = − 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "= 4 x + (voor 1 x ≠ 0 ), dus een vergelijking van k is y = 4 x + 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "4 ⋅− 1 = − (dus de grafieken van h en k staan in P loodrecht op elkaar 1 4 en dus staan de grafieken van f en g in P loodrecht op elkaar)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "- 2 1\n(1 + x + 1) 2 2 x + 1\n4\n4 x 2 + x\nx\nOpmerking\nAls de kettingregel niet of onjuist is toegepast, voor deze vraag maximaal\n3 scorepunten toekennen.\nVraag Antwoord Scores\nIJsbol",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2018-2-q03",
+      "exam_id": "vwo-wiskunde-b-2018-2",
+      "question_number": 3,
+      "subject": "Wiskunde B",
+      "topic": "Integraalrekening",
+      "subtopics": [
+        "oppervlakte"
+      ],
+      "group_title": "IJsbol",
+      "intro_text": "De snelheid waarmee een ijsklontje smelt, hangt foto\nonder andere af van de verhouding tussen de\noppervlakte A in cm2 en het volume V in cm3 van\nhet ijsklontje. Deze verhouding wordt uitgedrukt in\nhet quotiënt A.\nV\nVoorbeeld: bij een kubusvormig ijsklontje met\nribben van 3 cm is dit quotiënt gelijk aan 54 = 2.\n27\nEr zijn ook bolvormige ijsklontjes ofwel ijsbollen.\nZie de foto.\nVoor een bol met straal r gelden voor A en V de\nformules A = 4 r 2 en V = 4  r 3.\n3\nBij een ijsbol met hetzelfde volume als het genoemde kubusvormige\nijsklontje met ribben van 3 cm is het quotiënt A kleiner dan 2.\nV",
+      "question_text": "Bereken algebraïsch dit quotiënt bij deze ijsbol. Rond je eindantwoord af\nop 2 decimalen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2018-2/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voor het bolvormige ijsklontje met straal r moet gelden 4 π r 3 = 27",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft r = 3 81 ( = 1,86... ) (cm)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oppervlakte van het bolvormige ijsklontje is 2 3 2 4π ⋅ ( 81 ) (of 4π 1,86... ⋅ ) (cm2)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het gevraagde quotiënt is 1,61",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "3\n4 π\n4 π\nof\n- Voor het bolvormige ijsklontje met straal r moet gelden 4 π r 3 = 27 (1p)\n3\n- Dit geeft r = 3 81 ( = 1,86... ) (cm) (1p)\n4 π\nA 4 π r 2 3\n- = = (1p)\nV 4 π r 3 r\n3\n- (De gevonden waarde van r invullen geeft) 1,61 (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2018-2-q04",
+      "exam_id": "vwo-wiskunde-b-2018-2",
+      "question_number": 4,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "straal"
+      ],
+      "group_title": "IJsbol",
+      "intro_text": "Een ijsbol wordt in een glas water gedaan, figuur\nwaarna de ijsbol in het water drijft. Op het y\nmoment dat de ijsbol in het water wordt\ngedaan, heeft deze een straal van 1,5 cm.\nEr geldt dat 92% van het volume van de\nijsbol onder water zit en 8% erboven.\nHet volume van de ijsbol is dan\n4 × 3  14,137 cm3. x\n3 π 1,5 O\nHet deel van de ijsbol onder het\nwateroppervlak is op te vatten als een\nomwentelingslichaam dat ontstaat bij\nwenteling van een deel van de cirkel met\nvergelijking x 2 + y 2 = 2,25 om de y-as.\nZie de figuur.",
+      "question_text": "Bereken hoeveel cm de ijsbol boven het water uitsteekt op het moment\ndat hij in het water wordt gedaan. Rond je eindantwoord af op\n2 decimalen.\nIn een wiskundig model van het smelten van een ijsbol wordt ervan\nuitgegaan dat de ijsbol tijdens het smelten bolvormig blijft.\nDe straal van de ijsbol is afhankelijk van de tijd. De straal van de ijsbol op\ntijdstip t is ( ) r t, met t in minuten.\nHet volume van de ijsbol op tijdstip t is dan = 4    3\nV t ( ) r t ( ). In het model\n3\nwordt er verder van uitgegaan dat de formule van ( ) r t lineair is.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2018-2/fig-p04-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het volume van het deel van de ijsbol onder het wateroppervlak is a π ∫ ( 2,25 − y 2 ) d y",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er moet gelden π ∫ ( 2,25 − y 2 ) d y = 0,92 14,137 ⋅",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking (met de GR) kan worden opgelost",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "a ≈ 0,98 dus het gevraagde antwoord is 0,52 (cm)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "- 1,5\na\n- 1,5\nof\n- Het volume van het deel van de ijsbol boven het wateroppervlak is\n1,5\nπ ∫ ( 2,25 - y 2 ) d y 1\n1,5 - h\n1,5\n- Er moet gelden π ∫ ( 2,25 - y 2 ) d y = 0,08 14,137 ⋅ (1p)\n1,5 - h\n- Beschrijven hoe deze vergelijking (met de GR) kan worden opgelost (2p)\n- h ≈ 0,52 (dus het gevraagde antwoord is 0,52 (cm)) (1p)\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2018-2-q05",
+      "exam_id": "vwo-wiskunde-b-2018-2",
+      "question_number": 5,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "sin",
+        "tan"
+      ],
+      "group_title": "IJsbol",
+      "intro_text": "Een ijsbol heeft op tijdstip t = 0 een straal van 1,5 cm. Op tijdstip t = 10 is\nhet volume van deze ijsbol gehalveerd. Vanaf een bepaald tijdstip is er\ngeen ijs meer aanwezig.",
+      "question_text": "Bereken vanaf welk geheel aantal minuten er voor het eerst geen ijs meer\naanwezig is.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "r t ( ) = a t ⋅+ 1,5 (voor een constante waarde a)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "V (10) = 7,068... ( = 2,25 π) (cm3)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt r (10) = 3 1,6875 ( = 1,190... ) (cm)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "r (10) = 10 a + 1,5 = 1,190... (of: a = ) geeft a = − 0,0309...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "− 0,0309... ⋅+ t 1,5 = 0 geeft t = 48,47... , dus het gevraagde antwoord is 49 (minuten)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "r (10) - r (0)\n10\nof\n- r t ( ) = a t ⋅+ 1,5 (voor een constante waarde a) (1p)\n- V (10) = 7,068... ( = 2,25π ) (cm3) (1p)\n- De vergelijking 4 π (10 a + 1,5) 3 = 7,068... moet worden opgelost (1p)\n3\n- De oplossing van deze vergelijking is a = - 0,0309... (1p)\n- - 0,0309... ⋅+ t 1,5 = 0 geeft t = 48,47..., dus het gevraagde antwoord is\n49 (minuten) 1\nof\n- (Na 10 minuten geldt:) 4 π⋅ r 3 = 1 ⋅π⋅ 4 1,5 3 (1p)\n3 2 3\n- Beschrijven hoe hieruit de waarde van r berekend kan worden (1p)\n- r = 1,190... (cm) (1p)\n- r neemt in 10 minuten af met 0,309… (cm), dus 0,0309… cm per\nminuut 1\n1,5\n- 0,0309... = 48,47..., dus het gevraagde antwoord is 49 (minuten) (1p)\nVraag Antwoord Scores\nConstante verhouding",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2018-2-q06",
+      "exam_id": "vwo-wiskunde-b-2018-2",
+      "question_number": 6,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie"
+      ],
+      "group_title": "Constante verhouding",
+      "intro_text": "Voor a  0 wordt de functie af gegeven door af ( ) x = x - x ln( ax ).",
+      "question_text": "Bewijs dat voor elke toegestane waarde van x geldt:",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "f ( ) x + f ( ) x = x − x ln( ax ) + x − x ln( 1 x ) = 2 x − x (ln( ax ) + ln( 1 x ))",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "ln( ax ) + ln( 1 x ) = ln( x 2 ) = 2ln( ) x",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Dus a = = x − x ln( ) x ( = f x 1( ) )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "a 1 a a a\na\naf ( ) x + f 1 ( ) x 2 x -⋅ x 2ln( ) x\n2 2\nof\n- af ( ) x = x - x ln( ax ) = x - x ln( ) a - x ln( ) x (1p)\n- f ( ) x = x - x ln( 1 x ) = x + x ln( ) a - x ln( ) x (2p)\n1 a a\naf ( ) x + f 1 ( ) x 2 x - 2 ln( ) x x\n- Dus a = = x - x ln( ) x ( = f x 1( ) ) (1p)\n2 2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2018-2-q07",
+      "exam_id": "vwo-wiskunde-b-2018-2",
+      "question_number": 7,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "grafiek"
+      ],
+      "group_title": "Constante verhouding",
+      "intro_text": "af ( ) x + f 1 ( ) x\na = f x ( )\n2 1\nVoor elke positieve waarde van a geldt:\n- de grafiek van af snijdt de x-as in precies één punt S (met\nx-coördinaat Sx );\n- de grafiek van af heeft één top T (met x-coördinaat Tx ).\nIn de figuur zijn voor een waarde van a de grafiek van af en de punten S\nen T weergegeven.\nfiguur\ny\nT\nfa\nS\nO x\nx S",
+      "question_text": "Bewijs dat voor elke positieve waarde van a de verhouding constant is.\nx T",
+      "max_points": 7,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2018-2/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "x − x ln( ax ) = 0 geeft ln( ax = ) 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft ax = e dus x = e",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "f ' x a ( ) = − 1 (ln( ax ) + x ax ⋅ )",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "af ' x ( ) = − 1 ln( ax ) 1 −= − ln( ax ) = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft ax = , dus 1 x = 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft: S = a = e (en dus is de verhouding S",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "S a\na\nT a\nx e x\nx 1 x constant)\nT a T\nOpmerking\nAls de product- en/of kettingregel niet of onjuist is toegepast, voor deze\nvraag maximaal 5 scorepunten toekennen.\nVraag Antwoord Scores\nGekanteld vierkant",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2018-2-q08",
+      "exam_id": "vwo-wiskunde-b-2018-2",
+      "question_number": 8,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "middelpunt",
+        "straal"
+      ],
+      "group_title": "Gekanteld vierkant",
+      "intro_text": "Gegeven is het vierkant ABCD figuur 1\nmet hoekpunten A(8, 0), B(0, 4), y\nC( 4, - - 4) en D(4, - 8).\nB\nOp zijde AB ligt het punt P(2, 3). P\nZie figuur 1.\nA\nDe punten B, C en P liggen op O x\néén cirkel.",
+      "question_text": "Stel een vergelijking op van deze\ncirkel. C",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2018-2/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Omdat ∠ PBC = 90 is PC een middellijn van de cirkel (Thales)",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Het middelpunt M is het midden van lijnstuk PC dus M − ( 1, − 1 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De straal is 1 CP = 1 6 2 + 7 2 = 1 85 (of een gelijkwaardige 2 2 2 uitdrukking) ( = 4,609... )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een vergelijking van de cirkel is ( x + 1) 2 + ( y + 1 ) 2 = 21 1 (of een 2 4 gelijkwaardige uitdrukking)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2\nof\n- Omdat ∠ PBC = 90 is PC een middellijn van de cirkel (Thales) (2p)\n- Het middelpunt M is het midden van lijnstuk PC dus M - ( 1, - 1 ) (1p)\n2\n- Een vergelijking van de cirkel is ( x + 1) 2 + ( y + 1 ) 2 = r 2 (1p)\n2\n- Invullen van de coördinaten van P, B of C geeft r = 2 21 1, dus een\n4\nvergelijking van de cirkel is ( x + 1) 2 + ( y + 1 ) 2 = 21 1 (of een\n2 4\ngelijkwaardige uitdrukking) 1\nof\n- De middelloodlijn van lijnstuk BC heeft vergelijking y = - 1 x - 1\n2\n x   - 2   2 \n(of vectorvoorstelling   =   + s   ) 1\n y   0   - 1 \n- De middelloodlijn van lijnstuk PB heeft vergelijking y = 2 x + 1 1\n2\n x   1   1\n(of vectorvoorstelling   =  1  + t  ) 1\n y   3 2   2\n- Berekenen van het snijpunt van de middelloodlijnen geeft middelpunt\nM - ( 1, - 1 ) 1\n2\n- De straal is CM ( = BM = PM ) = 21 1 (of een gelijkwaardige\n4\nuitdrukking) ( = 4,609... ) 1\n- Een vergelijking van de cirkel is ( x + 1) 2 + ( y + 1 ) 2 = 21 1 (of een\n2 4\ngelijkwaardige uitdrukking) 1\nof\nVraag Antwoord Scores\n- Een vergelijking van de cirkel (met middelpunt (, ) a b en straal r) is\n( x - a ) 2 + ( y - b ) 2 = r 2 1\n- Invullen van de coördinaten van de punten B, C en P geeft\na 2 + (4 - b ) 2 = r 2, ( 4 -- a ) 2 + -- ( 4 b ) 2 = r 2 en (2 - a ) 2 + (3 - b ) 2 = r 2 1\n- Beschrijven hoe dit stelsel van drie vergelijkingen met drie onbekenden\nopgelost kan worden 1\n- a = -, 1 b = - en 1 r = 21,25 ( = 4,609... ) (1p)\n2\n- Een vergelijking van de cirkel is ( x + 1) 2 + ( y + 1 ) 2 = 21,25 (of een\n2\ngelijkwaardige uitdrukking) 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2018-2-q09",
+      "exam_id": "vwo-wiskunde-b-2018-2",
+      "question_number": 9,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "lijnstuk",
+        "coördinaten"
+      ],
+      "group_title": "Gekanteld vierkant",
+      "intro_text": "D\nOver lijnstuk DP beweegt figuur 2\n(van D naar P) een punt Q. y\nEr is een positie van Q waarvoor B\nP\nlijnstuk CQ loodrecht staat op\nlijnstuk DP. Zie figuur 2.",
+      "question_text": "Bereken voor deze positie exact de A\nO x\ncoördinaten van Q.\nQ\nC",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2018-2/fig-p07-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De lijn door P en D heeft vergelijking y = − 5 1 x + 14",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De lijn door C loodrecht op de lijn door P en D heeft vergelijking y = 11( 2 x + 4) − 4 (of een gelijkwaardige uitdrukking)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Snijden van de twee lijnen geeft de vergelijking 2 ( x + 4) − 4 = − 5 1 x + 14",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft x = 3 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord Q (3 1 , − 2 18 )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2\n11 2\n25\n25 25\nof\n x   2  2 \n- De lijn door P en D heeft vectorvoorstelling   =  + t   (1p)\n y   3  - 11 \n  6 + 2 t \n- CQ =   (1p)\n 7 11 - t \n   2  6 + 2 t \n- CQ ⊥ PD geeft   ⋅  = 0 (1p)\n - 11  7 11 - t \n- Dit geeft t = 13 (1p)\n25\n- Het antwoord Q (3 1, - 2 18 ) (1p)\n25 25\nof\nVraag Antwoord Scores\n- Omdat ∠ PQC = 90 is PC een middellijn van de cirkel (Thales), dus ligt\nQ op de cirkel door P, B en C met vergelijking ( x + 1) 2 + ( y + 1 ) 2 = 21 1 1\n2 4\n x   2  2 \n- De lijn door P en D heeft vectorvoorstelling   =  + t   (1p)\n y   3  - 11 \n- (2 t + 3) 2 + - ( 11 t + 3 ) 1 2 = 21 1 geeft 125 t 2 - 65 t = 0 (1p)\n2 4\n- Dit geeft t = 13 ( t = 0 voldoet niet) (1p)\n25\n- Het antwoord Q (3 1, - 2 18 ) (1p)\n25 25\nof\n- Omdat ∠ PQC = 90 is PC een middellijn van de cirkel (Thales), dus ligt\nQ op de cirkel door P, B en C met vergelijking ( x + 1) 2 + ( y + 1 ) 2 = 21 1 1\n2 4\n- De lijn door P en D heeft vergelijking y = - 5 1 x + 14 (1p)\n2\n- ( x + 1) 2 + - ( 5 1 x + 14 ) 1 2 = 21 1 geeft 31 1 x 2 - 157 1 x + 190 = 0 (1p)\n2 2 4 4 2\n- Dit geeft (bijvoorbeeld met de abc-formule) x = 3 1 ( x = 2 voldoet\n25\nniet) 1\n- Het antwoord Q (3 1, - 2 18 ) (1p)\n25 25\nof\n x   2  2 \n- De lijn door P en D heeft vectorvoorstelling   =  + t   (1p)\n y   3  - 11 \n- Dus Q heeft coördinaten (2 + 2, 3 11 ) t - t (1p)\n- CP 2 = CQ 2 + PQ 2 geeft 6 2 + 7 2 = (6 + 2 ) t 2 + (7 11 ) - t 2 + (2 ) t 2 + - ( 11 ) t 2 (1p)\n- Dit geeft t = 13 ( t = 0 voldoet niet) (1p)\n25\n- Het antwoord Q (3 1, - 2 18 ) (1p)\n25 25",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2018-2-q10",
+      "exam_id": "vwo-wiskunde-b-2018-2",
+      "question_number": 10,
+      "subject": "Wiskunde B",
+      "topic": "Integraalrekening",
+      "subtopics": [
+        "oppervlakte"
+      ],
+      "group_title": "Gekanteld vierkant",
+      "intro_text": "D\nIn figuur 3 is driehoek CDQ grijs figuur 3\ngemaakt. y\nEr is een positie van Q waarbij de\noppervlakte van driehoek CDQ een B\nP\nderde deel is van de oppervlakte van\nvierkant ABCD.",
+      "question_text": "Bereken voor deze positie exact de A\nO Q x\ncoördinaten van Q.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2018-2/fig-p07-03.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De hoogte van driehoek CDQ, met basis CD, moet 2 3 deel zijn van de zijde van het vierkant",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus DQ PQ = : 2:1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( OQ = OD + 2 ⋅ DP geeft) OQ =   + 2 ⋅  ",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord Q 8 ( , − 2 )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "     4   - 2 \n3  - 8  3  11 \n3 3\nVraag Antwoord Scores\nAnderhalf keer zo groot",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2018-2-q11",
+      "exam_id": "vwo-wiskunde-b-2018-2",
+      "question_number": 11,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek"
+      ],
+      "group_title": "Anderhalf keer zo groot",
+      "intro_text": "De functie f is gegeven door f x ( ) = x 2.\nDe raaklijn aan de grafiek van f in een punt P p p (, 2 ) met p  0 snijdt de\nx-as in een punt A.\nV is het vlakdeel dat wordt ingesloten door de grafiek van f en de lijn OP.\nZie de figuur.\nfiguur\ny\nP(p, p2)\nV\nf\nO A x",
+      "question_text": "Bewijs dat de oppervlakte van driehoek OAP anderhalf keer zo groot is als\nde oppervlakte van V.",
+      "max_points": 8,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2018-2/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "f ' x ( ) = 2 x , dus de richtingscoëfficiënt van de raaklijn is 2p",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een vergelijking van de raaklijn is y = 2 ( p x − p ) + p 2 (of een vergelijkbare uitdrukking)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt dat de x-coördinaat van A gelijk is aan 1 2 p",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oppervlakte van driehoek OAP is 1 ⋅ 1 p p ⋅ 2 = 1 p 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een vergelijking van de lijn door O en P is y = px",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oppervlakte van V is ( ∫ px − x 2 ) d x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een primitieve van px − x 2 is 1 px 2 − 1 x 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oppervlakte van V is 1 3 6 p , dus de oppervlakte van driehoek OAP is anderhalf keer zo groot als de oppervlakte van V",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 2 4\np\n0\n2 3\nof\n- De oppervlakte van driehoek OPP, met ' P p '(, 0), is 1 ⋅ p p ⋅ 2 = 1 p 3 (1p)\n2 2\np\n- De oppervlakte van V is 1 p 3 -∫ x 2 d x (1p)\n2\n0\n- Een primitieve van x is 2 1 3 (1p)\n3 x\n- De oppervlakte van V is 1 p 3 - 1 p 3 = 1 p 3 (1p)\n2 3 6\n- f ' x ( ) = 2 x, dus de richtingscoëfficiënt van de raaklijn is 2p (1p)\nP P ' p 2\n- AP = 2 p, dus AP = 2 p (1p)\n' '\np 2\n- Hieruit volgt AP ' = = 1 p, dus OA = OP ' - AP ' = p - 1 p = 1 p (1p)\n2 p 2 2 2\n- De oppervlakte van driehoek OAP is 1 ⋅ 1 p p ⋅ 2 = 1 p 3, dus de\n2 2 4\noppervlakte van driehoek OAP is anderhalf keer zo groot als de\noppervlakte van V 1\nVraag Antwoord Scores\nEen baan",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2018-2-q12",
+      "exam_id": "vwo-wiskunde-b-2018-2",
+      "question_number": 12,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "sin",
+        "cos"
+      ],
+      "group_title": "Een baan",
+      "intro_text": "Een punt beweegt voor 0  t 2 figuur 1\nvolgens de bewegingsvergelijkingen: y\n x t ( ) = cos( )sin(2 ) t t\n\n y t ( ) = cos( ) t\nDe baan van het bewegende punt is O x\nweergegeven in figuur 1.\nVoor t = 1  en t = 1 1  bevindt het bewegende\n2 2\npunt zich in O. Deze situatie laten we in de\ngehele opgave verder buiten beschouwing.\ntP is de positie van het bewegende punt op tijdstip t.\nEr geldt: de lijn door P en a P- is voor elke in deze situatie mogelijke a\nwaarde van a verticaal.",
+      "question_text": "Bewijs dat die lijn inderdaad verticaal is.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2018-2/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "cos ( π − a ) sin 2 ( ( π − a ) ) = cos ( π − a ) sin 2 ( π − 2 a ) = cos ( π − a ) ⋅− sin 2 ( a )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "cos ( π − a ) ⋅− sin 2 ( a ) = − cos ( ) a ⋅− sin 2 ( a ) = cos ( ) a ⋅ sin 2 ( a )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus de x-coördinaat van Pπ− is gelijk aan de x-coördinaat van a P (dus a de lijn door P en a Pπ− is verticaal) a",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- De lijn door P en a Pπ- is verticaal als de x-coördinaten van a P en a Pπ- a\ngelijk zijn 1\n- Er moet dus gelden dat cos ( π - a ) sin 2 ( ( π - a ) ) = cos ( ) a sin 2 ( a ) (1p)\n- - cos ( ) a ⋅- sin 2 ( a ) = cos ( ) a ⋅ sin 2 ( a ) en dus bevinden beide punten zich\nrecht boven elkaar, waarmee het gestelde bewezen is 1\nof\n- Er moet bewezen worden dat cos ( π - a ) sin 2 ( ( π - a ) ) = cos ( ) a sin 2 ( a ) (1p)\n- sin 2 ( ( π - a ) ) = sin 2 ( π - 2 a ) = - sin 2 ( a ) (1p)\n- Omdat cos ( π - a ) = - cos ( ) a geldt nu\ncos ( π - a ) ⋅ sin 2 ( ( π - a ) ) = - cos ( ) a ⋅- sin 2 ( a ) = cos ( ) a ⋅ sin 2 ( a ) en dus\nbevinden beide punten zich recht boven elkaar, waarmee het gestelde\nbewezen is 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2018-2-q13",
+      "exam_id": "vwo-wiskunde-b-2018-2",
+      "question_number": 13,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "tan"
+      ],
+      "group_title": "Een baan",
+      "intro_text": "Er zijn meerdere tijdstippen waarvoor geldt dat de afstand van tP tot de\nx-as twee keer zo groot is als de afstand van tP tot de y-as.",
+      "question_text": "Bereken exact het vierde tijdstip waarvoor dit het geval is.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er moet gelden 2 x t ⋅ ( ) = y t ( )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "2 cos ⋅ ( ) t sin 2 ( t ) = cos ( ) t geeft cos ( ) t = 0 of sin 2t ( ) = 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "cos ( ) t = 0 geeft t = 1 π of t = 1 1 π (en deze laten we buiten 2 2 beschouwing)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "sin 2t ( ) = 1 geeft 2t = 1 π + k ⋅π of 2t = 5 π + k ⋅π",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oplossing t = 11 π",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2\n2 6 6\n12\nOpmerkingen\n- Als gerekend is met x t ( ) = 2 ⋅ y t ( ) voor deze vraag maximaal\n2 scorepunten toekennen.\n- Als gerekend is met ( ) y t = 2 ⋅ x t ( ) voor deze vraag maximaal\n3 scorepunten toekennen.\n- Als gerekend is met ( ) x t = 2 ⋅ y t ( ) voor deze vraag maximaal\n1 scorepunt toekennen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2018-2-q14",
+      "exam_id": "vwo-wiskunde-b-2018-2",
+      "question_number": 14,
+      "subject": "Wiskunde B",
+      "topic": "Vectoren",
+      "subtopics": [
+        "vector",
+        "baan",
+        "snelheidsvector"
+      ],
+      "group_title": "Een baan",
+      "intro_text": "Voor iedere waarde van t kunnen de figuur 2\nsnelheidsvector v vanuit punt tP en y\n\nde vector OP t worden getekend.\n\nIn figuur 2 zijn punt tP, vector OP t en\nvector v getekend voor t = 3 .\n4\n  O x",
+      "question_text": "Bewijs dat voor t = 3  geldt: OP = v\n4 t\nPt",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2018-2/fig-p09-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er geldt voor t = 3 π: OP = =  2 ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "x' t ( ) = − sin ( ) t sin 2 ( t ) + cos ( ) t ⋅ 2cos 2 ( t )",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "y' t ( ) = − sin ( ) t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er geldt voor t = 3 π: 4  − sin ( 3 π ) sin 2 ( ⋅π + 3 ) 2cos ( 3 π ) cos 2 ( ⋅π 3 )   1    4 4 4 4  2 v = =  2  (en dus zijn  3   1   − sin ( π )  − 2  4   2   OP en v gelijk)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": " cos ( 3 π ) sin 2 ( ⋅π 3 )   1 \n  4 4  2\n4 t  3   1 \n cos ( π )  - 2\n 4   2 \nt\nOpmerking\nAls de product- en/of kettingregel niet of onjuist is toegepast, voor deze\nvraag maximaal 3 scorepunten toekennen.\nVraag Antwoord Scores\nBuiten een vierkant",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2018-2-q15",
+      "exam_id": "vwo-wiskunde-b-2018-2",
+      "question_number": 15,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "middelpunt",
+        "afstand"
+      ],
+      "group_title": "Buiten een vierkant",
+      "intro_text": "Gegeven is het vierkant OABC met O(0, 0), A(4, 0) en C(0, 4).\nHet snijpunt van OB en AC is het punt S.\nHet punt M(3, 2) is het middelpunt van een cirkel door A en B.\nDe punten F en G zijn de snijpunten van deze cirkel met CS\nrespectievelijk OS. Zie figuur 1.\nfiguur 1\nC B\nF\nM\nS\nG\nO A\nEr geldt: F is het midden van CS.",
+      "question_text": "Bewijs dat F inderdaad het midden is van CS.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2018-2/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een vergelijking van de cirkel is ( x − 3) 2 + ( y − 2) 2 = 5",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De lijn door A en C heeft vergelijking y = 4 − x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De cirkel snijden met deze lijn geeft x 2 − 5 x + 4 = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dan volgt ( x − 1)( x − 4) = 0 dus de x-coördinaat van F is 1 (want x =",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "geeft punt A) 1\n2 2\nof\n- (Omdat C (0, 4) en S (2, 2) geldt:) het midden van CS is het punt (1, 3) (1p)\n- De afstand tussen (1, 3) en (3, 2) is 5 (1p)\n- Ook geldt MA ( = MB ) = 5 (1p)\n- Dus (1, 3) ligt op de gegeven cirkel (1p)\n- Dus is F het midden van CS (1p)\nof\n- (Omdat C (0, 4) en S (2, 2) geldt:) het midden van CS is het punt (1, 3) (1p)\n- Een vergelijking van de cirkel is ( x - 3) 2 + ( y - 2) 2 = 5 (1p)\n- De lijn door A en C heeft vergelijking y = 4 - x (1p)\n- Omdat (1 3) - 2 + (3 - 2) 2 = 5 ligt (1, 3) op de cirkel (1p)\n- Omdat 3 = 4 1 - ligt (1, 3) op de lijn door A en C (en dus is F het midden\nvan CS) 1\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2018-2-q16",
+      "exam_id": "vwo-wiskunde-b-2018-2",
+      "question_number": 16,
+      "subject": "Wiskunde B",
+      "topic": "Integraalrekening",
+      "subtopics": [
+        "oppervlakte"
+      ],
+      "group_title": "Buiten een vierkant",
+      "intro_text": "Verder geldt: G is het midden van OS.\nIn figuur 2 zijn de cirkelsectoren BMF en GMA grijs gemaakt.\nfiguur 2\nC B\nF\nM\nS\nG\nO A\nDe oppervlakte van deze twee sectoren samen is gelijk aan de helft van\nde oppervlakte van de cirkel.",
+      "question_text": "Bewijs dit.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2018-2/fig-p10-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "MF MB ⋅ =   ⋅ = 0 dus ∠ ( MF MB , ) = 90 °",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "MG MA ⋅ =   ⋅  = 0 dus ∠ ( MG MA , ) = 90 °",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "∠ ( MF MB , ) + ∠ ( MG MA , ) = 90 °+ 90 ° = 180 ° (of: cirkelsector BMF is een kwart cirkel en cirkelsector GMA is een kwart cirkel), dus de oppervlakte van de twee sectoren samen is gelijk aan de helft van de oppervlakte van de cirkel",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "  - 2  1 \n 1  2\n  - 2  1  \n - 1  - 2 \n \nof\n \n- rc MB = 2 en rcFM = - dus rc 1 ⋅ rc = - en dus MB 1 ⊥ MF (1p)\n2 MB FM  \n- rc MA = - en 2 rcGM = 1 dus rc ⋅ rc = - en dus MA 1 ⊥ MG (1p)\n2 MA GM\n- Dan volgt: cirkelsector BMF is een kwart cirkel en cirkelsector GMA is\n \neen kwart cirkel (of: ∠ ( MF MB, ) + ∠ ( MG MA, ) = 90 °+ 90 ° = 180 ° ), dus\nde oppervlakte van de twee sectoren samen is gelijk aan de helft van de\noppervlakte van de cirkel 1\nof\n - 2  - 2 \n  ⋅ \n  1  - 1  3\n- cos( ( ∠ MF MG, )) = = (1p)\n - 2  - 2  5\n  ⋅ \n 1  - 1 \n 1 1 \n ⋅ \n  2 - 2  3\n- cos( ( ∠ MB MA, )) = = - (1p)\n 1 1  5\n ⋅ \n 2 - 2 \n \n- cos(180 °-α = - ) cos( ) α, dus ∠ ( MF MG, ) + ∠ ( MB MA, ) = 180 °, dus\nde oppervlakte van de twee sectoren samen is gelijk aan de helft van de\noppervlakte van de cirkel 1\nOpmerking\nWanneer de hoeken zijn benaderd voor deze vraag maximaal 2 scorepunten\ntoekennen.\n5 Aanleveren scores\nVerwerk de scores van alle kandidaten per examinator in de applicatie Wolf.\nAccordeer deze gegevens voor Cito uiterlijk op 25 juni.\neinde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": null
+}

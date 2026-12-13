@@ -1,0 +1,1095 @@
+{
+  "id": "vwo-natuurkunde-2018-1",
+  "subject": "Natuurkunde",
+  "year": 2018,
+  "period": 1,
+  "title": "VWO Natuurkunde 2018 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 1.3,
+  "max_points": 72,
+  "source_url": "https://www.examenblad.nl/2018/vwo/vakken/exacte-vakken/natuurkunde-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-natuurkunde-2018-1-q01",
+      "exam_id": "vwo-natuurkunde-2018-1",
+      "question_number": 1,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid"
+      ],
+      "group_title": "Uitrijden van een auto",
+      "intro_text": "Een auto (m = 1520 kg) rijdt met een snelheid van 33,3 m s- 1\n(= 120 km h- 1) over een vlakke weg bij windstil weer. Op t = 0 s trapt de\nbestuurder het koppelingspedaal in, zodat de motor niet meer met de\nwielen verbonden is. Nu ‘rijdt de auto uit’ en komt de auto een tijdje later\ntot stilstand. Het (v,t)-diagram van het uitrijden staat in figuur 1.\nfiguur 1\nv v v 40 40 40\n(m s-1) (m s-1) (m s-1)\n30 30 30\n20 20 20\n10 10 10\n0 0 0\n0 40 80 120 160 200\nt (s)\nDe uitrij-afstand is de afstand die de auto aflegt vanaf het moment dat het\nuitrijden begint tot het moment dat hij stilstaat. Figuur 1 staat vergroot op\nde uitwerkbijlage.",
+      "question_text": "Bepaal met behulp van de figuur op de uitwerkbijlage de uitrij-afstand.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2018-1/fig-p02-01.png",
+        "/exam-assets/vwo-natuurkunde-2018-1/fig-p02-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2018-1/worksheet-q01.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat de uitrij-afstand overeenkomt met de oppervlakte onder de grafiek",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "bepalen van de oppervlakte van t = 0 s tot t = 150 s",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: s = 1,8 km (met een marge van 0,2 km)\nvoorbeelden van een bepaling:\nmethode 1\nDe uitrij-afstand komt overeen met de oppervlakte onder de grafiek vanaf\nt = 0 s. Dit levert 18 hokjes.\nElk hokje komt overeen met 5 20 ⋅ = 100 m. Dus de uitrij-afstand is 1,8 km.\nof\nmethode 2\nVoor de uitrij-afstand geldt: s = v gem. t De gemiddelde snelheid is te bepalen\nuit de grafiek. Dit levert v = 12 ms. - 1\ngem\nDus voor de uitrij-afstand geldt: s = v gem t = 12 150 ⋅ = 1800 m = 1,8 km.\n- inzicht dat s = v gem t (1p)\n- bepalen van de gemiddelde snelheid tussen 10,7 ms- en 1 13,3 ms- 1 (1p)\n- completeren van de bepaling (1p)\nOpmerking\nAan een antwoord uitgaande van s = v begin t: geen scorepunten toekennen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-1-q02",
+      "exam_id": "vwo-natuurkunde-2018-1",
+      "question_number": 2,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "s-t"
+      ],
+      "group_title": "t = t + dt Frol = 76 k",
+      "intro_text": null,
+      "question_text": "Leid de eenheid van de evenredigheidsconstante k af in basiseenheden\n(grondeenheden) van het SI, zoals ze staan in BiNaS-tabel 3A en\nScienceData-tabel 1.3a.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat N = kg m s− 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van het antwoord",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nUitgaande van de formule F = k · v2, geeft dat voor de eenheid van k:\n[ ] F N kg ms - 2\n[ ] k = = = = kg m - 1.\n v 2  (ms - 1 2 ) (ms - 1 2 )\n \nOpmerkingen\n- Als de kandidaat de formule Flucht = k · v2 gelijkstelt aan de formule\nF = 1 ρ C Av 2: niet aanrekenen.\nw,l 2 w\n- De kandidaat hoeft de notatie met de vierkante haken niet te gebruiken.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-1-q03",
+      "exam_id": "vwo-natuurkunde-2018-1",
+      "question_number": 3,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid"
+      ],
+      "group_title": "t = t + dt Frol = 76 k",
+      "intro_text": "De resultaten van dit model zijn weergegeven in figuur 3.\nIn figuur 3 staat ook de grafiek van figuur 1.\nfiguur 3\nv v v 40 40 40\n(m s-1) (m s-1) (m s-1)\n35 35 35\n30 30 30\n25 25 25\n20 20 20\n15 15 15\n10 10 10\n5 5 5\n0 0 0\n-20 0 20 40 60 80 100 120 140 160 180 200\nLegenda: t (s)\n= gemeten\n= modelbereking\nDe waarden van de parameters k en Frol zijn nog niet goed gekozen,\nzodat de grafiek met de resultaten van het model niet goed overeenkomt\nmet de gemeten grafiek van figuur 1.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Leg uit of de startwaarde van k groter of kleiner gekozen moet worden\nom de waarden wel goed overeen te laten komen.\n- Leg uit of de startwaarde van Frol groter of kleiner gekozen moet\nworden om de waarden wel goed overeen te laten komen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2018-1/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat bij hoge snelheid het effect van k het grootst is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie voor k",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat bij lage snelheid het effect van Frol het grootst is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie voor Frol",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeelden van een antwoord:\nmethode 1\n- Bij hoge snelheid is de invloed van (Flucht en dus van) k het grootst.\nWe zien in de uitkomst van het model dat de (v,t)-grafiek in het begin te\nsnel daalt in vergelijking met de meetwaarden. Dat betekent dat de\nweerstandskracht in het model bij hoge snelheid te groot is. De\nstartwaarde van k moet dus kleiner gekozen worden.\n- Bij lage snelheid is de invloed van Frol het grootst. De helling van de\n(v,t)-grafiek volgens het model is niet groot genoeg. De startwaarde van\nFrol moet dus groter gekozen worden.\nof\nVraag Antwoord Scores\nmethode 2\n- De invloed van (Flucht en dus van) k is het grootst bij hoge snelheid.\nWe zien in de uitkomst van het model dat de (v,t)-grafiek in het begin te\nsnel daalt in vergelijking met de meetwaarden. Dat betekent dat de\nweerstandskracht in het model bij hoge snelheid te groot is. De\nstartwaarde van k moet dus kleiner gekozen worden.\n- Frol bepaalt het verloop van het laatste deel van de grafiek als de\nsnelheid klein is. De helling van de (v,t)-grafiek volgens het model is\nniet groot genoeg. De startwaarde van Frol moet dus groter gekozen\nworden.\n- constatering dat de helling bij hoge snelheid te groot is en bij lage\nsnelheid niet groot genoeg is 1\n- inzicht dat het effect van k bij hoge snelheid het grootst is en dat het\neffect van Frol bij lage snelheid het grootst is 1\n- consequente conclusie voor k (1p)\n- consequente conclusie voor Frol (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-1-q04",
+      "exam_id": "vwo-natuurkunde-2018-1",
+      "question_number": 4,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "drachten"
+      ],
+      "group_title": "t = t + dt Frol = 76 k",
+      "intro_text": "Het model van figuur 2 kan worden uitgebreid om ook de uitrij-afstand te\nberekenen, waarbij het model stopt als de uitrij-afstand bereikt is.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Beschrijf welke modelregel(s) moet(en) worden toegevoegd.\n- Beschrijf welke stopvoorwaarde moet worden toegevoegd.\nMet de nieuwe, aangepaste startwaarden voor k en Frol past de uitkomst\nvan het model wel bij de metingen.\nFiguur 4 laat een deel van de (v,t)-grafiek zien die het aangepaste model\ngeeft. Figuur 4 staat ook op de uitwerkbijlage.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "toevoegen van modelregel(s) voor x (en dx)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat het model moet stoppen bij v ≤ 0",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- Beschrijven van toe te voegen modelregels voor x ( en dx)\nbijvoorbeeld: x = x + dx en dx = v · dt\n- Beschrijven van de stopvoorwaarde\nbijvoorbeeld: als v ≤ 0 dan stop eindals\nOpmerkingen\n- De formulering van de antwoorden hoeft niet volgens de afspraken van\neen computermodel te zijn.\n- De beschrijving hoeft geen modelregel te zijn.\n- De beschrijving mag ook een aanvulling van het grafisch model zijn.\n- Bij het laatste scorepunt v < 0 goed rekenen.\n- Bij het laatste scorepunt v = 0 niet goed rekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-1-q05",
+      "exam_id": "vwo-natuurkunde-2018-1",
+      "question_number": 5,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "vermogen"
+      ],
+      "group_title": "t = t + dt Frol = 76 k",
+      "intro_text": "figuur 4\n29 29 29\nv v v\n(m s-1) (m s-1) (m s-1)\n28 28 28\n27 27 27\n26 26 26\n25 25 25\n24 24 24\n23 23 23\n22 22 22\n0 0 0\n0 11 13 15 17 19 21 23 25\nt (s)\nUit deze figuur is het vermogen te bepalen dat de auto moet leveren om\nmet een bepaalde constante snelheid te rijden.",
+      "question_text": "Bepaal met behulp van de figuur op de uitwerkbijlage het vermogen dat\nde motor moet leveren bij een constante snelheid van 25 ms- 1\n( 90 kmh = - 1 ).",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2018-1/fig-p04-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2018-1/worksheet-q05.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat bij constante snelheid geldt: F motor = F weerstand",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van F res = ma",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "tekenen van de raaklijn en gebruik van a = ∆",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van P = Fv",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: P = 1,8 10 W ⋅ 4 = 18 kW (met een marge van 2 kW)\nmotor\nvoorbeeld van een bepaling:\nEen constante snelheid betekent: F motor = F weerstand.\nDe waarde van F weerstand is te bepalen uit figuur 4.\nIn de situatie van figuur 4 geldt: F res = F weerstand.\n∆ v 1\nEr geldt: F res = ma, met a = ∆ in de grafiek bij een snelheid van 25 ms-.\nt\n∆ v 26,8 - 22,0 - 2\nDit levert: a = = = 0,462 ms.\n∆ t 21,4 11,0 -\nDus geldt: F motor = F weerstand = 1520 0,462 ⋅ = 702 N.\nDus geldt voor het vermogen:\nP = F v = 702 25 ⋅ = 1,8 10 W ⋅ 4 = 18 kW.\nmotor motor\n∆ v\nt\nOpmerkingen\n- Het eerste inzicht mag impliciet getoond worden.\n- Aflezen over de scheurlijn: niet aanrekenen.\nVraag Antwoord Scores\nWater uit de ruimte",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-1-q06",
+      "exam_id": "vwo-natuurkunde-2018-1",
+      "question_number": 6,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "energie",
+        "kinetisch"
+      ],
+      "group_title": "een temperatuur van 10 K is",
+      "intro_text": "gevormd.\nEen komeet met een massa van 12 10 kg × 3 beweegt op een hoogte van\n100 km boven het aardoppervlak met een snelheid van 50 km s- 1 richting\nde aarde.\nBij aankomst op de aarde is de massa van de komeet afgenomen tot\n6,0 10 kg. × 3 Het totaal van de kinetische energie en de gravitatie-energie is\ndan nog slechts 0,20% van de oorspronkelijke totale energie.\n(Het verschil in gravitatie-energie ten opzichte van de zon is bij deze\novergang verwaarloosbaar.)",
+      "question_text": "Bereken met welke snelheid de komeet op de aarde aankomt.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2018-1/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat E tot = E k + E g",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van E k = mv en van E g = − G",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "opzoeken van M en Raarde",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van de factor 0,0020",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: v = 1,2 10 ms ⋅ 4 - 1\nvoorbeeld van een berekening:\nVoor de totale energie geldt: E tot = E k + E g.\n1 2 mM\nDus geldt: E tot verweg = mv - G =\n2 r\n2 6,67 10 ⋅ - 11 ⋅ 12,0 10 ⋅ 3 ⋅ 5,972 10 ⋅ 24\n1 ⋅ 1,2 10 ⋅ 4 ⋅ ( 5,0 10 ⋅ 4 ) - =\n2 6,371 10 ⋅ 6 + 0,100 10 ⋅ 6\n1,5 10 ⋅ 13 - 7,39 10 =1,43 10 J. ⋅ 11 ⋅ 13\nOp aarde geldt dan: E = 0,0020 1,43 10 ⋅ ⋅ 13 = 2,85 10 ⋅ 10 J.\ntot Aarde\nVoor de totale energie geldt: E tot Aarde = E k + E g.\n10 1 2 mM\nDus geldt: 2,85 10 ⋅ = mv - G R.\n2\naarde\nInvullen levert: 2,85 10 ⋅ 10 =\n6,67 10 ⋅ - 11 ⋅ 6,0 10 ⋅ 3 ⋅ 5,972 10 ⋅ 24\n1 ⋅ 6,0 10 ⋅ 3 ⋅ v 2 -.\n2 6,371 10 ⋅ 6\nDit levert: v = 1,2 10 m s. ⋅ 4 - 1\n1 2 mM\n2 r\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-1-q07",
+      "exam_id": "vwo-natuurkunde-2018-1",
+      "question_number": 7,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "straling"
+      ],
+      "group_title": "een temperatuur van 10 K is",
+      "intro_text": "Een komeet zendt IR-straling uit. Het spectrum daarvan bestaat uit een\ndeel met lijnen en een continu deel. Uit het spectrum kan men meer te\nweten komen over de temperatuur en de chemische samenstelling van de\nkomeet.\nOp de uitwerkbijlage staat een tabel.",
+      "question_text": "Geef in de tabel op de uitwerkbijlage met een kruisje voor elk deel van het\nspectrum aan, of daarmee de chemische samenstelling of de temperatuur\nvan de komeet te bepalen is, of geen van beide.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2018-1/worksheet-q07.png",
+      "rubric": [
+        {
+          "criterion": "antwoord:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "antwoord:\ndeel van het chemische temperatuur geen van\nspectrum samenstelling van de komeet beide\nvan de komeet\nlijnen X\ncontinu X\nper juiste rij 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-1-q08",
+      "exam_id": "vwo-natuurkunde-2018-1",
+      "question_number": 8,
+      "subject": "Natuurkunde",
+      "topic": "Quantumwereld & Relativiteit",
+      "subtopics": [
+        "quantum",
+        "waterstof"
+      ],
+      "group_title": "een temperatuur van 10 K is",
+      "intro_text": "Uit spectroscopische analyses van een aantal kometen en planetoïden\nblijkt dat deze water bevatten met dezelfde isotopenverhouding van\nwaterstof (1 1H ) en deuterium ( 2 D = 2 H ) als op aarde.\n1 1\nMen neemt aan dat water gevormd is in ‘interstellaire wolken’ bij een\ntemperatuur van 10 K. Eén van de reacties voor watervorming is:\n(1) OH + H  H O + H\n2 2\nDeze reactie vindt plaats aan figuur 1\nhet oppervlak van E\nmicroscopische stofdeeltjes (eV)\nwaarbij ijsmantels om de\nstofdeeltjes worden gevormd. Ea = 0,18 eV\nZoals bij veel reacties moet ook\nbij deze reactie een\nOH + H2\nactiveringsenergie Ea 0\noverwonnen worden. a = 0,10 nm\nZie figuur 1.\nH2O + H\nOver deze reactie zijn twee\ntheorieën opgesteld.\n- theorie 1\nDe activeringsenergie Ea wordt geleverd door de thermische energie\nvan de betrokken deeltjes. Bij 2100 K hebben de deeltjes een\ngemiddelde thermische energie van 0,18 eV.\n- theorie 2\nDe energiebarrière wordt doorbroken door het quantum-tunneleffect.\nover theorie 1\nDe waarschijnlijkheid W dat de reactie optreedt volgens theorie 1 is alleen\nafhankelijk van de temperatuur T. In figuur 2 is deze waarschijnlijkheid W\nweergegeven als functie van 1\nT\nfiguur 2\n1 (K-1)\nT\n0 0,02 0,04 0,06 0,08 0,10 0,12\n1\n10-20\n10-40\n10-60\n10-80\nW\n10-100",
+      "question_text": "Voer de volgende opdrachten uit:\n- Bepaal met behulp van figuur 2 de verhouding van de waarden van W\nbij 10 K en bij 2100 K.\n- Leg hiermee uit dat theorie 1 geen goede verklaring geeft voor het\nontstaan van water bij 10 K.\nover theorie 2\nAls een H2-deeltje en een OH-deeltje zich voldoende dicht bij elkaar aan\nhet oppervlak van een vast stofdeeltje bevinden, kan er een reactie door\nhet quantum-tunneleffect plaatsvinden. In deze reactie ‘verhuist’ een\nH-atoom van het H2-deeltje naar het OH-deeltje, over een afstand\na = 10 - 10 m.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2018-1/fig-p06-01.png",
+        "/exam-assets/vwo-natuurkunde-2018-1/fig-p06-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "aflezen van W bij T = 10 K (tussen 10 − 88 en 10 −) 92",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "aflezen van W bij T = 2100 K (tussen 10 en 10 − 2 + ) 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- Bij 10 K is T - gelijk aan 0,1: de waarschijnlijkheid W is dus 1 10 - 90.\nBij 2100 K is T - gelijk aan 0,0005: de waarschijnlijkheid W is dan te 1\nschatten als 1.\nDe verhouding tussen de twee waarden van W is dus 10 90 (of 10- 90 ).\n- Dus de kans is (in verhouding) zo klein dat theorie 1 geen goede\nverklaring geeft voor het ontstaan van water bij 10 K.\nOpmerking\nBij deze vraag hoeft geen rekening gehouden te worden met significantie.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-1-q09",
+      "exam_id": "vwo-natuurkunde-2018-1",
+      "question_number": 9,
+      "subject": "Natuurkunde",
+      "topic": "Astrofysica",
+      "subtopics": [
+        "planck",
+        "temperatuur"
+      ],
+      "group_title": "een temperatuur van 10 K is",
+      "intro_text": "Voor deeltjes met een massa m geldt voor de debroglie-golflengte λ in een\nomgeving met temperatuur T:\nh\n=\n2  mk T\nB\nHierin is:\n- kB de constante van Boltzmann;\n- h de constante van Planck.",
+      "question_text": "Leg met behulp van deze formule en met figuur 1 uit of er onder deze\nomstandigheden een redelijke kans is op het quantum-tunneleffect.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van de formule voor λ en opzoeken van h en kB",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "vergelijken van λ met a en consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nVoor de debroglie-golflengte geldt:\nh 6,63 10 ⋅ - 34\nλ = = = 5,5 10 ⋅ - 10 m.\n2 π mk T 2 π⋅ 1,67 10 ⋅ - 27 ⋅ 1,38 10 ⋅ - 23 ⋅ 10\nB\nDeze is in de orde van grootte van / groter dan de breedte a, dus er is een\nbehoorlijke kans op het quantum-tunneleffect.\nOpmerkingen\n- Bij deze vraag hoeft geen rekening gehouden te worden met\nsignificantie.\n- Als de eenheid m niet genoteerd is: niet aanrekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-1-q10",
+      "exam_id": "vwo-natuurkunde-2018-1",
+      "question_number": 10,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "energie",
+        "massa"
+      ],
+      "group_title": "een temperatuur van 10 K is",
+      "intro_text": "Wetenschappers onderzoeken deze reactie in een laboratorium. Ze\nvervangen daarbij alle waterstofkernen (1 1H ) door deuteriumkernen\n( 2 D = 2 H ). Dit levert de volgende reactie:\n1 1\n(2) OD + D  D O + D\n2 2\nVoor reactie (2) zijn de hoogte en de breedte van de energiebarrière gelijk\naan die van reactie (1), zoals weergegeven in figuur 1. Maar reactie (2)\nheeft een andere kans op het quantum-tunneleffect dan reactie (1).",
+      "question_text": "Leg uit of de kans dat het quantum-tunneleffect optreedt met\ndeuteriumkernen groter of kleiner is dan met waterstofkernen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de massa van het tunnelende deeltje groter wordt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een uitleg:\nBij vervanging van H door D neemt de massa van het tunnelende deeltje\ntoe. Hier uit volgt (bijvoorbeeld door gebruik te maken van de formule) dat\nde kans op het quantum-tunneleffect kleiner wordt.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-1-q11",
+      "exam_id": "vwo-natuurkunde-2018-1",
+      "question_number": 11,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "energie"
+      ],
+      "group_title": "een temperatuur van 10 K is",
+      "intro_text": "Tim heeft moeite met theorie 2. Hij zegt: “In figuur 1 blijven de hoogte en\nbreedte van de energiebarrière constant, dus je kunt net zo makkelijk\n‘terug-tunnelen’ en dan wordt het water weer even snel afgebroken.”",
+      "question_text": "Leg uit of Tim gelijk heeft.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "constateren dat vanaf de andere kant de energiebarrière hoger is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nTim heeft geen gelijk. Vanaf de rechterkant is de energiebarrière hoger.\nDe kans op de omgekeerde reactie (van rechts naar links) is dus kleiner.\nOpmerking\nAan een redenering die stelt dat bij tunneling energie verloren gaat, geen\nscorepunten toekennen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-1-q12",
+      "exam_id": "vwo-natuurkunde-2018-1",
+      "question_number": 12,
+      "subject": "Natuurkunde",
+      "topic": "Astrofysica",
+      "subtopics": [
+        "planeet",
+        "temperatuur"
+      ],
+      "group_title": "een temperatuur van 10 K is",
+      "intro_text": "Water maakt leven op een planeet mogelijk. In tabel 32H van BiNaS en in\ntabel 3.1a van ScienceData wordt het verband gegeven tussen de\ntemperatuur van het heelal en de tijd sinds de oerknal.\nEwine stelt dat het heelal oud genoeg moet zijn voor het vormen van\nwater volgens theorie 2.",
+      "question_text": "Leg uit dat Ewine gelijk heeft.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat voor het quantum-tunneleffect de temperatuur laag genoeg moet zijn",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht in het verband tussen de temperatuur en de leeftijd van het heelal",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nVoor watervorming volgens theorie 2 moet de temperatuur laag (genoeg)\nzijn en moet het heelal dus koud zijn. Uit de tabel blijkt dat het lange tijd\nduurde voor de temperatuur van het heelal laag genoeg was.\n(Dus Ewine heeft gelijk.)\nElektrische tandenborstel",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-1-q13",
+      "exam_id": "vwo-natuurkunde-2018-1",
+      "question_number": 13,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "frequentie",
+        "golflengte",
+        "staand"
+      ],
+      "group_title": "Elektrische tandenborstel",
+      "intro_text": "Figuur 1 is een foto van een elektrische tandenborstel. figuur 1\nHierin is een trilmechanisme verwerkt. Ludo wil de\nfrequentie waarmee dit trilmechanisme trilt bepalen. Hij\nbouwt hiertoe de opstelling zoals weergegeven in figuur 2.\nDe tandenborstel is hier in een statief geklemd en het\nborsteltje is verwijderd. Aan het trillende deel van het\napparaat is een koord bevestigd, dat over een katrol is\ngelegd en strak wordt gehouden door het gewicht van een\naantal blokjes met een totale massa m.\nAls Ludo de tandenborstel aanzet, kan er een staande golf\nontstaan in het koord.\nfiguur 2\nLudo bepaalt voor een aantal waarden van m steeds de lengte L en het\naantal buiken n. L is de afstand van de tandenborstel tot de katrol.\nZijn meetresultaten staan in de tabel hieronder.\nm (kg) L (m) n\n0,100 1,26 9\n0,200 1,50 6\n0,300 1,44 5\n0,400 1,62 5\n0,500 1,43 4\nVan de meetresultaten maakt Ludo de grafiek van figuur 3, waarin hij de\ngolflengte λ uitzet tegen de spankracht F in het koord.",
+      "question_text": "Voer de volgende opdrachten uit: figuur 3\n- Laat met een berekening zien dat de 0,8\nwaarden van de eerste meting λ\n(m)\n(m = 0,100 kg) juist in de grafiek zijn 0,6\ngezet.\n- Geef aan hoe uit de grafiek volgt dat er 0,4\ngeen recht evenredig verband is tussen\nde golflengte en de spankracht. 0,2",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2018-1/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat voor de eerste meting geldt: L = λ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekeningen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de grafiek geen rechte lijn is / niet door de oorsprong gaat",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- Voor de eerste meting geldt: L = 9. λ\n2\n2 2 1,26\nDus geldt: λ = L = ⋅ = 0,28 m.\n9 9\nVoor een spankracht geldt: F = F z = mg = 0,100 9,81 ⋅ = 0,981 N.\n(Deze waarden zijn juist in de grafiek gezet.)\n- Een recht evenredig verband wordt in een grafiek weergegeven als een\nrechte lijn door de oorsprong. In dit geval is hiervan geen sprake.\n9\n2\nOpmerkingen\n- Bij deze vraag hoeft geen rekening gehouden te worden met\nsignificantie.\n- Bij deze vraag hoeven de eenheden niet genoemd te worden.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-1-q14",
+      "exam_id": "vwo-natuurkunde-2018-1",
+      "question_number": 14,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "massa"
+      ],
+      "group_title": "Elektrische tandenborstel",
+      "intro_text": "Voor de voortplantingssnelheid van een 0\n0 1 2 3 4 5\ntransversale golf in een koord geldt: F (N)\nfiguur 4\nF 0,6\nv = λ2\n (m2)\n 0,5\nHierin is: 0,4\n- v de voortplantingssnelheid (in m s- 1);\n- F de spankracht (in N); 0,3\n-  de lineaire massadichtheid van het\nkoord (in kg m- 1). 0,2\nVoor de verdere verwerking van zijn 0,1\nmeetresultaten maakt Ludo een grafiek\n2 0\nwaarbij hij  uitzet tegen de spankracht 0 1 2 3 4 5\nF. Daarna trekt hij een rechte lijn, die zo F (N)\ngoed mogelijk door de punten gaat. Het resultaat is in figuur 4\nweergegeven. Met behulp van de rechte lijn bepaalt hij de frequentie van\nhet trilmechanisme van de elektrische tandenborstel.",
+      "question_text": "Waarom is het nauwkeuriger om de rechte lijn te gebruiken dan één van\nde meetpunten?",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2018-1/fig-p09-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "voorbeeld van een antwoord:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDoor een rechte lijn door de punten te trekken, worden de fouten in de\nmeetpunten uitgemiddeld.\nOpmerking\nHet antwoord ‘Minder kans op meetfouten’, niet goed rekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-1-q15",
+      "exam_id": "vwo-natuurkunde-2018-1",
+      "question_number": 15,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "massa"
+      ],
+      "group_title": "Elektrische tandenborstel",
+      "intro_text": "Het koord heeft een lineaire massadichtheid van 1,24 × 10- 4 kg m- 1.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Leid onder andere met de gegeven formule af, dat de steilheid van de\n2 1\n( , F ) -grafiek gelijk is aan.\nf 2\n\n- Bepaal met behulp van deze steilheid de frequentie van het\ntrilmechanisme van de elektrische tandenborstel die uit deze metingen\nvolgt.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat v = λ f =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de afleiding",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "bepalen van de steilheid van de lijn in de grafiek",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: f = 2,8 10 Hz ⋅ 2 (met een marge van 0,1 10 Hz ⋅ 2 )\nvoorbeeld van een bepaling:\nF\n- Er geldt: v = λ f met v =.\nρ \nF 2 2 F\nInvullen levert: λ f =, dus λ f =.\nρ ρ \n\n2 F 2 1\nOmschrijven levert: λ = of λ = F.\nρ f 2 ρ f 2\n \n1\nDe steilheid van de lijn komt dus overeen met.\nρ f 2\n0,53 2 - 1\n- De steilheid bedraagt: = 0,106 (m N ).\n5,0\n1 1 2\nDus geldt: f = = = 2,8 10 Hz. ⋅\n0,106 ⋅ ρ 0,106 1,24 10 ⋅ ⋅ - 4\n\nF\nρ \nOpmerkingen\n- Als de kandidaat een getekend punt neemt om de steilheid te bepalen,\nanders dan het punt bij 4 N, maximaal 3 scorepunten toekennen.\n- Als de kandidaat de steilheid bepaalt met één punt op de lijn: uiteraard\ngoed rekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-1-q16",
+      "exam_id": "vwo-natuurkunde-2018-1",
+      "question_number": 16,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "frequentie"
+      ],
+      "group_title": "Elektrische tandenborstel",
+      "intro_text": "Ludo wil bij dezelfde frequentie minder knopen en buiken laten ontstaan in\ndit koord.",
+      "question_text": "Noem twee grootheden die Ludo daartoe kan aanpassen en geef van\nbeide grootheden apart aan of die groter of kleiner moeten worden.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "voorbeeld van een antwoord:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- m groter maken;\n- L kleiner maken.\nper aanpassing 1\nOpmerking\nAls de kandidaat F noemt in plaats van m: niet aanrekenen.\nVraag Antwoord Scores\nMRI (Magnetic Resonance Imaging)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-1-q17",
+      "exam_id": "vwo-natuurkunde-2018-1",
+      "question_number": 17,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "magnetisch",
+        "veld"
+      ],
+      "group_title": "MRI (Magnetic Resonance Imaging)",
+      "intro_text": "Een MRI-scanner kan 3D-beelden van het inwendige van een patiënt\nmaken. Daarbij wordt gebruikgemaakt van een sterk magnetisch veld B en\nvan radiogolven. Zie figuur 1 voor een opengewerkte afbeelding van een\nMRI-scanner.\nfiguur 1",
+      "question_text": "Leg uit dat een MRI-scan veiliger is voor de patiënt dan een CT-scan.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2018-1/fig-p11-01.png",
+        "/exam-assets/vwo-natuurkunde-2018-1/fig-p11-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat een CT-scan gebruikmaakt van ioniserende straling en een MRI-scan niet",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat ioniserende straling gevaar kan opleveren voor de patiënt",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nEen CT-scan wordt met behulp van ioniserende straling gemaakt. Dit geeft\nverhoogde gezondheidsrisico’s. (Magneetvelden en radiogolven hebben\ngeen ioniserende werking. Dus is een MRI-scan veiliger dan een CT-scan.)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-1-q18",
+      "exam_id": "vwo-natuurkunde-2018-1",
+      "question_number": 18,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "straling",
+        "kern",
+        "foton"
+      ],
+      "group_title": "MRI (Magnetic Resonance Imaging)",
+      "intro_text": "De waterstofkernen (protonen) in het lichaam van een patiënt gedragen\nzich als kleine magneetjes. Deze richten zich als er een magnetisch veld\nBMRI wordt aangelegd. De waterstofkernen kunnen dan in dezelfde\nrichting als BMRI staan (parallel) of tegengesteld aan BMRI (antiparallel).\nDe waterstofkernen parallel aan BMRI bevinden zich in een lager\nenergieniveau dan de kernen antiparallel aan BMRI. In het lage\nenergieniveau zitten meer waterstofkernen dan in het hoge energieniveau.\nBij een sterker magnetisch veld is er een groter overschot aan\nwaterstofkernen in het lage energieniveau.\nDit is schematisch weergegeven in figuur 2.\nfiguur 2\nLegenda:\nparallel aan BMRI\nEnergie\nantiparallel aan BMRI\nBMRI = 0,0 T\nBMRI = 2,5 T\nBMRI = 5,0 T\nVoor het energieverschil tussen de waterstofkernen die parallel aan BMRI\nen de waterstofkernen die antiparallel aan BMRI staan, geldt:\n E =  hB\nMRI\nHierin is:\n-  een constante die voor waterstof gelijk is aan: 42,57 MHz T- 1;\n- h de constante van Planck in J s;\n- BMRI de sterkte van het magnetisch veld in T.\nEr wordt nu een RF-puls (Radio Frequente puls, puls van radiostraling)\nnaar de patiënt gezonden met fotonen die precies de energie ΔE hebben\ndie nodig is om de waterstofkernen in het hoge energieniveau te brengen.",
+      "question_text": "Bereken de frequentie die de RF-puls moet hebben bij een magnetisch\nveld van 5,0 T.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat ∆ E = hf",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: f = 2,1 10 Hz ⋅ 8\nvoorbeeld van een berekening:\nEr geldt: ∆ E = hf. Invullen geeft: hf = γ hB MRI.\nDit levert: f = γ B = 42,57 10 ⋅ 6 ⋅ 5,0 = 212,9 MHz = 2,1 10 Hz. ⋅ 8\nMRI",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-1-q19",
+      "exam_id": "vwo-natuurkunde-2018-1",
+      "question_number": 19,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "magnetisch",
+        "spoel",
+        "veld"
+      ],
+      "group_title": "MRI (Magnetic Resonance Imaging)",
+      "intro_text": "Het magnetisch veld BMRI bestaat uit een constant magnetisch veld B0 en\nhet zogenaamde gradiëntveld Bg. Bg heeft dezelfde richting als B0 of is\ntegengesteld aan B0 en is niet op elke plaats even sterk.\nEr geldt: B = B + B g.\nMRI 0\nHet gradiëntveld Bg wordt opgewekt door stroom te sturen door twee\nspoelen. Zie figuur 3 voor een schematische weergave. Figuur 3 staat ook\nop de uitwerkbijlage.\nfiguur 3\ngradiëntspoelen\nB0\nP Q R S\nOp een bepaald moment stelt men het gradiëntveld in figuur 3 zodanig in\ndat het totale magnetisch veld BMRI bij het hoofd van de patiënt minder\nsterk is dan B0 en bij de voeten sterker is dan B0.",
+      "question_text": "Geef in de figuur op de uitwerkbijlage voor elke gradiëntspoel aan:\n- de richting van het magnetisch veld dat het gradiëntveld levert;\n- de richting van de stroom;\n- de polariteit van de aansluitingen (plus of min bij P, Q, R en S).\nIn figuur 4 staat het verloop op een bepaald moment van het totale\nmagnetisch veld BMRI schematisch weergegeven. De patiënt blijft op\ndezelfde plaats liggen. Figuur 4 staat ook op de uitwerkbijlage.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2018-1/fig-p12-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2018-1/worksheet-q19.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat het magneetveld bij het hoofd tegengesteld is aan B0 / dat het magneetveld bij de voeten gelijk gericht is aan B0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequent de stroomrichting in de spoelen aangegeven (volgend uit de richtingsregel)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente tekens bij de polen P, Q, R en S",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-1-q20",
+      "exam_id": "vwo-natuurkunde-2018-1",
+      "question_number": 20,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "magnetisch",
+        "veld"
+      ],
+      "group_title": "MRI (Magnetic Resonance Imaging)",
+      "intro_text": "figuur 4\nB (T)\nBMRI\nB0\n∆B\nx (m)\n∆x\nDe RF-puls heeft een vaste frequentie zoals in vraag 18 berekend en een\nvaste bandbreedte. Door deze vaste bandbreedte worden waterstofkernen\nin een gebiedje ΔB naar het hoge energieniveau gebracht.\nHierdoor worden fotonen geabsorbeerd en even later geëmitteerd door\nwaterstofkernen uit een plakje Δx.\nDe plaats in het lichaam en de dikte van het plakje Δx zijn in te stellen\ndoor het gradiëntveld Bg te variëren. Het veld B0 blijft daarbij constant.\nMen verandert het gradiëntveld Bg zodat het plakje Δx dunner wordt en bij\nhet hoofd van de patiënt komt te liggen.",
+      "question_text": "Teken in de figuur op de uitwerkbijlage hoe BMRI daartoe nu verloopt.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2018-1/fig-p13-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2018-1/worksheet-q20.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat het magnetisch veld steiler moet lopen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de waarde van het magnetisch veld bij het hoofd groter moet zijn",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Het magnetisch veld moet steiler lopen en de waarde van het magnetisch\nveld moet bij het hoofd groter zijn.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-1-q21",
+      "exam_id": "vwo-natuurkunde-2018-1",
+      "question_number": 21,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "energie"
+      ],
+      "group_title": "MRI (Magnetic Resonance Imaging)",
+      "intro_text": "Na het uitschakelen van de RF-puls figuur 5\nzenden de waterstofkernen\ngedurende een aantal milliseconden\neen signaal uit. Weefsels met veel\nwaterstofkernen geven een signaal\nmet een hoge intensiteit en zijn het\nwitst op een MRI-beeld. Zie figuur 5.\nHersenweefsel heeft ongeveer 80%\nvan de waterstofkernendichtheid van\nwater. Andere weefsels hebben een\nkleinere waterstofkernendichtheid.",
+      "question_text": "Leg uit of er bij de pijl in figuur 5\nhersenweefsel zit of ander weefsel.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2018-1/fig-p13-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "constateren dat het aangegeven gebied het witst is en dat het signaal een hoge intensiteit heeft",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "constateren dat in dat gebied veel waterstofkernen zitten en dat het dus hersenweefsel is",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nHet gebied bij de pijl is wit en geeft dus een signaal met hoge intensiteit.\nDaar zitten dus relatief veel waterstofkernen. Hersenweefsel bevat meer\nwaterstofkernen dan ander weefsel. Dus bevat het aangegeven gebied\nhersenweefsel.\nEnergievoorziening voor een weerstation\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 21 moeten altijd 2 scorepunten worden toegekend, ongeacht of er wel of geen antwoord gegeven is, en ongeacht het gegeven antwoord. Toelichting: - Het woord ‘witst’ is niet gelukkig gekozen, het gaat om grijstinten. - Er bevindt zich naast hersenweefsel en ander weefsel ook nog materiaal op de foto dat nog lichter opkleurt dan waar de pijl naar wijst. NB a. Als het werk al naar de tweede corrector is gezonden, past de tweede corrector deze aanvulling op het correctievoorschrift toe in zowel de eigen toegekende scores als in de door de eerste corrector toegekende scores en meldt deze w",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-1-q22",
+      "exam_id": "vwo-natuurkunde-2018-1",
+      "question_number": 22,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "energie",
+        "vermogen"
+      ],
+      "group_title": "Energievoorziening voor een weerstation",
+      "intro_text": "Een afgelegen weerstation is gedurende het hele jaar vierentwintig uur\nper dag in bedrijf. De installatie wordt van energie voorzien door een\n12-volts-accu.\nHet elektrisch vermogen van de installatie varieert sterk en bedraagt\ngemiddeld 2,3 W.\nEen volledig opgeladen accu heeft een capaciteit van 75 Ah. (Dit houdt in\ndat de volledig opgeladen accu gedurende 1,0 uur een stroom van 75 A\nkan leveren, of gedurende 3,0 uur een stroom van 25 A, enzovoorts.)\nDeze accu voldoet niet om de installatie één jaar te laten werken.",
+      "question_text": "Bereken het aantal volledig opgeladen accu’s dat in één jaar nodig zou\nzijn als ze niet tussentijds worden opgeladen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van P = UI",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat nC = It",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: n = 23\nvoorbeelden van een berekening:\nmethode 1\nP 2,3\nEr geldt: P = UI. Dit levert: I = = = 0,192 A.\nU 12\nOok geldt: C = It. Invullen levert: 75 n = 0,192 365 24 ⋅ ⋅ = 22,4.\n(Er zijn dus 23 accu’s nodig.)\nof\nVraag Antwoord Scores\nmethode 2\nVoor de energie geldt: E = UIt = UC.\nEen capaciteit van 75 Ah bij een spanning van 12 V komt dus overeen met\neen energie van: E = 75 3600 12 ⋅ ⋅ = 3,24 10 J. ⋅ 6\nVoor de energie die nodig is in één jaar geldt:\nE = 2,3 3600 24 365 ⋅ ⋅ ⋅ = 7,25 10 J. ⋅ 7\n7,25 10 ⋅ 7\nDus geldt voor het aantal accu’s: n = = 22,4.\n3,24 10 ⋅ 6\n(Er zijn dus 23 accu’s nodig.)\n- inzicht dat E = UIt = UC (1p)\n- inzicht dat E = Pt (1p)\n- completeren van de berekening (1p)\nof\nmethode 3\nVoor de nodige capaciteit in één jaar geldt:\nE 2,3 24 365\nC = = ⋅ ⋅ = 1679 Ah.\nU 12\n1679\nDus geldt voor het aantal accu’s: n = = 22,4.\n75\n(Er zijn dus 23 accu’s nodig.)\nE\n- inzicht dat C = (1p)\nU\n- inzicht dat E = Pt (1p)\n- completeren van de berekening (1p)\nOpmerkingen\n- Voor het begrip capaciteit mag een ander symbool gebruikt worden.\n- De antwoorden 22 en 22,4 goed rekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-1-q23",
+      "exam_id": "vwo-natuurkunde-2018-1",
+      "question_number": 23,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "stroomsterkte",
+        "weerstand"
+      ],
+      "group_title": "Energievoorziening voor een weerstation",
+      "intro_text": "Overwogen wordt om naast de accu een zonnepaneel in de schakeling op\nte nemen. Hiertoe wordt een proefopstelling gebouwd. Zie figuur 1.\nfiguur 1\nA B C\nA 0,71 A A 0,25 A\nR1 2,6 Ω R2 1,8 Ω R3\nzonnepaneel Uzp accu 12,0 V\nF E D\nDe installatie van het weerstation is weergegeven door een gewone\nweerstand, aangegeven met R3. Het zonnepaneel staat in de schakeling\nparallel aan de accu.\nBij een bepaalde lichtsterkte op het zonnepaneel leveren beide\nspanningsbronnen stroom aan de weerstand R3 en worden de in figuur 1\nweergegeven stroomsterktes gemeten.",
+      "question_text": "Bereken het vermogen dat in dat geval aan weerstand R3 geleverd wordt.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2018-1/fig-p14-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat I R3 = I R1 + I R2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat U R3 = 12,0 − 0,25 1,8 ⋅",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van P = UI",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: P R3 = 11 W\nvoorbeeld van een berekening:\nEr geldt: I R3 = I R1 + I R2. Dit levert: I R3 = 0,71 0,25 + = 0,96 A.\nVerder geldt: U R3 = 12,0 - 0,25 1,8. ⋅ Hieruit volgt: U R3 = 11,55 V.\nDit levert: P R3 = U R3 R3 I = 11,55 0,96 ⋅ = 11 W.\nOpmerking\nAls een kandidaat het tweede scorepunt niet behaalt, mag het vierde\nscorepunt niet toegekend worden.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-1-q24",
+      "exam_id": "vwo-natuurkunde-2018-1",
+      "question_number": 24,
+      "subject": "Natuurkunde",
+      "topic": "Astrofysica",
+      "subtopics": [
+        "ster",
+        "zon"
+      ],
+      "group_title": "Energievoorziening voor een weerstation",
+      "intro_text": null,
+      "question_text": "Bereken de spanning Uzp van het zonnepaneel bij deze lichtsterkte.\nGebruik hierbij de spanningswet van Kirchhoff.\nDe spanning van het zonnepaneel hangt af van de hoeveelheid (zon)licht.\nAls de hoeveelheid licht toeneemt, neemt Uzp toe. Als Uzp verandert,\nblijken zowel de stroom die het zonnepaneel levert als de stroom die de\naccu levert te veranderen. Dit is weergegeven in figuur 2.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de spanningswet van Kirchhoff toegepast moet worden op kring ABEF",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van de juiste tekens",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: U zp = 13,4 V\nvoorbeeld van een berekening:\nToepassen van de spanningswet van Kirchhoff op kring ABEF levert:\nU zp - 0,71 2,6 12,0 ⋅ - + 0,25 1,8 ⋅ = 0. Hieruit volgt: U zp = 13,4 V.\nOpmerkingen\n- Het eerste inzicht mag ook impliciet gegeven worden.\n- De spanningswet van Kirchhoff mag ook op de kring ACDF toegepast\nworden.\n- Als in de vorige vraag een fout is gemaakt met de richtingen en/of de\ntekens, dezelfde fout in deze vraag niet opnieuw aanrekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-1-q25",
+      "exam_id": "vwo-natuurkunde-2018-1",
+      "question_number": 25,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "energie"
+      ],
+      "group_title": "Energievoorziening voor een weerstation",
+      "intro_text": "figuur 2\n1,4 1,4 1,4\nI I I\n(A) (A) (A)\n1,2 1,2 1,2\nzonnepaneel zonnepaneel zonnepaneel\n1,0 1,0 1,0\n0,8 0,8 0,8 accu accu accu\n0,6 0,6 0,6\n0,4 0,4 0,4\n0,2 0,2 0,2\n0 0 0\n0 10 10 10 11 11 11 12 12 12 13 13 13 14 14 14 15 15 15 16 16 16 17 17 17\nUzp (V) Uzp (V) Uzp (V)\n–0,2 –0,2 –0,2\n–0,4 –0,4 –0,4",
+      "question_text": "Beantwoord de volgende vragen:\n- Voor welke waarden van Uzp wordt de accu opgeladen?\n- Voor welke waarden van Uzp levert de accu stroom aan het\nzonnepaneel?",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2018-1/fig-p15-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "aflezen van de waarde 14,6 V",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "aflezen van de waarde 10,4 V",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat accu oplaadt als de spanning groter is dan de grootste afgelezen waarde en dat de accu stroom levert aan het zonnepaneel als de spanning kleiner is dan de laagste afgelezen waarde",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- (De accu wordt opgeladen als de stroomrichting door de accu negatief\nis.)\nUit de grafiek blijkt dat geldt: U zp > 14,6 V (met een marge van 0,2 V).\n- (Als de accu stroom levert aan het zonnepaneel, is de stroomrichting\ndoor het zonnepaneel negatief.)\nUit de grafiek blijkt dat geldt: U zp < 10,4 V (met een marge van 0,2 V).\nOpmerking\nBij het beantwoorden van deze vraag hoeft de eenheid V niet vermeld te\nzijn.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2018-1-q26",
+      "exam_id": "vwo-natuurkunde-2018-1",
+      "question_number": 26,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "energie"
+      ],
+      "group_title": "Energievoorziening voor een weerstation",
+      "intro_text": "Het is ongewenst dat de accu stroom levert aan het zonnepaneel. Dit kan\nmen verhinderen door een diode in de schakeling op te nemen.\nOp de uitwerkbijlage staat de schakeling van figuur 1 weergegeven.",
+      "question_text": "Teken in de figuur op de uitwerkbijlage de diode op een juiste plaats en in\nde juiste richting.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2018-1/worksheet-q26.png",
+      "rubric": [
+        {
+          "criterion": "plaatsen van de diode in de tak van het zonnepaneel",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "richting van de diode",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nOpmerking\nAls niet het juiste symbool voor de diode gebruikt is, maar de richting wel\njuist aangegeven wordt: niet aanrekenen.\n5 Aanleveren scores\nVerwerk de scores van de alfabetisch eerste vijf kandidaten per examinator in de\napplicatie Wolf. Accordeer deze gegevens voor Cito uiterlijk op 1 juni. Meteen\naansluitend op deze datum start Cito met de analyse van de examens.\nOok na 1 juni kunt u nog tot en met 12 juni gegevens voor Cito accorderen. Deze\ngegevens worden niet meer meegenomen in hierboven genoemde analyses, maar\nworden wel meegenomen bij het genereren van de groepsrapportage.\nNa accordering voor Cito kunt u in de webbased versie van Wolf de gegevens nog\nwijzigen om ze vervolgens vrij te geven voor het overleg met de externe corrector.\nDeze optie is relevant als u Wolf ook gebruikt voor uitwisseling van de gegevens met de\nexterne corrector.\ntweede tijdvak\nOok in het tweede tijdvak wordt de normering mede gebaseerd op door kandidaten\nbehaalde scores. Wissel te zijner tijd ook voor al uw tweede-tijdvak-kandidaten de\nscores uit met Cito via Wolf. Dit geldt niet voor de aangewezen vakken.\neinde \naanvulling op het correctievoorschrift 2018-1\nnatuurkunde vwo\nCentraal examen vwo\nTijdvak 1\nCorrectievoorschrift\nAan de secretarissen van het eindexamen van de scholen voor vwo,\nBij het centraal examen natuurkunde vwo:\nOp pagina 15, bij vraag 21 moeten altijd 2 scorepunten worden toegekend, ongeacht of\ner wel of geen antwoord gegeven is, en ongeacht het gegeven antwoord.\nToelichting:\n- Het woord ‘witst’ is niet gelukkig gekozen, het gaat om grijstinten.\n- Er bevindt zich naast hersenweefsel en ander weefsel ook nog materiaal op de foto\ndat nog lichter opkleurt dan waar de pijl naar wijst.\nNB\na. Als het werk al naar de tweede corrector is gezonden, past de tweede corrector\ndeze aanvulling op het correctievoorschrift toe in zowel de eigen toegekende scores als\nin de door de eerste corrector toegekende scores en meldt deze wijziging aan de eerste\ncorrector. De tweede corrector vermeldt daarbij dat deze late wijziging een gevolg is van\nde aanvulling door het CvTE.\nb. Als eerste en tweede corrector al overeenstemming hebben bereikt over de scores\nvan de kandidaten, past de eerste corrector deze aanvulling op het correctievoorschrift\ntoe en meldt de hierdoor ontstane wijziging in de scores aan de tweede corrector. De\neerste corrector vermeldt daarbij dat deze late wijziging een gevolg is van de aanvulling\ndoor het CvTE.\nc. Als de aanvulling niet is verwerkt in de naar Cito gezonden Wolf-scores, voert Cito\ndezelfde wijziging door die de correctoren op de verzamelstaat doorvoeren. Dit dient om\nde onderzoeksgegevens gelijk te trekken aan de gegevens zoals die, na wijziging, in de\nschooladministratie voorkomen.\nHet CvTE is zich ervan bewust dat dit leidt tot enkele aanvullende handelingen van\nadministratieve aard. Deze extra werkzaamheden zijn in het belang van een goede\nbeoordeling van de kandidaten.\nIk verzoek u dit bericht door te geven aan de correctoren natuurkunde vwo.\nNamens het College voor Toetsen en Examens,\ndrs. P.J.J. Hendrikse,\nvoorzitter",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q21: bij vraag 21 moeten altijd 2 scorepunten worden toegekend, ongeacht of er wel of geen antwoord gegeven is, en ongeacht het gegeven antwoord."
+  ]
+}

@@ -1,0 +1,823 @@
+{
+  "id": "vwo-wiskunde-b-2016-2",
+  "subject": "Wiskunde B",
+  "year": 2016,
+  "period": 2,
+  "title": "VWO Wiskunde B 2016 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 2.0,
+  "max_points": 76,
+  "source_url": "https://archief28.sitearchief.nl/archives/sitearchief/20230828000000/https://www.examenblad.nl/examen/wiskunde-b-vwo/2016/vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-b-2016-2-q01",
+      "exam_id": "vwo-wiskunde-b-2016-2",
+      "question_number": 1,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek"
+      ],
+      "group_title": "Parabolen met gemeenschappelijke raaklijn",
+      "intro_text": "Voor elke waarde van p is de functie pf gegeven door:\n( ) x = ( x - p ) 2 + 2 p\npf\nDe grafieken van deze functies zijn parabolen.\nTwee van deze parabolen gaan door de oorsprong.",
+      "question_text": "Bereken exact de coördinaten van de toppen van deze twee parabolen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "pf (0) = p 2 + 2 p = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "p p + ( 2) = 0 geeft p = 0 of p = − 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "p = 0 geeft f 0( ) x = x 2 met top (0, 0)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "p = − geeft 2 f x = ( x + 2 ) 2 − 4 met top ( 2, − − 4)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "- 2( )",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2016-2-q02",
+      "exam_id": "vwo-wiskunde-b-2016-2",
+      "question_number": 2,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "grafiek"
+      ],
+      "group_title": "Parabolen met gemeenschappelijke raaklijn",
+      "intro_text": "Verder is gegeven de lijn k met vergelijking y = 2 x -. 1\nVoor elke waarde van p raakt de lijn k aan de grafiek van pf in het punt\nmet coördinaten ( p + 1; 2 p + 1).",
+      "question_text": "Bewijs dat het punt ( p + 1; 2 p + 1) inderdaad raakpunt is.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het punt ( p + 1; 2 p + 1) ligt op k want 2 p + = 1 2( p + 1) 1 −",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het punt ( p + 1; 2 p + 1) ligt op de grafiek van pf want pf ( p + 1) = 2 p + 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "pf ′ ( ) x = 2( x − p )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "pf ′ ( p + 1) = 2 en dit is ook de richtingscoëfficiënt van k (dus ( p + 1; 2 p + 1) is het raakpunt)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Voor het gemeenschappelijke punt geldt ( x - p ) 2 + 2 p = 2 x - 1 (1p)\n- Uitwerken geeft x 2 - (2 p + 2) x + p 2 + 2 p + = 1 0 (1p)\n- De discriminant van deze vergelijking is\n( - (2 p + 2) ) 2 - 4( p 2 + 2 p + 1) = 0 (dus het gemeenschappelijke punt is\neen raakpunt) 1\n2 p + 2\n- x = = p + en 1 y = 2( p + 1) 1 -= 2 p + 1\n2\n(dus ( p + 1; 2 p + 1) is het raakpunt) 1\nof\n- pf ′ ( ) x = 2( x - p ) (1p)\n- pf ′ ( ) x = 2 geeft x = p + 1 (1p)\n- x = p + invullen in de vergelijking van k geeft 1 y = 2 p + 1 (1p)\n- Ook pf ( p + 1) = 2 p + (dus ( 1 p + 1; 2 p + 1) is het raakpunt) (1p)\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2016-2-q03",
+      "exam_id": "vwo-wiskunde-b-2016-2",
+      "question_number": 3,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek"
+      ],
+      "group_title": "Parabolen met gemeenschappelijke raaklijn",
+      "intro_text": "We bekijken de functies 0f en pf (met p ≠ 0 ).\nDe lijn k raakt de grafiek van 0f in Q en de grafiek van pf in R. p\nDe grafieken van 0f en pf snijden elkaar in S. Zie figuur 1. p\nfiguur 1\ny f0 fp k\nRp\nSp\nQ\nO x\nEr geldt: de x-coördinaat van S is het gemiddelde van de x-coördinaten p\nvan Q en R. p",
+      "question_text": "Bewijs dit.\nDe grafieken van 0f en 4f en de gemeenschappelijke raaklijn k sluiten\neen gebied V in.\nZie figuur 2, waarin gebied V met grijs is aangegeven.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2016-2/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De x-coördinaten van Q en R zijn 1 en p p + 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het gemiddelde van de x-coördinaten van Q en p 2 ( = 1 p + ) 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "f ( 1 p + 1) = ( 1 p + 1) 2 = 1 p 2 + p + 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "pf ( 1 p + 1) = − ( 1 p + 1) 2 + 2 p = 1 p 2 − p + + 1 2 p",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "f ( 1 p + 1) = f ( 1 p + 1) (dus de x-coördinaat van S is het gemiddelde 0 2 p 2 p van de x-coördinaten van Q en R ) p",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "R is 1 + p + 1\n2\n0 2 2 4\n2 2 4\nof\n- De x-coördinaten van Q en R zijn 1 en p p + 1 (1p)\nR is 1 + p + 1\n- Het gemiddelde van de x-coördinaten van Q en p\n2\n( = 1 p + ) 1 1\n2\n- Voor de x-coördinaat van S geldt ( x - p ) 2 + 2 p = x 2 (1p)\np\n- x 2 - 2 px + p 2 + 2 p = x 2 geeft 2 px = p 2 + 2 p (1p)\n- Hieruit volgt x = 1 p + (dus de x-coördinaat van 1 S is het gemiddelde\n2 p\nvan de x-coördinaten van Q en R ) p 1\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2016-2-q04",
+      "exam_id": "vwo-wiskunde-b-2016-2",
+      "question_number": 4,
+      "subject": "Wiskunde B",
+      "topic": "Integraalrekening",
+      "subtopics": [
+        "primitieve",
+        "oppervlakte"
+      ],
+      "group_title": "Parabolen met gemeenschappelijke raaklijn",
+      "intro_text": "figuur 2\ny f0 f4 k\nS4 R4\nV\nQ\nO x",
+      "question_text": "Bereken exact de oppervlakte van V.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2016-2/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De raakpunten liggen bij x = en 1 x = 5",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De x-coördinaat van S is (het gemiddelde van 1 en 5, dus) 3 4",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oppervlakte van V is ∫ f 0 ( ) d x x + ∫ f 4 ( )d x x − ∫ (2 x − 1)d x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een primitieve van 0f is 1 3 4f is 3 x en een primitieve van 1 x 3 − 4 x 2 + 24 x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een primitieve van 2 x − is 1 x 2 − x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oppervlakte van V is ( 8 2 + 16 2 − 20 =) 5 1",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "3 5 5\n1 3 1\n3\n3 3 3\nof\n- De raakpunten liggen bij x = en 1 x = 5 (1p)\n- De x-coördinaat van S is (het gemiddelde van 1 en 5, dus) 3 4 (1p)\n3 5\n- De oppervlakte van V is ( ∫ f ( ) x - (2 x - 1) d ) x + ∫ ( f ( ) x - (2 x - 1) d ) x (1p)\n0 4\n1 3\n- f 0( ) x - (2 x - 1) = x 2 - 2 x + en 1 f 4( ) x - (2 x - 1) = x 2 - 10 x + 25 (1p)\n- Een primitieve van x 2 - 2 x + is 1 1 3 - x 2 + x en een primitieve van\n3 x\nx 2 - 10 x + 25 is 1 x 3 - 5 x 2 + 25 x 1\n3\n- De oppervlakte van V is (2 2 + 2 2 = ) 5 1 (1p)\n3 3 3\nof\n- De raakpunten liggen bij x = en 1 x = 5 (1p)\n- De x-coördinaat van S is (het gemiddelde van 1 en 5, dus) 3 4 (1p)\n3 5\n- De oppervlakte van V is ∫ f 0 ( ) d x x + ∫ f 4 ( ) d x x verminderd met de\n1 3\noppervlakte van de rechthoek en driehoek onder de raaklijn 1\n- Een primitieve van 0f is 1 3 4f is\n3 x en een primitieve van\n1 x 3 - 4 x 2 + 24 x 1\n3\n- De oppervlakte van de rechthoek en de driehoek samen is\n4 1 ⋅+ 1 ⋅⋅= 4 8 20 1\n2\n- De oppervlakte van V is ( 8 2 + 16 2 - 20 =) 5 1 (1p)\n3 3 3\nVraag Antwoord Scores\nSpots",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2016-2-q05",
+      "exam_id": "vwo-wiskunde-b-2016-2",
+      "question_number": 5,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "straal",
+        "afstand",
+        "loodlijn"
+      ],
+      "group_title": "Spots",
+      "intro_text": "Veel industriële en medische processen worden figuur 1\ngestuurd door een digitale camera die gekoppeld is aan camera\neen computer. Hierbij is een gelijkmatige verlichting van\nhet werkoppervlak van groot belang. Voor de belichting spot spot\ngebruikt men vaak een of meer kleine spots.\nZie figuur 1.\nOm de belichting goed te kunnen instellen is de hoogte\nvan de spots boven het werkoppervlak variabel.\nWe bekijken eerst de situatie met één spot S. werkoppervlak\nZie figuur 2.\nDe waargenomen verlichtingssterkte figuur 2\nE (in lux) in een punt P van een horizontaal d\noppervlak kan berekend worden met de S\nformule:\nI spot\nE = 2 cos ⋅ α r x\n4 π r\nα\nHierin is:\n- I spot een constante: de door de spot\nP\nuitgezonden lichtstroom (in microlumen);\n- r de afstand (in mm) tot de spot;\n- α de hoek (in radialen) tussen de lichtstraal en de loodlijn in P op het\nwerkoppervlak.\nIn figuur 2 is d de horizontale afstand in mm van de spot tot P en x de\nverticale afstand in mm van de spot tot P. Er geldt:\nI spot x\nE = ⋅ 3\n4 π ( x 2 d 2 ) 2\n+",
+      "question_text": "Bewijs dit.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2016-2/fig-p06-01.png",
+        "/exam-assets/vwo-wiskunde-b-2016-2/fig-p06-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "r = x + d (en dus = )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "cos α =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "=",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "E = ⋅ ⋅ = ⋅ 3",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 2 2 1 1\nr 2 x 2 + d 2\nx\nr\nx x\nr x 2 + d 2\nI spot 1 x I spot x\n4 π x 2 + d 2 2 2 4 π 2 2 2\nx + d ( x + d )",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2016-2-q06",
+      "exam_id": "vwo-wiskunde-b-2016-2",
+      "question_number": 6,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "tan"
+      ],
+      "group_title": "Spots",
+      "intro_text": "We kiezen d = 10. Er is een waarde van x waarvoor E maximaal is.",
+      "question_text": "Bereken algebraïsch deze waarde van x. Rond je antwoord af op één\ndecimaal.\nIn de rest van deze opgave bekijken we de situatie met twee identieke\nspots. Voor elke spot geldt: spot I = 500. De spots hebben horizontaal een\nonderlinge afstand van 40 mm en schijnen recht naar beneden. De\nverticale afstand van de spots tot het werkoppervlak is 25 mm. Zie\nfiguur 3. Hierin is ook d aangegeven, de horizontale afstand in mm van de\nlinker spot tot P. De horizontale afstand in mm van de rechter spot tot P is\ndan 40 - d.",
+      "max_points": 7,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "= ⋅",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "0 geeft ( x + 100 ) − 3 x ( x + 100 ) = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( x + 100 ) ( x + 100 − 3 x ) = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "x + 100 − 3 x = 0 (omdat ( x + 100 ) ≠ 0 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "x = 2 50 dus (omdat x > 0 ) x = 50",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 7,1 (mm)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 3 2 2 1 2\nI 1 ⋅ ( x + 100 ) -⋅⋅ x 3 ( x + 100 ) ⋅ 2 x\nd E spot 2\n4 π 3 2\nd x  ( 2 ) 2 \n x + 100 \n \nd E 2 3 2 2 2 1 2\nd x =\n2 1 2 2 2\n2 2 2 1 2\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2016-2-q07",
+      "exam_id": "vwo-wiskunde-b-2016-2",
+      "question_number": 7,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "afstand"
+      ],
+      "group_title": "Spots",
+      "intro_text": "figuur 3\n40\nd 40 - d\nS S\n25\nP\nDe totale verlichtingssterkte E totaal in een punt op het werkoppervlak is de\nsom van de waargenomen verlichtingssterktes in dat punt van beide\nspots.\nHet deel van het werkoppervlak tussen de spots wordt voldoende\ngelijkmatig belicht als de laagste waarde van E totaal in dat deel minstens\n80% van de hoogste waarde van E totaal bedraagt.",
+      "question_text": "Onderzoek of bij de ingestelde verticale afstand van 25 mm het deel van\nhet werkoppervlak tussen de spots voldoende gelijkmatig belicht wordt.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2016-2/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De totale verlichtingssterkte in P is 500 25 500 25 ⋅ 3 + ⋅ 3",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe het maximum 0,074 (of nauwkeuriger) gevonden kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe het minimum 0,061 (of nauwkeuriger) gevonden kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het minimum is 82% (of nauwkeuriger) van het maximum (of: 80% van het maximum is 0,059), dus het deel van het werkoppervlak tussen de spots wordt voldoende gelijkmatig belicht",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "4 π ( 25 2 + d 2 ) 2 4 π ( 25 2 + (40 - d ) 2 ) 2\nOpmerkingen:\n- De factor 500\n4π mag, mits toegelicht, in de berekening buiten\nbeschouwing worden gelaten.\n- Als wordt aangenomen dat E totaal = 2 E, voor deze vraag geen\nscorepunten toekennen.\nBuiten en binnen de cirkel",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2016-2-q08",
+      "exam_id": "vwo-wiskunde-b-2016-2",
+      "question_number": 8,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "middelpunt",
+        "straal"
+      ],
+      "group_title": "Buiten en binnen de cirkel",
+      "intro_text": "Gegeven is een cirkel c met middelpunt M en straal 1.\nBuiten de cirkel liggen punten P en Q zo dat M niet op de lijn door P en Q\nligt. Op lijnstuk MP ligt binnen de cirkel het punt P' zo dat MP' MP ⋅ =. 1\nOp lijnstuk MQ ligt binnen de cirkel het punt Q' zo dat MQ' MQ ⋅ =. 1\nIn figuur 1 zijn de punten P en Q met de bijbehorende punten P' en Q'\ngetekend. Deze figuur staat ook op de uitwerkbijlage.\nfiguur 1\nP\nc\nP'\nM\nQ'\nQ\nDe driehoeken MP'Q' en MQP zijn gelijkvormig.",
+      "question_text": "Bewijs dit.\nIn figuur 2 zie je opnieuw de cirkel c met middelpunt M en straal 1.\nVerder is een lijn l buiten de cirkel getekend.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2016-2/fig-p08-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-b-2016-2/worksheet-q08.png",
+      "rubric": [
+        {
+          "criterion": "Uit MP MP ′ ⋅ = MQ MQ ′ ⋅",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "∠ Q MP ′ ′ = ∠ PMQ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus de driehoeken MP Q ′ ′ en MQP zijn gelijkvormig; zhz",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "volgt MQ ′ = MP\nMP ′ MQ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2016-2-q09",
+      "exam_id": "vwo-wiskunde-b-2016-2",
+      "question_number": 9,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "lijnstuk"
+      ],
+      "group_title": "Buiten en binnen de cirkel",
+      "intro_text": "figuur 2\nB\nA\nA'\nM\nc l\nOp l ligt het punt A zo dat lijnstuk MA loodrecht op l staat.\nOp lijnstuk MA ligt het punt A' zo dat MA' MA ⋅ =. 1\nFiguur 2 staat ook op de uitwerkbijlage.\nIn figuur 2 is ook een punt B op l getekend.\nOp lijnstuk MB ligt het punt B' zo dat MB' MB ⋅ =. 1",
+      "question_text": "Bewijs dat B' op de cirkel met middellijn MA' ligt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2016-2/fig-p09-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-b-2016-2/worksheet-q09.png",
+      "rubric": [
+        {
+          "criterion": "De driehoeken MB A ′ ′ en MAB zijn gelijkvormig; zie vorige vraag",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt ∠ MB A ′ ′ = ∠ MAB = 90 °",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus B′ ligt op de cirkel met middellijn MA′ ; Thales",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores\nGetransformeerde grafiek",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2016-2-q10",
+      "exam_id": "vwo-wiskunde-b-2016-2",
+      "question_number": 10,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek"
+      ],
+      "group_title": "Getransformeerde grafiek",
+      "intro_text": "De functies f en g worden gegeven door:\n e 2 \nf x ( ) = ln( x 2 + 1) en g x ( ) = ln  \n x 2 + 1 \n \nDe grafieken van f en g staan in figuur 1. Ze snijden elkaar in de punten\nS en T.\nfiguur 1\ny l\nf\nA\nS T\nP\nO x\nB\ng\nLijn l met vergelijking x = p snijdt de grafiek van f in punt A en de grafiek\nvan g in punt B. Het punt op lijn l met y-coördinaat 1 noemen we P. In\nfiguur 1 is de situatie weergegeven waarbij l rechts van T ligt.",
+      "question_text": "Bewijs dat in deze situatie AP = BP.\nOok voor waarden van p waarvoor l niet rechts van T ligt, geldt dat\nAP = BP. Hieruit volgt dat de grafieken van f en g elkaars gespiegelde\nzijn in de lijn met vergelijking y =. Deze lijn is getekend in figuur 2. 1",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2016-2/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "AP = ln ( p 2 + 1 ) − en 1 BP = − 1 ln  ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "BP = − 1 ( ln e ( ) 2 − ln ( p 2 + 1 ) )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "BP = − 1 2 + ln ( p 2 + 1 ) = ln ( p 2 + 1 ) − ( 1 = AP )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": " e 2 \n p 2 + 1 \n \nof\nf p ( ) + g p ( )\n- De y-coördinaat van het midden van lijnstuk AB is (1p)\n2\n e 2 \nln ( p 2 + 1 ) + ln  \n2 ln ( p 2 + 1 ) + 2 - ln ( p 2 + 1 )\nf p ( ) + g p ( )  p + 1 \n- = =\n2 2 2\nln e ( ) 2\n(of ) 1\n2\nf p ( ) + g p ( ) 2\n- = =, dus het midden van lijnstuk AB is P, dus AP 1 = BP (1p)\n2 2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2016-2-q11",
+      "exam_id": "vwo-wiskunde-b-2016-2",
+      "question_number": 11,
+      "subject": "Wiskunde B",
+      "topic": "Integraalrekening",
+      "subtopics": [
+        "inhoud",
+        "omwentelingslichaam"
+      ],
+      "group_title": "Getransformeerde grafiek",
+      "intro_text": "In figuur 2 is het gebied rechts van de y-as dat wordt ingesloten door de\ngrafieken van f en g en de y-as, grijsgemaakt.\nfiguur 2\ny\nf\nS T\nO x\ng\nDit gebied wordt gewenteld om de y-as.",
+      "question_text": "Bereken exact de inhoud van het omwentelingslichaam.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2016-2/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(Vanwege de symmetrie in de lijn met vergelijking y = geldt) de 1 1 inhoud is gelijk aan 2 ⋅π∫ x 2 d y , met y = ln ( x 2 + 1 )",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "y = ln ( x 2 + 1 ) herleiden tot x = 2 e y − 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een primitieve van e y − is ey 1 − y",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De inhoud is 2 π( − e 2)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "0\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2016-2-q12",
+      "exam_id": "vwo-wiskunde-b-2016-2",
+      "question_number": 12,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "grafiek",
+        "snijpunt",
+        "verschuiving"
+      ],
+      "group_title": "Getransformeerde grafiek",
+      "intro_text": "De grafiek van f wordt 2 naar rechts verschoven. In figuur 3 staan de\ngrafiek van f en de verschoven grafiek.\nfiguur 3\ny\nf\nO x\nHet lijkt of deze grafieken elkaar loodrecht snijden. Dit is zo als in het\nsnijpunt van de grafieken het product van de richtingscoëfficiënten van de\nraaklijnen aan deze grafieken gelijk is aan –1.",
+      "question_text": "Bewijs dat ze elkaar loodrecht snijden.",
+      "max_points": 8,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2016-2/fig-p11-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een vergelijking van de verschoven grafiek is y = ln ( ( x − 2 ) 2 + 1 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor de x-coördinaat van het snijpunt geldt x 2 + = 1 ( x − 2 ) 2 + 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt x = 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "f ′ ( ) x =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De richtingscoëfficiënt van de raaklijn aan de grafiek van f  in het snijpunt is f ′ (1) = 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De richtingscoëfficiënt van de raaklijn aan de verschoven grafiek is 2 1 2 ( − ) f ′ − ( 1) = − (of 1 = − 1 )",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Het product van de richtingscoëfficiënten is 1 − (dus de grafieken snijden elkaar loodrecht)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 x\nx 2 + 1\n( 1 2 - ) 2 + 1\nof\n- Een vergelijking van de verschoven grafiek is y = ln ( ( x - 2 ) 2 + 1 ) (1p)\n- Voor de x-coördinaat van het snijpunt geldt x 2 + = 1 ( x - 2 ) 2 + 1 (1p)\n- Hieruit volgt x = 1 (1p)\n2 x\n- f ′ ( ) x = (1p)\nx 2 + 1\n- De richtingscoëfficiënt van de raaklijn aan de grafiek van f in het\nsnijpunt is f ′ (1) = 1 1\nd y 2( x - 2)\n- De afgeleide die hoort bij de verschoven grafiek is = (of\nd x ( x - 2) 2 + 1\neen gelijkwaardige uitdrukking) 1\n- De richtingscoëfficiënt van de raaklijn aan de verschoven grafiek is\n2(1 2) -\n= - 1 1\n(1 2) - 2 + 1\n- Het product van de richtingscoëfficiënten is 1 - (dus de grafieken\nsnijden elkaar loodrecht) 1\nof\nVraag Antwoord Scores\n- f ( - x ) = ln(( - x ) 2 + 1) = f x ( ) (voor elke waarde van x) (2p)\n- Uit de verschuiving (en de symmetrie) volgt x = 1 (1p)\n2 x\n- f ′ ( ) x = (1p)\nx 2 + 1\n- De richtingscoëfficiënt van de raaklijn aan de grafiek van f in het\nsnijpunt is f ′ (1) = 1 1\n- De richtingscoëfficiënt van de raaklijn aan de verschoven grafiek is\n2 1 2 ( - )\nf ′ - ( 1) = - (of 1 = - 1 ) 2\n( 1 2 - ) 2 + 1\n- Het product van de richtingscoëfficiënten is 1 - (dus de grafieken\nsnijden elkaar loodrecht) 1\nDroogligtijd",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2016-2-q13",
+      "exam_id": "vwo-wiskunde-b-2016-2",
+      "question_number": 13,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "cos",
+        "periode"
+      ],
+      "group_title": "Droogligtijd",
+      "intro_text": "In de Waddenzee varieert de waterhoogte in de loop van de tijd. Eb en\nvloed wisselen elkaar voortdurend af in een getijdencyclus met een\nperiode van ongeveer 745 minuten. De waterhoogte in het oostelijke deel\nvan de Waddenzee kan worden benaderd met de formule:\nh = 125cos ( 2 π t )\n745\nHierbij is h de waterhoogte in cm ten opzichte van NAP (Normaal\nAmsterdams Peil) en is t de tijd in minuten. Tijdstip t = 0 komt overeen\nmet een moment waarop h = 125.\nIn het oostelijk deel van de Waddenzee liggen verschillende zandbanken\ndie gedurende een deel van een getijdencyclus droog komen te liggen.\nDe droogligtijd D is het aantal minuten per getijdencyclus dat een\nzandbank niet geheel onder water ligt. De droogligtijd hangt af van de\nhoogte van de zandbank: de hoogte van het hoogste punt van de\nzandbank ten opzichte van NAP.\nIn het oostelijk deel van de Waddenzee bevindt zich een zandbank met\neen hoogte van 40 cm boven NAP.\nIn figuur 1 is de grafiek van de waterhoogte h getekend. Tevens is de\nhoogte van deze zandbank weergegeven. Gedurende één periode zijn er\ntwee tijdstippen waarop de waterhoogte h gelijk is aan de hoogte van de\nzandbank. We noemen deze tijdstippen 1t en 2t. Het verschil tussen\n2t en 1t is de droogligtijd D.\nfiguur 1\nh\n125\n40 droogligtijd D\nO t1 745 ___ t2 745 t\n2\n-125",
+      "question_text": "Bereken de droogligtijd D van deze zandbank. Rond je antwoord af op\neen geheel aantal minuten.\nOp drooggevallen zandbanken kunnen waddenvogels voedsel vinden.\nDaarom willen natuuronderzoekers het verband weten tussen de hoogte\nvan de zandbanken en de tijd dat ze droog liggen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2016-2/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vergelijking 125cos ( 2 π t ) = 40 moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking opgelost kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "t ≈ 1 147,6 en 2 t ≈ 597,4",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 450 (minuten)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "745",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2016-2-q14",
+      "exam_id": "vwo-wiskunde-b-2016-2",
+      "question_number": 14,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "cos"
+      ],
+      "group_title": "Droogligtijd",
+      "intro_text": "Met z duiden we de hoogte in cm van de zandbank aan, ten opzichte\nvan NAP. Er geldt dan:\nz = 125cos ( π - π D )\n745",
+      "question_text": "Bewijs dit.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Op t = t is h = z , dus z = 125cos ( 2 π t )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een redenering waaruit volgt dat t = 745 − 1 D",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Substitutie van t = 745 − 1 D in z = 125cos ( 2 π t ) geeft 1 2 2 745 1 z = 125cos ( 2 π ( 745 − 1 D ) )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt z = 125cos ( π − π D )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "1 745 1\n1 2 2\n745 2 2\n745",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2016-2-q15",
+      "exam_id": "vwo-wiskunde-b-2016-2",
+      "question_number": 15,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "grafiek"
+      ],
+      "group_title": "Droogligtijd",
+      "intro_text": "In figuur 2 is de grafiek van z getekend voor waarden van D\ntussen 0 en 745.\nOok kan een grafiek van het verband tussen D en z worden getekend\nwaarbij z op de horizontale as en D op de verticale as wordt gekozen. Zie\nfiguur 3.\nfiguur 2 figuur 3 figuur 4\nz D D\n125 745 745\nO 745 D\n-125\n372,5 372,5\n-125 O 125 z -125 O 125 z\nIn onderzoeksrapporten wordt, in plaats van de formule die bij figuur 3\nhoort, ook wel de volgende derdegraads formule gebruikt:\nD = 8 10 ⋅ - 5 z 3 + 1,7 z + 372,5\nDe bijbehorende grafiek staat in figuur 4.\nDe grafieken in figuren 3 en 4 lijken op elkaar. Zo verschillen de hellingen\nvan beide grafieken in het punt (0; 372,5) niet veel.\nDe helling in een punt op de grafiek van figuur 3 kan worden berekend\nmet behulp van de helling in het overeenkomstige punt in figuur 2: er geldt\ndat het product van deze twee hellingen gelijk is aan 1.",
+      "question_text": "Bereken op algebraïsche wijze bij elk van de figuren 3 en 4 de helling van\nde grafiek in het punt (0; 372,5). Rond je antwoorden af op één decimaal.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2016-2/fig-p13-01.png",
+        "/exam-assets/vwo-wiskunde-b-2016-2/fig-p13-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voor de formule van de grafiek van figuur 2 geldt d z π π = − 125sin ( π − D ) ⋅−",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "D = 372,5 geeft = (of (ongeveer) 0,53)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus de helling bij de grafiek van figuur 3 is 745 π ≈ 1,9",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor de formule van de grafiek van figuur 4 geldt d D − 4 2 = 2,4 10 ⋅ z + 1,7 (of een gelijkwaardige uitdrukking)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De helling bij de grafiek van figuur 4 voor z = 0 is 1,7",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "d D 745 745\nd z 125 π\nd D 745\n125\nd z\nVraag Antwoord Scores\nDriehoek, cirkel en koordenvierhoek",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2016-2-q16",
+      "exam_id": "vwo-wiskunde-b-2016-2",
+      "question_number": 16,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "hoek tussen"
+      ],
+      "group_title": "Driehoek, cirkel en koordenvierhoek",
+      "intro_text": "Gegeven is driehoek ABC. Verder is gegeven een cirkel, zo dat\n- de cirkel zijde AB in punt D raakt;\n- de cirkel zijde BC in twee punten E en F snijdt;\n- zijde DE evenwijdig aan zijde AC is.\nZie de figuur, die ook op de uitwerkbijlage staat.\nfiguur\nC\nF\nE\nA D B",
+      "question_text": "Bewijs dat vierhoek ADFC een koordenvierhoek is.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2016-2/fig-p14-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-b-2016-2/worksheet-q16.png",
+      "rubric": [
+        {
+          "criterion": "∠ A = ∠ BDE ; F-hoeken",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "∠ BDE = ∠ DFE ; hoek tussen koorde en raaklijn",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "∠ CFD = 180 °−∠ DFE ; gestrekte hoek",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "∠+ ∠ A CFD = ∠+ A 180 °−∠ A = 180 °, dus vierhoek ADFC is een koordenvierhoek (; koordenvierhoek)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- ∠ ADF = ∠ DEF; hoek tussen koorde en raaklijn (1p)\n- ∠ ACB = ∠ DEB; F-hoeken (1p)\n- ∠ DEF + ∠ DEB = 180 °; gestrekte hoek (1p)\n- ∠ ADF + ∠ ACF = ∠ DEF + ∠ DEB = 180 °, dus vierhoek ADFC is een\nkoordenvierhoek (; koordenvierhoek) 1\n5 Inzenden scores\nVerwerk de scores van alle kandidaten per examinator in het programma WOLF.\nZend de gegevens uiterlijk op 28 juni naar Cito.\neinde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": null
+}

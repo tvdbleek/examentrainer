@@ -51,13 +51,20 @@ def test_all_eight_subjects_covered_with_authentic_sources() -> None:
         ), f"{lang} missing unrestricted context-linked questions"
 
     # Science exams should have real cropped PNG figures and Natuurkunde/Scheikunde worksheets
-    na_exam = by_subject["Natuurkunde"][0]
-    sk_exam = by_subject["Scheikunde"][0]
-    wb_exam = by_subject["Wiskunde B"][0]
-    assert sum(len(q.images) for q in na_exam.questions) > 0
-    assert sum(len(q.images) for q in wb_exam.questions) > 0
-    assert any(q.worksheet_image for q in na_exam.questions)
-    assert any(q.worksheet_image for q in sk_exam.questions)
+    na_exams = by_subject["Natuurkunde"]
+    sk_exams = by_subject["Scheikunde"]
+    wb_exams = by_subject["Wiskunde B"]
+    assert any(sum(len(q.images) for q in ex.questions) > 0 for ex in na_exams)
+    assert any(sum(len(q.images) for q in ex.questions) > 0 for ex in wb_exams)
+    assert any(q.worksheet_image for ex in na_exams for q in ex.questions)
+    assert any(q.worksheet_image for ex in sk_exams for q in ex.questions)
+
+    # Preserve canonical 2024-1 exams & worksheet required by E2E suite
+    na_2024 = next((ex for ex in na_exams if ex.id == "vwo-natuurkunde-2024-1"), None)
+    assert na_2024 is not None, "Missing vwo-natuurkunde-2024-1"
+    na_q02 = next((q for q in na_2024.questions if q.id == "vwo-natuurkunde-2024-1-q02"), None)
+    assert na_q02 is not None and na_q02.worksheet_image is not None
+    assert any(ex.id == "vwo-nederlands-2024-1" for ex in by_subject["Nederlands"])
 
     # Verify PNG assets are readable images
     for ex in exams:

@@ -182,15 +182,22 @@ export interface QuestionProgress {
   canvas_annotation_data_url?: string | null;
 }
 
+export type QuestionSortOrder =
+  | 'difficulty_asc'
+  | 'difficulty_desc'
+  | 'year_desc'
+  | 'year_asc';
+
 export interface ExamGeneratorConfig {
   subject: Subject;
-  mode: 'custom' | 'balanced';
+  mode: 'custom' | 'balanced' | 'topic_practice';
   topics: string[];
   difficulty_range: [number, number];
   target_question_count?: number | null;
   target_points?: number | null;
   exclude_completed?: boolean | null;
   seed?: string | number | null;
+  sort_order?: QuestionSortOrder | null;
 }
 
 export interface GeneratedQuestion extends EnrichedQuestion {

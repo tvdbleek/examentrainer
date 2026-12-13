@@ -3,10 +3,11 @@
 from __future__ import annotations
 
 import io
+import logging
 import re
 from dataclasses import dataclass, field
 from pathlib import Path
-from typing import Dict, List, Literal, Optional, Sequence, Tuple
+from typing import Dict, List, Literal, Optional, Sequence, Set, Tuple
 
 import pymupdf
 from PIL import Image, ImageChops
@@ -20,6 +21,8 @@ from etl.models import (
     RubricCriterion,
 )
 from etl.taxonomy import SUBJECT_DURATION_MINUTES, Subject
+
+logger = logging.getLogger(__name__)
 
 COPYRIGHT_PATTERNS = [
     re.compile(r"om\s+copyrightredenen", re.IGNORECASE),
@@ -62,6 +65,11 @@ def _clean_pdf_symbols(text: str) -> str:
         .replace("\uf02b", "+")
         .replace("\uf020", " ")
         .replace("\u00a0", " ")
+        .replace("\u2002", " ")
+        .replace("\u2003", " ")
+        .replace("\ufeff", "")
+        .replace("\x08", "")
+        .replace("\t", " ")
     )
 
 
@@ -233,13 +241,14 @@ def extract_uitwerkbijlage(
     doc = pymupdf.open(str(uitwerk_pdf))
     assets_dir.mkdir(parents=True, exist_ok=True)
     q_to_asset: Dict[int, str] = {}
+    max_seen_q = 0
 
     for page_idx, page in enumerate(doc):
         page_rect = page.rect
         top_limit = 22.0
         bottom_limit = page_rect.height - 62.0
 
-        # Find question numbers placed in left margin (x0 < 125)
+        # Find question numbers placed in left margin (x0 <= 88 for bare digits, <= 125 for "Vraag N")
         q_markers: List[Tuple[float, int]] = []
         for block in page.get_text("dict").get("blocks", []):
             if block.get("type") != 0:
@@ -262,9 +271,7 @@ def extract_uitwerkbijlage(
                 "naam kandidaat" in low_text
                 or "kandidaatnummer" in low_text
                 or "uitwerkbijlage" in low_text
-                or "2024-" in low_text
-                or "2023-" in low_text
-                or "2022-" in low_text
+                or re.search(r"\b20\d{2}-", low_text)
             ):
                 continue
             # Check individual lines in case multiple numbers sit in one block
@@ -272,25 +279,40 @@ def extract_uitwerkbijlage(
                 lx0, ly0, lx1, ly1 = line["bbox"]
                 if lx0 > 125.0 or ly0 < top_limit or ly1 > bottom_limit:
                     continue
-                ltext = _clean_pdf_symbols(
-                    "".join(s["text"] for s in line.get("spans", []))
-                ).strip()
+                spans = line.get("spans", [])
+                ltext = _clean_pdf_symbols("".join(s["text"] for s in spans)).strip()
                 m = re.match(r"^(?:Vraag\s+)?(\d{1,2})\b", ltext, re.IGNORECASE)
-                if m and (ltext.isdigit() or ltext.lower().startswith("vraag")):
-                    q_num = int(m.group(1))
-                    if 1 <= q_num <= 60:
-                        q_markers.append((ly0, q_num))
+                if not m:
+                    continue
+                is_vraag_prefix = ltext.lower().startswith("vraag")
+                if not (ltext.isdigit() or is_vraag_prefix):
+                    continue
+                if not is_vraag_prefix:
+                    # Bare question numbers sit in the left margin (x0 <= 90) and use heading font (>= 10.5pt or bold),
+                    # preventing graph y-axis tick labels (e.g. 0..6 at x0=98) from masquerading as question numbers.
+                    max_sz = max((float(s.get("size", 10.0)) for s in spans), default=10.0)
+                    is_bold = any(
+                        "bold" in str(s.get("font", "")).lower() or (s.get("flags", 0) & 16)
+                        for s in spans
+                    )
+                    if lx0 > 90.0 or (not is_bold and max_sz < 10.5):
+                        continue
+                q_num = int(m.group(1))
+                if 1 <= q_num <= 60 and q_num > max_seen_q:
+                    q_markers.append((ly0, q_num))
 
         if not q_markers:
             continue
 
         q_markers.sort(key=lambda item: item[0])
-        # Deduplicate close markers for the same question number
+        # Deduplicate close markers and enforce monotonically increasing question numbers
         deduped: List[Tuple[float, int]] = []
         for y, qn in q_markers:
-            if deduped and deduped[-1][1] == qn:
+            if deduped and qn <= deduped[-1][1]:
                 continue
             deduped.append((y, qn))
+        if deduped:
+            max_seen_q = max(max_seen_q, deduped[-1][1])
 
         for i, (y_start, q_num) in enumerate(deduped):
             crop_top = max(top_limit, y_start - 12.0)
@@ -368,8 +390,67 @@ def _parse_paragraphs_from_text(body: str) -> List[ContextParagraph]:
     return paragraphs
 
 
+_PROSE_CTX_CONTINUATION_RE = re.compile(
+    r"^(?:en|of|is|zijn|was|waren|wordt|worden|hebben|heeft|gaat|gaan|"
+    r"bevat|bevatten|beschrijft|onderscheidt|komt|komen|kun|kan|moet|moeten|"
+    r"biedt|geeft|toont|staat|blijkt|bespreekt|besluit|vormt|levert|maakt)\b"
+)
+
+
+def _is_prose_context_reference(inline_title: str) -> bool:
+    """Return True if the remainder of a 'Tekst N ...' / 'Bron N ...' line is prose rather than a heading."""
+    t = inline_title.strip()
+    if not t:
+        return False
+    if t[0] in (",", ";", ".", "?", "!"):
+        return True
+    if re.search(r"\b(?:tekst|text|bron|reactie|tekstfragment)\s+\d+\b", t, re.IGNORECASE):
+        return True
+    if _PROSE_CTX_CONTINUATION_RE.match(t):
+        return True
+    return False
+
+
+def _make_context_id(kind: str, num: int) -> str:
+    k = kind.lower()
+    if k == "bron":
+        return f"ctx-bron-{num}"
+    if k == "reactie":
+        return f"ctx-reactie-{num}"
+    if k == "tekstfragment":
+        return f"ctx-fragment-{num}"
+    return f"ctx-{num}"
+
+
+def _format_context_label(kind: str, num: int) -> str:
+    k = kind.lower()
+    if k == "bron":
+        return f"Bron {num}"
+    if k == "reactie":
+        return f"Reactie {num}"
+    if k == "tekstfragment":
+        return f"Tekstfragment {num}"
+    return f"Tekst {num}"
+
+
+def _resolve_context_id(kind: str, num: int, ctx_ids: Set[str]) -> Optional[str]:
+    k = kind.lower()
+    if k == "bron":
+        candidates = [f"ctx-bron-{num}", f"ctx-{num}"]
+    elif k == "reactie":
+        candidates = [f"ctx-reactie-{num}", f"ctx-{num}"]
+    elif k == "tekstfragment":
+        candidates = [f"ctx-fragment-{num}", f"ctx-{num}"]
+    else:
+        candidates = [f"ctx-{num}", f"ctx-bron-{num}"]
+    for c in candidates:
+        if c in ctx_ids:
+            return c
+    return None
+
+
 def parse_tekstboekje(tekst_pdf: Path) -> List[ExamContext]:
-    """Parse Nederlands/Engels tekstboekje PDF into ExamContext objects with copyright detection."""
+    """Parse Nederlands/Engels tekstboekje PDF into deduplicated ExamContext objects with copyright detection."""
     if not tekst_pdf.exists():
         return []
 
@@ -394,8 +475,28 @@ def parse_tekstboekje(tekst_pdf: Path) -> List[ExamContext]:
     doc.close()
 
     joined = "\n".join(page_texts)
-    # Split on Tekst N / Text N headings
-    matches = list(re.finditer(r"(?m)^(?:Tekst|Text)\s+(\d+)\b([^\n]*)", joined))
+    # Split on genuine Tekst N / Text N / Bron N / Reactie N / Tekstfragment N headings (ignoring prose cross-refs)
+    raw_matches = list(
+        re.finditer(
+            r"(?im)^(Tekstfragment|Tekst|Text|Bron|Reactie)\s+(\d+)\b([^\n]*)",
+            joined,
+        )
+    )
+    filtered_matches = [m for m in raw_matches if not _is_prose_context_reference(m.group(3))]
+    # If a Bron N heading is immediately followed by Reactie sub-sections with no body in between
+    # (e.g. "bron 2 – Waarom roddelen vrouwen?\nReactie 1 ... Reactie 2 ..."), keep Reacties inside Bron N.
+    matches = []
+    skip_reactie_in_bron = False
+    for idx, m in enumerate(filtered_matches):
+        kind_low = m.group(1).lower()
+        if skip_reactie_in_bron and kind_low == "reactie":
+            continue
+        skip_reactie_in_bron = False
+        matches.append(m)
+        if kind_low == "bron" and idx + 1 < len(filtered_matches):
+            next_m = filtered_matches[idx + 1]
+            if next_m.group(1).lower() == "reactie" and not joined[m.end() : next_m.start()].strip():
+                skip_reactie_in_bron = True
     if not matches:
         if not joined.strip():
             return []
@@ -410,10 +511,12 @@ def parse_tekstboekje(tekst_pdf: Path) -> List[ExamContext]:
             )
         ]
 
-    contexts: List[ExamContext] = []
+    contexts_by_id: Dict[str, ExamContext] = {}
+    order: List[str] = []
     for idx, m in enumerate(matches):
-        t_num = int(m.group(1))
-        inline_title = m.group(2).strip()
+        kind = m.group(1)
+        t_num = int(m.group(2))
+        inline_title = re.sub(r"^[\s\-–:]+", "", m.group(3)).strip()
         start = m.end()
         end = matches[idx + 1].start() if idx + 1 < len(matches) else len(joined)
         body = joined[start:end].strip()
@@ -431,22 +534,29 @@ def parse_tekstboekje(tekst_pdf: Path) -> List[ExamContext]:
                 inline_title = fl
                 body = rest.strip()
 
-        title = f"Tekst {t_num}: {inline_title}" if inline_title else f"Tekst {t_num}"
+        label = _format_context_label(kind, t_num)
+        title = f"{label}: {inline_title}" if inline_title else label
         restricted = detect_copyright_restriction(f"{title}\n{body}")
         paragraphs = _parse_paragraphs_from_text(body)
         formatted_content = (
             "\n\n".join(f"[{p.number}] {p.text}" for p in paragraphs) if paragraphs else body
         )
-        contexts.append(
-            ExamContext(
-                id=f"ctx-{t_num}",
-                title=title,
-                content=formatted_content,
-                paragraphs=paragraphs or None,
-                copyright_restricted=restricted,
-            )
+        ctx_id = _make_context_id(kind, t_num)
+        candidate = ExamContext(
+            id=ctx_id,
+            title=title,
+            content=formatted_content,
+            paragraphs=paragraphs or None,
+            copyright_restricted=restricted,
         )
-    return contexts
+        if ctx_id not in contexts_by_id:
+            contexts_by_id[ctx_id] = candidate
+            order.append(ctx_id)
+        else:
+            existing = contexts_by_id[ctx_id]
+            if len(candidate.content.strip()) > len(existing.content.strip()):
+                contexts_by_id[ctx_id] = candidate
+    return [contexts_by_id[cid] for cid in order]
 
 
 @dataclass
@@ -490,6 +600,70 @@ def _extract_mc_options(text: str) -> tuple[str, bool, List[str]]:
     return text.strip(), False, []
 
 
+def _extract_redacted_question_numbers(text: str) -> Set[int]:
+    """Parse explicit copyright-redaction question ranges (e.g. 'Vragen 2 t/m 7 ...') into question numbers."""
+    redacted: Set[int] = set()
+    if not detect_copyright_restriction(text):
+        return redacted
+    # Range: "vragen 2 t/m 7", "vragen 2 tot en met 7", "vragen 2-7"
+    for m in re.finditer(
+        r"\bvragen?\s+(\d{1,2})\s*(?:t/m|tot\s+en\s+met|-|–)\s*(\d{1,2})\b",
+        text,
+        re.IGNORECASE,
+    ):
+        a, b = int(m.group(1)), int(m.group(2))
+        if 1 <= a <= b <= 80:
+            redacted.update(range(a, b + 1))
+    # Pair or list: "vraag 5 en 6", "vragen 5, 6 en 7", "vraag 4"
+    for m in re.finditer(
+        r"\bvragen?\s+(\d{1,2}(?:\s*(?:,|en)\s*\d{1,2})*)\b",
+        text,
+        re.IGNORECASE,
+    ):
+        nums = [int(x) for x in re.findall(r"\d{1,2}", m.group(1))]
+        for n in nums:
+            if 1 <= n <= 80:
+                redacted.add(n)
+    return redacted
+
+
+def _parse_aanvulling_pdf(aanvulling_pdf: Path) -> Tuple[str, Dict[int, List[str]], List[str]]:
+    """Extract full text, per-question errata/scoring notes, and diagnostic summaries from aanvulling.pdf."""
+    if not aanvulling_pdf.exists():
+        return "", {}, []
+    doc = pymupdf.open(str(aanvulling_pdf))
+    pages_text = [_clean_pdf_symbols(p.get_text("text")) for p in doc]
+    doc.close()
+    full_text = "\n".join(pages_text).strip()
+    if len(re.sub(r"\s+", "", full_text)) < 20:
+        return "", {}, [f"aanvulling {aanvulling_pdf.name}: unreadable_or_unparseable (0 extractable chars)"]
+
+    diagnostics: List[str] = []
+    per_question: Dict[int, List[str]] = {}
+
+    # Split into sections mentioning "bij vraag N"
+    matches = list(re.finditer(r"(?i)\bbij\s+vraag\s+(\d{1,2})\b", full_text))
+    for idx, m in enumerate(matches):
+        qn = int(m.group(1))
+        start = m.start()
+        end = matches[idx + 1].start() if idx + 1 < len(matches) else len(full_text)
+        snippet = re.sub(r"\s+", " ", full_text[start:end]).strip()
+        # Trim trailing CvTE signature boilerplate
+        snippet = re.split(r"(?i)ik verzoek u dit bericht", snippet)[0].strip()
+        if snippet:
+            per_question.setdefault(qn, []).append(snippet[:600])
+            diagnostics.append(f"aanvulling {aanvulling_pdf.name} q{qn}: {snippet[:140]}")
+
+    if re.search(r"(?i)(?:maximumscore|alle\s+kandidaten.*punt|vervalt|wordt\s+gewijzigd)", full_text):
+        diagnostics.append(
+            f"aanvulling {aanvulling_pdf.name}: scoring/erratum adjustment detected"
+        )
+    elif not diagnostics:
+        diagnostics.append(f"aanvulling {aanvulling_pdf.name}: parsed ({len(full_text)} chars)")
+
+    return full_text, per_question, diagnostics
+
+
 def _parse_opgaven_pdf(
     opgaven_pdf: Path,
     exam_id: str,
@@ -498,7 +672,31 @@ def _parse_opgaven_pdf(
     contexts: List[ExamContext],
 ) -> Tuple[List[_RawQuestion], Dict[int, List[str]]]:
     """Parse opgaven PDF into ordered raw questions and page-cropped figure paths."""
+    raw_questions, figs, _ = _parse_opgaven_pdf_detailed(
+        opgaven_pdf=opgaven_pdf,
+        exam_id=exam_id,
+        subject=subject,
+        assets_dir=assets_dir,
+        contexts=contexts,
+    )
+    return raw_questions, figs
+
+
+def _parse_opgaven_pdf_detailed(
+    opgaven_pdf: Path,
+    exam_id: str,
+    subject: Subject,
+    assets_dir: Path,
+    contexts: List[ExamContext],
+) -> Tuple[List[_RawQuestion], Dict[int, List[str]], Set[int]]:
+    """Parse opgaven PDF into ordered raw questions, figure paths, and copyright-redacted question numbers."""
     doc = pymupdf.open(str(opgaven_pdf))
+    total_chars = sum(len(re.sub(r"\s+", "", p.get_text("text"))) for p in doc)
+    if total_chars < 30:
+        doc.close()
+        raise ValueError(
+            f"unreadable_or_unparseable: {opgaven_pdf.name} appears scanned/image-only ({total_chars} extractable chars)"
+        )
     ctx_ids = {c.id for c in contexts}
 
     @dataclass
@@ -514,10 +712,12 @@ def _parse_opgaven_pdf(
 
     lines_all: List[_LineItem] = []
     page_figures: Dict[int, List[Tuple[pymupdf.Rect, str]]] = {}
+    redacted_q_numbers: Set[int] = set()
 
     for page_idx, page in enumerate(doc):
         page_dict = page.get_text("dict")
         page_text_sample = _clean_pdf_symbols(page.get_text("text"))
+        redacted_q_numbers.update(_extract_redacted_question_numbers(page_text_sample))
         # Skip cover page (page 0) if it has no question point markers like "3p" and mentions Voorblad / Centraal examen
         if (
             page_idx == 0
@@ -584,7 +784,8 @@ def _parse_opgaven_pdf(
     rows: List[_Row] = []
     for item in lines_all:
         item_mid = (item.y0 + item.y1) * 0.5
-        tol = 7.5 if item.x0 < 105 else 6.0
+        prev_has_left_margin = bool(rows and rows[-1].items and rows[-1].items[0].x0 < 120)
+        tol = 7.5 if (item.x0 < 105 and prev_has_left_margin) else 5.2
         if rows and rows[-1].page_idx == item.page_idx and abs(rows[-1].y_mid - item_mid) <= tol:
             rows[-1].items.append(item)
             rows[-1].items.sort(key=lambda it: it.x0)
@@ -648,22 +849,40 @@ def _parse_opgaven_pdf(
         ):
             if current_q_meta is not None:
                 _flush_question(row.page_idx, row.y0)
+            redacted_q_numbers.update(_extract_redacted_question_numbers(row_text))
             saw_copyright_redaction = True
             pending_intro_lines = []
             row_idx += 1
             continue
 
-        # Check for Tekst N / Text N context heading switch (Nederlands / Engels)
-        ctx_match = re.match(r"^(?:Tekst|Text)\s+(\d+)\b(.*)$", row_text, re.IGNORECASE)
+        # Standalone reading-directive row (e.g. "Lees tekst 5.", "Lees bron 1.", "Lees reactie 8.")
+        m_lees_row = re.match(
+            r"^Lees\s+(tekstfragment|tekst|text|bron|reactie)\s+(\d+)\b",
+            row_text,
+            re.IGNORECASE,
+        )
+        if m_lees_row and first.x0 < 130 and len(row_text) <= 85:
+            cand_ctx = _resolve_context_id(m_lees_row.group(1), int(m_lees_row.group(2)), ctx_ids)
+            if cand_ctx is not None:
+                if current_q_meta is not None:
+                    _flush_question(row.page_idx, row.y0)
+                current_context_id = cand_ctx
+                pending_intro_lines.append(row_text)
+                row_idx += 1
+                continue
+
+        # Check for Tekst N / Text N / Bron N / Reactie N / Tekstfragment N context heading switch
+        ctx_match = re.match(r"^(Tekstfragment|Tekst|Text|Bron|Reactie)\s+(\d+)\b(.*)$", row_text, re.IGNORECASE)
         if (
             ctx_match
             and first.x0 < 120
-            and (first.is_bold or len(row_text) <= 20)
-            and not re.search(r"\b(kun je|kan|bevat|gaat over|beschrijft)\b", row_text, re.IGNORECASE)
+            and (first.is_bold or len(row_text) <= 25 or first.x0 < 75)
+            and not row_text.endswith(".")
+            and not _is_prose_context_reference(ctx_match.group(3))
+            and not re.search(r"\b(kun je|kan|bevat|gaat over|beschrijft|uit deze|van beide)\b", row_text, re.IGNORECASE)
         ):
-            t_num = int(ctx_match.group(1))
-            candidate_ctx = f"ctx-{t_num}"
-            if candidate_ctx in ctx_ids:
+            candidate_ctx = _resolve_context_id(ctx_match.group(1), int(ctx_match.group(2)), ctx_ids)
+            if candidate_ctx is not None:
                 current_context_id = candidate_ctx
             if current_q_meta is not None:
                 _flush_question(row.page_idx, row.y0)
@@ -731,6 +950,33 @@ def _parse_opgaven_pdf(
                 if 1 <= pts <= 20 and expected_next_q <= q_num <= max_allowed_q:
                     q_start = (pts, q_num, rest)
 
+        # Pattern D: 2026+ CvTE layout "Vraag  1  Question text... (1 punt)" where point badge sits at end of line or next 1-3 lines
+        if q_start is None:
+            m_v26 = re.match(r"^Vraag\s+(\d{1,2})\b(?:\s+(.*))?$", row_text, re.IGNORECASE)
+            if m_v26 and first.x0 < 95:
+                q_num = int(m_v26.group(1))
+                rest = (m_v26.group(2) or "").strip()
+                if expected_next_q <= q_num <= max_allowed_q:
+                    pts = 1
+                    m_pts_end = re.search(r"\((\d{1,2})\s*punt(?:en)?\)\s*$", rest, re.IGNORECASE)
+                    if m_pts_end:
+                        pts = max(1, min(20, int(m_pts_end.group(1))))
+                        rest = rest[: m_pts_end.start()].strip()
+                    else:
+                        # Look ahead up to 4 rows for "(N punt)" / "(N punten)" before next question/options
+                        for la in range(1, 5):
+                            if row_idx + la >= len(rows):
+                                break
+                            la_row = rows[row_idx + la]
+                            la_text = " ".join(it.text for it in la_row.items).strip()
+                            if re.match(r"^(?:Vraag\s+\d+|Tekst\s+\d+|Text\s+\d+|[A-F]\s)", la_text, re.IGNORECASE):
+                                break
+                            m_la = re.search(r"\((\d{1,2})\s*punt(?:en)?\)\s*$", la_text, re.IGNORECASE)
+                            if m_la:
+                                pts = max(1, min(20, int(m_la.group(1))))
+                                break
+                    q_start = (pts, q_num, rest)
+
         if q_start is not None:
             pts, q_num, rest = q_start
             saw_copyright_redaction = False
@@ -740,11 +986,34 @@ def _parse_opgaven_pdf(
             intro_text = "\n".join(pending_intro_lines).strip() or None
             pending_intro_lines = []
 
-            # Link context if question or intro explicitly mentions "tekst N"
+            # Link context if question or intro explicitly mentions "Lees ..." or a unique Tekst/Bron/Reactie N,
+            # and propagate current_context_id across subsequent questions in the same section.
+            intro_and_rest = f"{intro_text or ''} {rest}"
+            m_lees = re.search(
+                r"\bLees\s+(tekstfragment|tekst|text|bron|reactie)\s+(\d+)\b",
+                intro_and_rest,
+                re.IGNORECASE,
+            )
+            if m_lees:
+                cand = _resolve_context_id(m_lees.group(1), int(m_lees.group(2)), ctx_ids)
+                if cand is not None:
+                    current_context_id = cand
+            else:
+                all_refs = re.findall(
+                    r"\b(tekstfragment|tekst|text|bron|reactie)\s+(\d+)\b",
+                    intro_and_rest,
+                    re.IGNORECASE,
+                )
+                resolved_refs = list(
+                    dict.fromkeys(
+                        c
+                        for k, n in all_refs
+                        if (c := _resolve_context_id(k, int(n), ctx_ids)) is not None
+                    )
+                )
+                if len(resolved_refs) == 1:
+                    current_context_id = resolved_refs[0]
             q_ctx = current_context_id
-            m_ref = re.search(r"\b(?:tekst|text)\s+(\d+)\b", f"{intro_text or ''} {rest}", re.IGNORECASE)
-            if m_ref and f"ctx-{int(m_ref.group(1))}" in ctx_ids:
-                q_ctx = f"ctx-{int(m_ref.group(1))}"
 
             current_q_meta = (
                 q_num,
@@ -829,7 +1098,11 @@ def _parse_opgaven_pdf(
             q_map[nearest_q].images.append(asset_path)
             assigned.add(asset_path)
 
-    return raw_questions, {p: [path for _, path in figs] for p, figs in page_figures.items()}
+    return (
+        raw_questions,
+        {p: [path for _, path in figs] for p, figs in page_figures.items()},
+        redacted_q_numbers,
+    )
 
 
 @dataclass
@@ -881,6 +1154,12 @@ def _reconcile_rubric(
 def _parse_correctievoorschrift_pdf(cv_pdf: Path) -> Dict[int, _ParsedAnswer]:
     """Parse Correctievoorschrift PDF, separating alternative methods so rubric sums match max_points."""
     doc = pymupdf.open(str(cv_pdf))
+    total_chars = sum(len(re.sub(r"\s+", "", p.get_text("text"))) for p in doc)
+    if total_chars < 30:
+        doc.close()
+        raise ValueError(
+            f"unreadable_or_unparseable: {cv_pdf.name} appears scanned/image-only ({total_chars} extractable chars)"
+        )
 
     @dataclass
     class _CvRow:
@@ -1009,21 +1288,24 @@ def _parse_correctievoorschrift_pdf(cv_pdf: Path) -> Dict[int, _ParsedAnswer]:
             if expected_q <= qn <= expected_q + 5:
                 next_x0, next_txt, _ = merged_rows[i + 1]
                 m_ms = re.match(r"^maximumscore\s+(\d{1,2})\b(.*)$", next_txt.strip(), re.IGNORECASE)
-                m_mc = re.match(r"^([A-F])(?:\s+(\d))?$", next_txt.strip())
+                m_mc = re.match(r"^([A-F](?:\s+of\s+[A-F])?)(?:\s+(\d))?$", next_txt.strip())
                 if m_ms:
                     q_header = (qn, int(m_ms.group(1)), m_ms.group(2).strip())
                     i += 1
                 elif m_mc:
-                    pts = int(m_mc.group(2)) if m_mc.group(2) else 1
+                    pts = int(m_mc.group(2)) if m_mc.group(2) else None
                     q_header = (qn, pts, f"Antwoord: {m_mc.group(1)}")
                     i += 1
 
         if q_header is None:
-            m_mc_inline = re.match(r"^(\d{1,2})\s+([A-F])(?:\s+(\d))?$", stripped)
+            m_mc_inline = re.match(
+                r"^(?:[Vv]raag\s+)?(\d{1,2})\s+([A-F](?:\s+of\s+[A-F])?)(?:\s+(\d))?$",
+                stripped,
+            )
             if m_mc_inline and x0 < 105:
                 qn = int(m_mc_inline.group(1))
                 if expected_q <= qn <= expected_q + 5:
-                    pts = int(m_mc_inline.group(3)) if m_mc_inline.group(3) else 1
+                    pts = int(m_mc_inline.group(3)) if m_mc_inline.group(3) else None
                     q_header = (qn, pts, f"Antwoord: {m_mc_inline.group(2)}")
 
         if q_header is not None:
@@ -1059,21 +1341,22 @@ def _parse_correctievoorschrift_pdf(cv_pdf: Path) -> Dict[int, _ParsedAnswer]:
         # Rubric bullet line: "• ... 1" (CvTE uses • for scoring criteria; - is for worked answer steps)
         if stripped.startswith("•"):
             if pending_bullet and not in_alt_or_notes:
-                cur_rubric.append(RubricCriterion(criterion=pending_bullet, points=1))
+                cur_rubric.append(RubricCriterion(criterion=pending_bullet.strip() or "Deelscore", points=1))
                 pending_bullet = None
 
             body = stripped.lstrip("• ").strip()
             extracted = _extract_trailing_score(body, pieces, cur_max_pts or 10)
             if extracted is not None:
                 crit_prefix, pts = extracted
-                crit_text = crit_prefix or "Deelscore"
+                crit_text = crit_prefix.strip() or "Deelscore"
                 if not in_alt_or_notes:
                     cur_rubric.append(RubricCriterion(criterion=crit_text, points=pts))
                 else:
                     cur_lines.append(f"- {crit_text} ({pts}p)")
             else:
                 if in_alt_or_notes:
-                    cur_lines.append(f"- {body}")
+                    if body:
+                        cur_lines.append(f"- {body}")
                 else:
                     pending_bullet = body
             i += 1
@@ -1083,15 +1366,16 @@ def _parse_correctievoorschrift_pdf(cv_pdf: Path) -> Dict[int, _ParsedAnswer]:
         if pending_bullet is not None:
             if re.match(r"^(\d{1,2})$", stripped) and x0 >= 470.0:
                 pts = int(stripped)
+                crit_text = pending_bullet.strip() or "Deelscore"
                 if not in_alt_or_notes:
-                    cur_rubric.append(RubricCriterion(criterion=pending_bullet, points=pts))
+                    cur_rubric.append(RubricCriterion(criterion=crit_text, points=pts))
                 pending_bullet = None
                 i += 1
                 continue
             extracted_tail = _extract_trailing_score(stripped, pieces, cur_max_pts or 10)
             if extracted_tail is not None:
                 tail_prefix, pts = extracted_tail
-                combined = f"{pending_bullet} {tail_prefix}".strip()
+                combined = f"{pending_bullet} {tail_prefix}".strip() or "Deelscore"
                 if not in_alt_or_notes:
                     cur_rubric.append(RubricCriterion(criterion=combined, points=pts))
                 pending_bullet = None
@@ -1121,20 +1405,25 @@ def parse_exam_pdfs(
     assets_root: Path,
     tekstboekje_pdf: Optional[Path] = None,
     uitwerkbijlage_pdf: Optional[Path] = None,
+    aanvulling_pdf: Optional[Path] = None,
+    aanvulling_pdfs: Optional[Sequence[Path]] = None,
     n_term: Optional[float] = None,
+    official_max_points: Optional[int] = None,
     duration_minutes: Optional[int] = None,
     is_official_cse: bool = True,
     p_values: Optional[Dict[int, float]] = None,
     use_gemini: bool = True,
+    strict_gapless: bool = True,
 ) -> Exam:
     """Parse complete VWO exam PDF bundle into a validated Exam Pydantic model."""
     exam_assets_dir = assets_root / exam_id
+    diagnostics: List[str] = []
 
     contexts: List[ExamContext] = []
     if tekstboekje_pdf and tekstboekje_pdf.exists():
         contexts = parse_tekstboekje(tekstboekje_pdf)
 
-    raw_questions, _ = _parse_opgaven_pdf(
+    raw_questions, _, redacted_q_numbers = _parse_opgaven_pdf_detailed(
         opgaven_pdf=opgaven_pdf,
         exam_id=exam_id,
         subject=subject,
@@ -1149,6 +1438,62 @@ def parse_exam_pdfs(
         else {}
     )
 
+    # Parse all aanvulling / erratum PDFs if supplied
+    aanv_paths: List[Path] = []
+    if aanvulling_pdf is not None and aanvulling_pdf.exists():
+        aanv_paths.append(aanvulling_pdf)
+    if aanvulling_pdfs:
+        for p in aanvulling_pdfs:
+            if p.exists() and p not in aanv_paths:
+                aanv_paths.append(p)
+
+    aanv_notes_by_q: Dict[int, List[str]] = {}
+    for ap in aanv_paths:
+        _, q_notes, aan_diag = _parse_aanvulling_pdf(ap)
+        for qn, notes in q_notes.items():
+            aanv_notes_by_q.setdefault(qn, []).extend(notes)
+        for d in aan_diag:
+            logger.info("[%s] %s", exam_id, d)
+            diagnostics.append(d)
+
+    if redacted_q_numbers:
+        msg = f"copyright_redacted_questions={sorted(redacted_q_numbers)}"
+        logger.info("[%s] %s", exam_id, msg)
+        diagnostics.append(msg)
+
+    # Reconcile extracted question numbers between opgaven and correctievoorschrift
+    opg_nums = {rq.question_number for rq in raw_questions}
+    cv_nums = set(cv_answers.keys())
+    expected_max_q = max(
+        max(opg_nums, default=0),
+        max(cv_nums, default=0),
+        max(redacted_q_numbers, default=0),
+    )
+    if expected_max_q == 0 or not raw_questions:
+        raise ValueError(f"unreadable_or_unparseable: No questions extracted from {opgaven_pdf}")
+
+    missing_nums = [
+        n
+        for n in range(1, expected_max_q + 1)
+        if n not in opg_nums and n not in redacted_q_numbers
+    ]
+    if missing_nums:
+        gap_msg = (
+            f"unreadable_or_unparseable: non-contiguous question numbers in {exam_id}: "
+            f"missing={missing_nums}, opgaven={sorted(opg_nums)}, cv={sorted(cv_nums)}, "
+            f"redacted={sorted(redacted_q_numbers)}"
+        )
+        if strict_gapless:
+            raise ValueError(gap_msg)
+        logger.warning(gap_msg)
+        diagnostics.append(gap_msg)
+
+    missing_cv = sorted(opg_nums - cv_nums)
+    if missing_cv:
+        cv_msg = f"correctievoorschrift missing question keys {missing_cv}"
+        logger.warning("[%s] %s", exam_id, cv_msg)
+        diagnostics.append(cv_msg)
+
     # Filter out any bogus parsed items without matching question structure if needed,
     # and reconcile max_points between opgaven and correctievoorschrift
     questions: List[Question] = []
@@ -1161,6 +1506,10 @@ def parse_exam_pdfs(
             max_pts = cv.max_points
 
         model_answer = cv.model_answer if cv else "Zie het officiële correctievoorschrift."
+        if rq.question_number in aanv_notes_by_q:
+            extra_notes = "\n".join(f"- {n}" for n in aanv_notes_by_q[rq.question_number])
+            model_answer = f"{model_answer}\n\n**Aanvulling correctievoorschrift:**\n{extra_notes}"
+
         rubric = (
             _reconcile_rubric(list(cv.rubric), max_pts, model_answer)
             if cv
@@ -1216,6 +1565,14 @@ def parse_exam_pdfs(
         raise ValueError(f"No questions extracted from {opgaven_pdf}")
 
     total_exam_points = sum(q.max_points for q in questions)
+    if official_max_points is not None and official_max_points > 0 and total_exam_points != official_max_points:
+        pts_msg = (
+            f"official_max_points_mismatch: extracted={total_exam_points} != "
+            f"official={official_max_points} (aanvullingen={len(aanv_paths)})"
+        )
+        logger.warning("[%s] %s", exam_id, pts_msg)
+        diagnostics.append(pts_msg)
+
     return Exam(
         id=exam_id,
         subject=subject,
@@ -1229,4 +1586,5 @@ def parse_exam_pdfs(
         is_official_cse=is_official_cse,
         contexts=contexts,
         questions=questions,
+        diagnostics=diagnostics or None,
     )

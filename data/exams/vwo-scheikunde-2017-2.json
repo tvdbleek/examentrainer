@@ -1,0 +1,1095 @@
+{
+  "id": "vwo-scheikunde-2017-2",
+  "subject": "Scheikunde",
+  "year": 2017,
+  "period": 2,
+  "title": "VWO Scheikunde 2017 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 1.5,
+  "max_points": 68,
+  "source_url": "https://archief28.sitearchief.nl/archives/sitearchief/20230828000000/https://www.examenblad.nl/examen/scheikunde-vwo-2/2017/vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-scheikunde-2017-2-q01",
+      "exam_id": "vwo-scheikunde-2017-2",
+      "question_number": 1,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k",
+        "reactiewarmte"
+      ],
+      "group_title": "Kerosine uit zonlicht",
+      "intro_text": "Europese chemici zijn erin geslaagd om vliegtuigbrandstof (kerosine) te\nproduceren uit koolstofdioxide en water. De onderzoekers gebruikten voor\ndeze omzetting een zogeheten solar-reactor. Hierin wordt zonlicht\ngebundeld waardoor in de reactor een zeer hoge temperatuur ontstaat.\nDe reactie (reactie 1) tussen koolstofdioxide en water verloopt bij hoge\ntemperatuur (1000 K).\n4 H2O + 2 CO2  2 CO + 4 H2 + 3 O2 (reactie 1)",
+      "question_text": "Bereken de reactiewarmte voor reactie 1 per mol water.\nNeem aan dat onder deze omstandigheden de waardes van de\nvormingswarmten uit Binas mogen worden gebruikt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "juiste verwerking van de vormingswarmten van water en CO2 (via Binas-tabel 57A): respectievelijk – (–2,42·105) (J mol–1) en – 0,5 × (–3,935·105) (J mol–1)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "juiste verwerking van de vormingswarmte van CO (via Binas-tabel 57A): 0,5 × (–1,105·105) (J mol–1)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "rest van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\n∆E = – (–2,42·105) + – 0,5 × (–3,935·105) + 0,5 × (–1,105·105)\n= +3,84·105 (J mol–1).\nIndien een overigens juiste berekening is gegeven met als uitkomst:\n∆E = + 3,84 (J per mol H2O) 2\nIndien als enige fout één of meer plus- of mintekens zijn verwisseld 2\nIndien de volgende berekening is gegeven:\n∆E = – 4 × (–2,42·105) + – 2 × (–3,935·105) + 2 × (–1,105·105)\n= +1,53·106 (J mol–1) 2\nOpmerking\nWanneer een berekening is gegeven als:\n∆E = – ( –2,42) + 0,5 × – ( –3,935) + 0,5 × ( –1,105) = +3,84·105 (J mol–1),\ndit goed rekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-2-q02",
+      "exam_id": "vwo-scheikunde-2017-2",
+      "question_number": 2,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur"
+      ],
+      "group_title": "Kerosine uit zonlicht",
+      "intro_text": "De gevormde zuurstof moet worden verwijderd voordat het gasmengsel\nverder kan worden gebruikt. De onderzoekers hebben hiervoor in de\nreactor een fijn gaas aangebracht, bedekt met cerium(III)oxide.\nAls cerium(III)oxide reageert met zuurstof ontstaat cerium(IV)oxide\n(reactie 2). Uiteindelijk wordt door reacties 1 en 2 een mengsel van CO en\nH2 verkregen.",
+      "question_text": "Geef de vergelijking voor reactie 2.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "uitsluitend Ce2O3 en O2 voor de pijl",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "uitsluitend CeO2 na de pijl en juiste coëfficiënten",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 Ce2O3 + O2 → 4 CeO2\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-2-q03",
+      "exam_id": "vwo-scheikunde-2017-2",
+      "question_number": 3,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur"
+      ],
+      "group_title": "Kerosine uit zonlicht",
+      "intro_text": null,
+      "question_text": "Geef aan hoeveel mol cerium(III)oxide minimaal aanwezig moet zijn per\nmol CO2 voor het wegvangen van alle zuurstof die ontstaat bij reactie 1.\nLicht je antwoord toe.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2017-2/worksheet-q03.png",
+      "rubric": [
+        {
+          "criterion": "juiste verhouding",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "juiste toelichting",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn geformuleerd:\nUit 2 mol CO2 ontstaat (in reactie 1) 3 mol O2.\nIn reactie 2 wordt 1 mol O2 gebonden door 2 mol Ce2O3/cerium(III)oxide.\nPer mol CO2 is er dus 3 mol Ce2O3/cerium(III)oxide nodig.\nIndien slechts een antwoord is gegeven als: ‘CO2: O2: Ce2O3 = 2: 3: 6’ 1\nOpmerking\nWanneer een onjuist antwoord op vraag 3 het consequente gevolg is van\neen onjuist antwoord op vraag 2, dit niet aanrekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-2-q04",
+      "exam_id": "vwo-scheikunde-2017-2",
+      "question_number": 4,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur"
+      ],
+      "group_title": "Kerosine uit zonlicht",
+      "intro_text": "Het in de reactor gevormde cerium(IV)oxide kan door sterke verhitting\nweer worden omgezet tot cerium(III)oxide (reactie 3).\nDe onderzoekers willen reacties 1 en 2 uitvoeren met een continue\ninstroom en uitstroom van de gassen.\nOm de productie van CO en H2 uit te voeren als een continuproces\nmoeten reacties 1 en 3 tegelijk plaatsvinden.",
+      "question_text": "Geef een mogelijk blokschema van deze productie van CO en H2.\nUit het antwoord moet blijken dat het proces als een continuproces\nverloopt. Geef reactoren en stofstromen weer. Zet bij alle stofstromen de\nnamen en/of formules van de stoffen.\nHet gasmengsel waar de zuurstof uit is verwijderd, ook wel syngas\ngenoemd, werd door de onderzoekers met het Fischer-Tropsch-proces\nomgezet tot kerosine. De gevormde kerosine had een gemiddelde\nmolecuulformule van C14H28. Als bijproduct ontstond alleen water.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "een reactor voor reacties 1 en 2 weergegeven en de stofstromen van koolstofdioxide/CO2, water/H2O, waterstof/H2 en koolstofmono-oxide/CO juist weergegeven",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "een reactor voor reactie 3 weergegeven en de recycle van de ceriumoxides weergegeven",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "uitstroom van zuurstof/O2 uit de reactor waar reactie 3 verloopt naar buiten",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn weergegeven:\nIndien in een overigens juist antwoord de stofstromen van CO en H2 elk\nmet een eigen pijl zijn weergegeven 2\nOpmerkingen\nWanneer een antwoord is gegeven als:, dit goed rekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-2-q05",
+      "exam_id": "vwo-scheikunde-2017-2",
+      "question_number": 5,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": "Kerosine uit zonlicht",
+      "intro_text": null,
+      "question_text": "Geef de vergelijking voor de vorming van deze kerosine met het Fischer-\nTropsch-proces.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "voor de pijl uitsluitend CO en H2 en na de pijl uitsluitend C14H28 en H2O",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "bij juiste stoffen voor en na de pijl de juiste coëfficiënten",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "14 CO + 28 H2 → C14H28 + 14 H2O\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-2-q06",
+      "exam_id": "vwo-scheikunde-2017-2",
+      "question_number": 6,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "kb"
+      ],
+      "group_title": "Kerosine uit zonlicht",
+      "intro_text": null,
+      "question_text": "Bereken hoeveel ton CO2 wordt afgevangen voor het produceren van\n20 m3 van deze kerosine (T = 298 K, p = p0). Ga er bij de berekening van\nuit dat geen andere koolwaterstoffen dan kerosine ontstaan. Maak gebruik\nvan de volgende gegevens:\n- neem aan dat H2 in overmaat beschikbaar is;\n- de dichtheid van de kerosine bedraagt 7,9×10–1 g mL–1.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "berekening van het aantal gram kerosine: 20 (m3) vermenigvuldigen met 106 (mL m–3) en met de dichtheid van kerosine",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van het aantal mol kerosine: het aantal gram kerosine delen door de molaire massa van kerosine (bijvoorbeeld via Binas-tabel 99: 196,36 g mol–1)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van het aantal ton CO2: het aantal mol kerosine vermenigvuldigen met 14 en met de molaire massa van CO2 (bijvoorbeeld via Binas-tabel 98: 44,010 g mol–1) en delen door 106 (ton g–1)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\n20 × 10 6 × 7,9 10 ⋅ - 1 44,010\n× 14 × = 50 (ton)\n196,36 10 6\nKNOxOUT™-verf",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-2-q07",
+      "exam_id": "vwo-scheikunde-2017-2",
+      "question_number": 7,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": "KNOxOUTTM-verf",
+      "intro_text": "Stikstofoxiden (NOx) worden voornamelijk uitgestoten door\nmotorvoertuigen en zijn een belangrijke veroorzaker van luchtvervuiling\nen zure regen. Vooral het roodbruine NO2 is giftig en een belangrijke\nveroorzaker van smog. In Makati, een grote stad in de Filipijnen, is een\ngroot project van start gegaan om de NOx-uitstoot te verminderen.\nHet gemeten gemiddelde volumepercentage NO2 op de plek van het\nproject (metrostation Guadalupe) was in 2009 meer dan 9,6·10–6 %.",
+      "question_text": "Laat met een berekening zien of het gemeten gemiddelde\nvolumepercentage NO2 hoger of lager was dan de grenswaarde\nvan NO2 (TGG 8 uur). (T = 298 K, p = p0)",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "berekening van het aantal mol NO2 per m3: 9,6·10–6 (%) delen door 102 (%) en de uitkomst delen door Vm",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van het aantal mg NO2 per m3: het aantal mol NO2 per m3 vermenigvuldigen met de molaire massa van NO2 (bijvoorbeeld via Binas-tabel 98: 46,006 g mol–1) en vermenigvuldigen met 103 (mg g–1)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de uitkomst vergelijken met de waarde uit Binas-tabel 97A en conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juiste berekening leidt tot de conclusie dat de gemeten concentratie\nlager is dan de grenswaarde.\n 9,6 10 ⋅ - 6 \n 2 \n 10 × 3\n46,006 × 10 = 0,18 (mg m–3), dit is lager dan de\n2,45 10 ⋅ - 2\ngrenswaarde van 0,4 mg m–3.\nIndien in een overigens juist antwoord gebruik is gemaakt van\nVm = 2,24·10–2 (m3 mol–1) 2\nOpmerking\nFouten in de significantie hier niet aanrekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-2-q08",
+      "exam_id": "vwo-scheikunde-2017-2",
+      "question_number": 8,
+      "subject": "Scheikunde",
+      "topic": "Redox & Elektrochemie",
+      "subtopics": [
+        "redox",
+        "oxidator",
+        "reductor"
+      ],
+      "group_title": "KNOxOUTTM-verf",
+      "intro_text": "In Makati verfde men het drukke metrostation Guadalupe met een\nspeciaal soort verf: de zogeheten KNOxOUT™-verf van de Filipijnse firma\nBoysen. Deze verf zorgde ervoor dat de NOx-concentratie drastisch\ndaalde. Dit succes is te danken aan de katalysator TiO2 die in de verf\nverwerkt is. TiO2 zet water- en zuurstofmoleculen onder invloed van\nuv-straling om volgens reactie 1.\nH2O + O2  H+ + HO• + O2 – (reactie 1)",
+      "question_text": "Leg mede aan de hand van de formules van de betrokken deeltjes uit of\ndeze omzetting van water en zuurstof kan worden opgevat als een\nredoxreactie of als een zuur-basereactie.\nDe gevormde deeltjes reageren met NOx tot salpeterzuur. Hierbij wordt uit\nelk deeltje NOx één deeltje salpeterzuur gevormd.\nHet gevormde salpeterzuur wordt vervolgens door het in de verf\naanwezige calciumcarbonaat (CaCO3) volledig geneutraliseerd. De stoffen\ndie bij deze reactie ontstaan, spoelen tijdens een regenbui weg. Als het\ngevormde salpeterzuur volledig wordt geneutraliseerd door\ncalciumcarbonaat ontstaan CO2 en opgelost calciumnitraat.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat O2 een elektron opneemt / H2O een elektron afstaat",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn geformuleerd:\nAls O2 wordt omgezet tot O2 – wordt een elektron opgenomen. / Als H2O\nwordt omgezet tot HO• (en H+) wordt een elektron afgestaan.\nHet is dus een redoxreactie (waarbij H2O functioneert als reductor en O2 als\noxidator).\nIndien een antwoord is gegeven als: ‘Het is een zuur-base reactie, want er\nworden H+ ionen afgestaan.’ of ‘Het is een redoxreactie, want er worden\nelektronen overgedragen.’ 0\nOpmerking\nWanneer een antwoord is gegeven als: ‘Zuurstof is een oxidator, dus het is\neen redox-reactie.’ of ‘Zuurstof is een element, dus het is een redox-\nreactie.’, dit goed rekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-2-q09",
+      "exam_id": "vwo-scheikunde-2017-2",
+      "question_number": 9,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "h3o+"
+      ],
+      "group_title": "KNOxOUTTM-verf",
+      "intro_text": null,
+      "question_text": "Geef de vergelijking van de reactie van calciumcarbonaat met opgelost\nsalpeterzuur waarbij onder andere CO2 en opgelost calciumnitraat\nontstaan.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "voor de pijl uitsluitend CaCO3 en H3O+",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "na de pijl uitsluitend Ca2+, H2O en CO2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "bij juiste stoffen voor en na de pijl de juiste coëfficiënten",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "CaCO3 + 2 H3O+ → Ca2+ + 3 H2O + CO2\nIndien de volgende vergelijking is gegeven:\nCaCO3 + 2 HNO3 → Ca2+ + 2 NO3 – + H2O + CO2 2\nIndien de volgende vergelijking is gegeven:\nCaCO3 + 2 HNO3 → Ca(NO3)2 + H2O + CO2 1\nIndien de volgende vergelijking is gegeven:\nCaCO3 + HNO3 → Ca2+ + NO3 – + HCO3 – 1\nOpmerking\nWanneer een vergelijking is gegeven als:\nCaCO3 + 2 H+ → Ca2+ + H2O + CO2, dit goed rekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-2-q10",
+      "exam_id": "vwo-scheikunde-2017-2",
+      "question_number": 10,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur"
+      ],
+      "group_title": "KNOxOUTTM-verf",
+      "intro_text": "In het experiment in Makati werd in totaal 4100 m2 muur geverfd.\nGemiddeld zette de verf per m2 muur 0,26 gram aan NOx per dag om tot\nsalpeterzuur. Er is gepland om de muur elke vijf jaar opnieuw te verven.",
+      "question_text": "Leg uit, met behulp van een berekening van de benodigde massa aan\ncalciumcarbonaat per m2 muur, of de verf gedurende vijf jaar het ontstane\nsalpeterzuur kan neutraliseren.\nMaak onder andere gebruik van de volgende gegevens:\n- per m2 muur is 0,40 L verf nodig;\n- de dichtheid van de verf bedraagt 1,52 kg L–1;\n- de gemiddelde molaire massa van NOx is 30,8 g mol–1.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "berekening van het aantal gram NOx dat in 5 jaar wordt omgezet tot salpeterzuur per m2: 365,25 (dag jaar–1) vermenigvuldigen met 5 (jaar) en met 0,26 (g dag–1)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van het aantal mol salpeterzuur dat ontstaat (is gelijk aan het aantal mol NOx dat wordt omgezet): het aantal gram NOx delen door de gemiddelde molaire massa van NOx",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van het benodigde aantal gram CaCO3: het aantal mol salpeterzuur delen door 2 en de uitkomst vermenigvuldigen met de molaire massa van CaCO3 (bijvoorbeeld via Binas-tabel 98: 100,09 g mol–1)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van het gebruikte aantal gram verf per m2 en conclusie: het gebruikte volume verf vermenigvuldigen met de dichtheid en met 103 (g kg–1)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste berekening met conclusie zijn:\n- In 5 jaar tijd is er per m2 muur\n5 × 365,25 × 0,26 1 2\n× × 100,09 = 7,7 10 g ⋅ calciumcarbonaat nodig\n30,8 2\nom het ontstane salpeterzuur te neutraliseren.\nPer m2 wordt er 0,40 × 1,52 × 10 3 = 6,1 10 ⋅ 2 gram verf gebruikt.\nEr zou dus meer calciumcarbonaat dan verf moeten zijn, dus de verf\nbevat onvoldoende CaCO3 om 5 jaar lang het ontstane salpeterzuur te\nkunnen neutraliseren.\n- Als de verf geheel uit CaCO3 zou bestaan, kan er per m2 van de muur\neen hoeveelheid salpeterzuur worden geneutraliseerd die uit\n0,40 × 1,52 × 10 3\n× 2 × 30,8 = 3,7 10 g ⋅ 2 NOx ontstaat.\n100,09\nIn 5 jaar tijd wordt per m2 van de muur\n0,26 × 365,25 × 5 = 4,7 10 g ⋅ 2 NOx omgezet. De verf bevat dus\nonvoldoende CaCO3 om 5 jaar lang het ontstane salpeterzuur te kunnen\nneutraliseren.\nof\nVraag Antwoord Scores\n- berekening van het maximale aantal gram CaCO3 per m2 (als verf\ngeheel uit CaCO3 zou bestaan): het gebruikte volume verf\nvermenigvuldigen met de dichtheid en met 103 (g kg–1) 1\n- berekening van het maximale aantal mol salpeterzuur dat kan worden\ngeneutraliseerd per m2: het aantal gram CaCO3 delen door de molaire\nmassa van CaCO3 (bijvoorbeeld via Binas-tabel 98: 100,09 g mol–1) en\nde uitkomst vermenigvuldigen met 2 1\n- berekening van het aantal gram NOx: het aantal mol NOx (is gelijk aan\nhet aantal mol salpeterzuur) vermenigvuldigen met de gemiddelde\nmolaire massa van NOx 1\n- berekening van het aantal gram NOx dat onschadelijk wordt gemaakt\nper m2 en conclusie: 365,25 (dag jaar–1) vermenigvuldigen met 5 (jaar)\nen met 0,26 (g dag–1) 1\nOpmerkingen\n- Wanneer een onjuist antwoord op vraag 10 het consequente gevolg is\nvan een onjuist antwoord op vraag 9, dit niet aanrekenen.\n- Wanneer in een overigens juist antwoord gebruik is gemaakt van\n365 (dag jaar–1), dit goed rekenen.\n- Fouten in de significantie hier niet aanrekenen.\nVraag Antwoord Scores\nBatterijen opladen met NaSi",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-2-q11",
+      "exam_id": "vwo-scheikunde-2017-2",
+      "question_number": 11,
+      "subject": "Scheikunde",
+      "topic": "Redox & Elektrochemie",
+      "subtopics": [
+        "batterij"
+      ],
+      "group_title": "Batterijen opladen met NaSi",
+      "intro_text": "In 2012 werd op een vakantiebeurs een draagbare batterijoplader\ngepresenteerd om bijvoorbeeld een mobieltje op te laden.\nIn de oplader bevindt zich een eenmalig te gebruiken capsule met\nnatriumsilicide. Het benodigde natriumsilicide wordt bereid door\nsiliciumpoeder en vloeibaar natrium met elkaar te laten reageren bij\n400 °C.\nDe verhoudingsformule van natriumsilicide is NaSi. Natriumsilicide is\nopgebouwd uit Na+ en Si4 4– ionen. Een Si4 4– ion heeft de vorm van een\ntetraëder. Op elk hoekpunt van de tetraëder is een Si deeltje aanwezig.",
+      "question_text": "Geef de Lewisstructuur van een ion Si4 4–. Geef formele ladingen aan.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "vier siliciumatomen op de hoekpunten van de tetraëder en de zes gemeenschappelijke elektronenparen juist weergegeven",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de niet-bindende elektronenparen juist weergegeven",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de formele ladingen juist weergegeven",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn weergegeven:\nIndien het volgende antwoord is gegeven: 2\nIndien het volgende antwoord is gegeven: 1\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-2-q12",
+      "exam_id": "vwo-scheikunde-2017-2",
+      "question_number": 12,
+      "subject": "Scheikunde",
+      "topic": "Redox & Elektrochemie",
+      "subtopics": [
+        "batterij"
+      ],
+      "group_title": "Batterijen opladen met NaSi",
+      "intro_text": "In de oplader wordt het natriumsilicide in contact gebracht met water,\nwaarbij waterstof ontstaat (reactie 1).\n2 NaSi (s) + 5 H2O (l)  Na2Si2O5 (s) + 5 H2 (g) (reactie 1)\nIn de technische toelichting bij de oplader staat dat een capsule 4,5 g\nnatriumsilicide-poeder bevat.\nPer capsule ontstaat 4,0 L waterstofgas (T = 298 K, p = p0).",
+      "question_text": "Bereken het rendement van de waterstofproductie in de oplader\n(T = 298 K, p = p0).",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "berekening van het aantal mol H2 dat kan ontstaan: 4,5 (g) delen door de molaire massa van NaSi (bijvoorbeeld via Binas-tabel 99: 51,08 g mol–1) en vermenigvuldigen met 5 en delen door 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van het aantal liter H2 dat kan ontstaan: het aantal mol vermenigvuldigen met Vm en met 103 (L m–3)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van het rendement: 4,0 (L) delen door het aantal liter H2 dat kan ontstaan en vermenigvuldigen met 102(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\n4,0 2 1\n× 10 = 7,4 10 ⋅ (%)\n4,5 5 - 2 3\n× × 2,45 10 ⋅ × 10\n51,08 2\nIndien in een overigens juist antwoord het aantal liter waterstof is berekend\nmet behulp van de molaire massa van waterstof en de dichtheid van\nwaterstof uit Binas-tabel 11 2\nOpmerking\nWanneer in een overigens juist antwoord net als in vraag 7 gebruik is\ngemaakt van Vm = 2,24·10–2 (m3 mol–1), hiervoor hier geen scorepunt in\nmindering brengen.\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 12 moet Indien in een overigens juist antwoord het aantal liter waterstof is berekend met behulp van de molaire massa van waterstof en de dichtheid van waterstof uit Binas-tabel 11 2 worden vervangen door: Indien in een overigens juist antwoord het aantal liter waterstof is berekend met behulp van de molaire massa van waterstof en de dichtheid van waterstof uit Binas-tabel 12 2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-2-q13",
+      "exam_id": "vwo-scheikunde-2017-2",
+      "question_number": 13,
+      "subject": "Scheikunde",
+      "topic": "Redox & Elektrochemie",
+      "subtopics": [
+        "brandstofcel",
+        "batterij"
+      ],
+      "group_title": "Batterijen opladen met NaSi",
+      "intro_text": "De gevormde waterstof stroomt naar het andere deel van de oplader waar\nzich een waterstofbrandstofcel bevindt. In de waterstofbrandstofcel wordt\nde waterstof omgezet tot water.\nBijzonder aan deze oplader is dat de oplader voor gebruik moet worden\ngevuld met water. Een persbericht over deze oplader kreeg daarom als\ntitel ‘Mobieltje opladen met water’. Deze titel lijkt te suggereren dat de\noplader zijn energie uit water haalt.",
+      "question_text": "Geef de vergelijking van de reactie die verloopt in de\nwaterstofbrandstofcel en leg uit dat de energie die de oplader levert\nniet wordt geleverd door het toegevoegde water.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "2 H2  +  O2  →  2 H2O",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "notie dat in reactie 1 evenveel water wordt verbruikt als er in de brandstofcel wordt gevormd / notie dat over beide reacties gezien geen water wordt verbruikt / notie dat water in reactie 1 de beginstof is en in de brandstofcel het eindproduct is",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- De reactie die in de waterstofbrandstofcel verloopt is\n2 H2 + O2 → 2 H2O. Al het water dat wordt verbruikt in reactie 1,\nwordt weer teruggevormd in de brandstofcel. (Er komt dus geen energie\nvrij uit de omzetting van water.)\n- De reactie die in de waterstofbrandstofcel verloopt is\n2 H2 + O2 → 2 H2O. Het water is dus in reactie 1 de beginstof en in\nreactie 2 het product. (Er komt dus geen energie vrij uit de omzetting\nvan water.)\nOpmerking\nWanneer een antwoord is gegeven als: ‘De reactie die in de\nwaterstofbrandstofcel verloopt is 2 H2 + O2 → 2 H2O. De energie die\nhierbij vrijkomt is afkomstig van het NaSi in reactie 1 (en niet van het\nwater).’, dit goed rekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-2-q14",
+      "exam_id": "vwo-scheikunde-2017-2",
+      "question_number": 14,
+      "subject": "Scheikunde",
+      "topic": "Groene Chemie & Materialen",
+      "subtopics": [
+        "atoomeconomie",
+        "groene chemie",
+        "duurzaam"
+      ],
+      "group_title": "Batterijen opladen met NaSi",
+      "intro_text": "De oplader wordt in persberichten aangeprezen als duurzaam.\nOm dat te onderbouwen, noemt de fabrikant de volgende punten:\n- natriumsilicide wordt bereid uit grondstoffen die zeer ruimschoots\naanwezig zijn op aarde: natriumchloride en siliciumdioxide (zand);\n- de reactie waarbij natriumsilicide wordt gevormd uit natrium en silicium\nkost geen energie en levert geen enkel bijproduct op;\n- tijdens stroomlevering komt alleen waterdamp in de atmosfeer;\n- de capsule kan na gebruik bij het gewone afval omdat de uitgewerkte\ncapsule geen schadelijke stoffen bevat.\nTwee leerlingen twijfelen over de duurzaamheid van deze oplader.\nZe merken dat de fabrikant positieve punten noemt, zoals de goede\natoomeconomie van de vorming van natriumsilicide. Om een goede\nafweging te kunnen maken of deze oplader duurzaam is in productie en\ngebruik, vullen ze de bovenstaande opsomming aan. Ze noteren enkele\ngegevens over productie en gebruik van de oplader, waaruit blijkt dat niet\nwordt voldaan aan enkele uitgangspunten in de groene chemie.",
+      "question_text": "Noteer bij elk van de volgende uitgangspunten in de groene chemie een\ngegeven waaruit blijkt dat niet wordt voldaan aan deze uitgangspunten.\nGebruik gegevens uit de voorgaande teksten over de productie en het\ngebruik van de oplader. Gebruik onder andere Binas-tabel 97F.\nNoteer je antwoord als volgt:\n- Uitgangspunt 2: …\n- Uitgangspunt 6: …\n- Uitgangspunt 12: …",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van juiste gegevens zijn:",
+          "points": 3,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van juiste gegevens zijn:\nUitgangspunt 2:\n- De atoomeconomie voor de bereiding van NaSi uit de grondstoffen\nzand en zout is geen 100% (omdat zand bestaat uit SiO2 en zout uit\nNaCl).\n- Er ontstaan wel afvalproducten (met massa) bij de bereiding van Na en\nSi (uit zand en zout).\nUitgangspunt 6:\n- De vormingswarmten van SiO2 en NaCl zijn (zeer) negatief, dus voor\nde bereiding van Na en Si is (veel) energie nodig.\n- De bereiding van natriumsilicide verloopt niet bij kamertemperatuur.\n- Voor het beoordelen van de benodigde energie moet het hele proces\nworden beoordeeld.\nUitgangspunt 12:\n- Met name het tussenproduct natrium is een gevaarlijke stof.\n- Natriumsilicide is onveilig omdat het niet in contact mag komen met\nwater.\n- Waterstof is een brandbaar explosief gas. Daardoor brengt de\ntoepassing van waterstof in deze oplader risico’s met zich mee.\nper juist gegeven 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-2-q15",
+      "exam_id": "vwo-scheikunde-2017-2",
+      "question_number": 15,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "katalysator",
+        "activeringsenergie",
+        "k"
+      ],
+      "group_title": "Batterijen opladen met NaSi",
+      "intro_text": "Om de waterstofproductie per gram poeder te verhogen heeft de fabrikant\nnog een andere capsule ontwikkeld waarin behalve natriumsilicide ook\nnatriumboorhydride (NaBH4) aanwezig is.\nDe reactie tussen natriumsilicide-poeder en water verloopt snel en\nexotherm. Natriumboorhydride-poeder reageert maar heel langzaam met\nwater. Opmerkelijk is dat in het mengsel van natriumsilicide-poeder en\nnatriumboorhydride-poeder beide stoffen snel worden omgezet.",
+      "question_text": "Geef een verklaring voor het gegeven dat zuiver natriumboorhydride\nslechts moeizaam met water reageert, maar wel snel reageert als het is\ngemengd met natriumsilicide.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juist antwoord zijn:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- De reactie van NaSi met water is exotherm. Daardoor stijgt de\ntemperatuur en zal de reactie van NaBH4 met water sneller verlopen.\n- NaSi en/of Na2Si2O5 werken als katalysator / verlagen de\nactiveringsenergie voor de reactie van NaBH4 met water.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-2-q16",
+      "exam_id": "vwo-scheikunde-2017-2",
+      "question_number": 16,
+      "subject": "Scheikunde",
+      "topic": "Redox & Elektrochemie",
+      "subtopics": [
+        "batterij"
+      ],
+      "group_title": "Batterijen opladen met NaSi",
+      "intro_text": "De fabrikant vermeldt niet in welke verhouding de twee stoffen gemengd\nzijn, maar wel dat 100 g van het mengsel na de reactie met water\nmaximaal 15,7 g waterstof kan leveren.\nUit de reactie van natriumboorhydride met water ontstaan waterstof,\nnatriumhydroxide en B(OH)3. Dit is reactie 2.",
+      "question_text": "Geef de vergelijking van reactie 2.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "voor de pijl NaBH4 en na de pijl NaOH en B(OH)3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "voor de pijl H2O en na de pijl H2 en bij juiste stoffen voor en na de pijl de juiste coëfficiënten",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "NaBH4 + 4 H2O → NaOH + B(OH)3 + 4 H2\nOpmerking\nWanneer een vergelijking is gegeven als:\nNaBH4 + 4 H2O → Na+ + OH– + B(OH)3 + 4 H2, dit goed rekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-2-q17",
+      "exam_id": "vwo-scheikunde-2017-2",
+      "question_number": 17,
+      "subject": "Scheikunde",
+      "topic": "Redox & Elektrochemie",
+      "subtopics": [
+        "batterij"
+      ],
+      "group_title": "Batterijen opladen met NaSi",
+      "intro_text": null,
+      "question_text": "Bereken met behulp van reacties 1 en 2 hoeveel gram natriumsilicide\naanwezig is in 100 g van dit mengsel.\nNeem aan dat het rendement van beide reacties 100% bedraagt.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "berekening van het aantal mol geleverde H2: 15,7 (g) delen door de molaire massa van H2 (2,016 g mol–1)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "stellen van x voor de massa van NaSi en (100–x) voor de massa van NaBH4",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "uitwerken van het aantal mol H2 dat geleverd wordt per stof: x delen door de molaire massa van NaSi (bijvoorbeeld via Binas-tabel 99: 51,08 g mol–1) en de uitkomst vermenigvuldigen met 2,5 respectievelijk (100–x) delen door de molaire massa van NaBH4 (bijvoorbeeld via Binas-tabel 99: 37,83 g mol–1) en de uitkomst vermenigvuldigen met 4",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van het aantal gram NaSi: sommeren van het aantal mol H2 afkomstig van beide reacties en gelijk stellen aan het werkelijk geleverde aantal mol H2 en uitwerken van x",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\n x 100 - x  15,7\n × 2,5 + × 4  =, leidend tot x = 49,1 (g NaSi).\n 51,08 37,83  2,016\nIndien de massa NaBH4 juist is berekend 3\nOpmerking\nWanneer een onjuist antwoord op vraag 17 het consequente gevolg is van\neen onjuist antwoord op vraag 16, dit niet aanrekenen.\nVraag Antwoord Scores\nZwetende gebouwen koelen af",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-2-q18",
+      "exam_id": "vwo-scheikunde-2017-2",
+      "question_number": 18,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "base",
+        "ph"
+      ],
+      "group_title": "Zwetende gebouwen koelen af",
+      "intro_text": "Het koelen van kantoorgebouwen kost veel energie. Een manier om de\nenergiekosten voor het koelen te verminderen is het dak van het gebouw\nmet sponsachtig materiaal te bedekken dat regenwater opneemt.\nWanneer later de zon schijnt, verdampt het water waardoor het gebouw\nminder opwarmt. Een groep wetenschappers heeft onderzocht of een\nhydrogel hiervoor een geschikt materiaal is. Een hydrogel is een\nhomogeen mengsel van een polymeer met water. De watermoleculen zijn\ningesloten tussen de polymeerketens. Interacties tussen de ketens zorgen\nervoor dat het mengsel niet vloeibaar is en niet ontmengt.\nWetenschappers onderzochten eerst of een hydrogel gebaseerd op het\npolymeer pHEMA geschikt was om gebouwen te koelen.\npHEMA is het additiepolymeer van HEMA.\nHO CH2 CH2 O C C CH2\nHEMA O CH3\npHEMA wordt bereid door aan een mengsel van HEMA met water een\nkleine hoeveelheid ammoniumpersulfaat, (NH4)2S2O8, toe te voegen. De\ninitiatiereactie van de polymerisatie is hieronder weergegeven.\nS2O8 2–  2 SO4 – (initiatie)\nHet deeltje SO4 – is het radicaal dat de polymerisatie op gang brengt.",
+      "question_text": "Geef een mogelijke Lewisstructuur van het deeltje SO4 –, waaruit blijkt dat\nhet deeltje een radicaal is. Geef formele ladingen aan.\nNeem aan dat de covalentie van zwavel zes is.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "het juiste aantal elektronenparen weergegeven en de • op een O atoom",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de formele lading juist weergegeven",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn weergegeven:\nIndien de volgende Lewisstructuur is gegeven: 1\nIndien de volgende Lewisstructuur is gegeven: 0\nOpmerking\nWanneer de volgende Lewisstructuur is gegeven:, dit hier goed rekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-2-q19",
+      "exam_id": "vwo-scheikunde-2017-2",
+      "question_number": 19,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "ph"
+      ],
+      "group_title": "Zwetende gebouwen koelen af",
+      "intro_text": "Het radicaal SO4 – reageert met HEMA, waardoor uiteindelijk pHEMA\nontstaat.",
+      "question_text": "Geef de vergelijking van de propagatiereactie van een deeltje SO4 – met\neen molecuul HEMA. Geef het deeltje SO4 – aan met R•.\nGeef met pijlen aan hoe elektronen zich verplaatsen tijdens de reactie.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "voor de reactiepijl R• en HEMA en na de pijl uitsluitend enkelvoudige bindingen in het fragment R–C–CH2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "voor de reactiepijl juiste weergave van de pijlen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "na de reactiepijl de • op de juiste plaats en de rest van het fragment juist",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn weergegeven:\nIndien als enige fout voor én na de pijl een overschrijffout is gemaakt in\nbovenstaande weergave van de ‘zijgroep’ van HEMA 2\nOpmerking\nWanneer de verplaatsing van elektronen is weergegeven met (gebogen)\nreactiepijlen zoals →, dit niet aanrekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-2-q20",
+      "exam_id": "vwo-scheikunde-2017-2",
+      "question_number": 20,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "polymeer",
+        "additie"
+      ],
+      "group_title": "Zwetende gebouwen koelen af",
+      "intro_text": "pHEMA kan veel water opnemen. Als pHEMA geheel met water wordt\nverzadigd, bedraagt het massapercentage water in de ontstane hydrogel\n72%.",
+      "question_text": "Bereken hoeveel moleculen water per monomeereenheid in deze hydrogel\nvan pHEMA worden opgenomen.\nNeem aan dat het massapercentage ammoniumpersulfaat in de hydrogel\nte verwaarlozen is.\nOmdat pHEMA in de praktijk figuur 1\nbleek tegen te vallen, is het CH CH2 CH CH2 CH CH2 CH CH2\nverwante polymeer pNIPAM\nC O C O C O C O\nonderzocht. In figuur 1 is een\ngedeelte van de N H N H N H N H\nmicrostructuur van pNIPAM CH CH3 CH2 CH CH3 CH CH3\nweergegeven. pNIPAM is een CH3 N H CH3 CH3\nnetwerkpolymeer dat wordt C O\ngemaakt uit twee monomeren. CH CH2 CH CH2 CH CH2 CH CH2\nBij de polymerisatie treden\nuitsluitend additiereacties op. C O C O C O\nN H N H N H\nCH CH3 CH CH3 CH CH3\nCH3 CH3 CH3",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "berekening van het aantal mol monomeereenheden HEMA bijvoorbeeld per 100 g mengsel: 72 aftrekken van 102 en delen door de molaire massa van een eenheid C6H10O3 (bijvoorbeeld via Binas-tabel 99: 130,14 g mol–1)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van het aantal moleculen water per monomeereenheid HEMA: 72 delen door de molaire massa van H2O (bijvoorbeeld via Binas-tabel 98: 18,015 g mol–1) en delen door het aantal mol monomeereenheden HEMA",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\n 72 \n 18,015 \n  = 19 (moleculen water per monomeereenheid).\n 10 2 - 72 \n \n 130,14 \nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-2-q21",
+      "exam_id": "vwo-scheikunde-2017-2",
+      "question_number": 21,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "structuurformule"
+      ],
+      "group_title": "Zwetende gebouwen koelen af",
+      "intro_text": null,
+      "question_text": "Geef de structuurformule van het monomeer dat voor de crosslinks in\npNIPAM zorgt.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "de twee C=C bindingen in de crosslinker op de juiste positie",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "rest van de structuur",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn weergegeven:\nIndien het volgende antwoord is gegeven: 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-2-q22",
+      "exam_id": "vwo-scheikunde-2017-2",
+      "question_number": 22,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "kb"
+      ],
+      "group_title": "Zwetende gebouwen koelen af",
+      "intro_text": "Als pNIPAM-korrels worden samengevoegd met water bij een temperatuur\nonder 33 °C zwelt het materiaal op door opname van water. Ketendelen\nvan pNIPAM worden dan volledig omgeven door watermoleculen.\nOp de uitwerkbijlage is figuur 1 nogmaals weergegeven.",
+      "question_text": "Geef op de uitwerkbijlage weer hoe twee watermoleculen gebonden zijn\naan pNIPAM.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2017-2/worksheet-q22.png",
+      "rubric": [
+        {
+          "criterion": "juiste weergave van een molecuul water met een juiste waterstofbrug met pNIPAM",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "juiste weergave van het andere molecuul water met een juiste waterstofbrug met pNIPAM",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn weergegeven:\nIndien in een overigens juist antwoord behalve minstens twee juiste\nwaterstofbruggen ook één of meer onjuiste waterstofbruggen zijn getekend 1\nVraag Antwoord Scores\nIndien een antwoord is gegeven als: 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-2-q23",
+      "exam_id": "vwo-scheikunde-2017-2",
+      "question_number": 23,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "ph"
+      ],
+      "group_title": "Zwetende gebouwen koelen af",
+      "intro_text": "Als een dak wordt bedekt met een laag pNIPAM-korrels, kan het materiaal\nwater opnemen tijdens regenbuien. Als dan later de zon schijnt neemt de\nnatte hydrogel energie op én verdampt het water. Hierdoor zal een\ngebouw minder opwarmen. Omdat het proces herhaalbaar is, kan het\nmateriaal langere tijd worden gebruikt.\nHet eerder onderzochte pHEMA is niet geschikt voor deze toepassing\nomdat bij het verdampen van water zich een harde korst van pHEMA\nvormt. Hierdoor wordt de opname van water belemmerd.\nDe onderzoekers veronderstellen dat dit wordt veroorzaakt doordat tijdens\nhet opdrogen de polymeerketens van pHEMA zich regelmatig\nrangschikken waardoor kristallijne gebieden worden gevormd. De\ninteracties tussen de ketens zijn dan zo sterk dat watermoleculen niet\nmeer tussen de ketens kunnen dringen.",
+      "question_text": "Leg uit op microniveau waarom in pNIPAM geen kristallijne gebieden\nworden gevormd tijdens het opdrogen.\nOm de koelende werking van pNIPAM te onderzoeken, zijn\ntemperatuurmetingen gedaan aan een miniatuurhuis waarvan het dak met\neen laag pNIPAM-korrels is bedekt. Aan het begin van de meting werd de\nlaag verzadigd met water. Het miniatuurhuis werd vervolgens verwarmd\nonder een sterke lamp, terwijl de temperatuur van de natte hydrogel werd\ngemeten. De temperatuur van de natte hydrogel steeg van 24 °C tot 33 °C\ndoor de opname van energie.\nBij 33 °C bleef de temperatuur constant totdat al het aanwezige water was\nverdampt.\nDe totale hoeveelheid energie die op dat moment is opgenomen door de\npNIPAM-laag hoeft niet meer door koeling te worden afgevoerd.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat in pNIPAM (door de crosslinks) de ketendelen niet vrij kunnen bewegen ten opzichte van elkaar (tijdens het opdrogen)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "notie dat hierdoor de ketendelen zich niet regelmatig kunnen rangschikken (waardoor geen kristallijne gebieden ontstaan)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn geformuleerd:\nDe aanwezige ketendelen in pNIPAM kunnen (door de crosslinks) niet vrij\nbewegen ten opzichte van elkaar (tijdens het opdrogen).\nDe ketendelen kunnen zich hierdoor niet regelmatig rangschikken\n(waardoor geen kristallijne gebieden ontstaan).",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-2-q24",
+      "exam_id": "vwo-scheikunde-2017-2",
+      "question_number": 24,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": "Zwetende gebouwen koelen af",
+      "intro_text": null,
+      "question_text": "Bereken hoeveel energie per m2 is opgenomen door de pNIPAM-laag als\ngevolg van de temperatuurstijging en het verdampen van het water.\nMaak onder andere gebruik van de volgende gegevens:\n- in de laag was 2,8 kg water per m2 aanwezig;\n- het massapercentage water in de pNIPAM-laag bedroeg 84%;\n- de soortelijke warmte van de natte hydrogel bedraagt 4,0·103 J kg–1;\n- de verdampingswarmte van water bedraagt 2,26·106 J kg–1.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "berekening van het aantal kg natte hydrogel per m2: 102(%) delen door 84(%) en vermenigvuldigen met 2,8 (kg)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van de opgenomen energie per m2 bij het opwarmen: 24 (°C) aftrekken van 33 (°C) en de uitkomst vermenigvuldigen met het berekende aantal kg natte hydrogel per m2 en met de soortelijke warmte van de natte hydrogel",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van de totale opgenomen energie per m2: 2,8 (kg) vermenigvuldigen met de verdampingswarmte van water en de uitkomst optellen bij de berekende waarde voor het opwarmen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\n10 2\n× 2,8 × ( 33 - 24 ) × 4,0 10 ⋅ 3 + 2,8 × 2,26 10 ⋅ 6 = 6,4 10 (J m ) ⋅ 6 - 2\n84\nOpmerking\nFouten in de significantie hier niet aanrekenen.\nVraag Antwoord Scores\nDe bacteriële celwand\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 24 moeten altijd 3 scorepunten worden toegekend, ongeacht of er wel of geen antwoord gegeven is, en ongeacht het gegeven antwoord. Toelichting: In de vraag is de eenheid van de soortelijke warmte onjuist. Omdat soortelijke warmte niet tot de examenstof behoort, kunnen kandidaten hierdoor mogelijk niet tot het juiste antwoord komen. en Op pagina 14,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-2-q25",
+      "exam_id": "vwo-scheikunde-2017-2",
+      "question_number": 25,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "peptide"
+      ],
+      "group_title": "De bacteriële celwand",
+      "intro_text": "Bacteriën hebben behalve een celmembraan ook een celwand om hun\ncellen. Het belangrijkste bestanddeel van deze celwand is mureïne.\nMureïne bestaat uit lange sacharide-ketens die door korte peptideketens\nmet elkaar zijn verbonden. In de sacharide-keten zijn afwisselend\neenheden NAG en NAM aanwezig. In figuur 1 is een deel van de keten\nvan mureïne weergegeven.\nfiguur 1\nCH2OH R1 H O\nO R1 = N C\nO CH3\nOH R2\nO CH3 O peptideketen\nO\nR1 CH2OH n R2 = O CH C 1 2 3\nNAG en NAM zijn beide afgeleid van één van de monosachariden die zijn\nweergegeven in Binas-tabel 67F.",
+      "question_text": "Geef de naam van de monosacharide waarvan NAG en NAM beide zijn\nafgeleid.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2017-2/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(D-)glucose (in de β-cycloformule)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "(D-)glucose (in de β-cycloformule)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-2-q26",
+      "exam_id": "vwo-scheikunde-2017-2",
+      "question_number": 26,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "amine",
+        "peptide"
+      ],
+      "group_title": "De bacteriële celwand",
+      "intro_text": "Aan iedere NAM-eenheid is in R2 een figuur 2\nkorte peptideketen gebonden. Zowel het ~NAG-NAM-NAG~\naantal aminozuren in de peptideketen O\nals de samenstelling van de aminozuren\nis hierbij afhankelijk van de CH CH3\nbacteriesoort. In figuur 2 is de C O\npeptideketen weergegeven die voorkomt HN\nin mureïne van de bacteriesoort E. coli. CH2 1\nAminozuur 2 in deze peptideketen is op O C\neen afwijkende manier in de keten O NH\nopgenomen. C CH 2\nHO CH2",
+      "question_text": "Geef de naam van aminozuur 2 en geef H2C\naan wat er afwijkend is in de manier C O\nwaarop dit aminozuur in de peptideketen HN O CH3 O\nis opgenomen. CH C N CH C OH\nGebruik Binas-tabel 67H. H2C H 4\n3 CH2\nAminozuur 3 in de peptideketen bij H2C O\nE. coli is het zogeheten CH C OH\ndiaminopimelinezuur (DAP). H2N",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "glutaminezuur/Glu/2-aminopentaandizuur",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "notie dat de zuurgroep van de restgroep onderdeel is van de peptideketen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn geformuleerd:\nHet is glutaminezuur/Glu/2-aminopentaandizuur. De zuurgroep van de\nrestgroep is hier onderdeel van de peptideketen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-2-q27",
+      "exam_id": "vwo-scheikunde-2017-2",
+      "question_number": 27,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "structuurformule",
+        "peptide"
+      ],
+      "group_title": "De bacteriële celwand",
+      "intro_text": null,
+      "question_text": "Geef de structuurformule van het aminozuur DAP. Gebruik figuur 2.\nHet aminozuur DAP is niet in Binas opgenomen.\nDe verschillende sacharide-ketens van mureïne liggen parallel aan elkaar.\nTussen de peptideketens aan de NAM-eenheden worden\npeptidebindingen gevormd. Hierdoor ontstaan crosslinks zoals in figuur 3\nschematisch is weergegeven.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "in de structuurformule twee aminogroepen en twee zuurgroepen weergegeven",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de plaats van de weergegeven aminogroepen en de weergegeven zuurgroepen juist en de rest van de structuurformule juist weergegeven",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn weergegeven:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2017-2-q28",
+      "exam_id": "vwo-scheikunde-2017-2",
+      "question_number": 28,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "kb"
+      ],
+      "group_title": "De bacteriële celwand",
+      "intro_text": "figuur 3\nNAM NAG NAM NAG NAM NAG\nNAM NAG NAM NAG NAM NAG\nNAM NAG NAM NAG NAM NAG\nIn E. coli komen crosslinks voor tussen het derde en het vierde aminozuur\nin de peptideketens.\nOp de uitwerkbijlage zijn de structuurformules van twee mureïne-ketens\nvan E. coli tweemaal weergegeven: eenmaal vóór de vorming van de\ncrosslink en eenmaal ná de vorming van de crosslink.\nIn de weergave ‘na vorming crosslink’ zijn van sommige aminozuren\nenkele O en H atomen weggelaten.",
+      "question_text": "Geef op de uitwerkbijlage in de weergave ‘na vorming crosslink’ weer hoe\nde peptideketens in mureïne van E. coli door middel van één\npeptidebinding met elkaar zijn verbonden.\nVul de weggelaten H en O atomen aan waar nodig.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2017-2/fig-p13-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2017-2/worksheet-q28.png",
+      "rubric": [
+        {
+          "criterion": "de peptidebinding tussen aminozuur 3 en 4 juist weergegeven",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "alle ontbrekende O en H atomen juist weergegeven",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord kan als volgt zijn weergegeven:\nIndien in een overigens juist antwoord behalve een juiste peptidebinding\nook nog een zuuranhydride-binding is opgenomen 1\nIndien uitsluitend een zuuranhydride-binding als crosslink is weergegeven 0\nOpmerking\nWanneer in een overigens juist antwoord meer dan één juiste\npeptidebinding is weergegeven, dit niet aanrekenen.\n5 Aanleveren scores\nVerwerk de scores van alle kandidaten per examinator in de applicatie Wolf.\nAccordeer deze gegevens voor Cito uiterlijk op 26 juni.\neinde \naanvulling op het correctievoorschrift 2017-2\nscheikunde vwo\nCentraal examen vwo\nTijdvak 2\nCorrectievoorschrift\nAan de secretarissen van het eindexamen van de scholen voor vwo\nBij het centraal examen scheikunde vwo:\nOp pagina 20 van het correctievoorschrift, bij vraag 24 moeten altijd 3 scorepunten\nworden toegekend, ongeacht of er wel of geen antwoord gegeven is, en ongeacht het\ngegeven antwoord.\nToelichting:\nIn de vraag is de eenheid van de soortelijke warmte onjuist.\nOmdat soortelijke warmte niet tot de examenstof behoort, kunnen kandidaten hierdoor\nmogelijk niet tot het juiste antwoord komen.\nen\nOp pagina 14, bij vraag 12 moet\nIndien in een overigens juist antwoord het aantal liter waterstof is berekend\nmet behulp van de molaire massa van waterstof en de dichtheid van waterstof\nuit Binas-tabel 11 2\nworden vervangen door:\nIndien in een overigens juist antwoord het aantal liter waterstof is berekend\nmet behulp van de molaire massa van waterstof en de dichtheid van waterstof\nuit Binas-tabel 12 2\nIk verzoek u dit bericht door te geven aan de correctoren scheikunde vwo.\nHet College voor Toetsen en Examens,\nNamens deze, de voorzitter,\ndrs. P.J.J. Hendrikse",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q24: bij vraag 24 moeten altijd 3 scorepunten worden toegekend, ongeacht of er wel of geen antwoord gegeven is, en ongeacht het gegeven antwoord.",
+    "aanvulling aanvulling.pdf q12: bij vraag 12 moet Indien in een overigens juist antwoord het aantal liter waterstof is berekend met behulp van de molaire massa van watersto"
+  ]
+}

@@ -1,0 +1,1114 @@
+{
+  "id": "vwo-natuurkunde-2022-1",
+  "subject": "Natuurkunde",
+  "year": 2022,
+  "period": 1,
+  "title": "VWO Natuurkunde 2022 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 1.4,
+  "max_points": 78,
+  "source_url": "https://www.examenblad.nl/2022/vwo/vakken/exacte-vakken/natuurkunde-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-natuurkunde-2022-1-q01",
+      "exam_id": "vwo-natuurkunde-2022-1",
+      "question_number": 1,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "massa"
+      ],
+      "group_title": "Vrije worp bij basketbal",
+      "intro_text": "figuur 1 figuur 2\nbasketbal\nmassa bal 600 g\ndiameter bal 24 cm\nhoogte ring 3,05 m\ndiameter ring 45 cm\nhorizontale afstand van vrijeworplijn\ntot midden van de ring 4,6 m\nBij basketbal scoor je door de bal van bovenaf door een metalen ring te\ngooien waaraan een netje bevestigd is. Rens en Dyon onderzoeken de\nbeweging van de bal bij een vrije worp. Bij een vrije worp probeert de\nspeler de bal door de ring te gooien terwijl hij achter de ‘vrijeworplijn’\nstaat. Zie figuur 1. In figuur 2 staat een tabel met een aantal gegevens\nover basketbal.\nMet behulp van een videometing is de beweging van de bal na de worp\ngeanalyseerd. Je kunt de beweging van de bal beschouwen als een\ncombinatie van een horizontale beweging (in de x -richting) en een\nverticale beweging (in de y -richting). De videometing levert het\n(,x t )-diagram en het (,y t )-diagram van de beweging van het middelpunt\nvan de bal. Zie de figuren 3a en 3b. Hierin is x de horizontale afstand\nvanaf de vrijeworplijn en y de hoogte boven de grond. Op t = 0 s verlaat\nde bal de hand van de speler.\nDe grootheid snelheid is een vectorgrootheid, net als de grootheid kracht.\nJe kunt daarom de grootte van de snelheid op dezelfde manier uit haar\ncomponenten berekenen als bij kracht.\nfiguur 3a figuur 3b\nFiguur 3a en figuur 3b staan vergroot weergegeven op de uitwerkbijlage.",
+      "question_text": "Bepaal met behulp van de figuren op de uitwerkbijlage de grootte van de\nsnelheid op het moment dat de bal de hand van de speler verlaat. Noteer\nje antwoord in twee significante cijfers.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2022-1/worksheet-q01.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat de helling van (de raaklijn aan) de grafiek gelijk is aan de snelheid",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "bepalen van xv (met een marge van 0,2 m s- ) en van 1 v y ( 6 , 2 ms - 1  yv  7, 7 ms - 1 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat v = v 2 + v 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling en significantie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: v = 7,5 m s - 1\nvoorbeeld van een antwoord:\nZowel de snelheid in de x-richting als de snelheid in de y-richting kan\nbepaald worden uit de steilheid van de grafiek.\nVoor de snelheidscomponent in de x-richting geldt:\n x 4,55 - 0,35 - 1\nxv = = = 3,5 m s.\n t 1,2\nDe snelheidscomponent in de y-richting volgt uit de helling van (de raaklijn\naan) de grafiek op t = 0 s:\nDit levert:\n  y  5,0 - 2,3 - 1\nv y =   = = 6,6 m s.\n  t  raaklijn 0,41\nDe componenten van de snelheid kunnen gecombineerd worden met de\nstelling van Pythagoras om de totale snelheid te berekenen:\nv = v 2 + v 2 = (3,5) 2 + (6,6) 2 = 7,5 m s - 1.\nx y\nx y\nOpmerking\nAls de kandidaat v bepaalt met y = v g t  en t  de tijd van het begin tot\nde top van de baan dit goed rekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-1-q02",
+      "exam_id": "vwo-natuurkunde-2022-1",
+      "question_number": 2,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "arbeid"
+      ],
+      "group_title": "Vrije worp bij basketbal",
+      "intro_text": "In figuur 4 zijn foto’s te zien van een figuur 4\nandere vrije worp. Op de linker foto is het\nbegin van de worp te zien, waarbij de speler\nextra spierkracht begint uit te oefenen op de\nbal om hem een snelheid te geven. Op de\nrechter foto is het einde van de worp te zien,\nwaarbij de bal net is losgekomen van de hand\nvan de speler. Bij deze vrije worp verlaat de\nbal de hand met een snelheid van 7,1 m s. - 1\nFiguur 4 is vergroot weergegeven op de\nuitwerkbijlage.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Bepaal met behulp van de foto’s op de uitwerkbijlage en figuur 2 de\nverplaatsing van de bal tijdens de worp. Noteer je antwoord in twee\nsignificante cijfers.\n- Bereken hiermee het gemiddelde van de resulterende kracht op de bal\ntijdens de worp.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2022-1/fig-p03-01.png",
+        "/exam-assets/vwo-natuurkunde-2022-1/fig-p03-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2022-1/worksheet-q02.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat s bepaald moet worden aan de hand van de schaal van de foto",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van W = Fs",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van E = 1 mv 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling en de berekening en significantie van s",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: s = 0,28 m (met een marge van 0,03 m ) en Fres = 55 N\nvoorbeelden van een antwoord:\nmethode 1\n- De diameter van de bal is in werkelijkheid 24 cm. Dan geldt voor de\nafstand die de bal aflegt tussen de twee foto’s:\ns 15\n=  s = 0,277 m = 0,28 m\n0,24 m 13\n- Tijdens de worp wordt er arbeid verricht door de resulterende kracht op\nde bal. Deze arbeid wordt omgezet in kinetische energie van de bal.\nEr geldt: W = E. Uitschrijven geeft: F s = 1 mv 2.\nk res 2 eind\nmv 2 0,600 7,1 × 2\nDit geeft: F = eind = = 55 N.\nres 2 s 2 0,277 ×\nk 2\nof\nmethode 2:\n- De diameter van de bal is in werkelijkheid 24 cm. Dan geldt voor de\nafstand die de bal aflegt tussen de twee foto’s:\ns 15\n=  s = 0,277 m = 0,28 m\n0,24 m 13\n- De tijd waarin de bal deze afstand aflegt kan worden berekend met\ns 1 0,277m\n= t, met v = v. Dus = t = 0,0780s.\nv gem 2 eind 1 × 7,1 m s - 1\ngem 2.\nDe gemiddelde resulterende kracht op de bal wordt gegeven door\nv eind 7,1\nF res = ma, met a gem =. Dit geeft F res = 0,600 × = 55N.\nt 0,0780\n- inzicht dat s bepaald moet worden aan de hand van de schaal van de\nfoto 1\nv eind\n- gebruik van F res = ma met het inzicht dat a gem = (1p)\nt\ns 1\n- inzicht dat = t, met v = v (1p)\nv gem 2 eind\ngem\n- completeren van de bepaling en de berekening en significantie van s (1p)\nVraag Antwoord Scores\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 2 moet uitkomst: 0,28 m s = (met een marge van 0,03 m ) vervangen worden door: uitkomst: 0,28 m s = (met een marge van 0,05 m ) en Op pagina 8,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-1-q03",
+      "exam_id": "vwo-natuurkunde-2022-1",
+      "question_number": 3,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "beweging"
+      ],
+      "group_title": "Vrije worp bij basketbal",
+      "intro_text": "Om een beter inzicht te krijgen in de beweging van de bal na de worp,\nontwerpen Rens en Dyon een vereenvoudigd model. Dit model is\nweergegeven in figuur 5. Ook hier is t = 0 s het moment dat de bal de\nhand van de speler verlaat.\nfiguur 5\nmodelformules startwaarden\nd x = v × d t x = 0,35 (m)\nx\nx = x + d x y = 2,32 (m)\nd v = g × d t = 4,6 (m s - 1 )\ny xv\nv y = v y + d v y v = 5,4 (m s - 1 )\ny\nd y = v y × d t - 2\ng =- 9,81 (m s )\ny = y + d y t =\n0 (s)\nt =+ t d t t =\nd 0,0001 (s)\nRens en Dyon laten de computer het model een aantal keren\ndoorrekenen. Rens kiest eerst een aantal keren een andere startwaarde\nvoor xv, zonder die van v te veranderen. Vervolgens zet hij de waarde y\nvan xv terug naar de oorspronkelijke startwaarde. Daarna varieert Dyon\neen aantal keren de startwaarde van v, zonder die van y xv te\nveranderen. De resultaten van vijf berekeningen zijn weergegeven in\nfiguur 6.\nfiguur 6\nIn het model is ingebouwd dat de berekeningen stoppen als aan twee\nvoorwaarden is voldaan. Deze voorwaarden worden in de instellingen van\nhet programma ingevoerd.",
+      "question_text": "Geef de twee voorwaarden zodat het model stopt zoals in figuur 6 is\nweergegeven.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2022-1/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat: y  3,05 (m) / y  3,05 (m)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat: v  0 (m s - 1 ) / d y  0 (m)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n(Het model moet stoppen als de bal van bovenaf de hoogte van de ring\nbereikt.) De verticale snelheid moet negatief zijn en de y-waarde moet lager\ndan 3,05 zijn. (In het kort: als y < 3,05 en vy < 0.)\ny\nOpmerkingen\n- De formulering van de antwoorden hoeft niet volgens de afspraken van\neen computermodel te zijn.\n- Omdat bij de beoordeling geen rekening gehouden hoeft te worden met\nsignificantie kunnen bij het eerste scorepunt 3 en 3,1 ook goed\ngerekend worden.\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 3 benoemd heeft dat het model moet stoppen / stopt op het moment dat de bal de hoogte van de ring bereikt én",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-1-q04",
+      "exam_id": "vwo-natuurkunde-2022-1",
+      "question_number": 4,
+      "subject": "Natuurkunde",
+      "topic": "Astrofysica",
+      "subtopics": [
+        "zon"
+      ],
+      "group_title": "Vrije worp bij basketbal",
+      "intro_text": "Bij resultaat C in figuur 6 wordt er gescoord.",
+      "question_text": "Leg uit hoe dat blijkt uit figuur 6 in combinatie met figuur 2.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de hoogtes uit figuur 2 en figuur 6 overeenkomen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de horizontale afstanden uit figuur 2 en figuur 6 overeenkomen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nBij resultaat C eindigt de bal op x = 4,6 m en op y = 3,05 m. Uit figuur 2\nblijkt dat daar de ring hangt.\nVraag Antwoord Scores\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 4 moet het volgende toegevoegd worden: Opmerking Als de kandidaat\n- bij vraag 4 het inzicht toont dat de horizontale afstanden overeen moeten komen, dan twee scorepunten toekennen. en Op pagina 10,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-1-q05",
+      "exam_id": "vwo-natuurkunde-2022-1",
+      "question_number": 5,
+      "subject": "Natuurkunde",
+      "topic": "Astrofysica",
+      "subtopics": [
+        "zon"
+      ],
+      "group_title": "Vrije worp bij basketbal",
+      "intro_text": "De verschillende resultaten in figuur 6 zijn het gevolg van variaties in de\nstartwaarde van xv door Rens of van variaties in de startwaarde van v y\ndoor Dyon. Op de uitwerkbijlage staat een tabel.",
+      "question_text": "Geef in de tabel op de uitwerkbijlage aan voor de resultaten A, B, D en E\nof de verschuiving ten opzichte van resultaat C een gevolg is van een\nvariatie in de startwaarde van xv of van een variatie in de startwaarde van\nv. Licht je antwoord toe. y",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2022-1/worksheet-q05.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat een constante waarde voor de startwaarde van vy een constante maximale hoogte geeft / inzicht dat een variatie in de startwaarde voor vy een variatie in de hoogte geeft",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie voor de resultaten A en E",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie voor de resultaten B en D",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nAls de startwaarde van v verandert, verandert ook de maximale hoogte die y\nde bal bereikt. (Als alleen de startwaarde van xv verandert, blijft de\nmaximale hoogte gelijk.)\nBij de resultaten A en E is er sprake van een kleinere en een grotere\nmaximale hoogte in vergelijking met resultaat C. Hier moet dus sprake zijn\nvan een variatie in de startwaarde van v. y\nBij de resultaten B en D is de maximaal bereikte hoogte gelijk aan die bij\nresultaat C. (De horizontaal afgelegde afstand is hier echter anders.) Dit\nbetekent dat er sprake moet zijn van een variatie in de startwaarde van vx.\nis het gevolg van een variatie in de\nresultaat\nstartwaarde van …\nA vy\nB vx\nD vx\nE vy\nVraag Antwoord Scores\nQled-tv",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-1-q06",
+      "exam_id": "vwo-natuurkunde-2022-1",
+      "question_number": 6,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "energie"
+      ],
+      "group_title": "Qled-tv",
+      "intro_text": "In het scherm van een Qled-tv valt violet licht figuur 1\nafkomstig uit leds op een laagje met quantum-\ndots. Quantum-dots zijn kleine bolletjes met\nafmetingen variërend van 1 tot 20 nm,\ngemaakt van een speciaal materiaal.\nIn figuur 1 staat een artist’s impression van\néén quantum-dot (opgebouwd uit atomen).\nDe quantum-dots absorberen het violette licht\nwaarmee ze bestraald worden en zenden\ndaarna zelf licht uit met een andere kleur dan\nviolet.\nVoor de werking van een Qled-tv zijn quantumdots nodig die blauw, groen\nof rood licht uitzenden. De kleur van het uitgezonden licht hangt af van de\ngrootte van de quantum-dot. Zie figuur 2.\nfiguur 2\nDe quantum-dots in een Qled-tv worden met violet licht bestraald.",
+      "question_text": "Leg uit waarom gekozen is voor violet licht in plaats van een andere kleur\nuit het zichtbare spectrum.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2022-1/fig-p05-01.png",
+        "/exam-assets/vwo-natuurkunde-2022-1/fig-p05-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat het invallende foton minimaal de energie moet hebben van het uitgezonden foton",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat een violet foton meer energie heeft dan een foton van de genoemde kleuren",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe quantum-dot zal altijd een foton uitzenden dat maximaal de energie\nheeft van het invallende foton. Een violet foton heeft meer energie dan een\nblauw, groen of rood foton.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-1-q07",
+      "exam_id": "vwo-natuurkunde-2022-1",
+      "question_number": 7,
+      "subject": "Natuurkunde",
+      "topic": "Astrofysica",
+      "subtopics": [
+        "ster",
+        "zon"
+      ],
+      "group_title": "Qled-tv",
+      "intro_text": "Halfgeleider\nEen quantum-dot is gemaakt van een figuur 3\nzogenaamd halfgeleidermateriaal. In\neen halfgeleider kan een elektron\nslechts in banden van zeer dicht bij\nelkaar gelegen energieniveaus\nbestaan. Voor de werking van een\nquantum-dot zijn slechts twee van deze\nenergiebanden van belang: de\nvalentieband en de geleidingsband.\nDaartussen zit bij een halfgeleider een\nenergieverschil, de zogeheten bandgap E gap. Zie figuur 3.\nAls een foton geabsorbeerd wordt maakt het één elektron vrij uit het\natoomrooster. De energie van dat foton moet daarvoor groot genoeg zijn.\nHet elektron gaat dan van een energieniveau in de valentieband naar een\nenergieniveau in de geleidingsband. Dit betekent dat het loskomt uit het\natoomrooster van de halfgeleider. Het achterblijvende gat in de\nvalentieband kan worden opgevat als een positief deeltje dat door het\nrooster beweegt. Het aangeslagen elektron en het achterblijvende gat\nworden samen een elektron-gatpaar genoemd.\nIn figuur 4 is van enkele halfgeleiders de bandgap gegeven.\nfiguur 4\nhalfgeleider Egap (eV)\nSi 1,12\nCdSe 1,74\nSi N 5,00\n3 4\nGaAs 1,43\nGaP 2,26\nNeem aan dat de fotonenergie van het gebruikte violette licht tussen\n2,75 eV en 3,10 eV ligt.",
+      "question_text": "Geef in de tabel op de uitwerkbijlage voor elke halfgeleider aan of deze\nop grond van de bandgap geschikt is voor gebruik in een Qled-tv. Licht je\nantwoord toe.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2022-1/fig-p06-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2022-1/worksheet-q07.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat de bandgap niet groter mag zijn dan de fotonenergie",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequent invullen van de tabel",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe fotonenergie moet groter zijn dan de bandgap. (Dus halfgeleiders met\neen bandgap kleiner dan 2,75 eV zijn geschikt / halfgeleiders met een\nbandgap groter dan 3,10 eV zijn niet geschikt.)\nhalfgeleider Egap (eV)\nSi 1,12 geschikt\nCdSe 1,74 geschikt\nSi N 3 4 5 ongeschikt\nGaAs 1,43 geschikt\nGaP 2,26 geschikt\nVraag Antwoord Scores\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 7 moet het volgende toegevoegd worden: Opmerking Als de kandidaat naast het argument dat de fotonenergie groter moet zijn dan de bandgap ook noemt dat de uitgezonden fotonen zichtbaar licht moeten zijn en dus naast Si3N4 ook Si en GaAs als ongeschikt noteert, dit niet aanrekenen. en VW-1023-a-22-1-c-A Op pagina 20,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-1-q08",
+      "exam_id": "vwo-natuurkunde-2022-1",
+      "question_number": 8,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "energie",
+        "kinetisch",
+        "massa"
+      ],
+      "group_title": "Qled-tv",
+      "intro_text": "In goede benadering kunnen elektron en gat van een elektron-gatpaar\nworden opgevat als vrije deeltjes. Als gevolg van de invloed van het\natoomrooster op hun beweging zijn de massa’s van deze deeltjes echter\nniet gelijk aan de elektronmassa m. Ze krijgen beide een zogenaamde e\neffectieve massa m eff. Voor de halfgeleider die wordt gebruikt in een\nQled-tv geldt: m eff, elektron = 0,13 m e en m eff, gat = 0,45 m e.\nVoor de debroglie-golflengte  van het elektron of het gat geldt:\nB\nh\n= (1)\nB 2 m E\neff k\nHierin is:\n- h de constante van Planck\n- m eff de effectieve massa\n- E de kinetische energie k\nNeem voor de kinetische energie van het elektron 1eV.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Leid formule (1) af met behulp van formules uit het informatieboek.\n- Bereken  van het elektron.\nB",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2022-1/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van = B en p = mv",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van E = 1 mv 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de afleiding",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van m eff = 0,13 × m e en opzoeken m e",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst:  = 3 × 1 0 - 9 m\nB\nvoorbeeld van een antwoord:\nh\n- Er geldt: = B.\np\np 2\nBovendien geldt: E = 1 mv 2. Met p = mv levert dit: E =\nk 2 k 2 m\nOmschrijven levert: p = 2 mE k.\nh\nMet m = m eff levert dit uiteindelijk = B.\n2 m e f f E k\n- Invullen levert:\nh 6,6 10 × - 34\n = = = 3 10 × - 9 m.\nB 2 m E - 31 - 19\neff k 2 0,13 9,1 10 × × × ×× 1 1,6 10 ×\nh\np\nk 2\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-1-q09",
+      "exam_id": "vwo-natuurkunde-2022-1",
+      "question_number": 9,
+      "subject": "Natuurkunde",
+      "topic": "Quantumwereld & Relativiteit",
+      "subtopics": [
+        "quantum",
+        "opgesloten",
+        "put"
+      ],
+      "group_title": "Qled-tv",
+      "intro_text": "Quantum-dot\nIn een oneindig grote halfgeleider kan de energie van het elektron-gatpaar\nE eg elke waarde hebben boven de bandgap. In een quantum-dot wordt\nhet elektron-gatpaar in een kleine ruimte opgesloten. Daardoor worden de\nenergieniveaus van het elektron-gatpaar gequantiseerd. Hoe kleiner de\nruimte, hoe groter de afstand tussen de afzonderlijke energieniveaus. Zie\nfiguur 5.\nfiguur 5\nIn een vereenvoudigd model kan de quantum-dot beschouwd worden als\neen energieput met oneindig hoge wanden. Voor de nulpuntsenergie van\neen deeltje in deze energieput kan worden uitgegaan van een\neendimensionale put, waarvan de lengte L gelijk is aan de straal R van\nde quantum-dot. De energie E nul in figuur 5 is de som van de\nnulpuntsenergieën van elektron en gat in deze energieput. Dus\nE nul = E nul,elektron + E nul,gat.\nNa zijn ontstaan komt het elektron-gatpaar door wisselwerking met het\natoomrooster uiteindelijk in de grondtoestand van de energieput terecht.\nAls het elektron vervolgens terugvalt in het gat zendt de quantum-dot een\nfoton uit. In figuur 5 is dit schematisch weergegeven.\nVoor de energie van het uitgezonden foton E geldt: f\nC\nE = E + (2)\nf gap R 2\nHierin is C een constante met de eenheid J m, die afhangt van 2\nm eff, elektron, m eff, gat en h.",
+      "question_text": "Bereken de waarde van de constante C. Leid hiertoe eerst formule (2) af\nmet behulp van een formule uit het informatieboek en figuur 5.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat E f = E gap + E nul",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van E n = met n =en L 1 = R",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(completeren van de afleiding met het) inzicht dat h 2 h 2 C = +",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: C = 6,0 × 10 - 37  Jm 2 \nvoorbeeld van een antwoord:\nVoor de nulpuntsenergie van een deeltje in een eendimensionale energieput\nn h 2 2\nmet oneindig hoge wanden geldt: E n = met n =. 1\n8 mL 2\nVoor de nulpuntsenergie van de twee (onafhankelijke) deeltjes in de\nquantum-dot geldt dus\nh 2 h 2\nE nul = + met L = R.\n8 m L 2 8 m L 2\neff, elektron eff, gat\nVoor de fotonenergie geldt E f = E gap + E nul en dus\nh 2 h 2  h 2 h 2 \nE = E + + = E +  +  1.\nf gap 8 m R 2 8 m R 2 gap  8 m 8 m  R 2\neff, elektron eff, gat  eff, elektron eff, gat \nC h 2 h 2\nDus ( E f = E gap +, met) C = +.\nR 2 8 m 8 m\neff, elektron eff, gat\nInvullen en uitrekenen levert:\n- 34 2\n2    6,63 × 10   \nh 1 1 1 1 - 37  2 \nC =  +  =  +  = 6,0 × 10 Jm.\n8 m  0,13 0,45  8 × 9, 11 1 × 0 - 31  0,13 0,45 \ne\nn h 2 2\n8 mL 2\n8 m eff, elektron 8 m eff, gat\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-1-q10",
+      "exam_id": "vwo-natuurkunde-2022-1",
+      "question_number": 10,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "elektron",
+        "volt"
+      ],
+      "group_title": "Qled-tv",
+      "intro_text": "Een fabrikant van Qled-tv’s wil quantum-dots selecteren die na bestraling\nmet het violette licht groen licht uitzenden met een golflengte van 534 nm.\nDoor een coördinatentransformatie toe te passen, is van formule (2) een\nlineaire grafiek gemaakt. Zie figuur 6.\nfiguur 6",
+      "question_text": "Bepaal met behulp van figuur 6 de straal van de quantum-dots die de\nfabrikant zoekt. Noteer je antwoord in twee significante cijfers.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2022-1/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van E f =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekenen van J naar eV",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequent aflezen van R-  in figuur 6 (met een marge van 2 0,02 nm- ) 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling en significantie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: R = 2,4 nm\nvoorbeeld van een antwoord:\nhc\nVoor de fotonenergie geldt: E f =. Invullen levert:\n\n6,63 10 × - 34 × 3,00 10 × 8\nE = = 3,72 10 × - 19 J.\nf 534 10 × - 9\nOmrekenen naar elektronvolt geeft: E = f 2,33 eV\nAflezen in figuur 6 geeft:\nR - 2 = 0,17 nm - 2 -> ->  R 2 = 5,9 nm 2 -> ->  R = 2,4 nm.\nhc\n\nOpmerkingen\n- Als de kandidaat E gap bepaalt door extrapoleren van de grafiek\nnaar R- = en vervolgens bij de berekening gebruik maakt van een 2 0\nfoutief antwoord uit vraag 9, dit niet aanrekenen.\n- Als de kandidaat de golflengte omzet in een energie met behulp van het\ninformatieboek, kunnen scorepunt 1 (en eventueel 2) toegekend worden.\nVraag Antwoord Scores\nPracticum warmtestraling",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-1-q11",
+      "exam_id": "vwo-natuurkunde-2022-1",
+      "question_number": 11,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "weerstand"
+      ],
+      "group_title": "Practicum warmtestraling",
+      "intro_text": "Tess en Fem voeren een practicum uit over warmtestraling waarmee ze\nde constante van Stefan-Boltzmann gaan bepalen. Ze gebruiken de\nopstelling zoals weergegeven in figuur 1.\nfiguur 1\nIn de opstelling zie je een oven. In de oven is figuur 2\neen verwarmingselement aangesloten op\ngelijkspanning. Zie figuur 2.\nHet verwarmingselement bestaat uit een draad van\nconstantaan met een diameter van 4,0 10 × - 5 m en\neen lengte van 0,35 m. De spanning wordt ingesteld\nop 120 V.",
+      "question_text": "Bereken het vermogen dat het verwarmingselement direct na inschakelen\nopneemt.\nDe soortelijke weerstand van metaal is afhankelijk van de temperatuur\nvolgens de formule:\n =   1 +   T - T   (1)\nT 0 0\nHierin is:\n- T de soortelijke weerstand bij temperatuur T in  m\n- 0 de soortelijke weerstand bij kamertemperatuur in  m\n-  de weerstandstemperatuurcoëfficiënt in K- 1 (te vinden in het\ninformatieboek)\n- T de temperatuur in K\n- T0 de kamertemperatuur: 293 K",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2022-1/fig-p09-02.png",
+        "/exam-assets/vwo-natuurkunde-2022-1/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van A = 1  d 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van R =   met opzoeken van ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat P = / gebruik van P = UI en U = IR",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: P = 1,1 10 W × 2\nvoorbeeld van een antwoord:\nVoor de doorsnede van de draad geldt:\n1 2 1 - 5 2 - 9 2\nA =  d = ×  4,0 10 ×  = 1,26 10 × m.\n4 4\nVoor de weerstand van de draad geldt dan:\n - 6 0,35 2\nR =  = 0,45 10 × × = 1,25 10. × \nA 1,26 10 × - 9\nVoor het opgenomen elektrische vermogen geldt dan:\nU 2 120 2\nP = = = 1,1 10 W. × 2\nR 1,25 10 × 2\n4\nA\nU 2\nR\nOpmerking\nScienceData geeft  = 50 10 × - 8  m. Dat geeft P = 1,0 10 W. × 2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-1-q12",
+      "exam_id": "vwo-natuurkunde-2022-1",
+      "question_number": 12,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "vermogen"
+      ],
+      "group_title": "Practicum warmtestraling",
+      "intro_text": "Het elektrisch vermogen dat het verwarmingselement opneemt, is\nomgekeerd evenredig met de soortelijke weerstand T. Daardoor\nverandert dit vermogen als de temperatuur toeneemt.\nTess en Fem discussiëren over de grootte van de verandering van de\nsoortelijke weerstand als de temperatuur toeneemt van 20 °C naar\n300 °C.\nTess beweert dat deze verandering kleiner dan 5% is.\nFem beweert dat deze verandering groter dan 5% is.",
+      "question_text": "Leg uit met een berekening wie van beiden gelijk heeft.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2022-1/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "opzoeken van de waarde voor de weerstandstemperatuurcoëfficiënt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de factor 1 +  ( T - T 0 ) / de toename  ( T - T 0 ) berekend moet worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening en consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe weerstandstemperatuurcoëfficiënt voor constantaan is 0,05 10 × - 3 K. - 1\nDe factor waarmee  vermenigvuldigd wordt is 0\n1 +  ( T - T 0 ).\nInvullen levert 1 0,05 + × 10- 3 (300 - 20) = 1,014.\nDe toename is dus 1,4 %. Deze waarde is kleiner dan 5%. Tess heeft dus\ngelijk.\nOpmerking\nScienceData geeft voor de weerstandstemperatuurcoëfficiënt\n = 0,02 10 × - 3 K. - 1 De factor wordt dan 1,0056.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-1-q13",
+      "exam_id": "vwo-natuurkunde-2022-1",
+      "question_number": 13,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "straling",
+        "drachten"
+      ],
+      "group_title": "Practicum warmtestraling",
+      "intro_text": "In figuur 3 is de opstelling schematisch in bovenaanzicht getekend.\nfiguur 3\nDe temperatuur van de oven kan gevarieerd worden. Midden in de oven is\neen temperatuursensor geplaatst. De stralingsdetector staat vóór dit\ngeheel. De opstelling is zo afgesteld dat de stralingsdetector de\nuitgezonden stralingsintensiteit P in W m- 2 van de oven meet als functie\nA\nvan de temperatuur.\nTess en Fem maken van hun resultaten een grafiek waarin ze P uitzetten\nA\ntegen T 4. De grafiek staat in figuur 4. Figuur 4 staat ook op de\nuitwerkbijlage.\nfiguur 4",
+      "question_text": "Voer de volgende opdrachten uit:\n- Toon aan dat het plaatsen van P op de verticale as en T op de 4\nA\nhorizontale as theoretisch een rechte lijn door de oorsprong oplevert.\n- Bepaal met behulp van de figuur op de uitwerkbijlage de constante\nvan Stefan-Boltzmann die uit deze resultaten volgt. Noteer je antwoord\nin twee significante cijfers.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2022-1/fig-p11-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2022-1/worksheet-q13.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat een recht evenredig verband een rechte lijn door de oorsprong oplevert",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat uit de wet van Stefan-Boltzmann volgt dat P A recht evenredig is met T 4",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "tekenen van een rechte lijn door de oorsprong en passend bij de meetpunten",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de helling van de lijn gelijk is aan ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling en significantie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst:  = 5,8 10 × - 8 W m - 2 K - 4 (met een marge van\n0,2 × 1 0 - 8 W m - 2 K - 4 )\nvoorbeeld van een antwoord:\n- Een rechte lijn door de oorsprong duidt op een recht evenredig verband\ntussen beide grootheden langs de assen.\nHet verband tussen het stralingsvermogen en de temperatuur wordt\ngegeven door de wet van Stefan-Boltzmann: P =  AT 4\nP 4. Dus P 4\nOfwel: =  T A is recht evenredig met T. De bijbehorende\nA\ngrafiek zal dus een rechte lijn door de oorsprong zijn.\n- De helling van de lijn is gelijk aan de constante van Stefan-Boltzmann\n.\n P \n  3\n A  11,6 10 × - 8 - 2 - 4\nDit geeft:  = = = 5,8 10 × W m K.\n  T 4  20,0 × 1 0 10\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-1-q14",
+      "exam_id": "vwo-natuurkunde-2022-1",
+      "question_number": 14,
+      "subject": "Natuurkunde",
+      "topic": "Astrofysica",
+      "subtopics": [
+        "wien",
+        "temperatuur"
+      ],
+      "group_title": "Practicum warmtestraling",
+      "intro_text": "De oven bereikt uiteindelijk een maximale temperatuur van 383 °C.",
+      "question_text": "Bereken de golflengte van de straling met de grootste intensiteit die de\noven bij die temperatuur uitzendt. Noteer je antwoord in het juiste aantal\nsignificante cijfers.\nTess en Fem gaan een ander experiment doen: ze houden de\ntemperatuur van de oven constant, maar ze variëren de afstand van de\nstralingsdetector tot de oven. Ze willen hiermee controleren of in deze\nsituatie de kwadratenwet geldt.\nZe meten hierbij de stralingsintensiteit I die op de stralingsdetector valt\nals functie van de afstand. Hun meetresultaten staan weergegeven in\nfiguur 5.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van  max T = k W",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekenen van C  naar K",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening en significantie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst:  = 4,42 10 × - 6 m\nmax\nvoorbeeld van een antwoord:\nMet behulp van de wet van Wien kan de golflengte berekend worden\nwaarbij er sprake is van de maximale stralingsintensiteit bij een\ntemperatuur van 383 oC = 656 K.\nEr geldt:  max T = k W.\nInvullen geeft:  × 656 = 2,898 10 × - 3   = 4,42 10 × - 6 m.\nmax max",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-1-q15",
+      "exam_id": "vwo-natuurkunde-2022-1",
+      "question_number": 15,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "straling"
+      ],
+      "group_title": "Practicum warmtestraling",
+      "intro_text": "figuur 5\nx (cm) I (W m-2)\n40 4810\n50 1740\n60 980\n70 620",
+      "question_text": "Toon aan of de kwadratenwet hier geldt. Doe dat aan de hand van de\nmeetresultaten in figuur 5.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2022-1/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de kwadratenwet betekent dat I evenredig is met x- 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de verhouding van twee intensiteitsmetingen berekend moet worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de verhouding van de bijbehorende afstanden berekend moet worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekeningen en consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n  2\n1 I 1 x 2\nVolgens de kwadratenwet is I evenredig met, dus = .\nx 2 I x\n2  1 \nInvullen van de eerste en de laatste meting geeft:\nI 1 4810\n= = 7,76\nI 2 620\nen\n  2 2\nx 2  70 \n  =  = 3,1.\nx  4 0 \n 1 \nDeze verhoudingen zijn niet gelijk, dus geldt hier de kwadratenwet niet.\nopmerking:\nals de kandidaat het eerste scorepunt niet behaald heeft kan ook het laatste\nscorepunt niet toegekend worden\nVraag Antwoord Scores\nOm het hoekje",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-1-q16",
+      "exam_id": "vwo-natuurkunde-2022-1",
+      "question_number": 16,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "straling",
+        "verval",
+        "isotoop"
+      ],
+      "group_title": "Om het hoekje",
+      "intro_text": "Niels voert een practicum uit waarin hij het gedrag van bètadeeltjes in de\nlucht onderzoekt. Hij gebruikt een radioactief preparaat als bron voor\nβ- -deeltjes. Neem aan dat deze bron bij de start van het practicum maar\néén isotoop bevat. Tijdens het vervalproces van deze isotoop ontstaat\nYttrium-90 als vervalproduct. Bij dit vervalproces komt geen\ngammastraling vrij.",
+      "question_text": "Geef de vervalvergelijking van dat vervalproces.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "alleen een bètadeeltje en Y-90 rechts van de pijl",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "alleen Sr links van de pijl mits verkregen via kloppende atoomnummers",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "aantal nucleonen links en rechts gelijk",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n90 Sr  90 Y + 0 β\n38 39 - 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-1-q17",
+      "exam_id": "vwo-natuurkunde-2022-1",
+      "question_number": 17,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "straling",
+        "verval",
+        "kern"
+      ],
+      "group_title": "Om het hoekje",
+      "intro_text": "Toch komt er gammastraling vrij uit de bron.",
+      "question_text": "Geef aan hoe het mogelijk is dat er gammastraling uit de bron vrijkomt.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2022-1/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat gammastraling afkomstig is van Y-90 of een andere dochterkern",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nY-90 (of een eventuele andere dochterkern is zelf instabiel en) vervalt\nonder uitzending van (onder andere) gammastraling.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-1-q18",
+      "exam_id": "vwo-natuurkunde-2022-1",
+      "question_number": 18,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "zwaartekracht"
+      ],
+      "group_title": "Om het hoekje",
+      "intro_text": "Niels bouwt de opstelling zoals weergegeven in figuur 1. Een loden blok is\nzó geplaatst dat straling niet in een rechte lijn van de bron naar de\nGeiger-Müller-sensor (GM-sensor) kan bewegen.\nfiguur 1\nVerwaarloos bij het vervolg van deze opgave de eventuele invloed van de\ngammastraling op de metingen.\nMet behulp van een sterke hoefijzermagneet wil Niels bètadeeltjes om het\nblok heen afbuigen richting de GM-sensor. Dit is weergegeven in figuur 2.\nfiguur 2",
+      "question_text": "Leg uit aan welke kant (L of R) van de hoefijzermagneet zich de\nnoordpool bevindt.\nNiels wil met zijn opstelling de snelheid van de bètadeeltjes bepalen. Hij\nneemt aan dat in deze situatie de zwaartekracht op de bètadeeltjes\nverwaarloosd mag worden. Verder neemt hij aan dat het magneetveld\nhomogeen is en dat de bètadeeltjes dus een cirkelbeweging uitvoeren.\nMet behulp van formules uit het informatieboek leidt Niels de volgende\nformule af voor de snelheid v van een bètadeeltje:\nBqr\nv = (1)\nm",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2022-1/fig-p14-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de richting van de stroom tegengesteld is aan die van de deeltjes / inzicht dat de deeltjes een negatieve lading hebben",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht in de richting van de lorentzkracht",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "benoemen van een richtingsregel / inzicht in de richting van de magnetische veldlijnen en consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe richting van de stroom is tegengesteld aan de richting van de beweging\nvan de β- -deeltjes. De lorentzkracht zorgt voor een afbuiging van de\nβ- -deeltjes. Toepassen van een richtingsregel geeft dat de magnetische\nveldlijnen van R naar L lopen. De noordpool moet zich dus bevinden op\nplaats R.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-1-q19",
+      "exam_id": "vwo-natuurkunde-2022-1",
+      "question_number": 19,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "magnetisch",
+        "veld",
+        "lading"
+      ],
+      "group_title": "Om het hoekje",
+      "intro_text": "Hierin is:\n- B de sterkte van het magnetisch veld\n- q de lading van het bètadeeltje\n- r de straal van de cirkelbaan\n- m de massa van het bètadeeltje",
+      "question_text": "Leid formule (1) af met behulp van formules uit het informatieboek.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat F mpz = F L",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van F mpz = en F L = Bqv",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de afleiding",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nmv 2\nEr geldt dat F mpz = F L, met F mpz = en F L = Bqv. Invullen en\nr\nBqr\nomschrijven geeft v =.\nm\nmv 2\nr",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-1-q20",
+      "exam_id": "vwo-natuurkunde-2022-1",
+      "question_number": 20,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "baan"
+      ],
+      "group_title": "Om het hoekje",
+      "intro_text": "Wanneer de snelheid van een deeltje groter is dan 10% van de\nlichtsnelheid, moet er rekening gehouden worden met zogenaamde\nrelativistische effecten.\nHet magnetisch veld tussen de polen is 0,1T. Niels bepaalt de\ngemiddelde straal van de cirkelbaan van de bètadeeltjes die op de GM-\nsensor vallen en vindt 0,20 m.",
+      "question_text": "Leg uit of er in deze situatie rekening gehouden moet worden met\nrelativistische effecten. Bereken daartoe eerst de snelheid van de\nbètadeeltjes volgens de methode van Niels.\nVoordat Niels de bron en de magneet in de opstelling plaatst, doet hij\neerst driemaal een meting met de GM-sensor (figuur 3, reeks 1).\nVervolgens plaatst Niels de bron in de opstelling zonder magneet en doet\nhij weer drie metingen (reeks 2). Ten slotte plaatst Niels ook de\nhoefijzermagneet in de opstelling en doet hij nogmaals drie metingen\n(reeks 3).",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van v = met opzoeken van q en m",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "vergelijken met de lichtsnelheid en consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nBqr\nEr geldt volgens formule (1): v =.\nm\n0,1 1,6 10 × × - 19 × 0,20\nInvullen geeft: v = = 4 10 m s × 9 - 1.\n9,1 10 × - 31\nDeze snelheid is veel groter dan de lichtsnelheid. Er moet dus rekening\ngehouden worden met relativistische effecten.\nBqr\nm",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-1-q21",
+      "exam_id": "vwo-natuurkunde-2022-1",
+      "question_number": 21,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "straling"
+      ],
+      "group_title": "Om het hoekje",
+      "intro_text": "figuur 3\nreeks 1 reeks 2 reeks 3\nzonder bron met bron met bron\nzonder magneet zonder magneet met magneet\n(tellen per minuut) (tellen per minuut) (tellen per minuut)\n34 160 479\n27 155 497\n31 165 486",
+      "question_text": "Geef aan hoe het kan dat Niels in de eerste meetreeks straling meet.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2022-1/fig-p16-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "voorbeeld van een antwoord:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nIn de eerste meetreeks wordt de achtergrondstraling gemeten.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-1-q22",
+      "exam_id": "vwo-natuurkunde-2022-1",
+      "question_number": 22,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "straling",
+        "bèta",
+        "gamma"
+      ],
+      "group_title": "Om het hoekje",
+      "intro_text": "In de tweede meetreeks worden de bètadeeltjes nog niet afgebogen door\nde magneet. Toch meet de GM-sensor al meer straling dan in de eerste\nmeetreeks.",
+      "question_text": "Geef hiervan een mogelijke oorzaak.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "voorbeeld van een antwoord:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDoor botsingen met luchtmoleculen kunnen bètadeeltjes via een omweg de\nGM-sensor bereiken.\nOpmerking\nVoor alleen het noemen van gammastraling als oorzaak het scorepunt niet\ntoekennen.\nVraag Antwoord Scores\nSpeciale fluit",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-1-q23",
+      "exam_id": "vwo-natuurkunde-2022-1",
+      "question_number": 23,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "frequentie",
+        "golflengte",
+        "staand"
+      ],
+      "group_title": "Speciale fluit",
+      "intro_text": "In figuur 1 zie je een speciale fluit met twee gesloten uiteinden en slechts\ndrie gaten. We gaan uit van een kamertemperatuur van 20 oC.\nfiguur 1\nHet middelste gat wordt gebruikt om de fluit aan te blazen. Zie figuur 2.\nDe andere twee gaten kunnen met een vinger afgesloten worden.\nfiguur 2\nDaniël en Jonathan gaan onderzoeken hoe de toonvorming in de fluit\nplaatsvindt.\nLet op: de laatste vragen van dit examen staan op de volgende pagina.\nOp de fluit kun je twee tonen spelen met één gat gesloten: toon I en\ntoon II. In figuur 3a en in figuur 3b zijn de twee mogelijkheden om een\ntoon te spelen met één gat gesloten schematisch weergegeven.\nEen wit bolletje betekent een geopend gat en een zwart bolletje een gat\ndat is gesloten met een vinger. De fluit wordt aangeblazen door het\nmiddelste gat, dat is aangegeven met grijs.\nfiguur 3a\nfiguur 3b\nVolgens het model van de staande golven ontstaat er bij het uiteinde aan\nde kant van het gesloten gat een knoop (K) en ergens in de buurt van het\nopen gat een buik (B). De plaats van de knoop bij toon I en toon II is\nweergegeven met een letter K. In beide gevallen is sprake van de\ngrondtoon.\nOp de uitwerkbijlage staat figuur 3a nogmaals weergegeven. De lengte\nvan de afbeelding van de fluit is precies de helft van de werkelijke lengte.\nDe frequentie van toon I is 6,0 10 Hz. × 2",
+      "question_text": "Voer de volgende opdrachten uit:\n- Geef in de figuur op de uitwerkbijlage met een letter B de plaats van\nde buik bij toon I aan. Licht je antwoord toe met een berekening.\n- Leg uit of de frequentie van toon II hoger of lager is dan de frequentie\nvan toon I.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2022-1/fig-p18-02.png",
+        "/exam-assets/vwo-natuurkunde-2022-1/fig-p18-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2022-1/worksheet-q23.png",
+      "rubric": [
+        {
+          "criterion": "gebruik van v = f  en opzoeken van vgeluid",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de afstand van buik tot knoop gelijk is aan 1 4 ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van de schaalfactor",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening en consequent aangeven van B",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de afstand van de knoop tot het open gat bij toon II kleiner is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie over de frequentie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n-\nEr geldt: v = f . Omschrijven en invullen geeft:\nv 343\n= = = 0,572 m. Dus geldt voor de afstand van het uiteinde\nf 6,0 10 × 2\nvan de buis tot de buik: 1 = 1 4 0,572 × = 0,143 m.\n4\nOmdat het plaatje op schaal 1: 2 getekend is, ligt in de figuur de buik\nop 7,1 cm van het gesloten uiteinde met de knoop K.\n- Bij toon II is de afstand van het gesloten uiteinde tot het open gat\nkleiner dan bij toon I. De golflengte van toon II zal daarom kleiner zijn\ndan de golflengte van toon I. De frequentie van toon II is dus hoger dan\ndie van toon I.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-1-q24",
+      "exam_id": "vwo-natuurkunde-2022-1",
+      "question_number": 24,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "staand"
+      ],
+      "group_title": "Speciale fluit",
+      "intro_text": "Daniël blaast de fluit aan door het middelste gat, met beide andere gaten\nopen. Jonathan ontdekt dat de toon die daardoor ontstaat veel hoger is\ndan toon I en II.\nOp de uitwerkbijlage is de fluit in deze situatie schematisch weergegeven.",
+      "question_text": "Geef in de figuur op de uitwerkbijlage een mogelijkheid van de ligging van\nde knopen (K) en buiken (B) aan, in het gebied tussen de stippellijnen.\nGa daarbij uit van het model van de staande golf. Een berekening is niet\nnodig.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2022-1/worksheet-q24.png",
+      "rubric": [
+        {
+          "criterion": "voorbeelden van een antwoord:",
+          "points": 3,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeelden van een antwoord:\nof\n- een afwisseling van knopen en buiken met minimaal 2 buiken en\n1 knoop in het gebied tussen de stippellijnen 1\n- inzicht dat de onderlinge afstanden tussen alle knopen en buiken gelijk\nzijn 1\n- in de buurt van beide open gaten bevindt zich een buik (1p)\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 24 moet • een afwisseling van knopen en buiken met minimaal 2 buiken en 1 knoop in het gebied tussen de stippellijnen 1 • inzicht dat de onderlinge afstanden tussen alle knopen en buiken gelijk zijn 1 • in de buurt van beide open gaten bevindt zich een buik 1 vervangen worden door: • in de buurt van beide open gaten bevindt zich een buik 1 • een afwisseling van knopen en buiken in het gebied tussen de stippellijnen 1 • inzicht dat de onderlinge afstanden tussen alle knopen en buiken gelijk zijn 1 NB Als het werk al naar de tweede corrector is gezonden, past de tweede corrector deze a",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2022-1-q25",
+      "exam_id": "vwo-natuurkunde-2022-1",
+      "question_number": 25,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "frequentie",
+        "golflengte",
+        "geluid"
+      ],
+      "group_title": "Speciale fluit",
+      "intro_text": "Daniël en Jonathan hebben al een tijdje op de fluit geblazen, waardoor de\nlucht in de fluit een hogere temperatuur heeft gekregen.",
+      "question_text": "Leg uit hoe de toonhoogte verandert als de temperatuur van de lucht in de\nfluit toeneemt. Neem aan dat de golflengte niet verandert.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht in toenemende geluidssnelheid bij toenemende temperatuur",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van v =  f / inzicht dat v evenredig is met f",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie ten aanzien van de toonhoogte",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nAls de temperatuur stijgt, neemt de geluidssnelheid toe. (De golflengte in\nde fluit blijft constant.) Volgens v =  f zal de frequentie en dus de\ntoonhoogte toenemen.\n5 Aanleveren scores\nVerwerk de scores van de alfabetisch eerste vijf kandidaten per examinator in de\napplicatie Wolf. Cito gebruikt deze gegevens voor de analyse van de examens.\nOm de gegevens voor dit doel met Cito uit te wisselen dient u ze uiterlijk op 31 mei te\naccorderen.\nOok na 31 mei kunt u nog tot en met 8 juni gegevens voor Cito accorderen. Deze\ngegevens worden niet meer meegenomen in de hierboven genoemde analyses, maar\nworden wel meegenomen bij het genereren van de groepsrapportage.\nNa accordering voor Cito kunt u in Wolf de gegevens nog wijzigen om ze vervolgens vrij\nte geven voor het overleg met de externe corrector. Deze optie is relevant als u Wolf\nook gebruikt voor uitwisseling van de gegevens met de externe corrector.\neinde \naanvulling op het correctievoorschrift 2022-1\nnatuurkunde vwo\nCentraal examen vwo\nTijdvak 1\nCorrectievoorschrift\nAan de secretarissen van het eindexamen van de scholen voor vwo,\nBij het centraal examen natuurkunde vwo:\nOp pagina 7, bij vraag 2 moet\nuitkomst: s = 0,28 m (met een marge van 0,03 m )\nvervangen worden door:\nuitkomst: s = 0,28 m (met een marge van 0,05 m )\nen\nOp pagina 8, bij vraag 4 moet het volgende toegevoegd worden:\nOpmerking\nAls de kandidaat bij vraag 3 benoemd heeft dat het model moet stoppen / stopt op het\nmoment dat de bal de hoogte van de ring bereikt én bij vraag 4 het inzicht toont dat de\nhorizontale afstanden overeen moeten komen, dan twee scorepunten toekennen.\nen\nOp pagina 10, bij vraag 7 moet het volgende toegevoegd worden:\nOpmerking\nAls de kandidaat naast het argument dat de fotonenergie groter moet zijn dan de\nbandgap ook noemt dat de uitgezonden fotonen zichtbaar licht moeten zijn en dus naast\nSi3N4 ook Si en GaAs als ongeschikt noteert, dit niet aanrekenen.\nen\nOp pagina 20, bij vraag 24 moet\n- een afwisseling van knopen en buiken met minimaal 2 buiken en\n1 knoop in het gebied tussen de stippellijnen 1\n- inzicht dat de onderlinge afstanden tussen alle knopen en buiken gelijk\nzijn 1\n- in de buurt van beide open gaten bevindt zich een buik (1p)\nvervangen worden door:\n- in de buurt van beide open gaten bevindt zich een buik (1p)\n- een afwisseling van knopen en buiken in het gebied tussen de stippellijnen (1p)\n- inzicht dat de onderlinge afstanden tussen alle knopen en buiken gelijk zijn (1p)\nNB\nAls het werk al naar de tweede corrector is gezonden, past de tweede corrector deze\naanvulling op het correctievoorschrift toe in zowel de eigen toegekende scores als in de\ndoor de eerste corrector toegekende scores en meldt deze wijziging aan de eerste\ncorrector. De tweede corrector vermeldt daarbij dat deze late wijziging een gevolg is van\nde aanvulling door het CvTE.\nHet CvTE is zich ervan bewust dat dit leidt tot enkele aanvullende handelingen van\nadministratieve aard. Deze extra werkzaamheden zijn in het belang van een goede\nbeoordeling van de kandidaten.\nIk verzoek u dit bericht door te geven aan de correctoren natuurkunde vwo.\nNamens het College voor Toetsen en Examens,\ndrs. P.J.J. Hendrikse,\nvoorzitter",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q2: bij vraag 2 moet uitkomst: 0,28 m s = (met een marge van 0,03 m ) vervangen worden door: uitkomst: 0,28 m s = (met een marge van 0,05 m ) en",
+    "aanvulling aanvulling.pdf q4: bij vraag 4 moet het volgende toegevoegd worden: Opmerking Als de kandidaat",
+    "aanvulling aanvulling.pdf q3: bij vraag 3 benoemd heeft dat het model moet stoppen / stopt op het moment dat de bal de hoogte van de ring bereikt én",
+    "aanvulling aanvulling.pdf q4: bij vraag 4 het inzicht toont dat de horizontale afstanden overeen moeten komen, dan twee scorepunten toekennen. en Op pagina 10,",
+    "aanvulling aanvulling.pdf q7: bij vraag 7 moet het volgende toegevoegd worden: Opmerking Als de kandidaat naast het argument dat de fotonenergie groter moet zijn dan de b",
+    "aanvulling aanvulling.pdf q24: bij vraag 24 moet • een afwisseling van knopen en buiken met minimaal 2 buiken en 1 knoop in het gebied tussen de stippellijnen 1 • inzicht "
+  ]
+}

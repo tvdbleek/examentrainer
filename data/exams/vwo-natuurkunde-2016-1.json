@@ -1,0 +1,1109 @@
+{
+  "id": "vwo-natuurkunde-2016-1",
+  "subject": "Natuurkunde",
+  "year": 2016,
+  "period": 1,
+  "title": "VWO Natuurkunde 2016 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 1.7,
+  "max_points": 76,
+  "source_url": "https://archief28.sitearchief.nl/archives/sitearchief/20230828000000/https://www.examenblad.nl/examen/natuurkunde-vwo-2/2016/vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-natuurkunde-2016-1-q01",
+      "exam_id": "vwo-natuurkunde-2016-1",
+      "question_number": 1,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "stroomsterkte",
+        "weerstand"
+      ],
+      "group_title": "Gekleurde LED’s",
+      "intro_text": "Een LED (Light Emitting Diode) is een diode die licht uitzendt als deze in\nde doorlaatrichting geschakeld is. In figuur 1 staan de (U,I)-\nkarakteristieken van een aantal LED’s met verschillende kleuren.\nfiguur 1\n1,90\nU groen\n(V)\n1,85\ngeel\n1,80\n1,75\n1,70 rood\n1,65\n1,60\n1,55\n1,50\n1,45\n0\n0 0,2 0,4 0,6 0,8 1,0 1,2 1,4 1,6 1,8 2,0\nI (mA)\nIn figuur 2 is een schakeling getekend figuur 2\nwaarin een rode LED in serie geschakeld U = 3,00 V\nis met een weerstand. + -\nDe spanning U = 3,00 V.\nDoor de rode LED in figuur 2 loopt een\nstroomsterkte van 0,60 mA.",
+      "question_text": "Bepaal de grootte van de weerstand R.\nR\nDe rode LED in de schakeling wordt\nvervangen door een groene LED.\nDe stroomsterkte door de groene LED is ook 0,60 mA.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2016-1/fig-p02-02.png",
+        "/exam-assets/vwo-natuurkunde-2016-1/fig-p02-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "aflezen van de spanning in figuur 1 (met een marge van 0,01 V)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht in de spanningsregel voor een serieschakeling",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: R = 2,3 10 ⋅ 3 Ω\nvoorbeeld van een bepaling:\nBij een stroom door de LED van 0,60 mA is de spanning\nover de LED 1,64 V.\nVoor de spanning over de weerstand R geldt dan:\nU R = U - U LED = 3,00 1,64 - = 1,36 V.\nVoor de grootte van de weerstand geldt dan:\nU R 1,36 3\nR = = = 2,3 10. ⋅ Ω\nI 0,60 10 ⋅ - 3",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-1-q02",
+      "exam_id": "vwo-natuurkunde-2016-1",
+      "question_number": 2,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "stroomsterkte",
+        "weerstand"
+      ],
+      "group_title": "Gekleurde LED’s",
+      "intro_text": null,
+      "question_text": "Beredeneer of de waarde van de weerstand R dan groter of kleiner\ngekozen moet worden.\nIn figuur 3 is de bouw van een LED vereenvoudigd weergegeven.\nEen LED is opgebouwd uit twee materialen, A en B.\nIn de materialen A en B hebben de geleidings-elektronen een verschillend\nenergieniveau. De keuze voor de materialen A en B bepaalt de kleur van\nhet licht dat de LED uitzendt.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2016-1/fig-p02-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat (bij gelijke stroomsterkte) de spanning over de weerstand kleiner moet zijn",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe spanning over de groene LED is groter (dan de spanning over de rode\nLED) bij een stroomsterkte van 0,60 mA. De spanning over de weerstand is\ndus kleiner. De stroomsterkte door de weerstand (en de LED) moet gelijk\nblijven en dus zal de weerstandswaarde kleiner moeten zijn.\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 2, toevoegen: Opmerking Als de kandidaat in vraag 1 een fout maakt en in vraag 2 diezelfde fout opnieuw maakt, deze niet opnieuw aanrekenen. Op pagina 7,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-1-q03",
+      "exam_id": "vwo-natuurkunde-2016-1",
+      "question_number": 3,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "energie"
+      ],
+      "group_title": "Gekleurde LED’s",
+      "intro_text": "figuur 3\nU\n+ -\nLED\nA B\nIn figuur 4 staan vier schema’s met energieniveaus van de\ngeleidings-elektronen weergegeven.\nfiguur 4\nA A B B\nE\nB B A A\nI II III IV\nIn één van de schema’s is het proces waarbij in een LED licht ontstaat\njuist weergegeven.",
+      "question_text": "Leg uit in welk schema dat is.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2016-1/fig-p03-02.png",
+        "/exam-assets/vwo-natuurkunde-2016-1/fig-p03-03.png",
+        "/exam-assets/vwo-natuurkunde-2016-1/fig-p03-04.png",
+        "/exam-assets/vwo-natuurkunde-2016-1/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de elektronenstroom van materiaal B naar materiaal A loopt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat het elektron terugvalt naar een lager energieniveau en consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe elektronenstroom loopt van de min- naar de pluspool van de batterij en\ndus van materiaal B naar materiaal A. Het elektron zal terugvallen naar een\nlager energieniveau (onder uitzending van een foton). Het juiste schema is\ndus III.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-1-q04",
+      "exam_id": "vwo-natuurkunde-2016-1",
+      "question_number": 4,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "stroomsterkte",
+        "elektron"
+      ],
+      "group_title": "Gekleurde LED’s",
+      "intro_text": "Een bepaalde, blauwe, LED zendt fotonen uit met een golflengte van\n470 nm en zendt een vermogen van 0,075 W aan licht uit. De\nstroomsterkte door de LED bedraagt 50 mA.\nUit deze gegevens volgt dat niet bij alle geleidings-elektronen die door\ndeze LED gaan, een ‘blauw’ foton vrijkomt. Dit gebeurt slechts bij een\nbepaald percentage van de geleidings-elektronen.",
+      "question_text": "Bereken dat percentage.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat N per s =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van E f =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat P = N per s E f",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: percentage = 57(%)\nvoorbeelden van een berekening:\nmethode 1\nVoor het aantal geleidings-elektronen dat per seconde de LED passeert,\nI 50 10 ⋅ - 3\ngeldt: N = = = 3,12 10 ⋅ 17 (s - 1 ).\nper s e 1,602 10 ⋅ - 19\nVoor de energie van een foton dat vrijkomt, geldt:\nhc 6,63 10 ⋅ - 34 ⋅ 3,00 10 ⋅ 8\nE = = = 4,23 10 ⋅ - 19 J.\nf λ 470 10 ⋅ - 9\nAls bij alle geleidings-elektronen een foton vrijkomt, geldt voor het\nlichtvermogen: P = N E = 3,12 10 ⋅ 17 ⋅ 4,23 10 ⋅ - 19 = 0,132 W.\nper s f\nDus geldt voor het percentage p van de geleidings-elektronen waarbij een\n0,075\nfoton vrijkomt: p = = 0,57 = 57%.\n0,132\nI\ne\nhc\nλ\nmethode 2\nVoor het elektrisch vermogen geldt: P el = UI. Hierbij is de spanning U\ngelijk aan de energie per ladingseenheid. Dus geldt:\nE hc 6,63 10 ⋅ - 34 ⋅ 3,00 10 ⋅ 8\nU = f = = = 2,64 V.\ne λ e 470 10 ⋅ - 9 ⋅ 1,602 10 ⋅ - 19\nDit levert: P = UI = 2,64 50 10 ⋅ ⋅ - 3 = 0,132 W.\nel\nAls bij alle geleidings-elektronen een foton vrijkomt, is dit vermogen gelijk\naan het vermogen aan licht. In werkelijkheid is dit een percentage p.\nDus geldt voor het percentage p van de geleidings-elektronen waarbij een\n0,075\nfoton vrijkomt: p = = 0,57 = 57%.\n0,132\n- inzicht dat P el = UI (1p)\nE f\n- inzicht dat U = (1p)\ne\nhc\n- gebruik van E f = (1p)\nλ\n- completeren van de berekening (1p)\nVraag Antwoord Scores\nRuimtelift?",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-1-q05",
+      "exam_id": "vwo-natuurkunde-2016-1",
+      "question_number": 5,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "massa"
+      ],
+      "group_title": "kabel duizenden kilometers omhoog klimmen. Wat je nodig hebt is een strakke",
+      "intro_text": "kabel en een slimme manier van klimmen.\nkabel figuur 1\nIn figuur 1 is de gravitatiekracht F\nop een voorwerp als functie van de (in N)\nhoogte boven het aardoppervlak\nweergegeven. Ook is de Fmpz\nmiddelpuntzoekende kracht\nweergegeven die nodig is voor dat Fg\nvoorwerp als het beweegt met\ndezelfde omlooptijd als de aarde.",
+      "question_text": "Bereken de geostationaire hoogte.\ngeostationaire h (m)\nDe modelstudie gaat uit van een hoogte\nkabel, die veel langer is dan de geostationaire hoogte, met daaraan een\ngrote massa B die met de aarde meedraait. Zie figuur 2.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2016-1/fig-p05-02.png",
+        "/exam-assets/vwo-natuurkunde-2016-1/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat m = G",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat v = met T = 24 uur",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat r = R A + h",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: h = 3,6 10 m ⋅ 7 = 36 10 km ⋅ 3\nvoorbeeld van een berekening:\nOp de geostationaire hoogte geldt: F mpz = F g.\nv 2 mM 2 r π GMT 2\nInvullen levert: m = G Met v = geeft dit: r 3 =.\n2. 2\nr r T 4 π\n6,67 10 ⋅ - 11 ⋅ 5,972 10 ⋅ 24 ⋅ (24 3600) ⋅ 2\nInvullen levert: r 3 = = 7,532 10 ⋅ 22 (m ). 3\n4 π 2\nDit geeft: r = 4,223 10 m. ⋅ 7 Omdat geldt: r = R + h, levert dit:\nA\nh = 3,58 10 m ⋅ 7 = 36 10 km. ⋅ 3\nv 2 mM\nr r 2\n2 r π\nT\nOpmerkingen\n- Als de kandidaat gebruik maakt van de wet van Kepler: goed rekenen.\n- In het antwoord een significantie-fout niet aanrekenen.\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 5, toevoegen: Opmerking Als de kandidaat voor T de waarde gebruikt van 365 dag of 365,25 dag, dit niet aanrekenen. Op pagina 8,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-1-q06",
+      "exam_id": "vwo-natuurkunde-2016-1",
+      "question_number": 6,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "massa"
+      ],
+      "group_title": "kabel duizenden kilometers omhoog klimmen. Wat je nodig hebt is een strakke",
+      "intro_text": "figuur 2\nB geostationaire hoogte\nIn dat geval staat de kabel strak gespannen.",
+      "question_text": "Leg dat uit met behulp van figuur 1 en figuur 2.\nklimmen\nVervolgens hebben de wetenschappers een modelstudie gedaan naar de\nlift die langs de kabel naar boven zal gaan.\nHierbij is de lift voorzien van een brandstofmotor.\nHet model berekent de massa van de aanwezige brandstof als functie van\nde hoogte, als de lift met constante snelheid omhoog beweegt.\nHet model staat als tekstmodel en als grafisch model weergegeven in\nfiguur 3 en op de uitwerkbijlage. Je kunt zelf kiezen welke je gebruikt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2016-1/fig-p05-03.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat op grotere hoogte de benodigde middelpuntzoekende kracht groter is dan de gravitatiekracht",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de kabel een kracht levert op de massa",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de massa een kracht uitoefent op de kabel die de kabel strak spant / inzicht in de derde wet van Newton",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nUit figuur 1 volgt dat de benodigde middelpuntzoekende kracht op grotere\nhoogte dan de geostationaire hoogte groter is dan de gravitatiekracht. Dus\nmoet de kabel een kracht op massa B uitoefenen (gelijk aan het verschil van\ndie twee). Massa B oefent een (even grote en tegengestelde) kracht op de\nkabel uit en deze zorgt voor een strakke kabel.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-1-q07",
+      "exam_id": "vwo-natuurkunde-2016-1",
+      "question_number": 7,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "arbeid"
+      ],
+      "group_title": "MODELREGELS STARTWAARDEN",
+      "intro_text": "in SI-eenheden\n1 rx = Ra + x t = 0\n2 mtot = m_lift + m_brandstof dt = 10\n3 Fg = G * Ma * mtot / rx^2 Ra = 6,371E6\n4 Fmpz = mtot * 4π^2 *rx / (24*3600)^2 Ma = 5,972E24\n5 Fmotor = Fg - Fmpz G = 6,6726E-11\n6 dx = v * dt m_lift = 1000\n7 x = x + dx m_brandstof = 10000\n8 dW = Fmotor * dx verbrandingswarmte = 30E6\n9 dm_brandstof = ……………………………… x = 0\n10 m_brandstof= m_brandstof - dm_brandstof v = 27,8\n11 als x > 4,0E7 Dan stop Eindals\n12 t = t + dt\nFg = G * Ma*mtot/rx2 rx\nMa Fg Ra\nMa = 5,972.1024 rx = Ra + x\nRa = 6,371.106\nG\nG = 6,6726.10-11 m_lift\nmtot m_lift = 1000\nmtot = m_lift + m_brandstof\nverbrandingswarmte\n= 30.106 Fmpz\nFmpz = mtot * 4ϖ2 * rx/(24 * 3600)2\nm_brandstof Fmotor\n= 10.103 Fmotor = Fg - Fmpz\nm_brandstof = x = 0\nm_brandstof - dm_brandstof x x = x + dx\ndW v\ndx = v * dt Als x > 4,0.107\ndm_brandstof =............. dW = Fmotor*dx v = 27,8 Dan stop\nEindals\nII I SI-eenheden",
+      "question_text": "Voer de volgende opdrachten uit:\n- Omschrijf wat wordt berekend in modelregel 8 (tekstmodel) / in\nformule I (grafisch model).\n- Vul modelregel 9 / formule II aan op de uitwerkbijlage.\n- Geef aan hoe je kunt zien aan de modelregels / formules dat de\nsnelheid v niet verandert.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2016-1/worksheet-q07.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat in die regel de (deel)arbeid berekend wordt om een stukje (dx) omhoog te gaan",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat dm_brandstof = verbrandingswarmte",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat in geen enkele modelregel de snelheid v verandert",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- In die regel wordt de (deel)arbeid berekend om een stukje (dx) omhoog\nte gaan.\ndW\n- dm_brandstof = verbrandingswarmte.\n- In de modelregels staat geen enkele regel, waarbij de snelheid v\nverandert.\ndW",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-1-q08",
+      "exam_id": "vwo-natuurkunde-2016-1",
+      "question_number": 8,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "arbeid",
+        "massa"
+      ],
+      "group_title": "MODELREGELS STARTWAARDEN",
+      "intro_text": "De resultaten van het model staan weergegeven in figuur 4 als de lift\nbegint met 10·103 kg brandstof (gestippelde lijn) en met 5,0·103 kg\nbrandstof (getrokken lijn). Je ziet dat bij de lift die begint met 10·103 kg\nbrandstof op het eind 1,2·103 kg brandstof over is en dus 8,8·103 kg\nverbruikt is.\nfiguur 4\nmbrandstof 10\n( · 103 kg)\n8\n6\n4\n2\n0\n0 5 10 15 20 25 30 35 40\nh (103 km)\nEen lift die start met minder dan 8,8·103 kg (bijvoorbeeld 5,0·103 kg) komt\nook boven en heeft zelfs brandstof over.",
+      "question_text": "Leg uit dat de lift dan boven komt. Gebruik daarbij modelregels\n(tekstmodel) of formules (grafisch model).",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2016-1/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de motorkracht afneemt als de totale massa afneemt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de arbeid afneemt als de motorkracht afneemt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "aangeven van minstens twee modelregels of formules",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nUit de modelregels over Fg, Fmpz en Fmotor blijkt dat de te leveren kracht\nevenredig is met de totale massa. Dus is de arbeid die verricht moet worden\nevenredig met de totale massa. Bij minder brandstof aan boord hoeft er\nminder arbeid geleverd te worden.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-1-q09",
+      "exam_id": "vwo-natuurkunde-2016-1",
+      "question_number": 9,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "versnelling"
+      ],
+      "group_title": "MODELREGELS STARTWAARDEN",
+      "intro_text": "Het model gaat uit van een lift met constante figuur 5\nsnelheid. In werkelijkheid kan dat niet.\nv\nVolgens een ander model start de lift met (ms-1)\nvoldoende brandstof vanuit stilstand en 15\nneemt de snelheid toe zoals weergegeven\nin figuur 5. Na 1,0 dag is de massa van de 10\nlift met brandstof gelijk aan 6,0·103 kg.\nFiguur 5 staat vergroot weergegeven op 5\nde uitwerkbijlage.\n0\n0 0,5 1,0 1,5 2,0",
+      "question_text": "Bepaal met behulp van de figuur op de t (dag)\nuitwerkbijlage de resulterende kracht op\nde lift op t = 1,0 dag.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2016-1/fig-p07-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2016-1/worksheet-q09.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat de versnelling overeenkomt met de helling van de raaklijn",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van a = ∆ voor de raaklijn met ∆ in seconde t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van F res = ma",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: F res = 0,44 N (met een marge van 0,05 N)\nvoorbeeld van een bepaling:\nDe versnelling op t = 1,0 dag is gelijk aan de helling van de raaklijn aan het\n(v,t)-diagram op dat punt. (Tekenen van de raaklijn levert een\nsnelheidstoename van 12 ms- in 1,9 dag.) 1\n∆ v 12 - 5 - 2\nDit levert: a = = = 7,3 10 ⋅ ms.\n∆ t 1,9 24 3600 ⋅ ⋅\nDus geldt: F = ma = 6,0 10 ⋅ 3 ⋅ 7,31 10 ⋅ - 5 = 0,44 N.\nres\n∆ v\nt\nVraag Antwoord Scores\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 9, toevoegen: Opmerking Als de kandidaat een massa van 3 1,0 10 kg × gebruikt, dit niet aanrekenen. Op pagina 10,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-1-q10",
+      "exam_id": "vwo-natuurkunde-2016-1",
+      "question_number": 10,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid"
+      ],
+      "group_title": "MODELREGELS STARTWAARDEN",
+      "intro_text": null,
+      "question_text": "Bepaal met behulp van de figuur op de uitwerkbijlage de hoogte van de lift\nboven de aarde op t = 1,0 dag.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2016-1/worksheet-q10.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat de hoogte gelijk is aan de oppervlakte onder de grafiek",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "bepalen van de oppervlakte met t in seconde",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: h = 6,9 10 m ⋅ 5 (met een marge van 0,5 10 ⋅ 5 m)\nvoorbeelden van een bepaling:\nmethode 1\nDe hoogte is gelijk aan de oppervlakte onder de grafiek.\n(We benaderen de oppervlakte met een driehoek.)\nDit levert voor de hoogte: h = 1 ⋅ ⋅ ⋅ ⋅ = 6,9 10 m. ⋅ 5\n2 16 1,0 24 3600\nmethode 2\nVoor de hoogte geldt: h = v gem. t\nDe gemiddelde snelheid tot 1,0 dag is te schatten op 8,0 ms. - 1\nDit levert voor de hoogte h = 8,0 1,0 24 3600 ⋅ ⋅ ⋅ = 6,9 10 m. ⋅ 5\n- inzicht dat h = v gem t (1p)\n- bepalen van de gemiddelde snelheid in ms- 1 (1p)\n- completeren van de bepaling (1p)\nOpmerking\nAls de kandidaat in deze vraag dezelfde fout maakt in het omrekenen van de\ntijd als in de vorige vraag: niet aanrekenen.\nVraag Antwoord Scores\nVliegen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-1-q11",
+      "exam_id": "vwo-natuurkunde-2016-1",
+      "question_number": 11,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "beweging"
+      ],
+      "group_title": "Vliegen",
+      "intro_text": "Vogels en vleermuizen, figuur 1\nmaar ook insecten, x\nbewegen zich voort\ndoor hun vleugels op\nen neer te bewegen.\nDe verticale afstand\ntussen de uiterste d\nstanden van de\nvleugeltippen noemen\nwe de slaggrootte d.\nDe afstand die\nhorizontaal bij een volledige op- en neergaande beweging wordt\nafgelegd, noemen we x. In figuur 1 zijn deze grootheden aangegeven.\nDe verhouding d wordt het getal van Strouhal (St) genoemd.\nx\nUit biomechanisch onderzoek blijkt dat voor zeer uiteenlopende vliegende\ndieren geldt: St = 0,30. Het getal van Strouhal is een voorbeeld van een\ndimensieloze grootheid. Een dimensieloze grootheid heeft geen eenheid.",
+      "question_text": "Laat zien dat St een dimensieloze grootheid is.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2016-1/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "voorbeeld van een antwoord:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n d  m\n[ St ] =   = = 1\n x  m",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-1-q12",
+      "exam_id": "vwo-natuurkunde-2016-1",
+      "question_number": 12,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "beweging"
+      ],
+      "group_title": "Vliegen",
+      "intro_text": "Het getal van Strouhal kan in de praktijk berekend worden met:\nf d ⋅\nSt =. (1)\nv\nHierin is:\n- St het getal van Strouhal;\n- f de slagfrequentie in Hz;\n- d de slaggrootte in m;\n- v de vliegsnelheid in m s-1.\nd",
+      "question_text": "Laat zien dat uit formule (1) volgt: St =.\nx\nHet is mogelijk om uit enkele foto’s van een vogel in de lucht zijn snelheid\nte bepalen.\nFiguren 2a, b en c zijn opnames van een zilvermeeuw met de vleugels in\nde hoogste stand, de evenwichtsstand en de laagste stand van één\nslagbeweging. De opnames hebben dezelfde schaal en zijn met een\ntussentijd van 40 ms gemaakt. De spanwijdte is 1,4 m.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat x =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van het antwoord",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nf d ⋅ d d\nSt = = =\nv v T ⋅ x\nv\nf\nOpmerking\nEen afleiding met behulp van eenheden levert geen scorepunten op.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-1-q13",
+      "exam_id": "vwo-natuurkunde-2016-1",
+      "question_number": 13,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid"
+      ],
+      "group_title": "Vliegen",
+      "intro_text": "figuur 2a figuur 2b figuur 2c",
+      "question_text": "Bepaal uit figuur 2 de vliegsnelheid van deze zilvermeeuw.\nJe mag aannemen dat de vogel recht van achteren gefotografeerd is.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2016-1/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "uitkomst: v = 12 ms − 1 (met een marge van 1 ms−) 1",
+          "points": 4,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: v = 12 ms - 1 (met een marge van 1 ms-) 1\nvoorbeeld van een bepaling:\nFiguur 2b heeft een breedte van 4,8 cm bij een hoogte van 2,1 cm.\nUit figuur 2b blijkt dat de schaalfactor 140: 4,8 is. Uit vergelijking van\nfiguren 2a en 2c volgt (op schaal) een slaggrootte 2,0 cm.\n2,0 140 ⋅\nDit levert: d = = 58,3 cm = 0,583 m.\n4,8\nTussen elke figuur zit een kwart periode, dus T = ∆= 4 t 4 0,040 ⋅ = 0,16 s.\nmethode 1\nd 0,583 x 1,94 - 1\nd = 0,583 m → x = = = 1,94 m. Dit geeft: v = = = 12 ms.\nSt 0,30 T 0,16\nmethode 2\n1\nf = = 6,25 Hz.\n4 0,040 ⋅\nf d ⋅ 6,25 0,583 ⋅ - 1\nInvullen levert: St = → 0,30 = → v = 12 ms.\nv v\n- in rekening brengen van de schaalfactor (1p)\n- bepaling van de slaggrootte (1p)\n- inzicht dat T = ∆ 4 t (1p)\n- completeren van de bepaling (1p)\nVraag Antwoord Scores\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 13 uitkomst: 1 12 ms v - = (met een marge van 1 1 ms- ) vervangen door: uitkomst: 1 12 ms v - = (met een marge van 1 2,5 ms- ) Op pagina 13,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-1-q14",
+      "exam_id": "vwo-natuurkunde-2016-1",
+      "question_number": 14,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "alfa",
+        "drachten"
+      ],
+      "group_title": "Vliegen",
+      "intro_text": "De vliegbeweging van twee figuur 3\nverschillende vogels wordt u u u 0,20\nvergeleken. Beide vogels (m) (m) (m) A\nhebben bij x = 0 m de 0,10\nvleugeltip in de laagste\nO\nstand. 0\n0 0,10 0,10 0,10 0,20 0,20 0,20 0,30 0,30 0,30 0,40 0,40 0,40 0,50 0,50 0,50 0,60 0,60 0,60 0,70 0,70 0,70\nIn figuur 3 is de verticale x (m) x (m) x (m)\nuitwijking van de vleugeltip -0,10\nvan vogel 1 als functie van\nde horizontale afstand x -0,20\n0\nweergegeven. In de figuur is\ntussen de oorsprong (O) en de hoogste vleugelstand (A) een rechte\nstippellijn getrokken.\nVogel 1 bereikt zijn uiterste vleugelstand (A) bij x = 0,50 m.\nVogel 2 is groter en bereikt zijn uiterste stand (B) bij x = 0,60 m.\nFiguur 3 staat vergroot op de uitwerkbijlage.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Leg uit dat de steilheid van OA gelijk is aan het getal van Strouhal St.\n- Teken in de figuur op de uitwerkbijlage punt B.\n- Bepaal de slaggrootte van vogel 2.\nAls je een grote en een kleine vogel vergelijkt, nemen we aan dat van de\ngrote vogel alle afstanden (lengte, breedte, hoogte en dus ook\nslaggrootte) k keer zo groot zijn als die van de kleine vogel.\nWe spreken dan van schaalfactor k.\nDe drie grootheden f, d en v in formule (1) hangen van k af.\nDeze afhankelijkheid (schaalwet) geven we aan met:",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2016-1/fig-p09-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2016-1/worksheet-q14.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat St bepaald kan worden met de componenten van A",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "tekenen van  punt B op het verlengde van OA bij x = 0,60",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n1 d d\n- De helling van de stippellijn is gelijk aan: 2 = = St.\n1 x x\n2\n- Omdat beide vogels dezelfde waarde van St hebben, ligt punt B op het\nverlengde van OA. Punt B heeft dus de coördinaten (0,6, 0,18).\n- Voor de slaggrootte geldt dan: d = 2 2 0,18 ⋅ = 0,36 m (met een marge\nvan 0,02 m).\nOpmerking\nAls bij het laatste streepje de slaggrootte berekend wordt in plaats van\nbepaald: goed rekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-1-q15",
+      "exam_id": "vwo-natuurkunde-2016-1",
+      "question_number": 15,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "massa"
+      ],
+      "group_title": "Vliegen",
+      "intro_text": "…… ∝ k p.\nHierin is:\n- ∝ evenredig met;\n- k schaalfactor;\n- p een getal, afhankelijk van de betreffende grootheid.\nDe vliegsnelheid hangt alleen af van de massa m en de\nm\nvleugeloppervlakte A van de vogel: v ∝.\nA\nDe schaalwet voor de slagfrequentie luidt: f ∝ k p.",
+      "question_text": "Voer de volgende opdrachten uit:\n1\n- Laat zien dat v ∝ k 2.\n- Beredeneer hiermee hoe groot getal p is in f ∝ k p.\n- Vul de zin op de uitwerkbijlage aan.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2016-1/worksheet-q15.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat m ∝ k 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat A ∝ k 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat St ∝ k 0 / toepassen van de dimensieloosheid van het St",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van het tweede antwoord",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequent aanvullen van de aangegeven regel",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- Er geldt: m ∝ k 3 en A ∝ k 2.\n1 2\nm  k 3  1\nInvullen in de formule voor v levert: v ∝ ∝   ∝ k 2.\nA  k 2 \n \n- De slaggrootte d is evenredig met de schaalfactor k: d ∝ k.\nSt is een constante, dus onafhankelijk van de schaal: St ∝ k 0.\nfd k k p\nHieruit volgt: St = ∝ ∝ k 0 → p = - 1\n1 2.\nv k 2\n- Als de lengte van de vogel 4 maal zo groot wordt, wordt de\nslagfrequentie f 2 maal zo klein\nVraag Antwoord Scores\nTrillingen binnen een molecuul",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-1-q16",
+      "exam_id": "vwo-natuurkunde-2016-1",
+      "question_number": 16,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "trilling",
+        "frequentie",
+        "veer"
+      ],
+      "group_title": "te zijn: om dat te begrijpen is een quantumfysisch model nodig!",
+      "intro_text": "De trillingsfrequentie f van dit massa-veersysteem is 6,92 10 Hz. ⋅ 13\nHiermee kan met het klassieke model de veerconstante berekend worden.",
+      "question_text": "Voer die berekening uit.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2016-1/fig-p11-01.png",
+        "/exam-assets/vwo-natuurkunde-2016-1/fig-p11-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat f =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat voor m de massa van het H-atoom gebruikt moet worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: C = 316 N m - 1\nvoorbeeld van een berekening:\nm 1 1 C\nEr geldt: T = π 2. Met f = volgt dan: f =.\nC T 2 π m\n13 1 C\nInvullen levert: 6,92 10 ⋅ =.\n2 π 1,673 10 ⋅ - 27\nDit levert: C = 316 N m - 1.\n1 C\n2 π m",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-1-q17",
+      "exam_id": "vwo-natuurkunde-2016-1",
+      "question_number": 17,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "energie",
+        "massa"
+      ],
+      "group_title": "te zijn: om dat te begrijpen is een quantumfysisch model nodig!",
+      "intro_text": "In figuur 1 is de klassieke waarschijnlijkheidsverdeling P(u) van het\ntrillende H-atoom in het massa-veersysteem gegeven met amplitude\nA = 5,54 10 ⋅ - 11 m.\nKlassieke waarschijnlijkheidsverdeling\nfiguur 1\nP (u) P (u) P (u)\n0\n-60 -40 -20 0 20 40 60\nu (pm)\nI H\nA 0 A\nUit de oppervlakte tussen twee posities onder de\nwaarschijnlijkheidsverdeling is het percentage van de tijd te berekenen\ndat een trillende massa zich tussen die twee posities bevindt.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Geef aan waarom P(u) een minimum heeft voor u = 0 en maximaal is\nvoor u →± A.\n- Leg uit hoe de waarschijnlijkheidsverdeling P(u) in breedte en hoogte\nverandert als de totale energie van het systeem groter wordt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de massa de kortste tijd verblijft waar zijn snelheid maximaal is en omgekeerd",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat bij grotere energie A groter en de grafiek breder is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat P(u) dan daalt omdat de totale oppervlakte gelijk moet blijven",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- De snelheid is maximaal voor u = 0 en minimaal voor u = + A en\nu = - A, want daar bevindt het deeltje zich de kortste respectievelijk de\nlangste tijd. Dus daar is de kans om het deeltje aan te treffen het kleinst\nrespectievelijk het grootst.\n- Als de energie E = 1 CA 2 toeneemt, wordt A en dus de breedte van de\nt 2\ngrafiek groter. Omdat de oppervlakte onder de grafiek gelijk moet\nblijven (totale oppervlakte is 1), zal de kromme P(u) dalen.\nOpmerking\nAlternatief voor het laatste scorepunt is het inzicht dat bij grotere energie\nde snelheid in u = 0 hoger is, dus de verblijftijd respectievelijk P(u) kleiner.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-1-q18",
+      "exam_id": "vwo-natuurkunde-2016-1",
+      "question_number": 18,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "frequentie",
+        "veer",
+        "spectrum"
+      ],
+      "group_title": "te zijn: om dat te begrijpen is een quantumfysisch model nodig!",
+      "intro_text": "Het spectrum van waterstofjodidegas is een lijnenspectrum. In dit\nspectrum zijn onder andere drie lijnen te zien. Zie figuur 2.\nfiguur 2\nA B C\n0,6 0,8 1,0 1,2 1,4 1,6 1,8 2,0 2,2\nf (·1014 Hz)\nDit lijnenspectrum is niet te verklaren met het klassieke model van het\nmassa-veersysteem.\nBlijkbaar heeft het HI-molecuul discrete energieniveaus.\nUit het spectrum van figuur 2 kan men het figuur 3\nenergie-niveau-schema van HI afleiden. E n=3\nDit is in figuur 3 weergegeven.\nDe energieniveaus worden aangegeven met de\nquantumgetallen n = 0, 1, 2, …. n=2\nFiguur 3 staat ook op de uitwerkbijlage.",
+      "question_text": "Voer de volgende opdrachten uit: n=1\n- Leg uit hoe uit figuur 2 volgt dat de afstand\ntussen de energieniveaus in figuur 3\nn=0\nconstant is.\n- Bepaal de waarde Δ E = E 1 - E 0 in eV.\n- Teken in de figuur op de uitwerkbijlage een overgang die hoort bij\nlijn B van figuur 2.\nHet is mogelijk om een quantumfysisch model van HI op te stellen,\nwaarbij het trillende H-atoom beschreven wordt als een deeltje in een\néén-dimensionale energieput. De afstanden tussen de energieniveaus\nhangen af van de eigenschappen van de energieput.\nWe vergelijken de afstanden van de energieniveaus bij HI met de\nafstanden in twee andere quantumfysische modellen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2016-1/fig-p12-02.png",
+        "/exam-assets/vwo-natuurkunde-2016-1/fig-p12-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2016-1/worksheet-q18.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat de drie frequenties zich verhouden als 1: 2:3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat ∆ E = hf A",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "aangeven van een mogelijke overgang in figuur 3 die hoort bij lijn B",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- De afstand tussen de lijnen is gelijk. Voor de frequenties geldt:\nf = f v, 2 f v, 3 f v..... Omdat ∆ E = hf geldt dat ook voor de afstand\ntussen de energieniveaus: ∆ E = e, 2, 3..... e e\nVoor de laagste energiesprong geldt:\n∆ E = hf = 6,63 10 ⋅ - 34 ⋅ 0,68 10 ⋅ 14 = 4,51 10 ⋅ - 20 J = 0,28 eV (met een\nA\nmarge van 0,02 eV).\n- De frequentie van piek B is tweemaal de frequentie van piek A. De\nenergie is ook gelijk aan twee stappen in het schema.\nIn dit schema kan dat op twee manieren:\nvan n = 2 naar n = 0 of andersom. En van n = 3 naar n = of andersom. 1\nVraag Antwoord Scores\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 18 Het eerste deel van deze vraag is voor discussie vatbaar. Toch moet de vraag beoordeeld worden met het huidige correctievoorschrift. Bij de normering wordt met de onvolkomenheid rekening gehouden. zie verder op de volgende pagina VW-1023-a-16-1-c-A Op pagina 14,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-1-q19",
+      "exam_id": "vwo-natuurkunde-2016-1",
+      "question_number": 19,
+      "subject": "Natuurkunde",
+      "topic": "Quantumwereld & Relativiteit",
+      "subtopics": [
+        "quantum",
+        "waterstof",
+        "put"
+      ],
+      "group_title": "te zijn: om dat te begrijpen is een quantumfysisch model nodig!",
+      "intro_text": null,
+      "question_text": "Voer de volgende opdrachten uit:\n- Geef aan hoe in het quantummodel van een energieput met oneindig\nhoge wanden de energieniveaus ten opzichte van elkaar liggen.\n- Geef aan hoe in het quantummodel van een (elektron in een) vrij\nwaterstofatoom de energieniveaus ten opzichte van elkaar liggen.\n- Geef aan waarom beide modellen niet kunnen gelden voor HI.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de energieniveaus van een energieput met oneindig hoge wanden bij grotere energie of grotere waarde van n steeds verder uit elkaar liggen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de energieniveaus van een vrij waterstofatoom bij grotere energie of grotere waarde van n steeds dichter bij elkaar liggen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de energieniveaus in figuur 3 op gelijke afstanden liggen en conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- Bij het quantummodel van een energieput met oneindig hoge wanden\nliggen de energieniveaus voor grotere n steeds verder uit elkaar\n( ∝ n 2. )\n- Bij het quantummodel van een vrij waterstofatoom liggen de\n 1 \nenergieniveaus voor grotere n steeds dichter bij elkaar  ∝ .\n n 2 \n- De energieniveaus in figuur 3 liggen op gelijke afstanden. Dus kunnen\nde modellen niet gelden voor HI.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-1-q20",
+      "exam_id": "vwo-natuurkunde-2016-1",
+      "question_number": 20,
+      "subject": "Natuurkunde",
+      "topic": "Quantumwereld & Relativiteit",
+      "subtopics": [
+        "quantum",
+        "heisenberg",
+        "waterstof"
+      ],
+      "group_title": "te zijn: om dat te begrijpen is een quantumfysisch model nodig!",
+      "intro_text": "In de quantumfysica is het uitgesloten dat het waterstofatoom in het\nmolecuul HI helemaal stilstaat.",
+      "question_text": "Leg dit uit met behulp van de onbepaaldheidsrelatie van Heisenberg.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat ‘stilstaan’ betekent dat ∆= ∆= p x 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van de onbepaaldheidsrelatie van Heisenberg en conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nAls het H-atoom stil zou staan, zou dat betekenen: ∆= p 0 en ∆= x 0.\nIn dat geval zou ∆∆= x p 0, wat in strijd is met de onbepaaldheidsrelatie van\nHeisenberg.\nVraag Antwoord Scores\nOnderzoek van bot met calcium-47\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 20 Als het H-atoom stil zou staan, zou dat betekenen: Δ 0 en Δ 0 = = p x. vervangen door: Als een H-atoom stil zou staan, zou dat betekenen: Δ 0 en/of Δ 0 p x = =. en\n- bij vraag 20, eerste deelscore inzicht dat ‘stilstaan’ betekent dat Δ 0 en Δ 0 = = p x 1 vervangen door: inzicht dat ‘stilstaan’ betekent dat Δ 0 en/of Δ 0 p x = = 1 Op pagina 17,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-1-q21",
+      "exam_id": "vwo-natuurkunde-2016-1",
+      "question_number": 21,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "straling",
+        "verval",
+        "activiteit"
+      ],
+      "group_title": "Onderzoek van bot met calcium-47",
+      "intro_text": "In deze opgave bekijken we een patiënt waarbij de botten in de benen\nworden onderzocht. Hierbij gebruikt men calcium omdat dit gemakkelijk\ndoor het lichaam opgenomen en getransporteerd wordt naar de botten.\nDe patiënt krijgt een hoeveelheid van de instabiele isotoop calcium-47\ntoegediend, die bij verval een bèta-min-deeltje en gammastraling uitzendt:\n47 Ca → 47 Sc + β - + γ.\nDe gammastraling kan buiten het lichaam gedetecteerd worden. De arts\nkan zo zien of er met de botten iets bijzonders aan de hand is.\nBij het begin van het onderzoek krijgt de patiënt een hoeveelheid\ncalcium-47 toegediend met een activiteit van 2,5 MBq.",
+      "question_text": "Bereken de massa in kg van het calcium-47.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van A = N",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat m = Nm atoom en opzoeken van de atoommassa",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "opzoeken van de halveringstijd van calcium-47",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: m = 1,1 10 ⋅ - 13 (kg)\nvoorbeeld van een berekening:\nln 2\nVoor de activiteit geldt: A = N.\nt 1\n2\n6 ln 2\nInvullen levert: 2,5 10 ⋅ = 4,54 24 3600 N.\n⋅ ⋅\nDit levert: N = 1,415 10. ⋅ 12 Voor de massa geldt: m = Nm atoom.\nInvullen levert: m = 1,415 10 ⋅ 12 ⋅ 46,95 1,66 10 ⋅ ⋅ - 27 = 1,1 10 ⋅ - 13 kg.\nln 2\nt 1\n2\nOpmerking\nAls de kandidaat 47 neemt voor de atoommassa van calcium-47:\nniet aanrekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-1-q22",
+      "exam_id": "vwo-natuurkunde-2016-1",
+      "question_number": 22,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "straling",
+        "foton",
+        "gamma"
+      ],
+      "group_title": "Onderzoek van bot met calcium-47",
+      "intro_text": "De benen van de patiënt worden onder een apparaat gelegd dat\ngammastraling meet. Zie figuur 1.\nfiguur 1\nmonitor\ncomputer\nrijen gammadetectoren\nloodplaat met\nopeningen\nIn het apparaat zijn honderden gammadetectoren in rijen naast elkaar\ngeplaatst. Onder de gammadetectoren bevindt zich een dikke loden plaat.\nOnder elke gammadetector zit in de plaat een smal gat.\nElke gammadetector registreert alleen de straling die uit het deel van het\nbeen recht onder de detector komt.",
+      "question_text": "Waarom is het gewenst dat die alleen van recht onder komt?\nVoor het maken van het beeld van het bot worden de gegevens door de\ncomputer verwerkt.\nVoor verschillende delen van de benen verschilt de absorptie van\ngammastraling in het spierweefsel en in de lucht tussen de detector en\nhet been.\nOm de metingen van het been te kunnen vergelijken, moet voor die\nabsorptie gecorrigeerd worden. Daarvoor vermenigvuldigt de computer de\nmeetwaarde van elke detector met een correctiefactor.\nAls er geen absorptie optreedt, levert dat een correctiefactor 1.\nNeem aan dat zich tussen een gammadetector en het bot 10 cm lucht en\n4,5 cm spierweefsel bevindt. De absorptie in spierweefsel is gelijk aan die\nin water. Ga uit van een gamma-foton met een energie van 1,0 MeV.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2016-1/fig-p14-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "voorbeeld van een antwoord:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nHierdoor is vast te stellen van welke plaats in het bot de gammastraling\nafkomstig is.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-1-q23",
+      "exam_id": "vwo-natuurkunde-2016-1",
+      "question_number": 23,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "absorptie"
+      ],
+      "group_title": "Onderzoek van bot met calcium-47",
+      "intro_text": null,
+      "question_text": "Bereken de grootte van de correctiefactor voor die detector.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van I = 0   2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "opzoeken van halveringsdikte van water en van lucht",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat beide factoren met elkaar vermenigvuldigd moeten worden / inzicht dat de invloed van lucht verwaarloosbaar is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat correctiefactor =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: de correctiefactor bedraagt 1,4\nvoorbeeld van een berekening:\nd\nI  1  d 1\nEr geldt: I = 0   2. Voor het gedeelte van de intensiteit dat wordt\n 2 \nd\nI  1  d 1\ndoorgelaten geldt dus: =   2.\nI 0  2 \nDe halveringsdikte voor water (spierweefsel) is 9,8 cm en voor lucht\n9,1 10 cm. ⋅ 3\n4,5\nI  1  9,8\nVoor spierweefsel levert dit: =   = 0,727.\nI 0  2 \n10\nI  1  9,110 ⋅ 3\nVoor lucht levert dit: =   = 0,999.\nI 0  2 \nSamen laten ze door: 0,727 0,999 ⋅ = 0,726.\n1\nDus de correctiefactor bedraagt: 0,726 = 1,4.\nd\nI  1  d 1\n 2 \n1\ndoorlaatfactor\nOpmerking\nAls de kandidaat geen rekening houdt met de absorptie in lucht, kan het\nderde scorepunt alleen toegekend worden, als de leerling expliciet vermeldt\ndat die verwaarloosbaar is.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-1-q24",
+      "exam_id": "vwo-natuurkunde-2016-1",
+      "question_number": 24,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "straling",
+        "verval",
+        "halveringstijd"
+      ],
+      "group_title": "Onderzoek van bot met calcium-47",
+      "intro_text": "Een nadeel van deze onderzoeksmethode is de stralingsbelasting van het\nbot. Deze ontstaat voornamelijk door absorptie van bèta-min-deeltjes.\nDeze zijn niet alleen afkomstig van calcium-47 maar ook van scandium-47\n(dat ontstaat bij het verval van calcium-47).\nFiguur 2 toont het verloop van de gezamenlijke activiteit van beide\nisotopen in het bot van het bovenbeen.\nfiguur 2\nA\n(Bq)\n0 4 8 12 16 20 24 28 32\nt (dag)",
+      "question_text": "Beredeneer aan de hand van het verloop van figuur 2 of de halveringstijd\nvan scandium-47 groter of kleiner is dan de halveringstijd van calcium-47.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2016-1/fig-p15-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat scandium-47 pas vervalt nadat het ontstaan is uit calcium-47",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de stijging van de activiteit betekent dat scandium-47 sneller vervalt dan calcium-47",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van het antwoord",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nScandium-47 kan pas vervallen nadat het ontstaan is uit calcium-47.\nDe activiteit neemt toe (de ‘bobbel’ in de grafiek). Dit betekent dat (na het\nverval van calcium-47) de ontstane scandium-47-deeltjes sneller vervallen.\nDe halveringstijd van scandium-47 is dus kleiner dan die van calcium-47.\nOpmerking\nAan redeneringen die uitgaan van de ‘halveringstijd’ van figuur 2 geen\nscorepunten toekennen.\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 24 toevoegen: Opmerking Aan redeneringen die uitgaan van de ‘halveringstijd’ van figuur 2 geen scorepunten toekennen. vervangen door: Opmerking Aan een fysisch juiste redenering uitgaande van het minstens tweemaal bepalen van een ‘halveringstijd’ in figuur 2, kunnen scorepunten worden toegekend. Indien minder dan twee halveringstijden zijn bepaald, geen scorepunten toekennen. NB a. Als het werk al naar de tweede corrector is gezonden, past de tweede corrector deze aanvulling op het correctievoorschrift toe in zowel de eigen toegekende scores als in de door de eerste corrector toegeke",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2016-1-q25",
+      "exam_id": "vwo-natuurkunde-2016-1",
+      "question_number": 25,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "halveringstijd",
+        "alfa"
+      ],
+      "group_title": "Onderzoek van bot met calcium-47",
+      "intro_text": "De nucleaire diagnostiek zoals die hierboven beschreven is, laat plaatsen\nvan het bot zien waar iets bijzonders aan de hand is. Die informatie kan\nniet worden verkregen met behulp van echoscopie of een MRI-scan.",
+      "question_text": "Beargumenteer dit voor deze beide technieken.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat bij een echoscopie wordt gemeten hoe geluid zich gedraagt in zachte weefsels en geen informatie uit de binnenkant van botten oplevert",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat een MRI-scan een beeld geeft van de (omgeving van) de waterstofatomen in zachte weefsels (en niet van botten)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- Bij een echoscopie wordt gemeten hoe geluid zich gedraagt in zachte\nweefsels. Hiermee kan geen informatie uit de binnenkant van botten\nverkregen worden.\n- Een MRI-scan geeft een beeld van de omgeving van waterstofatomen in\nde zachte weefsels in de patiënt en geen informatie over botten.\n5 Inzenden scores\nVerwerk de scores van de alfabetisch eerste vijf kandidaten per examinator in het\nprogramma WOLF.\nZend de gegevens uiterlijk op 26 mei naar Cito.\nDe normering in het tweede tijdvak wordt mede gebaseerd op door kandidaten behaalde\nscores. Als het tweede tijdvak op uw school wordt afgenomen, zend dan ook van uw\ntweede-tijdvak-kandidaten de deelscores in met behulp van het programma WOLF.\neinde \naanvulling op het correctievoorschrift 2016-1\nnatuurkunde vwo\nCentraal examen vwo\nTijdvak 1\nCorrectievoorschrift\nAan de secretarissen van het eindexamen van de scholen voor vwo\nBij het centraal examen natuurkunde vwo:\nAlgemene opmerking:\nAls een kandidaat fysisch niet correcte gegevens en/of formules uit BiNaS heeft\novergenomen, dit niet aanrekenen.\nOp pagina 5, bij vraag 2, toevoegen:\nOpmerking\nAls de kandidaat in vraag 1 een fout maakt en in vraag 2 diezelfde fout opnieuw maakt, deze\nniet opnieuw aanrekenen.\nOp pagina 7, bij vraag 5, toevoegen:\nOpmerking\nAls de kandidaat voor T de waarde gebruikt van 365 dag of 365,25 dag, dit niet aanrekenen.\nOp pagina 8, bij vraag 9, toevoegen:\nOpmerking\nAls de kandidaat een massa van 1,0 10 kg × 3 gebruikt, dit niet aanrekenen.\nOp pagina 10, bij vraag 13\nuitkomst: v = 12 ms - 1 (met een marge van 1 ms- ) 1\nvervangen door:\nuitkomst: v = 12 ms - 1 (met een marge van 2,5 ms- ) 1\nOp pagina 13, bij vraag 18\nHet eerste deel van deze vraag is voor discussie vatbaar. Toch moet de vraag\nbeoordeeld worden met het huidige correctievoorschrift. Bij de normering wordt met de\nonvolkomenheid rekening gehouden.\nzie verder op de volgende pagina\nOp pagina 14, bij vraag 20\nAls het H-atoom stil zou staan, zou dat betekenen: Δ p = 0 en Δ x = 0.\nvervangen door:\nAls een H-atoom stil zou staan, zou dat betekenen: Δ p = 0 en/of Δ x = 0.\nen bij vraag 20, eerste deelscore\ninzicht dat ‘stilstaan’ betekent dat Δ p = 0 en Δ x = 0 1\nvervangen door:\ninzicht dat ‘stilstaan’ betekent dat Δ p = 0 en/of Δ x = 0 1\nOp pagina 17, bij vraag 24 toevoegen:\nOpmerking\nAan redeneringen die uitgaan van de ‘halveringstijd’ van figuur 2 geen scorepunten\ntoekennen.\nvervangen door:\nOpmerking\nAan een fysisch juiste redenering uitgaande van het minstens tweemaal bepalen van een\n‘halveringstijd’ in figuur 2, kunnen scorepunten worden toegekend.\nIndien minder dan twee halveringstijden zijn bepaald, geen scorepunten toekennen.\nNB\na. Als het werk al naar de tweede corrector is gezonden, past de tweede corrector\ndeze aanvulling op het correctievoorschrift toe in zowel de eigen toegekende scores als\nin de door de eerste corrector toegekende scores en meldt deze wijziging aan de eerste\ncorrector. De tweede corrector vermeldt daarbij dat deze late wijziging een gevolg is van\nde aanvulling door het CvTE.\nb. Als eerste en tweede corrector al overeenstemming hebben bereikt over de scores\nvan de kandidaten, past de eerste corrector deze aanvulling op het correctievoorschrift\ntoe en meldt de hierdoor ontstane wijziging in de scores aan de tweede corrector. De\neerste corrector vermeldt daarbij dat deze late wijziging een gevolg is van de aanvulling\ndoor het CvTE.\nHet CvTE is zich ervan bewust dat dit leidt tot enkele aanvullende handelingen van\nadministratieve aard. Deze extra werkzaamheden zijn in het belang van een goede\nbeoordeling van de kandidaten.\nIk verzoek u dit bericht door te geven aan de correctoren natuurkunde vwo.\nHet College voor Toetsen en Examens,\nNamens deze, de voorzitter,\ndrs. P.J.J. Hendrikse",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q2: bij vraag 2, toevoegen: Opmerking Als de kandidaat in vraag 1 een fout maakt en in vraag 2 diezelfde fout opnieuw maakt, deze niet opnieuw a",
+    "aanvulling aanvulling.pdf q5: bij vraag 5, toevoegen: Opmerking Als de kandidaat voor T de waarde gebruikt van 365 dag of 365,25 dag, dit niet aanrekenen. Op pagina 8,",
+    "aanvulling aanvulling.pdf q9: bij vraag 9, toevoegen: Opmerking Als de kandidaat een massa van 3 1,0 10 kg × gebruikt, dit niet aanrekenen. Op pagina 10,",
+    "aanvulling aanvulling.pdf q13: bij vraag 13 uitkomst: 1 12 ms v - = (met een marge van 1 1 ms- ) vervangen door: uitkomst: 1 12 ms v - = (met een marge van 1 2,5 ms- ) Op ",
+    "aanvulling aanvulling.pdf q18: bij vraag 18 Het eerste deel van deze vraag is voor discussie vatbaar. Toch moet de vraag beoordeeld worden met het huidige correctievoorsch",
+    "aanvulling aanvulling.pdf q20: bij vraag 20 Als het H-atoom stil zou staan, zou dat betekenen: Δ 0 en Δ 0 = = p x . vervangen door: Als een H-atoom stil zou staan, zou dat",
+    "aanvulling aanvulling.pdf q20: bij vraag 20, eerste deelscore inzicht dat ‘stilstaan’ betekent dat Δ 0 en Δ 0 = = p x 1 vervangen door: inzicht dat ‘stilstaan’ betekent da",
+    "aanvulling aanvulling.pdf q24: bij vraag 24 toevoegen: Opmerking Aan redeneringen die uitgaan van de ‘halveringstijd’ van figuur 2 geen scorepunten toekennen. vervangen do"
+  ]
+}

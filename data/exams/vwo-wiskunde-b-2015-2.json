@@ -1,0 +1,865 @@
+{
+  "id": "vwo-wiskunde-b-2015-2",
+  "subject": "Wiskunde B",
+  "year": 2015,
+  "period": 2,
+  "title": "VWO Wiskunde B 2015 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 1.5,
+  "max_points": 77,
+  "source_url": "https://archief28.sitearchief.nl/archives/sitearchief/20230828000000/https://www.examenblad.nl/examen/wiskunde-b-vwo/2015/vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-b-2015-2-q01",
+      "exam_id": "vwo-wiskunde-b-2015-2",
+      "question_number": 1,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "domein"
+      ],
+      "group_title": "Het achtste deel",
+      "intro_text": "Op het domein [ 9,0] - is de functie f gegeven door f x ( ) = x + 9.\nIn de figuur is de grafiek van f getekend en een lijn met vergelijking x = p\nmet 9 -  p  0.\nHet gebied dat wordt ingesloten door de grafiek van f, de x-as en deze lijn\nis met grijs aangegeven.\nfiguur\nx = p y\n3\n2\nf 1\n-9 -8 -7 -6 -5 -4 -3 -2 -1 O 1 x\nDe oppervlakte van het grijze gebied noemen we A. De waarde van A\nhangt af van de waarde van p. Er geldt:\n3\nA p ( ) = 2 ( p + 9) 2\n3\n3",
+      "question_text": "Bewijs dat A p ( ) = 2 ( p + 9) 2.\n3",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2015-2/fig-p03-01.png",
+        "/exam-assets/vwo-wiskunde-b-2015-2/fig-p03-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "A p ( ) = ∫ x + 9 d x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een primitieve van x + 9 is 2 x + 9) 3 2",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "A p ( ) = 2 ( p + 9) 3 2 − 2 ( 9 −+ 9) 3 2 = 2 ( p + 9) 3 2",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "p\n- 9\n3 (\n3 3 3\nof\np\n- A p ( ) = ∫ x + 9 d x (1p)\n- 9\n- De afgeleide van 2 p + 9) 3 2 is gelijk aan p + 9 (2p)\n3 (\n- A p ( ) = 2 ( p + 9) 3 2 - 2 ( 9 -+ 9) 3 2 = 2 ( p + 9) 3 2 (1p)\n3 3 3",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2015-2-q02",
+      "exam_id": "vwo-wiskunde-b-2015-2",
+      "question_number": 2,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "grafiek"
+      ],
+      "group_title": "Het achtste deel",
+      "intro_text": "Er is een waarde van p waarvoor A p het achtste deel is van de ( )\noppervlakte van het gebied dat wordt ingesloten door de grafiek van f, de\nx-as en de y-as.",
+      "question_text": "Bereken exact deze waarde van p.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De oppervlakte van het gebied ingesloten door de grafiek van f, de x-as en de y-as is ( (0) A = 2 (0 + 9) 3 2 = 2 ⋅ 27 =) 18",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor p moet gelden: A p ( ) = 18",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "2 ( p + 9) 3 2 = 18",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "p + 9 = ( )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: p = − 27 (of p = − 6 3 )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "3 3\n8\n3 8\n27 2 3\n8\n4 4\nVraag Antwoord Scores\nStuiterende bal",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2015-2-q03",
+      "exam_id": "vwo-wiskunde-b-2015-2",
+      "question_number": 3,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek"
+      ],
+      "group_title": "Stuiterende bal",
+      "intro_text": "Een bal wordt vanaf een bepaalde hoogte boven een vloer losgelaten en\nbegint vervolgens te stuiteren. In deze opgave bekijken we een wiskundig\nmodel van deze situatie.\nOp het moment van loslaten bevindt de onderkant van de bal zich h meter 0\nboven de vloer. De maximale hoogte van de onderkant van de bal tussen\ntwee keer stuiteren noemen we de stuithoogte. De stuithoogte na de eerste\nkeer stuiteren noemen we 1h, die na de tweede keer stuiteren h, enzovoort. 2\nAan de linkerkant van figuur 1 is de bal getekend op verschillende\nstuithoogtes. Rechts daarvan is de hoogte h van de stuiterende bal (in\nmeters) uitgezet tegen de tijd t (in seconden).\nfiguur 1\nh\nh0\nh1\nh2\nh3\nt\nIn deze opgave gaan we ervan uit dat de verhouding tussen twee\nopeenvolgende stuithoogtes constant is, dus h 1: h is gelijk aan 0 h 2: h, 1\nenzovoorts. Deze verhouding noemen we a. Voor de stuithoogte na n keer\nstuiteren geldt dan:\nh = h × a n\nn 0\nDe waarde van a hangt af van het soort bal.",
+      "question_text": "Bereken de waarde van a voor een bal waarvan na 7 keer stuiteren de\nstuithoogte 5 keer zo klein is als de hoogte waarop de bal is losgelaten.\nGeef het antwoord in twee decimalen nauwkeurig.\nDe hoogte van de onderkant van de bal tussen twee opeenvolgende\nkeren stuiteren is een functie van de tijd. De grafiek van deze functie is\neen bergparabool.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2015-2/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(Uit h = h ⋅ a 7 = 1 h volgt) a = 7 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "a = 0,79",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "7 0 5 0 5",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2015-2-q04",
+      "exam_id": "vwo-wiskunde-b-2015-2",
+      "question_number": 4,
+      "subject": "Wiskunde B",
+      "topic": "Differentiaalrekening",
+      "subtopics": [
+        "raaklijn"
+      ],
+      "group_title": "Stuiterende bal",
+      "intro_text": "De tijd in seconden tussen de n-de en de ( n + 1 )-ste keer stuiteren\nnoemen we de stuittijd T. In figuur 2 zijn drie stuittijden aangegeven. n\nfiguur 2\nh\nh0\nh1\nh2\nh3\n0\nt\nT1 T2 T3\nDe stuittijd T kan worden uitgedrukt in de stuithoogte n h. n\nEr geldt:\nh n\nT = 2 ×\nn 4,9\nEen bal wordt losgelaten vanaf hoogte h. De stuittijd 1T is 1,11 seconden 0\nen de stuittijd T is 0,68 seconden. 4",
+      "question_text": "Bereken h. Geef je antwoord in decimeters nauwkeurig. 0",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2015-2/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "2 ⋅ = 1,11 geeft 1 h ≈ 1,509 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "2 ⋅ = 0,68 geeft h ≈ 4 0,566 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( nh neemt exponentieel af met factor a dus) a ≈",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "a ≈ 0,721 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "h 0 = ≈ ≈ 2,1 (meter) (of 21 decimeter)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "h 1\n4,9\nh 4\n4,9\n3 0,566\n1,509\nh 1 1,509\na 0,721\nOpmerking\nAls wordt gerekend met 2 decimalen in plaats van 3 decimalen achter de\nkomma, hiervoor geen scorepunten in mindering brengen.\nVraag Antwoord Scores\nSnijdende raaklijnen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2015-2-q05",
+      "exam_id": "vwo-wiskunde-b-2015-2",
+      "question_number": 5,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "middelpunt",
+        "lijnstuk"
+      ],
+      "group_title": "Snijdende raaklijnen",
+      "intro_text": "Gegeven zijn cirkel c met middelpunt M en cirkel d met middelpunt N. Lijn\nk gaat door M en raakt d in punt A. Lijn l gaat door N en raakt c in punt B.\nDe punten A en B liggen aan dezelfde kant van MN. Punt S is het snijpunt\nvan k en l. De lijnen MB en NA snijden elkaar in punt C De lijn door.\nC en S snijdt lijnstuk MN in punt D.\nZie de figuur. Deze figuur staat ook op de uitwerkbijlage.\nfiguur\nC\nl\nB\nk\nA\nS\nc\nN d\nM D\nEr geldt:  ACS = NMS.",
+      "question_text": "Bewijs dit.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2015-2/fig-p06-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-b-2015-2/worksheet-q05.png",
+      "rubric": [
+        {
+          "criterion": "∠ CAS = ∠ CBS = 90 ° ; raaklijn",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "MA en NB zijn hoogtelijnen in driehoek MNC , dus S is het hoogtepunt in deze driehoek; hoogtelijnen driehoek",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "∠ CDM = 90 ° ; hoogtelijn driehoek",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Driehoeken MAN en CDN zijn gelijkvormig; hh",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "∠ ACS = ∠ ACD = ∠ AMD = ∠ NMS ; constante hoek",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- ∠ CAS = ∠ CBS = 90 °; raaklijn (1p)\n- ∠ ASC = 90 °-∠ ACS; hoekensom driehoek (1p)\n- ∠ MSD = ∠ ASC = 90 °-∠ ACS; overstaande hoeken (1p)\n- MA en NB zijn hoogtelijnen in driehoek MNC, dus S is het\nhoogtepunt in deze driehoek; hoogtelijnen driehoek 1\n- ∠ CDM = 90 °; hoogtelijn driehoek (1p)\n- ∠ NMS ( 90 = °-∠ MSD ) = ∠ ACS; hoekensom driehoek (1p)\nof\n- ∠ MBN = 90 ° = ∠ MAN; raaklijn (1p)\n- Vierhoek MNAB is een koordenvierhoek; Thales (1p)\n- ∠ AMN = ∠ ABN; constante hoek (1p)\n- ∠ CBS = 90 ° = ∠ CAS dus vierhoek BSAC is een koordenvierhoek (1p)\n- ∠ ABN = ∠ ACS; constante hoek (1p)\n- ∠ ACS = ∠ ABN = ∠ AMN = ∠ NMS (1p)\nof\n- ∠ CAS = ∠ CBS = 90 °; raaklijn (1p)\n- MA en NB zijn hoogtelijnen in driehoek MNC, dus S is het\nhoogtepunt in deze driehoek; hoogtelijnen driehoek 1\n- ∠ CDM = 90 °; hoogtelijn driehoek (1p)\n- ∠ CAM = ∠ CDM, dus M, D, A en C liggen op een cirkel;\nconstante hoek 2\n- ∠ ACS = ∠ ACD = ∠ AMD = ∠ NMS; constante hoek (1p)\nVraag Antwoord Scores\nOnveranderlijke lengte\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 5 moet bij het 5e deelscorebolletje het volgende •  = = = ACS ACD AMD NMS; constante hoek 1 vervangen worden door: •  = = = ACS ACD AMD NMS 1 a. Als het werk al naar de tweede corrector is gezonden past de tweede corrector deze aanvulling op het correctievoorschrift toe in zowel de eigen toegekende scores als in de door de eerste corrector toegekende scores en meldt deze wijziging aan de eerste corrector. De tweede corrector vermeldt daarbij dat deze late wijziging een gevolg is van de aanvulling door het CvTE. b. Als eerste en tweede corrector al overeenstemming hebben bere",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2015-2-q06",
+      "exam_id": "vwo-wiskunde-b-2015-2",
+      "question_number": 6,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek"
+      ],
+      "group_title": "Onveranderlijke lengte",
+      "intro_text": "Voor a  1 is de functie af gegeven door:\n( ) x = a × e x - e 2 x\naf\nDe grafiek van af snijdt de x-as in het punt S(ln, 0) a. De grafiek van af\nheeft één top: punt T. De loodrechte projectie van T op de x-as is punt U.\nU ligt links van S op de x-as. Zie de figuur.\nfiguur\ny\nT\nfa\nO U S x\nDe x-coördinaten van de punten U en S zijn afhankelijk van de waarde\nvan a.",
+      "question_text": "Bewijs dat de lengte van lijnstuk US onafhankelijk is van a.",
+      "max_points": 7,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2015-2/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "af ' x ( ) = a ⋅ e x − 2e 2 x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor de x-coördinaat van de top geldt: a⋅ e x − 2e 2 x = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt e = x 1 a",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Dus x = x = ln( 1 a )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt US = ln a − ln ( 1 a )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus US = ln a − (ln a − ln 2) = ln 2 (of US = ln   = ln 2 ) (dus US is  1 a   2  onafhankelijk van a)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2\nU T 2\n2\n a \nOver de muur",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2015-2-q07",
+      "exam_id": "vwo-wiskunde-b-2015-2",
+      "question_number": 7,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "sin",
+        "cos",
+        "tan"
+      ],
+      "group_title": "Over de muur",
+      "intro_text": "In vroeger tijden probeerde men met een katapult kogels over\nvestingmuren te slingeren. In deze opgave bekijken we een katapult met\neen draaibare hefboom. Het linker deel van de hefboom is 4 meter lang.\nOp het einde daarvan ligt een kogel met middelpunt P. Aan het einde van\nhet rechter deel van de hefboom zit een contragewicht Q. In het begin\nwordt de hefboom horizontaal gehouden door een touw tussen de\nhefboom en de grond. De hoogte van de hefboom is dan 2 meter.\nIn figuur 1 is deze beginstand getekend in een assenstelsel met\noorsprong O op de grond. Punt P heeft dan coördinaten ( 4, 2) -.\nNadat het touw wordt doorgesneden, gaat de hefboom draaien in de\nrichting van de wijzers van de klok, tot deze draaiing door een verstelbaar\nstopblok wordt gestopt en de kogel wegvliegt. De draaihoek in de\neindstand wordt de stophoek α genoemd, met 0  1  radialen. In\n2\nfiguur 2 is de eindstand getekend.\nfiguur 1 figuur 2\nbeginstand eindstand\nP\ny y\n4\nstopblok stopblok\nP 4 α\nQ\nQ\ntouw 2 2\nO x O x",
+      "question_text": "Druk de coördinaten van P uit in de stophoek  op het moment dat de\neindstand wordt bereikt.\nAls de hefboom bij stophoek  tot stilstand komt, verlaat de kogel de\nhefboom en vliegt vervolgens door de lucht. De baan die P dan beschrijft\nis bij benadering gegeven door de bewegingsvergelijkingen:\n x t ( ) = 20 t × sin × sin - 4cos \n\n y t ( ) =- 5 t 2 + 2 + 20 t × cos × sin + 4sin ",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2015-2/fig-p09-01.png",
+        "/exam-assets/vwo-wiskunde-b-2015-2/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "x P = − 4cos α",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "y P = 2 + 4sin α",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2015-2-q08",
+      "exam_id": "vwo-wiskunde-b-2015-2",
+      "question_number": 8,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "sin"
+      ],
+      "group_title": "Over de muur",
+      "intro_text": "Hierin is t de tijd in seconden vanaf het moment dat de kogel de hefboom\nverlaat. Verder zijn ( ) x t en ( ) y t in meters en is  in radialen.\nVoor y top, de y-coördinaat van het hoogste punt van de baan van P, geldt:\ny = 2 + 24sin - 20sin 3 \ntop",
+      "question_text": "Bewijs dat de formule voor y top volgt uit de bewegingsvergelijkingen.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2015-2/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "d = − 10 t + 20cos α⋅ sin α",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In het hoogste punt geldt: t = 2cos α⋅ sin α",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "y = − 5(2cos α⋅ sin α ) 2 + 2 + 4sin α + 20 2(cos ⋅ α⋅ sin α ) 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "y = 2 + 20sin α⋅ cos 2 α + 4sin α",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "y = 2 + 20sin α ( 1 sin − 2 α + ) 4sin α = 2 + 24sin α − 20sin 3 α",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "d y\nt\ntop\ntop\ntop",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2015-2-q09",
+      "exam_id": "vwo-wiskunde-b-2015-2",
+      "question_number": 9,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "bereik"
+      ],
+      "group_title": "Over de muur",
+      "intro_text": "Uit de formule voor y kan de waarde van de stophoek  worden\ntop\nberekend waarvoor de kogel de grootst mogelijke hoogte bereikt. In dit\noptimale geval zijn de bewegingsvergelijkingen voor P bij benadering\ngelijk aan:\nx t ( ) = 10,1 t - 3,1\n\n y t ( ) =- 5 t 2 + 12,3 t + 4,5",
+      "question_text": "Toon met een berekening aan dat in dit geval inderdaad bij benadering\ngeldt y t ( ) =- 5 t 2 + 12,3 t + 4,5.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Beschrijven hoe de waarde van α kan worden gevonden waarvoor y top maximaal is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "α ≈ 0,685 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "sin α ≈ 0,632 (of nauwkeuriger) en cos α ≈ 0,774 (of nauwkeuriger) (of cos α ≈ 0,775 of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus bij benadering geldt: y t ( ) = − 5 t 2 + 2 + ⋅ 4 0,632 + 20 0,774 t ⋅ ⋅ 0,633 = − 5 t 2 + 12,3 t + 4,5",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2015-2-q10",
+      "exam_id": "vwo-wiskunde-b-2015-2",
+      "question_number": 10,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "afstand",
+        "parabool"
+      ],
+      "group_title": "Over de muur",
+      "intro_text": "De stophoek is zo ingesteld dat de kogel zo hoog mogelijk komt. Als de\nkatapult, gemeten vanaf O, 24 meter van een 6 meter hoge vestingmuur\nstaat, komt de kogel niet over de muur.",
+      "question_text": "Bereken de afstand waarover de katapult minstens in de richting van de\nmuur moet worden verschoven zodat de kogel wel over de muur komt.\nGeef het antwoord in gehele meters.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vergelijking − 5 t 2 + 12,3 t + 4,5 = 6 moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "t ≈ 2,33 (of nauwkeuriger) ( t ≈ 0,13 voldoet niet)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "x (2,33) ≈ 20,4 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 4 (meter)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Parabool en cirkel",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2015-2-q11",
+      "exam_id": "vwo-wiskunde-b-2015-2",
+      "question_number": 11,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "middelpunt",
+        "loodlijn"
+      ],
+      "group_title": "Parabool en cirkel",
+      "intro_text": "Een parabool heeft brandpunt F en richtlijn l. Op de parabool ligt een\npunt P. Punt P is de loodrechte projectie van P op l. Cirkel c heeft\nmiddelpunt F en gaat door P. De lijn door F evenwijdig aan PP snijdt c in \npunt Q. Lijn m gaat door Q en is evenwijdig met l.\nPunt P ligt zo op de parabool dat m de middelloodlijn van lijnstuk PP is. \nZie de figuur. Deze figuur staat ook op de uitwerkbijlage.\nfiguur\nc\nF\nP\nm\nQ\nl\nP′",
+      "question_text": "Bewijs dat PQ = FP.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2015-2/fig-p10-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-b-2015-2/worksheet-q11.png",
+      "rubric": [
+        {
+          "criterion": "PF = PP′ ; parabool",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Ook geldt: FP = FQ (; cirkel), dus FQ = PP′",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "∠ FQP = ∠ QPP′ ; Z-hoeken",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De driehoeken PQF en QPP′ zijn congruent; ZHZ, dus P Q ′ = FP",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "PQ = P Q ′ ; middelloodlijn",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus PQ = FP",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- PF = PP′; parabool (1p)\n- Ook geldt: FP = FQ (; cirkel), dus FQ = PP′ (1p)\n- FQ // PP′ en FQ = PP′, dus P PFQ ′ is een parallellogram;\n(parallellogram) 1\n- Hieruit volgt P Q ′ = FP (1p)\n- PQ = P Q ′; middelloodlijn (1p)\n- Dus PQ = FP (1p)\nVraag Antwoord Scores\nKoordenvierhoek maken",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2015-2-q12",
+      "exam_id": "vwo-wiskunde-b-2015-2",
+      "question_number": 12,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "middelpunt",
+        "hoek tussen"
+      ],
+      "group_title": "Koordenvierhoek maken",
+      "intro_text": "Gegeven is een scherphoekige driehoek ABC. M is het middelpunt van de\nomgeschreven cirkel van driehoek ABC.\nZie figuur 1. Deze figuur staat ook op de uitwerkbijlage.\nfiguur 1\nC\nA\nM\nB\nEr geldt:  CBM = 90 -  CAB.",
+      "question_text": "Bewijs dit.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2015-2/fig-p11-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-b-2015-2/worksheet-q12.png",
+      "rubric": [
+        {
+          "criterion": "∠ CMB = 2 ⋅∠ CAB ; omtrekshoek",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "∠ CBM = ∠ BCM ; (cirkel,) gelijkbenige driehoek",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus ∠ CBM = 1 2 (180 °−∠ CMB ; hoekensom driehoek )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus ∠ CBM = 1 2 (180 °− 2 ⋅∠ CAB ) = 90 °−∠ CAB",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- ∠ CBM = ∠ BCM, ∠ ACM = ∠ CAM en ∠ BAM = ∠ ABM; (cirkel,)\ngelijkbenige driehoek 1\n- ∠ ABM + ∠ CBM + ∠ BCM + ∠ ACM + ∠ CAM + ∠ BAM = 180 °;\nhoekensom driehoek 1\n- Hieruit volgt ∠ CBM + ∠ CAM + ∠ BAM = 90 ° (1p)\n- Dus ∠ CBM = 90 °-∠ ( CAM + ∠ BAM ) = 90 °-∠ CAB (1p)\nof\n- Het snijpunt van lijn BM en de kleine boog AC noemen we D.\n∠ BCD = 90 °; Thales 1\n- ∠ CBM ( = ∠ CBD ) = 90 °-∠ CDB; hoekensom driehoek (1p)\n- ∠ CAB = ∠ CDB; constante hoek (1p)\n- Dus ∠ CBM = 90 °-∠ CAB (1p)\nof\n- Kies punt E op de raaklijn aan de cirkel in B, rechts van B.\n∠ EBM = 90 °; raaklijn 1\n- ∠ CBM = 90 °-∠ CBE (1p)\n- ∠ CAB = ∠ CBE; hoek tussen koorde en raaklijn (1p)\n- Dus ∠ CBM = 90 °-∠ CAB (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2015-2-q13",
+      "exam_id": "vwo-wiskunde-b-2015-2",
+      "question_number": 13,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "loodlijn",
+        "lijnstuk"
+      ],
+      "group_title": "Koordenvierhoek maken",
+      "intro_text": "In de driehoek van figuur 1 maken we nu als volgt een vierhoek.\nKies een punt N op lijnstuk MB. De loodlijn in N op MB snijdt de\nlijnstukken AB en BC in respectievelijk punt P en punt Q.\nZie figuur 2. Deze figuur staat ook op de uitwerkbijlage.\nfiguur 2\nC\nA\nM Q\nN\nP\nB",
+      "question_text": "Bewijs dat APQC een koordenvierhoek is.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2015-2/fig-p11-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-b-2015-2/worksheet-q13.png",
+      "rubric": [
+        {
+          "criterion": "∠ CQP = 90 °+ ∠ CBM ; buitenhoek driehoek",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "∠ CQP = (90 °+ (90 °−∠ CAB )) = 180 °−∠ CAB",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt ∠ CQP + ∠ CAP = 180 ° , dus APQC is een koordenvierhoek (; koordenvierhoek)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- ∠ BQP = 90 °-∠ CBM; hoekensom driehoek (1p)\n- ∠ BQP = (90 °- (90 °-∠ CAB )) = ∠ CAB (1p)\n- ∠ CQP = 180 °-∠ BQP; gestrekte hoek (1p)\n- Hieruit volgt ∠ CQP + ∠ CAP = 180 °, dus APQC is een koordenvierhoek\n(; koordenvierhoek) 1\nVraag Antwoord Scores\nLemniscaat",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2015-2-q14",
+      "exam_id": "vwo-wiskunde-b-2015-2",
+      "question_number": 14,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "sin",
+        "cos"
+      ],
+      "group_title": "Lemniscaat",
+      "intro_text": "Punt P beweegt volgens de bewegingsvergelijkingen:\nx t ( ) = cos t\nt met 0  t 2\ny t ( ) = sin t × cos\nIn figuur 1 is de baan van P getekend. Deze baan wordt lemniscaat\ngenoemd.\nfiguur 1\ny\n1\n-1 1 x\nO\n-1\nTijdens de beweging passeert punt P vier keer de lijn met vergelijking\ny = 1.\n4",
+      "question_text": "Bereken exact voor welke waarden van t dit het geval is.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2015-2/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er moet gelden sin t ⋅ cos t = 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( 2sin t ⋅ cos t = 1 geeft) sin(2 )t = 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Op het interval [0, 2π〉 zijn de oplossingen t = 12 π 1 , t = 12 π 5 , t = 13 π en 12 t = 17 π",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "4\n2 2\n12",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2015-2-q15",
+      "exam_id": "vwo-wiskunde-b-2015-2",
+      "question_number": 15,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "sin",
+        "cos"
+      ],
+      "group_title": "Lemniscaat",
+      "intro_text": "De snelheid van P op tijdstip t is gelijk aan ( ( )) x t  2 + ( y t  ( )). 2\nP gaat twee keer door de oorsprong O, beide keren met even grote\nsnelheid.",
+      "question_text": "Bereken exact deze snelheid.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "In de oorsprong geldt: cos t = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "t = 1 2 π (of t = 3 π )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "x' t ( ) = − sin t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "y' t ( ) = cos 2 t − sin 2 t ( = cos(2 )t )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "x' 2( 1 π = − en ) 1 y' 2( 1 π = − ) 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De snelheid is ( 1) − 2 + − ( 1) 2 = 2",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2\nof\n- In de oorsprong geldt: cos t = 0 (1p)\n- t = 1 2 π (of t = 3 π ) (1p)\n2\n- x' t ( ) = - sin t (1p)\n- y' t ( ) = cos 2 t - sin 2 t ( = cos(2 )t ) (1p)\n- v t ( ) = sin ( 2 1 π + ) (cos ( 2 1 π - ) sin ( 2 1 π )) 2 (1p)\n2 2 2\n- v 2( 1 π = ) 2 (1p)\nOpmerking\nAls met t = 0 wordt gerekend, voor deze vraag maximaal 3 scorepunten\ntoekennen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2015-2-q16",
+      "exam_id": "vwo-wiskunde-b-2015-2",
+      "question_number": 16,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "sin",
+        "cos"
+      ],
+      "group_title": "Lemniscaat",
+      "intro_text": "Een vergelijking van de baan van P is: y 2 = x 2 (1 - x 2 ).",
+      "question_text": "Bewijs dit.\nDe lemniscaat snijdt de positieve x -as bij x =.\nV is het vlakdeel boven de x-as dat wordt ingesloten door de lemniscaat\nen de positieve x-as. Zie figuur 2.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "( ( )) y t 2 = sin 2 t ⋅ cos 2 t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( ( )) y t 2 = (1 cos − 2 t ) cos ⋅ 2 t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Substitutie van ( ) x t = cos t geeft ( ( )) y t 2 = (1 ( ( )) ) ( ( )) − x t 2 ⋅ x t 2 (dus y 2 = x 2 ⋅ (1 − x 2 ) )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- ( ( )) y t 2 = (sin t ⋅ cos ) t 2 = sin 2 t ⋅ cos 2 t (1p)\n- ( ( )) x t 2 = cos 2 t en ( ( )) y t 2 = sin 2 t ⋅ cos 2 t invullen in y 2 = x 2 ⋅ (1 - x 2 )\ngeeft sin 2 t ⋅ cos 2 t = cos 2 t ⋅ (1 cos - 2 t ) 1\n- Dit is juist omdat sin 2 t + cos 2 t = 1 (1p)\nof\n- ( ( )) x t 2 ⋅ (1 ( ( )) ) - x t 2 = cos 2 t ⋅ (1 cos - 2 t ) (1p)\n- cos 2 t ⋅ (1 cos - 2 t ) = cos 2 t ⋅ sin 2 t (1p)\n- cos 2 t ⋅ sin 2 t = (sin t ⋅ cos ) t 2 = ( ( )) y t 2 (dus y 2 = x 2 ⋅ (1 - x 2 ) ) (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2015-2-q17",
+      "exam_id": "vwo-wiskunde-b-2015-2",
+      "question_number": 17,
+      "subject": "Wiskunde B",
+      "topic": "Integraalrekening",
+      "subtopics": [
+        "inhoud",
+        "omwentelingslichaam"
+      ],
+      "group_title": "Lemniscaat",
+      "intro_text": "figuur 2\ny\n1\nV\n-1 1 x\nO\n-1",
+      "question_text": "Bereken exact de inhoud van het omwentelingslichaam dat ontstaat als V\nom de x-as wordt gewenteld.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2015-2/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De gevraagde inhoud is gelijk aan ∫ π y 2 d x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De inhoud is gelijk aan π ( ∫ x 2 − x 4 )d x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een primitieve van x 2 − x 4 is 1 x 3 − 1 x 5",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De inhoud is 2 15 π",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "1\n0\n1\n0\n3 5\n5 Inzenden scores\nVerwerk de scores van alle kandidaten per examinator in het programma WOLF.\nZend de gegevens uiterlijk op 23 juni naar Cito.\neinde \naanvulling op het correctievoorschrift 2015-2\nwiskunde B vwo\nCentraal examen vwo\nTijdvak 2\nCorrectievoorschrift\nAan de secretarissen van het eindexamen van de scholen voor vwo\nBij het centraal examen wiskunde B vwo:\nOp pagina 7, bij vraag 5 moet bij het 5e deelscorebolletje het volgende\nvervangen worden door:\na. Als het werk al naar de tweede corrector is gezonden past de tweede corrector deze\naanvulling op het correctievoorschrift toe in zowel de eigen toegekende scores als in\nde door de eerste corrector toegekende scores en meldt deze wijziging aan de eerste\ncorrector. De tweede corrector vermeldt daarbij dat deze late wijziging een gevolg is\nvan de aanvulling door het CvTE.\nb. Als eerste en tweede corrector al overeenstemming hebben bereikt over de scores\nvan de kandidaten past de eerste corrector deze aanvulling op het correctievoorschrift\ntoe en meldt de hierdoor ontstane wijziging in de scores aan de tweede corrector. De\neerste corrector vermeldt daarbij dat deze late wijziging een gevolg is van de\naanvulling door het CvTE.\nIk verzoek u dit bericht door te geven aan de correctoren wiskunde B vwo.\nNamens het College voor Toetsen en Examens,\nDrs. P.J.J. Hendrikse,\nVoorzitter",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q5: bij vraag 5 moet bij het 5e deelscorebolletje het volgende •  = = = ACS ACD AMD NMS ; constante hoek 1 vervangen worden door: •  = = "
+  ]
+}

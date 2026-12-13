@@ -1,0 +1,870 @@
+{
+  "id": "vwo-wiskunde-b-2016-1",
+  "subject": "Wiskunde B",
+  "year": 2016,
+  "period": 1,
+  "title": "VWO Wiskunde B 2016 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 2.0,
+  "max_points": 77,
+  "source_url": "https://archief28.sitearchief.nl/archives/sitearchief/20230828000000/https://www.examenblad.nl/examen/wiskunde-b-vwo/2016/vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-b-2016-1-q01",
+      "exam_id": "vwo-wiskunde-b-2016-1",
+      "question_number": 1,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "domein"
+      ],
+      "group_title": "Kettinglijn",
+      "intro_text": "De functie f is gegeven door figuur 1\n1 1 x - 1 x 1\nf x ( ) = e 2 + 2e 2 + 1. y\n2 2\nIn figuur 1 is de grafiek van f, een\nzogenaamde kettinglijn, op het\ndomein [0,6] getekend. f\nPunt T is het laagste punt van de\ngrafiek en punt A is het\ngemeenschappelijke punt van de\ngrafiek met de y-as. A\nT\nDe x-coördinaat van T is\nongeveer 1,4.\nO 6 x",
+      "question_text": "Bereken exact de waarde van de\nx-coördinaat van T.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2016-1/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "f ' x ( ) = 1 e 1 2 x − e − 1 2 x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "f ' x = ( ) 0 geeft 1 1 2 x = e − 1 2 x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt e x = 4",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus x = ln(4) (of een gelijkwaardige uitdrukking)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "4\n4 e",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2016-1-q02",
+      "exam_id": "vwo-wiskunde-b-2016-1",
+      "question_number": 2,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "domein"
+      ],
+      "group_title": "Kettinglijn",
+      "intro_text": "Aan twee verticale palen met figuur 2\nbevestigingspunten A en B is een y B\nflexibele, niet elastische kabel\nopgehangen. Door het eigen\ngewicht hangt de kabel in de\nvorm van een kettinglijn.\nIn figuur 2 is deze situatie in een\nassenstelsel getekend. De x-as\nvalt samen met de grond.\nDe getekende kettinglijn is de A\ngrafiek van de functie f op het\ndomein [0,6].\nDe kabel schiet los bij punt A. O 6 x",
+      "question_text": "Onderzoek of de loshangende\nkabel de grond raakt.\nIn figuur 3 zijn de grafiek van de figuur 3\nfunctie f en de parabool door A y kettinglijn\nmet top T getekend.\nIn deze figuur is te zien dat de\nparabool de kettinglijn parabool\naanvankelijk goed benadert, maar\ndat voor grotere waarden van x\nde benadering minder goed\nwordt. A\nVan de parabool door A met top T T\nkan een vergelijking van de vorm\ny = a x ( - b ) 2 + c worden\nopgesteld. O 6 x",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2016-1/fig-p05-01.png",
+        "/exam-assets/vwo-wiskunde-b-2016-1/fig-p04-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De hoogte van B is f (6) ≈ 11,6 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De lengte van de kabel is gelijk aan 1 + ( f ' x ( ) ) 2 d x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze integraal (met de GR) kan worden berekend",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De lengte van de kabel is 11,4 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(11,4 < 11,6 dus) de kabel raakt de grond niet",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "6\n∫\n0\nOpmerking\nAls de kandidaat een bij de vorige vraag foutief berekende afgeleide heeft\ngebruikt, hiervoor geen scorepunten in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2016-1-q03",
+      "exam_id": "vwo-wiskunde-b-2016-1",
+      "question_number": 3,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "parabool"
+      ],
+      "group_title": "Kettinglijn",
+      "intro_text": null,
+      "question_text": "Bereken de waarde van x\nwaarvoor het (verticale)\nhoogteverschil tussen de\nkettinglijn en deze parabool gelijk\nis aan 1. Rond je antwoord af op\néén decimaal.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De y-coördinaat van T is 3 (of 3,5) 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De formule voor de parabool is van de vorm y = a x ( − ln(4)) 2 + 3 1 2 (of y = a x ( − 1,4) 2 + 3,5 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De y-coördinaat van A is 4",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Invullen van (0, 4) in y = a x ( − ln(4)) 2 + 3 1 (of y = a x ( − 1,4) 2 + 3,5 ) 2 1 geeft a = (of a ≈ 0,255 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe de vergelijking 1 x − 1 x  1 2  1 e 2 + 2e 2 + 1 1 −  ( x − ln(4)) + 3 1  = 1 2 2 2ln (4) 2 2   (of 1 e 1 2 x + 2e − 1 2 x + 1 1 − ( 0,255( x − 1,4) 2 + 3,5 ) = ) met de GR kan worden 1 2 2 opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: x ≈ 5,1 (of x ≈ 5,0 )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2\n2ln (4) 2\nVraag Antwoord Scores\nAutomotor",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2016-1-q04",
+      "exam_id": "vwo-wiskunde-b-2016-1",
+      "question_number": 4,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "middelpunt",
+        "straal"
+      ],
+      "group_title": "Automotor",
+      "intro_text": "In een automotor wordt de op- en figuur 1\nneergaande beweging van een cilinder cilinder\nzuiger via een drijfstang omgezet\nin een draaiende beweging. In B B\nfiguur 1 zijn twee standen\ngetekend. In de eerste stand D\nzuiger\nbeweegt de zuiger omlaag en in\nde tweede stand omhoog. D\nIn figuur 2 zijn vier standen\nschematisch getekend. A is een\nvast punt, D beweegt verticaal drijfstang\nover AB en C draait over een\ncirkel met straal 1 en middelpunt C\nA waarbij CD een vaste lengte 4\nheeft. A A\nDe grootte van hoek CAD (in C\nradialen) noemen we α. Punt E is\nde loodrechte projectie van C op\nlijn AD.\nfiguur 2\nB B B B D\nD D\nO D O O O\n4\nE C\nC α E E C\nA\n1 α A A\nA α\nC E\nPunt D beweegt op en neer tussen zijn hoogste punt B ( α = 0 en α = π ) 2\nen zijn laagste punt O (α = π).\nDe afstand van D tot B noemen we s.\ns hangt af van α. Er geldt: s = 5 - cos( α) - 16 - sin 2 (α), met 0 ≤α ≤π. 2",
+      "question_text": "Bewijs dit voor de meest linkse van de in figuur 2 getekende standen (dus\nvoor 0 < α < 1 π ).\n2\nIn de techniek wordt s soms benaderd met behulp van de formule\nz = - 1 cos( α) + 1 sin 2 (α).\n8",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2016-1/fig-p06-01.png",
+        "/exam-assets/vwo-wiskunde-b-2016-1/fig-p06-02.png",
+        "/exam-assets/vwo-wiskunde-b-2016-1/fig-p06-03.png",
+        "/exam-assets/vwo-wiskunde-b-2016-1/fig-p06-04.png",
+        "/exam-assets/vwo-wiskunde-b-2016-1/fig-p06-05.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "AB = 5",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "AE = cos( α)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "CE = sin( α), dus (met de stelling van Pythagoras in driehoek ECD) ED = 16 − sin 2 (α)",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "s = AB − AE − ED = 5 − cos( α) − 16 − sin 2 (α)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2016-1-q05",
+      "exam_id": "vwo-wiskunde-b-2016-1",
+      "question_number": 5,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "sin",
+        "cos"
+      ],
+      "group_title": "Automotor",
+      "intro_text": "Om te onderzoeken of de formule z = - 1 cos( α) + 1 sin 2 (α) een goede\n8\nbenadering voor s geeft, wordt het maximale verschil tussen s en z\nberekend.",
+      "question_text": "Bereken in drie decimalen nauwkeurig dit maximale verschil.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "s − z = 5 − cos( α) − 16 − sin 2 (α) − (1 cos( − α) + 1 sin 2 (α) )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe het maximum van s − z met de GR kan worden berekend",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het maximale verschil is 0,002",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "8\nOpmerking\nAls zonder expliciet gebruik van de notatie van de absolute waarde het\ngoede antwoord gevonden wordt, hiervoor geen scorepunten in mindering\nbrengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2016-1-q06",
+      "exam_id": "vwo-wiskunde-b-2016-1",
+      "question_number": 6,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "bereik"
+      ],
+      "group_title": "Automotor",
+      "intro_text": "Zowel in B als in O is de snelheid van de zuiger gelijk aan 0. Tijdens de\nbeweging wordt voor een waarde van α, met 0 < α < π, de maximale\nzuigersnelheid bereikt.",
+      "question_text": "Stel een formule voor de afgeleide van z op en bereken hiermee de\nmaximale zuigersnelheid. Rond je antwoord af op twee decimalen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "z ' α = ( ) sin( α) + 1 sin( )cos( ) α α (of een gelijkwaardige uitdrukking)",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe het maximum van z ' α gevonden kan worden (of een ( ) aanpak waarbij z '' α = ( ) 0 opgelost wordt)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het gevraagde antwoord is 1,03",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "4\nVraag Antwoord Scores\nOmgeschreven cirkel",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2016-1-q07",
+      "exam_id": "vwo-wiskunde-b-2016-1",
+      "question_number": 7,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "middelpunt",
+        "straal"
+      ],
+      "group_title": "Omgeschreven cirkel",
+      "intro_text": "Punt M is het middelpunt van de figuur 1\nomgeschreven cirkel van de C\nscherphoekige driehoek ABC. Op\ndeze cirkel ligt punt D zo dat\nstraal MD zijde AB in punt E\nloodrecht snijdt. Zie figuur 1.\nDeze figuur staat ook op de M\nuitwerkbijlage.\nA E B",
+      "question_text": "Bewijs dat CD de bissectrice van\nhoek ACB is.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2016-1/fig-p08-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-b-2016-1/worksheet-q07.png",
+      "rubric": [
+        {
+          "criterion": "E is het midden van AB; loodlijn op koorde",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "MD staat loodrecht op AB en gaat door het midden van AB, dus MD is de middelloodlijn van AB (; middelloodlijn)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "D ligt op de middelloodlijn van AB, dus AD = BD",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus ∠ ACD = ∠ BCD ; boog en koorde (dus CD is bissectrice van ∠ ACB )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- E is het midden van AB; loodlijn op koorde (1p)\n- ( AE = EB,) ED = ED en ∠ AED = ∠ BED, dus ∆ AED ≅∆ BED; ZHZ (1p)\n- Hieruit volgt AD = BD (1p)\n- Dus ∠ ACD = ∠ BCD; boog en koorde (dus CD is bissectrice van\n∠ ACB ) 1\nof\n- E is het midden van AB; loodlijn op koorde (1p)\n- ( AE = EB,) ED = ED en ∠ AED = ∠ BED, dus ∆ AED ≅∆ BED; ZHZ (1p)\n- ∠ ACD = ∠ ABD en ∠ BCD = ∠ BAD; constante hoek (1p)\n- ∠ ABD = ∠ BAD, dus ∠ ACD = ∠ BCD (dus CD is bissectrice van\n∠ ACB ) 1\nof\n- AM = BM (; cirkel) (1p)\n- ( AM = BM,) EM = EM en ∠ AEM = ∠ BEM = 90 °, dus\n∆ AEM ≅∆ BEM; ZZR 1\n- Hieruit volgt ∠ AMD = ∠ BMD, dus 1 ∠ AMD = 1 ∠ BMD (1p)\n2 2\n- 1 ∠ AMD = ∠ ACD en 1 ∠ BMD = ∠ BCD; omtrekshoek, dus\n2 2\n∠ ACD = ∠ BCD (dus CD is bissectrice van ∠ ACB ) 1\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2016-1-q08",
+      "exam_id": "vwo-wiskunde-b-2016-1",
+      "question_number": 8,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "middelpunt"
+      ],
+      "group_title": "Omgeschreven cirkel",
+      "intro_text": "D\nIn figuur 2 is de omgeschreven figuur 2\ncirkel getekend van een andere\ndriehoek ABC. Op deze cirkel met\nmiddelpunt M liggen de punten H,\nD en Z.\nVoor driehoek ABC geldt: M\n- D ligt zodanig op de cirkel dat\nMD loodrecht staat op AB;\n- H is het snijpunt van het\nverlengde van de hoogtelijn\nvanuit C met de cirkel; H\n- Z is het snijpunt van de lijn\ndoor C en het snijpunt E van D Z\nMD en AB met de cirkel.",
+      "question_text": "Teken driehoek ABC in de figuur op de uitwerkbijlage. Licht je werkwijze\ntoe.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2016-1/fig-p08-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-b-2016-1/worksheet-q08.png",
+      "rubric": [
+        {
+          "criterion": "Het tekenen van de lijn door H, evenwijdig aan MD; deze lijn snijdt de cirkel in C",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het tekenen van lijn CZ; deze lijn snijdt MD in E",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het tekenen van de lijn door E, loodrecht op MD; deze lijn snijdt de cirkel in A en B",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het tekenen van driehoek ABC",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls A en B van plaats gewisseld zijn, hiervoor geen scorepunten in\nmindering brengen.\nVraag Antwoord Scores\nRaaklijnen aan twee parabolen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2016-1-q09",
+      "exam_id": "vwo-wiskunde-b-2016-1",
+      "question_number": 9,
+      "subject": "Wiskunde B",
+      "topic": "Differentiaalrekening",
+      "subtopics": [
+        "afgeleide",
+        "raaklijn",
+        "helling"
+      ],
+      "group_title": "Raaklijnen aan twee parabolen",
+      "intro_text": "Gegeven zijn de twee parabolen met vergelijkingen y = x 2 + 3 en\ny = - x 2 -. 1\nEr zijn twee lijnen die aan beide parabolen raken. Deze twee raaklijnen\nsnijden elkaar in het punt dat midden tussen de toppen van de beide\nparabolen ligt. Zie de figuur.\nfiguur\ny\nx",
+      "question_text": "Stel met behulp van exacte berekeningen van beide raaklijnen een\nvergelijking op.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2016-1/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De toppen van de parabolen zijn (0, − 1) en (0, 3), dus de raaklijnen gaan door het punt (0,1)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor de x-coördinaten van de raakpunten moet gelden f ' x ( ) = , x waarbij f x ( ) = x 2 + 3 (of f x ( ) = − x 2 −) 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft 2 x =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "x = 2 of x = − 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Vergelijkingen van de raaklijnen zijn y = − 2 2 ⋅+ en x 1 y = 2 2 ⋅+ x 1",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "f x ( ) 1 -\nx 2 + 2\nx\nof\n- De toppen van de parabolen zijn (0, - 1) en (0, 3), dus de raaklijnen\ngaan door het punt (0,1) (en zijn dus van de vorm y = ax + ) 1 1\n- In het raakpunt van de raaklijn en de dalparabool zijn de hellingen\ngelijk, dus voor de x-coördinaat van het raakpunt geldt a = 2 x, ofwel\nx = 1 a 1\n2\n- Het raakpunt ligt op de raaklijn, dus y = a ⋅ 1 a + = 1 1 a 2 + 1 (1p)\n2 2\n( 1 ) 2 1 2\n- Het raakpunt ligt op de dalparabool, dus y = a + 3 = a + 3 (1p)\n2 4\n- 1 a 2 + = 1 1 a 2 + geeft 3 a = 8 of a = - 8 (1p)\n2 4\n- Vergelijkingen van de raaklijnen zijn y = 8 ⋅+ en x 1 y = - 8 ⋅+ x 1 (1p)\nof\n- De toppen van de parabolen zijn (0, - 1) en (0, 3), dus de raaklijnen\ngaan door het punt (0,1) (en zijn dus van de vorm y = ax + ) 1 1\n- De lijn y = ax + is raaklijn aan de parabool 1 y = x 2 + 3 als de\ndiscriminant van de vergelijking x 2 + 3 = ax + gelijk aan 0 is 1 1\n- Daaruit volgt a - 2 8 = 0 (2p)\n- Dit geeft a = 8 of a = - 8 (1p)\n- Vergelijkingen van de raaklijnen zijn y = 8 ⋅+ en x 1 y = - 8 ⋅+ x 1 (1p)\nof\nVraag Antwoord Scores\n- De lijn y = ax + b is raaklijn aan de parabool y = x 2 + 3 als de\ndiscriminant van de vergelijking x 2 + 3 = ax + b gelijk aan 0 is 1\n- Daaruit volgt a 2 - 4(3 - b ) = 0 (1p)\n- Evenzo leidt het nul stellen van de discriminant van de vergelijking\n- x 2 -= 1 ax + b tot a 2 - 4( b + 1) = 0 1\n- Uit deze twee vergelijkingen volgt b = en 1 a = 2 8 (1p)\n- Dit geeft a = 8 of a = - 8 (1p)\n- Vergelijkingen van de raaklijnen zijn y = 8 ⋅+ en x 1 y = - 8 ⋅+ x 1 (1p)\nof\n- De raakpunten zijn (, p p + 2 3) en ( - p, - p 2 - 1) (voor zekere waarden\nvan p) 1\n2 p 2 + 4\n- De lijn door deze punten heeft richtingscoëfficiënt (1p)\n2 p\n- (Met de afgeleide vinden we:) de helling in de raakpunten is 2p (1p)\n2 p 2 + 4\n- = 2 p geeft p = - 2 of p = 2 (1p)\n2 p\n- Vergelijkingen van de raaklijnen zijn y = - 2 2 ⋅+ en x 1 y = 2 2 ⋅+ x 1 (2p)\nVraag Antwoord Scores\nVierkant bij een grafiek",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2016-1-q10",
+      "exam_id": "vwo-wiskunde-b-2016-1",
+      "question_number": 10,
+      "subject": "Wiskunde B",
+      "topic": "Integraalrekening",
+      "subtopics": [
+        "integraal",
+        "primitieve",
+        "inhoud"
+      ],
+      "group_title": "Vierkant bij een grafiek",
+      "intro_text": "16\nDe functie f is gegeven door f x ( ) =. figuur 1\nx\nVan vierkant ABCD liggen de hoekpunten A en B y\nop de x-as en het hoekpunt D op de grafiek van f. D C\nZie figuur 1.\nDe x-coördinaten van A en B noemen we\nrespectievelijk a en b, met 0 < a < b. De\nf\n16\ncoördinaten van D zijn dan (, a ).\na O A B x\nVoor a = ontstaat het vierkant met zijde 16. 1\nV is het deel van dit vierkant dat zich boven de grafiek bevindt.\nVlakdeel V wordt gewenteld om de x-as.",
+      "question_text": "Bereken exact de inhoud van het bijbehorende omwentelingslichaam.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2016-1/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De inhoud kan worden berekend met behulp van de integraal  2 2  π⋅ ∫ 16 − ( 16 ) d x",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "De grenzen zijn 1 en 17",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een primitieve van 256 − 256 is (voor x > 0 ) 256 x − 256ln( ) x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde inhoud is ( π 4096 − 256ln(17) ) (of een gelijkwaardige uitdrukking)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": " x \n \nx\nof\n- De inhoud kan worden berekend met behulp van de integraal\n2 2\nπ⋅ 16 ⋅ 16 -π⋅∫ ( 16 ) d x 2\nx\n- De grenzen zijn 1 en 17 (1p)\n- Een primitieve van 256 x is (voor x > 0 ) 256ln( ) x (1p)\n- De gevraagde inhoud is ( π 4096 - 256ln(17) ) (of een gelijkwaardige\nuitdrukking) 1\nOpmerking\n2\nAls de integraal π⋅ ∫ ( 16 - ( 16 ) ) d x is gebruikt, voor deze vraag maximaal\nx\n3 scorepunten toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2016-1-q11",
+      "exam_id": "vwo-wiskunde-b-2016-1",
+      "question_number": 11,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "grafiek"
+      ],
+      "group_title": "Vierkant bij een grafiek",
+      "intro_text": "In figuur 2 zijn enkele mogelijke situaties voor vierkant ABCD getekend.\nfiguur 2\ny y y\nD C\nD C\nf f D C f\nO A B x O A B x O A B x\nb = 13,31 b = 12,53 b = 15,06\nBij de getekende situaties is de afstand van punt B tot de oorsprong\naangegeven. Deze afstand b hangt af van a, de x-coördinaat van A. Als a\nvanaf 0 toeneemt, neemt b eerst af en vervolgens weer toe. Er is dus een\nwaarde van a waarvoor b minimaal is.",
+      "question_text": "Druk b uit in a en bereken vervolgens exact deze minimale waarde van b.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2016-1/fig-p10-02.png",
+        "/exam-assets/vwo-wiskunde-b-2016-1/fig-p10-03.png",
+        "/exam-assets/vwo-wiskunde-b-2016-1/fig-p10-04.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "AB = AD = , dus b = a + ( = a + 16 a− 2 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "= − 1 8 a 2 (of een gelijkwaardige uitdrukking)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "b is minimaal als 1 8 − a− 3 2 = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft a−= 3 2 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus a = 4 en b = 4 + 16 = 12",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "16 16 1\na a\nd b - 3\nd a\n8\n2\nVraag Antwoord Scores\nSnelheid op een baan",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2016-1-q12",
+      "exam_id": "vwo-wiskunde-b-2016-1",
+      "question_number": 12,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "sin",
+        "cos"
+      ],
+      "group_title": "Snelheid op een baan",
+      "intro_text": "Voor 0 ≤≤ t π is de baan van het punt P gegeven door de volgende\nbewegingsvergelijkingen:\n x t ( ) = sin(2 ) t + sin( ) t\n\n y t ( ) = cos( ) t\nIn de figuur is de baan van P weergegeven.\nfiguur\ny\nA\n1\nO x\nB\nC -1\nOp t = 0 bevindt P zich in het hoogste punt A (0,1) van de baan.\nOp t = π bevindt P zich in het laagste punt C (0, - 1) van de baan.\nTussen t = 0 en t = π snijdt de baan de y -as één keer in het punt B.\n2 2\n d x   d y \nDe snelheid van P op tijdstip t is   +  .\n d t   d t ",
+      "question_text": "Bereken exact de snelheid van P in punt B.",
+      "max_points": 7,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2016-1/fig-p11-02.png",
+        "/exam-assets/vwo-wiskunde-b-2016-1/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "In B geldt sin(2 ) t + sin( ) t = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft ( 2sin( )cos( ) t t + sin( ) t = 0 en dan volgt) sin( )(2cos( ) 1) t t + = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(In B geldt) cos( )t = − 1 (en in A en C geldt sin( ) t = 0 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus in B geldt t = 2 π",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "t = 2cos(2 ) t + cos( ) t t = − sin( ) t",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "In B is de snelheid (2cos(2 ⋅π + 2 ) cos( 2 π )) 2 + − ( sin ( 2 π )) ( 2 = ( 1 −− 1 ) 2 + − ( 1 3) ) 2 = 3",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2\n3\nd x en d y\nd d\n3 3 3 2 2\nof\n- In B geldt sin(2 ) t + sin( ) t = 0 (1p)\n- Dit geeft sin(2 )( t = - sin( )) t = sin( - t ), dus 2 t = -+ t k ⋅ 2π of\n2 t = π -- ( t ) + k ⋅ 2π (k geheel) 1\n- t = k ⋅ 3 π 2 of t = π + k ⋅ 2π (k geheel) (1p)\n- Dus in B geldt t = 2 π (1p)\n3\nd x en d y\n- t = 2cos(2 ) t + cos( ) t t = - sin( ) t (2p)\nd d\n- In B is de snelheid\n(2cos(2 ⋅π + 2 ) cos( 2 π )) 2 + - ( sin ( 2 π )) ( 2 = ( 1 -- 1 ) 2 + - ( 1 3) ) 2 = 3 1\n3 3 3 2 2\nVraag Antwoord Scores\nDriehoek met dubbele hoek",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2016-1-q13",
+      "exam_id": "vwo-wiskunde-b-2016-1",
+      "question_number": 13,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "middelpunt",
+        "lijnstuk"
+      ],
+      "group_title": "Driehoek met dubbele hoek",
+      "intro_text": "Gegeven is een driehoek ABC, waarbij hoek B twee keer zo groot is als\nhoek C. Het middelpunt M van de omgeschreven cirkel van driehoek ABC\nligt binnen deze driehoek. Middellijn AE snijdt zijde BC in punt D.\nZie figuur 1.\nFiguur 1 staat ook op de uitwerkbijlage.\nfiguur 1\nC\nE\nγ\nD\nM\n2γ\nB\nA",
+      "question_text": "Bewijs dat driehoek ABD gelijkbenig is.\nIn figuur 2 is opnieuw de driehoek ABC getekend met zijn omgeschreven\ncirkel. De lijn door A evenwijdig met zijde BC snijdt de cirkel behalve in A\nook in punt F.\nLijn l raakt de cirkel in F. De hoek tussen l en lijnstuk CF is α en de hoek\ntussen l en lijnstuk AF is β.\nFiguur 2 staat ook op de uitwerkbijlage.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2016-1/fig-p12-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-b-2016-1/worksheet-q13.png",
+      "rubric": [
+        {
+          "criterion": " ACB = AEB ; constante hoek",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": " ABE = 90 ; Thales",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": " BAD = 180 -  ABE -  AEB = 180 - 90 - = 90 - ; hoekensom driehoek",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": " BDA = 180 -  BAD -  ABD = 180 - (90 - - = ) 2 90 - = BAD (dus driehoek ABD is gelijkbenig); hoekensom driehoek (; gelijkbenige driehoek)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n-  ACB = AEB; constante hoek (1p)\n-  DBE = 90 - ; Thales 2 (1p)\n-  ADB = 90 - ; buitenhoek (1p)\n-  BAD = 90 - ; hoekensom driehoek (dus driehoek ABD is\ngelijkbenig) 1\nof\n-  AMB = 2 × ACB; omtrekshoek (1p)\n- Ook  ABC = 2 × ACB, dus  AMB = ABC (1p)\n- Verder geldt  BAM = DAB, dus AMB    ABD; hh (1p)\n- Wegens MA = MB is driehoek AMB gelijkbenig, dus driehoek ABD is\nook gelijkbenig (; gelijkbenige driehoek) 1\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 13 moet bij het tweede alternatief, derde deelscore bolletje, de toelichting buitenhoek vervangen worden door: buitenhoek driehoek NB a. Als het werk al naar de tweede corrector is gezonden, past de tweede corrector deze aanvulling op het correctievoorschrift toe in zowel de eigen toegekende scores als in de door de eerste corrector toegekende scores en meldt deze wijziging aan de eerste corrector. De tweede corrector vermeldt daarbij dat deze late wijziging een gevolg is van de aanvulling door het CvTE. b. Als eerste en tweede corrector al overeenstemming hebben bereikt over de scor",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2016-1-q14",
+      "exam_id": "vwo-wiskunde-b-2016-1",
+      "question_number": 14,
+      "subject": "Wiskunde B",
+      "topic": "Differentiaalrekening",
+      "subtopics": [
+        "raaklijn"
+      ],
+      "group_title": "Driehoek met dubbele hoek",
+      "intro_text": "figuur 2\nl\nC\nγ\nα\nF\nβ\n2γ\nB\nA",
+      "question_text": "Bewijs dat l evenwijdig is aan AC.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2016-1/fig-p13-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-b-2016-1/worksheet-q14.png",
+      "rubric": [
+        {
+          "criterion": " CAF = ACB =; Z-hoeken",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "= CAF =; hoek tussen koorde en raaklijn",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": " AFC = 180 -  ABC = 180 - ; koordenvierhoek 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "= 180 -  AFC - = 180 -  180 - - =; gestrekte hoek 2 ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": " CAF =, dus l is evenwijdig aan AC; Z-hoeken",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n-  CAF = ACB =; Z-hoeken (1p)\n-  AFC = 180 -  ABC = 180 - ; koordenvierhoek 2 (1p)\n-  ACF = (180 - -  180 - =; hoekensom driehoek 2  ) (1p)\n- =; hoek tussen koorde en raaklijn (1p)\n-  CAF =, dus l is evenwijdig aan AC; Z-hoeken (1p)\nVraag Antwoord Scores\nDe kromme van Agnesi",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2016-1-q15",
+      "exam_id": "vwo-wiskunde-b-2016-1",
+      "question_number": 15,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek"
+      ],
+      "group_title": "De kromme van Agnesi",
+      "intro_text": "1\nDe functie f is gegeven door f x ( ) =.\nx 2 + 1\nDe grafiek van deze functie is onder andere bestudeerd door de Italiaanse\nwiskundige Maria Agnesi (1718-1799).\nIn figuur 1 is de grafiek van f weergegeven. De top van de grafiek is\n(0,1). Ook is voor een zekere waarde van p, met 0 < p < 1, de lijn met\n2\nvergelijking y = p weergegeven. Deze lijn snijdt de grafiek van f in twee\npunten A en B.\nfiguur 1\ny\nf\nA B y = p\nO x\nDe lengte van lijnstuk AB is 2 1 p -. 1",
+      "question_text": "Bewijs dit.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2016-1/fig-p14-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "= p geeft x + = 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft x = 2 1 −, dus 1 x = 1 − of 1 x = − 1 − 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus AB = 2 ⋅ 1 − 1",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "1 2 1\nx 2 + 1 p\np p p\np\nOpmerking\nAls de oplossing x = - 1 - niet expliciet vermeld is, en er ook geen 1\np\nverwijzing naar symmetrie is gemaakt, voor deze vraag maximaal 2\nscorepunten toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2016-1-q16",
+      "exam_id": "vwo-wiskunde-b-2016-1",
+      "question_number": 16,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "grafiek",
+        "transformatie",
+        "vermenigvuldiging"
+      ],
+      "group_title": "De kromme van Agnesi",
+      "intro_text": "In figuur 2 zijn opnieuw de grafiek van f en de lijn met vergelijking y = p,\nmet 0 < p < 1, weergegeven. Ook is de lijn met vergelijking y = - 1 p\n2\nweergegeven. Deze lijn snijdt de grafiek van f in twee punten C en D.\nfiguur 2\ny\nC D y = 1 – p\nf\nA B y = p\nO x\nEr geldt: AB CD ⋅ = 4",
+      "question_text": "Bewijs dit.\nDe grafiek van af ontstaat uit de grafiek van f door twee transformaties:\neen vermenigvuldiging van de grafiek van f ten opzichte van de x-as met\neen positieve factor a en vervolgens een vermenigvuldiging van de zo\nverkregen grafiek ten opzichte van de y-as met dezelfde factor a.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2016-1/fig-p14-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "CD = 2 ⋅ 1 − 1",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "AB CD ⋅ = 2 ⋅ 1 −⋅⋅ 1 2 1 −= 1 2 ⋅ 1 − p ⋅⋅ 2 1 (1 −− p )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus AB CD ⋅ = 4 ⋅ 1 − p ⋅ p = 4 1 ⋅= 4",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "1 - p\np 1 - p p 1 - p\np 1 - p\nof\n- CD = 2 ⋅ 1 - 1 (2p)\n1 - p\n- AB CD ⋅ = 2 ⋅ 1 -⋅⋅ 1 2 1 -= 1 4 ⋅ 1 ⋅ 1 - 1 - 1 + 1 (1p)\np 1 - p p 1 - p 1 - p p\n- Dus AB CD ⋅ = 4 ⋅ 1 - p - 1 - p + = 1 4 ⋅ 1 --- p (1 p ) + = 1 4 1 ⋅= 4 (1p)\np (1 - p ) p (1 - p ) p (1 - p ) p (1 - p )",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2016-1-q17",
+      "exam_id": "vwo-wiskunde-b-2016-1",
+      "question_number": 17,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "bereik"
+      ],
+      "group_title": "De kromme van Agnesi",
+      "intro_text": null,
+      "question_text": "Stel een functievoorschrift op voor af. Schrijf je antwoord als één breuk.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Vermenigvuldigen met a ten opzichte van de x-as geeft y =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Vervolgens vermenigvuldigen met a ten opzichte van de y-as geeft a y =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "f a ( ) x = = (of f a ( ) x = )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "a\nx 2 + 1\n( ) x 2\n+ 1\na\na a 3 a\n( ) x 2 x 2 + a 2 a - 2 x 2 + 1\n+ 1\na\n5 Inzenden scores\nVerwerk de scores van de alfabetische eerste vijf kandidaten per examinator in het\nprogramma WOLF.\nZend de gegevens uiterlijk op 26 mei naar Cito.\nDe normering in het tweede tijdvak wordt mede gebaseerd op door kandidaten behaalde\nscores. Als het tweede tijdvak op uw school wordt afgenomen, zend dan ook van uw\ntweede-tijdvak-kandidaten de deelscores in met behulp van het programma WOLF.\neinde  einde \naanvulling op het correctievoorschrift 2016-1\nwiskunde B vwo\nCentraal examen vwo\nTijdvak 1\nCorrectievoorschrift\nAan de secretarissen van het eindexamen van de scholen voor vwo\nBij het centraal examen wiskunde B vwo:\nOp pagina 13, bij vraag 13 moet bij het tweede alternatief, derde deelscore bolletje, de\ntoelichting\nbuitenhoek\nvervangen worden door:\nbuitenhoek driehoek\nNB\na. Als het werk al naar de tweede corrector is gezonden, past de tweede corrector\ndeze aanvulling op het correctievoorschrift toe in zowel de eigen toegekende scores als\nin de door de eerste corrector toegekende scores en meldt deze wijziging aan de eerste\ncorrector. De tweede corrector vermeldt daarbij dat deze late wijziging een gevolg is van\nde aanvulling door het CvTE.\nb. Als eerste en tweede corrector al overeenstemming hebben bereikt over de scores\nvan de kandidaten, past de eerste corrector deze aanvulling op het correctievoorschrift\ntoe en meldt de hierdoor ontstane wijziging in de scores aan de tweede corrector. De\neerste corrector vermeldt daarbij dat deze late wijziging een gevolg is van de aanvulling\ndoor het CvTE.\nHet CvTE is zich ervan bewust dat dit leidt tot enkele aanvullende handelingen van\nadministratieve aard. Deze extra werkzaamheden zijn in het belang van een goede\nbeoordeling van de kandidaten.\nIk verzoek u dit bericht door te geven aan de correctoren wiskunde B vwo.\nHet College voor Toetsen en Examens,\nNamens deze, de voorzitter,\ndrs. P.J.J. Hendrikse",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q13: bij vraag 13 moet bij het tweede alternatief, derde deelscore bolletje, de toelichting buitenhoek vervangen worden door: buitenhoek driehoek"
+  ]
+}

@@ -598,7 +598,7 @@
           "notes": null
         }
       ],
-      "model_answer": "een antwoord met de volgende strekking:\ndat het (bestaande) sociale vangnet zou worden/wordt verzwakt/verdwijnt\nOF\ndat sociale (steun)programma’s (zouden) worden vervangen/afgeschaft",
+      "model_answer": "een antwoord met de volgende strekking:\ndat het (bestaande) sociale vangnet zou worden/wordt verzwakt/verdwijnt\nOF\ndat sociale (steun)programma’s (zouden) worden vervangen/afgeschaft\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 7 moet altijd 1 scorepunt worden toegekend, ongeacht of er wel of geen antwoord gegeven is, en ongeacht het gegeven antwoord. Toelichting: In de tekst die nodig is voor het beantwoorden van vraag 7 is een leesteken weggevallen dat noodzakelijk is voor goed begrip van de tekst. NB Als de aanvulling niet is verwerkt in de naar Cito gezonden Wolf-scores, voert Cito dezelfde wijziging door die de correctoren op de verzamelstaat doorvoeren. Dit dient om de onderzoeksgegevens gelijk te trekken aan de gegevens zoals die, na wijziging, in de schooladministratie voorkomen. In Wolf worden de t",
       "is_multiple_choice": false,
       "options": [],
       "copyright_restricted": false
@@ -1789,5 +1789,8 @@
       "options": [],
       "copyright_restricted": false
     }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q7: bij vraag 7 moet altijd 1 scorepunt worden toegekend, ongeacht of er wel of geen antwoord gegeven is, en ongeacht het gegeven antwoord. Toel"
   ]
 }

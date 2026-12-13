@@ -1,0 +1,1133 @@
+{
+  "id": "vwo-natuurkunde-2019-2",
+  "subject": "Natuurkunde",
+  "year": 2019,
+  "period": 2,
+  "title": "VWO Natuurkunde 2019 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 1.1,
+  "max_points": 78,
+  "source_url": "https://www.examenblad.nl/2019/vwo/vakken/exacte-vakken/natuurkunde-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-natuurkunde-2019-2-q01",
+      "exam_id": "vwo-natuurkunde-2019-2",
+      "question_number": 1,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "massa"
+      ],
+      "group_title": "Pariser Kanone",
+      "intro_text": "Tegen het einde van de Eerste Wereldoorlog introduceerde het Duitse\nleger een nieuw ontwerp kanon, het ‘Pariser Kanone’ (het Parijse Kanon).\nZie figuur 1. Dit kanon kon Parijs beschieten van achter de frontlinie, een\nafstand van 120 km. Een granaat bereikte hierbij een hoogte van wel\n40 km waarbij hij door zeer ijle lucht vloog. Tussen maart en augustus\n1918 schoot het Duitse leger ongeveer 350 granaten af richting Parijs.\nGegevens van het Pariser Kanone figuur 1\ndiameter granaat 20 cm\nmassa granaat 106 kg\nbuskruit per schot 180 kg\nuittree-snelheid 1640 m s- 1\nafstand >120 km\nhoogte >40 km\nDe loop was extra lang gemaakt, zodat de granaten een voldoende hoge\nsnelheid kregen om de afstand te overbruggen.\nIn figuur 2a en 2b zijn het (v,t)-diagram en het (Fres,t)-diagram van een\ngranaat weergegeven tijdens het afschieten. Op t = 0,04 s verlaat de\ngranaat de loop. Deze figuren staan vergroot op de uitwerkbijlage.\nfiguur 2a figuur 2b\nv 2,0 8\nFres\n(103 m s-1) (106 N)\n1,6 6\n1,2 4\n0,8 2\n0,4 0\n0 0,01 0,02 0,03 0,04\nt (s)\n0\n0 0,01 0,02 0,03 0,04\nt (s)",
+      "question_text": "Bepaal met behulp van figuur 2a op de uitwerkbijlage de lengte van de\nloop van het kanon.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2019-2/fig-p02-03.png",
+        "/exam-assets/vwo-natuurkunde-2019-2/fig-p02-04.png",
+        "/exam-assets/vwo-natuurkunde-2019-2/fig-p02-01.png",
+        "/exam-assets/vwo-natuurkunde-2019-2/fig-p02-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2019-2/worksheet-q01.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat de oppervlakte onder de grafieklijn gevraagd wordt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "bepalen van de oppervlakte onder de grafiek",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: L = 34 m (met een marge van 2 m)\nvoorbeeld van een bepaling:\nDe lengte van de loop is gelijk aan de door de granaat afgelegde weg. Deze\nvolgt uit de oppervlakte onder de grafiek van figuur 2a: L = 34 ± 2 m.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2019-2-q02",
+      "exam_id": "vwo-natuurkunde-2019-2",
+      "question_number": 2,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "versnelling",
+        "energie",
+        "massa"
+      ],
+      "group_title": "Pariser Kanone",
+      "intro_text": "De granaat bereikt zijn maximale versnelling op t = 0,01 s.",
+      "question_text": "Bepaal met behulp van de figuren 2a en 2b op de uitwerkbijlage de massa\nvan een granaat, en laat zien of deze massa ligt binnen een marge van\n10% van de waarde uit de tabel.\nEr komt 3,0 MJ aan energie vrij per kilogram buskruit.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2019-2/worksheet-q02.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat in beide figuren afgelezen moet worden op hetzelfde tijdstip",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van F res = ma",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van a = ∆ t (voor de raaklijn) in figuur 2a",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "uitrekenen van het verschilpercentage",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nAflezen in figuur 2b op t = 0,01 s levert: F = 6,6 10 N. ⋅ 6\nres\nAflezen in figuur 2a van de helling van de raaklijn op t = 0,01 s levert:\n∆ v 1,8 10 ⋅ 3\na = = = 5,90 10 m s ⋅ 4 - 2.\n∆ t 0,034 - 0,0035\nF 6,6 10 ⋅ 6\nEr geldt: F = ma Invullen levert:. m = res = = 112 kg.\nres a 5,90 10 ⋅ 4\nHet verschilpercentage met de waarde uit de tabel is\n112 106 -\n= 0,057 = 5,7%. (Dit valt binnen de marge van 10%.)\n106\n∆ v\nOpmerkingen\n- De bepaling mag op elk tijdstip in de grafieken gedaan worden.\n- Als de kandidaat geen eenheid geeft bij de berekening van de massa, dit\nniet aanrekenen.\n- Bij deze vraag hoeft geen rekening gehouden te worden met\nsignificantie.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2019-2-q03",
+      "exam_id": "vwo-natuurkunde-2019-2",
+      "question_number": 3,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "energie",
+        "kinetisch",
+        "massa"
+      ],
+      "group_title": "Pariser Kanone",
+      "intro_text": null,
+      "question_text": "Bereken het rendement van het afschieten (tot t = 0,04 s) van het kanon.\nVerwaarloos hierbij de toename van de zwaarte-energie.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat η = E k",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van E ch = r m m",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van E = 1 mv 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: η = 0,26 = 26%\nvoorbeeld van een berekening:\nBij het ontbranden van 180 kg buskruit komt 180 3,0 10 ⋅ ⋅ 6 = 5,4 10 J ⋅ 8\nenergie vrij. Deze energie wordt omgezet in onder andere kinetische\nenergie van de granaat.\nDaarvoor geldt: E = 1 mv 2 = 1 ⋅ ⋅ 2 = 1,43 10 J. ⋅ 8\nk 2 2 106 1640\nE 1,43 10 ⋅ 8\nDus geldt: η = k = = 0,26 = 26%.\nE 5,4 10 ⋅ 8\nch\nE ch\nk 2\nOpmerkingen\n- Als de kandidaat de massa gebruikt die hij/zij berekend heeft in\nvraag 2, dit niet aanrekenen.\n- Als de kandidaat bij de nuttige energie toch rekening houdt met de\ntoename van de zwaarte-energie, dit niet aanrekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2019-2-q04",
+      "exam_id": "vwo-natuurkunde-2019-2",
+      "question_number": 4,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "zwaartekracht",
+        "baan"
+      ],
+      "group_title": "‘stopconditie:…………’",
+      "intro_text": "ax ay\nvx vy\nv\nx y\nDe stopconditie bepaalt wanneer het model moet stoppen.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Beschrijf wat de stopconditie in dit model moet zijn.\n- Geef aan wat op de stippellijn moet komen in de regel: F =...... - F\ny w y\n- Bereken de juiste waarde van A.\nMet behulp van het model maakt Fabian een (y,t)-diagram en een\n(y,x)-diagram van de baan van een granaat. Zie figuur 4a en 4b.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2019-2/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat het model moet stoppen als de granaat de grond raakt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat F y = − F z − F w y",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van A = π r 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- Het model moet stoppen als de granaat de grond raakt.\n- (In de y-richting werkt, naast een luchtweerstand, ook de zwaartekracht\nop de granaat, in negatieve richting:) F y = - F z - F w. y\n- A = π r 2 = π⋅ 0,10 2 = 3,1 10 ⋅ - 2 (m ). 2\nOpmerkingen\n- De formulering van de antwoorden hoeft niet volgens de afspraken van\neen computermodel te zijn.\n- Bij de beantwoording hoeven geen modelregels gebruikt te worden.\n- Bij de waarde voor A hoeft de eenheid niet gegeven te worden.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2019-2-q05",
+      "exam_id": "vwo-natuurkunde-2019-2",
+      "question_number": 5,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid"
+      ],
+      "group_title": "‘stopconditie:…………’",
+      "intro_text": "figuur 4a figuur 4b\n14 14\ny y\n(km) (km)\n12 12\n10 10\n8 8\n6 6\n4 4\n2 2\n0 0",
+      "question_text": "Leg uit welk diagram (figuur 4a of figuur 4b) het (y,t)-diagram van de\ngranaat weergeeft.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2019-2/fig-p04-01.png",
+        "/exam-assets/vwo-natuurkunde-2019-2/fig-p04-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de granaat met een kleinere snelheid in de y-richting terugkomt dan dat hij is weggeschoten",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe granaat komt terug op de grond met een lagere snelheid in de y-richting\ndan dat hij weggeschoten wordt (zonder rekening te houden met de richting\nvan de snelheid). De absolute waarde van de steilheid van de raaklijn is in\nfiguur 4a aan het eind kleiner dan aan het begin.\nHieruit volgt dat figuur 4a het (y,t)-diagram is.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2019-2-q06",
+      "exam_id": "vwo-natuurkunde-2019-2",
+      "question_number": 6,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "zwaartekracht"
+      ],
+      "group_title": "‘stopconditie:…………’",
+      "intro_text": "Fabian merkt op dat zijn model niet kan verklaren hoe een granaat met\neen beginsnelheid van 1640 m s- 1 een afstand van 120 km kan afleggen.\nEmily merkt op dat de luchtdichtheid van de atmosfeer afneemt als de\nhoogte boven zeeniveau toeneemt.\nFabian breidt zijn model uit met een variabele luchtdichtheid en met dit\nmodel simuleert hij de beweging van de granaat. Dit levert het\n(v,t)-diagram van figuur 5. Na 190 s slaat de granaat in.\nfiguur 5\nv 18\n(102 m s-1)\n16\n14\n12\n10\n8\n6\n4\n2\n00 20 40 60 80 100 120 140 160 180 200\nt (s)",
+      "question_text": "Voer de volgende opdrachten uit:\n- Geef aan waarom de minimale snelheid van de granaat niet gelijk is\naan 0.\n- Leg uit waarom de snelheid van de granaat aan het eind van de\nbeweging afneemt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2019-2/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de granaat gedurende de hele vlucht een snelheid in de x-richting heeft",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de luchtwrijving groot is (bij dezelfde snelheid) (als de luchtdichtheid toeneemt)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat er daardoor (een component van) de resulterende kracht tegen de bewegingsrichting is",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- De granaat heeft gedurende de hele vlucht een snelheid in de x-richting.\n- Tijdens de val werken er twee krachten op de granaat, de zwaartekracht\nen de luchtwrijving. (Doordat de dichtheid van de atmosfeer toeneemt\nbij het naar beneden gaan zal ook de luchtwrijving groter worden, bij\ndezelfde snelheid.) De granaat zal door de grote luchtwrijving een\nresulterende kracht tegen de bewegingsrichting ondervinden. De\ngranaat vertraagt daardoor.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2019-2-q07",
+      "exam_id": "vwo-natuurkunde-2019-2",
+      "question_number": 7,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "baan"
+      ],
+      "group_title": "‘stopconditie:…………’",
+      "intro_text": "Fabian wil nagaan of hij met dit model de vlucht van de granaat van het\nkanon realistisch heeft gesimuleerd en of de granaat inderdaad 120 km\nverderop inslaat. In figuur 5 bepaalt hij daarvoor de oppervlakte onder de\ngrafieklijn, tussen t = 0 en t = 190 s.\nEmily merkt op dat Fabian nu een fout maakt.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Leg uit waarom Fabian de afstand tussen het kanon en de inslag van\nde granaat niet op correcte wijze heeft bepaald.\n- Geef aan of de afstand die Fabian heeft gevonden te groot of te klein\nis.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de oppervlakte onder de grafieklijn de lengte van de baan van de granaat is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat het niet over deze baanlengte gaat, maar over de horizontale afstand",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- De oppervlakte onder de grafieklijn geeft de lengte van de baan van de\ngranaat. Fabian wil echter de horizontale afstand die de granaat aflegt,\nbepalen.\n- Aangezien de baan van de granaat een kromme is, zal de lengte van de\nbaan groter zijn dan de gezochte afstand. Fabian komt uit op een te\ngrote afstand.\nOpmerking\nEen antwoord uitgaande van het inzicht dat xv < v goed rekenen.\nVraag Antwoord Scores\nElektrische gitaar",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2019-2-q08",
+      "exam_id": "vwo-natuurkunde-2019-2",
+      "question_number": 8,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "schakeling",
+        "spoel"
+      ],
+      "group_title": "Elektrische gitaar",
+      "intro_text": "Het geluid van een elektrische gitaar wordt versterkt weergegeven via een\nluidspreker. Op de gitaar zijn zogenaamde elementen gemonteerd, die de\nmechanische trillingen van de snaren omzetten in elektrische trillingen.\nOok zijn er twee draaiknoppen op de elektrische gitaar gemonteerd.\nZie figuur 1.\nfiguur 1\nDe drie elementen zijn met een pijl aangeduid. Een element bestaat uit\nzes permanente magneten die elk in een spoel geplaatst zijn. Boven elke\nmagneet bevindt zich een snaar. Zie figuur 2.\nfiguur 2\nsnaar\nmagneet\nspoel\nDe snaren op een elektrische gitaar zijn gemaakt van roestvrij staal. In de\nsituatie van figuur 2 zal de snaar gemagnetiseerd worden. Op de\nuitwerkbijlage zijn de snaar en de magneet uit figuur 2 schematisch en\nsterk vergroot weergegeven.",
+      "question_text": "Geef in de figuur op de uitwerkbijlage in elk cirkeltje aan of er op die\nplaats sprake is van een noordpool of een zuidpool.\nAls de gemagnetiseerde snaar in trilling wordt gebracht, ontstaat er een\nspanning over de spoel. Dit is de uitgangsspanning van het element.\nEen van de draaiknoppen op de gitaar is de volumeknop. Onder die\ndraaiknop zit een onderdeel, weergegeven in figuur 3a. Dit onderdeel is\nopgenomen in een schakeling zoals weergegeven in figuur 3b.\nfiguur 3a figuur 3b",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2019-2/fig-p07-01.png",
+        "/exam-assets/vwo-natuurkunde-2019-2/fig-p06-01.png",
+        "/exam-assets/vwo-natuurkunde-2019-2/fig-p06-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2019-2/worksheet-q08.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat aan de onderkant van de snaar zuidpolen ontstaan",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat aan de bovenzijde van de snaar polen ontstaan tegengesteld aan de polen aan de onderzijde",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nOpmerking\nAls de kandidaat in plaats van de letter Z de letter S gebruikt, dit niet\naanrekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2019-2-q09",
+      "exam_id": "vwo-natuurkunde-2019-2",
+      "question_number": 9,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "weerstand",
+        "schakeling"
+      ],
+      "group_title": "Elektrische gitaar",
+      "intro_text": "weerstand\nL draaiknop\nuitgangspanning\nelement\nR\nnaar\nversterker\nDoor aan de knop te draaien kan de gitarist de grootte van de spanning\nregelen die naar de versterker gaat.",
+      "question_text": "Leg uit in welke richting, linksom (L) of rechtsom (R), de knop gedraaid\nmoet worden, zodat een kleinere spanning naar de versterker gaat.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2019-2/fig-p07-01.png",
+        "/exam-assets/vwo-natuurkunde-2019-2/fig-p07-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat er sprake is van spanningsdeling",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de weerstand parallel aan de versterker kleiner moet worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe schakeling is een spanningsdelingsschakeling. Om een kleinere\nspanning naar de versterker te sturen moet de weerstand parallel aan de\nversterker kleiner worden. Dus moet de knop linksom (L) gedraaid worden.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2019-2-q10",
+      "exam_id": "vwo-natuurkunde-2019-2",
+      "question_number": 10,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "massa"
+      ],
+      "group_title": "Elektrische gitaar",
+      "intro_text": "Het verband tussen de golfsnelheid en de spankracht in een snaar wordt\ngegeven door:\nF m\nv = met\n =\nHierin is:\n- v de golfsnelheid (in m s- 1);\n- F de spankracht (in N);\n-  de massa per lengte-eenheid (in kg m- 1);\n- m de massa (in kg);\n-  de lengte van de snaar (in m).\nDe lengte van de laagst klinkende gitaarsnaar (de E-snaar) is 64,5 cm.\nDe snaar is cilindervormig en massief en heeft een diameter van 1,42 mm.\nDe spankracht in de snaar is 1,5·102 N.\nDe frequentie van de grondtoon van de E-snaar van deze gitaar is 85 Hz.",
+      "question_text": "Toon dit aan.\nEen snaar kan in twee richtingen gaan figuur 4\ntrillen als deze wordt aangeslagen: een\nrichting evenwijdig aan het element z\n(de y-richting) en een richting loodrecht x\nop het element (de z-richting). Zie figuur 4.\ny\nLuc bouwt een opstelling waarmee hij een\nsnaar kan laten trillen in alleen de element\nz-richting of alleen de y-richting.\nsnaar\nAllereerst laat hij de E-snaar alleen in de\nz-richting trillen en meet hij de spanning die het element levert. Het\nresultaat van de meting in de z-richting is weergegeven in figuur 5.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2019-2/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van m = ρ V",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van V = 1 π d 2 ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat voor de grondtoon geldt  = 1 2 λ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van v = λ f",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe massa van de snaar geldt:\n1 2 3  1 - 3 2  - 3\nm = ρ V = ρ ( π d  ) = 7,8 10 ⋅  π⋅ ( 1,42 10 ⋅ ) ⋅ 0,645  = 7,97 10 ⋅ kg.\n4  4 \nDe golfsnelheid in de snaar kan vervolgens berekend worden:\nF  1,5 10 ⋅ 2 ⋅ 0,645\nv = = = 110 m s. - 1\nm 7,97 10 ⋅ - 3\nEr is sprake van de grondtoon en dus geldt voor de golflengte in de snaar:\n = 1 λ → λ = 2  = 2 0,645 ⋅ = 1,29 m.\n2\nVoor de frequentie van de toon geldt dan:\nv 110\nf = = = 85 Hz.\nλ 1,29\n4\nOpmerkingen\n- Als de kandidaat voor de dichtheid de waarde voor een andere\nstaalsoort kiest, dit niet aanrekenen.\n- Als de kandidaat voor de dichtheid van roestvrij staal de waarde\n7,9 10 kg m- ⋅ 3 3 gebruikt, dit goed rekenen\n- Als de kandidaat de eenheid niet noteert, dit niet aanrekenen.\n- Bij deze vraag hoeft geen rekening gehouden te worden met\nsignificantie.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2019-2-q11",
+      "exam_id": "vwo-natuurkunde-2019-2",
+      "question_number": 11,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "trilling",
+        "frequentie"
+      ],
+      "group_title": "Elektrische gitaar",
+      "intro_text": "figuur 5\n200\nU\n(mV)\n100\n0\n-100\n-200\n0 0,01 0,02 0,03 0,04 0,05\nt (s)\nDe frequentie van de spanning als de E-snaar trilt in de z-richting, komt\novereen met de frequentie van de grondtoon van de E-snaar.",
+      "question_text": "Toon dit aan.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2019-2/fig-p08-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van f = T en aflezen van de trillingstijd",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nIn 0,050 s zijn 4,25 trillingen te herkennen. Voor de trillingstijd geldt dan:\n0,050 1 1\nT = = 0,0118 s. De frequentie bedraagt f = = = 85 Hz (met\n4,25 T 0,0118\neen marge van 1 Hz)\n(Deze frequentie komt overeen met de frequentie van de grondtoon van de\nE-snaar.)\n1\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2019-2-q12",
+      "exam_id": "vwo-natuurkunde-2019-2",
+      "question_number": 12,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "beweging"
+      ],
+      "group_title": "Elektrische gitaar",
+      "intro_text": "Luc legt met een bewegingssensor ook de beweging van de E-snaar in de\nz-richting vast. Dit levert het meetresultaat zoals weergegeven in figuur 6.\nfiguur 6\n1,0\nu\n(mm)\n0,5\n0\n-0,5\n-1,0\n0 0,01 0,02 0,03 0,04 0,05\nt (s)",
+      "question_text": "Leg uit waarom een maximale waarde van de spanning optreedt op het\nmoment dat de snaar door de evenwichtsstand beweegt.\nHierna laat Luc de E-snaar alleen in de y-richting trillen en meet hij de\nspanning die het element levert. Het resultaat van deze meting in\nde y-richting is weergegeven in figuur 7.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2019-2/fig-p08-03.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de snelheid van de trillende snaar maximaal is in de evenwichtsstand",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat U ind ∝ t",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeelden van een antwoord:\nAls de (gemagnetiseerde) snaar door de evenwichtsstand beweegt, is de\nsnelheid en dus de fluxverandering per tijdseenheid het grootst.\nd Φ\nEr geldt: U ind ∝. Hieruit volgt dat de opgewekte spanning dan het\nd t\ngrootst is.\nd Φ\nd",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2019-2-q13",
+      "exam_id": "vwo-natuurkunde-2019-2",
+      "question_number": 13,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "flux"
+      ],
+      "group_title": "Elektrische gitaar",
+      "intro_text": "figuur 7\n100\nU\n(mV)\n50\n0\n-50\n-100\n0 0,01 0,02 0,03 0,04 0,05\nt (s)\nDe frequentie van de spanning bij trillen in de y-richting is 2 maal zo groot\nals de frequentie van de spanning bij trillen in de z-richting.",
+      "question_text": "Leg uit hoe dat komt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2019-2/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat bij één trilling in de z-richting de flux één keer groter en kleiner wordt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat bij één trilling in de y-richting de flux twee keer groter en kleiner wordt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht in het gevolg van deze verdubbeling voor de spanning",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nBij één trilling in de z-richting wordt de flux één keer groter en kleiner.\nBij één trilling in de y-richting wordt de flux twee keer groter en kleiner.\n(Het element reageert op fluxveranderingen.) Het element levert dus in één\ntrilling van de snaar twee trillingen in de spanning.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2019-2-q14",
+      "exam_id": "vwo-natuurkunde-2019-2",
+      "question_number": 14,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "golflengte",
+        "amplitude"
+      ],
+      "group_title": "Elektrische gitaar",
+      "intro_text": "In figuur 8 is een elektrische gitaar weergegeven. De snaren trillen tussen\nde brug en de topkam. Element 1 bevindt zich verder van de brug dan\nelement 2. Met behulp van een schakelaar kiest de gitarist welk element\nhij gebruikt. Figuur 8 staat vergroot op de uitwerkbijlage.\nfiguur 8\nDe klank die de elektrische gitaar geeft, is anders bij gebruik van\nelement 1 dan bij gebruik van element 2. Dit wordt veroorzaakt door een\nverschil in de sterkte van de boventonen. Dat komt doordat een element\nsommige boventonen niet (of nauwelijks) detecteert. Bij element 1 zijn dat\nandere boventonen dan bij element 2.",
+      "question_text": "Geef aan met behulp van de figuur op de uitwerkbijlage wat de laagste\nboventoon is die element 1 niet (of nauwelijks) detecteert. Licht je\nantwoord toe met een bepaling.\na tweede boventoon\nb derde boventoon\nc vierde boventoon\nd vijfde boventoon\ne zesde boventoon",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2019-2/fig-p09-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2019-2/worksheet-q14.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat er een knoop boven het element zal liggen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de verhouding tussen de afstand van het element tot de brug en de afstand van de brug tot de topkam bepaald moet worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling en consequente keuze",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nEen boventoon wordt niet (of nauwelijks) gedetecteerd als de amplitude van\nde snaar boven het element (nagenoeg) gelijk is aan 0. Er zal zich dan dus\neen knoop van de boventoon boven het element bevinden.\nDe afstand op de foto van element 1 tot aan de brug bedraagt 2,8 cm. De\nafstand van de brug tot de topkam bedraagt op de foto 11,3 cm.\nDe verhouding tussen deze twee waarden is 11,3 4,0.\n2,8 =\nEr bevinden zich bij de laagste boventoon die het element niet detecteert\ndus 4 halve golflengten op de snaar. Dus is het juiste antwoord: b derde\nboventoon.\nVraag Antwoord Scores\nElektronendiffractie",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2019-2-q15",
+      "exam_id": "vwo-natuurkunde-2019-2",
+      "question_number": 15,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "energie",
+        "kinetisch"
+      ],
+      "group_title": "Elektronendiffractie",
+      "intro_text": "G.P. Thomson toonde experimenteel elektronendiffractie aan. Hij liet zien\ndat er een interferentiepatroon ontstaat als elektronen op een stukje vaste\nstof geschoten worden. Hiermee toonde hij aan dat elektronen een\ngolfkarakter hebben. In 1937 ontving hij hiervoor de Nobelprijs.\nBob en Marly gaan het experiment van Thomson uitvoeren met een\nelektronendiffractiebuis. Zij willen daarmee de afstanden tussen de\natomen in grafiet bepalen. Zij gebruiken de opstelling die weergegeven is\nin figuur 1.\nfiguur 1\nstukje\ngloeikathode anode grafiet\nfosforscherm\n0 V 0-10 kV elektronen interferentieringen\nDe gloeikathode levert elektronen. Deze elektronen hebben een\nverwaarloosbare snelheid. De elektronen doorlopen een versnelspanning\ndie variabel is tot 10 kV. De elektronen gaan door het stukje grafiet,\nwaarna ze op een fosforscherm een interferentiepatroon geven. Dit\ninterferentiepatroon kan worden verklaard doordat de elektronen een\ngolfkarakter vertonen.\nVoor de debroglie-golflengte van de elektronen geldt:\nh\n= (1)\n2 emU\nHierin is:\n- h de constante van Planck;\n- e de lading van het elektron;\n- m de massa van het elektron;\n- U de versnelspanning.",
+      "question_text": "Leid formule (1) af.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2019-2/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat λ = = mv",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat 1 mv 2 = eU",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de afleiding",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nh h\nEr geldt: λ = = mv Bovendien geldt dat de toename in kinetische energie.\np\ngelijk is aan de afname van de elektrische energie. In formule: 1 mv 2 = eU.\n2\n2 eU\nOmschrijven levert: v =. Invullen in de eerste formule geeft de\nm\nh\ngevraagde formule: λ =.\n2 emU\nh h\np\n2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2019-2-q16",
+      "exam_id": "vwo-natuurkunde-2019-2",
+      "question_number": 16,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "elektron"
+      ],
+      "group_title": "Elektronendiffractie",
+      "intro_text": null,
+      "question_text": "Bereken de debroglie-golflengte van de elektronen nadat ze een\nversnelspanning van 5,0 kV hebben doorlopen.\nIn grafiet liggen de koolstofatomen in lagen op elkaar. In de afzonderlijke\nlagen liggen de koolstofatomen in regelmatige zeshoeken.\nHet effect van elektronendiffractie vindt plaats binnen één laag en niet\ntussen de lagen. In figuur 2 is één zo’n laag weergegeven.\nIn een laag liggen de atomen in evenwijdige lijnen. Aan deze lijnen vindt\nreflectie plaats, de zogenaamde Braggreflectie. De elektronengolven die\nterugkaatsen van de verschillende evenwijdige lijnen hebben een verschil\nin weglengte waardoor ze interfereren. Dit is schematisch weergegeven in\nfiguur 3.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "opzoeken van h, m en e",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: λ = 1,7 10 ⋅ - 11 m\nvoorbeeld van een berekening:\nh\nEr geldt: λ =.\n2 emU\n6,63 10 ⋅ - 34\nInvullen levert: λ = = 1,7 10 ⋅ - 11 m\n2 1,60 10 ⋅ ⋅ - 19 ⋅ 9,11 10 ⋅ - 31 ⋅ 5,0 10 ⋅ 3\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2019-2-q17",
+      "exam_id": "vwo-natuurkunde-2019-2",
+      "question_number": 17,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "golflengte",
+        "interferentie"
+      ],
+      "group_title": "Elektronendiffractie",
+      "intro_text": "figuur 2 figuur 3\nD\nα\nC\nA B\nd\nEr treedt constructieve interferentie op als:\n2 sin d = n met  n = 1,2,3,... (2)\nHierin is:\n- d de afstand tussen de roosterlijnen;\n- α de hoek waaronder de elektronenbundel de roosterlijn treft;\n- λ de debroglie-golflengte van de elektronen.\nFiguur 3 staat ook op de uitwerkbijlage.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Geef op de uitwerkbijlage het verschil in weglengte tussen de twee\nstralen aan.\n- Leid hiermee formule (2) af.\nIn figuur 4 zijn verschillende lijnen te zien waaraan reflectie plaats kan\nvinden. De afstanden tussen verschillende lijnen zijn aangegeven met\nd1 en d2.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2019-2/fig-p11-01.png",
+        "/exam-assets/vwo-natuurkunde-2019-2/fig-p11-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2019-2/worksheet-q17.png",
+      "rubric": [
+        {
+          "criterion": "aangeven van het verschil in weglengte in de figuur",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat ∆= s n λ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat sin α =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de afleiding",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- De dikke lijnen geven het verschil in weglengte aan:\n- Constructieve interferentie treedt op als het weglengteverschil gelijk is\naan een geheel aantal maal de golflengte: ∆= s n λ.\nAB 1 ∆ s\nEr geldt: sin α = = 2.\nBD d\nVoor het weglengteverschil geldt dan: ∆= s 2 sin. d α\nCombineren levert formule (2).\nAB\nBD",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2019-2-q18",
+      "exam_id": "vwo-natuurkunde-2019-2",
+      "question_number": 18,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "elektron"
+      ],
+      "group_title": "Elektronendiffractie",
+      "intro_text": "Bij een interferentiepatroon aan een monokristallijne laag grafiet (dat wil\nzeggen een laag die uit één kristal grafiet bestaat) ontstaat het patroon\nvan figuur 5 op het scherm van de elektronendiffractiebuis uit figuur 1.\nfiguur 4 figuur 5 figuur 6\nd2\nd1\nAls er in de diffractiebuis geen monokristallijne laag grafiet zit maar een\npolykristallijne laag (dat wil zeggen dat er vele kristallen kriskras door\nelkaar zitten), ziet het interferentiepatroon eruit als in figuur 6.",
+      "question_text": "Leg uit of de buitenste ring komt van interferentie aan lijnen met afstand\nd1 of met afstand d2.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2019-2/fig-p12-01.png",
+        "/exam-assets/vwo-natuurkunde-2019-2/fig-p12-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat voor de ringen geldt 2 sinα d = n λ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nOok voor de verschillende ringen geldt: 2 sin d α = n λ. Dus als λ hetzelfde\nblijft, is bij kleinere d de waarde van sinα groter. Dus is de hoek groter.\nDus hoort d1 bij de buitenste ring.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2019-2-q19",
+      "exam_id": "vwo-natuurkunde-2019-2",
+      "question_number": 19,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "elektron"
+      ],
+      "group_title": "Elektronendiffractie",
+      "intro_text": "Bob en Marly meten bij verschillende versnelspanningen de straal van de\nringen op het scherm.\nBij lage versnelspanningen verschijnen geen ringen op het scherm.\nDan is alleen de stip in het midden op het scherm te zien.",
+      "question_text": "Leg uit waarom bij lage versnelspanningen geen ringen verschijnen op het\nscherm.\nVan de metingen maken Bob en Marly een grafiek waarin ze de straal van\nbeide ringen uitzetten tegen de debroglie-golflengte van de elektronen.\nZie figuur 7.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de debroglie-golflengte groter wordt bij een lagere versnelspanning",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de debroglie-golflengte kleiner moet zijn dan 2d",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nBij lage versnelspanningen (krijgen de elektronen een lagere snelheid en)\nwordt de debroglie-golflengte te groot om interferentie te zien. De\ndebroglie-golflengte moet kleiner zijn dan 2d.\nOpmerkingen\n- Als de kandidaat voor het tweede scorepunt antwoordt: sinα wordt\ngroter dan 1, dit goed rekenen.\n- Als de kandidaat bij het tweede scorepunt antwoordt dat de debroglie-\ngolflengte in de orde van grootte moet zijn van de afstanden tussen de\nlijnen, dit goed rekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2019-2-q20",
+      "exam_id": "vwo-natuurkunde-2019-2",
+      "question_number": 20,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "elektron"
+      ],
+      "group_title": "Elektronendiffractie",
+      "intro_text": "figuur 7\n21\nr\n(10-3 m)\n19\n17\n15\n13\n11\n9\n7\n0\n0 1,2 1,3 1,4 1,5 1,6 1,7 1,8 1,9 2,0\nλ (10-11 m)\nVoor kleine afbuigingshoeken geldt bij benadering:\n2R\nr = n  (3)\nd\nHierin is:\n- r de straal van de ring op het scherm;\n- d de afstand tussen roostervlakken;\n- λ de debroglie-golflengte;\n- R de straal van de bol van de diffractiebuis (65 mm);\n- n = 1.\nFiguur 7 staat ook op de uitwerkbijlage.",
+      "question_text": "Bepaal met behulp van de figuur op de uitwerkbijlage zo nauwkeurig\nmogelijk de grootte van d voor de buitenste ring.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2019-2/fig-p13-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2019-2/worksheet-q20.png",
+      "rubric": [
+        {
+          "criterion": "tekenen van een lijn door de punten",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat voor de helling van de lijn geldt: helling = d",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "aflezen van de helling in de figuur op de uitwerkbijlage / aflezen van een punt op de lijn",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: d = 1,2 10 ⋅ - 10 m (met een marge van 0,2 10 ⋅ - 10 m )\nvoorbeeld van een bepaling:\nDoor de punten is een lijn te tekenen.\nDe helling van de lijn is gelijk aan 2 R.\nd\nVoor de bovenste lijn geldt dan:\n0,021 0,013 - 9 2 R\nhelling = = 1,05 10 ⋅ =.\n1,98 10 ⋅ - 11 - 1,22 10 ⋅ - 11 d\n2 65 10 ⋅ ⋅ - 3\nOmschrijven levert: d = = 1,2 10 ⋅ - 10 m.\n1,05 10 ⋅ 9\n2 R\nOpmerking\nAls de kandidaat een punt neemt dat niet op de lijn ligt, het derde scorepunt\nniet toekennen.\nVraag Antwoord Scores\nGamma-chirurgie",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2019-2-q21",
+      "exam_id": "vwo-natuurkunde-2019-2",
+      "question_number": 21,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "straling",
+        "verval",
+        "gamma"
+      ],
+      "group_title": "Gamma-chirurgie",
+      "intro_text": "Gamma-chirurgie (‘gamma knife radiosurgery’) figuur 1\nwordt toegepast voor de behandeling van\ntumoren die kleiner zijn dan ongeveer 3 cm\nen in een gebied van de hersenen liggen dat\nmoeilijk bereikbaar is tijdens een operatie.\nEr wordt gebruikgemaakt van -straling die\nsterk geconcentreerd kan worden op het\naangetaste gebied.\nTijdens de behandeling draagt de patiënt een\nspeciaal soort helm waarin cobalt-60-bronnen\ngeplaatst zijn. Zie figuur 1.\nCobalt-60 is een radioactieve stof die vervalt\nonder uitzending van - -straling en -straling.\nHet radioactieve verval van cobalt-60 kan op\ntwee manieren verlopen. Deze manieren zijn\nweergegeven in figuur 2, met 1 en 2.\nfiguur 2\nCo-60 1 β-\n(0,31 MeV)\nβ- (1,48 MeV)\n2 γ1\nγ2 (1,33 MeV)\nVerreweg de meeste deeltjes vervallen volgens manier 1.",
+      "question_text": "Geef de vervalvergelijking van dit verval.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2019-2/fig-p14-02.png",
+        "/exam-assets/vwo-natuurkunde-2019-2/fig-p14-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "elektron (en anti-neutrino) rechts van de pijl",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht in het vrijkomen van twee γ-fotonen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "nikkel-60 als vervalproduct mits verkregen via een kloppende reactievergelijking",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n60 Co → 60 Ni + e 0 + 2 γ 0 + ( ν )\n27 28 -1 0 e",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2019-2-q22",
+      "exam_id": "vwo-natuurkunde-2019-2",
+      "question_number": 22,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "foton",
+        "gamma"
+      ],
+      "group_title": "Gamma-chirurgie",
+      "intro_text": null,
+      "question_text": "Bereken de golflengte van γ. 2\nIn figuur 3 is de situatie van figuur 1 schematisch weergegeven.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van E = hc",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "fotonenergie in joule",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: λ = 9,32 10 ⋅ - 13 m\n2\nvoorbeeld van een berekening:\nVoor de energie van foton γ2 geldt: E γ = 1,33 MeV.\n2\nVoor de golflengte geldt:\nhc hc 6,626 10 ⋅ - 34 ⋅ 2,998 10 ⋅ 8\nE = → λ = = = 9,32 10 ⋅ - 13 m.\nγ 2 λ 2 E 1,33 1,602 10 ⋅ ⋅ - 13\n2 γ 2\nλ\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2019-2-q23",
+      "exam_id": "vwo-natuurkunde-2019-2",
+      "question_number": 23,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "straling",
+        "halveringstijd",
+        "activiteit"
+      ],
+      "group_title": "Gamma-chirurgie",
+      "intro_text": "figuur 3\nDe γ-straling vanuit de cobalt-bronnen wordt sterk geconcentreerd op het\ndeel van de hersenen waar zich een tumor bevindt. De gebruikte\ncobalt-bronnen hebben elk een activiteit van 1,1 TBq.",
+      "question_text": "Bereken de massa van het cobalt-60 in een bron.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2019-2/fig-p15-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van A = N",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "opzoeken van de halveringstijd van cobalt-60",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat m = Nm at",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: m = 2,6 10 ⋅ - 5 kg\nvoorbeeld van een berekening:\nHet aantal atoomkernen kan berekend worden met behulp van de activiteit:\nln 2 At 1\nA = N → N = 2.\nt 1 ln 2\n2\nVoor de halveringstijd van cobalt-60 geldt: t = 5,27 jr = 1,66 10 s. ⋅ 8\n1 2\nVoor het aantal atoomkernen geldt daarmee:\nAt 1 1,1 10 ⋅ 12 ⋅ 1,66 10 ⋅ 8\nN = 2 = = 2,64 10. ⋅ 20\nln 2 ln 2\nDe massa van het cobalt-60 in een bron kan berekend worden met de\natoommassa: m = Nm = 2,64 10 ⋅ 20 ⋅ 60 1,66 10 ⋅ ⋅ - 27 = 2,6 10 ⋅ - 5 kg.\nat\nln 2\nt 1\n2\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2019-2-q24",
+      "exam_id": "vwo-natuurkunde-2019-2",
+      "question_number": 24,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "straling",
+        "verval",
+        "foton"
+      ],
+      "group_title": "Gamma-chirurgie",
+      "intro_text": "Bij een bepaalde patiënt staat de opstelling zo afgesteld dat een\nbolvormige tumor met een diameter van 3,0 cm bestraald wordt.\nPer seconde worden door de tumor 3,5 · 109 γ-fotonparen geabsorbeerd.\nOm de tumor volledig te kunnen vernietigen is een stralingsdosis nodig\nvan 150 Gy. Hiertoe moet de patiënt gedurende een bepaalde tijd\nbestraald worden.",
+      "question_text": "Bereken deze tijd. Gebruik voor de tumor de eigenschappen van water.\nGa uit van het verval volgens manier 1 (van figuur 2).",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van m = ρ V",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van V = 4 π r 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de energie per verval gelijk is aan de optelling van de twee γ-foton-energieën",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van D = E",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: t = 1,5 10 s ⋅ 3 ( = 25 min )\nvoorbeeld van een berekening:\nVoor het volume van de bolvormige tumor geldt:\nV = 4 π r 3 = 4 π⋅ (0,015) 3 = 1,41 10 ⋅ - 5 m. 3\n3 3\nDe massa van de tumor bedraagt dan:\nm = ρ V = 0,998 10 ⋅ 3 ⋅ 1,41 10 ⋅ - 5 = 0,0141 kg.\nPer radioactief verval van cobalt-60 komen twee γ-fotonen vrij: een γ-foton\nmet een energie van 1,48 - 0,31 = 1,17 MeV en een γ-foton met een energie\nvan 1,33 MeV. Per verval komt er dus 2,50 MeV aan energie vrij in de\nvorm van γ-straling.\nDe hoeveelheid geabsorbeerde energie in de tumor in één seconde bedraagt:\nE = 3,5 10 ⋅ 9 ⋅ 2,50 1,602 10 ⋅ ⋅ - 13 = 1,40 10 ⋅ - 3 J.\nVoor de stralingsdosis in één seconde geldt dan:\nE 1,40 10 ⋅ - 3\nD = = = 0,0994 Gy.\nm 0,0141\nVoor de tijd die de patiënt bestraald moet worden, geldt dan:\n150 3\nt = = 1,5 10 s ⋅ ( = 25 min. )\n0,0994\n3\nm\nOpmerking\nAls de kandidaat voor water uitgaat van ρ = 1,0 10 kg m ⋅ 3 - 3, dit goed\nrekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2019-2-q25",
+      "exam_id": "vwo-natuurkunde-2019-2",
+      "question_number": 25,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "straling",
+        "verval",
+        "activiteit"
+      ],
+      "group_title": "Gamma-chirurgie",
+      "intro_text": "De cobalt-bronnen worden jaren achter elkaar gebruikt. Om in de loop van\ndie jaren een gelijke stralingsdosis te kunnen realiseren is het\nnoodzakelijk de bestralingstijd bij te stellen.",
+      "question_text": "Leg uit of deze bestralingstijd in de loop van de jaren langer of korter\nwordt.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht in een afname van de activiteit van de radioactieve bronnen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nVanwege het radioactieve verval van cobalt-60 zal de activiteit in de loop\nvan de tijd afnemen. (Dit betekent dat er minder energie zal worden\nuitgestraald door de bronnen en er dus ook minder energie zal worden\ngeabsorbeerd door de tumor.) Dit kan gecompenseerd worden door een\nlangere bestralingstijd.\n5 Aanleveren scores\nVerwerk de scores van alle kandidaten per examinator in de applicatie Wolf.\nAccordeer deze gegevens voor Cito uiterlijk op 24 juni.\neinde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": null
+}

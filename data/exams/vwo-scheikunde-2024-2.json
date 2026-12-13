@@ -1,0 +1,1012 @@
+{
+  "id": "vwo-scheikunde-2024-2",
+  "subject": "Scheikunde",
+  "year": 2024,
+  "period": 2,
+  "title": "VWO Scheikunde 2024 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 1.0,
+  "max_points": 65,
+  "source_url": "https://www.examenblad.nl/2024/vwo/vakken/exacte-vakken/scheikunde-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-scheikunde-2024-2-q01",
+      "exam_id": "vwo-scheikunde-2024-2",
+      "question_number": 1,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": "TCP en het aerotoxisch syndroom",
+      "intro_text": "Het aerotoxisch syndroom is een aandoening die in verband wordt\ngebracht met regelmatig vliegen. Een van de mogelijke oorzaken van\ndeze aandoening is verontreiniging van de lucht in het vliegtuig door\nminimale hoeveelheden tri-cresylfosfaat (TCP).\nTCP wordt toegevoegd aan de smeerolie van straalmotoren en kan via\nkleine lekkages in de lucht van het vliegtuig terechtkomen.\nIn figuur 1 is de reactievergelijking gegeven van de vorming van TCP uit\nonder andere cresol.\nfiguur 1\nDe reactie in figuur 1 is slechts een voorbeeld. Het gebruikte cresol is\nnamelijk een mengsel van drie structuurisomeren met dezelfde naam van\nde hoofdketen.",
+      "question_text": "Geef de systematische namen van deze drie structuurisomeren.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2024-2/fig-p02-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "benzenol/fenol/benzeen-1-ol",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "drie namen gegeven en de rest van de naamgeving",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- 2-methylbenzenol, 3-methylbenzenol en 4-methylbenzenol\n- 2-methylfenol, 3-methylfenol en 4-methylfenol\n- 2-methylbenzeen-1-ol, 3-methylbenzeen-1-ol en 4-methylbenzeen-1-ol",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-2-q02",
+      "exam_id": "vwo-scheikunde-2024-2",
+      "question_number": 2,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "asymmetrisch",
+        "spiegelbeeld"
+      ],
+      "group_title": "TCP en het aerotoxisch syndroom",
+      "intro_text": "Het fosforatoom in TCP heeft een 4-omringing. De ruimtelijke verdeling\nvan de atoombindingen rondom het fosforatoom is vergelijkbaar met die\nrondom een koolstofatoom met 4-omringing.",
+      "question_text": "Leg uit welke vorm van stereo-isomerie kan optreden bij TCP.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "In TCP kunnen drie verschillende cresol-isomeren zijn gebonden zodat vier verschillende groepen aanwezig zijn rondom het P-atoom / zodat het P-atoom asymmetrisch is.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "conclusie dat er sprake is van spiegelbeeldisomerie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nIn TCP kunnen drie verschillende cresol-isomeren zijn gebonden zodat vier\nverschillende groepen aanwezig zijn rondom het P-atoom / zodat het P-\natoom asymmetrisch is.\nEr is dan sprake van spiegelbeeldisomerie.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-2-q03",
+      "exam_id": "vwo-scheikunde-2024-2",
+      "question_number": 3,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "ester",
+        "structuurformule",
+        "hydrolyse"
+      ],
+      "group_title": "TCP en het aerotoxisch syndroom",
+      "intro_text": "Een mogelijke oorzaak van de aandoening is een verandering in een\nbelangrijk enzym in de lever. In de lever komt het enzym BChE voor, dat\neen rol speelt bij de hydrolyse van bepaalde esters.\nWanneer het lichaam TCP opneemt, wordt een van de isomeren van TCP\nin de lever omgezet tot stof A (zie figuur 2).\nVervolgens wordt in drie reacties een serine-eenheid van BChE omgezet\ntot een fosfoserine-eenheid. In het vervolg van deze opgave wordt de\nomgezette BChE aangeduid met BChE-P.\nfiguur 2\nReactie 2 begint met een aanval van de OH-groep van een serine-\neenheid op het fosforatoom in CBDP. Hierbij ontstaat onder meer stof X.",
+      "question_text": "Teken de structuurformule van stof X.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2024-2/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "de structuurformule van benzenol",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de CH2–OH-groep op plaats 2",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\nOpmerking\nDe volgende structuurformules goed rekenen:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-2-q04",
+      "exam_id": "vwo-scheikunde-2024-2",
+      "question_number": 4,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "ph",
+        "kb"
+      ],
+      "group_title": "TCP en het aerotoxisch syndroom",
+      "intro_text": "In een onderzoek kon de aanwezigheid van BChE-P in bloed worden\naangetoond. Men volgde hierbij de volgende stappen:\n1 afname van bloed bij gezonde mensen en bij mensen met klachten\n2 isolatie van BChE uit bloed waarin eventueel BChE-P voorkomt\n3 hydrolyse van BChE; hierbij worden korte peptideketens gevormd\nVan het mengsel van peptideketens afkomstig uit stap 3 werden\nvervolgens massaspectra gemaakt. Uit de resultaten kon worden\nopgemaakt dat de omzetting van de serine-eenheid uitsluitend\naantoonbaar is in peptideketen 1.\nPhe – Gly – Glu – Ser – Ala – Gly – Ala – Ala – Ser (peptideketen 1)\nIn de massaspectra van zowel gezonde mensen als patiënten is bij\nm/z = 794 een piek te zien die afkomstig is van peptideketen 1.\nBij de ionisatie in de massaspectrometer wordt een H+-ion afgesplitst van\nde ongeladen peptideketens die in stap 3 zijn gevormd.",
+      "question_text": "Leg uit met behulp van een berekening dat de piek bij m/z = 794 hoort bij\npeptideketen 1.\nGebruik hierbij gegevens uit de tabel op de uitwerkbijlage.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2024-2/worksheet-q04.png",
+      "rubric": [
+        {
+          "criterion": "de totale massa van de aminozuren en verwerking van de massa van het H+-ion",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de molecuulmassa van 8 moleculen water moet worden afgetrokken van de totale massa",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nDe totale massa van de 9 aminozuren is 939 (u). In de peptideketen is per\nkoppeling 1 molecuul H2O afgesplitst. De molecuulmassa van het gedeelte\nis dus 939 -  8 18,0 = 795 (u). De piek bij m/z = 794 ontstaat doordat bij de\nionisatie nog een H+-ion wordt afgesplitst.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-2-q05",
+      "exam_id": "vwo-scheikunde-2024-2",
+      "question_number": 5,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "structuurformule"
+      ],
+      "group_title": "TCP en het aerotoxisch syndroom",
+      "intro_text": null,
+      "question_text": "Teken de structuurformule van het gedeelte ~ Glu – Ser – Ala ~ waarin de\nserine-eenheid is omgezet tot een fosfoserine-eenheid.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "de peptidegroepen, inclusief de afgebroken peptidegroepen aan het begin en einde van de keten",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de fosfoserine-eenheid",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de restgroepen van Glu en Ala en het begin en einde van de peptideketen weergegeven, bijvoorbeeld met ~ en de rest van de structuurformule",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nVraag Antwoord Scores\nLignine: nuttig afval",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-2-q06",
+      "exam_id": "vwo-scheikunde-2024-2",
+      "question_number": 6,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "oh-"
+      ],
+      "group_title": "Lignine: nuttig afval",
+      "intro_text": "Hout bevat vooral de biopolymeren cellulose en lignine. Bij de isolatie van\ncellulose voor bijvoorbeeld papier, komt een grote hoeveelheid lignine vrij.\nDe stof lignine kent nog weinig toepassingen.\nIn hout komen ook andere biopolymeren voor, zoals glucomannan.\nGlucomannan is een polysacharide, opgebouwd uit (- D-glucose en\nD-mannose.\nDe structuur van een molecuul D-mannose is gelijk aan die van\n(- D-glucose, waarbij de stereochemie op C2 anders is.\nDe koppeling tussen beide monosachariden vindt uitsluitend plaats via de\nOH-groepen op C1 en C4.",
+      "question_text": "Teken de structuurformule van een gedeelte van een molecuul\nglucomannan. Dit gedeelte moet komen uit het midden van het molecuul\nen moet zijn ontstaan uit een molecuul D-mannose en een molecuul\n(- D-glucose.\n- Gebruik de notatie die ook in het informatieboek wordt gehanteerd.\n- Gebruik Binas-tabel 67F1 of ScienceData-tabel 13.1d.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "de structuur rondom C-2 van de mannose-eenheid",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de koppeling tussen beide monosachariden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de uiteinden weergegeven met ~ en de rest van de structuurformule en de stereochemie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-2-q07",
+      "exam_id": "vwo-scheikunde-2024-2",
+      "question_number": 7,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "polymeer",
+        "hydrolyse"
+      ],
+      "group_title": "Lignine: nuttig afval",
+      "intro_text": "Cellulose is een lineair ketenpolymeer van glucose. Cellulose kan door\nregelmatige stapeling van de ketens kristallijne gebieden vormen.\nLignine (zie figuur 1) bevindt zich tussen de ketens van cellulose in hout.\nfiguur 1",
+      "question_text": "Leg met behulp van figuur 1 uit of lignine ook kristallijne gebieden kan\nvormen.\nHet kraft-proces is het meest gebruikte proces om cellulose te verkrijgen\nuit hout. Het kraft-proces omvat enkele stappen.\nEerst wordt houtpulp wordt met water en chemicaliën verhit, zodat de\nlignine gedeeltelijk wordt gehydrolyseerd. Daarna wordt cellulose\nafgescheiden van het mengsel van lignine en chemicaliën. Ten slotte\nwordt de cellulose gedroogd en de chemicaliën worden deels\nteruggewonnen.\nDe benodigde warmte voor het drogen van cellulose wordt verkregen door\nde verbranding van de verkregen lignine. Hierbij wordt ook elektrische\nenergie opgewekt.\nHet kraft-proces voldoet aan een aantal uitgangspunten van de groene\nchemie.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2024-2/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de structuur uit figuur 1 onregelmatig is / een eigenschap op microniveau",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- Lignine is sterk vertakt. Hierdoor kan lignine geen kristallijne structuur\nvormen.\n- Lignine heeft geen regelmatige opbouw van gelijke monomeren.\nHierdoor kan lignine geen kristallijne structuur vormen.\n- In een kristallijn gebied liggen de polymeerketens netjes geordend.\nIn figuur 1 zijn geen gelijke polymeerketens herkenbaar, dus lignine\nkan geen kristallijne gebieden vormen.\nOpmerking\nHet volgende antwoord goed rekenen:\nLignine is een netwerkpolymeer. Doordat de koppelingen willekeurig zijn,\nkan lignine geen kristallijne structuur vormen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-2-q08",
+      "exam_id": "vwo-scheikunde-2024-2",
+      "question_number": 8,
+      "subject": "Scheikunde",
+      "topic": "Groene Chemie & Materialen",
+      "subtopics": [
+        "groene chemie",
+        "afval"
+      ],
+      "group_title": "Lignine: nuttig afval",
+      "intro_text": null,
+      "question_text": "Geef twee verschillende uitgangspunten van de groene chemie, waaraan\nhet kraft-proces voldoet.\nNoteer je antwoord als volgt:\nUitgangspunt … – toelichting: …\nUitgangspunt … – toelichting: …",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2024-2/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van juiste uitgangspunten zijn:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van juiste uitgangspunten zijn:\n- Uitgangspunt 1 (preventie): lignine-afval hoeft niet te worden\ngestort/geloosd.\n- Uitgangspunt 1 (preventie): de gebruikte chemicaliën worden\nteruggewonnen.\n- Uitgangspunt 1 (preventie): een groter deel van de biomassa wordt\nnuttig gebruikt.\n- Uitgangspunt 6 (energie-efficiënt ontwerpen): het afvalproduct lignine\nwordt nuttig gebruikt voor de opwekking van warmte/elektriciteit.\n- Uitgangspunt 7 (gebruik van hernieuwbare grondstoffen): er wordt\nbiomassa gebruikt voor de opwekking van energie.\nper uitgangspunt met juiste toelichting 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-2-q09",
+      "exam_id": "vwo-scheikunde-2024-2",
+      "question_number": 9,
+      "subject": "Scheikunde",
+      "topic": "Redox & Elektrochemie",
+      "subtopics": [
+        "halfreactie",
+        "elektrolyse"
+      ],
+      "group_title": "Lignine: nuttig afval",
+      "intro_text": "De lignine kan mogelijk ook worden toegepast in de elektrochemische\nproductie van waterstof. Deze verloopt efficiënter wanneer hierbij een\nhulpstof zoals lignine wordt gebruikt.\nIn een onderzoek naar deze toepassing van lignine hebben onderzoekers\ntwee afzonderlijke reacties uitgevoerd:\nstap 1 Biomassa wordt gemengd met een oplossing van het sterke zuur\nfosfomolybdeenzuur (H3PMo12O40 of H3POM).\nstap 2 Elektrolyse van het mengsel dat na enige tijd is ontstaan.\nDe opstelling en de optredende halfreacties zijn in figuur 2 schematisch\nweergegeven.\nfiguur 2\nBij elk experiment werd in stap 1 telkens 10 mL oplossing gebruikt waarin\nbij aanvang [POM3–] = 0,50 M.",
+      "question_text": "Bereken de massa fosfomolybdeenzuur die is gebruikt bij elk experiment.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "berekening van de chemische hoeveelheid fosfomolybdeenzuur in 10 mL",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de molaire massa van fosfomolybdeenzuur en omrekening naar de massa fosfomolybdeenzuur",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\nDe chemische hoeveelheid fosfomolybdeenzuur per 10 mL is\n10 10 × - 3  0,50 = 5,00 10 (mol). × - 3\nDe molaire massa van fosfomolybdeenzuur is 1825 (g mol ). - 1\nDe massa per experiment is 5,00 10 × - 3  1825 = 9,1 g.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-2-q10",
+      "exam_id": "vwo-scheikunde-2024-2",
+      "question_number": 10,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "reactiesnelheid",
+        "botsing",
+        "k"
+      ],
+      "group_title": "Lignine: nuttig afval",
+      "intro_text": "De invloed van de temperatuur op de reacties in stap 1 is onderzocht. In\nfiguur 3 zijn de resultaten weergegeven.\nfiguur 3",
+      "question_text": "Leg uit, aan de hand van het botsende-deeltjes-model, welk experiment\nbij de hoogste temperatuur is uitgevoerd.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2024-2/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat verschillen in reactiesnelheid kunnen worden afgeleid uit de steilheid van de grafieken / uit de omzettingsgraad van POM3– op gelijke momenten",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "verband tussen temperatuur en (effectieve) botsingen en consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nBij experiment 1 is de reactiesnelheid het hoogst, omdat op elk tijdstip de\nomzettingsgraad van POM3– het hoogst is / omdat de grafiek van\nexperiment 1 het steilst is.\nBij hogere temperatuur bewegen de deeltjes sneller, waardoor er meer\n(effectieve) botsingen zijn (dan bij lagere temperatuur). Hoe meer\nbotsingen per seconde, hoe hoger de reactiesnelheid.\nExperiment 1 is dus uitgevoerd bij de hoogste temperatuur.\nOpmerking\nAls de kandidaat moleculen in plaats van deeltjes noteert, dit niet\naanrekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-2-q11",
+      "exam_id": "vwo-scheikunde-2024-2",
+      "question_number": 11,
+      "subject": "Scheikunde",
+      "topic": "Analytische Chemie",
+      "subtopics": [
+        "chromatografie",
+        "retentietijd"
+      ],
+      "group_title": "Lignine: nuttig afval",
+      "intro_text": "In stap 1 en tijdens de elektrolyse ontstaan allerlei figuur 4\nnuttige afbraakproducten van lignine. Met behulp van\ngaschromatografie is onder andere de vorming van\nvanilline (zie figuur 4) bewezen. Een monster van de\naanwezige stoffen werd hiervoor in een polaire kolom\ningespoten met decaan als referentiestof.",
+      "question_text": "Leg uit of vanilline bij deze kolom een kleinere of een grotere retentietijd\nheeft dan decaan.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2024-2/fig-p06-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "een relevant verschil in de microstructuur van beide stoffen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequent verschil in adsorptie/hechting aan de stationaire fase",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nEen molecuul vanilline bevat (onder andere) een OH-groep. Het molecuul\nis hierdoor polair, terwijl een molecuul decaan (een koolwaterstof) apolair\nis. Het polaire vanilline zal beter adsorberen aan de polaire stationaire fase\nwaardoor de retentietijd van vanilline hoger zal zijn dan die van decaan.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-2-q12",
+      "exam_id": "vwo-scheikunde-2024-2",
+      "question_number": 12,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": "Lignine: nuttig afval",
+      "intro_text": "In een experiment werd een maximale ladingsoverdracht van 18 mmol\nelektronen per gram lignine bereikt. De lignine was afkomstig van droog\nnaaldhout met een gemiddeld ligninegehalte van 28 massa%.",
+      "question_text": "Bereken het volume in m3 waterstof dat op deze wijze kan worden\ngeproduceerd met behulp van 1,0 kg droog naaldhout.\nGeef de uitkomst in het juiste aantal significante cijfers.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "omrekening van de gegeven massa droog naaldhout naar de massa lignine",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekening naar de chemische hoeveelheid elektronen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekening naar de chemische hoeveelheid waterstof",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekening naar de massa waterstof en het volume in m3 waterstof",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "significantie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste berekening zijn:\n3 28 2\nIn 1,0 kg droog naaldhout bevindt zich 1,0 10 ×  = 2,80 10 (g) × lignine.\n10 2\nDe chemische hoeveelheid elektronen die hierbij worden overgedragen is\n2,8 10 × 2  18 10 × - 3 = 5,04 (mol).\nDe chemische hoeveelheid waterstof die hiermee kan worden geproduceerd\nis 5,04 = 2,52 (mol).\n2\nDe massa waterstof is 2,52  2,02 = 5,09 (g).\nDe dichtheid van waterstof is 8,2 10 × - 5  10 3 = 8,2 10 (kg m ). × - 2 - 3\n5,09 10  - 3\nHet volume waterstof is = 6,2 10 m. × - 2 3\n8,2 10 × - 2\nof\nVraag Antwoord Scores\n3 28 2\nIn 1,0 kg droog naaldhout bevindt zich 1,0 10 ×  = 2,80 10 (g) × lignine.\n10 2\nDe chemische hoeveelheid elektronen die hierbij worden overgedragen is\n2,8 10 × 2  18 10 × - 3 = 5,04 (mol).\nDe chemische hoeveelheid waterstof die hiermee kan worden geproduceerd\nis 5,04 = 2,52 (mol).\n2\nHet volume waterstof is 2,52  2,45 10 × - 2 = 6,2 10 (m ). × - 2 3\n- omrekening van de gegeven massa droog naaldhout naar de massa\nlignine 1\n- omrekening naar de chemische hoeveelheid elektronen (1p)\n- omrekening naar de chemische hoeveelheid waterstof (1p)\n- omrekening naar het volume in m3 waterstof (1p)\n- significantie (1p)\nOpmerking\nAls gebruik is gemaakt van de dichtheid bij T=273 K, dit niet aanrekenen.\nGeosmine",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-2-q13",
+      "exam_id": "vwo-scheikunde-2024-2",
+      "question_number": 13,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "structuurformule",
+        "isomeer",
+        "spiegelbeeld"
+      ],
+      "group_title": "Geosmine",
+      "intro_text": "Als na een langere periode van droogte in de zomer een regenbui valt,\nruik je buiten een karakteristieke geur. Deze geur wordt mede veroorzaakt\ndoor de stof geosmine. Geosmine wordt geproduceerd door bepaalde\nbacteriën in de bodem.\nIn figuur 1 zijn de volledige en de schematische structuurformule van\n(–)-geosmine weergegeven. Deze isomeer van geosmine is de enige\nstereo-isomeer die wordt gevormd door de bacteriën.\nfiguur 1\nIn het laboratorium is het spiegelbeeld van (–)-geosmine gesynthetiseerd.",
+      "question_text": "Teken de schematische structuurformule van het spiegelbeeld van\n(–)-geosmine.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2024-2/fig-p07-01.png",
+        "/exam-assets/vwo-scheikunde-2024-2/fig-p07-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "indien een van de volgende antwoorden is gegeven: 2",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "indien een van de volgende antwoorden is gegeven: 2\nindien een stereo-isomeer van geosmine is gegeven die geen spiegelbeeld is 1\nindien een structuurisomeer van geosmine is gegeven 0\nOpmerking\nAls een juiste volledige structuurformule is gegeven, dit niet aanrekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-2-q14",
+      "exam_id": "vwo-scheikunde-2024-2",
+      "question_number": 14,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "structuurformule"
+      ],
+      "group_title": "Geosmine",
+      "intro_text": "In het vervolg van deze opgave worden uitsluitend schematische\nstructuurformules gebruikt. In figuur 2 is de biosynthese van geosmine\nweergegeven. Een deeltje FPP wordt door één enzym in twee stappen\nomgezet tot een molecuul geosmine.\nfiguur 2\nIn stap 1 worden twee elektronenparen verplaatst waardoor het ion P2O7 4-\nwordt afgesplitst en zich ion A+ (C15H25 +) vormt. Vervolgens reageert A+\ndoor tot germacradienol. In de structuurformule van ion A+ bevindt zich\neen ring van 10 C-atomen met daarin twee dubbele bindingen.",
+      "question_text": "Teken de schematische structuurformule van ion A+. Je hoeft hierbij geen\nrekening te houden met stereo-isomerie.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "de ringstructuur van 10 C-atomen met de C–C en C=C-bindingen op de juiste plaats in de ring",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de pluslading op het juiste C-atoom en de rest van de structuurformule",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nindien als enige fout in de structuur een waterstofatoom is verplaatst, met\nals consequent gevolg dat een dubbele binding en/of de formele lading op\neen andere plaats terecht is gekomen 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-2-q15",
+      "exam_id": "vwo-scheikunde-2024-2",
+      "question_number": 15,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "structuurformule"
+      ],
+      "group_title": "Geosmine",
+      "intro_text": "Het mechanisme van stap 2 is lang onduidelijk geweest. Om hierover\nduidelijkheid te krijgen, is in germacradienol een H-atoom vervangen door\neen D-atoom (2H). Het enzym produceert dan geosmine-D.\nOnderzoeker Cane presenteerde een mechanisme waarbij het D-atoom\nmet elektronenpaar naar C3 wordt verplaatst (zie figuur 3).\nfiguur 3\nIn beide stappen in figuur 3 wordt zowel een H+-ion gebonden als weer\nafgesplitst. Bij de omzetting van germacradienol-D tot geosmine-D wordt\neen molecuul van stof X gevormd.",
+      "question_text": "Geef de systematische naam van stof X.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2024-2/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "stamnaam propaan",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "achtervoegsel -on",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "propanon\nindien als antwoord aceton is gegeven 1\nindien als antwoord de structuurformule van propanon is gegeven 1\nindien als antwoord C3H6O is gegeven 0",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-2-q16",
+      "exam_id": "vwo-scheikunde-2024-2",
+      "question_number": 16,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "kb"
+      ],
+      "group_title": "Geosmine",
+      "intro_text": "Dit mechanisme was volgens een ander wetenschappelijk team onder\nleiding van Boland niet juist. Zij stelden een ander mechanisme voor,\nwaarin het D-atoom naar de linker zesring wordt verplaatst in plaats van\nnaar de rechter.\nMassaspectrometrie gaf uiteindelijk uitsluitsel welk mechanisme het best\npast bij de vorming van geosmine-D.\nIn figuur 4 zijn de twee manieren weergegeven hoe het geosmine-D, dat\nvolgens Cane wordt gevormd, na ionisatie fragmenteert in de\nmassaspectrometer.\nBij fragmentatie 1 worden in de linker ring twee C–C-bindingen verbroken.\nHierbij worden pent-1-een en fragment-ion Y+ gevormd.\nBij fragmentatie 2 worden op een vergelijkbare manier ook twee\nC–C-bindingen verbroken, maar dan in de rechter ring.\nfiguur 4\nBeide manieren van fragmenteren treden op.",
+      "question_text": "Teken de schematische structuurformule van het neutrale deeltje dat\nwordt afgesplitst bij fragmentatie 2.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2024-2/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "een schematische structuurformule met een stam van vier koolstofatomen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "in de structuurformule de C=C-binding tussen C1 en C2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "in de structuurformule het deuteriumatoom gebonden aan C1/C4",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\nindien als antwoord C4H7D is gegeven 1\nOpmerking\nWanneer de juiste volledige structuurformule is gegeven, dit niet\naanrekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-2-q17",
+      "exam_id": "vwo-scheikunde-2024-2",
+      "question_number": 17,
+      "subject": "Scheikunde",
+      "topic": "Analytische Chemie",
+      "subtopics": [
+        "massaspectrum",
+        "piek",
+        "m/z"
+      ],
+      "group_title": "Geosmine",
+      "intro_text": "Het massaspectrum van geosmine-D is weergegeven in figuur 5.\nfiguur 5\nHet fragment-ion Z+ is verantwoordelijk voor de piek bij m/z = 126 in het\nmassaspectrum.",
+      "question_text": "Leg uit dat het massaspectrum een aanwijzing geeft dat het mechanisme\nvoorgesteld door Boland niet juist kan zijn.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2024-2/fig-p09-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Volgens Boland zou fragment-ion Y+ geen D-atoom bevatten / zou fragment-ion Y+ een piek veroorzaken bij m/z = 112.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Bij m/z= 113 zou geen piek in het massaspectrum aanwezig moeten zijn, terwijl daar een grote piek zichtbaar is.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\nVolgens Boland zou in fragment-ion Y+ geen D-atoom aanwezig zijn / zou\nfragment-ion Y+ een piek veroorzaken bij m/z = 112.\nEr zou dan geen piek zichtbaar moeten zijn bij m/z = 113, terwijl daar een\ngrote piek zichtbaar is.\nof\nVolgens Boland zou in fragment-ion Z+ een D-atoom aanwezig zijn / zou\nfragment-ion Z+ een piek veroorzaken bij m/z = 127.\nBij deze m/z-waarde is slechts een kleine piek zichtbaar.\n- Volgens Boland zou fragment-ion Z+ een D-atoom bevatten / zou\nfragment-ion Z+ een piek veroorzaken bij m/z = 127. 1\n- Bij deze m/z-waarde is slechts een kleine piek zichtbaar. (1p)\nOpmerking\nEen antwoord als het volgende goed rekenen:\nVolgens Cane zou fragment-ion Y+ een D-atoom bevatten / zou fragment-\nion Y+ een piek veroorzaken bij m/z = 113. Bij deze m/z-waarde is een grote\npiek zichtbaar.\nVraag Antwoord Scores\nDistikstoftetraoxide",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-2-q18",
+      "exam_id": "vwo-scheikunde-2024-2",
+      "question_number": 18,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k",
+        "reactiewarmte"
+      ],
+      "group_title": "Distikstoftetraoxide",
+      "intro_text": "Distikstoftetraoxide (N2O4) is een sterke oxidator, die onder andere wordt\ngebruikt in raketmotoren. N2O4 ontstaat als bijproduct bij de productie van\nsalpeterzuur (HNO3). Door de toegenomen vraag naar N2O4 wordt\nonderzoek gedaan of het mogelijk is om salpeterzuurfabrieken om te\nbouwen naar N2O4-fabrieken.\nOp basis van het onderzoek werd een aangepast proces voorgesteld met\ntwee reactoren. In reactor 1 (R1) reageert ammoniak met een overmaat\nzuurstof tot stikstofmono-oxide en waterdamp.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Geef de vergelijking van de reactie die verloopt in R1.\n- Bereken de reactiewarmte van deze reactie in joule per mol\nammoniak.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juist antwoord zijn:",
+          "points": 4,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n4 NH3 + 5 O2  4 NO + 6 H2O\n6 5 5 - 1\n(0,459 + 0,913 -  2,42) 10 × =- 2,26 10 (J mol ) ×\n4\nof\n4 NH3 + 5 O2  4 NO + 6 H2O\n- E + E =- -  0,459 10 × 5 \nbegin eind  \n  5  6 5  5 - 1\n+  0,913 10 × + - ( 2,42 10 ) ×  =- 2,26 10 (J mol ) ×\n 4 \n- links van de pijl uitsluitend NH3 en O2 (1p)\n- rechts van de pijl uitsluitend NO en H2O en de elementbalans (1p)\n- absolute waardes van de vormingswarmtes en verwerking van de\ncoëfficiënten 1\n- rest van de berekening (1p)\nOpmerking\nDe volgende berekening goed rekenen:\n0,459 + 0,913 - 1,5  2,42 =- 2,26 10 (J mol ) × 5 - 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-2-q19",
+      "exam_id": "vwo-scheikunde-2024-2",
+      "question_number": 19,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "evenwicht",
+        "k",
+        "exotherm"
+      ],
+      "group_title": "Distikstoftetraoxide",
+      "intro_text": "Het gasmengsel afkomstig uit R1 wordt in scheidingsruimte 1 (S1)\ngebracht, waar water volledig wordt afgescheiden. Het gevormde\nstikstofmono-oxide reageert vervolgens in reactor 2 (R2) met zuurstof tot\nstikstofdioxide, waarbij zich twee evenwichten instellen.\n2 NO (g) + O2 (g)  2 NO2 (g) (evenwicht 1)\n2 NO2 (g)  N2O4 (g) (evenwicht 2)\nDe reactie naar rechts is voor beide evenwichten in R2 exotherm.\nOnderdeel van het onderzoek was de vraag hoe het rendement van de\nproductie van N2O4 kan worden verhoogd door de druk en de temperatuur\nin R2 te variëren.",
+      "question_text": "Noteer in de tabel op de uitwerkbijlage hoe de ligging van elk evenwicht\nwordt beïnvloed als de druk en/of de temperatuur wordt verhoogd.\n- Noteer ‘links’ als de reactie naar links wordt bevorderd.\n- Noteer ‘rechts’ als de reactie naar rechts wordt bevorderd.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2024-2/worksheet-q19.png",
+      "rubric": [
+        {
+          "criterion": "de invloed van de druk",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de invloed van de temperatuur",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "evenwicht hogere temperatuur hogere druk\n1 links rechts\n2 links rechts\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-2-q20",
+      "exam_id": "vwo-scheikunde-2024-2",
+      "question_number": 20,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "kb"
+      ],
+      "group_title": "Distikstoftetraoxide",
+      "intro_text": "De uitstroom van R2 wordt in een scheidingsruimte gebracht, waar N2O4\nin vloeibare vorm wordt afgescheiden van de rest van het gasmengsel.\nDe onderzoekers hebben op basis van het onderzoek een mogelijk\nblokschema voorgesteld van een N2O4-fabriek.",
+      "question_text": "Maak op de uitwerkbijlage het voorgestelde blokschema compleet.\nNeem aan dat in de uitstroom van R2 geen zuurstof meer aanwezig is.\n- Teken ontbrekende reactoren en scheidingsruimtes.\n- Teken ontbrekende pijlen en noteer ontbrekende stoffen bij alle pijlen.\nHoud hierbij rekening met hergebruik van stoffen.\n- Neem aan dat bij het proces behalve water geen afval vrijkomt.\nN2O4 kan in een raketmotor worden figuur\ngebruikt als oxidator. De brandstof is\nhierbij bijvoorbeeld monomethyl-\nhydrazine (MMH, zie de figuur).",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2024-2/fig-p11-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2024-2/worksheet-q20.png",
+      "rubric": [
+        {
+          "criterion": "S1 aansluitend op R1, en de doorgaande stofstromen van NO en NO2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de recycle van NO en NO2 van S2 naar (de instroom van) R2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de stofstromen van H2O en O2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "R2 aansluitend op S1, en S2 aansluitend op R2, en de stofstroom van N2O4",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nOpmerking\nAls NO ontbreekt zowel in de stofstroom van R2 naar S2 als in de recycle\nvan S2 naar R2, dit slechts eenmaal aanrekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-2-q21",
+      "exam_id": "vwo-scheikunde-2024-2",
+      "question_number": 21,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": "Distikstoftetraoxide",
+      "intro_text": "MMH en N2O4 vormen een zogeheten ‘hypergool mengsel’. Dat is een\nmengsel dat spontaan ontbrandt als de stoffen worden gemengd.\nOnderzoek heeft uitgewezen dat er bij contact tussen MMH en N2O4 twee\nreacties verlopen.\nEerst verloopt een ontstekingsreactie (reactie 1) die genoeg energie\nlevert, zodat de uiteindelijke verbrandingsreactie (reactie 2) kan starten.\nIn reactie 2 worden MMH en N2O4 omgezet tot stikstof, koolstofdioxide en\nwaterdamp.",
+      "question_text": "Geef de vergelijking van reactie 2. Gebruik hierbij molecuulformules.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2024-2/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "links van de pijl CN2H6 en N2O4",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "rechts van de pijl N2 en CO2 en H2O",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de elementbalans bij uitsluitend de juiste formules links en rechts van de pijl",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "4 CN2H6 + 5 N2O4  9 N2 + 4 CO2 + 12 H2O\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-2-q22",
+      "exam_id": "vwo-scheikunde-2024-2",
+      "question_number": 22,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "kb"
+      ],
+      "group_title": "Distikstoftetraoxide",
+      "intro_text": "Op de uitwerkbijlage zijn twee energiediagrammen onvolledig\nweergegeven: een voor de ontstekingsreactie (reactie 1) en een voor de\nuiteindelijke verbrandingsreactie (reactie 2). Beide energiediagrammen\nzijn op dezelfde schaal weergegeven.",
+      "question_text": "Maak op de uitwerkbijlage beide energiediagrammen compleet met de\nenergieniveaus van de geactiveerde toestanden en van de\nreactieproducten. Je hoeft geen bijschriften te vermelden.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2024-2/worksheet-q22.png",
+      "rubric": [
+        {
+          "criterion": "in beide energiediagrammen een exotherme reactie weergegeven",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de geactiveerde toestand voor de ontstekingsreactie lager dan die van de verbranding",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-2-q23",
+      "exam_id": "vwo-scheikunde-2024-2",
+      "question_number": 23,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": "Distikstoftetraoxide",
+      "intro_text": "Bij onderzoek in de jaren 60 naar de ontstekingsreactie is de reactie\ntussen MMH en N2O4 onderzocht bij zeer lage temperaturen.\nMMH is vloeibaar bij de gebruikte temperaturen terwijl N2O4 vast is.\nHet smeltpunt van MMH is –52 °C.",
+      "question_text": "Leg uit tussen welke temperatuurgrenzen dit onderzoek heeft\nplaatsgevonden. Noteer je antwoord als volgt: … K ≤ temperatuur ≤ … K.\nGebruik Binas-tabel 42A of ScienceData-tabel 8.3a.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "omrekening van celsius naar kelvin",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "vergelijking met gegevens van N2O4 en consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\nHet smeltpunt van MMH is (273 – 52 =) 221 K.\nHet smeltpunt van N2O4 is 264 K.\nHet onderzoek is uitgevoerd bij een temperatuur 221 K ≤ T ≤ 264 K.\nOpmerking\nHet volgende antwoord goed rekenen:\nHet smeltpunt van MMH is –52 °C.\nHet smeltpunt van N2O4 is (273 – 264 =) –9 °C.\nHet onderzoek is uitgevoerd bij een temperatuur –52 °C ≤ T ≤ –9 °C.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-2-q24",
+      "exam_id": "vwo-scheikunde-2024-2",
+      "question_number": 24,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "kb"
+      ],
+      "group_title": "Distikstoftetraoxide",
+      "intro_text": "Let op: de laatste vragen van dit examen staan op de volgende pagina.\nUit dit onderzoek volgde dat meerdere isomeren van N2O4 in het mengsel\naanwezig waren en dat een van deze isomeren, ONONO2 betrokken was\nbij de ontstekingsreactie.\nDoor de koeling vonden vervolgreacties niet plaats en was men in staat\nde reactieproducten van de ontstekingsreactie te onderzoeken.\nOp de uitwerkbijlage is het ONONO2-isomeer weergegeven samen met\nhet MMH-molecuul waarmee het reageert. Verder zijn de reactieproducten\nvan de ontstekingsreactie gegeven.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Teken op de uitwerkbijlage links van de pijl de ontbrekende niet-\nbindende elektronenparen. Geef ook formele ladingen aan.\n- Geef met pijlen weer hoe elektronenparen worden verplaatst tijdens\nde reactie.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2024-2/worksheet-q24.png",
+      "rubric": [
+        {
+          "criterion": "de niet-bindende elektronenparen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de formele ladingen consequent",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de pijlen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2024-2-q25",
+      "exam_id": "vwo-scheikunde-2024-2",
+      "question_number": 25,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "ph"
+      ],
+      "group_title": "Distikstoftetraoxide",
+      "intro_text": "In 1975 is er bijna een ongeluk gebeurd met een Apollo-ruimtevaartuig.\nTijdens de terugkeer in de dampkring werd een luchtinlaat geopend,\nwaardoor N2O4 in de cabine terechtkwam. De drie aanwezige astronauten\nkonden op tijd een zuurstofmasker opzetten.\nBij het incident is ongeveer 11 gram N2O4 in de cabine met een volume\nvan 5,9 m3 terechtgekomen. Gehaltes van N2O4 boven de waarde\n300 volume-ppm worden als levensgevaarlijk beschouwd.\nHet molair volume van een gas is 2,39·10–2 m3 mol–1.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Bereken het gehalte N2O4 in de cabine in volume-ppm.\nGeef de uitkomst in het juiste aantal significante cijfers.\n- Geef aan of het gehalte boven de grens van levensgevaar is\ngekomen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2024-2/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "omrekening van de gegeven massa N2O4 naar de chemische hoeveelheid",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekening naar het volume N2O4",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekening naar het gehalte in volume-ppm en consequente conclusie",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "significantie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\n11 - 1\nEr was = 1,20 10 (mol) × N2O4 ontsnapt.\n92,0\nDat is 1,20 10 × - 1  2,39 10 × - 2 = 2,86 10 (m ). × - 3 3\n2,86 10 × - 3\nHet gehalte is  10 6 = 4,8 10 (volume-ppm). × 2\n5,9\nHet maximaal toelaatbare gehalte is 300 volume-ppm, dus de situatie was\nlevensgevaarlijk.\n5 Aanleveren scores\nVerwerk de scores van alle kandidaten per examinator in de applicatie Wolf.\nAccordeer deze gegevens voor Cito uiterlijk op 26 juni.\n6 Bronvermeldingen\nLignine: nuttig afval, figuur 3\nHyeonmyeong Oh e.a., Phosphomolybdic Acid as a Catalyst for Oxidative Valorization of Biomass\nand Its Application as an Alternative Electron Source, ACS Catalysis, 2020, 10, 2060-2068\nAlle overige figuren: Stichting Cito Instituut voor Toetsontwikkeling, 2024\neinde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": null
+}

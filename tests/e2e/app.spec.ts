@@ -217,7 +217,11 @@ test.describe('VWO Examenblad Oefenplatform — Full E2E & Dual A4 PDF Suite', (
 
     // C. Nederlands split-screen ExamContext with paragraph/line gutter numbers
     await page.getByRole('button', { name: 'Nederlands', exact: true }).click();
-    await page.locator('[data-testid^="question-card-"]').first().click();
+    await page
+      .locator('[data-testid^="question-card-"]')
+      .filter({ hasText: 'Met brontekst' })
+      .first()
+      .click();
     const contextPane = page.getByTestId('language-context-pane');
     await expect(contextPane).toBeVisible();
     await expect(contextPane.getByText('[1]', { exact: true }).first()).toBeVisible();

@@ -23,7 +23,9 @@ import {
 } from '@/lib/progressStorage';
 import {
   InsufficientQuestionsError,
+  formatTopicOptionLabel,
   generateExam,
+  getTopicStatsForSubject,
 } from '@/lib/questionBank';
 import { IS_STATIC_EXPORT, withBasePath } from '@/lib/staticConfig';
 import { cn } from '@/lib/utils';
@@ -31,6 +33,7 @@ import {
   Exam,
   ExamGeneratorConfig,
   GeneratedExam,
+  QuestionSortOrder,
   SUBJECTS,
   SUBJECT_TOPICS,
   Subject,
@@ -42,7 +45,8 @@ export interface ExamGeneratorViewProps {
 
 export function ExamGeneratorView({ exams }: ExamGeneratorViewProps) {
   const [subject, setSubject] = useState<Subject>('Natuurkunde');
-  const [mode, setMode] = useState<'balanced' | 'custom'>('balanced');
+  const [mode, setMode] = useState<'balanced' | 'custom' | 'topic_practice'>('balanced');
+  const [sortOrder, setSortOrder] = useState<'year_desc' | 'year_asc'>('year_desc');
   const [selectedTopics, setSelectedTopics] = useState<string[]>([
     ...SUBJECT_TOPICS['Natuurkunde'],
   ]);
@@ -63,11 +67,18 @@ export function ExamGeneratorView({ exams }: ExamGeneratorViewProps) {
   }, []);
 
   useEffect(() => {
-    setSelectedTopics([...SUBJECT_TOPICS[subject]]);
+    const topics = SUBJECT_TOPICS[subject];
+    setSelectedTopics(
+      mode === 'topic_practice' ? (topics.length > 0 ? [topics[0]] : []) : [...topics]
+    );
     setErrorMsg(null);
-  }, [subject]);
+  }, [subject, mode]);
 
   const subjectTopics = useMemo(() => SUBJECT_TOPICS[subject], [subject]);
+  const topicStats = useMemo(
+    () => getTopicStatsForSubject(exams, subject),
+    [exams, subject]
+  );
 
   const toggleTopic = (topic: string) => {
     setSelectedTopics((prev) =>
@@ -80,13 +91,15 @@ export function ExamGeneratorView({ exams }: ExamGeneratorViewProps) {
     setErrorMsg(null);
     setPdfError(null);
 
-    if (mode === 'custom' && selectedTopics.length === 0) {
-      setErrorMsg('Selecteer minimaal één domein voor een aangepaste toets.');
+    if ((mode === 'custom' || mode === 'topic_practice') && selectedTopics.length === 0) {
+      setErrorMsg('Selecteer minimaal één domein voor deze toets.');
       return;
     }
 
     const parsedTargetPoints =
-      targetPointsInput.trim() !== '' ? Number(targetPointsInput) : null;
+      mode !== 'topic_practice' && targetPointsInput.trim() !== ''
+        ? Number(targetPointsInput)
+        : null;
 
     if (
       parsedTargetPoints !== null &&
@@ -101,10 +114,16 @@ export function ExamGeneratorView({ exams }: ExamGeneratorViewProps) {
       mode,
       topics: mode === 'balanced' ? [...subjectTopics] : selectedTopics,
       difficulty_range: [Math.min(minDiff, maxDiff), Math.max(minDiff, maxDiff)],
-      target_question_count: Math.min(40, Math.max(1, Math.round(targetCount || 10))),
+      target_question_count:
+        mode === 'topic_practice'
+          ? null
+          : Math.min(40, Math.max(1, Math.round(targetCount || 10))),
       target_points:
         parsedTargetPoints !== null ? Math.round(parsedTargetPoints) : null,
       exclude_completed: excludeCompleted,
+      ...(mode === 'topic_practice'
+        ? { sort_order: sortOrder as QuestionSortOrder }
+        : {}),
     };
 
     try {
@@ -221,7 +240,7 @@ export function ExamGeneratorView({ exams }: ExamGeneratorViewProps) {
             <span className="mb-1.5 block text-xs font-semibold uppercase tracking-wide text-[var(--text-secondary)]">
               Samenstellingsmodus
             </span>
-            <div className="grid grid-cols-2 gap-2">
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
               <button
                 type="button"
                 onClick={() => setMode('balanced')}
@@ -246,10 +265,23 @@ export function ExamGeneratorView({ exams }: ExamGeneratorViewProps) {
               >
                 Zelf domeinen kiezen
               </button>
+              <button
+                type="button"
+                data-testid="mode-topic-practice-btn"
+                onClick={() => setMode('topic_practice')}
+                className={cn(
+                  'rounded-lg border px-3 py-2 text-xs font-semibold transition',
+                  mode === 'topic_practice'
+                    ? 'border-[var(--accent-primary)] bg-[var(--accent-primary)] text-white'
+                    : 'border-[var(--border-color)] bg-[var(--bg-page)] text-[var(--text-primary)]'
+                )}
+              >
+                Alle onderwerpvragen (op jaar)
+              </button>
             </div>
           </div>
 
-          {mode === 'custom' && (
+          {(mode === 'custom' || mode === 'topic_practice') && (
             <div>
               <div className="mb-1.5 flex items-center justify-between">
                 <span className="text-xs font-semibold uppercase tracking-wide text-[var(--text-secondary)]">
@@ -283,7 +315,7 @@ export function ExamGeneratorView({ exams }: ExamGeneratorViewProps) {
                       onChange={() => toggleTopic(topic)}
                       className="h-4 w-4 accent-[var(--accent-primary)]"
                     />
-                    <span>{topic}</span>
+                    <span>{formatTopicOptionLabel(topic, topicStats.get(topic))}</span>
                   </label>
                 ))}
               </div>
@@ -328,43 +360,73 @@ export function ExamGeneratorView({ exams }: ExamGeneratorViewProps) {
             </div>
           </div>
 
-          {/* Question count & optional target points */}
-          <div className="grid grid-cols-2 gap-3">
-            <div>
-              <label
-                htmlFor="gen-count"
-                className="mb-1 block text-xs font-semibold uppercase tracking-wide text-[var(--text-secondary)]"
+          {/* Question count & optional target points OR uncapped topic_practice sort */}
+          {mode === 'topic_practice' ? (
+            <div className="space-y-3">
+              <div
+                data-testid="uncapped-limit-notice"
+                className="rounded-lg border border-[var(--accent-primary)]/30 bg-[var(--accent-soft)] px-3 py-2.5 text-xs font-semibold text-[var(--accent-primary)]"
               >
-                Aantal vragen (max 40)
-              </label>
-              <input
-                id="gen-count"
-                type="number"
-                min={1}
-                max={40}
-                value={targetCount}
-                onChange={(e) => setTargetCount(Number(e.target.value))}
-                className="w-full rounded-lg border border-[var(--border-color)] bg-[var(--bg-page)] px-3 py-2 text-sm text-[var(--text-primary)]"
-              />
+                Alle beschikbare vragen (geen limiet) — gesorteerd op examenjaar.
+              </div>
+              <div>
+                <label
+                  htmlFor="gen-sort-order"
+                  className="mb-1 block text-xs font-semibold uppercase tracking-wide text-[var(--text-secondary)]"
+                >
+                  Jaarsortering
+                </label>
+                <select
+                  id="gen-sort-order"
+                  value={sortOrder}
+                  onChange={(e) =>
+                    setSortOrder(e.target.value as 'year_desc' | 'year_asc')
+                  }
+                  className="w-full rounded-lg border border-[var(--border-color)] bg-[var(--bg-page)] px-3 py-2 text-sm text-[var(--text-primary)]"
+                >
+                  <option value="year_desc">Nieuwste jaar eerst</option>
+                  <option value="year_asc">Oudste jaar eerst</option>
+                </select>
+              </div>
             </div>
-            <div>
-              <label
-                htmlFor="gen-points"
-                className="mb-1 block text-xs font-semibold uppercase tracking-wide text-[var(--text-secondary)]"
-              >
-                Max. punten (optioneel)
-              </label>
-              <input
-                id="gen-points"
-                type="number"
-                min={1}
-                placeholder="Bijv. 45"
-                value={targetPointsInput}
-                onChange={(e) => setTargetPointsInput(e.target.value)}
-                className="w-full rounded-lg border border-[var(--border-color)] bg-[var(--bg-page)] px-3 py-2 text-sm text-[var(--text-primary)]"
-              />
+          ) : (
+            <div className="grid grid-cols-2 gap-3">
+              <div>
+                <label
+                  htmlFor="gen-count"
+                  className="mb-1 block text-xs font-semibold uppercase tracking-wide text-[var(--text-secondary)]"
+                >
+                  Aantal vragen (max 40)
+                </label>
+                <input
+                  id="gen-count"
+                  type="number"
+                  min={1}
+                  max={40}
+                  value={targetCount}
+                  onChange={(e) => setTargetCount(Number(e.target.value))}
+                  className="w-full rounded-lg border border-[var(--border-color)] bg-[var(--bg-page)] px-3 py-2 text-sm text-[var(--text-primary)]"
+                />
+              </div>
+              <div>
+                <label
+                  htmlFor="gen-points"
+                  className="mb-1 block text-xs font-semibold uppercase tracking-wide text-[var(--text-secondary)]"
+                >
+                  Max. punten (optioneel)
+                </label>
+                <input
+                  id="gen-points"
+                  type="number"
+                  min={1}
+                  placeholder="Bijv. 45"
+                  value={targetPointsInput}
+                  onChange={(e) => setTargetPointsInput(e.target.value)}
+                  className="w-full rounded-lg border border-[var(--border-color)] bg-[var(--bg-page)] px-3 py-2 text-sm text-[var(--text-primary)]"
+                />
+              </div>
             </div>
-          </div>
+          )}
 
           <label className="flex cursor-pointer items-center gap-2 rounded-lg border border-[var(--border-color)] bg-[var(--bg-page)] px-3 py-2.5 text-sm text-[var(--text-primary)]">
             <input
@@ -592,7 +654,7 @@ export function ExamGeneratorView({ exams }: ExamGeneratorViewProps) {
                         Vraag {q.display_number} ({q.max_points}p) &bull; {q.topic}
                       </span>
                       <span className="text-[var(--text-secondary)]">
-                        Bron: {q.exam_title} (orig. vraag {q.question_number}) &bull; Niveau {q.difficulty_level}/10
+                        {q.year} tv{q.period} &bull; Bron: {q.exam_title} (orig. vraag {q.question_number}) &bull; Niveau {q.difficulty_level}/10
                       </span>
                     </div>
                     <div className="text-sm text-[var(--text-primary)]">

@@ -1,0 +1,791 @@
+{
+  "id": "vwo-wiskunde-b-2021-1",
+  "subject": "Wiskunde B",
+  "year": 2021,
+  "period": 1,
+  "title": "VWO Wiskunde B 2021 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 1.5,
+  "max_points": 74,
+  "source_url": "https://www.examenblad.nl/2021/vwo/vakken/exacte-vakken/wiskunde-b-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-b-2021-1-q01",
+      "exam_id": "vwo-wiskunde-b-2021-1",
+      "question_number": 1,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek"
+      ],
+      "group_title": "Parabool en twee lijnen",
+      "intro_text": "De functie f wordt gegeven door f x ( ) = x - x. 2\nHet punt T 1, 1  is de top van de grafiek van f.\n2 4\nDe lijn l is de raaklijn aan de grafiek van f in de oorsprong.\nDe lijn m staat loodrecht op lijn l en gaat door T.\nV is het vlakdeel dat wordt ingesloten door lijn m en de grafiek van f.\nZie de figuur.\nfiguur",
+      "question_text": "Bereken exact de oppervlakte van V.",
+      "max_points": 8,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2021-1/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "f ' x ( ) =- 1 2 x , dus rc l = f ' (0) = 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( rc l × rc m =- 1 , dus) rc m =- 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": " 1 , 1  invullen in y =- + geeft voor m de vergelijking x b y =- + x 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Uit - + x 3 = x - x volgt 2 x 2 - 2 x + 3 = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Exact oplossen geeft x = 1 1 ( x = 1 geeft T )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oppervlakte van V is gelijk aan    x - x 2  - - + x 3   d x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een primitieve van - x 2 + 2 x - 3 is - 1 x 3 + x 2 - 3 x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Invullen van de grenzen geeft: de oppervlakte van V is 1 6",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 4 4\n4 4\n2 2\n1 1 2\n4\n1 2\n4 3 4\nVraag Antwoord Scores\nGoniometrische functies",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2021-1-q02",
+      "exam_id": "vwo-wiskunde-b-2021-1",
+      "question_number": 2,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "sin",
+        "cos",
+        "goniometrisch"
+      ],
+      "group_title": "Goniometrische functies",
+      "intro_text": "De functies f en g worden voor 0  x  2 gegeven door:\nf x ( ) = 2sin( ) x - sin(2 ) x\ng x ( ) = sin(2 ) x\nDe grafieken van f en g hebben vijf gemeenschappelijke punten. Drie van\ndeze punten liggen op de x-as. De andere twee punten zijn P en Q.\nZie figuur 1.\nfiguur 1",
+      "question_text": "Bereken exact de x-coördinaten van P en Q.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2021-1/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "2sin( ) x - sin(2 ) x = sin(2 ) x herleiden tot sin( ) x = sin(2 ) x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft x = 2 x + k × 2 (met k geheel) of x =- 2 x + k × 2 (met k geheel)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt x = k × 2 (met k geheel) of x = 1 + k × 2 (met k geheel)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De x-coördinaten van P en Q zijn x = 1  en x = 1 2  (de andere 3 3 oplossingen geven punten op de x-as)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "3 3\nof\n- 2sin( ) x - sin(2 ) x = sin(2 ) x herleiden tot sin( ) x = sin(2 ) x (1p)\n- Dit geeft sin( ) x = 2sin( )cos( ) x x (1p)\n- Dit geeft sin( ) x = 0 of cos( ) = x 1 (1p)\n2\n- De x-coördinaten van P en Q zijn x = 1  en x = 1 2  (de andere\n3 3\noplossingen geven punten op de x-as) 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2021-1-q03",
+      "exam_id": "vwo-wiskunde-b-2021-1",
+      "question_number": 3,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek"
+      ],
+      "group_title": "Goniometrische functies",
+      "intro_text": "De grafiek van g wordt 1 omhoog geschoven. Zo ontstaat de grafiek van\nde functie h. Zie figuur 2.\nV is het gebied dat wordt ingesloten door de grafieken van f en h. In\nfiguur 2 is dit gebied grijs gemaakt.\nfiguur 2\nDe grafieken van f en h snijden elkaar in twee punten. De x-coördinaten\nvan deze twee punten zijn afgerond 1,33 en 2,97.",
+      "question_text": "Bereken de oppervlakte van V met behulp van primitiveren. Geef je\neindantwoord in één decimaal.\nDe functie k wordt gegeven door k x ( ) = tan( ) x. Zie figuur 3, waarin de\n2\ngrafieken van k en f zijn weergegeven.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2021-1/fig-p04-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De oppervlakte van V kan berekend worden met ( ( )  f x - h x ( )) d x (met a a = 1,33 en b = 2,97 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "h x ( ) = sin(2 ) 1 x +",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De primitieve van f - h is 2cos( ) - x + cos(2 ) x - x",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde oppervlakte is 2,6",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "b\nOpmerking\nVoor het derde antwoordelement mag voor een niet volledig juist antwoord\n1 scorepunt worden toegekend.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2021-1-q04",
+      "exam_id": "vwo-wiskunde-b-2021-1",
+      "question_number": 4,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek"
+      ],
+      "group_title": "Goniometrische functies",
+      "intro_text": "figuur 3\nDe grafiek van k raakt de grafiek van f in een punt met x-coördinaat 1 3 .",
+      "question_text": "Bewijs dat voor x = 1 de grafieken van k en f elkaar inderdaad raken.\n3",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2021-1/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "f  1 =  1 3 en  k 1 =  1 3 (en zijn dus gelijk)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "f ' x ( ) = 2cos( ) x - 2cos(2 ) x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "k' x ( ) = (of een gelijkwaardige uitdrukking)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "f '  1 =  2 en k'  1 =  2 (en zijn dus gelijk) (dus de grafiek van k 3 3 raakt de grafiek van f  in een punt met x-coördinaat 1 3 )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "3 2 3 2\n1\n2cos ( ) 2 x\nVraag Antwoord Scores\nAardbevingen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2021-1-q05",
+      "exam_id": "vwo-wiskunde-b-2021-1",
+      "question_number": 5,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "tan"
+      ],
+      "group_title": "Aardbevingen",
+      "intro_text": "Een aardbeving ontstaat op een plek in de aarde. Het punt recht boven\ndie plek, op het aardoppervlak, heet het epicentrum van die aardbeving.\nWe bekijken in deze opgave een model over aardbevingen, waarbij we\nervan uitgaan dat de aardbeving in het epicentrum ontstaat.\nBij een aardbeving ontstaan verschillende typen golven in de aarde:\nprimaire golven en secundaire golven. Primaire golven zijn sneller dan\nsecundaire golven. We nemen in deze opgave aan dat een primaire golf\neen constante snelheid van 6 km/s heeft en een secundaire golf een\nconstante snelheid van 3,5 km/s.\nEen seismograaf is een meetinstrument waarmee je primaire en\nsecundaire golven van elkaar kunt onderscheiden. Bij een bepaalde\naardbeving registreert een seismograaf in een meetstation dat de eerste\nsecundaire golf 17 seconden na de eerste primaire golf bij het meetstation\naankomt. Met deze gegevens kun je de afstand d (in km) van de\nseismograaf tot het epicentrum van de aardbeving bepalen.",
+      "question_text": "Bereken deze afstand d.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2021-1/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er geldt 6 =d t (of een gelijkwaardige vorm) (waarbij t de tijd is, waarop de eerste primaire golf bij het meetstation aankomt)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(Voor de secundaire golf geldt) 3,5 = d (of een gelijkwaardige vorm)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe dit stelsel kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt ( d = ) 142,8 (of 143) (km)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "t + 17\nof\n- De tijd die de primaire golf nodig heeft is 6 d (seconden) (1p)\n- De tijd die de secundaire golf nodig heeft is 3,5 d (seconden) (1p)\n- Er geldt dus 3,5 d - d = 17 (1p)\n6\n- Hieruit volgt ( d = ) 142,8 (of 143) (km) (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2021-1-q06",
+      "exam_id": "vwo-wiskunde-b-2021-1",
+      "question_number": 6,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "sin",
+        "cos",
+        "tan"
+      ],
+      "group_title": "Aardbevingen",
+      "intro_text": "Om de plaats van het epicentrum te bepalen worden de meetgegevens\nvan verschillende meetstations gecombineerd. In een bepaald gebied\nstaan twee meetstations: S en T. Meetstation T ligt 192 km oostelijker en\n128 km noordelijker dan meetstation S.\nUit de metingen in meetstation S volgt dat het epicentrum van de\naardbeving op een afstand van 240 km van dit meetstation S ligt.\nUit de metingen in meetstation T volgt dat het epicentrum op 80 km van\ndit meetstation T ligt.\nOp grond van deze gegevens zijn er twee mogelijke plaatsen van het\nepicentrum aan te wijzen. Om deze plaatsen te bepalen worden de\nmeetstations in een assenstelsel geplaatst, waarbij meetstation S in de\noorsprong ligt. De coördinaten van meetstation T zijn dan (192, 128). Zie\nde figuur.\nfiguur",
+      "question_text": "Bereken algebraïsch de coördinaten van de twee mogelijke plaatsen van\nhet epicentrum in kilometers. Geef de coördinaten in je eindantwoord als\ngehele getallen.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voor de coördinaten van het epicentrum geldt x 2 + y 2 = 240 2 en ( x - 192) 2 + ( y - 128) 2 = 80 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Uit het verschil van beide vergelijkingen volgt 384 x - 192 2 + 256 y - 128 2 = 240 2 - 80 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Herleiden tot y =- 1,5 x + 408",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Invullen (bijvoorbeeld in de vergelijking van de cirkel om S) en herleiden geeft 3,25 x 2 - 1224 x + 108864 = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oplossingen van deze vergelijking zijn x = 144 en x = 232,6...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde coördinaten zijn (144,192) en (233, 59)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- ST = 192 2 + 128 2 = 230,75... (1p)\n- Voor de hellingshoek  van ST geldt tan( ) = 128, waaruit volgt\n192\n= 33,69...( )  1\n- Toepassen van de cosinusregel in driehoek STE (met E de plaats van het\nepicentrum) geeft 80 2 = 240 2 + 230,75... 2 - × 2 240 230,75... cos( × × EST ) 1\n- Algebraïsch oplossen geeft  EST = 19,44...( )  (1p)\n- De hellingshoek van SE is dus gelijk aan 33,69... 19,44... + = 53,13...( ) \nof gelijk aan 33,69... 19,44... - = 14,25...( )  1\n- Dit geeft voor E (240 cos(53,13...), 240 sin(53,13...)) × × en\n(240 cos(14,25...), 240 sin(14,25...)) × ×, dus de gevraagde coördinaten\nzijn (144,192) en (233, 59) 1\nof\nVraag Antwoord Scores\n- Voor de coördinaten van het epicentrum geldt\nx 2 + y 2 = 240 2 en ( x - 192) 2 + ( y - 128) 2 = 80 2 1\n- Uit de eerste vergelijking volgt y = 240 2 - x; invullen in de tweede 2\nvergelijking geeft ( x - 192) 2 + ( 240 2 - x 2 - 128) 2 = 80 2 1\n- Dit geeft\nx 2 - × 2 192 ×+ x 192 2 + 240 2 - x 2 - × 2 128 × 240 2 - x 2 + 128 2 = 80 2 en\nhieruit volgt - 256 240 2 - x 2 = 384 x - 104 448 1\n- Herleiden tot 3,25 x 2 - 1224 x + 108864 = 0 (1p)\n- De oplossingen van deze vergelijking zijn x = 144 en x = 232,6... (1p)\n- De gevraagde coördinaten zijn (144,192) en (233, 59) (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2021-1-q07",
+      "exam_id": "vwo-wiskunde-b-2021-1",
+      "question_number": 7,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "tan"
+      ],
+      "group_title": "Aardbevingen",
+      "intro_text": "De zwaarte van een aardbeving wordt uitgedrukt in een getal:\nde magnitude. Een zware aardbeving heeft een grote magnitude, een\nlichte aardbeving heeft een kleine magnitude. De United States\nGeological Survey heeft voor verschillende magnitudes onderzocht hoe\nvaak aardbevingen met die magnitude in een bepaald gebied\nvoorkwamen.\nZie de tabel.\ntabel\ngemiddeld aantal\nmagnitude aardbevingen\nper jaar\n6,0 – 6,4 210\n6,5 – 6,9 56\n7,0 – 7,4 15\n7,5 – 7,9 3,1\n8,0 – 8,4 1,1\n8,5 – 8,9 0,3\nDe onderzoekers Gutenberg en Richter hebben een model ontwikkeld om\nhet aantal aardbevingen per jaar in een gebied te voorspellen. Dit model\nis van de vorm:\nN = 10 - a bM\nHierin is M de magnitude en N het te verwachten aantal aardbevingen per\njaar met deze magnitude M of groter. De waarden a en b zijn constanten.\nUit de tabel kun je afleiden dat er gemiddeld 285,5 aardbevingen per jaar\nzijn met een magnitude van 6,0 of groter. Ook kun je afleiden dat er\ngemiddeld 4,5 aardbevingen per jaar zijn met een magnitude van\n7,5 of groter.\nMet behulp van deze twee gegevens is het mogelijk de waarden van\na en b uit te rekenen. Vervolgens kun je met dat model een voorspelling\ndoen van het aantal aardbevingen per jaar met een magnitude van 6,5 of\ngroter.",
+      "question_text": "Onderzoek hoeveel die voorspelling afwijkt van de gegevens in de tabel.\nGeef je eindantwoord als geheel getal.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2021-1/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er geldt 4,5 = 10 - × a b 7,5 en 285,5 = 10 - × a b 6",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het stelsel - moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe dit stelsel kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft a = 9,66... en b = 1,20...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "N = 10 9,66... 1,20...6,5 - × = 71,5...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(56 15 + + 3,1 1,1 0,3 + + =) 75,5, dus de voorspelling wijkt ( )4 - af",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": " a - 7,5 b = log(4,5)\n a 6 b = log(285,5)\nOpmerking\nAls doorgerekend wordt met waarden van a en b die zijn afgerond op twee\ndecimalen (resulterend in het eindantwoord (-)1) of meer dan twee\ndecimalen, hiervoor geen scorepunten in mindering brengen.\nVraag Antwoord Scores\nEen vierkant en vier vectoren",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2021-1-q08",
+      "exam_id": "vwo-wiskunde-b-2021-1",
+      "question_number": 8,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "lijnstuk",
+        "hoek tussen"
+      ],
+      "group_title": "Een vierkant en vier vectoren",
+      "intro_text": "Gegeven is het vierkant OABC met hoekpunten O(0, 0), A(1, 0), B(1,1)\nen C(0,1). Verder zijn gegeven het punt P(, 0) p en het punt Q 1, 0 ,\np\nmet 0  p  1.\n  \nIn figuur 1 zijn de vectoren CP, CA en CQ voor een willekeurige waarde\nvan p weergegeven.\nfiguur 1\n",
+      "question_text": "Bewijs dat voor elke waarde van p de hoek tussen de vectoren CP en\n  \nCA gelijk is aan de hoek tussen de vectoren CA en CQ.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2021-1/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "CP =  en CA = ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "cos   PCA  =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit is gelijk aan",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( CQ = p  dus) (p vervangen door 1   p geeft)  - 1  1 + 1 cos   ACQ  = p",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Teller en noemer van p vermenigvuldigen met p geeft 2  1 +× 1 2 p 1 + p",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit is gelijk aan , (dus cos   ACQ  = cos   PCA ,) dus (in  1 + p 2 × 2  deze situatie)  ACQ = PCA (dus de hoek tussen de vectoren CP en    CA is gelijk aan de hoek tussen de vectoren CA en CQ )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "  p    1 \n - 1   - 1 \n p  1 \n  × \n - 1  - 1 \n p  1 \n  × \n - 1  - 1 \np + 1\np 2 +× 1 2\n  1 \n2\n 1 +× 1 2\np\n1 + 1\n2 2\np ×  1 +× 1 2\np\n1 + p\nof\nVraag Antwoord Scores\n  p    1 \n- CP =  en CA =  (1p)\n - 1   - 1 \n p  1 \n  × \n - 1  - 1 \n- cos   PCA  = (1p)\n p  1 \n  × \n - 1  - 1 \np + 1\n- Dit is gelijk aan (1p)\np 2 +× 1 2\n  1 \n- ( CQ = p  dus) (p vervangen door 1\n  p geeft)\n - 1 \n1 + 1\ncos   ACQ  = p 1\n2\n 1 +× 1 2\np\n- Gelijkstellen van beide uitdrukkingen en vervolgens kruislings\nvermenigvuldigen geeft (dat bewezen moet worden:)\n2 1 2 1 2 1 2 2\np  ++ 1  + 1 = p ++ 1 p + 1 1\np p p 2\n2 1 1 2\n- Dit geeft 1 + p + + 1 = 1 + + p + 1, (en dit is inderdaad aan\np 2 p 2\nelkaar gelijk, dus cos   ACQ  = cos   PCA,) dus (in deze situatie) \n \n ACQ = PCA (dus de hoek tussen de vectoren CP en CA is gelijk\n \naan de hoek tussen de vectoren CA en CQ ) 1\nof\n- =- 1\n- De richtingscoëfficiënt van de lijn door C en Q is 1 p (1p)\np\n- Het snijpunt R van de lijn door C en Q en lijnstuk AB heeft dus\ny-coördinaat 1- p 1\n- PA =- 1 p, dus PA = RA (1p)\n-  PAC = RAC ( = 45 )  (want AC is een diagonaal van een vierkant) (1p)\n- Ook geldt CA = CA, dus CAP is gelijkvormig met CAR (1p)\n- Uit deze gelijkvormigheid volgt dat  ACQ = (  ACR = )  ACP (dus de\n \nhoek tussen de vectoren CP en CA is gelijk aan de hoek tussen de\n \nvectoren CA en CQ ) 1\nof\nVraag Antwoord Scores\nOC 1\n- = p (1p)\nOP\nOQ 1 1\n- = p = (1p)\nOC 1 p\n- Ook geldt  POC = COQ, dus OPC is gelijkvormig met OCQ (1p)\n-  OQC = BCQ (Z-hoeken), dus  OCP = OQC = BCQ (1p)\n-  ACP = 45 -  OCP en  QCA = 45 -  BCQ (1p)\n \n- Dus  ACP = QCA (dus de hoek tussen de vectoren CP en CA is\n \ngelijk aan de hoek tussen de vectoren CA en CQ ) 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2021-1-q09",
+      "exam_id": "vwo-wiskunde-b-2021-1",
+      "question_number": 9,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "loodlijn",
+        "middelloodlijn",
+        "lijnstuk"
+      ],
+      "group_title": "Een vierkant en vier vectoren",
+      "intro_text": "M is het midden van lijnstuk PB. Zie figuur 2, waarin ook lijnstuk PB en\n\nvector QM zijn getekend.\nfiguur 2\n\nIn figuur 2 is p zo gekozen dat vector QM loodrecht staat op lijnstuk PB.",
+      "question_text": "Bereken deze waarde van p. Geef je eindantwoord in twee decimalen.",
+      "max_points": 7,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2021-1/fig-p08-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De coördinaten van M zijn  1 p + 1 , 1 ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "PB = ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "QM  2 2 p ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "PB staat loodrecht op QM als  × 2 2 p  = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De vergelijking (1 - p ) ×  1 p + 1 - 1  +× 1 1 = 0 moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "p  0,54 (want 0  p  1 )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 2 2\n  1 - p \n 1 \n  1 p + 1 - 1 \n= 1 \n 2 \n   1 - p  1 p + 1 - 1 \n  1 \n 1  \n2\n2 2 p 2\nof\n1\n- De richtingscoëfficiënt van de lijn door P en B is 1- p (1p)\n- De richtingscoëfficiënt van de lijn door M loodrecht op PB is p - 1 (1p)\n- De coördinaten van M zijn  1 p + 1, 1  (1p)\n2 2 2\n- Hieruit volgt dat een vergelijking van de lijn door M loodrecht op PB is\ny = ( p - 1) x - 1 p 2 + 1 1\n2\n- Deze lijn gaat door Q als 0 = ( p - 1) × 1 - 1 p 2 + 1 (1p)\np 2\n- Beschrijven hoe deze vergelijking kan worden opgelost (1p)\n- p  0,54 (want 0  p  1 ) (1p)\nof\nVraag Antwoord Scores\n- In dit geval is de lijn door M en Q de middelloodlijn van lijnstuk PB (2p)\n- (Omdat Q op deze middelloodlijn ligt, geldt) PQ = BQ (1p)\n- PQ = 1 - p en AQ = 1 - 1 (1p)\np p\n1 2\n- BQ =  - 1  + 1 (1p)\np\n1 1 2\n- Beschrijven hoe de vergelijking - p =  - 1  + 1 kan worden\np p\nopgelost 1\n- p  0,54 (want 0  p  1 ) (1p)\nof\n- De coördinaten van M zijn  1 p + 1, 1  (1p)\n2 2 2\n2  1 1  2  1 2\n- PM = p + - p + (1p)\n2 2 2\n2 1 1 1 2 1 2\n- QM =  p + -  +  (1p)\n2 2 p 2\n2 1 2\n- PQ =  - p  (1p)\np\n1 1 2 1 2 1 1 1 2 1 2 1 2\n- De vergelijking  p + - p  +  +  p + -  +  =  - p \n2 2 2 2 2 p 2 p\nmoet worden opgelost 1\n- Beschrijven hoe deze vergelijking kan worden opgelost (1p)\n- p  0,54 (want 0  p  1 ) (1p)\nof\n- De coördinaten van M zijn  1 p + 1, 1  (1p)\n2 2 2\n  1 - p \n- PB =  (1p)\n 1 \n\n- Een vergelijking van een normaalvector van PB is (1 - p x ) + y = c (1p)\n- Invullen van Q 1,0  geeft voor de normaalvector door Q dat\np\n(1 - p ) × 1 = c 1\np\n- De normaalvector moet door M gaan, dus er moet gelden\n(1 - p ) ×  1 p + 1  + 1 = (1 - p ) ×p 1 (en deze vergelijking moet worden\n2 2 2\nopgelost) 1\n- Beschrijven hoe deze vergelijking kan worden opgelost (1p)\n- p  0,54 (want 0  p  1 ) (1p)\nof\nVraag Antwoord Scores\n- Er moet gelden PQ AB × = PB QM × (1p)\n- PQ = 1 - p (en AB = 1 ) (1p)\np\n- PB = (1 - p ) 2 + 1 (1p)\n1 1 1 2 1 2\n- QM =  p + -  +  (1p)\n2 2 p 2\n1 2 1 1 1 2 1 2\n- De vergelijking  - p  ×= 1 (1 - p ) +× 1  p + -  +  moet\np 2 2 p 2\nworden opgelost 1\n- Beschrijven hoe deze vergelijking kan worden opgelost (1p)\n- p  0,54 (want 0  p  1 ) (1p)\nOpmerking\nIn het derde antwoordalternatief mogen voor het eerste antwoordelement\nuitsluitend 0 of 2 scorepunten worden toegekend.\nLimiet van een verhouding",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2021-1-q10",
+      "exam_id": "vwo-wiskunde-b-2021-1",
+      "question_number": 10,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "gebroken",
+        "parameter"
+      ],
+      "group_title": "Limiet van een verhouding",
+      "intro_text": "De beweging van een punt P wordt beschreven door de volgende\nbewegingsvergelijkingen:\n x t ( ) = t 2\n\n y t ( ) = t 2 - 2 t\nGegeven is de lijn met vergelijking x = a, waarbij a  0.\nDeze lijn snijdt de x-as in punt Q en de baan van P in de punten R en S,\nwaarbij de y-coördinaat van S groter is dan de y-coördinaat van R.\nZie de figuur.\nfiguur\nAls a onbegrensd toeneemt, nadert de verhouding QR tot een limiet.\nQS",
+      "question_text": "Bereken exact deze limiet.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2021-1/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "t 2 = a geeft =- t a of = t a",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "y = y  - a  = a + 2 a en y = y  a  = a - 2 a",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "= =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( 2 nadert naar 0 als a onbegrensd toeneemt, dus) de limiet is 1 a 1 - 2 (of lim a = 1 )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "S R\n2\n1 -\nQR a - 2 a a\nQS a + 2 a 2\n1 +\na\na  1 + 2\na\nVraag Antwoord Scores\nGebroken functie met een parameter",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2021-1-q11",
+      "exam_id": "vwo-wiskunde-b-2021-1",
+      "question_number": 11,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "asymptoot"
+      ],
+      "group_title": "Gebroken functie met een parameter",
+      "intro_text": "Voor p  0 wordt de functie pf gegeven door:\nx 3 + 4 p\nf ( ) x =\np x 2\nIn de figuur is de grafiek van 1f weergegeven.\nfiguur\nDe grafiek van 1f heeft een scheve asymptoot.",
+      "question_text": "Bewijs dat de grafiek van 1f boven deze scheve asymptoot ligt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2021-1/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "f x 1 ( ) = x +",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(Als x onbegrensd toeneemt, nadert tot 0, dus) de vergelijking van x 2 de scheve asymptoot is y = x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Omdat ( 4  0 en) x  0 , geldt x +  x (dus ligt de grafiek van 1f x 2 boven de scheve asymptoot)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "4\nx 2\n4\n2 4",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2021-1-q12",
+      "exam_id": "vwo-wiskunde-b-2021-1",
+      "question_number": 12,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "logaritme"
+      ],
+      "group_title": "Gebroken functie met een parameter",
+      "intro_text": "Voor elke waarde van p  0 heeft de grafiek van pf één top.",
+      "question_text": "Bewijs dat er een lijn is waarop al deze toppen liggen.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er geldt f ' x p ( ) =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Herleiden tot f ' x p ( ) =- 1 (of f ' x p ( ) = )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "pf ' x ( ) = 0 geeft voor de x-coördinaat van de top p = 1 x 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Invullen in x 3 + 4 p geeft 1 x 1 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus de y-coördinaat van de top is 2 = 1 1 x (dus de toppen liggen op x 2 2 de lijn met vergelijking y = 1 1 x )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "x 2 × 3 x 2 -  x 3 + 4 p  × 2 x\n2 2\n x \n8 p x 4 - 8 px\nx 3 x 4\n8\n2\n1 1 x 3\n2\nof\nVraag Antwoord Scores\n4 p - 2\n- Er geldt f p ( ) x = x + = x + 4 px (1p)\nx 2\n8 p\n- f ' x p ( ) =- 1 (1p)\nx 3\n1\n- pf ' x ( ) = 0 geeft voor de x-coördinaat van de top x = 3 8 p ( = 2p 3 ) (1p)\n 1  2 2\n- Invullen in x 3 + 4 p geeft 12p en invullen in x geeft 2  2 p 3 = 4 p 3,\n \n \n1\n12 p 3\ndus de y-coördinaat van de top is = 3 p 1\n2\n4 p 3\n1\n3 p 3 1 1\n- (Voor elke waarde van p  0 geldt) = 1 1 (of 3 p 3 = 1 1 × 2 p 3 ) (dus\n1 2 2\n2 p 3\nde toppen liggen op de lijn met vergelijking y = 1 1 x ) 1\n2\nAbsolute natuurlijke logaritme",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2021-1-q13",
+      "exam_id": "vwo-wiskunde-b-2021-1",
+      "question_number": 13,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "logaritme"
+      ],
+      "group_title": "Absolute natuurlijke logaritme",
+      "intro_text": "De functie f wordt gegeven door f x ( ) = ln( ) x.\nGegeven is verder de horizontale lijn met vergelijking y = q, met q  0.\nDeze lijn snijdt de y-as in het punt A en de grafiek van f in de\npunten B en C met x B  x. Zie de figuur. C\nfiguur\nEr is een waarde van q waarvoor de lengte van lijnstuk BC drie keer zo\ngroot is als de lengte van lijnstuk AB.",
+      "question_text": "Bereken exact deze waarde van q.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2021-1/fig-p11-02.png",
+        "/exam-assets/vwo-wiskunde-b-2021-1/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "ln  x  = ln  x  = q (want ln( x )  0 ), dus x = e q",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "ln  x  =- ln  x  (want ln  x   0 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "- ln  x  = q , dus ln  x  =- q , dus x = e- q",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De vergelijking ( e q - e - q = 3e - q , dus) e q = 4e- q moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt e 2 q = 4",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus q = 1 2 ln(4) (of een gelijkwaardige uitdrukking)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "C C C C\nB B B\nB B B\nof\n- Er moet gelden ( x C - x B =× 3 x B, dus) x C = 4 × x B (1p)\n- De vergelijking ln( ) b = ln(4 ) b moet worden opgelost, waarbij b de\nx-coördinaat van B is 1\n- ln( ) b =- ln( ) b (want ln( ) b  0 ) en ln(4 ) b = ln(4 ) b (want ln(4 ) b  0 ) (1p)\n- Uit - ln( ) b = ln(4 ) b volgt ln  1 = ln(4 ) b (1p)\nb\n- 1 = 4 b, dus 1 =b 4 2 (1p)\nb\n- Dit geeft b = 1 ( b =- 1 voldoet niet), dus q = ln(2) (of een\n2 2\ngelijkwaardige uitdrukking) 1\nVraag Antwoord Scores\nP en Pʹ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2021-1-q14",
+      "exam_id": "vwo-wiskunde-b-2021-1",
+      "question_number": 14,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "middelpunt",
+        "straal"
+      ],
+      "group_title": "P en Pʹ",
+      "intro_text": "De functie f wordt gegeven door f x ( ) = 6 x.\nHet punt P is een punt op de grafiek van f rechts van de y-as.\nZie de figuur.\nfiguur\nIn de figuur is het punt P zo gekozen dat er een punt P' bestaat met de\nvolgende eigenschappen:\n- P' ligt op de negatieve x-as;\n- Lijnstuk OP' heeft dezelfde lengte als lijnstuk OP;\n-  POP' = 120 .",
+      "question_text": "Bereken exact de x-coördinaat van P'.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2021-1/fig-p12-01.png",
+        "/exam-assets/vwo-wiskunde-b-2021-1/fig-p12-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De lijn door O en P heeft hellingshoek (180 120 - =) 60",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De richtingscoëfficiënt van deze lijn is dus 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor de x-coördinaat van P geldt 3 × x = 6 x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een exacte berekening waaruit volgt x = 12 ( x = 0 voldoet niet)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus P (12, 6 12), dus OP = 12 2 + (6 12) 2 = 24",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus x P' =- 24",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n  p   - 1 \n- OP =    en een richtingsvector van OP' is   (of een andere\n 6 p   0 \n a met\nvector van de vorm 0  a  0 ) 1\n\n p   - 1 \n  × \n 6 p  0 \n-  =   \ncos 120 1\n p   - 1 \n  × \n 6 p  0 \n \n1 - p\n- Dus - = (1p)\n2 p 2 + 36 p\n- Een exacte berekening waaruit volgt p = 12 (1p)\n- Dus P (12, 6 12), dus OP = 12 2 + (6 12) 2 = 24 (1p)\n- Dus x P' =- 24 (1p)\nof\n- Als P (, 6 p p, dan is ) OP = p 2 + 36 p (1p)\n- Dan geldt x =- p 2 + 36 p (1p)\nP'\n- De lijn door O en P heeft hellingshoek (180 120 - =) 60 (1p)\n- De richtingscoëfficiënt van deze lijn is dus 3 (1p)\n- Als Q de loodrechte projectie van P op de x-as is, dan geldt PQ = p 3;\ner moet gelden OP 2 = OQ 2 + PQ, dus 2 p 2 + 36 p = p 2 + 3 p; dit geeft 2\n3 p 2 = 36 p, dus p = 12 ( p = 0 voldoet niet) 1\n- Dus OP = 12 2 + 36 12 × = 24, dus x =- 24 (1p)\nP'\nof\nVraag Antwoord Scores\n- Als P' ( - p, 0), dan is OP = p (1p)\n- De lijn door O en P heeft hellingshoek (180 120 - =) 60 (1p)\n- Als Q de loodrechte projectie van P op de x-as is, dan is OQP een\n1 2 - - 3 -driehoek 1\n- Hieruit volgt dat OQ= 1 p en PQ= 1 p 3 (1p)\n2 2\n- Dus 6 1 p = 1 p 3 (1p)\n2 2\n- Een exacte berekening waaruit volgt p = 24 ( p = 0 voldoet niet), dus\nx P' =- 24 1\nof\n- Als P (, 6 p p, dan is ) OP = p 2 + 36 p (1p)\n  - p 2 + 36 p \n- Dan geldt OP' =  (1p)\n 0 \n \n p   - p 2 + 36 p \n   × \n6 p  0 \n  \n- cos(120 ) = (1p)\n p   - p 2 + 36 p \n   × \n6 p  0 \n  \n1 - × p p 2 + 36 p\n- Dus - = (1p)\n2 p 2 + 36 p\n- Een exacte berekening waaruit volgt p = 12 (1p)\n- Dus OP = 12 2 + 36 12 × = 24, dus x =- 24 (1p)\nP'\nof\n- Als P' ( - p, 0), dan ligt P op de cirkel met middelpunt O en straal p, en\ndie heeft vergelijking x 2 + y 2 = p 2 1\n- Invullen van y = 6 x geeft x 2 + 36 x = p voor de x-coördinaat van P 2 (1p)\n- De lijn door O en P heeft hellingshoek (180 120 - =) 60 (1p)\n- x = p × cos(60 ) = 1 p (1p)\nP 2\n2 + = p geeft  2 1  2 1 2\n- Invullen in x 36 x p + 36 × p = p (1p)\n2 2\n- Een exacte berekening waaruit volgt p = 24 ( p = 0 voldoet niet), dus\nx P' =- 24 1\n5 Aanleveren scores\nVerwerk de scores van de alfabetisch eerste vijf kandidaten per examinator in de\napplicatie Wolf. Cito gebruikt deze gegevens voor de analyse van de examens.\nOm de gegevens voor dit doel met Cito uit te wisselen dient u ze uiterlijk op 31 mei te\naccorderen.\nOok na 31 mei kunt u nog tot en met 9 juni gegevens voor Cito accorderen. Deze\ngegevens worden niet meer meegenomen in de hierboven genoemde analyses, maar\nworden wel meegenomen bij het genereren van de groepsrapportage.\nNa accordering voor Cito kunt u in Wolf de gegevens nog wijzigen om ze vervolgens vrij\nte geven voor het overleg met de externe corrector. Deze optie is relevant als u Wolf\nook gebruikt voor uitwisseling van de gegevens met de externe corrector.\neinde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": null
+}

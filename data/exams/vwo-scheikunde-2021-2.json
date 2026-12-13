@@ -1,0 +1,996 @@
+{
+  "id": "vwo-scheikunde-2021-2",
+  "subject": "Scheikunde",
+  "year": 2021,
+  "period": 2,
+  "title": "VWO Scheikunde 2021 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 1.5,
+  "max_points": 64,
+  "source_url": "https://www.examenblad.nl/2021/vwo/vakken/exacte-vakken/scheikunde-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-scheikunde-2021-2-q01",
+      "exam_id": "vwo-scheikunde-2021-2",
+      "question_number": 1,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur"
+      ],
+      "group_title": "Waterstofauto’s die methaanzuur tanken",
+      "intro_text": "Omdat de opslag van waterstof een probleem is, wordt onderzoek gedaan\nnaar manieren om waterstof om te zetten tot stoffen met een hogere\ndichtheid. Een voorbeeld van zo’n stof is methaanzuur (HCOOH).\nMethaanzuur wordt momenteel industrieel bereid in drie stappen:\n1 Waterstof reageert met koolstofdioxide tot methanol en water.\n2 Methanol reageert met koolstofmono-oxide tot methylmethanoaat.\n3 Methylmethanoaat reageert met water tot methaanzuur en methanol.",
+      "question_text": "Geef de reactievergelijking van stap 3 in structuurformules.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "links van de pijl de structuurformule van methylmethanoaat",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "rechts van de pijl de structuurformules van methaanzuur en methanol",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "links van de pijl de structuurformule van water en de elementbalans juist",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nOpmerkingen\n- Wanneer water is weergegeven als H2O, dit niet aanrekenen.\n- Wanneer links van de pijl de structuurformule van methylethanoaat en\nrechts van de pijl de structuurformule van ethaanzuur is gegeven,\nhiervoor maximaal 1 scorepunt in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-2-q02",
+      "exam_id": "vwo-scheikunde-2021-2",
+      "question_number": 2,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur"
+      ],
+      "group_title": "Waterstofauto’s die methaanzuur tanken",
+      "intro_text": "In totaal komt het proces neer op de omzetting van waterstof met CO2 en\nCO tot methaanzuur en methanol. Methaanzuur en methanol ontstaan\nhierbij in de molverhouding 1: 1.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Geef de totaalvergelijking van het hele proces.\n- Bereken de atoomeconomie van deze productie van methaanzuur.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juist antwoord zijn:",
+          "points": 4,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n3 H2 + CO2 + CO  CH2O2 + CH4O\n46,0\n28,0 = 0,589 ( 58,9%) =\n3  2,02 + 44,0 +\nof\n3 H2 + CO2 + CO  CH2O2 + CH4O\n46,0\n32,0 = 0,590 ( 59,0%) =\n46,0 +\n- links van de pijl H2, CO2 en CO (1p)\n- rechts van de pijl CH2O2/HCOOH en CH4O/CH3OH en de\nelementbalans juist 1\n- de molaire massa’s juist (1p)\n- de rest van de berekening juist (1p)\nOpmerking\nWanneer een onjuist antwoord op vraag 2 het consequente gevolg is van\neen onjuist antwoord op vraag 1, dit niet aanrekenen.\nVW-1028-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-2-q03",
+      "exam_id": "vwo-scheikunde-2021-2",
+      "question_number": 3,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur"
+      ],
+      "group_title": "Waterstofauto’s die methaanzuur tanken",
+      "intro_text": "Als het technisch mogelijk is om methaanzuur in een auto om te zetten tot\nwaterstof en koolstofdioxide, kan de auto de vrijgekomen waterstof\ngebruiken als brandstof. De omzetting van methaanzuur tot waterstof in\neen auto is hieronder weergegeven.\nHCOOH  H2 + CO2\nEen Hyundai-waterstofauto kan 594 km rijden op 5,64 kg waterstof.\nDe dichtheid van methaanzuur is 1,22 kg L–1.",
+      "question_text": "Bereken het volume in L methaanzuur dat minstens nodig is om 5,64 kg\nwaterstof te kunnen produceren. Geef de uitkomst in het juiste aantal\nsignificante cijfers.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste berekening zijn:",
+          "points": 4,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste berekening zijn:\n5,64  10 3\n 46,0\n2,02 = × 2\n1,05 10 (L)\n1,22  10 3\nof\n5,64  10 3\nEr is = 2,792 10 (mol) × 3 waterstof nodig.\n2,02\nDit wordt gevormd uit 2,792 10 × 3  46,0 = 1,284 10 (g) × 5 methaanzuur.\n1,284 10 × 5\nDit is = 1,05 10 (L) × 2 methaanzuur.\n1,22  10 3\n- omrekening van de gegeven massa waterstof naar de chemische\nhoeveelheid waterstof 1\n- omrekening naar de benodigde massa methaanzuur (1p)\n- omrekening naar het volume in L methaanzuur (1p)\n- de uitkomst van de berekening gegeven in drie significante cijfers (1p)\nOpmerking\nWanneer in vraag 2 een onjuiste molaire massa van waterstof en/of\nmethaanzuur is gebruikt en dezelfde fout in vraag 3 opnieuw is gemaakt, dit\nhier niet aanrekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-2-q04",
+      "exam_id": "vwo-scheikunde-2021-2",
+      "question_number": 4,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "evenwicht",
+        "katalysator",
+        "k"
+      ],
+      "group_title": "Waterstofauto’s die methaanzuur tanken",
+      "intro_text": "Twee onderzoeksgroepen hebben een katalysator ontwikkeld die de\ndirecte omzetting van H2 en CO2 tot methaanzuur katalyseert.\nOmdat deze omzetting in basisch milieu optreedt, wordt er geen\nmethaanzuur gevormd, maar onder andere het zuurrest-ion van\nmethaanzuur.",
+      "question_text": "Geef de reactievergelijking van deze omzetting.\nVW-1028-a-o\nAfhankelijk van de pH komen in oplossingen van de gebruikte katalysator\nvoornamelijk deeltjes [H4kat]4+ of deeltjes [kat]0 voor.\nIn de figuur is het evenwicht tussen deze deeltjes weergegeven met\nstructuurformules.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "links van de pijl H2 en CO2 en OH–",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "rechts van de pijl CHO2 –/HCOO– en H2O en de elementbalans juist bij uitsluitend de juiste formules links en rechts van de pijl",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "H2 + CO2 + OH–  CHO2 – + H2O",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-2-q05",
+      "exam_id": "vwo-scheikunde-2021-2",
+      "question_number": 5,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "katalysator",
+        "k"
+      ],
+      "group_title": "Waterstofauto’s die methaanzuur tanken",
+      "intro_text": "figuur\nIn elk katalysatordeeltje zijn twee iridium-ionen door elektrostatische\ninteracties gebonden aan enkele omringende deeltjes. Deze interacties\nzijn in de figuur weergegeven met stippellijnen. In de figuur zijn alle\nformele ladingen aangegeven, behalve de lading van de iridium-ionen.\nAlle iridium-ionen in de figuur hebben dezelfde lading.",
+      "question_text": "Leg uit welke lading een iridium-ion in de figuur heeft.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2021-2/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "[H4kat]4+ bevat (neutrale deeltjes en) twee deeltjes X– / [kat]0 bevat (moleculen water en) deeltjes met een totale lading 6–",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "conclusie dat een iridium-ion de lading 3+ heeft",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\n[H4kat]4+ bevat (neutrale deeltjes en) twee deeltjes X–. / [kat]0 bevat\n(moleculen water en) deeltjes met een totale lading 6–.\nDe (twee) iridium-ionen hebben dus samen de lading 6+. Een iridium-ion\nheeft dus de lading 3+.\nVW-1028-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-2-q06",
+      "exam_id": "vwo-scheikunde-2021-2",
+      "question_number": 6,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "kb"
+      ],
+      "group_title": "Waterstofauto’s die methaanzuur tanken",
+      "intro_text": "Op de uitwerkbijlage is een Lewisstructuur van het deeltje X–\nweergegeven. Een andere grensstructuur is onvolledig weergegeven.",
+      "question_text": "Maak op de uitwerkbijlage de rechter grensstructuur van het deeltje X–\ncompleet.\n- Geef de formele lading(en) aan.\n- De C-atomen in deze grensstructuur moeten voldoen aan de\noktetregel.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2021-2/worksheet-q06.png",
+      "rubric": [
+        {
+          "criterion": "het niet-bindende elektronenpaar op een van de andere C-atomen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de formele lading en de rest van de grensstructuur juist",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-2-q07",
+      "exam_id": "vwo-scheikunde-2021-2",
+      "question_number": 7,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "ph",
+        "kz"
+      ],
+      "group_title": "Waterstofauto’s die methaanzuur tanken",
+      "intro_text": "De gebruikte katalysator is ook werkzaam bij de omzetting van\nmethaanzuur tot H2 en CO2 in een auto. Deze omzetting treedt alleen op\nbij lage pH.",
+      "question_text": "Leg uit welk van beide katalysatordeeltjes uit de figuur overwegend\naanwezig is bij lage pH.\nVW-1028-a-o",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "bij lage pH is de [H3O+]/[H+] hoog",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- Bij lage pH is de [H3O+]/[H+] hoog. Er is dus meer H+ gebonden aan de\nkatalysatordeeltjes, dus er is voornamelijk [H4kat]4+ aanwezig.\n- Bij lage pH is de [H3O+]/[H+] hoog. Het evenwicht verschuift naar\nlinks, dus er is voornamelijk [H4kat]4+ aanwezig.\nRetinal in het oog",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-2-q08",
+      "exam_id": "vwo-scheikunde-2021-2",
+      "question_number": 8,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "structuurformule",
+        "eiwit"
+      ],
+      "group_title": "Retinal in het oog",
+      "intro_text": "In de cellen van het netvlies bevindt zich het eiwit opsine. In een holte van\nhet opsine-molecuul is een molecuul retinal covalent gebonden aan de\nrestgroep van de aminozuureenheid lysine. Bij absorptie van lichtenergie\ntreedt in retinal op één plaats in het molecuul cis/trans-isomerisatie op.\nAls gevolg van deze verandering ontstaat uiteindelijk een signaal in de\noogzenuw.\nIn figuur 1 is de structuurformule van retinal weergegeven. Hierbij is\ninformatie over stereo-isomerie in retinal weggelaten.\nfiguur 1\nIn een retinal-molecuul is cis/trans-isomerisatie op een aantal plaatsen\nmogelijk. De biochemicus George Wald (Nobelprijs 1967) heeft ontdekt\ndat uitsluitend de dubbele binding tussen C11 en C12 onder invloed van\nlicht isomeriseert van het in opsine aanwezige cis naar trans; dit is de\neerste stap van de waarneming van licht.",
+      "question_text": "Geef aan bij welke C=C-bindingen in retinal ook cis/trans-isomerisatie zou\nkunnen optreden.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2021-2/fig-p04-01.png",
+        "/exam-assets/vwo-scheikunde-2021-2/fig-p04-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "bij de dubbele bindingen tussen C7-C8, C9-C10 en C13-C14",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "bij de dubbele bindingen tussen C7-C8, C9-C10 en C13-C14",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-2-q09",
+      "exam_id": "vwo-scheikunde-2021-2",
+      "question_number": 9,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "structuurformule",
+        "peptide"
+      ],
+      "group_title": "Retinal in het oog",
+      "intro_text": "In het onderzoek van Wald is\ngebruikgemaakt van retinal-analoga.\nDit zijn stoffen waarbij in het retinal-\nmolecuul op verschillende plaatsen de\ncis/trans-isomerisatie is geblokkeerd.\nHiernaast is de structuurformule van\nzo’n stof (stof A) weergegeven.\nIn het molecuul van stof A is cis-/trans-isomerisatie van de dubbele\nbinding tussen C11 en C12 onmogelijk. Dit molecuul kan worden opgevat\nals een molecuul retinal waarin onder andere een extra koolstofatoom in\nde structuur is opgenomen.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Geef de nummers van de koolstofatomen van retinal waartussen dit\nextra koolstofatoom is opgenomen.\n- Leg uit of stof A is afgeleid van 11-cis-retinal of van 11-trans-retinal.\nVW-1028-a-o\nIn figuur 2 is weergegeven hoe retinal is gebonden aan een restgroep van\nde peptideketen van opsine. Na de isomerisatie wordt retinal\nlosgekoppeld van opsine. In figuur 2 is de eerste stap van het loskoppelen\nweergegeven. In deze eerste stap spelen twee watermoleculen een\nbelangrijke rol.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "tussen C10 en C20",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "beide H-atomen / beide C-atomen / beide koolstofstaarten aan weerszijden van de C=C-binding steken (vanwege de ringstructuur) dezelfde kant uit",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nTussen C10 en C20.\nDe H-atomen aan weerszijden van de C=C-binding (tussen C11 en C12)\nbevinden zich aan dezelfde kant (ten opzichte van die binding). /\nDe C-atomen aan weerszijden van de C=C-binding (tussen C11 en C12)\nbevinden zich beide aan dezelfde kant (ten opzichte van die binding).\nDe getekende variant komt dus overeen met 11-cis-retinal.\nVW-1028-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-2-q10",
+      "exam_id": "vwo-scheikunde-2021-2",
+      "question_number": 10,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur"
+      ],
+      "group_title": "Retinal in het oog",
+      "intro_text": "figuur 2\nIn de holte van opsine is tegenover het gebonden retinal een restgroep\nvan Glu aanwezig. Door de afstanden en aanwezige ladingen in de holte\nzijn de watermoleculen links van de pijl op een specifieke wijze\ngeoriënteerd ten opzichte van de restgroepen in opsine.\nHierbij spelen waterstofbruggen en nog een andere soort binding een rol.",
+      "question_text": "Leg uit welke andere soort binding links van de pijl nog meer zorgt voor\nde oriëntatie van de watermoleculen ten opzichte van de restgroepen in\nopsine.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2021-2/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "het negatief geladen zuurstofatoom trekt de positieve kant van het bovenste watermolecuul aan / de N+ trekt de δ–-lading van (het zuurstofatoom in) het onderste watermolecuul aan",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "conclusie dat het een ion-dipool-binding is",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- De oriëntatie van de watermoleculen wordt mede veroorzaakt door een\nion-dipool-binding. Het negatief geladen zuurstofatoom trekt de\npositieve kant van het bovenste watermolecuul aan.\n- De oriëntatie van de watermoleculen wordt mede veroorzaakt door een\nion-dipool-binding. De N+ trekt de δ–-lading van (het zuurstofatoom in)\nhet onderste watermolecuul aan.\nOpmerking\nWanneer een antwoord is gegeven als: ‘De oriëntatie van de\nwatermoleculen wordt mede veroorzaakt door een dipool-dipoolbinding.\nElk watermolecuul is een dipool, waardoor ze zich zo ordenen.’, dit goed\nrekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-2-q11",
+      "exam_id": "vwo-scheikunde-2021-2",
+      "question_number": 11,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "kb"
+      ],
+      "group_title": "Retinal in het oog",
+      "intro_text": "De na stap 1 weergegeven watermoleculen blijven aanwezig in de holte\nvan opsine. Ze zijn hierbij onder andere met waterstofbruggen gebonden\naan restgroepen van de peptideketen.",
+      "question_text": "Teken op de uitwerkbijlage een waterstofbrug tussen een molecuul water\nen een van de weergegeven restgroepen van de peptideketen.\nVW-1028-a-o\nOpsine bevindt zich deels in het celmembraan.\nIn figuur 3 is vereenvoudigd weergegeven hoe opsine zich volgens\nonderzoekers in het celmembraan bevindt. Voor de duidelijkheid is een\ndeel van het celmembraan lichter weergegeven.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2021-2/fig-p06-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2021-2/worksheet-q11.png",
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juist antwoord zijn:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\nIndien behalve een juiste ook een onjuiste waterstofbrug is getekend 0",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-2-q12",
+      "exam_id": "vwo-scheikunde-2021-2",
+      "question_number": 12,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "base"
+      ],
+      "group_title": "Retinal in het oog",
+      "intro_text": "figuur 3\nDe onderzoekers hebben de modelvoorstelling onder andere gebaseerd\nop de hydropathie-index. Deze index wordt modelmatig berekend en geeft\naan in hoeverre een aminozuureenheid in een peptideketen hydrofiel of\nhydrofoob is. Hoe hoger de hydropathie-index, hoe meer de hydrofobe\neigenschappen overheersen. In figuur 4 is de hydropathie-index van alle\naminozuureenheden van opsine weergegeven.\nfiguur 4\nIn figuur 3 zijn twee gebieden uit opsine vetgedrukt en aangeduid met de\nletters X en Y. Deze gebieden bevatten een aantal aminozuureenheden.\nDe nummers van deze aminozuureenheden kunnen met behulp van\nfiguur 4 worden geschat.",
+      "question_text": "Geef met behulp van figuur 3 en figuur 4 een schatting van de nummers\nvan de aminozuureenheden die horen bij de gebieden X en Y.\nNoteer je antwoord als volgt:\n- gebied X: nummers … t/m …\n- gebied Y: nummers … t/m …\nVW-1028-a-o\nIn het menselijk oog komen drie verschillende varianten van opsine voor.\nDe peptideketen van elke opsine heeft een iets andere ruimtelijke bouw.\nHierdoor treedt de isomerisatie van retinal op bij verschillende kleuren\nlicht, zoals rood en groen. De genen voor de ‘rode’ en ‘groene’ opsine zijn\nvoor een groot deel aan elkaar gelijk.\nIn figuur 5 is een gedeelte van het coderende DNA van beide varianten\nweergegeven vanaf de base met nummer 826. De genetische code van\nbeide opsines begint hierbij bij base nummer 1. Het startcodon codeert\nvoor de aminozuureenheid met nummer 1.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2021-2/fig-p06-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebied X: nummers 125 t/m 135 (marge 110-145)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebied Y: nummers 250 t/m 275 (marge 235-280)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-2-q13",
+      "exam_id": "vwo-scheikunde-2021-2",
+      "question_number": 13,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "base"
+      ],
+      "group_title": "Retinal in het oog",
+      "intro_text": "figuur 5\nUit de basenvolgordes in figuur 5 valt het nummer af te leiden van de\neerste aminozuureenheid die in ‘rode’ opsine anders is dan in ‘groene’\nopsine.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Geef het nummer van de eerste aminozuureenheid die in ‘rode’ opsine\nanders is dan in ‘groene’ opsine.\n- Geef aan welke aminozuureenheid zich op die plaats in de\npeptideketen van ‘rode’ opsine bevindt en welke zich in de\npeptideketen van ‘groene’ opsine bevindt.\nVW-1028-a-o",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2021-2/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "nummer 277",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Tyr in ‘rode’ opsine en Phe in ‘groene’ opsine",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "VW-1028-a-c\nVraag Antwoord Scores\nSlim gebruik van glycerol",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-2-q14",
+      "exam_id": "vwo-scheikunde-2021-2",
+      "question_number": 14,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "ester",
+        "structuurformule"
+      ],
+      "group_title": "Slim gebruik van glycerol",
+      "intro_text": "Biodiesel wordt geproduceerd door methanol toe te voegen aan\nplantaardige olie of dierlijk vet. Hierbij treedt een reactie op waarbij esters\nvan methanol en vetzuren worden gevormd. Tevens wordt hierbij glycerol\n(propaan-1,2,3-triol) gevormd.",
+      "question_text": "Geef de reactievergelijking van de vorming van biodiesel uit vet.\n- Gebruik structuurformules.\n- Noteer de koolwaterstofrest van een vetzuur als CxHy.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "links van de pijl de structuurformules van het vet en van methanol",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "rechts van de pijl de structuurformule van de methylester van het vetzuur",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "rechts van de pijl de structuurformule van glycerol en de elementbalans juist bij uitsluitend de juiste formules links en rechts van de pijl",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nOpmerking\nWanneer in vraag 1 en 14 is gebruikgemaakt van dezelfde onjuiste\nmolecuulformule van methanol, dit hier niet aanrekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-2-q15",
+      "exam_id": "vwo-scheikunde-2021-2",
+      "question_number": 15,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur"
+      ],
+      "group_title": "Slim gebruik van glycerol",
+      "intro_text": "Door de toename van de biodieselproductie is een overschot aan glycerol\nop de wereldmarkt ontstaan. Dit heeft geleid tot onderzoek naar de\nomzetting van glycerol met behulp van micro-organismen tot waardevolle\nchemicaliën. Een van deze chemicaliën is butaandizuur. De bacterie\nAnaerobiospirillum succiniciproducens kan onder zuurstofloze\nomstandigheden glycerol omzetten tot butaandizuur (C4H6O4).\nDe vergelijking van deze omzetting is hieronder weergegeven.\nC3H8O3 + CO2  C4H6O4 + H2O (reactie 1)\nDe bacterie kan ook glucose omzetten tot butaandizuur. In deze reactie\n(reactie 2) reageert glucose met koolstofdioxide tot butaandizuur,\nethaanzuur en water.\nIn reactie 2 ontstaat 4 mol butaandizuur uit 3 mol glucose.",
+      "question_text": "Geef de vergelijking van reactie 2 in molecuulformules.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "links van de pijl C6H12O6 en rechts van de pijl C4H6O4 en H2O",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "links van de pijl CO2 en rechts van de pijl C2H4O2/CH3COOH",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de elementbalans juist bij uitsluitend de juiste formules links en rechts van de pijl",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "3 C6H12O6 + 2 CO2  4 C4H6O4 + 2 C2H4O2 + 2 H2O\nVW-1028-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-2-q16",
+      "exam_id": "vwo-scheikunde-2021-2",
+      "question_number": 16,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k",
+        "exotherm",
+        "reactiewarmte"
+      ],
+      "group_title": "Slim gebruik van glycerol",
+      "intro_text": "Reactie 1 verloopt traag. Reactie 2 verloopt sneller, maar door de\nbacteriën worden dan meer bijproducten gevormd.\nEen groep onderzoekers heeft onderzocht of de productie van\nbutaandizuur uit glycerol kan worden geoptimaliseerd door de bacteriën\ngelijktijdig glycerol en glucose te laten omzetten.\nZe voerden een serie experimenten uit waarbij zij de bacteriën lieten\ngroeien in een mengsel met enkel glycerol en in mengsels van glycerol\nmet wisselende gehaltes glucose.\nBij een mengsel met een startgehalte van 5,00 g L–1 glycerol en 1,25 g L–1\nglucose werd uiteindelijk 7,3 g L–1 butaandizuur geproduceerd.",
+      "question_text": "Bereken het rendement van deze vorming van butaandizuur.\n- Neem aan dat alle beginstof geheel werd omgezet.\n- Gebruik gegevens van reactie 1 en 2.\nVW-1028-a-o\nReacties 1 en 2 zijn beide exotherm. De vrijgekomen energie wordt door\nde bacteriën gebruikt voor groei.\nDe vormingswarmte van butaandizuur is –9,40·105 J mol–1 en die van\nglycerol is –6,64·105 J mol–1.\nDe reactiewarmte van reactie 2 is –1,82·105 J per mol butaandizuur.\nBij de gebruikte omstandigheden wordt 85% van het butaandizuur\ngevormd uit reactie 1.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste berekening zijn:",
+          "points": 4,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste berekening zijn:\n7,3\n= 97(%)\n 5,00 1,25 4 \n +    118\n 92,1 180 3 \nof\n5,00 - 2\nEr kan maximaal = 5,43 10 (mol) × butaandizuur worden gevormd uit\n92,1\n1,25 4 - 3\nglycerol en  = 9,26 10 (mol) × uit glucose.\n180 3\nDat is totaal  5,43 10 × - 2 + 9,26 10 × - 3   118 = 7,50 (g) butaandizuur.\n7,3\nHet rendement is 7,50 = 97(%).\n- de molaire massa’s juist (1p)\n- omrekening van de massa glycerol respectievelijk glucose naar de\nchemische hoeveelheid butaandizuur die maximaal kan worden\ngevormd uit elk van beide stoffen 1\n- omrekening naar de totale massa butaandizuur die maximaal kan\nworden gevormd 1\n- omrekening naar het rendement (1p)\nVW-1028-a-c\nVraag Antwoord Scores\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 16, moet Voorbeelden van een juiste berekening zijn: 7,3 97(%) 5,00 1,25 4 118 92,1 180 3 =   +       of Er kan maximaal 2 5,00 5,43 10 (mol) 92,1 - = × butaandizuur worden gevormd uit glycerol en 3 1,25 4 9,26 10 (mol) 180 3 -  = × uit glucose. Dat is totaal   2 3 5,43 10 9,26 10 118 7,50 (g) - - × + ×  = butaandizuur. Het rendement is 7,3 97(%). 7,50 = • de molaire massa’s juist 1 • omrekening van de massa glycerol respectievelijk glucose naar de chemische hoeveelheid butaandizuur die maximaal kan worden gevormd uit elk van beide stoffen 1 • omrekening naar de totale ma",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-2-q17",
+      "exam_id": "vwo-scheikunde-2021-2",
+      "question_number": 17,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k",
+        "reactiewarmte"
+      ],
+      "group_title": "Slim gebruik van glycerol",
+      "intro_text": null,
+      "question_text": "Bereken de totale reactiewarmte in joule per kg butaandizuur dat wordt\ngevormd volgens reacties 1 en 2. In de reacties komt water voor als\nvloeistof.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "juiste absolute waarden van de vormingswarmtes van alle stoffen in reactie 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van de reactiewarmte van reactie 1 per mol butaandizuur",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekening naar de totale reactiewarmte per mol butaandizuur",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekening naar de totale reactiewarmte in J kg–1",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\nDe reactiewarmte van reactie 1 is - E begin + E eind =\n-   - 6,64 10 × 5  +  - 3,94 10 × 5   +   - 9,40 10 × 5  +  - 2,86 10 × 5   =- 1,68 10 (J mol × 5 - 1 ).\n   \nDe totale reactiewarmte is dan\n0,85   - 1,68 10 × 5  + 0,15   - 1,82 10 × 5  =- 1,70 10 (J mol × 5 - 1 ).\n10 3\nDat is  - 1,70 10 × 5  =  - 1,4 10 (J kg × 6 - 1 ).\n118\nOpmerking\nWanneer in vraag 16 een onjuiste molaire massa van butaandizuur is\ngebruikt en dezelfde fout in vraag 17 opnieuw is gemaakt, dit hier niet\naanrekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-2-q18",
+      "exam_id": "vwo-scheikunde-2021-2",
+      "question_number": 18,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "base",
+        "ph"
+      ],
+      "group_title": "Slim gebruik van glycerol",
+      "intro_text": "De vorming van butaandizuur zorgt voor een verlaging van de pH van het\nreactiemengsel. Om de pH constant te houden, wordt gedurende het\nexperiment natronloog aan het mengsel toegevoegd. Hierdoor vormt zich\nuiteindelijk een buffer in het reactiemengsel.",
+      "question_text": "Leg uit dat zich gedurende het experiment een buffer vormt in het\nreactiemengsel.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat in de reacties een zwak zuur ontstaat",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "notie dat door het toevoegen van natronloog/NaOH de geconjugeerde base wordt gevormd",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nGedurende het experiment wordt butaandizuur (en ethaanzuur) gevormd.\nDit is een zwak zuur. Door het toevoegen van natronloog/NaOH wordt het\nzuur deels omgezet tot de geconjugeerde base. Een mengsel van een zwak\nzuur en (voldoende) geconjugeerde base is een buffer / heeft een\nbufferwerking.\nVW-1028-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-2-q19",
+      "exam_id": "vwo-scheikunde-2021-2",
+      "question_number": 19,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "ph"
+      ],
+      "group_title": "Slim gebruik van glycerol",
+      "intro_text": "Bij het experiment met uitsluitend glycerol bleek dat de opbrengst aan\nbutaandizuur maximaal was als het gehalte glycerol in de reactor constant\nwerd gehouden.\nDe hoeveelheid glycerol die tijdens het verloop van het experiment moet\nworden aangevuld, kon worden bepaald door te meten hoeveel NaOH er\nnodig was om de pH constant te houden.\nBij de gebruikte pH was het door de bacteriën gevormde butaandizuur\n(C4H6O4) voor 87% omgezet tot C4H4O4 2‒ en voor 13% tot C4H5O4 ‒.\nIn het experiment had in totaal 7,50 mL 2,00 M natronloog gereageerd.",
+      "question_text": "Bereken de massa in g glycerol die is omgezet.\n- Neem aan dat het butaandizuur uitsluitend via reactie 1 wordt\ngevormd.\n- Geef de uitkomst in het juiste aantal significante cijfers.\nVW-1028-a-o",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste berekening zijn:",
+          "points": 4,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste berekening zijn:\n7,50  10 - 3  2,00\n 92,1 = 7,4 10 × - 1 (g)\n87 13\n 2 +  1\n10 2 10 2\nof\nEr is dan 7,50  10 - 3  2,00 = 1,50 10 × - 2 (mol) OH– toegevoegd.\n1,50  10 - 2\nEr is dus = 8,02 10 × - 3 (mol) butaandizuur omgezet.\n87 13\n 2 +  1\n10 2 10 2\nDe massa glycerol is dus 8,02 10 × - 3  92,1 = 7,4 10 × - 1 (g).\n- berekening van de chemische hoeveelheid OH– (1p)\n- omrekening naar de chemische hoeveelheid butaandizuur die is omgezet (1p)\n- omrekening naar de massa in g glycerol die is omgezet (1p)\n- de uitkomst van de berekening gegeven in twee significante cijfers (1p)\nOpmerking\nWanneer in vraag 16 een onjuiste molaire massa van glycerol is gebruikt\nen dezelfde fout in vraag 19 opnieuw is gemaakt, dit hier niet aanrekenen.\nVW-1028-a-c\nVraag Antwoord Scores\nDoerian, een delicatesse?\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 19, moet Voorbeelden van een juiste berekening zijn: 3 1 2 2 7,50 10 2,00 92,1 7,4 10 (g) 87 13 2 1 10 10 - -    = ×  +  of Er is dan 3 2 7,50 10 2,00 1,50 10 (mol) - -   = × OH– toegevoegd. Er is dus 2 3 2 2 1,50 10 8,02 10 (mol) 87 13 2 1 10 10 - -  = ×  +  butaandizuur omgezet. De massa glycerol is dus 3 1 8,02 10 92,1 7,4 10 (g). - - ×  = × • berekening van de chemische hoeveelheid OH– 1 • omrekening naar de chemische hoeveelheid butaandizuur die is omgezet 1 • omrekening naar de massa in g glycerol die is omgezet 1 • de uitkomst van de berekening gegeven in twee signi\n- bij vraag 19, moet bij de vierde deelscore het scorepunt altijd worden toegekend ongeacht het gegeven antwoord en ongeacht of een antwoord gegeven is.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-2-q20",
+      "exam_id": "vwo-scheikunde-2021-2",
+      "question_number": 20,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "kb"
+      ],
+      "group_title": "Doerian, een delicatesse?",
+      "intro_text": "Doerian is een vrucht met een kenmerkende geur. De een houdt ervan\nterwijl de ander de geur weerzinwekkend vindt. Uit onderzoek is gebleken\ndat in doerians vooral twee verbindingen geurbepalend zijn: ESET en\nEMB. Als een van beide verbindingen ontbreekt, is de kenmerkende\ndoerian-geur er niet. De structuurformules van deze verbindingen zijn\nweergegeven in figuur 1.\nfiguur 1\nGebleken is dat van ESET twee stereo-isomeren voorkomen in doerians.",
+      "question_text": "Teken op de uitwerkbijlage de twee stereo-isomeren van ESET.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2021-2/fig-p10-01.png",
+        "/exam-assets/vwo-scheikunde-2021-2/fig-p10-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2021-2/worksheet-q20.png",
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van juist antwoord is:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van juist antwoord is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-2-q21",
+      "exam_id": "vwo-scheikunde-2021-2",
+      "question_number": 21,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "kb"
+      ],
+      "group_title": "Doerian, een delicatesse?",
+      "intro_text": "Uit eerder onderzoek was de aanwezigheid van een groot aantal stoffen in\ndoerians al bekend. Om de gehaltes van deze stoffen te kunnen bepalen,\nzijn van deze stoffen analoga gemaakt.\nDit zijn stoffen waarbij in de moleculen een of meer atomen zijn\nvervangen door bijvoorbeeld 2H en 13C.\nIn ESET werden twee 12C-atomen vervangen door 13C-atomen.\nDe gevormde stof wordt in het vervolg aangeduid met ESET-13.\nESET-13 werd gemaakt door gebruik te maken van ethanal, waarin twee\n13C-atomen aanwezig zijn. In figuur 2 zijn de hierbij verlopende reacties\nweergegeven.\nfiguur 2\nVW-1028-a-o\nIn stap 2 wordt uitsluitend deeltje X gevormd. Het mechanisme van de\nreactie in stap 2 is op de uitwerkbijlage onvolledig weergegeven.",
+      "question_text": "Maak op de uitwerkbijlage het mechanisme van de reactie in stap 2\ncompleet.\n- Geef rechts van de pijl de structuurformule van deeltje X.\n- Geef in alle deeltjes de niet-bindende elektronenparen aan.\n- Geef met pijlen weer hoe elektronenparen worden verplaatst tijdens\ndeze reactie.\n- Geef formele ladingen weer wanneer die voorkomen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2021-2/worksheet-q21.png",
+      "rubric": [
+        {
+          "criterion": "rechts van de pijl de structuurformule van X met de formele lading op het O-atoom",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de niet-bindende elektronenparen juist",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de pijlen juist",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van juist antwoord is:\nOpmerking\nHet noteren van 13C als C niet aanrekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-2-q22",
+      "exam_id": "vwo-scheikunde-2021-2",
+      "question_number": 22,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "activeringsenergie",
+        "k"
+      ],
+      "group_title": "Doerian, een delicatesse?",
+      "intro_text": "Van de weergegeven omzettingen in figuur 2 is stap 2 de\nsnelheidsbepalende stap. Van stap 2 en 3 zijn drie mogelijke\nenergiediagrammen weergegeven in figuur 3.\nfiguur 3",
+      "question_text": "Leg uit welk van de diagrammen (P, Q of R) in overeenstemming is met\nde gegevens over de relatieve snelheden van stap 2 en stap 3 in figuur 2.\nVW-1028-a-o\nNa de reacties die zijn weergegeven in figuur 2, is uit het reactiemengsel\neen stof geïsoleerd met hetzelfde kookpunt als dat van ESET. Om te\nonderzoeken of deze stof inderdaad ESET-13 is, is van de stof een\nmassaspectrum genomen.\nBij de gebruikte techniek worden H+-ionen opgenomen, waarbij het\nmolecuul-ion [M–H]+ wordt gevormd. Uit het molecuul-ion worden\nvervolgens fragmenten gevormd. In figuur 4 is het massaspectrum van\nESET-13 weergegeven.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2021-2/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat de reactiesnelheid van stap 2 lager is dan die van stap 3 en dat stap 2 dus een hogere activeringsenergie heeft",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van juist antwoord is:\n(Stap 2 is langzaam, stap 3 is snel.) De activeringsenergie van stap 2 zal\n(dus) hoger zijn dan die van stap 3. Dit komt overeen met de gegevens in\ndiagram R.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-2-q23",
+      "exam_id": "vwo-scheikunde-2021-2",
+      "question_number": 23,
+      "subject": "Scheikunde",
+      "topic": "Analytische Chemie",
+      "subtopics": [
+        "piek",
+        "m/z"
+      ],
+      "group_title": "Doerian, een delicatesse?",
+      "intro_text": "figuur 4\nDe piek bij m/z = 91 kan worden verklaard uit het afsplitsen van een\nneutraal deeltje van het molecuul-ion.",
+      "question_text": "Leg uit welk neutraal deeltje is afgesplitst.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2021-2/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "berekening van de massa van het neutrale deeltje",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "H2S",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van juist antwoord is:\nDe totale massa van het molecuul-ion is 125 (u). De massa van het deeltje\nis dus 125 - 91 = 34 (u). Dit is H2S.\nVW-1028-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-2-q24",
+      "exam_id": "vwo-scheikunde-2021-2",
+      "question_number": 24,
+      "subject": "Scheikunde",
+      "topic": "Analytische Chemie",
+      "subtopics": [
+        "massaspectrum",
+        "piek",
+        "m/z"
+      ],
+      "group_title": "Doerian, een delicatesse?",
+      "intro_text": "In het massaspectrum van ESET-13 komt een piek voor bij m/z = 63.\nDeze piek wordt veroorzaakt door een fragment dat is ontstaan na het\nverbreken van één atoombinding in ESET-13.",
+      "question_text": "Leg uit welke atoombinding dat is.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "het ontstane deeltje met de 13C-atomen / [13CH3–13CH–SH]+ / [13CH3–13CH–SH] heeft een massa van 63 (u)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de atoombinding links naast het S-atoom wordt verbroken",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- Als in de keten de atoombinding links van het S-atoom wordt\nverbroken, ontstaat het deeltje [13CH3–13CH–SH]+ / [13CH3–13CH–SH].\nDit deeltje heeft een massa van 63 (u).\n- Als in de keten de atoombinding links van het S-atoom wordt\nverbroken, ontstaat een deeltje met (twee) 13C-atomen. Dit deeltje heeft\neen massa van 63 (u).",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-2-q25",
+      "exam_id": "vwo-scheikunde-2021-2",
+      "question_number": 25,
+      "subject": "Scheikunde",
+      "topic": "Analytische Chemie",
+      "subtopics": [
+        "chromatografie",
+        "analyse"
+      ],
+      "group_title": "Doerian, een delicatesse?",
+      "intro_text": "Om van alle aanwezige stoffen het gehalte te kunnen bepalen, wordt\ndoerian-pulp enkele malen geëxtraheerd. Na de extracties wordt het\nverkregen mengsel met behulp van GC-MS geanalyseerd. Dat houdt in\ndat het mengsel met behulp van gaschromatografie (GC) wordt\ngescheiden, waarna elke afzonderlijke stof in een massaspectrometer\n(MS) wordt geleid.\nVW-1028-a-o\nVan twee doerians is het gehalte EMB bepaald met behulp van\ngaschromatografie. Ook is met proefpersonen onderzocht welke doerian\neen sterkere geur had. Een sterkere geur wordt vooral bepaald door een\nhoger gehalte van EMB.\nBij dit onderzoek is een interne standaard gebruikt. De signaalsterkte van\nde interne standaard is recht evenredig met het ingespoten volume.\nWanneer in het onderzoek verschillende volumes zijn ingespoten, kunnen\nzo de resultaten toch met elkaar worden vergeleken.\nIn de tabel zijn de meetgegevens van beide doerians weergegeven.\ntabel\nsignaalsterkte interne standaard EMB\ndoerian 1 520 7250\ndoerian 2 320 5610",
+      "question_text": "Leg met behulp van de tabel uit welke doerian een sterkere geur heeft.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2021-2/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "bepaling (door berekening/schatting) van de verhouding signaalsterkte EMB signaalsterkte interne standaard bij beide doerians",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van juist antwoord is:\nBij doerian 1 is de verhouding\nsignaalsterkte EMB\nsignaalsterkte interne standaard = 13,9 / ongeveer 14.\nBij doerian 2 is de verhouding 17,5/ hoger. Het gehalte EMB is dus hoger\nbij doerian 2, dus doerian 2 heeft een sterkere geur.\nVW-1028-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2021-2-q26",
+      "exam_id": "vwo-scheikunde-2021-2",
+      "question_number": 26,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "base"
+      ],
+      "group_title": "Doerian, een delicatesse?",
+      "intro_text": "Als interne standaard is een oplossing van thiofeen bereid met een\nmolariteit van 1,20 · 10–2 mol L–1. Vervolgens werd 10,0 L van deze\noplossing toegevoegd aan 10,0 mL pulp van een doerian.\nBij deze doerian bleek de molverhouding EMB: thiofeen = 1,0: 0,18.\nDe molaire massa van EMB is 130 g mol–1.\nBij de gebruikte gaschromatograaf is de signaalsterkte recht evenredig\naan de hoeveelheid stof.",
+      "question_text": "Bereken het gehalte EMB in de pulp in g L–1.\nVW-1028-a-o einde ",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste berekening zijn:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste berekening zijn:\n10,0  10 - 6 1,0\n1,20 10 × - 2    130 = 8,7 10 (g L ) × - 3 - 1\n10,0  10 - 3 0,18\nof\nDe molariteit thiofeen in de pulp is\n10,0  10 - 6\n1,20 10 × - 2  = 1,20 10 (mol L ). × - 5 - 1\n10,0  10 - 3\n- 5 1,0 - 5 - 1\nDe molariteit EMB in de pulp is 1,20 10 ×  = 6,67 10 (mol L ). ×\n0,18\nHet gehalte EMB in de pulp is 6,67 10 × - 5  130 = 8,7 10 (g L ). × - 3 - 1\n- omrekening van de molariteit thiofeen in de standaard naar de\nmolariteit EMB in de pulp 1\n- omrekening naar het gehalte EMB in de pulp in g L–1 (1p)\n5 Aanleveren scores\nVerwerk per examinator in de applicatie Wolf:\n- de scores van de alfabetisch eerste vijf kandidaten voor wie het tweede-tijdvak-\nexamen de eerste afname is én\n- de scores van alle herkansende kandidaten.\nCito gebruikt beide gegevens voor de analyse van de examens. Om de gegevens voor\ndit doel met Cito uit te wisselen dient u ze uiterlijk op 23 juni te accorderen.\nOok na 23 juni kunt u nog tot en met 1 juli gegevens voor Cito accorderen. Deze\ngegevens worden niet meer meegenomen in de hierboven genoemde analyses, maar\nworden wel meegenomen bij het genereren van de groepsrapportage.\nNa accordering voor Cito kunt u in Wolf de gegevens nog wijzigen om ze vervolgens vrij\nte geven voor het overleg met de externe corrector. Deze optie is relevant als u Wolf\nook gebruikt voor uitwisseling van de gegevens met de externe corrector.\nderde tijdvak\nOok in het derde tijdvak wordt de normering mede gebaseerd op door kandidaten\nbehaalde scores. Wissel te zijner tijd ook voor al uw derde-tijdvak-kandidaten de scores\nuit met Cito via Wolf. Dit geldt niet voor de aangewezen vakken.\nVW-1028-a-c einde \naanvulling op het correctievoorschrift 2021-2\nscheikunde vwo\nCentraal examen vwo\nTijdvak 2\nCorrectievoorschrift\nAan de secretarissen van het eindexamen van de scholen voor vwo,\nBij het centraal examen scheikunde vwo:\nOp pagina 11, bij vraag 16, moet\nVoorbeelden van een juiste berekening zijn:\n7,3\n= 97(%)\n 5,00 1,25 4 \n +    118\n 92,1 180 3 \nof\n5,00 - 2\nEr kan maximaal = 5,43 10 (mol) × butaandizuur worden gevormd uit\n92,1\n1,25 4 - 3\nglycerol en  = 9,26 10 (mol) × uit glucose.\n180 3\nDat is totaal  5,43 10 × - 2 + 9,26 10 × - 3   118 = 7,50 (g) butaandizuur.\n7,3\nHet rendement is 7,50 = 97(%).\n- de molaire massa’s juist (1p)\n- omrekening van de massa glycerol respectievelijk glucose naar de\nchemische hoeveelheid butaandizuur die maximaal kan worden\ngevormd uit elk van beide stoffen 1\n- omrekening naar de totale massa butaandizuur die maximaal kan\nworden gevormd 1\n- omrekening naar het rendement (1p)\nworden vervangen door:\nVoorbeelden van een juiste berekening zijn:\n7,3 2\n 10 = 97(%)\n 5,00 1,25 4 \n +    118\n 92,1 180 3 \nof\n5,00 - 2\nEr kan maximaal = 5,43 10 × (mol) butaandizuur worden gevormd uit\n92,1\n1,25 4 - 3\nglycerol en  = 9,26 10 (mol) × uit glucose.\n180 3\nDat is totaal  5,43 10 × - 2 + 9,26 10 × - 3   118 = 7,50 (g) butaandizuur.\n7,3 2\nHet rendement is 7,50  10 = 97(%).\n- de molaire massa’s juist (1p)\n- omrekening van de massa glycerol respectievelijk glucose naar de\nchemische hoeveelheid butaandizuur die maximaal kan worden\ngevormd uit elk van beide stoffen 1\n- omrekening naar de totale massa butaandizuur die maximaal kan\nworden gevormd 1\n- omrekening naar het rendement (1p)\nen\nOp pagina 13, bij vraag 19, moet\nVoorbeelden van een juiste berekening zijn:\n7,50  10 - 3  2,00\n 92,1 = 7,4 10 × - 1 (g)\n87 13\n 2 +  1\n10 2 10 2\nof\nEr is dan 7,50  10 - 3  2,00 = 1,50 10 × - 2 (mol) OH– toegevoegd.\n1,50  10 - 2\nEr is dus = 8,02 10 × - 3 (mol) butaandizuur omgezet.\n87 13\n 2 +  1\n10 2 10 2\nDe massa glycerol is dus 8,02 10 × - 3  92,1 = 7,4 10 × - 1 (g).\n- berekening van de chemische hoeveelheid OH– (1p)\n- omrekening naar de chemische hoeveelheid butaandizuur die is omgezet (1p)\n- omrekening naar de massa in g glycerol die is omgezet (1p)\n- de uitkomst van de berekening gegeven in twee significante cijfers (1p)\nOpmerking\nWanneer in vraag 16 een onjuiste molaire massa van glycerol is gebruikt en\ndezelfde fout in vraag 19 opnieuw is gemaakt, dit hier niet aanrekenen.\nworden vervangen door:\nVoorbeelden van een juiste berekening zijn:\n7,50  10 - 3  2,00\n 92,1 = 7,39 10 × - 1 (g)\n87 13\n 2 +  1\n10 2 10 2\nof\nEr is dan 7,50  10 - 3  2,00 = 1,500 10 × - 2 (mol) OH– toegevoegd.\n1,500  10 - 2\nEr is dus = 8,021 10 × - 3 (mol) butaandizuur omgezet.\n87 13\n 2 +  1\n10 2 10 2\nDe massa glycerol is dus 8,021 10 × - 3  92,1 = 7,39 10 × - 1 (g).\n- berekening van de chemische hoeveelheid OH– (1p)\n- omrekening naar de chemische hoeveelheid butaandizuur die is omgezet (1p)\n- omrekening naar de massa in g glycerol die is omgezet (1p)\n- de uitkomst van de berekening gegeven in drie significante cijfers (1p)\nOpmerking\nWanneer in vraag 16 een onjuiste molaire massa van glycerol is gebruikt en\ndezelfde fout in vraag 19 opnieuw is gemaakt, dit hier niet aanrekenen.\nIk verzoek u dit bericht door te geven aan de correctoren scheikunde vwo.\nNamens het College voor Toetsen en Examens,\ndrs. P.J.J. Hendrikse,\nvoorzitter\ntweede aanvulling op het correctievoorschrift 2021-2\nscheikunde vwo\nCentraal examen vwo\nTijdvak 2\nCorrectievoorschrift\nAan de secretarissen van het eindexamen van de scholen voor vwo,\nBij het centraal examen scheikunde vwo:\nOp pagina 13, bij vraag 19, moet bij de vierde deelscore het scorepunt altijd worden\ntoegekend ongeacht het gegeven antwoord en ongeacht of een antwoord gegeven is.\nIk verzoek u dit bericht door te geven aan de correctoren scheikunde vwo.\nNamens het College voor Toetsen en Examens,\ndrs. P.J.J. Hendrikse,\nvoorzitter",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q16: bij vraag 16, moet Voorbeelden van een juiste berekening zijn: 7,3 97(%) 5,00 1,25 4 118 92,1 180 3 =   +       of Er kan maximaal 2",
+    "aanvulling aanvulling.pdf q19: bij vraag 19, moet Voorbeelden van een juiste berekening zijn: 3 1 2 2 7,50 10 2,00 92,1 7,4 10 (g) 87 13 2 1 10 10 - -    = ×  +  of E",
+    "aanvulling aanvulling_2.pdf q19: bij vraag 19, moet bij de vierde deelscore het scorepunt altijd worden toegekend ongeacht het gegeven antwoord en ongeacht of een antwoord g"
+  ]
+}

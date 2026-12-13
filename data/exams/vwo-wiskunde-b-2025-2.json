@@ -1,0 +1,919 @@
+{
+  "id": "vwo-wiskunde-b-2025-2",
+  "subject": "Wiskunde B",
+  "year": 2025,
+  "period": 2,
+  "title": "VWO Wiskunde B 2025 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 2.1,
+  "max_points": 77,
+  "source_url": "https://www.examenblad.nl/2025/vwo/vakken/exacte-vakken/wiskunde-b-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-b-2025-2-q01",
+      "exam_id": "vwo-wiskunde-b-2025-2",
+      "question_number": 1,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "tan"
+      ],
+      "group_title": "Beweging over twee lijnen",
+      "intro_text": "Voor t  0 beweegt het punt P volgens de bewegingsvergelijkingen:\n x ( ) t = 8 t 2\n P\ny ( ) t = 4 - 4 t 2\n P\nVoor t  0 beweegt tegelijkertijd het punt Q volgens de\nbewegingsvergelijkingen:\nx ( ) t =+ 1 3 t\n Q\n y ( ) t = 4 t\nQ\nHierbij is t de tijd.\nZowel de baan van P als de baan van Q is een deel van een lijn.\nIn figuur 1 zijn deze banen weergegeven.\nfiguur 1\nIn figuur 1 is de positie van P en van Q voor een waarde van t\nweergegeven. Er geldt:\n- P ligt onder de x-as en Q ligt boven de x-as én\n- P en Q hebben gelijke afstand tot de x-as.",
+      "question_text": "Bereken exact de y-coördinaat van P in dit geval.\nPunt Q beweegt met constante snelheid over zijn baan. De snelheid ( ) v t\nwaarmee P over zijn baan beweegt, is niet constant. Er geldt: op t = 5 is\nde snelheid van P acht keer zo groot als de snelheid van Q.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2025-2/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er moet gelden - (4 - 4 t 2 ) = 4 t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een exacte berekening waaruit volgt t = 1 + 1 5",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het eindantwoord y =- - P 2 2 5 (of een vergelijkbare uitdrukking)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2025-2-q02",
+      "exam_id": "vwo-wiskunde-b-2025-2",
+      "question_number": 2,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [],
+      "group_title": "Beweging over twee lijnen",
+      "intro_text": null,
+      "question_text": "Bewijs dat op t = 5 de snelheid van P inderdaad acht keer zo groot is\nals de snelheid van Q.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "t = 16 t t =- 8 t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "v t ( ) = (16 ) t 2 +- ( 8 ) t 2 = 320 t 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De snelheid van Q is ( 3 2 + 4 2 =) 5",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "320 ( 5) × 2 = 40 (dus op t = 5 is de snelheid van P acht keer zo groot als de snelheid van Q)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voor de bewegingsvergelijkingen van P geldt d x en d y\nd d",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2025-2-q03",
+      "exam_id": "vwo-wiskunde-b-2025-2",
+      "question_number": 3,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "lijnstuk",
+        "coördinaten"
+      ],
+      "group_title": "Beweging over twee lijnen",
+      "intro_text": "In figuur 2 zijn opnieuw de banen van P en Q weergegeven. Ook is voor\nt = 1 en voor t = 1 1 het lijnstuk PQ weergegeven. De helling van lijnstuk\n2 2\nPQ is afhankelijk van t.\nfiguur 2\nOp een tijdstip t is de helling van lijnstuk PQ gelijk aan 4 3.",
+      "question_text": "Bereken exact de coördinaten van P in dit geval.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2025-2/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De helling van lijnstuk PQ is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "= 4 geeft 3(4 t - 4 + 4 t 2 ) = 4(1 3 + t - 8 t 2 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een exacte berekening waaruit volgt dat 2 t = 16",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De coördinaten van P zijn 128 112 ( , )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "4 t - 4 + 4 t 2\n1 3 + t - 8 t 2\n4 t - 4 + 4 t 2\n1 3 + t - 8 t 2 3\n44\n44 44\nof\n- De richtingscoëfficiënt van de baan van Q is 4 3, dus P moet op de baan\nvan Q liggen 1\n- P ligt dan op de lijn met vergelijking y = 4 x - 4, dus 4 - 4 t 2 = 4 × 8 t 2 - 4 (1p)\n3 3 3 3\n- Een exacte berekening waaruit volgt dat 2 t = 16 (1p)\n44\n- De coördinaten van P zijn 128 112 (, ) (1p)\n44 44\nVraag Antwoord Scores\nOpbrengst van zonnepanelen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2025-2-q04",
+      "exam_id": "vwo-wiskunde-b-2025-2",
+      "question_number": 4,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "sin",
+        "cos",
+        "tan"
+      ],
+      "group_title": "Opbrengst van zonnepanelen",
+      "intro_text": "Op het platte dak van de uitbouw van foto\neen huis aan de Parallelweg 10A\nworden tien even grote\nzonnepanelen geïnstalleerd.\nDe panelen worden op een stalen\nframe gemonteerd dat gekanteld is\nin de richting van het zuiden. Op\nhet horizontale platte dak worden\nze in twee rijen achter elkaar\ngeplaatst. Zie de foto.\nVoorafgaand aan de installatie heeft de leverancier een tekening gemaakt\nvan een zijaanzicht van de opstelling van de panelen. Zie figuur 1, die ook\nvergroot op de uitwerkbijlage staat. In die situatie verwacht de leverancier\nmaximale energieopbrengst.\nfiguur 1\nMet behulp van deze tekening berekent de leverancier de lengte b (in cm)\nvan de te gebruiken panelen. In de tekening geldt:\n- de punten P, Q, R en S zijn de hoekpunten van twee panelen; punt P\nligt recht boven de linker dakrand en punt S recht boven de rechter\ndakrand;\n- de panelen maken een hoek van 30 met het dakoppervlak;\n- de lengte van de dakrand is 172 cm;\n- de lengte van PQ en van RS is b cm;\n- b is zo gekozen dat een zonnestraal door Q, die een hoek van 28\nmet de dakrand maakt, in R terecht komt; in dat geval ligt de achterste\nrij panelen niet in de schaduw van de voorste rij panelen.\nDe rand en de dikte van de zonnepanelen worden in deze opgave buiten\nbeschouwing gelaten.",
+      "question_text": "Bereken algebraïsch de waarde van b die de leverancier heeft berekend.\nGeef je eindantwoord in gehele centimeters. Je mag hierbij gebruikmaken\nvan de uitwerkbijlage.\nIn figuur 2 is het door de zonnepanelen geleverde vermogen P in kW op A\neen zonnige 31 augustus uitgezet tegen de tijd t in uren. Uitgaande van\nde meetwaarden tussen zonsopkomst en zonsondergang is de zwarte\nvloeiende kromme getekend.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2025-2/fig-p07-01.png",
+        "/exam-assets/vwo-wiskunde-b-2025-2/fig-p07-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-b-2025-2/worksheet-q04.png",
+      "rubric": [
+        {
+          "criterion": "In driehoek PQR geldt: = ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt PR = 1,806... × b",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "RS' = ( cos(30 ) b  = )0,866... × b (met S’ de loodrechte projectie van S op de lijn door P en R)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er geldt 1,806... ×+ b 0,866... × b = 172",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft b = 64 (cm)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "b PR\nsin(28 )  sin(122 )\nof\n- QQ' = ( sin(30 ) b  = )0,5 b (met Q’ de loodrechte projectie van Q op\nlijnstuk PR) 1\n0,5 b\n- Hieruit volgt Q'R = = 0,940... × b (1p)\ntan(28 ) \n- PQ' = ( cos(30 ) b  = )0,866... × b (1p)\n- Er geldt 0,940... ×+ b 2 0,866... × × b = 172 (1p)\n- Dit geeft b = 64 (cm) (1p)\nof\n- QQ' = PQ' × tan(30 )  en QQ' = Q'R × tan(28 )  (met Q’ de loodrechte\nprojectie van Q op lijnstuk PR) 1\n- Hieruit volgt Q'R = PQ' × 1,085... (1p)\n- Q'R = 172 - 2 × PQ', dus 172 - 2 × PQ' = PQ' × 1,085... (1p)\n- Hieruit volgt PQ' = 55,738... (1p)\n55,738...\n- PQ = , dus b = 64 (cm) (1p)\ncos(30 )",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2025-2-q05",
+      "exam_id": "vwo-wiskunde-b-2025-2",
+      "question_number": 5,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "sin",
+        "cos"
+      ],
+      "group_title": "Opbrengst van zonnepanelen",
+      "intro_text": "figuur 2\nDe formule bij deze kromme is van de vorm:\nP = p cos( qt ) + sin(2 qt ) met 0  q  0,4\nA\nHierbij is t de tijd in uren met t = 7 om 7.00 uur.\nDe kromme gaat onder andere door de punten (9;1,0) en (18; 2,9).",
+      "question_text": "Bereken met behulp van deze punten de waarde van p en van q. Geef je\neindantwoorden in drie decimalen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2025-2/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt het stelsel",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "= kan cos(9 ) q cos(18 ) q worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft q = 0,231 en p =- 3,804",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "De gegevens invullen geeft het stelsel 1,0  = p cos(9 ) q + sin(18 ) q\n 2,9 = p cos(18 ) q + sin(36 ) q\n 1,0 - sin(18 ) q\np =\n cos(9 ) q\n 2,9 - sin(36 ) q\np =\n cos(18 ) q\nBeschrijven hoe de vergelijking 1,0 - sin(18 ) q 2,9 - sin(36 ) q\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2025-2-q06",
+      "exam_id": "vwo-wiskunde-b-2025-2",
+      "question_number": 6,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "sin",
+        "cos"
+      ],
+      "group_title": "Opbrengst van zonnepanelen",
+      "intro_text": "De buren op huisnummer 10B hebben ook zonnepanelen. De\nenergieopbrengst van deze panelen wordt direct gebruikt of direct\nteruggeleverd aan de energiemaatschappij. Eventueel energieverlies\nwordt in deze opgave buiten beschouwing gelaten.\nDe energieopbrengst wordt onder andere gebruikt voor het opladen van\neen elektrische auto. Alle elektriciteit die tijdens het opladen wordt\nopgewekt, wordt direct in de accu van de auto opgeslagen. Zo wordt de\naccu met enkel zonne-energie opgeladen.\nOp 31 augustus wordt het geleverde vermogen P in kW tussen B\nzonsopkomst en zonsondergang van de zonnepanelen op dit adres in een\nmodel benaderd met de formule:\nP =- 4,8cos(0,23 ) t\nB\nHierbij is t de tijd in uren met t = 7 om 7.00 uur.\nDe grafiek van P is in figuur 3 weergegeven. B\nfiguur 3\nDe energieopbrengst E in kWh tussen twee tijdstippen 1t en 2t is te\nberekenen met de integraal:\nt 2\nE = P B d t met 1 t  t\n2\nt 1\nOm 11.00 uur wordt de elektrische auto aan de laadpaal gekoppeld.\nDe accu, met opslagcapaciteit 72 kWh, is op dat tijdstip voor de helft\nopgeladen.\nt 2\nMet behulp van de integraal  P B d t kan worden berekend hoe lang\n11\nhet duurt tot de accu voor driekwart is opgeladen met de elektriciteit die\ndoor de panelen is opgewekt.",
+      "question_text": "Bereken met behulp van primitiveren hoeveel minuten dat duurt. Geef je\neindantwoord als geheel getal.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2025-2/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er geldt  - 4,8cos(0,23 ) d =18 t t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een primitieve van 4,8cos(0,23 )t - is - 4,8 ×",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Grenzen invullen geeft de vergelijking - 20,86... (sin(0,23 ) × t 2 - sin(2,53)) = 18",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft 2 t = 14,930...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het opladen duurt 236 (min) (of 3 uur en 56 minuten)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "t 2\n11\n0,23 sin(0,23 )t\nVierkant en driehoek",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2025-2-q07",
+      "exam_id": "vwo-wiskunde-b-2025-2",
+      "question_number": 7,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek"
+      ],
+      "group_title": "Vierkant en driehoek",
+      "intro_text": "De functie f wordt gegeven door f x ( ) = ln(3 ) x.\nIn figuur 1 zijn de grafiek van f en het vierkant PQRS weergegeven.\nfiguur 1\nVoor vierkant PQRS geldt:\n- elke zijde is evenwijdig met de x-as of de y-as;\n- de hoekpunten P en R liggen op de grafiek van f;\n- de x-coördinaat van R is drie keer zo groot als de x-coördinaat p\nvan P.",
+      "question_text": "Bereken algebraïsch de coördinaten van P. Geef je eindantwoorden in\ntwee decimalen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2025-2/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De coördinaten van P zijn ( ,ln(3 )) p p en de coördinaten van R zijn (3 ,ln(9 )) p p",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er moet gelden 2 p = ln(9 ) p - ln(3 ) p",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus 2 p = ln(3)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt ( p = 1 2 ln(3) dus) x = 0,55 en y = 0,50",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "P P",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2025-2-q08",
+      "exam_id": "vwo-wiskunde-b-2025-2",
+      "question_number": 8,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "grafiek"
+      ],
+      "group_title": "Vierkant en driehoek",
+      "intro_text": "De lijn met vergelijking y = a snijdt de y-as in punt A en de grafiek van\nf in punt B. De raaklijn in het punt B aan de grafiek van f snijdt de y-as in\npunt C. Zie figuur 2.\nfiguur 2\nEr geldt: voor elke waarde van a heeft lijnstuk AC lengte 1.",
+      "question_text": "Bewijs dit.\nDe lijn door A loodrecht op de raaklijn BC snijdt deze raaklijn in punt D.\nIn figuur 3 is voor een waarde van a de rechthoekige driehoek ACD grijs\nweergegeven.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2025-2/fig-p10-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "ln(3 ) x = a geeft x = 1 3 ea",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "f ' x ( ) =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De richtingscoëfficiënt van de raaklijn is f ' e =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een exacte toelichting waaruit volgt dat y C = a -  (dus 1 AC =) 1",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "B\n1\nx\n 1 a  3\n3 e a\nof\n1\n- f ' x ( ) = (1p)\nx\n- De richtingscoëfficiënt van de raaklijn is 1 (1p)\nAB\n- De richtingscoëfficiënt van de raaklijn is ook AC (1p)\nAB\nAC 1\n- Dit geeft = (dus AC =) 1 (1p)\nAB AB\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2025-2-q09",
+      "exam_id": "vwo-wiskunde-b-2025-2",
+      "question_number": 9,
+      "subject": "Wiskunde B",
+      "topic": "Integraalrekening",
+      "subtopics": [
+        "oppervlakte"
+      ],
+      "group_title": "Vierkant en driehoek",
+      "intro_text": "figuur 3\nAls a varieert, varieert de lengte van zijde CD.\nAls L de lengte van zijde CD is, dan geldt voor de oppervlakte van de\ndriehoek:\nOpp( ACD ) = 1 L 2 - L 4\n2",
+      "question_text": "Bewijs dit.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2025-2/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Gebruik van de stelling van Pythagoras in driehoek ACD geeft AD = 1 - L 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(Omdat L  0 geldt) Opp  ACD  = 1 × L × 1 - L 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Opp  ACD  = 1 × L 2 × 1 - L 2 = 1 L 2 - L 4",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2\n2 2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2025-2-q10",
+      "exam_id": "vwo-wiskunde-b-2025-2",
+      "question_number": 10,
+      "subject": "Wiskunde B",
+      "topic": "Integraalrekening",
+      "subtopics": [
+        "oppervlakte"
+      ],
+      "group_title": "Vierkant en driehoek",
+      "intro_text": null,
+      "question_text": "Bereken exact de maximale oppervlakte van driehoek ACD.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "= 2 L - 4 L 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Opp'  ACD  =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Opp ACD is maximaal als   2 L - 4 L 3 = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oppervlakte van driehoek ACD is maximaal voor L = 2 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De maximale oppervlakte is 1 4",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "d( L 2 - L 4 )\nd L\n2 L - 4 L 3\n4 L 2 - L 4\n2\nof\n- Opp ACD is maximaal als   L 2 - L 4 maximaal is (1p)\nd( L 2 - L 4 )\n- = 2 L - 4 L 3 (1p)\nd L\n- Opp ACD is maximaal als   2 L - 4 L 3 = 0 (1p)\n- De oppervlakte van driehoek ACD is maximaal voor L = 2 1 (1p)\n2\n- De maximale oppervlakte is 1 4 (1p)\nVraag Antwoord Scores\nTwee lijnstukken met eindpunt P",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2025-2-q11",
+      "exam_id": "vwo-wiskunde-b-2025-2",
+      "question_number": 11,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "loodlijn",
+        "middelloodlijn",
+        "lijnstuk"
+      ],
+      "group_title": "Twee lijnstukken met eindpunt P",
+      "intro_text": "Gegeven zijn de punten A(5,4) en B(8,5). Verder is een punt P p q (, )\ngegeven dat niet samenvalt met A of B.\nIn figuur 1 en 2 zijn voor twee posities van P de lijnstukken AP en BP\ngetekend.\nfiguur 1 figuur 2\nPunt P kan zo worden gekozen, dat P op de x-as ligt en AP en BP even\nlang zijn.",
+      "question_text": "Bereken exact de x-coördinaat van P waarbij dit het geval is.\n\nVector AP wordt 90 tegen de klok in om A gedraaid. Het resultaat is\n\nvector AC.\n\nVector BP wordt 90 met de klok mee om B gedraaid. Het resultaat is\n\nvector BD.\nPunt M is het midden van lijnstuk CD.\n  \nIn figuur 3 en 4 zijn voor twee posities van P de vectoren AP, AC, BP\n\nen BD weergegeven. Ook zijn het lijnstuk CD en punt M weergegeven.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2025-2/fig-p12-01.png",
+        "/exam-assets/vwo-wiskunde-b-2025-2/fig-p12-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Uit AP = BP en q = 0 volgt ( p - 5) 2 + (0 - 4) 2 = ( p - 8) 2 + (0 - 5) 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft p 2 - 10 p + 41 = p 2 - 16 p + 89",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een exacte berekening waaruit volgt dat p = 8",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Het inzicht dat (de x-coördinaat van) het snijpunt van de\nmiddelloodlijn van AB met de x-as moet worden bepaald 1\n- Een vectorvoorstelling van de middelloodlijn van AB is\n x   6 1   1 \n=  2  + t (of: een vergelijking van de middelloodlijn van\n   1   \n y  4  - 3 \n 2 \nAB is y =- 3 x + 24 ) 1\n- Een exacte berekening waaruit volgt dat x = P 8 (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2025-2-q12",
+      "exam_id": "vwo-wiskunde-b-2025-2",
+      "question_number": 12,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "lijnstuk",
+        "coördinaten"
+      ],
+      "group_title": "Twee lijnstukken met eindpunt P",
+      "intro_text": "figuur 3 figuur 4\nDe coördinaten van M zijn onafhankelijk van de positie van punt P.",
+      "question_text": "Bewijs dit.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2025-2/fig-p13-01.png",
+        "/exam-assets/vwo-wiskunde-b-2025-2/fig-p13-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "AP = ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "BP = ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "AC =  en BD = ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "OC = OA + AC =  +  ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "OD = OB + BD =  +  ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "OM = 1 × ( OC + OD ) = (dus de coördinaten van het midden M zijn 2  6 onafhankelijk van de positie van punt P)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "  p - 5 \n q - 4 \n  p - 8 \n q - 5 \n  4 - q    q - 5 \n p - 5   8 - p \n    5  4 - q \n 4  p - 5 \n    8  q - 5 \n 5  8 - p \n    6\nOpmerking \nAls in het zesde antwoordelement een vector OM wordt berekend waarbij\nin één of beide kentallen p en/of q voorkomt, mag voor dit antwoordelement\ngeen scorepunt worden toegekend.\nVraag Antwoord Scores\nWortel en sinus",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2025-2-q13",
+      "exam_id": "vwo-wiskunde-b-2025-2",
+      "question_number": 13,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "snijpunt"
+      ],
+      "group_title": "Wortel en sinus",
+      "intro_text": "De functies f en g worden gegeven door f x ( ) = x en ( ) g x = x + sin( ) x.\nIn figuur 1 zijn de grafieken van f en g weergegeven.\nfiguur 1\nDe oorsprong O is een gemeenschappelijk punt van de twee grafieken.\nVerder snijden de grafieken elkaar achtereenvolgens in de\npunten S 1, S 2, S . 3,\nIn figuur 2 is een deel van figuur 2\nfiguur 1 rondom snijpunt S 2\nvergroot weergegeven.\nIn deze figuur zijn de raaklijnen\nin S aan de grafiek van f en de 2\ngrafiek van g gestippeld weergegeven.\n1\nDe helling van de grafiek van f in S is gelijk aan 2. De helling van\n2 \n1\nde grafiek van g in S is 2, dus twee keer zo groot.\n\nAls n een even getal is, geldt:\nIn de snijpunten S is de helling van de grafiek van g twee keer zo groot n\nals de helling van de grafiek van f.",
+      "question_text": "Bewijs deze eigenschap.",
+      "max_points": 7,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2025-2/fig-p14-01.png",
+        "/exam-assets/vwo-wiskunde-b-2025-2/fig-p14-02.png",
+        "/exam-assets/vwo-wiskunde-b-2025-2/fig-p14-03.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voor de x-coördinaten van de gemeenschappelijke punten geldt ( x = x + sin( ) x , dus) sin( ) x = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor de x-coördinaten van de gemeenschappelijke punten geldt x = k × (met k  0 , k geheel)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "f ' x ( ) =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "=+ 1 cos( ) x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "g' x ( ) =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor k = 2, 4, 6,... geldt g' k ( ×= =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "f ' k ( ×= , dus voor k = 2, 4, 6,... geldt g' k ( ×= ) 2 × f ' k ( × ) 2 k × (dus dan is de helling van de grafiek van g twee keer zo groot als de helling van de grafiek van f )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "1\n2 x\nd( x + sin( )) x\nd x\n1 cos( ) + x\n2 x + sin( ) x\n1 1 + 1\n2 k ×+ 0 k ×\n1\nof\n- Voor de x-coördinaten van de gemeenschappelijke punten geldt\n( x = x + sin( ) x, dus) sin( ) x = 0 1\n- Voor de x-coördinaten van S, 2 S, 4 S, … geldt 6 x = k × (met 2\nk , k geheel) 1 1\n1\n- f ' x ( ) = (1p)\n2 x\nd( x + sin( )) x\n- =+ 1 cos( ) x (1p)\nd x\n1 cos( ) + x\n- g' x ( ) = (1p)\n2 x + sin( ) x\n1 1 + 1\n- Voor x = k × geldt 2 g' x ( ) = = (1p)\n2 x + 0 x\n- Dus voor x = k × geldt 2 g' x ( ) = 2 × f ' x ( ) (dus dan is de helling van de\ngrafiek van g twee keer zo groot als de helling van de grafiek van f ) 1\nVraag Antwoord Scores\nDrie keer over de lijn",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2025-2-q14",
+      "exam_id": "vwo-wiskunde-b-2025-2",
+      "question_number": 14,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek"
+      ],
+      "group_title": "Drie keer over de lijn",
+      "intro_text": "Voor x  0 en a  1 1 wordt de functie af gegeven door:\n2\n( ) x = a - x 2 ×+ x 3 x\naf\nDe grafiek van af heeft een knik met x-coördinaat a. Deze knik verdeelt\nde grafiek van af in twee delen. Links van deze knik bevindt zich een top\nvan de grafiek van af.\nDe y-coördinaat van deze top is te schrijven als:\ny = 2  1 a + 1  1 a + 1\ntop 3 3",
+      "question_text": "Bewijs dit.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voor 0  x  a geldt af ( ) x = ax - x 3 + 3 x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "af ' x ( ) = a - 3 x 2 + 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een exacte berekening waarbij uit af ' x = ( ) 0 volgt dat de x-coördinaat van de top 1 a + is 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "y = f  1 a + 1  = a 1 a +- 1  1 a + 1  + 3 1 a + 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "y = a 1 a +- 1 ( 1 a + 1) 1 a ++ 1 3 1 a += 1  2 a + 2  1 a + 1 top 3 3 3 3 3 3 (=  2 1 a + 1  1 a +) 1",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "3\n3\ntop a 3 3 3 3\n3 3\nOpmerking\nAls wordt gewerkt met af ( ) x =- ax + x 3 + 3 x, dan mogen voor deze vraag\nmaximaal 3 scorepunten worden toegekend.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2025-2-q15",
+      "exam_id": "vwo-wiskunde-b-2025-2",
+      "question_number": 15,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "grafiek",
+        "snijpunt"
+      ],
+      "group_title": "Drie keer over de lijn",
+      "intro_text": "In de figuur zijn de grafieken van 8f, f 20 en f 32 en de lijn l met\nvergelijking y = 16 weergegeven.\nfiguur\nAls a toeneemt, neemt de y-coördinaat  2 1 a + 1  1 a + 1 van de top toe.\n3 3\nOok de y-coördinaat af ( a van de knik neemt dan toe. )\nHet aantal gemeenschappelijke punten van de grafiek van af en lijn l\nhangt af van deze y-coördinaten. Zo snijden de grafiek van 8f en lijn l\nelkaar in één punt. De grafiek van f 20 snijdt lijn l in drie punten en de\ngrafiek van f 32 snijdt lijn l in één punt.\nDe waarden van a waarvoor de grafiek van af en lijn l drie snijpunten\nhebben, vormen een interval.",
+      "question_text": "Bereken exact dit interval.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2025-2/fig-p15-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "af  a  = 3 a",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Uit 3 a = 16 volgt a = 256",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "2  a + 1  a += 1 2  a + 1 ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een exacte berekening waarbij uit  2 a + 1  = 16 volgt a = 9",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor 9  a  256 (of: als a in het interval 9, 256 ligt,) (hebben de 9 9 grafiek van af en lijn l drie snijpunten)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "9\n1 1 1 3 2\n3 3 3\n1 3 2\n3\nVraag Antwoord Scores\nVlakdeel en rakende cirkel",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2025-2-q16",
+      "exam_id": "vwo-wiskunde-b-2025-2",
+      "question_number": 16,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek"
+      ],
+      "group_title": "Vlakdeel en rakende cirkel",
+      "intro_text": "10e x\nDe functie f wordt gegeven door f x ( ) = - x - 1.\ne x + 1\nIn figuur 1 is de grafiek van f weergegeven.\nfiguur 1\nDe grafiek van f snijdt de y-as in het punt D.\nDe lijn k met vergelijking y = 1 1 x + 4 raakt de grafiek van f in D. D is het\n2\nenige punt van de grafiek van f dat op k ligt.\nDe grafiek van f snijdt de x-as in het punt E.\nV is het vlakdeel dat wordt ingesloten door de grafiek van f, lijn k en de\nverticale lijn door E. V wordt om de x-as gewenteld.",
+      "question_text": "Bereken de inhoud van het omwentelingslichaam dat ontstaat als V om de\nx-as wordt gewenteld. Geef je eindantwoord als geheel getal.\nDe grafiek van f heeft twee scheve asymptoten met richtingscoëfficiënt -1.\nIn figuur 2 is de grafiek van f met deze asymptoten weergegeven.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2025-2/fig-p16-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "x E = 8,99...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De inhoud kan worden berekend met 8,99... 8,99...  x  2  1  2 10e ×  1 x + 4 d x - ×    - x - 1   d x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De inhoud is 3212",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 e x + 1\n0 0  ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2025-2-q17",
+      "exam_id": "vwo-wiskunde-b-2025-2",
+      "question_number": 17,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel"
+      ],
+      "group_title": "Vlakdeel en rakende cirkel",
+      "intro_text": "figuur 2\nVergelijkingen van de scheve asymptoten zijn y =- - en x 1 y =- + x 9.",
+      "question_text": "Bewijs dit.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2025-2/fig-p17-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "lim = lim = = 10",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "lim = = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een exacte toelichting waaruit de vergelijkingen y =- -  en x 1 y =- + x 9 volgen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "10e x 10 10\nx  e x + 1 x  1 + 1 1 + 0\ne x\n10e x 10 0 ×\nx-  e x + 1 0 1 +",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2025-2-q18",
+      "exam_id": "vwo-wiskunde-b-2025-2",
+      "question_number": 18,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "middelpunt",
+        "straal"
+      ],
+      "group_title": "Vlakdeel en rakende cirkel",
+      "intro_text": "In figuur 3 zijn de twee scheve asymptoten van de grafiek van f\nweergegeven. Ook is de cirkel met middelpunt M onder de x-as\nweergegeven. Deze cirkel raakt aan beide scheve asymptoten en\naan de x-as.\nfiguur 3",
+      "question_text": "Bereken exact de coördinaten van M.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2025-2/fig-p17-02.png",
+        "/exam-assets/vwo-wiskunde-b-2025-2/fig-p17-03.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De lijn met vergelijking y = x snijdt de scheve asymptoten in de punten ( - 1 , - 1 ) en (4 ,4 ) 1 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een exacte toelichting waaruit volgt dat de afstand tussen de scheve asymptoten 50 is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De straal van de cirkel is 1 50 , dus y =- 1 50 (of een 2 M 2 gelijkwaardige uitdrukking)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "M ligt op de lijn met vergelijking y =- + x 4 , dus x = 4 + 1 50 (of M 2 een gelijkwaardige uitdrukking)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 2 2 2\nof\n- De verticale afstand tussen de scheve asymptoten is 10 (1p)\n- Een exacte toelichting waaruit volgt dat de afstand tussen de scheve\nasymptoten 10 is 1\n2\nDe straal van de cirkel is 5 5\n-, dus y M =- (of een gelijkwaardige\n2 2\nuitdrukking) 1\n5\n- M ligt op de lijn met vergelijking y =- + x 4, dus x M = 4 + (of een\n2\ngelijkwaardige uitdrukking) 1\n5 Aanleveren scores\nVerwerk de scores van alle kandidaten per examinator in de applicatie Wolf.\nAccordeer deze gegevens voor Cito uiterlijk op 23 juni.\n6 Bronvermeldingen\nOpbrengst van zonnepanelen\nfoto Duurzaamaltrade.nl\nAlle overige figuren Stichting Cito Instituut voor Toetsontwikkeling, 2025\neinde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": null
+}

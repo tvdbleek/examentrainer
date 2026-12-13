@@ -30,7 +30,7 @@ import {
   getMockExamAttempts,
   saveMockExamAttempt,
 } from '@/lib/progressStorage';
-import { isQuestionExcluded } from '@/lib/questionBank';
+import { compareExamsCanonical, isQuestionExcluded } from '@/lib/questionBank';
 import { IS_STATIC_EXPORT, withBasePath } from '@/lib/staticConfig';
 import { cn } from '@/lib/utils';
 import { Exam, Question, Subject } from '@/types/exam';
@@ -52,7 +52,15 @@ function formatCountdown(totalSeconds: number): string {
 }
 
 export function MockExamView({ exams }: MockExamViewProps) {
-  const [selectedExamId, setSelectedExamId] = useState<string>(() => exams[0]?.id ?? '');
+  const playableExams = useMemo(() => {
+    return exams
+      .filter((ex) => ex.questions.some((q) => !isQuestionExcluded(q, ex)))
+      .sort(compareExamsCanonical);
+  }, [exams]);
+
+  const [selectedExamId, setSelectedExamId] = useState<string>(
+    () => playableExams[0]?.id ?? ''
+  );
   const [secondsLeft, setSecondsLeft] = useState<number>(0);
   const [timerRunning, setTimerRunning] = useState<boolean>(false);
   const [nTerm, setNTerm] = useState<number>(1.0);
@@ -71,14 +79,19 @@ export function MockExamView({ exams }: MockExamViewProps) {
   }, []);
 
   useEffect(() => {
-    if (exams.length > 0 && !exams.some((e) => e.id === selectedExamId)) {
-      setSelectedExamId(exams[0].id);
+    if (
+      playableExams.length > 0 &&
+      !playableExams.some((e) => e.id === selectedExamId)
+    ) {
+      setSelectedExamId(playableExams[0].id);
+    } else if (playableExams.length === 0 && selectedExamId !== '') {
+      setSelectedExamId('');
     }
-  }, [exams, selectedExamId]);
+  }, [playableExams, selectedExamId]);
 
   const selectedExam = useMemo(
-    () => exams.find((e) => e.id === selectedExamId) ?? null,
-    [exams, selectedExamId]
+    () => playableExams.find((e) => e.id === selectedExamId) ?? null,
+    [playableExams, selectedExamId]
   );
 
   // Filter out any copyright-restricted items and compute safe contexts
@@ -244,7 +257,7 @@ export function MockExamView({ exams }: MockExamViewProps) {
     }
   };
 
-  if (exams.length === 0) {
+  if (playableExams.length === 0) {
     return (
       <div className="rounded-xl border border-dashed border-[var(--border-color)] bg-[var(--bg-surface)] p-10 text-center">
         <Clock className="mx-auto h-10 w-10 text-[var(--text-secondary)] opacity-60" />
@@ -276,7 +289,7 @@ export function MockExamView({ exams }: MockExamViewProps) {
               onChange={(e) => setSelectedExamId(e.target.value)}
               className="w-full rounded-lg border border-[var(--border-color)] bg-[var(--bg-page)] px-3 py-2 text-sm font-medium text-[var(--text-primary)]"
             >
-              {exams.map((ex) => (
+              {playableExams.map((ex) => (
                 <option key={ex.id} value={ex.id}>
                   {ex.subject} &bull; {ex.title} ({ex.duration_minutes} min)
                 </option>

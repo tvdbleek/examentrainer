@@ -1,4 +1,4 @@
-import { GeneratedExam, QuestionProgress, Subject } from '@/types/exam';
+import { ExamContext, GeneratedExam, QuestionProgress, Subject } from '@/types/exam';
 
 const PROGRESS_STORAGE_KEY = 'vwo_question_progress_v1';
 const MOCK_ATTEMPTS_STORAGE_KEY = 'vwo_mock_attempts_v1';
@@ -131,14 +131,122 @@ export function saveMockExamAttempt(attempt: MockExamAttempt): MockExamAttempt[]
   return next;
 }
 
+function compactGeneratedExamForStorage(exam: GeneratedExam): GeneratedExam {
+  const examsByContextId = new Map<string, Set<string>>();
+  for (const q of exam.questions ?? []) {
+    const rawCtxId =
+      q.context && !q.context.copyright_restricted ? q.context.id : q.context_id;
+    if (rawCtxId) {
+      const set = examsByContextId.get(rawCtxId) ?? new Set<string>();
+      set.add(q.exam_id);
+      examsByContextId.set(rawCtxId, set);
+    }
+  }
+  const collidingIds = new Set<string>();
+  for (const [ctxId, examSet] of examsByContextId.entries()) {
+    if (examSet.size > 1) {
+      collidingIds.add(ctxId);
+    }
+  }
+
+  const rawContextById = new Map<string, ExamContext>();
+  const contextMap = new Map<string, ExamContext>();
+  for (const ctx of exam.contexts ?? []) {
+    if (!ctx.copyright_restricted) {
+      if (!rawContextById.has(ctx.id)) {
+        rawContextById.set(ctx.id, ctx);
+      }
+      if (!collidingIds.has(ctx.id) && !contextMap.has(ctx.id)) {
+        contextMap.set(ctx.id, ctx);
+      }
+    }
+  }
+
+  const compactedQuestions = (exam.questions ?? []).map((q) => {
+    const rawCtxId =
+      q.context && !q.context.copyright_restricted ? q.context.id : q.context_id;
+    const shouldDisambiguate = Boolean(rawCtxId && collidingIds.has(rawCtxId));
+    const resolvedCtxId =
+      rawCtxId && shouldDisambiguate && !rawCtxId.startsWith(`${q.exam_id}::`)
+        ? `${q.exam_id}::${rawCtxId}`
+        : (rawCtxId ?? null);
+
+    const sourceCtx =
+      q.context && !q.context.copyright_restricted
+        ? q.context
+        : rawCtxId
+          ? (rawContextById.get(rawCtxId) ?? null)
+          : null;
+
+    if (sourceCtx && !sourceCtx.copyright_restricted) {
+      const storedCtx =
+        resolvedCtxId && resolvedCtxId !== sourceCtx.id
+          ? { ...sourceCtx, id: resolvedCtxId }
+          : sourceCtx;
+      if (!contextMap.has(storedCtx.id)) {
+        contextMap.set(storedCtx.id, storedCtx);
+      }
+    }
+
+    return {
+      ...q,
+      context_id: resolvedCtxId,
+      context: null,
+    };
+  });
+
+  return {
+    ...exam,
+    contexts: Array.from(contextMap.values()),
+    questions: compactedQuestions,
+  };
+}
+
+function rehydrateGeneratedExam(exam: GeneratedExam): GeneratedExam {
+  const contextMap = new Map<string, ExamContext>();
+  for (const ctx of exam.contexts ?? []) {
+    if (!contextMap.has(ctx.id)) {
+      contextMap.set(ctx.id, ctx);
+    }
+  }
+
+  return {
+    ...exam,
+    questions: (exam.questions ?? []).map((q) => {
+      if (q.context) return q;
+      const resolved = q.context_id ? contextMap.get(q.context_id) ?? null : null;
+      return {
+        ...q,
+        context: resolved,
+      };
+    }),
+  };
+}
+
 export function getRecentGeneratedExams(): GeneratedExam[] {
-  return safeReadJson<GeneratedExam[]>(GENERATED_EXAMS_STORAGE_KEY, []);
+  const stored = safeReadJson<GeneratedExam[]>(GENERATED_EXAMS_STORAGE_KEY, []);
+  return stored.map(rehydrateGeneratedExam);
 }
 
 export function saveGeneratedExam(exam: GeneratedExam): void {
-  const existing = getRecentGeneratedExams().filter((e) => e.id !== exam.id);
-  const next = [exam, ...existing].slice(0, MAX_STORED_GENERATED_EXAMS);
-  safeWriteJson(GENERATED_EXAMS_STORAGE_KEY, next);
+  const compacted = compactGeneratedExamForStorage(exam);
+  const existing = safeReadJson<GeneratedExam[]>(GENERATED_EXAMS_STORAGE_KEY, [])
+    .filter((e) => e.id !== compacted.id)
+    .map(compactGeneratedExamForStorage);
+  const next = [compacted, ...existing].slice(0, MAX_STORED_GENERATED_EXAMS);
+
+  if (!isBrowser()) return;
+  for (let limit = next.length; limit >= 1; limit = Math.floor(limit / 2)) {
+    try {
+      window.localStorage.setItem(
+        GENERATED_EXAMS_STORAGE_KEY,
+        JSON.stringify(next.slice(0, limit))
+      );
+      return;
+    } catch {
+      if (limit === 1) break;
+    }
+  }
 }
 
 export function getGeneratedExamById(id: string): GeneratedExam | null {

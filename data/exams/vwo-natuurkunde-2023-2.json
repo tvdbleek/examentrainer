@@ -1,0 +1,1174 @@
+{
+  "id": "vwo-natuurkunde-2023-2",
+  "subject": "Natuurkunde",
+  "year": 2023,
+  "period": 2,
+  "title": "VWO Natuurkunde 2023 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 1.1,
+  "max_points": 74,
+  "source_url": "https://www.examenblad.nl/2023/vwo/vakken/exacte-vakken/natuurkunde-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-natuurkunde-2023-2-q01",
+      "exam_id": "vwo-natuurkunde-2023-2",
+      "question_number": 1,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "versnelling"
+      ],
+      "group_title": "Fietshelm",
+      "intro_text": "Een fietshelm is ontworpen om het hoofd te beschermen tijdens een\nbotsing of val. Tijdens zo’n botsing, ook wel impact genoemd, kan het\nhoofd blootgesteld worden aan enorm grote versnellingen. Deze kunnen\nleiden tot ernstig hoofdletsel. Een fietshelm is ontworpen om de grootte\nvan deze versnellingen tijdens een impact zo klein mogelijk te houden.\nDe fietshelm is opgebouwd uit verschillende lagen. Zie figuur 1. Onder de\nharde schaal aan de buitenkant bevindt zich de zogenaamde\nabsorptielaag. Deze laag bestaat meestal uit piepschuim. Dit piepschuim\nwordt tijdens een impact ingedrukt.\nfiguur 1\nfiguur 2\nFietshelmen moeten voldoen aan\neen Europese norm, de EN-1078.\nDaarin staan tests beschreven\ndie de fietshelm met goed succes\nmoet doorlopen. In één van deze\ntests valt een dummyhoofd met\nhelm op een harde grondplaat\nmet een voorgeschreven\nimpactsnelheid van 5,42 m s-1.\nZie figuur 2.\nOm de voorgeschreven snelheid te bereiken is een bepaalde valhoogte\nnodig.",
+      "question_text": "Bereken deze valhoogte. Verwaarloos hierbij de invloed van eventuele\nwrijvingskrachten.\nIn het dummyhoofd zit een versnellingsmeter. Tijdens de impact van het\nhoofd met de grondplaat mag de verticale versnelling van het hoofd nooit\ngroter worden dan de normwaarde van 250 g. Hierin is g de\nvalversnelling. De absorptielaag in een fietshelm kan maximaal 20 mm\nindeuken. Deze afstand is groot genoeg om ervoor te zorgen dat de\ngemiddelde versnelling niet groter is dan de normwaarde.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2023-2/fig-p02-01.png",
+        "/exam-assets/vwo-natuurkunde-2023-2/fig-p02-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht in de wet van behoud van energie",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van E = mgh en E = 1 mv 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 1,50 m\nvoorbeeld van een antwoord:\nZwaarte-energie wordt omgezet in kinetische energie. Dus er geldt:\n E z = E k.\nInvullen van de formules voor deze energieën geeft: mgh = 1 mv 2, dus\n2\nv 2 5,42\nh = g = = 1,50 m.\n2 2 9,81 ×\nz k 2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2023-2-q02",
+      "exam_id": "vwo-natuurkunde-2023-2",
+      "question_number": 2,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "versnelling",
+        "arbeid"
+      ],
+      "group_title": "Fietshelm",
+      "intro_text": null,
+      "question_text": "Toon dit aan.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van  W = E k",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van W = F res s en F = ma",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening van a",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "vergelijken van a met de normwaarde",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nTijdens de botsing ondervindt het hoofd een (gemiddelde) remkracht F res\nover een remweg die gelijk is aan 20 mm. De verrichte arbeid is gelijk aan\nde verandering van de kinetische energie: W = E, dus F s = 1 mv 2. Met\nk res 2\nF res = ma volgt hieruit voor de gemiddelde versnelling van het hoofd:\nv 2 5,42 2\na = = =7,3 × 10 2 ms - 2. Dit is gelijk aan 75 g en dus minder\ngem 2 s 2 × 0, 020\ndan de gestelde norm van 250 g.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2023-2-q03",
+      "exam_id": "vwo-natuurkunde-2023-2",
+      "question_number": 3,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "versnelling",
+        "beweging"
+      ],
+      "group_title": "Fietshelm",
+      "intro_text": "In de praktijk is de beweging van het dummyhoofd tijdens de impact niet\neenparig vertraagd. Er zijn dus momenten waarop de versnelling groter is\ndan de gemiddelde waarde. De maximale versnelling op deze momenten\nmag niet groter worden dan de normwaarde van 250 g.\nIn figuur 3 zijn de meetresultaten weergegeven van een impact van een\ndummyhoofd met en zonder helm.\nfiguur 3\nDe snelheid waarmee het dummyhoofd de plaat raakt is in beide\nexperimenten gelijk.",
+      "question_text": "Leg uit hoe je dit kunt concluderen uit figuur 3.\nEen fietshelm is zo ontworpen dat deze de fietser optimaal beschermt bij\neen val. Naast de dikte van de absorptielaag moet de ontwerper ook\nrekening houden met het indrukgedrag van het gebruikte piepschuim. Dit\nindrukgedrag kan onderzocht worden in een proefopstelling, zie figuur 4.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2023-2/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat het oppervlak onder een (a,t)-grafiek gelijk is aan de snelheidsverandering",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat beide oppervlakken vergeleken moeten worden",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nIn een (a,t)-diagram is de oppervlakte onder de grafiek gelijk aan de grootte\nvan de snelheidsverandering. (De eindsnelheid is nul, dus de\nsnelheidsverandering is gelijk aan de snelheid waarmee het dummyhoofd de\nplaat raakt.) Je moet dus de oppervlakten onder beide grafieken bepalen en\nvergelijken. (Deze blijken dan bij benadering gelijk te zijn aan elkaar.)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2023-2-q04",
+      "exam_id": "vwo-natuurkunde-2023-2",
+      "question_number": 4,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "versnelling",
+        "massa"
+      ],
+      "group_title": "Fietshelm",
+      "intro_text": "figuur 4\nIn deze opstelling valt een metalen plaat\nmet een massa van 1,0 kg op een schijfje\npiepschuim, waardoor het piepschuim\ningedrukt wordt. Tijdens deze impact\nworden zowel de indrukking van het\npiepschuim als de kracht op de grondplaat\ngemeten.\nHet indrukgedrag van piepschuim is afhankelijk van de dichtheid van het\npiepschuim. Van piepschuim met drie verschillende dichtheden is het\nindrukgedrag gemeten. In figuur 5 is voor elk van de drie dichtheden het\nverband tussen kracht en indrukking weergegeven.\nfiguur 5\nHoewel de maximale remweg in een fietshelm 20 mm bedraagt is het\nbelangrijk om te voorkomen dat deze hele afstand gebruikt wordt tijdens\neen impact.",
+      "question_text": "Leg met behulp van figuur 5 uit waarom de remweg niet te groot mag\nworden.\nDe impact van de vallende plaat op het piepschuim kan gesimuleerd\nworden met een numeriek model. Zie figuur 6.\nIn dit model is x de indrukking van het piepschuim in m.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2023-2/fig-p04-01.png",
+        "/exam-assets/vwo-natuurkunde-2023-2/fig-p04-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de kracht sterk toeneemt als de indrukking 20 mm nadert",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht in het verband tussen kracht en versnelling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nIn figuur 5 is te zien dat elk van de drie grafieken sterk naar boven afbuigt\nwanneer de indrukking de 20 mm nadert. De grote kracht die in de buurt\nvan 20 mm optreedt leidt ook tot grote versnellingen. En dit wil je juist\nvoorkomen bij een helm.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2023-2-q05",
+      "exam_id": "vwo-natuurkunde-2023-2",
+      "question_number": 5,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht"
+      ],
+      "group_title": "Fietshelm",
+      "intro_text": "figuur 6\nModelformules startwaarden\n1 Als x  0,001 Dan x = 0 (m)\n2 F = C x v = 5,42 (ms - 1 )\np\n3 Anders m = 1,0 (kg)\n19,8 - 2\n4 F = g = 9,81(ms )\np (0,020 - x ) 0,9\n5 EindAls t = 0 (s)\n6 F = mg d t = 10 - 5 (s)\nz\n7 F =... C =... (N m-1)\nres\nF res\n8 a =\nm\n9 v = v + a d t\n10 x = x + v d t\n11 Als v  0 Dan\n12 stop\n13 EindAls\n14 t =+ t d t\nIn de regels 2 en 4 van het model staan de formules die de grafieken van\nfiguur 5 beschrijven. Voor indrukkingen kleiner dan 1 mm geldt dat de\nkracht evenredig is met de indrukking (regel 2). Voor grotere waarden van\nx geldt een ingewikkeldere formule (regel 4). De formules in het model\nvan figuur 6 gelden voor piepschuim met een dichtheid van 31 kg m-3.",
+      "question_text": "Bereken met behulp van de formules in de modelregels 2 en 4 de waarde\nvan C voor dit type piepschuim.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat beide functies voor Fp aan elkaar gelijk zijn voor x = 0,001",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 7 · 105 (N m-1)\nvoorbeeld van een antwoord:\nVoor x = 0,001 moeten beide functies aan elkaar gelijk zijn.\n19,8 2\nInvullen in regel 4 geeft: F p = = 7,0 10 × ( ) N\n(0,020 - 0,00 1) 0,9\nInvullen in regel 2 geeft vervolgens: 7,0 10 × 2 = C × 0,001\nDus C = 7 × 1 0 5 (N m - 1 ).",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2023-2-q06",
+      "exam_id": "vwo-natuurkunde-2023-2",
+      "question_number": 6,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [],
+      "group_title": "Fietshelm",
+      "intro_text": "Regel 7 van het model is nog niet compleet.",
+      "question_text": "Geef aan wat er in regel 7 van het model moet staan.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "teken voor F positief z",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "F en z F tegengesteld van teken p",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nF res = F z - F p\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2023-2-q07",
+      "exam_id": "vwo-natuurkunde-2023-2",
+      "question_number": 7,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "versnelling",
+        "beweging"
+      ],
+      "group_title": "Fietshelm",
+      "intro_text": "Het numerieke model wordt gebruikt om te onderzoeken wat het effect is\nvan de dichtheid van piepschuim op de beweging van de vallende plaat.\nDe impact is drie keer doorgerekend, waarbij de formules voor het\nindrukgedrag zijn aangepast voor de drie verschillende dichtheden. In\nfiguur 7 is voor elk van deze dichtheden de berekende snelheid uitgezet\ntegen de tijd.\nfiguur 7",
+      "question_text": "Leg uit bij welke dichtheid van het piepschuim de maximale versnelling\nvan de vallende plaat het kleinst is geweest.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2023-2/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat gekeken moet worden naar de maximale steilheid bij elk van de drie grafieklijnen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe maximale versnelling hangt samen met de grootste steilheid van de\ngrafiek. Het steilste stuk (dus het laatste stuk) van de grafieken van\n15 kg m-3 en 51 kg m-3 zijn steiler dan het steilste stuk van de grafiek van\n31 kg m-3. Het piepschuim van 31 kg m-3 geeft de kleinste maximale\nversnelling (en voldoet dus het beste).\nVraag Antwoord Scores\nDeuterium",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2023-2-q08",
+      "exam_id": "vwo-natuurkunde-2023-2",
+      "question_number": 8,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "isotoop",
+        "kern",
+        "kernfusie"
+      ],
+      "group_title": "Deuterium",
+      "intro_text": "Een klein deel van alle waterstof in het heelal heeft naast een proton ook\nnog een neutron in de kern. Dit isotoop 2 1H wordt deuterium genoemd,\nvaak kortweg aangeduid als D. Sterrenkundigen denken dat al het\ndeuterium in het heelal vlak na de oerknal is gevormd. Sindsdien is de\nhoeveelheid deuterium in het heelal afgenomen door kernfusie in sterren.\nBij deze reactie fuseert een deuteriumkern met een proton tot een nieuw,\nzwaarder deeltje.",
+      "question_text": "Geef de reactievergelijking van dit proces.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "deuterium en proton links van de pijl",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "He rechts van de pijl, mits verkregen via kloppende atoomnummers",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "aantal nucleonen links en rechts gelijk",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n2 H + 1 p  3 He\n1 1 2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2023-2-q09",
+      "exam_id": "vwo-natuurkunde-2023-2",
+      "question_number": 9,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "golflengte",
+        "spectrum"
+      ],
+      "group_title": "Deuterium",
+      "intro_text": "Sterrenkundigen willen graag weten hoe snel de hoeveelheid deuterium in\nhet heelal afneemt. In gaswolken waar nog nooit een ster is ontstaan is de\nverhouding tussen de hoeveelheden D en H sinds de oerknal niet\nveranderd. Sterrenkundigen willen daarom de verhouding D/H in zulke\ngaswolken vergelijken met de verhouding D/H op andere plaatsen in het\nheelal.\nEen veelgebruikte manier om de verhouding van het aantal atomen\ndeuterium en waterstof in een gaswolk te bepalen is door te kijken naar\nhet emissiespectrum van zo’n wolk. Wanneer een waterstof- of\ndeuteriumatoom terugvalt van de 2e naar de 1e aangeslagen toestand,\nzendt het zichtbaar licht uit. Deze spectraallijn wordt bij waterstof\naangeduid met Hα en bij deuterium met Dα. De verhouding tussen de\nintensiteiten van Dα en Hα is dus een maat voor de verhouding D/H in de\nwolk.\nDe energieniveaus van waterstof en deuterium zijn gegeven door:\nk\nE n =-\nn 2\nHierin is\n- E het energieniveau van de toestand n in eV n\n- k een constante, die voor waterstof gelijk is aan 13,606 eV en voor\ndeuterium gelijk is aan 13,609 eV\n- n de toestand",
+      "question_text": "Toon aan dat de golflengte van Dα gelijk is aan 655,95 nm.\nDe Orionnevel is een grote wolk van figuur 1\ngloeiend gas in het sterrenbeeld Orion.\nZie figuur 1. Het emissiespectrum van\ndeze gaswolk is nauwkeurig onderzocht.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2023-2/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat E f = E 3 - E 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van E =- n",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van E f =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n 13,609   13,609 \nEr geldt: E f = E n = E 3 - E 2 =-   - -   = 1,89014eV\n 3 2   2 2 \nDe golflengte is dan gelijk aan:\nhc 6,62607 10 × - 34 × 2,99792 10 × 8\n = = = 6,55950 10 × - 7 = 655,95nm\nE 1,89014 1,60218 10 × × - 19\nf\n13,609\nn 2\nhc\n",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2023-2-q10",
+      "exam_id": "vwo-natuurkunde-2023-2",
+      "question_number": 10,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "golflengte",
+        "doppler"
+      ],
+      "group_title": "Deuterium",
+      "intro_text": "De waargenomen golflengte van Dα in de Orionnevel is 656,14 nm.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Leg uit of de Orionnevel van ons af beweegt of naar ons toe beweegt.\n- Bereken de radiale snelheid van de Orionnevel. Noteer je antwoord in\nhet juiste aantal significante cijfers.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2023-2/fig-p08-01.png",
+        "/exam-assets/vwo-natuurkunde-2023-2/fig-p08-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat er sprake is van roodverschuiving",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie over de bewegingsrichting",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van v × c",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "significantie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 8,7 × 10 4 ms- 1\nvoorbeeld van een antwoord:\n- De waargenomen golflengte is groter. Er is dus sprake van\nroodverschuiving. De Orionnevel beweegt van ons af.\n- De dopplerverschuiving is gelijk aan   = 656,14 - 655,95 = 0,19 nm.\nVoor de radiale snelheid geldt dan:\n  0,19 8 4 - 1\nv = × c = × 3,00 10 × = 8,7 × 10 m s\n 655,95\n= \n\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2023-2-q11",
+      "exam_id": "vwo-natuurkunde-2023-2",
+      "question_number": 11,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "golflengte",
+        "spectrum"
+      ],
+      "group_title": "Deuterium",
+      "intro_text": "In figuur 2 staat een deel van het waargenomen spectrum van de\nOrionevel afgebeeld. De golflengte van Dα is iets kleiner dan de golflengte\nvan Hα. De totale intensiteit van Hα is vele malen groter dan de totale\nintensiteit van Dα, waardoor Dα niet zichtbaar is in deze figuur. In figuur 3\nstaat het spectrum nogmaals afgebeeld, maar is op de verticale as alleen\nhet onderste deel van het diagram weergegeven. Hierop is Dα wel\nzichtbaar.\nfiguur 2 figuur 3\nUit de figuren 2 en 3 kunnen de wetenschappers de totale intensiteit\nbepalen voor Hα en Dα. De intensiteit in een bepaald golflengte-interval is\ngelijk aan de oppervlakte onder de grafiek tussen de grenzen van dit\ninterval.\nFiguur 3 staat vergroot op de uitwerkbijlage.",
+      "question_text": "Geef in de figuur op de uitwerkbijlage de oppervlakte aan die bepaald\nmoet worden om de totale intensiteit van Dα te bepalen.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2023-2/worksheet-q11.png",
+      "rubric": [
+        {
+          "criterion": "Voorbeeld van een antwoord:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeeld van een antwoord:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2023-2-q12",
+      "exam_id": "vwo-natuurkunde-2023-2",
+      "question_number": 12,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "halveringstijd"
+      ],
+      "group_title": "Deuterium",
+      "intro_text": "Uit de figuren 2 en 3 kan de verhouding tussen het aantal atomen\ndeuterium en het aantal atomen waterstof in de Orionnevel bepaald\nworden. Om de hypothese te toetsen dat deuterium verloren gaat bij het\nontstaan van sterren hebben wetenschappers vergelijkbare metingen\nuitgevoerd aan grote gaswolken met een lage dichtheid. Door deze lage\ndichtheid weten wetenschappers dat hier nog nooit sterren gevormd zijn.\nMet behulp van deze metingen hebben de wetenschappers een model\nopgesteld waarmee het verloop van de hoeveelheid deuterium in het\nheelal beschreven kan worden. Volgens dit model neemt elke 15 miljard\njaar de hoeveelheid deuterium af met een factor tussen 2 en 3. Dit model\ngaat dus uit van een exponentiële afname. De tijd waarin de helft van de\nhoeveelheid deuterium in het heelal verloren is gegaan noemen we de\nhalveringstijd.",
+      "question_text": "Bereken de ondergrens voor de halveringstijd die uit deze gegevens volgt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de ondergrens voor de halveringstijd overeenkomt met grootste afnamefactor",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van N t ( ) = 0   12 , met N t = ( )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 9 miljard jaar\nvoorbeeld van een antwoord:\nEen kleine halveringstijd betekent een snelle afname. Dus bij de ondergrens\nhoort de afnamefactor 3.\nt\nN  1  t\nVoor de afname van het aantal deeltjes geldt: N t ( ) = 0   12.\n 2 \n15\nN 0 N  1  t\nInvullen geeft: = 0   12.\n3  2 \nUitwerken geeft: t = 9 miljard jaar.\n12\nt\nN  1  t N 0\n 2  gekozen factor\nVraag Antwoord Scores\nTreinwielen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2023-2-q13",
+      "exam_id": "vwo-natuurkunde-2023-2",
+      "question_number": 13,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "golflengte",
+        "slinger"
+      ],
+      "group_title": "Treinwielen",
+      "intro_text": "Een trein blijft nooit precies in het midden van het spoor rijden. Er is\nruimte tussen de wielen en het spoor waardoor de trein enigszins heen en\nweer kan slingeren. Om te voorkomen dat treinen ontsporen zijn de wielen\nals volgt ontworpen:\n1 Beide wielen zitten vast aan dezelfde as. De wielen en de as vormen\neen star geheel.\n2 Beide wielen hebben een conische vorm: de diameter van het wiel is\naan de binnenkant groter dan aan de buitenkant. Zie figuur 1.\nfiguur 1\nEen as die zich niet precies in het midden van het spoor bevindt zal door\ndeze constructie van de wielen tijdens het rijden vanzelf terug naar het\nmidden bewegen.\nIn figuur 2 is een schematisch bovenaanzicht van de treinwielen\nweergegeven op verschillende tijdstippen (a t/m e). Op tijdstip a staat de\nas uit het midden. Even later is de as enigszins geroteerd en beweegt\nrichting het midden van het spoor. Zie tijdstip b. Vervolgens schiet de as\neen stukje door, zie tijdstip c, waarna aan de andere kant hetzelfde effect\noptreedt. De trein gaat dus een slingerende zijwaartse beweging\nuitvoeren. Hij “waggelt” een beetje over het spoor. Men noemt deze\ngolfbeweging de sinusloop.\nfiguur 2",
+      "question_text": "Leg uit hoe de ontwerpkenmerken 1 en 2 er samen voor zorgen dat een\nrijdende trein de sinusloop van figuur 2 zal uitvoeren.\nVoor de golflengte λ van de sinusloop geldt de formule van Klingel:\nd r 0\n = 2π\n2 \nHierin is:\n- d de afstand tussen de twee spoorrails in m\n- r0 de gemiddelde straal van het wiel in m, dus gemeten in het midden\nvan het loopvlak\n- γ de wielbandconiciteit",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2023-2/fig-p10-02.png",
+        "/exam-assets/vwo-natuurkunde-2023-2/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de omlooptijd voor beide wielen gelijk is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat straal van beide wielen (en dus de snelheid) verschilt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de uitleg",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDoordat de wielen en de as een star geheel vormen is de omlooptijd T is\nvoor beide wielen gelijk. Op tijdstip a heeft het linker wiel een grotere\nstraal dan het rechter wiel. Het linker wiel legt dus per omwenteling een\ngrotere afstand af dan het rechter wiel. Dit wiel dus gaat dus sneller in de\nvoorwaartse richting, waardoor de trein naar rechts stuurt.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2023-2-q14",
+      "exam_id": "vwo-natuurkunde-2023-2",
+      "question_number": 14,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [],
+      "group_title": "Treinwielen",
+      "intro_text": "De wielbandconiciteit is een maat voor het verschil tussen binnen- en\nbuitendiameter van een wiel.",
+      "question_text": "Toon aan dat de wielbandconiciteit geen eenheid heeft.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van de formule van Klingel met [d ] = [ r 0] = [ ]  = m",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de afleiding",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n2π 2 dr\nOmschrijven van de formule van Klingel geeft: γ = 0, dus voor de\n 2\n[ ][ d r 0 ] m m\neenheid van γ geldt: γ = = =. 1\n[  2 ] m 2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2023-2-q15",
+      "exam_id": "vwo-natuurkunde-2023-2",
+      "question_number": 15,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "golflengte",
+        "periode"
+      ],
+      "group_title": "Treinwielen",
+      "intro_text": "In Nederland gelden de volgende gegevens:\nTreinen rijden meestal met een snelheid van 140 km/h. De afstand tussen\ntwee spoorrails is 1435 mm. De waarde van de wielbandconiciteit is\n0,050. De gemiddelde diameter van een treinwiel is 95 cm.",
+      "question_text": "Toon aan dat de periode van de sinusloop bij deze snelheid 0,42 s is.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van de formule van Klingel",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van v =  f en f =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nd r 0\nVoor de golflengte geldt volgens de formule van Klingel:  = 2π\n2 \n1,435 × 0,475\nInvullen geeft:  = 2π = 16,4 m\n2 0,050 ×\n 140 - 1\nVoor de periode geldt dan: T = met v = = 38,9 ms.\nv 3,6\nInvullen geeft: T = 0,42 s\n1\nT\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2023-2-q16",
+      "exam_id": "vwo-natuurkunde-2023-2",
+      "question_number": 16,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "trilling",
+        "golflengte",
+        "resonantie"
+      ],
+      "group_title": "Treinwielen",
+      "intro_text": "figuur 3\nOm in de wagon geen last te hebben\nvan oneffenheden op het spoor zijn\ner veren geplaatst tussen de wagon\nen de wielen. We kunnen het geheel\nbenaderen als een massa-\nveersysteem. Zie figuur 3.\nBij een bepaalde snelheid gaat het massa-veersysteem resoneren met de\nsinusloop. Om comfortabel te rijden bij een snelheid van 140 km/h wordt\nde totale veerconstante van de veren zo gekozen dat het\nmassaveersysteem een eigentrilling heeft die sterk afwijkt van 0,42 s.\nVoor het massaveersysteem van de wagon met wielen geldt:\nm = 21,5 10 kg × 3\nwagon\nC = 1,0 10 Nm × 5 - 1\ntotaal",
+      "question_text": "Bereken de snelheid waarbij resonantie optreedt.\nWervelstroomrem figuur 4\nVoor het remmen zijn sommige treinen uitgerust\nmet wervelstroomremmen. Hierin wordt een\ndraaiende metalen schijf afgeremd met behulp\nvan een magneetveld. In figuur 4 is een\nwervelstroomrem geschetst. De metalen schijf zit\nvast aan de as en draait mee met de wielen.\nMet een elektromagneet wordt een magneetveld\nloodrecht op de draaiende schijf opgewekt.\nDe elektromagneet bestaat uit een weekijzeren\nkern die gemagnetiseerd wordt door het\nmagnetisch veld van een spoel die eromheen\ngewikkeld is. Zie figuur 4. Deze figuur staat\nvergroot op de uitwerkbijlage.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2023-2/fig-p12-01.png",
+        "/exam-assets/vwo-natuurkunde-2023-2/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van T = 2π",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van v =  f met  constant / inzicht dat 1 1 v T = v T 2 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 20 km h-1 (5,6 m s-1)\nvoorbeeld van een antwoord:\nEr treedt resonantie op als de trillingstijd gelijk is aan de eigentrilling van\nhet massa-veersysteem:\nm 21,5 × 10 3\nT = 2 π wagon = 2 π = 2,91s\nC 1,0 × 10 5\ntotaal\n1\nVoor sinusloop geldt v =  f met f =. De golflengte van de sinusloop is\nT\nonafhankelijk van de snelheid, dus  is constant. Er geldt dus: 1 1 v T = v T 2 2\nInvullen geeft: 1 4 0 × 0,42 = v × 2, 9 1. Dus v = 20 km h - 1\n2 2\nm\nC\nOpmerking:\nAls de kandidaat bij vraag 15 een foutieve golflengte heeft berekend en\nhiermee doorrekent, dit niet aanrekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2023-2-q17",
+      "exam_id": "vwo-natuurkunde-2023-2",
+      "question_number": 17,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [],
+      "group_title": "Treinwielen",
+      "intro_text": null,
+      "question_text": "Geef in de figuur op de uitwerkbijlage de\nstroomrichting in punt K weer.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2023-2/fig-p12-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2023-2/worksheet-q17.png",
+      "rubric": [
+        {
+          "criterion": "voorbeeld van een antwoord:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2023-2-q18",
+      "exam_id": "vwo-natuurkunde-2023-2",
+      "question_number": 18,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "lorentzkracht",
+        "elektron",
+        "veld"
+      ],
+      "group_title": "Treinwielen",
+      "intro_text": "Door het draaien van de schijf, beweegt steeds een gedeelte van de schijf\nhet magneetveld in. De elektronen in de schijf ondervinden dan een\nlorentzkracht waardoor de elektronen in de schijf gaan bewegen. Op deze\nmanier ontstaan zogenaamde wervelstromen in de metalen schijf. Vier\nvoorbeelden van deze stromen zijn schematisch weergegeven in figuur 4.\nDe wervelstromen zorgen op hun beurt weer voor een lorentzkracht die de\nschijf, en daarmee ook het wiel, afremt.\nFiguur 4 staat nogmaals op de uitwerkbijlage met daarnaast een\nvooraanzicht van de schijf. Hierin is de lorentzkracht op het schijfdeel M\nweergegeven.",
+      "question_text": "Geef in de figuur op de uitwerkbijlage de richting aan van de\nwervelstromen in de punten P en Q.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2023-2/worksheet-q18.png",
+      "rubric": [
+        {
+          "criterion": "voorbeeld van een antwoord:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2023-2-q19",
+      "exam_id": "vwo-natuurkunde-2023-2",
+      "question_number": 19,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "beweging"
+      ],
+      "group_title": "Treinwielen",
+      "intro_text": "De snelheid van de trein heeft invloed op de remkracht van de\nwervelstroomrem. Om bij elke snelheid toch dezelfde remkracht te krijgen\nkan de magneetveldsterkte worden aangepast.",
+      "question_text": "Leg uit of de magneetveldsterkte bij lage snelheid groter of kleiner moet\nzijn dan bij hoge snelheid.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht in het verband tussen de snelheid en de sterkte van de geïnduceerde wervelstromen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht in het verband tussen de sterkte van de wervelstromen en de afremmende kracht",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht in het verband tussen de magneetveldsterkte en de afremmende kracht en consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Bij een lagere snelheid (is de lorentzkracht die de elektronen in beweging\nbrengt kleiner en daardoor) ontstaan er minder sterke wervelstromen. De\nafremmende (lorentz-)kracht zal dus kleiner zijn. Om dit te compenseren\nmoet de magneetveldsterkte dus groter zijn.\nVraag Antwoord Scores\nGeleidende klei",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2023-2-q20",
+      "exam_id": "vwo-natuurkunde-2023-2",
+      "question_number": 20,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "weerstand",
+        "schakeling"
+      ],
+      "group_title": "Geleidende klei",
+      "intro_text": "Op internet zijn instructies te vinden om geleidende ‘klei’ te maken.\nDit is een deeg waaraan keukenzout is toegevoegd. Ameera en Noa\nonderzoeken diverse eigenschappen van deze geleidende klei. Daarvoor\nmaken ze een kleirol zoals te zien is in figuur 1.\nfiguur 1\nOm de soortelijke weerstand te bepalen bouwen Ameera en Noa een\nschakeling met de kleirol, een gelijkspanningsbron van 12,0 V, een\nstroommeter en een spanningsmeter. Deze componenten staan\nschematisch weergegeven op de uitwerkbijlage.",
+      "question_text": "Teken in de figuur op de uitwerkbijlage de verbindingssnoeren die voor\ndeze schakeling nodig zijn.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2023-2/fig-p13-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2023-2/worksheet-q20.png",
+      "rubric": [
+        {
+          "criterion": "serieschakeling van spanningsbron, stroommeter en kleirol",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "spanningsmeter parallel aan de klei",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nOpmerkingen:\n- Als bijvoorbeeld door het tekenen van extra verbindingen een niet-\nwerkende schakeling is ontstaan: maximaal 1 punt toekennen.\n- Als de kandidaat de spanningsmeter parallel aan de spanningsbron\nheeft getekend, dit niet aanrekenen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2023-2-q21",
+      "exam_id": "vwo-natuurkunde-2023-2",
+      "question_number": 21,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "stroomsterkte",
+        "weerstand"
+      ],
+      "group_title": "Geleidende klei",
+      "intro_text": "Ameera en Noa doen de volgende metingen:\nlengte van de kleirol: 21 cm\ndiameter van de kleirol: 4 cm\nspanning over de kleirol: 12,0 V\nstroomsterkte door de kleirol: 0,186 A",
+      "question_text": "Bereken de soortelijke weerstand van de klei. Noteer je antwoord in het\njuiste aantal significante cijfers.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van U = IR",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van A = π d / A = π r met r =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "significantie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 0,4 Ωm\nvoorbeeld van een berekening:\nRA U 1 2\nVoor de soortelijke weerstand geldt =, met R = en A = π d\nI 4\nInvullen van de gegevens geeft:\n1 2 - 3 2 12,0\nA = π 0,0 × 4 = 1,3 × 1 0 m en R = = 64,5 Ω\n4 0,186\nRA 64,5 1,3 10 × × - 3\nDus  = = = 0,4  m\n 0,21\n1 2 2 d\n4 2\nRA\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2023-2-q22",
+      "exam_id": "vwo-natuurkunde-2023-2",
+      "question_number": 22,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "weerstand"
+      ],
+      "group_title": "Geleidende klei",
+      "intro_text": "Ameera en Noa rollen de kleirol uit totdat deze twee keer zo lang is\ngeworden.",
+      "question_text": "Beredeneer hoeveel keer zo groot of klein de weerstand van de kleirol is\ngeworden.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat R evenredig is met l en 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat V constant blijft en dat A =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de redenering",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: vier keer zo groot\nvoorbeeld van een antwoord:\nl\nVoor de weerstand van de kleirol geldt: R = .\nA\nHet volume van de kleirol blijft constant. Hiervoor geldt: V = Al, dus\nV\nA =.\nl\nl 2\nInvullen geeft: R = . Dus als l twee keer zo groot wordt, wordt de\nV\nweerstand vier keer zo groot.\nA\nV\nl\nVraag Antwoord Scores\nHawkingstraling",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2023-2-q23",
+      "exam_id": "vwo-natuurkunde-2023-2",
+      "question_number": 23,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "zwaartekracht"
+      ],
+      "group_title": "Hawkingstraling",
+      "intro_text": "Een zwart gat is een object figuur 1\nwaarvan de zwaartekracht zo\ngroot is dat zelfs licht er niet meer\naan kan ontsnappen: de\nontsnappingssnelheid is groter\ndan de lichtsnelheid.\nOnlangs is het wetenschappers\ngelukt om uit een enorme\nhoeveelheid afzonderlijke\nopnamen een beeld van een zwart\ngat te construeren.\nOp 10 april 2019 werd de eerste foto ooit van een zwart gat gepubliceerd.\nZie figuur 1.\nDe massa van een ster uit de hoofdreeks is af te leiden uit het\nstralingsvermogen met behulp van de volgende formule:\n3,8\nP  M \n=  (1)\nP zon  M zon \nhierin is:\n- P het stralingsvermogen van de ster\n- Pzon het stralingsvermogen van de zon\n- M de massa van de ster\n- Mzon de massa van de zon\nAls de massa van een ster groter is dan 12 keer de massa van de zon, zal\ndeze uiteindelijk een zwart gat worden. Op de uitwerkbijlage staat een\nHertzsprung-Russell diagram. Hierin is een ster gemarkeerd.",
+      "question_text": "Bepaal of deze ster zal eindigen als een zwart gat.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2023-2/fig-p14-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2023-2/worksheet-q23.png",
+      "rubric": [
+        {
+          "criterion": "bepalen van",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van = ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening en consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nHet stralingsvermogen van de ster is 10 4,5 keer zo groot is als dat van de\n1\nM  4,5  3,8\nzon. Voor de massaverhouding geldt dan: = 10 = 15. Deze ster\nM zon\nis meer dan 12 keer zo zwaar als de zon en zal dus eindigen als een zwart\ngat.\nP\nP zon\n  3,8\nP M\nP zon  M zon ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2023-2-q24",
+      "exam_id": "vwo-natuurkunde-2023-2",
+      "question_number": 24,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "energie"
+      ],
+      "group_title": "Hawkingstraling",
+      "intro_text": "Om te kunnen ontsnappen aan de gravitatiekracht van een zwaar\nhemellichaam moet de snelheid groter zijn dan de ontsnappingssnelheid\nvan dat hemellichaam. Deze is te berekenen met de volgende formule:\n2 GM\nv = (2)\nr\nhierin is:\n- v de ontsnappingssnelheid in m s-1\n- G de gravitatieconstante in N m2 kg-2\n- M de massa van het hemellichaam in kg\n- r de afstand tot aan het middelpunt in m",
+      "question_text": "Leid formule (2) af met behulp van formules uit het informatieboek.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van de wet van behoud van energie",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van E kin = mv en E g =-",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de afleiding",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n(De kinetische energie aan het begin moet groot genoeg zijn om aan het\ngravitatieveld te ontsnappen.) Toepassen van de wet van behoud van\n1 2 G m M\nenergie: ( E kin + E g ) r = ( E kin + E g ) , met E kin = mv en E g =-.\n2 r\nInvullen geeft: 1 mv 2 - G mM = 0.\n2 r\n2 GM\nOmschrijven geeft vervolgens: v =\nr\n1 2 G m M\n2 r",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2023-2-q25",
+      "exam_id": "vwo-natuurkunde-2023-2",
+      "question_number": 25,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "massa"
+      ],
+      "group_title": "Hawkingstraling",
+      "intro_text": "Bij een zwart gat geldt dat op een bepaalde afstand van het middelpunt\nde benodigde ontsnappingssnelheid gelijk is aan de lichtsnelheid. Deze\nafstand wordt de schwartzschildstraal rs genoemd. Alles wat dichterbij\nkomt dan rs zal nooit meer aan het zwarte gat kunnen ontsnappen.\nHoewel er bij snelheden in de buurt van de lichtsnelheid rekening moet\nworden gehouden met de relativiteitstheorie blijk je voor de berekening\nvan de schwartzschildstraal de klassieke formule (2) te kunnen gebruiken.",
+      "question_text": "Bereken de schwartzschildstraal van een zwart gat met een massa die 20\nkeer zo groot is als die van de zon.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van formule (2) met v = c",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 5,9 × 10 4 m\nvoorbeeld van een antwoord:\n2 GM\nVoor de schwartzschildstraal geldt formule (2) met v = c, Dus: s r =\nc 2\n2 6,67 10 × × - 11 × 20 1,99 10 × × 30\nInvullen geeft: r = = 5,9 × 10 4 m.\ns (3,00 10 × 8 2 )\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2023-2-q26",
+      "exam_id": "vwo-natuurkunde-2023-2",
+      "question_number": 26,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "energie",
+        "massa"
+      ],
+      "group_title": "Hawkingstraling",
+      "intro_text": "Onder andere Stephen Hawking voorspelde in 1974 dat zwarte gaten in\nstaat zijn om straling uit te zenden, ondanks het feit dat niets aan een\nzwart gat kan ontsnappen. Deze straling wordt hawkingstraling genoemd.\nAls gevolg hiervan verliest een zwart gat energie, wat ten koste gaat van\nde massa. Zwarte gaten ‘verdampen’ als het ware.\nHawkingstraling is tot nu toe nog niet experimenteel waargenomen. De\nreden daarvoor is dat de straling, als de voorspelling klopt, zeer moeilijk\nwaarneembaar is.\nOm het verdampen van een zwart gat te beschrijven beschouwde\nHawking dit als een zwarte straler met straal rs en temperatuur T. De\nhawkingstraling wordt in dit model dus beschreven met een planck-\nkromme. Voor de temperatuur geldt dan:\n1,227 10 × 23\nT = (3)\nM",
+      "question_text": "Leg uit waarom hawkingstraling moeilijk waarneembaar is.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van het verband tussen massa en temperatuur",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht in het verband tussen de temperatuur en de uitgezonden stralingsintensiteit /  max",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n(De massa van een zwart gat is in de orde van 1031 kg of groter. Volgens\nformule (3) is de temperatuur dan in de orde van 10-8 K.)\nVanwege de grote massa van een zwart gat is de temperatuur (volgens\nformule (3)) extreem laag. Hierdoor zal de stralingsintensiteit van het\nzwarte gat heel laag zijn / Hierdoor zal de bijbehorende  max erg groot zijn.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2023-2-q27",
+      "exam_id": "vwo-natuurkunde-2023-2",
+      "question_number": 27,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "massa",
+        "vermogen"
+      ],
+      "group_title": "Hawkingstraling",
+      "intro_text": "Voor het verband tussen het uitgestraalde vermogen door een zwart gat\nen de massa bestaat het volgende verband:\nP  M - 2 (4)\nhierin betekent het symbool ‘evenredig met’.",
+      "question_text": "Toon met behulp van formule (2) en formule (3) en een formule uit het\ninformatieboek aan dat het verband in formule (4) klopt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van P =  AT 4, met A = 4π r 2 .",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": " M en T  M - 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nVoor het uitgestraalde vermogen geldt de wet van Stefan-Boltzmann:\nP =  AT 4, met A = 4π r 2.\ns\nVolgens formule (3) geldt: T  M - 1.\nUit formule (2) is af te leiden dat: sr  M.\n2 1 4\nInvullen geeft: P  M  M - , dus P  M - 2.\ns\ninzicht dat geldt sr",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2023-2-q28",
+      "exam_id": "vwo-natuurkunde-2023-2",
+      "question_number": 28,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "energie",
+        "massa",
+        "vermogen"
+      ],
+      "group_title": "Hawkingstraling",
+      "intro_text": "Let op: de laatste vraag van dit examen staat op de volgende pagina.\nDoor de hawkingstraling verliest een zwart gat voortdurend energie en\ndaarmee ook massa. Hierbij geldt dat het massaverlies evenredig is met\nde uitgestraalde energie van het zwarte gat.\nIn figuur 2 zijn twee (M,t)-grafieken getekend.\nfiguur 2",
+      "question_text": "Leg uit welke grafiek, A of B, het juiste verband weergeeft tussen de\nmassa van een zwart gat en de tijd.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2023-2/fig-p16-01.png",
+        "/exam-assets/vwo-natuurkunde-2023-2/fig-p16-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van het verband tussen P en M",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van het verband tussen uitgestraalde energie en massaverlies en consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nVolgens formule (4) is het uitgestraalde vermogen groter naarmate de\nmassa kleiner is. De uitgestraalde energie per seconde is dan groter en\ndaarmee het massaverlies per seconde. In de loop van de tijd zal de massa\nvan een zwart gat dus steeds sneller afnemen. Grafiek A geeft dus het juiste\nverband weer.\n5 Aanleveren scores\nVerwerk de scores van alle kandidaten per examinator in de applicatie Wolf.\nAccordeer deze gegevens voor Cito uiterlijk op 26 juni.\n6 Bronvermeldingen\nFietshelm\nfiguur 1 Shutterstock ID: 316542686\noverige figuren Stichting Cito Instituut voor Toetsontwikkeling, 2023\nDeuterium\nfiguur 1 Shutterstock ID: 455426386/NASA images\noverige figuren Stichting Cito Instituut voor Toetsontwikkeling, 2023\nTreinwielen\nalle figuren Stichting Cito Instituut voor Toetsontwikkeling, 2023\nGeleidende klei\nfiguur 1 Stichting Cito Instituut voor Toetsontwikkeling, 2023\nHawkingstraling\nfiguur 1 Shutterstock ID: 1366494671\nfiguur 2 Stichting Cito Instituut voor Toetsontwikkeling, 2023\neinde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": null
+}

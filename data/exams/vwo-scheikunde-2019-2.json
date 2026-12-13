@@ -1,0 +1,1044 @@
+{
+  "id": "vwo-scheikunde-2019-2",
+  "subject": "Scheikunde",
+  "year": 2019,
+  "period": 2,
+  "title": "VWO Scheikunde 2019 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 1.5,
+  "max_points": 67,
+  "source_url": "https://www.examenblad.nl/2019/vwo/vakken/exacte-vakken/scheikunde-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-scheikunde-2019-2-q01",
+      "exam_id": "vwo-scheikunde-2019-2",
+      "question_number": 1,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "kb"
+      ],
+      "group_title": "Lang houdbare appels",
+      "intro_text": "Een rijpe appel produceert etheen. Op de uitwerkbijlage bij vraag 5 staat\nde biosynthese van etheen in appels schematisch weergegeven in een\nreactieschema. In reactie I van het reactieschema wordt onder invloed\nvan het enzym SAM-synthetase het deeltje SAM gevormd uit onder\nandere ATP en het aminozuur methionine.\nNH2\nO NH2 CH3 N\nN\nHO C C CH2 CH2 S+\nO N N\nH CH2\nSAM HO OH\nHet methionine heeft maar één stereo-isomeer. Bij de vorming van SAM\nverandert de ruimtelijke bouw rondom het C*-atoom van methionine niet.\nToch kunnen in reactie I twee stereo-isomeren van SAM worden gevormd.\nDit wordt veroorzaakt doordat de groepen rondom het S-atoom in SAM,\nnet als bij een koolstofatoom, op twee verschillende manieren kunnen zijn\ngerangschikt.",
+      "question_text": "Leg uit dat van SAM twee stereo-isomeren bestaan.\n- Geef in je antwoord de Lewisstructuur van SAM.\n- Gebruik hierbij de aanduiding R1 enzovoort als notatie voor de\natoomgroepen rondom het S-atoom.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2019-2/fig-p02-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "de Lewisstructuur van het fragment",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de vier groepen rondom het S-atoom zijn verschillend / het S-atoom is asymmetrisch (en conclusie)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nDe vier groepen rondom het S-atoom zijn verschillend. / Het S-atoom is\nasymmetrisch (waardoor van SAM twee stereo-isomeren bestaan).\nOpmerking\nWanneer niet-bindende elektronenparen zijn aangegeven rondom R-\ngroepen, dit niet aanrekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-2-q02",
+      "exam_id": "vwo-scheikunde-2019-2",
+      "question_number": 2,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "isomeer"
+      ],
+      "group_title": "Lang houdbare appels",
+      "intro_text": "Uit onderzoek blijkt dat slechts een van beide stereo-isomeren van SAM\nwordt gevormd door SAM-synthetase.",
+      "question_text": "Leg uit waarom slechts een van beide stereo-isomeren van SAM wordt\ngevormd door SAM-synthetase.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juist antwoord zijn:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- SAM–synthetase werkt (kennelijk) stereospecifiek.\n- De vorm van het actieve centrum van SAM–synthetase is (kennelijk)\nzodanig dat maar één stereo-isomeer wordt gevormd.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-2-q03",
+      "exam_id": "vwo-scheikunde-2019-2",
+      "question_number": 3,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "structuurformule",
+        "hydrolyse"
+      ],
+      "group_title": "Lang houdbare appels",
+      "intro_text": "In reactie II van het reactieschema wordt SAM onder invloed van het\nenzym ACC-synthase omgezet. De biosynthese van dit enzym verloopt in\ntwee stappen. Op basis van de DNA-code wordt eerst een\naminozuurketen gevormd van 473 aminozuren. Vervolgens wordt de\naminozuurketen op twee plaatsen gehydrolyseerd, waardoor de ACC-\nsynthase nog 421 aminozuren bevat. Een van de beide plaatsen waar\nhydrolyse optreedt, is tussen de aminozuren Gly–430 en Glu–431.",
+      "question_text": "Geef de hydrolyse van het gedeelte ~Gly – Glu~ in een reactievergelijking\nweer. Gebruik structuurformules.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "links van de pijl de peptidegroep juist",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "links van de pijl H2O en rechts van de pijl de gevormde aminogroep en carboxylgroep juist",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de restgroepen juist en alle uiteindes van de peptideketens juist weergegeven, bijvoorbeeld met ~ en de rest van de structuurformules juist",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nOpmerking\nWanneer water is weergegeven als H2O, dit niet aanrekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-2-q04",
+      "exam_id": "vwo-scheikunde-2019-2",
+      "question_number": 4,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": "Lang houdbare appels",
+      "intro_text": "Het in reactie II gevormde ACC (C4H7NO2) wordt in reactie III onder\ninvloed van het enzym ACC-oxidase omgezet tot onder andere etheen. Uit\néén molecuul ACC wordt hierbij één molecuul etheen gevormd.",
+      "question_text": "Geef de vergelijking van reactie III in molecuulformules. Gebruik\ninformatie uit het reactieschema.\nUit het reactieschema is af te leiden dat de atomen in etheen, via SAM en\nACC, uiteindelijk van methionine afkomstig zijn.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "links van de pijl C4H7NO2 en O2 en na de pijl C2H4",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "rechts van de pijl CO2 en HCN en H2O en de elementbalans juist",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 C4H7NO2 + O2 → 2 C2H4 + 2 CO2 + 2 HCN + 2 H2O\nIndien een kloppende vergelijking is gegeven waarin alle formules juist zijn\nopgenomen, maar waarbij de molverhouding ACC: etheen ≠ 1:1 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-2-q05",
+      "exam_id": "vwo-scheikunde-2019-2",
+      "question_number": 5,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "kb"
+      ],
+      "group_title": "Lang houdbare appels",
+      "intro_text": null,
+      "question_text": "Omcirkel op de uitwerkbijlage in de structuurformules van methionine,\nSAM en ACC de atomen die uiteindelijk in etheen terechtkomen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2019-2/worksheet-q05.png",
+      "rubric": [
+        {
+          "criterion": "de juiste atomen omcirkeld in ACC",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de atomen in SAM en methionine omcirkeld die overeenkomen met de in ACC omcirkelde atomen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-2-q06",
+      "exam_id": "vwo-scheikunde-2019-2",
+      "question_number": 6,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": "Lang houdbare appels",
+      "intro_text": "Het etheen komt vrij uit de appel en bevordert de rijping van andere\nappels. Om appels lang houdbaar te maken, moet de vorming van etheen\nworden geremd. De biosynthese van etheen kan worden geremd met het\ngas 1-methylcyclopropeen (MCP).\nHet effect van MCP op de activiteit van de enzymen ACC-synthase en\nACC-oxidase is onderzocht. Hiertoe werden appels direct na de pluk in\ndrie groepen verdeeld en 20 uur lang onder verschillende\nomstandigheden bewaard:\n- groep 1: in gewone lucht\n- groep 2: in lucht met MCP\n- groep 3: in lucht met MCP en etheen\nHierbij was [MCP]groep2 = [MCP]groep3 = [etheen]groep3.\nDirect na de pluk en na afloop van de bewaarperiode werd de activiteit\nvan de beide enzymen gemeten. Ook werd het gehalte ACC in de appels\nbepaald. In de tabel zijn de resultaten van deze metingen weergegeven.\ntabel\nactiviteit activiteit gehalte\nACC-synthase ACC-oxidase ACC\n(nmol ACC (nL etheen (nmol ACC\nper mg enzym per mg enzym per g appel)\ngroep per uur) per uur)\ndirect na pluk 1,0 40 2,1\n1 gewone lucht 2,6 128 3,8\n2 lucht met MCP 1,2 56 4,3\n3 lucht met MCP 1,8 72 4,1\nen etheen\nUit deze resultaten is af te leiden dat de activiteit van beide enzymen door\nMCP wordt geremd.",
+      "question_text": "Leg uit aan de hand van gegevens uit de tabel van welk enzym de\nactiviteit meer wordt geremd door MCP: van ACC-synthase of\nvan ACC-oxidase.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2019-2/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "berekening van de vermindering van de activiteit per enzym",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\nDe activiteit van ACC-oxidase is 128 2,3 keer zo klein / 56 0,44 keer\n56 = 128 =\nzo groot. De activiteit van ACC-synthase is 2,6 2,2 keer zo\n1,2 =\nklein / 1,2 0,46 keer zo groot. ACC-oxidase wordt dus meer geremd dan\n2,6 =\nACC-synthase.\nof\nDe remming van ACC-oxidase is 128 - 56\n= 0,56. De remming van\n128\nACC-synthase is 2,6 1,2 -\n= 0,54. ACC-oxidase wordt dus meer geremd\n2,6\ndan ACC-synthase.\n- berekening van de remming per enzym (1p)\n- consequente conclusie (1p)\nof\nHet ACC-gehalte is in groep 2 hoger dan in groep 1. ACC hoopt zich dus\nop. Er wordt dus (vergeleken met de controlegroep/groep 1) meer ACC\ngevormd dan er wordt afgebroken. De activiteit van de\nACC-oxidase wordt dus meer geremd dan van de ACC-synthase.\n- het ACC-gehalte in groep 2 is hoger dan in groep 1 (1p)\n- ACC hoopt zich op en consequente conclusie (1p)\nOpmerking\nFouten in de significantie hier niet aanrekenen.\nVraag Antwoord Scores\nZonnepanelen voor ethanol",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-2-q07",
+      "exam_id": "vwo-scheikunde-2019-2",
+      "question_number": 7,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "hydrolyse"
+      ],
+      "group_title": "Zonnepanelen voor ethanol",
+      "intro_text": "Er is tegenwoordig veel vraag naar duurzame energiebronnen zoals\nbio-ethanol. Bio-ethanol wordt veel geproduceerd uit zetmeel van\nbijvoorbeeld aardappelen of mais.\nDe omzettingen die optreden bij de vorming van zetmeel in planten en de\nproductie van bio-ethanol uit het zetmeel zijn in figuur 1 vereenvoudigd\nweergegeven.\nfiguur 1\nplant fabriek\noogst\nCO2 C6H12O6 zetmeel zetmeel C6H12O6 C2H6O\nDe gemiddelde opbrengst per hectare bedraagt in Nederland\n4,5·104 kg aardappelen per jaar. Aardappelen bevatten gemiddeld\n19 massa% zetmeel. Het zetmeel wordt in bioreactoren gehydrolyseerd\ntot glucose. De glucose wordt door vergisting omgezet tot koolstofdioxide\nen ethanol. Hierbij ontstaat twee mol ethanol per mol glucose.",
+      "question_text": "Bereken het volume in L ethanol dat maximaal per jaar kan worden\ngeproduceerd per hectare aardappelen (T = 293 K).\n- Neem aan dat zetmeel geheel uit amylose bestaat.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste berekening zijn:",
+          "points": 4,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste berekening zijn:\n4 3 19\n4,5 10 ⋅ × 10 × 2\n10 × 2 × 46,1 × 10 - 3\n162 × 10 3 = 6,1 10 (L) ⋅ 3\n0,80 10 ⋅ 3\nof\nDe maximale opbrengst aan zetmeel per hectare per jaar is\n4 3 19 6\n4,5 10 ⋅ × 10 × = 8,55 10 (g). ⋅\n10 2\n8,55 10 ⋅ 6\nHieruit kan × 2 = 1,06 10 (mol) ⋅ 5 ethanol worden gevormd.\n162\nDe massa ethanol is 1,06 10 ⋅ 5 × 46,1 × 10 - 3 = 4,87 10 (kg). ⋅ 3\n4,87 10 ⋅ 3\nHet volume ethanol is × 10 3 = 6,1 10 (L). ⋅ 3\n0,80 10 ⋅ 3\n- berekening van de maximale opbrengst aan zetmeel per hectare per jaar (1p)\n- omrekening naar de chemische hoeveelheid ethanol die kan worden\ngevormd 1\n- omrekening naar de massa ethanol (1p)\n- omrekening naar het volume in L ethanol (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-2-q08",
+      "exam_id": "vwo-scheikunde-2019-2",
+      "question_number": 8,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "ester"
+      ],
+      "group_title": "Zonnepanelen voor ethanol",
+      "intro_text": "Om te kunnen berekenen wat de minimale hoeveelheid energie is die\nnodig is om ethanol te produceren uit CO2, wordt zetmeel weggelaten uit\nbovenstaande omzettingen. De resterende processen kunnen dan worden\nweergegeven met de volgende reactievergelijkingen:\n6 CO2 + 6 H2O  C6H12O6 + 6 O2 fotosynthese\nC6H12O6  2 C2H6O + 2 CO2 vergisting",
+      "question_text": "Geef de totaalvergelijking voor deze vorming van ethanol uit CO2 en H2O.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "links van de pijl uitsluitend CO2 en H2O",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "rechts van de pijl O2 en C2H6O en de elementbalans juist",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 CO2 + 3 H2O → 3 O2 + C2H6O\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-2-q09",
+      "exam_id": "vwo-scheikunde-2019-2",
+      "question_number": 9,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k",
+        "reactiewarmte"
+      ],
+      "group_title": "Zonnepanelen voor ethanol",
+      "intro_text": null,
+      "question_text": "Bereken de reactiewarmte in joule per mol ethanol van deze vorming van\nethanol (T = 298 K, p = p0). Neem aan dat water en ethanol in vloeibare\nvorm voorkomen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste berekening zijn:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste berekening zijn:\n(2 × 3,94 + 3 × 2,86 - 2,78) 10 ⋅ 5 = - 13,68 10 (J mol ) ⋅ 5 - 1\nof\n- E begin + E eind =\n-  2 × ( - 3,94 10 ⋅ 5 ) + 3 × ( - 2,86 10 ⋅ 5 )  + - ( 2,78 10 ⋅ 5 ) = - 13,68 10 (J mol ) ⋅ 5 - 1\n \n- juiste absolute waarden van de vormingswarmtes van alle stoffen (1p)\n- verwerking van de coëfficiënten en rest van de berekening (1p)\nOpmerkingen\n- Fouten in de significantie hier niet aanrekenen.\n- Wanneer een berekening is gegeven als\n‘ 2 × 3,94 + 3 × 2,86 - 2,78 = - 13,68 10 (J mol ) ⋅ 5 - 1 ’, dit goed rekenen.\n- Wanneer een onjuist antwoord op vraag 9 het consequente gevolg is\nvan een onjuist antwoord op vraag 8, dit niet aanrekenen.\n- Wanneer een antwoord is gegeven als: ‘Deze reactie is het omgekeerde\nvan de verbranding van ethanol, (de verbrandingswarmte is –13,7·105\nJ mol–1) dus de reactiewarmte is +13,7·105 J mol–1.’, dit goed rekenen.\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 9 moet Voorbeelden van een juiste berekening zijn: 5 5 1 (2 3,94 + 3 2,86 2,78) 10 13,68 10 (J mol ) -   - × =- × of       begin eind 5 5 5 5 1 2 3,94 10 3 2,86 10 2,78 10 = 13,68 10 (J mol ) E E - - + =   -  - × +  - × +- × - ×   • juiste absolute waarden van de vormingswarmtes van alle stoffen 1 • verwerking van de coëfficiënten en rest van de berekening 1 Opmerkingen - Fouten in de significantie hier niet aanrekenen. - Wanneer een berekening is gegeven als ‘ 5 1 2 3,94 + 3 2,86 2,78 13,68 10 (J mol ) -   - =- × ’, dit goed rekenen. - Wanneer een onjuist antwoord op",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-2-q10",
+      "exam_id": "vwo-scheikunde-2019-2",
+      "question_number": 10,
+      "subject": "Scheikunde",
+      "topic": "Redox & Elektrochemie",
+      "subtopics": [
+        "halfreactie",
+        "elektrolyse"
+      ],
+      "group_title": "Zonnepanelen voor ethanol",
+      "intro_text": "In het wetenschappelijk tijdschrift Nature is een artikel gepubliceerd over\nhet gebruik van elektrische energie om ethanol te produceren uit CO2.\nDit zou een alternatief kunnen zijn voor de genoemde productie van\nbio-ethanol.\nHet elektrochemische proces bestaat uit twee stappen. In de eerste stap\nwordt CO2 omgezet tot CO. In de tweede stap wordt CO door elektrolyse\nomgezet tot ethanol.\nDe elektrolyse-opstelling die wordt gebruikt, is in figuur 2 vereenvoudigd\nweergegeven. In beide halfcellen zijn OH–-ionen en water aanwezig.\nAlleen OH–-ionen en watermoleculen kunnen door het membraan tussen\nbeide halfcellen bewegen.\nfiguur 2\nzonnepanelen\nO2 _ _ CO\nOH OH OH-\nH2O H2O\no.a. ethanol\nmembraan\nH2O\nIn de rechter halfcel worden acht elektronen opgenomen per molecuul\nethanol dat wordt gevormd.",
+      "question_text": "Geef de vergelijking van de halfreactie van de vorming van ethanol in de\nrechter halfcel.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2019-2/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "links van de pijl CO en rechts van de pijl C2H6O en de C-balans juist",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "links van de pijl H2O en rechts van de pijl OH– en de O-balans juist",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "links van de pijl e– en de H-balans juist en de ladingsbalans juist",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 CO + 7 H2O + 8 e– → C2H6O + 8 OH–\nIndien het volgende antwoord is gegeven 2\n2 CO + 8 H+ + 8 e– → C2H6O + H2O\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-2-q11",
+      "exam_id": "vwo-scheikunde-2019-2",
+      "question_number": 11,
+      "subject": "Scheikunde",
+      "topic": "Redox & Elektrochemie",
+      "subtopics": [
+        "halfreactie"
+      ],
+      "group_title": "Zonnepanelen voor ethanol",
+      "intro_text": null,
+      "question_text": "Geef de vergelijking van de halfreactie die plaatsvindt in de linker halfcel\nen geef de totaalvergelijking.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2019-2/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "juiste vergelijking voor de halfreactie van OH–",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "beide vergelijkingen van de halfreacties juist gecombineerd en juist wegstrepen van OH– en H2O",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "4 OH– → O2 + 2 H2O + 4 e– (×2)\n(2 CO + 7 H2O + 8 e– → C2H6O + 8 OH– (×1))\n2 CO + 3 H2O → C2H6O + 2 O2\nOpmerking\nWanneer een onjuist antwoord op vraag 11 het consequente gevolg is van\neen onjuist antwoord op vraag 10, dit antwoord op vraag 11 goed rekenen,\ntenzij het antwoord op vraag 10 als consequentie heeft dat in het antwoord\nop vraag 11 het wegstrepen van H2O en/of OH– niet meer nodig is. In dat\ngeval maximaal 1 scorepunt toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-2-q12",
+      "exam_id": "vwo-scheikunde-2019-2",
+      "question_number": 12,
+      "subject": "Scheikunde",
+      "topic": "Redox & Elektrochemie",
+      "subtopics": [
+        "halfreactie",
+        "elektrode"
+      ],
+      "group_title": "Zonnepanelen voor ethanol",
+      "intro_text": "Aan de negatieve elektrode worden behalve ethanol enkele bijproducten\ngevormd. Hierdoor is het rendement van de productie van ethanol nog\nlaag. De twee belangrijkste bijproducten zijn ethanoaat en waterstof.\nDe vergelijkingen van de halfreacties waarbij ethanoaat en waterstof\nworden gevormd, zijn hieronder weergegeven.\n2 CO + 3 H2O + 4 e–  CH3COO– + 3 OH–\n2 H2O + 2 e–  H2 + 2 OH–\nDe onderzoekers vonden dat onder optimale omstandigheden 43% van de\ntoegevoerde elektronen werd gebruikt voor de productie van ethanol en\n13% voor de productie van ethanoaat. De rest werd gebruikt voor de\nproductie van waterstof. Zowel ethanol als waterstof werd vervolgens\ngebruikt als brandstof.",
+      "question_text": "Bereken de molverhouding waarin ethanoaat, ethanol en waterstof\nworden geproduceerd. Noteer je antwoord als volgt:\nethanoaat: ethanol: waterstof = 1,0: …: …",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste berekening zijn:",
+          "points": 3,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste berekening zijn:\n( 10 2 - 43 13 - )\n13: 4 3: = 1,0: 1,7: 6,8\n4 8 2\nof\n13\nPer 100 mol elektronen is er 4 = 3,25 (mol) ethanoaat en\n43\n= 5,38 (mol) ethanol gevormd.\n8\n10 2 - 43 - 13 )\nEr is dan ook (\n= 22,0 (mol) waterstof gevormd.\n2\nDe molverhouding ethanoaat: ethanol: waterstof is dus\n3,25: 5, 38: 22, 0 = 1,0: 1,7: 6,8.\n- berekening van de chemische hoeveelheid ethanoaat en ethanol,\nbijvoorbeeld per 102 mol elektronen 1\n- berekening van de chemische hoeveelheid waterstof, bijvoorbeeld per\n102 mol elektronen 1\n- omrekening van de gevonden chemische hoeveelheden naar de\nverhouding 1\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-2-q13",
+      "exam_id": "vwo-scheikunde-2019-2",
+      "question_number": 13,
+      "subject": "Scheikunde",
+      "topic": "Redox & Elektrochemie",
+      "subtopics": [
+        "elektrolyse"
+      ],
+      "group_title": "Zonnepanelen voor ethanol",
+      "intro_text": null,
+      "question_text": "Laat met een berekening zien bij welke verbranding de meeste energie\nvrijkomt: bij de verbranding van de waterstof die bij de elektrolyse is\ngeproduceerd of bij de verbranding van de geproduceerde ethanol.\n- Het water dat wordt gevormd bij de verbrandingen, komt vrij als\nvloeistof.\n- Gebruik Binas-tabellen 56 en/of 57 of ScienceData-tabellen 8.7a en/of\n9.2a.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "juiste waarden van de reactiewarmtes voor de verbranding van een mol waterstof en van de verbranding van een mol ethanol",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "rest van de berekening en conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nWaterstof: 6,8 × - ( )2,86 10 ⋅ 5 = - ( )1,9 10 (J) ⋅ 6\nEthanol: 1,7 × - ( )13,7 10 ⋅ 5 = - ( )2,3 10 (J) ⋅ 6\nEr komt meer energie vrij bij de volledige verbranding van het gevormde\nethanol.\nOpmerkingen\n- Wanneer een onjuist antwoord op vraag 13 het consequente gevolg is\nvan een onjuist antwoord op vraag 9 en/of 12, dit niet aanrekenen.\n- Fouten in de significantie hier niet aanrekenen.\nDiesel uit houtafval",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-2-q14",
+      "exam_id": "vwo-scheikunde-2019-2",
+      "question_number": 14,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "oh-"
+      ],
+      "group_title": "Diesel uit houtafval",
+      "intro_text": "Bij de verwerking van hout tot bijvoorbeeld papier komt veel afvalwater\nvrij. In een onderzoek is gekeken of het mogelijk is om op industriële\nschaal dieselachtige koolwaterstoffen te produceren op basis van dit\nafvalwater. Afvalwater van de papierindustrie bevat een hoog gehalte\nxylose-oligomeren. Een xylose-oligomeer is een sacharide met de formule\nH–(C5H8O4)n–OH met 3 ≤ n ≤ 20.\nXylose (C5H10O5) kan worden voorgesteld als een eenheid ()D-glucose,\nwaarbij de CH2-OH-groep op C-atoom nummer 5 is vervangen door een\nH-atoom.\nIn een xylose-oligomeer zijn de xylose-eenheden aan elkaar verbonden\ndoor middel van de OH-groepen aan de C-atomen met nummers 1 en 4.",
+      "question_text": "Geef een gedeelte uit het midden van een xylose-oligomeer in\nstructuurformule weer. Dit gedeelte moet zijn ontstaan uit twee eenheden\nxylose.\n- Gebruik de notatie die ook in het informatieboek wordt gehanteerd.\n- Gebruik Binas-tabel 67F1 of ScienceData-tabel 13.1d.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "juiste weergave van de structuur rondom het C-atoom met nummer 5 van de xylose-eenheid",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "juiste koppeling tussen twee eenheden xylose",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "rest van de structuurformule, inclusief uiteinden, juist",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\nOpmerking\nDe stereochemie van de koppeling en de uiteinden niet beoordelen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-2-q15",
+      "exam_id": "vwo-scheikunde-2019-2",
+      "question_number": 15,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "ph",
+        "kb"
+      ],
+      "group_title": "Diesel uit houtafval",
+      "intro_text": "De onderzoekers hebben op basis van het onderzoek een\nproductieproces ontworpen. Op de uitwerkbijlage bij vraag 19 is het\nvereenvoudigde blokschema voor dit proces onvolledig weergegeven.\nHet proces start met de volledige hydrolyse van de xylose-oligomeren tot\nxylose. Hiertoe worden in reactor 1 (R1) zoutzuur en een oplossing van\nxylose-oligomeren geleid. Beide oplossingen worden zo gedoseerd, dat\naan het begin van de reacties het gehalte xylose-oligomeren 2,1 massa%\nis. Er is dan 3,1 mol HCl aanwezig per mol xylose-eenheden.",
+      "question_text": "Bereken de pH van het reactiemengsel (T = 298 K).\n- De dichtheid van de gebruikte xylose-oplossing is 1,08·103 g L–1.\n- De molaire massa van een xylose-eenheid is 132 g mol–1.\n- Neem hier aan dat nog geen xylose is ontstaan.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste berekening zijn:",
+          "points": 4,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste berekening zijn:\n 3 2,1 \n 1,08 10 ⋅ × 2 \npH= - log 10 × 3,1 = 0,27\n \n 132 \n \nof\n3 2,1 1 - 1\nHet gehalte xylose-oligomeren is 1,08 10 ⋅ × = 2,27 10 (g L ). ⋅\n10 2\n2,27 10 ⋅ 1\nDe [ xylose-eenheden ] = = 1,72 10 (mol L ). ⋅ - 1 - 1\n1 32\nDe [H3O+] is gelijk aan de ‘molariteit HCl’, dus\n H O + = 1,72 10 ⋅ - 1 × 3,1 = 5,33 10 (mol L ). ⋅ - 1 - 1\n 3 \npH = - log 5,33 10 ⋅ - 1 = 0,27.\n- berekening van het gehalte van de xylose-oligomeren (1p)\n- omrekening naar de molariteit van de xylose-eenheden (1p)\n- omrekening naar de [H3O+] (is gelijk aan de ‘molariteit HCl’) (1p)\n- omrekening naar de pH (1p)\nVraag Antwoord Scores\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 15 moeten altijd 4 scorepunten worden toegekend, ongeacht of er wel of geen antwoord gegeven is, en ongeacht het gegeven antwoord. Toelichting: In de tekst voor de vraag wordt het massapercentage xylose-oligomeren in R1 gegeven. In de vraag wordt de dichtheid gegeven van de gebruikte oplossing die in R1 wordt ingeleid. Omdat deze gegevens niet overeenstemmen, kunnen ze niet worden gebruikt in de berekening.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-2-q16",
+      "exam_id": "vwo-scheikunde-2019-2",
+      "question_number": 16,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur"
+      ],
+      "group_title": "Diesel uit houtafval",
+      "intro_text": "Aan het mengsel wordt tevens THF toegevoegd. O\nDe structuurformule van THF is hiernaast weergegeven. H2C CH2\nOmdat de oplosbaarheid van THF in water laag is, H2C CH2\nontstaan in R1 twee vloeistoflagen. THF",
+      "question_text": "Voer de volgende opdrachten uit:\n- Leg uit op microniveau waardoor THF oplosbaar is in water.\n- Leg uit dat deze oplosbaarheid laag is.\nIn R1 verloopt ook de omzetting van xylose tot furfural H\nen bijproducten. De structuurformule van furfural is O C\nHC C O\nhiernaast weergegeven.\nIn R1 ontstaat 1 mol furfural uit 1 mol xylose. Het HC CH\ngevormde furfural lost op in de THF-laag, waardoor furfural\nvolgreacties van furfural met water worden beperkt.\nNa afloop van de reacties wordt natriumchloride toegevoegd aan het\nreactiemengsel. Hierdoor wordt THF volledig onoplosbaar in water en kan\nin scheidingsruimte 1 (S1) de THF-laag volledig worden gescheiden van\nde waterlaag. De waterlaag met daarin zoutzuur, natriumchloride en\nbijproducten wordt opgeslagen.\nDe THF-laag met daarin alleen furfural wordt doorgevoerd naar\nreactor 2 (R2). In R2 wordt aan het mengsel dat afkomstig is uit S1 één\nmol propanon per twee mol furfural toegevoegd en een overmaat\nnatronloog.\nIn R2 worden furfural en propanon volledig omgezet tot stof A. De\nvergelijking voor deze omzetting is hieronder weergegeven.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "in moleculen THF zijn polaire C–O-bindingen aanwezig",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "door de vorm zijn moleculen THF polair / door de vorm hebben moleculen THF een netto dipoolmoment (waardoor THF oplosbaar is in het eveneens polaire water)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "in moleculen THF is een vrij groot apolair/hydrofoob deel aanwezig (waardoor de oplosbaarheid laag is)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nIn moleculen THF zijn polaire C–O-bindingen aanwezig. Door de vorm is\neen molecuul THF polair / heeft een molecuul THF een netto\ndipoolmoment. (Watermoleculen zijn ook polair, waardoor THF oplosbaar\nis in water.) In moleculen THF is ook een groot apolair/hydrofoob gedeelte\naanwezig (waardoor de oplosbaarheid van THF in water laag is).\nOpmerking\nWanneer een antwoord is gegeven als: ‘In moleculen THF is een\nC–O-binding aanwezig / is een O-atoom aanwezig met niet-bindende\nelektronenparen. Hierdoor kunnen moleculen THF waterstofbruggen maken\nmet moleculen water (waardoor THF oplosbaar is in water). In moleculen\nTHF is ook een groot apolair/hydrofoob gedeelte aanwezig (waardoor de\noplosbaarheid van THF in water laag is).’, dit goed rekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-2-q17",
+      "exam_id": "vwo-scheikunde-2019-2",
+      "question_number": 17,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "katalysator",
+        "k"
+      ],
+      "group_title": "Diesel uit houtafval",
+      "intro_text": "O H O H\nO\nO C O C C C O\nHC C H H3C C HC C C C C CH\n2 CH3 2 H2O\nHC CH HC CH H H HC CH\nfurfural propanon stof A\nDe vorming van stof A verloopt via een aantal tussenstappen. Twee\nstappen uit het reactiemechanisme zijn op de uitwerkbijlage\nweergegeven. In stap 2 wordt stof B gevormd.\nHierbij neemt een OH–-ion eerst een H+-ion op van het organische deeltje\ndat in het kader is weergegeven. Het OH–-ion treedt in stap 2 op als\nkatalysator.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Geef op de uitwerkbijlage in het kader alle niet-bindende\nelektronenparen weer.\n- Geef met pijlen weer hoe elektronenparen worden verplaatst tijdens\nstap 2.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2019-2/fig-p07-01.png",
+        "/exam-assets/vwo-scheikunde-2019-2/fig-p07-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2019-2/worksheet-q17.png",
+      "rubric": [
+        {
+          "criterion": "de niet-bindende elektronenparen juist",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de pijlen juist",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-2-q18",
+      "exam_id": "vwo-scheikunde-2019-2",
+      "question_number": 18,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "ph"
+      ],
+      "group_title": "Diesel uit houtafval",
+      "intro_text": "In scheidingsruimte 2 (S2) wordt de THF-laag met daarin uitsluitend stof A\nvolledig afgescheiden van de vloeistoflaag met daarin het natronloog.\nOmdat het natronloog geen organische stoffen bevat, kan het worden\nhergebruikt in het proces. Om de reactie in R2 telkens onder gelijke\nomstandigheden te laten verlopen, moet het natronloog in een ruimte Z\nworden bewerkt voordat het wordt teruggevoerd in R2.",
+      "question_text": "Leg uit welke bewerking in ruimte Z wordt uitgevoerd zodat het natronloog\nuit S2 geschikt is voor hergebruik.\nHet mengsel van THF en stof A wordt doorgevoerd naar reactor 3 (R3).\nIn R3 reageert stof A volledig met waterstof tot tridecaan (C13H28) en\nwater. Het ontstane tridecaan is onvertakt.\nHet mengsel afkomstig uit R3 wordt ten slotte in scheidingsruimte 3 (S3)\ngescheiden in drie stromen: tridecaan, water en THF.\nHet tridecaan kan worden gebruikt als toevoeging aan diesel of een\nandere brandstof.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat in R2 water ontstaat, waardoor de concentratie NaOH daalt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "rest van de uitleg",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- In R2 ontstaat water, waardoor de concentratie NaOH daalt. Om de\nomstandigheden in R2 constant te houden, moet de concentratie NaOH\nworden verhoogd. Dit kan worden bereikt door het natronloog in\nruimte Z in te dampen.\n- In R2 ontstaat water, waardoor de concentratie NaOH daalt. Om de\nomstandigheden in R2 constant te houden, moet de concentratie NaOH\nworden verhoogd. Dit kan worden bereikt door in ruimte Z\n(zuiver/geconcentreerd) NaOH aan de vloeistof toe te voegen. Om\nophoping te voorkomen, moet dan ook een deel van de oplossing\nworden afgetapt.\nIndien een antwoord is gegeven als: ‘In S2 worden twee vloeistoflagen\ngescheiden. Die scheiding kan worden uitgevoerd met behulp van\ndestillatie. Hiervoor wordt het reactiemengsel verwarmd. In Z moet je dus\nafkoelen anders komt het natronloog met een te hoge temperatuur R2\nbinnen’ 1\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-2-q19",
+      "exam_id": "vwo-scheikunde-2019-2",
+      "question_number": 19,
+      "subject": "Scheikunde",
+      "topic": "Groene Chemie & Materialen",
+      "subtopics": [
+        "recycling",
+        "blokschema",
+        "afval"
+      ],
+      "group_title": "Diesel uit houtafval",
+      "intro_text": null,
+      "question_text": "Maak het blokschema op de uitwerkbijlage compleet.\n- Noteer ontbrekende pijlen en stoffen bij de pijlen. Houd daarbij\nrekening met hergebruik van stoffen.\n- Wanneer bij een stofstroom al stofnamen zijn vermeld, hoeft niets te\nworden aangegeven.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2019-2/worksheet-q19.png",
+      "rubric": [
+        {
+          "criterion": "een stroom van zoutzuur/HCl en natriumchloride/NaCl van buiten naar R1 aangegeven en de stroom van R1 naar S1 juist",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "uitsluitend THF en furfural bij de stroom uit S1 naar R2 aangegeven en de stroom van propanon van buiten naar R2 aangegeven en uitsluitend THF, stof A en natronloog/NaOH bij de stroom van R2 naar S2 aangegeven",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "uitsluitend THF en stof A bij de stroom van S2 naar R3 aangegeven en een stroom van waterstof van buiten naar R3 aangegeven",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "uitsluitend THF, tridecaan en water bij de stroom uit R3 naar S3 aangegeven en een stroom van water van S3 naar buiten aangegeven en de recycling van THF van S3 naar R1 juist aangegeven",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nOpmerkingen\n- Wanneer in de stroom tussen R2 en S2 ook water is aangegeven, dit niet\naanrekenen.\n- Stromen naar en uit ruimte Z niet beoordelen.\n- Wanneer THF bij meerdere stofstromen is weggelaten, dit maximaal\néén keer aanrekenen.\n- Wanneer uit het antwoord blijkt dat in het totale proces behalve de\nrecycling van THF ook een aanvoer van THF van buiten plaatsvindt, dit\nniet aanrekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-2-q20",
+      "exam_id": "vwo-scheikunde-2019-2",
+      "question_number": 20,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": "Diesel uit houtafval",
+      "intro_text": null,
+      "question_text": "Geef de totaalvergelijking voor de vorming van tridecaan uit xylose.\nGebruik molecuulformules.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "links van de pijl C5H10O5 en C3H6O",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "links van de pijl H2 en rechts van de pijl C13H28 en H2O",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de elementbalans juist in een vergelijking met uitsluitend de juiste stoffen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 C5H10O5 + C3H6O + 12 H2 → C13H28 + 11 H2O",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-2-q21",
+      "exam_id": "vwo-scheikunde-2019-2",
+      "question_number": 21,
+      "subject": "Scheikunde",
+      "topic": "Groene Chemie & Materialen",
+      "subtopics": [
+        "atoomeconomie",
+        "afval"
+      ],
+      "group_title": "Diesel uit houtafval",
+      "intro_text": null,
+      "question_text": "Bereken de atoomeconomie van deze vorming van tridecaan uit xylose.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste berekening zijn:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste berekening zijn:\n184 2\n2,02 × 10 = 48,1(%)\n2 × 150 + 58,1 + 12 ×\nof\n184 2\n18,0 × 10 = 48,2(%)\n184 + 11 ×\n- juiste waarden van de molaire massa’s (1p)\n- verwerking van de coëfficiënten en de rest van de berekening (1p)\nOpmerkingen\n- Fouten in de significantie hier niet aanrekenen.\n- Wanneer de omrekening naar percentage is weggelaten, dit niet\naanrekenen.\n- Wanneer een onjuist antwoord op vraag 21 het consequente gevolg is\nvan een onjuist antwoord op vraag 20, dit niet aanrekenen.\nVraag Antwoord Scores\nStikstofmono-oxide en stikstofdioxide",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-2-q22",
+      "exam_id": "vwo-scheikunde-2019-2",
+      "question_number": 22,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "evenwicht",
+        "k",
+        "endotherm"
+      ],
+      "group_title": "Stikstofmono-oxide en stikstofdioxide",
+      "intro_text": "Stikstofmono-oxide (NO) en stikstofdioxide (NO2) zijn schadelijke gassen\ndie ontstaan in het verkeer en bij grootschalige verbrandingsprocessen\nzoals bij de productie van elektriciteit.\nIn de afvalgassen van de gasturbine van een energiecentrale is gemeten\nhoe de uitstoot van onder andere CO en NO afhangt van de temperatuur\nin de turbine. In figuur 1 zijn de resultaten van deze metingen\nweergegeven.\nfiguur 1\n120 30\nNO\n100 25\ngehalte CO (volume-ppm) gehalte NO (volume-ppm)\n80 20\nCO\n60 15\n40 10\n20 5\n0 0\n1500 1600 1700 1800 1900 2000\ntemperatuur (K)",
+      "question_text": "Geef een verklaring voor de stijging van de lijn van NO in figuur 1.\nGebruik (een) gegeven(s) uit Binas of ScienceData.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2019-2/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "de vorming van NO is een evenwicht (Binas-tabel 51/ScienceData- tabel 9.1.h)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "het evenwicht verschuift naar rechts bij hogere temperatuur omdat de vorming van NO endotherm is (Binas-tabel 57A/ScienceData- tabel 9.2.a) / het evenwicht verschuift naar rechts bij hogere temperatuur omdat K groter wordt (Binas-tabel 51/ScieceData- tabel 9.1.h)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nDe vorming van NO is een evenwicht (Binas-tabel 51/ScienceData-\ntabel 9.1.h). Het evenwicht verschuift naar rechts bij hogere temperatuur\nomdat de vorming van NO endotherm is (Binas-tabel 57A/ScienceData-\ntabel 9.2.a). / Het evenwicht verschuift naar rechts bij hogere temperatuur\nomdat K groter wordt (Binas-tabel 51/ScieceData-tabel 9.1.h).",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-2-q23",
+      "exam_id": "vwo-scheikunde-2019-2",
+      "question_number": 23,
+      "subject": "Scheikunde",
+      "topic": "Analytische Chemie",
+      "subtopics": [
+        "massaspectrum",
+        "spectrometrie"
+      ],
+      "group_title": "Stikstofmono-oxide en stikstofdioxide",
+      "intro_text": "In een molecuul NO komen zeven niet-bindende elektronen voor.",
+      "question_text": "Geef twee grensstructuren van stikstofmono-oxide.\nGeef formele ladingen aan als deze voorkomen.\nStikstofdioxide wordt in de turbine gevormd door de reactie van\nstikstofmono-oxide met zuurstof. Een molecuul stikstofdioxide heeft een\nniet-cyclische structuur. Voor de volgorde van de atomen in het molecuul\nzijn twee mogelijkheden: NOO en ONO. Met behulp van\nmassaspectrometrie kan worden bepaald welke van de twee\nmogelijkheden de juiste is.\nHet massaspectrum van NO2 is in figuur 2 weergegeven.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "in beide grensstructuren een N=O-binding",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "in beide grensstructuren de niet-bindende elektronen weergegeven",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de formele ladingen weergegeven",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-2-q24",
+      "exam_id": "vwo-scheikunde-2019-2",
+      "question_number": 24,
+      "subject": "Scheikunde",
+      "topic": "Analytische Chemie",
+      "subtopics": [
+        "massaspectrum",
+        "piek",
+        "m/z"
+      ],
+      "group_title": "Stikstofmono-oxide en stikstofdioxide",
+      "intro_text": "figuur 2\nrelatieve 100\nintensiteit 90\n80\n70\n60\n50\n40\n30\n20\n10\n0\n10 20 30 40 50\nm/z\nIn dit massaspectrum zijn pieken waarin de isotopen N-15, O-17 en O-18\nvoorkomen niet weergegeven.\nUit de vier pieken in het massaspectrum kan geen conclusie worden\ngetrokken over de volgorde van de atomen in NO2.",
+      "question_text": "Leg uit waarom de piek in het massaspectrum van NO2 met m/z = 30,\ngeen uitsluitsel geeft over de volgorde van de atomen in het molecuul\nNO2.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2019-2/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "de piek met m/z = 30 wordt veroorzaakt door het fragment NO+",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "dit fragment kan zowel uit NOO als uit ONO zijn ontstaan",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nDe piek met m/z = 30 wordt veroorzaakt door het fragment NO+. Dit\nfragment kan zowel uit NOO als uit ONO zijn ontstaan.\nOpmerking\nWanneer de formule van het fragment dat de piek bij m/z = 30 veroorzaakt,\nis weergegeven als NO, dit niet aanrekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-2-q25",
+      "exam_id": "vwo-scheikunde-2019-2",
+      "question_number": 25,
+      "subject": "Scheikunde",
+      "topic": "Analytische Chemie",
+      "subtopics": [
+        "massaspectrum",
+        "piek",
+        "m/z"
+      ],
+      "group_title": "Stikstofmono-oxide en stikstofdioxide",
+      "intro_text": "Doordat bij een bepaalde m/z-waarde in het massaspectrum een piek\nontbreekt, kan toch worden bepaald of de volgorde NOO of ONO is.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Geef deze m/z-waarde van die piek.\n- Leg uit waarom op grond van die piek wél een uitspraak kan worden\ngedaan of de volgorde NOO of ONO is.\nDe vorming van stikstofdioxide uit stikstofmono-oxide en zuurstof is\nhieronder weergegeven.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "O2 + aangemerkt als fragment dat wel uit NOO kan worden gevormd en niet uit ONO",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de m/z-waarde van de piek die bij dat fragment hoort",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nHet fragment O2 + kan wel uit NOO worden gevormd, maar niet uit ONO.\nDit fragment heeft massa 32 u. Dus uit het ontbreken van een piek bij\nm/z = 32 kan worden afgeleid dat (de volgorde NOO niet voorkomt en dus\ndat) de volgorde ONO juist is.\nOpmerking\nWanneer de formule van het gevraagde fragment is weergegeven als O2, dit\nniet aanrekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-2-q26",
+      "exam_id": "vwo-scheikunde-2019-2",
+      "question_number": 26,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "reactiesnelheid",
+        "k"
+      ],
+      "group_title": "Stikstofmono-oxide en stikstofdioxide",
+      "intro_text": "2 NO + O2  2 NO2 (reactie 1)\nDe snelheid s1 van reactie 1 is gedefinieerd als het aantal mol NO2 dat per\nseconde per liter reactiemengsel ontstaat.\nBij het onderzoek naar de snelheid van reactie 1 werd in twee\nexperimenten een aantal metingen uitgevoerd met verschillende\nbeginconcentraties van NO en O2.\nDe resultaten van het onderzoek zijn weergegeven in de tabel.\ntabel\n[NO]0 [O2]0 s1 op t0\nexp meting\n(mol L–1) (mol L–1) (mol L–1 s–1)\n1 1.1 8,0·10–5 1,6·10–3 7,2·10–8\n1.2 1,2·10–4 1,6·10–3 1,6·10–7\n1.3 1,6·10–4 1,6·10–3 2,9·10–7\n1.4 2,4·10–4 1,6·10–3 6,5·10–7\n2 2.1 8,0·10–5 2,4·10–3 1,1·10–7\n2.2 8,0·10–5 3,2·10–3 1,4·10–7\n2.3 8,0·10–5 4,8·10–3 2,2·10–7\n2.4 8,0·10–5 6,4·10–3 2,9·10–7\nOp basis van de vergelijking van reactie 1 verwachtte men dat voor de\nsnelheid van reactie 1 de volgende reactiesnelheidsvergelijking geldt:\ns1 = k1 [NO]2 [O2] (snelheidsvergelijking 1)\nDe constante k1 wordt de reactieconstante genoemd.",
+      "question_text": "Leg uit dat snelheidsvergelijking 1 in overeenstemming is met de\ngegevens in de tabel.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2019-2/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "noemen van twee metingen waaruit volgt dat de reactiesnelheid vier keer zo groot wordt wanneer [NO] twee keer zo groot wordt (dus de reactiesnelheid is evenredig met [NO]2)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "noemen van twee metingen waaruit volgt dat de reactiesnelheid recht evenredig is met [O2]",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- Uit (bijvoorbeeld) de metingen 1.1 en 1.3 volgt dat wanneer [NO] twee\nkeer zo groot wordt, de reactiesnelheid vier keer zo groot wordt. (Dus\nde reactiesnelheid is evenredig met [NO]2.) Uit (bijvoorbeeld) de\nmetingen 1.1 en 2.2 volgt dat de reactiesnelheid recht evenredig is met\n[O2]. (Dus is de reactiesnelheid evenredig met [NO]2[O2].)\n- Wanneer je bij (bijvoorbeeld) de metingen 1.2 en 2.1 de waarde van k1\nberekent, komt er (afgerond) hetzelfde getal uit. (Dus is de\nreactiesnelheid evenredig met [NO]2[O2].)\nof\n- berekening van k1 bij twee relevante metingen (1p)\n- rest van de uitleg (1p)\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-2-q27",
+      "exam_id": "vwo-scheikunde-2019-2",
+      "question_number": 27,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "evenwicht",
+        "botsing",
+        "k"
+      ],
+      "group_title": "Stikstofmono-oxide en stikstofdioxide",
+      "intro_text": "Let op: de laatste vraag van dit examen staat op de volgende pagina.\nLange tijd heeft men gedacht dat de reactie tussen NO en O2 verloopt\ndoordat twee moleculen NO en één molecuul O2 op hetzelfde moment\ntegen elkaar botsen. De kans op zo’n botsing tussen drie moleculen is\nechter uiterst klein. Nader onderzoek leverde op dat tijdens de reactie\ndeeltjes met de formule N2O2 worden gevormd. Op grond van dit gegeven\nwerd voor de reactie een mechanisme voorgesteld dat uit twee stappen\nbestaat.\nIn de eerste stap stelt zich evenwicht 1 in.\n2 NO  N2O2 (evenwicht 1)\n[N O ] 2 2\nDe evenwichtsvoorwaarde voor evenwicht 1 is K =.\n[NO] 2\nIn de tweede stap verloopt reactie 2.\nN2O2 + O2  2 NO2 (reactie 2)\nDe snelheid van reactie 2 kan worden weergegeven door:\ns2 = k2 [N2O2] [O2] (snelheidsvergelijking 2)\nMede met behulp van de evenwichtsvoorwaarde van evenwicht 1 en\nsnelheidsvergelijking 2 kan de experimenteel gevonden\nsnelheidsvergelijking 1 worden afgeleid.\nHierbij moet worden aangenomen dat de snelheid van reactie 2 sterk\nverschilt van de snelheid waarmee evenwicht 1 zich instelt.\nOp deze manier heeft men aangetoond dat het bovenbeschreven\nmechanisme voor reactie 1 juist kan zijn.",
+      "question_text": "Leg uit dat het reactiemechanisme via het gevormde deeltje N2O2 in\novereenstemming is met de experimenteel gevonden\nsnelheidsvergelijking 1.\nGebruik in je uitleg de evenwichtsvoorwaarde van evenwicht 1 en\nsnelheidsvergelijking 2.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "aanname dat reactie 2 de snelheidsbepalende stap is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de snelheid van de gehele reactie is gelijk aan k2 [N2O2] [O2]",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "uitleg dat k2 [N2O2] [O2] = k2 K [NO]2 [O2] en conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nAls wordt aangenomen dat reactie 2 de snelheidsbepalende stap is, dan\nwordt de snelheid van de gehele reactie weergegeven door\ns2 = k2 [N2O2] [O2].\nUit de evenwichtsvoorwaarde van evenwicht 1 volgt [N2O2] = K [NO]2.\nDus s2 = k2 K [NO]2 [O2]. Deze vergelijking is in overeenstemming met\nsnelheidsvergelijking 1 (en dus is het reactiemechanisme ook in\novereenstemming met snelheidsvergelijking 1).\n5 Aanleveren scores\nVerwerk de scores van alle kandidaten per examinator in de applicatie Wolf.\nAccordeer deze gegevens voor Cito uiterlijk op 24 juni.\neinde \naanvulling op het correctievoorschrift 2019-2\nscheikunde vwo\nCentraal examen vwo\nTijdvak 2\nCorrectievoorschrift\nAan de secretarissen van het eindexamen van de scholen voor vwo,\nBij het centraal examen scheikunde vwo:\nOp pagina 10, bij vraag 9 moet\nVoorbeelden van een juiste berekening zijn:\n(2  3,94 + 3  2,86 - 2,78) 10 × 5 =- 13,68 10 (J mol ) × 5 - 1\nof\n- E begin + E eind =\n-  2   - 3,94 10 × 5  + 3   - 2,86 10 × 5   +-  2,78 10 × 5  = - 13,68 10 (J mol ) × 5 - 1\n \n- juiste absolute waarden van de vormingswarmtes van alle stoffen (1p)\n- verwerking van de coëfficiënten en rest van de berekening (1p)\nOpmerkingen\n- Fouten in de significantie hier niet aanrekenen.\n- Wanneer een berekening is gegeven als\n‘ 2  3,94 + 3  2,86 - 2,78 =- 13,68 10 (J mol ) × 5 - 1 ’, dit goed rekenen.\n- Wanneer een onjuist antwoord op vraag 9 het consequente gevolg is van een onjuist\nantwoord op vraag 8, dit niet aanrekenen.\n- Wanneer een antwoord is gegeven als: ‘Deze reactie is het omgekeerde van de\nverbranding van ethanol, (de verbrandingswarmte is –13,7·105 J mol–1) dus de\nreactiewarmte is +13,7·105 J mol–1.’, dit goed rekenen.\nvervangen worden door:\nVoorbeelden van een juiste berekening zijn:\n(2  3,94 + 3  2,86 - 2,78) 10 × 5 =+ 13,68 10 (J mol ) × 5 - 1\nof\n- E begin + E eind =\n-  2   - 3,94 10 × 5  + 3   - 2,86 10 × 5   +-  2,78 10 × 5  = + 13,68 10 (J mol ) × 5 - 1\n \n- juiste absolute waarden van de vormingswarmtes van alle stoffen (1p)\n- verwerking van de coëfficiënten en rest van de berekening (1p)\nOpmerkingen\n- Fouten in de significantie hier niet aanrekenen.\n- Wanneer een berekening is gegeven als\n‘ 2  3,94 + 3  2,86 - 2,78 =+ 13,68 10 (J mol ) × 5 - 1 ’, dit goed rekenen.\n- Wanneer een onjuist antwoord op vraag 9 het consequente gevolg is van een onjuist\nantwoord op vraag 8, dit niet aanrekenen.\n- Wanneer een antwoord is gegeven als: ‘Deze reactie is het omgekeerde van de\nverbranding van ethanol, (de verbrandingswarmte is –13,7·105 J mol–1) dus de\nreactiewarmte is +13,7·105 J mol–1.’, dit goed rekenen.\nIk verzoek u dit bericht door te geven aan de correctoren scheikunde vwo.\nNamens het College voor Toetsen en Examens,\ndrs. P.J.J. Hendrikse,\nvoorzitter\ntweede aanvulling op het correctievoorschrift 2019-2\nscheikunde vwo\nCentraal examen vwo\nTijdvak 2\nCorrectievoorschrift\nAan de secretarissen van het eindexamen van de scholen voor vwo,\nBij het centraal examen scheikunde vwo:\nOp pagina 13 van het correctievoorschrift, bij vraag 15 moeten altijd 4 scorepunten\nworden toegekend, ongeacht of er wel of geen antwoord gegeven is, en ongeacht het\ngegeven antwoord.\nToelichting:\nIn de tekst voor de vraag wordt het massapercentage xylose-oligomeren in R1 gegeven.\nIn de vraag wordt de dichtheid gegeven van de gebruikte oplossing die in R1 wordt\ningeleid. Omdat deze gegevens niet overeenstemmen, kunnen ze niet worden gebruikt\nin de berekening.\nIk verzoek u dit bericht door te geven aan de correctoren scheikunde vwo.\nNamens het College voor Toetsen en Examens,\ndrs. P.J.J. Hendrikse,\nvoorzitter",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q9: bij vraag 9 moet Voorbeelden van een juiste berekening zijn: 5 5 1 (2 3,94 + 3 2,86 2,78) 10 13,68 10 (J mol ) -   - × =- × of      ",
+    "aanvulling aanvulling_2.pdf q15: bij vraag 15 moeten altijd 4 scorepunten worden toegekend, ongeacht of er wel of geen antwoord gegeven is, en ongeacht het gegeven antwoord."
+  ]
+}

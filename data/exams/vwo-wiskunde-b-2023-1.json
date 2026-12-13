@@ -1,0 +1,929 @@
+{
+  "id": "vwo-wiskunde-b-2023-1",
+  "subject": "Wiskunde B",
+  "year": 2023,
+  "period": 1,
+  "title": "VWO Wiskunde B 2023 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 1.9,
+  "max_points": 76,
+  "source_url": "https://www.examenblad.nl/2023/vwo/vakken/exacte-vakken/wiskunde-b-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-b-2023-1-q01",
+      "exam_id": "vwo-wiskunde-b-2023-1",
+      "question_number": 1,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "gebroken"
+      ],
+      "group_title": "Een gebroken functie",
+      "intro_text": "1\nDe functie f wordt voor x  0 gegeven door f x ( ) = 2 x +.\nx\nDe functie f heeft een minimum.",
+      "question_text": "Bereken exact dit minimum.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "f ' x ( ) = 2 -",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "f ' x = ( ) 0 voor x = 1 2 ( x =- 1 2 voldoet niet)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "f 2( 1 2) = 2 2 (dus het minimum van f  is 2 2 ) (of een gelijkwaardige uitdrukking)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "1\nx 2\n2 2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2023-1-q02",
+      "exam_id": "vwo-wiskunde-b-2023-1",
+      "question_number": 2,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "asymptoot"
+      ],
+      "group_title": "Een gebroken functie",
+      "intro_text": "Lijn k is de scheve asymptoot van de grafiek van f.\nHet vlakdeel V wordt ingesloten door de grafiek van f, lijn k en de lijnen\nmet vergelijking x = a en x = 2 a met a  0. In de figuur is dit vlakdeel\nvoor een zekere waarde van a grijsgemaakt.\nfiguur\nDe oppervlakte van dit vlakdeel is onafhankelijk van de waarde van a.",
+      "question_text": "Bewijs dit.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2023-1/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "( lim = 0 dus) een vergelijking van de asymptoot k is y = 2 x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De integraal   2 x + - 2 x  d x =  d x moet worden berekend",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een primitieve van 1 x ( x  0 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oppervlakte is ln(2 ) a - ln( ) a",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "ln(2 ) a - ln( ) a = ln(2) (en dat is onafhankelijk van a )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "1\nx  x\n2 a  1  2 a 1\n x  x\na a\nx is ln( )\nof\n1\n- ( lim = 0 dus) een vergelijking van de asymptoot k is y = 2 x (1p)\nx  x\n2 a  1 \n- De integraal   2 x +  d x min de oppervlakte van het trapezium\n x \na\n(ingesloten door de x-as, de asymptoot en de lijnen x = a en x = 2 a )\nmoet worden berekend 1\n- Een primitieve van f is x 2 + ln( ) x ( x  0 ) (1p)\n- De oppervlakte is 4 a 2 + ln(2 ) a - a 2 - ln( ) a - 1 a (2 a + 4 ) a (of een\n2\ngelijkwaardige uitdrukking) 1\n- Dit herleiden tot ln(2 ) a - ln( ) a = ln(2) (en dat is onafhankelijk van a ) (1p)\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2023-1-q03",
+      "exam_id": "vwo-wiskunde-b-2023-1",
+      "question_number": 3,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "gebroken"
+      ],
+      "group_title": "Een gebroken functie",
+      "intro_text": "Verder is gegeven de lijn met vergelijking y = 3. Deze lijn en de grafiek\nvan f sluiten een vlakdeel W in dat wordt gewenteld om de lijn met\nvergelijking y = 3.",
+      "question_text": "Bereken de inhoud van het omwentelingslichaam dat zo ontstaat. Geef je\neindantwoord in twee decimalen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "2 x + = 3 geeft x = 0,5 en x = 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het inzicht dat de grafiek van f x - ( ) 3 gewenteld moet worden om de x-as",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De inhoud van het omwentelingslichaam kan berekend worden met 1    f x ( ) - 3  2  d x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde inhoud is 0,02",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "1\nx\n\n0,5\nBuigen van metalen platen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2023-1-q04",
+      "exam_id": "vwo-wiskunde-b-2023-1",
+      "question_number": 4,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "middelpunt",
+        "straal"
+      ],
+      "group_title": "Buigen van metalen platen",
+      "intro_text": "In de werktuigbouw moeten vaak metalen platen in een bepaalde hoek\nworden gebogen. Een van de technieken die daarbij worden gebruikt is\nvrijbuigen. Daarbij ligt de metalen plaat op een matrijs met een bepaalde\nvorm. Hierna wordt een stempel met kracht op de plaat gedrukt, zodat\ndeze de gewenste vorm krijgt. In figuur 1 is dit in een vooraanzicht\nweergegeven. In figuur 2 zie je een voorbeeld van een metalen plaat na\nhet buigen.\nfiguur 1 figuur 2\nTijdens het vrijbuigen treedt vervorming op: aan de buitenkant rekt het\nmetaal iets op en aan de binnenkant wordt het samengedrukt. In het\ninwendige van de metalen plaat bevindt zich de neutrale lijn: de lengte\nhiervan blijft gelijk na vervorming. In deze opgave nemen we aan dat de\ndikte van de plaat bij het buigen gelijk blijft.\nIn figuur 3 is het vooraanzicht van een metalen plaat met een dikte van\nd mm zowel vóór als na het buigen weergegeven. Wanneer de plaat wordt\ngebogen over een hoek van 45°, verandert rechthoek ABCD in de vorm\nA'B'C'D'. Hierbij is boog C'D' de boog van een cirkel met middelpunt M\nen straal 2d en A'B' de boog van een cirkel met middelpunt M en straal\n3d. De neutrale lijn P'Q' is een cirkelboog op een afstand van 0,4d van\nboog C'D'. Verder geldt dat de lengte van de neutrale lijn gelijk blijft, dus\nde lengte van boog P'Q' is gelijk aan de lengte van PQ.\nfiguur 3",
+      "question_text": "Bereken algebraïsch hoeveel procent de oppervlakte van vlakdeel\nA'B'C'D' groter is dan de oppervlakte van vlakdeel ABCD. Geef je\neindantwoord als geheel getal.\nDe kracht die uitgeoefend moet worden op een metalen plaat om deze te\nbuigen, hangt af van het soort metaal, de dikte van het metaal en de\nbreedte van de opening van de matrijs. De formule om deze kracht uit te\nrekenen luidt:\nR d × 2  4 d \nF =  1 +  (formule 1)\nV  V ",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2023-1/fig-p04-03.png",
+        "/exam-assets/vwo-wiskunde-b-2023-1/fig-p04-01.png",
+        "/exam-assets/vwo-wiskunde-b-2023-1/fig-p04-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "P'Q' = 45 ××× 2 2,4 d = 3 d ×",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Oppervlakte ABCD = 3 d ×× d = 3 × d 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Oppervlakte A'B'C'D' = 45 ××  3 d  2 - 45 ××  2 d  2 = 5 × d 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "8 = 1,041...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het gevraagde percentage is 4",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "360 5\n5 5\n360 360 8\n5 × d 2\n3 × d 2\n5",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2023-1-q05",
+      "exam_id": "vwo-wiskunde-b-2023-1",
+      "question_number": 5,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "tan"
+      ],
+      "group_title": "Buigen van metalen platen",
+      "intro_text": "Hierbij is:\n- F de benodigde kracht (in kN/m);\n- R een constante die afhangt van het soort metaal;\n- d de dikte van het metaal (in mm);\n- V de breedte van de opening van de matrijs (in mm).\nVoor het buigen van een metalen plaat met een dikte van 10 mm op een\nmatrijs met een opening van 200 mm is een kracht van 420 kN/m nodig.\nAls je deze metalen plaat zou buigen op een matrijs met een opening van\n100 mm is meer kracht nodig.",
+      "question_text": "Bereken algebraïsch hoeveel kracht er nodig is om deze metalen plaat te\nbuigen op een matrijs met een opening van 100 mm breed. Geef je\neindantwoord als een geheel getal.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vergelijking 420 =  1 +  moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft R = 700",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus F = 980 (kN/m)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "R× 10 2  40 \n200  200 ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2023-1-q06",
+      "exam_id": "vwo-wiskunde-b-2023-1",
+      "question_number": 6,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "parabool"
+      ],
+      "group_title": "Buigen van metalen platen",
+      "intro_text": "Om bij een gegeven plaatdikte de breedte van de opening van de matrijs\nte berekenen, wordt de volgende formule gebruikt:\nV = d 1,75 (formule 2)\nDoor formule 1 en formule 2 te combineren krijg je een formule die de\nbenodigde kracht F uitdrukt in R en d.\nEr is een plaatdikte d waarbij de benodigde kracht F minimaal is.",
+      "question_text": "Bereken exact deze waarde van d.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Substitutie van formule 2 in formule 1 geeft F = R d × 0,25 + 4 R d - × 0,5",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "= 0,25 R d × - 2 R d ×",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "d = 0 als d = 8",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft d = 16",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "d F - 0,75 - 1,5\nd d\nd F 0,75\nd\nVraag Antwoord Scores\nGedraaide parabool",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2023-1-q07",
+      "exam_id": "vwo-wiskunde-b-2023-1",
+      "question_number": 7,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "lijnstuk",
+        "parabool"
+      ],
+      "group_title": "Gedraaide parabool",
+      "intro_text": "De bewegingsvergelijkingen van een punt P worden gegeven door:\nx P ( ) t = 2 t\n\ny ( ) t = 2 t 2\n P\n\nPunt M is het midden van lijnstuk OP. Vector MP wordt rechtsom\n\ngeroteerd om M over 90. Zo ontstaat de beeldvector MQ.\nIn figuur 1 is voor een waarde van t de situatie weergegeven.\nfiguur 1\nTijdens de beweging van P beschrijft ook\nhet punt Q een baan. In figuur 1 is deze\nbaan gestippeld weergegeven.\nDe bewegingsvergelijkingen van Q\nworden gegeven door:\n x ( ) t =+ t t 2\n Q\ny ( ) t = t 2 - t\n Q",
+      "question_text": "Bewijs dat dit inderdaad de bewegingsvergelijkingen van Q zijn.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2023-1/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "OM =   ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "MQ =   ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "OQ = OM + MQ =  (dus x ( ) t =+ t t 2 en y ( ) t = t 2 - ) t",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "  t \nt 2\n \n  2t \n - t \n    t + t 2 \n 2  Q Q\n t - t ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2023-1-q08",
+      "exam_id": "vwo-wiskunde-b-2023-1",
+      "question_number": 8,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "parabool"
+      ],
+      "group_title": "Gedraaide parabool",
+      "intro_text": "De snelheid waarmee P beweegt, is gegeven door 4 16t + 2.\nVoor elke waarde van t is deze snelheid een factor c keer zo groot als de\nsnelheid van Q.",
+      "question_text": "Bereken exact de waarde van c.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "  =  ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De snelheid van Q is  1 + 2 t  2 +  2 t - 1  2 = 2 + 8 t 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "4 16 + t 2 = 2 2 8  + t 2  = 2 × 2 8 + t 2 (dus c = 2 )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": " x ' t Q ( )   1 + 2 t \n y ' t ( )   2 t - 1 \n Q \nOpmerking\nAls in het tweede en derde antwoordelement een specifieke waarde van t is\ngenomen, hiervoor geen scorepunten in mindering brengen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2023-1-q09",
+      "exam_id": "vwo-wiskunde-b-2023-1",
+      "question_number": 9,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "lijnstuk",
+        "parabool"
+      ],
+      "group_title": "Gedraaide parabool",
+      "intro_text": "Voor elke waarde van t wordt de lengte L van lijnstuk PQ bepaald.\nEr geldt:\nL = t × 2 t 2 + 2\nfiguur 2",
+      "question_text": "Bewijs dit.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2023-1/fig-p06-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "L =  t + t - 2 t  +  t - - t 2 t ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit herschrijven tot L = 2 t 4 + 2 t 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus L = t 2 × 2 t 2 + 2 = t × 2 t 2 + 2",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 2 2 2 2\nof\n \n- (Omdat M het midden is van OP en MQ  OP geldt) PQ = OQ dus\n2 2 2 2\nL =  t + t  +  t - t  1\n- Dit herschrijven tot L = 2 t 4 + 2 t 2 (1p)\n- Dus L = t 2 × 2 t 2 + 2 = t × 2 t 2 + 2 (1p)\nof\n2 2 2 2 2 2 2 2 2 2 2 2 2\n- PQ = MP + MQ geeft  t - t  +-  t - t  =  t + t +  t +-  t  (1p)\n- Dit herschrijven tot L 2 = 2 t 4 + 2 t 2 (1p)\n- Dus L = t 2 × 2 t 2 + 2 = t × 2 t 2 + 2 (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2023-1-q10",
+      "exam_id": "vwo-wiskunde-b-2023-1",
+      "question_number": 10,
+      "subject": "Wiskunde B",
+      "topic": "Differentiaalrekening",
+      "subtopics": [
+        "afgeleide",
+        "helling"
+      ],
+      "group_title": "Gedraaide parabool",
+      "intro_text": "In figuur 2 is de grafiek van L weergegeven.\nIn de oorsprong, bij t = 0, zien we een knik.\nAls t vanaf links of vanaf rechts tot 0 nadert,\nnadert de waarde van L in beide situaties ook\ntot 0. De helling van de grafiek van L nadert\nechter niet in beide situaties tot dezelfde\nwaarde.",
+      "question_text": "Bereken exact tot welke waarde de helling van\nde grafiek van L nadert als t vanaf links tot 0\nnadert.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2023-1/fig-p06-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voor t  0 geldt L =- × t 2 t 2 + 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De afgeleide van 2 t + 2 is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "=- 2 t + 2 - × t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "lim   2 - 0 =- 2 (dus de helling van de grafiek van L nadert t  0  d t  tot - 2 als t vanaf links tot 0 nadert)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 4 t\n2 2 t + 2 2\nd L 2 4 t\nd t 2 2 t 2 + 2\n d L =-\nof\n- Voor t  0 geldt L =× t 2 t 2 + 2 (1p)\n2 4 t\n- De afgeleide van 2 t + 2 is (1p)\n2 2 t + 2 2\nd L 2 4 t  d L =\n- = 2 t + 2 +× t en lim   2 + 0 = 2 (1p)\nd t 2 2 t 2 + 2 t  0  d t \n- Vanwege symmetrie nadert de helling van de grafiek van L dan tot\n- 2 als t vanaf links tot 0 nadert 1\nVraag Antwoord Scores\nAbsolute sinus",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2023-1-q11",
+      "exam_id": "vwo-wiskunde-b-2023-1",
+      "question_number": 11,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek"
+      ],
+      "group_title": "Absolute sinus",
+      "intro_text": "De functie f wordt gegeven door f x ( ) = sin( ) x + 1 3.\n2\nIn de figuur is de grafiek van f als doorgetrokken lijn weergegeven.\nfiguur\nIn de figuur zijn de toppen A en B van de grafiek van f aangegeven.\nA en B zijn de toppen die horen bij de eerste twee maxima van f rechts\nvan de y-as.\nEr bestaat een sinusoïde die gegeven wordt door ( ) g x = a + b sin( ) x,\nwaarvan twee opeenvolgende toppen samenvallen met de punten A en B.\nDe grafiek van g is in de figuur gestippeld weergegeven.",
+      "question_text": "Bereken exact de waarde van a en b.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2023-1/fig-p07-01.png",
+        "/exam-assets/vwo-wiskunde-b-2023-1/fig-p07-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De y-coördinaat van A is 1 + 1 3 en de y-coördinaat van B is 1 - 1 3 2 2 (want - + 1 1 3  0 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het gemiddelde van 1 - 1 3 en 1 + 1 3 is 1 dus a = 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus b = 1 3",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2\n2 2\n2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2023-1-q12",
+      "exam_id": "vwo-wiskunde-b-2023-1",
+      "question_number": 12,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek"
+      ],
+      "group_title": "Absolute sinus",
+      "intro_text": "De grafiek van f en de x-as sluiten twee soorten vlakdelen in: kleine\nvlakdelen en grote vlakdelen. In de figuur is een van de kleine vlakdelen\ngrijsgemaakt.",
+      "question_text": "Bereken exact de oppervlakte van een klein vlakdeel.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "f x =  0 als sin( ) x =- 1 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft x = 4 +× en k 2 x = 5 +× k 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oppervlakte van een klein vlakdeel kan berekend worden met behulp 5  3 1 van   sin( ) x + 3 d  x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een primitieve van sin( ) x + 1 3 is - cos( ) x + 1 3 × x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde oppervlakte is 1 - 1 3 ×",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2\n3 3\n2\n4 \n3\n2 2\n6\nVraag Antwoord Scores\nLogaritmische functies",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2023-1-q13",
+      "exam_id": "vwo-wiskunde-b-2023-1",
+      "question_number": 13,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "snijpunt"
+      ],
+      "group_title": "Logaritmische functies",
+      "intro_text": "De functie f wordt gegeven door: figuur 1\nf x ( ) = ln( ) x\nDe functie g wordt gegeven door:\ng x ( ) =+ 1 e 2 ×  1 ln( ) - x \nIn figuur 1 zijn de grafieken van f en g\nweergegeven. De raaklijnen aan de\ngrafieken van f en g snijden elkaar\nloodrecht in het snijpunt.",
+      "question_text": "Bewijs dit.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2023-1/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Uit f x ( ) = g x ( ) volgt (1 + e ) ln( ) 2 × x =+ 1 e 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft ln( ) x = dus 1 x = e",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "f ' x ( ) =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "g' x ( ) =-",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "f ' (e) = en g' (e) =- =- e",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "f ' (e) × g' (e) = ×- =-  dus de grafieken snijden elkaar loodrecht e 1",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "1\nx\ne 2\nx\n1 e 2\ne e\n1\ne\nof\n1\n- f ' x ( ) = (1p)\nx\ne 2\n- g' x ( ) =- (1p)\nx\n- Er moet gelden: f ' x ( ) × g' x ( ) =- 1 (1p)\ne 2\n- Dit geeft - =- 1 (1p)\nx 2\n- Dit geeft x = e ( x =- is geen oplossing) e (1p)\n- f (e) = en (e) 1 g = (dus de grafieken snijden elkaar in  1 e,1 ) en dus \nsnijden de grafieken elkaar loodrecht 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2023-1-q14",
+      "exam_id": "vwo-wiskunde-b-2023-1",
+      "question_number": 14,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek"
+      ],
+      "group_title": "Logaritmische functies",
+      "intro_text": "In figuur 2 zijn de grafieken van f en figuur 2\ng opnieuw weergegeven.\nOok is voor een waarde van q de lijn\nmet vergelijking y = q weergegeven.\nDeze lijn snijdt de grafiek van g in\npunt A en de grafiek van f in punt B,\nwaarbij punt A links van punt B ligt.\nEr geldt dat AB = 3.",
+      "question_text": "Bereken de bijbehorende waarde\nvan q. Geef je eindantwoord in één\ndecimaal.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2023-1/fig-p08-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "x A = p en x B = p + 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor p moet gelden 1 + e 2 × (1 ln( )) - p = ln( p + 3)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking opgelost kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde waarde van q is 1,7",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- f x ( ) = q dus x = eq (1p)\nB B\n1 - q - 1\n- g x ( ) = q dus x = e e 2 (1p)\nA A\n1 - q - 1\n- Beschrijven hoe de vergelijking e q - e e 2 = 3 opgelost kan worden (1p)\n- De gevraagde waarde van q is 1,7 (1p)\nVraag Antwoord Scores\nBissectrice in een rechthoek",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2023-1-q15",
+      "exam_id": "vwo-wiskunde-b-2023-1",
+      "question_number": 15,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "lijnstuk",
+        "coördinaten"
+      ],
+      "group_title": "Bissectrice in een rechthoek",
+      "intro_text": "Gegeven is rechthoek OABC met O 0, 0, A  8, 0 en C  0, 4. \nDe punten F en E zijn de middens van respectievelijk OA en BC. Op de\nnegatieve y-as ligt punt P 0, p. Punt D is het snijpunt van het verlengde \nvan lijnstuk PF en lijnstuk AC. Zie figuur 1.\nfiguur 1\nDe lijn door E en F is de bissectrice van hoek PED.",
+      "question_text": "Bewijs dit voor het geval p =-. 2",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2023-1/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een vergelijking van AC is x + 2 y = 8 (of een gelijkwaardige uitdrukking)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een vergelijking van PF is x - 2 y = 4 (of een gelijkwaardige uitdrukking)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dan volgt dat de coördinaten van D  6,1 zijn ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "EP =  en ED = ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "cos( (  EP EF , )) = = = en  - 4  0  52 13   ×   - 6  - 1   2  0    ×    - 3  - 1  3   cos( (  ED EF , )) = = (dus  ( EP EF , ) = ( ED EF , )  2  0  13   ×   - 3  - 1  waaruit volgt dat de lijn door E en F de bissectrice is van hoek PED)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "  - 4    2 \n - 6   - 3 \n - 4  0 \n  × \n  - 6  - 1  6 3\nof\n- Een vergelijking van AC is x + 2 y = 8 (of een gelijkwaardige\nuitdrukking) 1\n- Een vergelijking van PF is x - 2 y = 4 (of een gelijkwaardige\nuitdrukking) 1\n- De coördinaten van D zijn  6,1  (1p)\n  - 4    2 \n- EP =  en ED =  (1p)\n - 6   - 3 \n- Dus de lijn door E en P en de lijn door E en D zijn elkaars beeld bij\nspiegelen in de lijn EF, dus de lijn door E en F is de bissectrice van\nhoek PED 1\nof\nVraag Antwoord Scores\n- Een vergelijking van AC is x + 2 y = 8 (of een gelijkwaardige\nuitdrukking) 1\n- Een vergelijking van PF is x - 2 y = 4 (of een gelijkwaardige\nuitdrukking) 1\n- De coördinaten van D zijn  6,1  (1p)\n-  PEF = EPC (Z-hoeken) dus tan(  PEF ) = tan(  EPC ) = 4 = 2 (1p)\n6 3\n- In driehoek D'ED (met D' de loodrechte projectie van D op EF) geldt:\nD'D 2\ntan(  D'ED ) = = (dus  D'ED = PEF waaruit volgt dat de lijn\nD'E 3\ndoor E en F de bissectrice is van hoek PED) 1\nof\n- Uit de gelijkvormigheid van driehoek AOC met driehoek FOP volgt dat\ndriehoek CPD gelijkbenig is, dus DC = DP 1\n- + 2 4\n- Hieruit volgt y D = = 1 (1p)\n2\n- De coördinaten van D zijn  6,1  (1p)\n- In driehoek P'EP (met P' de loodrechte projectie van P op het\nP'P 4 2\nverlengde van EF) geldt: tan(  P'EP ) = = = 1\nP'E 6 3\n- In driehoek D'ED (met D' de loodrechte projectie van D op EF) geldt:\nD'D 2\ntan(  D'ED ) = = (dus  D'ED = P'EP waaruit volgt dat de lijn\nD'E 3\ndoor E en F de bissectrice is van hoek PED) 1\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2023-1-q16",
+      "exam_id": "vwo-wiskunde-b-2023-1",
+      "question_number": 16,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "middelpunt",
+        "coördinaten"
+      ],
+      "group_title": "Bissectrice in een rechthoek",
+      "intro_text": "M 4, 2 is het snijpunt van AC en EF. Cirkel c heeft middelpunt M en gaat \ndoor D. Afhankelijk van de positie van punt P (en dus van de waarde van\np) is de cirkel groter of kleiner. Er is precies één waarde van p waarvoor\ncirkel c raakt aan OA en BC. In figuur 2 is deze situatie weergegeven.\nfiguur 2",
+      "question_text": "Bereken exact deze waarde van p.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2023-1/fig-p09-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een vergelijking van c is  x - 4  2 +  y - 2  2 = 4 en een vergelijking van AC is y =- 1 x + 4",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "x - 4 +- x + 2 = 4 dus 1 x - 10 x + 16 = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft D 4 + 4 5, 2 - 2 5 ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Driehoek FDD'' (met D'' de loodrechte projectie van D op OA) is gelijkvormig met driehoek FPO dus PO DD'' =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft = 5 ofwel =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus p = 2 - 2 5",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2\nc snijden met AC geeft   2  1  2 1 2\n2 4\n5 5\nFO FD''\n- p 2 - 2 5 - p 2 5 - 2\n4 4 5 4 4\n5\nof\n- Een vergelijking van PF is y =- 1 px + p (of een gelijkwaardige\n4\nuitdrukking) 1\n- Punt D is het snijpunt van AC met PF, dus moet gelden\n- 1 px + p =- 1 x + 4 1\n4 2\nDit geeft D 4  p - 16 2 p \n- ,  (1p)\n p - 2 p - 2 \n  2   2\n4 p - 16 2 p 2\n- MD = 2 dus  - 4  +  2 -  = 2 (1p)\n p - 2   p - 2 \n64 16\n- Herleiden tot (bijvoorbeeld) + = 4 (1p)\n( p - 2) 2 ( p - 2) 2\n- p = 2 - 20 ( p = 2 + 20 voldoet niet) (1p)\nof\n4 - p p - 4\n- rc ED =- rc EP =- = (1p)\n4 4\n- p\n- rc PF = (1p)\n4\n- Punt M is het midden van EF, dus EF is de middellijn van de cirkel (1p)\n- D ligt op de cirkel, dus geldt  FDE = 90  (1p)\np - 4 - p\n- Er moet dus gelden dat rc ED × rc PF = × =- 1 (1p)\n4 4\n- Dan volgt p = 2 - 20 ( p = 2 + 20 voldoet niet) (1p)\nof\nVraag Antwoord Scores\n- Driehoek AOC is gelijkvormig met driehoek DD'M (met D' de\nloodrechte projectie van D op EF), dus AO DD' en CO MD'\n= = 1\nAC DM CA MD\n- DM = 2 en AC = 80 geeft D'M = 2 5 en D'D = 4 5 (1p)\n5 5\n- D 4 + 4 5, 2 - 2 5  (1p)\n5 5\n2 - 2 5\n- De richtingscoëfficiënt van de lijn door F en D is 5 = 1 5 - 1 (1p)\n4 5 2 2\n5\n- Een vergelijking van de lijn door F en D is y = ( 1 5 - 1 )( x - 4) (1p)\n2 2\n- Het snijpunt met de y-as is P 0, 2 - 2 5  en dus is p = 2 - 2 5 (1p)\nof\n x   8  - 2 \n- Een vectorvoorstelling van AC is   =  +× t   en een\n y   0  1 \n x   4  - 4 \nvectorvoorstelling van PF is   =  +× v   1\n y   0  p \nVoor het snijpunt D geldt: 8  - 2 t = 4 - 4 v\n- = (1p)\n t p v ×\n 16 - 4 p \n- Hieruit volgt dat voor de coördinaten van D geldt  4 +, \n 4 - 2 p 4 - 2 p \nofwel 16  - 4 p - 2 p \n,  1\n 2 - p 2 - p \n  2   2\n16 - 4 p - 2 p 2\n- MD = 2 dus  - 4  +  2 -  = 2 (1p)\n 2 - p   2 - p \n64 16\n- Herleiden tot (bijvoorbeeld) + = 4 (1p)\n(2 - p ) 2 (2 - p ) 2\n- p = 2 - 20 ( p = 2 + 20 voldoet niet) (1p)\nVraag Antwoord Scores\nExponentiële breuk",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2023-1-q17",
+      "exam_id": "vwo-wiskunde-b-2023-1",
+      "question_number": 17,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek"
+      ],
+      "group_title": "Exponentiële breuk",
+      "intro_text": "1\nDe functie f wordt gegeven door f x = ( ).\ne x + 1\nDe grafiek van f heeft twee horizontale asymptoten.",
+      "question_text": "Bereken exact de afstand tussen deze twee horizontale asymptoten.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "lim e x = 0 en lim ex =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een exacte berekening waaruit de vergelijking van de eerste asymptoot volgt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een exacte berekening waaruit de vergelijking van de tweede asymptoot volgt, dus de gevraagde afstand is 1",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "x-  x\nof\n- Als x onbeperkt afneemt, dan nadert ex naar 0 en als x onbeperkt\ntoeneemt, dan neemt ex onbeperkt toe 1\n1\n- Als x onbeperkt afneemt, dan nadert naar 1 (1p)\n1 ex +\n1\n- Als x onbeperkt toeneemt, dan nadert naar 0 en dus is de\n1 ex +\ngevraagde afstand 1 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2023-1-q18",
+      "exam_id": "vwo-wiskunde-b-2023-1",
+      "question_number": 18,
+      "subject": "Wiskunde B",
+      "topic": "Differentiaalrekening",
+      "subtopics": [
+        "kettingregel"
+      ],
+      "group_title": "Exponentiële breuk",
+      "intro_text": "Een primitieve van f is F x ( ) = x - ln e  x + 1 .",
+      "question_text": "Bewijs dit.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "F' x =- ( ) 1 (of een gelijkwaardige uitdrukking)",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "1 - = - = ( = f x ( ) ) e x + 1 e x + 1 e x + 1 e x + 1 (dus is F x een primitieve van ( ) f x ) ( )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "e x\ne x + 1\ne x e x + 1 e x 1\nOpmerking:\nAls in het eerste antwoordelement de kettingregel niet is gebruikt, mogen\nvoor dit antwoordelement geen scorepunten worden toegekend. Als de\nkettingregel wel is gebruikt, maar niet correct, mag voor dit\nantwoordelement hoogstens 1 scorepunt worden toegekend op basis van\nvakspecifieke regel 1.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2023-1-q19",
+      "exam_id": "vwo-wiskunde-b-2023-1",
+      "question_number": 19,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "grafiek"
+      ],
+      "group_title": "Exponentiële breuk",
+      "intro_text": "Lijn k heeft vergelijking x = a, met a  0.\nDe grafiek van f, de x-as, de y-as en lijn k sluiten een vlakdeel in. De\noppervlakte van dit vlakdeel is voor elke waarde van a kleiner dan ln 2. ",
+      "question_text": "Bewijs dit.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2023-1/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De oppervlakte van het vlakdeel kan worden berekend met  d x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "F a ( ) - F (0) = a - ln e  a + 1  + ln 2 ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "ln e  a + 1 >ln e   a = a , dus a - ln(e a + 1)  0 (of een gelijkwaardige redenering)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt dat F a ( ) - F (0)  ln 2 ",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "a 1\ne x + 1\n0\n5 Aanleveren scores\nVerwerk de scores van de alfabetisch eerste vijf kandidaten per examinator in de\napplicatie Wolf. Cito gebruikt deze gegevens voor de analyse van de examens.\nOm de gegevens voor dit doel met Cito uit te wisselen dient u ze uiterlijk op 25 mei te\naccorderen.\nOok na 25 mei kunt u nog tot en met 13 juni gegevens voor Cito accorderen. Deze\ngegevens worden niet meer meegenomen in de hierboven genoemde analyses, maar\nworden wel meegenomen bij het genereren van de groepsrapportage.\nNa accordering voor Cito kunt u in Wolf de gegevens nog wijzigen om ze vervolgens vrij\nte geven voor het overleg met de externe corrector. Deze optie is relevant als u Wolf\nook gebruikt voor uitwisseling van de gegevens met de externe corrector.\ntweede tijdvak\nOok in het tweede tijdvak wordt de normering mede gebaseerd op door kandidaten\nbehaalde scores. Wissel te zijner tijd ook voor al uw tweede-tijdvak-kandidaten de\nscores uit met Cito via Wolf. Dit geldt niet voor de aangewezen vakken.\n6 Bronvermeldingen\nAlle figuren Stichting Cito Instituut voor Toetsontwikkeling, 2023\neinde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": null
+}

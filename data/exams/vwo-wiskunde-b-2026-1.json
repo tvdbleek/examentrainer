@@ -1,0 +1,879 @@
+{
+  "id": "vwo-wiskunde-b-2026-1",
+  "subject": "Wiskunde B",
+  "year": 2026,
+  "period": 1,
+  "title": "VWO Wiskunde B 2026 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 1.7,
+  "max_points": 75,
+  "source_url": "https://www.examenblad.nl/2026/vwo/vakken/exacte-vakken/wiskunde-b-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-b-2026-1-q01",
+      "exam_id": "vwo-wiskunde-b-2026-1",
+      "question_number": 1,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "middelpunt",
+        "coördinaten"
+      ],
+      "group_title": "Een punt en een lijn",
+      "intro_text": "Gegeven is het punt P(7, 24) en de lijn k met vergelijking 3 x - 4 y = 0.\nDe cirkel c heeft middelpunt O en gaat door punt P. Cirkel c snijdt lijn k\nrechts van de y-as in het punt S. In figuur 1 is deze situatie weergegeven.\nfiguur 1",
+      "question_text": "Bereken exact de coördinaten van S.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2026-1/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "7 2 + 24 2 = 625 , dus de vergelijking van de cirkel is x 2 + y 2 = 625",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De vergelijking van k is te schrijven als y = 3 x , dus voor de 4 2  3  2 x-coördinaat van S geldt x + x = 625",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "25 x = 2 625 geeft x = 20 ( x =- 20 voldoet niet)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( x = 20 invullen in y = 3 x geeft) de coördinaten van S zijn (20,15)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "4\n16\n4",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2026-1-q02",
+      "exam_id": "vwo-wiskunde-b-2026-1",
+      "question_number": 2,
+      "subject": "Wiskunde B",
+      "topic": "Vectoren",
+      "subtopics": [
+        "vector",
+        "richtingsvector",
+        "loodrecht"
+      ],
+      "group_title": "Een punt en een lijn",
+      "intro_text": "Het punt A ligt op lijn k met vergelijking 3 x - 4 y = 0. Het punt B is de\nloodrechte projectie van punt A op de y-as. Punt A kan zo worden\ngekozen dat de bissectrice (deellijn) van hoek OAB door punt P(7, 24)\ngaat. In figuur 2 is deze bissectrice gestippeld weergegeven.\nfiguur 2",
+      "question_text": "Bereken algebraïsch de coördinaten van A.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2026-1/fig-p03-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De coördinaten van A zijn van de vorm ( , a 3 a )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "PA = 3 ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er moet gelden =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "4 =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(Dit geeft a = 52 , dus) de coördinaten van A zijn (52, 39)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "4\n  a - 7 \n a - 24 \n4\n 4  a - 7   1  a - 7 \n ×    ×  \n3 3 a - 24 0 3 a - 24\n  4    4 \n 4  a - 7   1  a - 7 \n ×    ×  \n3 3 a - 24 0 3 a - 24\n  4    4 \nDit geeft  4 a - 7  + 3  3 a - 24  a - 7\n5 1\nof\n- De richtingscoëfficiënt van k is 3 4 en de hoek tussen k en de x-as is\ngelijk aan  OAB (Z-hoeken) 1\n- tan(  OAB ) = 3 geeft  OAB = 36,86...  dus  OAP = 18,43...  (1p)\n4\n0,75 a - 24\n- tan(  OAP ) = 0,33... en dus 0,33... = (1p)\na - 7\n- Beschrijven hoe op algebraïsche wijze hieruit de waarde van a\ngevonden kan worden 1\n- (Dit geeft a = 52, dus) de coördinaten van A zijn (52, 39) (1p)\nof\nVraag Antwoord Scores\n- De coördinaten van A zijn van de vorm (, a 3 a ) (1p)\n4\nEen richtingsvector van k is 4 \n-  en een richtingsvector van AB (met\n 3\ndezelfde lengte) is 5 \n 1\n 0\nEen richtingsvector van de bissectrice is 4   5  9\n-  +  = . Een\n 3  0  3\n x   7   9\nvectorvoorstelling van de bissectrice is   =   +  × t 1\n y   24   3\n- Uit de vergelijking 3(7 + 9 ) t - 4(24 + 3 ) t = 0 volgt 75 15 - + t = 0, dus\nt = 5 1\n- De coördinaten van A zijn (52, 39) (1p)\nVraag Antwoord Scores\nTwee snijpunten",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2026-1-q03",
+      "exam_id": "vwo-wiskunde-b-2026-1",
+      "question_number": 3,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "snijpunt"
+      ],
+      "group_title": "Twee snijpunten",
+      "intro_text": "De functie f wordt voor 0  x  2 gegeven door:\n3\nf x ( ) = 2ln( ) x + - 1\n2 x\nOp de grafiek van f ligt het punt P met x = 1. De lijn k raakt de grafiek\nP 2\nvan f in P. De lijn m staat loodrecht op lijn k en raakt de grafiek van f in\nhet punt Q. Zie de figuur.\nfiguur",
+      "question_text": "Bereken exact de x-coördinaat van Q.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2026-1/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "f ' x ( ) = -",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "f ' ( ) 1 =- 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus de richtingscoëfficiënt van m is 1 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De vergelijking moet worden opgelost - =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Herleiden tot x 2 - 4 x + 3 = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een exacte berekening waaruit volgt x Q = ( 1 x = 3 voldoet niet)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 3\nx 2 x 2\n2\n2 3 1\nx 2 x 2 2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2026-1-q04",
+      "exam_id": "vwo-wiskunde-b-2026-1",
+      "question_number": 4,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "snijpunt"
+      ],
+      "group_title": "Twee snijpunten",
+      "intro_text": "De functie g wordt gegeven door:\n3\ng x ( ) = 2ln(2 ) x + - 1\n4 x\nHet is mogelijk de grafiek van g te laten ontstaan uit de grafiek van f door\nmiddel van één transformatie.",
+      "question_text": "Geef deze transformatie.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het inzicht dat (het vervangen van x door 2x betekent dat) er sprake is van een vermenigvuldiging ten opzichte van de y-as",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De bijbehorende factor is 1 2",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2026-1-q05",
+      "exam_id": "vwo-wiskunde-b-2026-1",
+      "question_number": 5,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "grafiek",
+        "snijpunt"
+      ],
+      "group_title": "Twee snijpunten",
+      "intro_text": "De grafieken van f en g snijden elkaar in het punt S.",
+      "question_text": "Bereken exact de x-coördinaat van S.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Uit 2ln( ) x + - = 1 2ln(2 ) x + 1 - = 2ln(2 ) x - 2ln( ) x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "- =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "2ln(2 ) x - 2ln( ) x = 2ln(2)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "4x = 2ln(2) geeft x = (of een gelijkwaardige uitdrukking)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "3 3 - volgt 3 3\n2 x 4 x 2 x 4 x\n3 3 3\n2 x 4 x 4 x\n3 3\n8ln(2)\nVraag Antwoord Scores\nPerforatie en oppervlakte",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2026-1-q06",
+      "exam_id": "vwo-wiskunde-b-2026-1",
+      "question_number": 6,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek"
+      ],
+      "group_title": "Perforatie en oppervlakte",
+      "intro_text": "De functie pf wordt gegeven door:\nx - 2 + p\nf ( ) x =\np x - 1\nVoor één waarde van p heeft de grafiek van pf een perforatie.",
+      "question_text": "Bereken exact de coördinaten van deze perforatie.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(Uit x - = 1 0 volgt:) de x-coördinaat van de perforatie is 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor x = moet gelden dat 1 x - 2 + p = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt 1 + p = 0 , dus p =- 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "lim f - 1 ( ) x = lim =  lim =  lim =- 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De coördinaten van de perforatie zijn (1, - 1)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "x - 2 - 1  - ( x - 2) 1 -  - + x 1\nx  1 x  1 x - 1  x  1 x - 1  x  1 x - 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2026-1-q07",
+      "exam_id": "vwo-wiskunde-b-2026-1",
+      "question_number": 7,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "snijpunt"
+      ],
+      "group_title": "Perforatie en oppervlakte",
+      "intro_text": "Het functievoorschrift van 0f kan voor x  worden geschreven als: 1\n1\nf 0 ( ) x = 1 -\nx - 1\nIn de figuur is de grafiek hiervan weergegeven.\nfiguur\nHet punt (2, 0) is het snijpunt van de grafiek van 0f met de x-as.\nV is het vlakdeel dat wordt ingesloten door de grafiek van 0f, de x-as en\nde lijn met vergelijking x = 5. Dit vlakdeel is in de figuur grijs gemaakt.",
+      "question_text": "Bereken exact de oppervlakte van V.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2026-1/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De gevraagde oppervlakte kan berekend worden met behulp van 5  1    1 -  d x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een primitieve van 1 - -  (voor x  2 ) is x - ln( x - 1)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Invullen van de grenzen geeft: de oppervlakte van V is 3 ln(4) -",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": " x - 1 \n2\n1\nx 1\nVraag Antwoord Scores\nStuiterbal",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2026-1-q08",
+      "exam_id": "vwo-wiskunde-b-2026-1",
+      "question_number": 8,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "bereik"
+      ],
+      "group_title": "Stuiterbal",
+      "intro_text": "In deze opgave bekijken we een vereenvoudigd model van de situatie\nwaarin iemand een stuiterbal recht omlaag laat vallen.\nDeze bal zal dan een aantal keer stuiteren. Het moment waarop de bal de\ngrond raakt noemen we stuit. Na elke stuit komt de stuiterbal minder\nhoog dan na de voorgaande stuit.\nDe hoogte van de stuiterbal tussen twee opeenvolgende keren stuiten\nwordt steeds beschreven door een kwadratische functie van de tijd t.\nVanaf het loslaten tot aan de eerste stuit heet de functie h, tussen de 0\neerste en de tweede stuit heet de functie 1h, vervolgens h enzovoorts. 2\nDe grafieken van deze functies zijn delen van parabolen.\nIn deze opgave bekijken we een stuiterbal die wordt losgelaten vanaf een\nhoogte van 1 meter op tijdstip t = 0. De eerste stuit is na 0,45 seconden.\nZie figuur 1.\nfiguur 1\nEr geldt (bij benadering) h t =- 4,9 t 2 +, met t in seconden en 1 h de\n0 ( ) 0\nhoogte in meters.",
+      "question_text": "Bereken algebraïsch de snelheid in m/s waarmee de stuiterbal voor het\neerst de grond raakt. Geef je eindantwoord in één decimaal.\nTussen twee opeenvolgende stuiten bereikt de stuiterbal een hoogste\npunt. Iedere keer is de hoogte van dat hoogste punt 64% van de hoogte\nvan het voorgaande hoogste punt.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2026-1/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "'h t 0( ) =- 9,8 × t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "0,45 invullen geeft de gevraagde snelheid is (–)4,4 (m/s)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2026-1-q09",
+      "exam_id": "vwo-wiskunde-b-2026-1",
+      "question_number": 9,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie"
+      ],
+      "group_title": "Stuiterbal",
+      "intro_text": "figuur 2\nIn de figuur hierboven is te zien dat de tijdsduur tussen twee\nopeenvolgende stuiten steeds korter wordt. Deze tijdsduur T is in n\nseconden. We geven deze tijdsduur in seconden aan met T. Zo is n\nT = 0,72 de tijdsduur tussen de eerste en de tweede stuit, T de tijdsduur\n1 2\ntussen de tweede en derde stuit enzovoorts. T loopt van tijdstip K tot 3\ntijdstip L.\nEen formule voor T is: n\nT = 0,9 0,8n × met n . 1\nn",
+      "question_text": "Stel met bovenstaande gegevens een functievoorschrift op van 3h.\nGeef de getallen in je eindantwoord in twee decimalen.\nLus",
+      "max_points": 7,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2026-1/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Invullen van n = 2 geeft T = 2 0,576",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Kt = 0,45 + 0,72 + T 2 = 1,746",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Lt =  0,45 + 0,72 + T + 0,9 0,8 × 3 =  2,2068",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "3h heeft een functievoorschrift van de vorm h t 3( ) = p t ( - 1,746)( t - 2,2068)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor het hoogste punt na stuit 3 geldt: t = 1 2 (1,746 + 2,2068) = 1,9764",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er moet gelden h 3(1,9764) = 0,64 3 ( = 0,262144 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt p =- 4,938... , dus h t 3( ) =- 4,94( t - 1,75)( t - 2,21) (voor 1,75  t 2,21 )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2\nof\n- Invullen van n = 2 geeft T = 2 0,576 (1p)\n- Voor het hoogste punt na stuit 3 geldt: t = 0,45 + 0,72 + T + 1 × T (1p)\n2 2 3\n- Dus t =  0,45 + 0,72 + T + 1 × 0,9 0,8 × 3 =  1,9764 (1p)\n2 2\n- Er moet gelden h 3(1,9764) = 0,64 3 ( = 0,262144 ) (dus de coördinaten\nvan de top zijn (1,9764; 0,262144)) 1\n- 3h heeft dus een functievoorschrift van de vorm\nh t 3( ) = p t ( - 1,9764) 2 + 0,262144 1\n- Kt = 0,45 + 0,72 + T 2 = 1,746, dus er moet gelden h 3(1,746) = 0 (1p)\n- Hieruit volgt p =- 4,938..., dus h t 3( ) =- 4,94( t - 1,98) 2 + 0,26 (voor\n1,75  t 2,21 ) 1\nOpmerkingen\n- Als voor p de waarde –4,9 (uit de vorige vraag) wordt gebruikt, voor\ndeze vraag maximaal 5 scorepunten toekennen.\n- Als een leerling het functievoorschrift in de volgende vorm heeft\nweergegeven: h t 3( ) =- 4,94 t 2 + 19,52 t - 19,03, mogen alle scorepunten\nworden toegekend.\nVraag Antwoord Scores\nLus",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2026-1-q10",
+      "exam_id": "vwo-wiskunde-b-2026-1",
+      "question_number": 10,
+      "subject": "Wiskunde B",
+      "topic": "Vectoren",
+      "subtopics": [
+        "vector",
+        "baan",
+        "snelheidsvector"
+      ],
+      "group_title": "Stuiterbal",
+      "intro_text": "Het punt P beweegt volgens de bewegingsvergelijkingen\n x t ( ) = t 2 (2 - t )\n met 0  t  2 en t in seconden.\n y t ( ) = 2 (2 t - t )\n  4 t - 3 t 2 \nDe snelheidsvector op tijdstip t is v = .\n 4 - 4 t \nDe baansnelheid van P is op één tijdstip t minimaal.",
+      "question_text": "Bereken deze waarde van t. Geef je eindantwoord in twee decimalen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De baansnelheid wordt gegeven door v t ( ) =  4 t - 3 t  +  4 - 4 t ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe het minimum kan worden berekend",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde waarde van t is 1,12",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 2 2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2026-1-q11",
+      "exam_id": "vwo-wiskunde-b-2026-1",
+      "question_number": 11,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "lijnstuk"
+      ],
+      "group_title": "Stuiterbal",
+      "intro_text": "De baan die P doorloopt is in figuur 1 figuur 1\nweergegeven. De pijl geeft de richting aan waarin\nhet punt de baan doorloopt.\nHet punt Q doorloopt dezelfde baan als punt P.\nQ loopt steeds 1 seconde achter op punt P en\nbeweegt in dezelfde richting als P.\nEr is één tijdstip t waarop de punten P en Q op\ngelijke hoogte liggen. In figuur 1 is deze situatie\nweergegeven.",
+      "question_text": "Bereken exact de lengte van lijnstuk PQ in deze\nsituatie.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2026-1/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "P en Q liggen op gelijke hoogte als geldt: 2 (2 t - t ) = 2( t - 1)(2 - ( t - 1))",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft 4 t - 2 t 2 =- 2 t 2 + 8 t - 6",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "4 t = 8 t - 6 geeft t = 1 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De lengte van lijnstuk PQ is  x  1 1  - x  1 = 9 - 3 =  3 4",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2\n2 2 8 8",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2026-1-q12",
+      "exam_id": "vwo-wiskunde-b-2026-1",
+      "question_number": 12,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "snijpunt",
+        "vermenigvuldiging",
+        "gebroken"
+      ],
+      "group_title": "Stuiterbal",
+      "intro_text": "De bewegingsvergelijkingen van een ander punt figuur 2\nzijn gegeven door:\n x t ( ) = t 2 (2 - t )\n\n y t ( ) = at (2 - t )\nHierin is a een constante, waarbij a  0.\nPunt A is het punt van de baan waarbij de\nx-coördinaat maximaal is; punt B is het punt van de\nbaan waarbij de y-coördinaat maximaal is.\nEr is een waarde van a waarvoor de\nrichtingscoëfficiënt van de lijn door A en B gelijk is\naan 1 -. In figuur 2 is deze situatie weergegeven.",
+      "question_text": "Bereken exact deze waarde van a.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2026-1/fig-p08-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "x' t = ( ) 0 geeft t = 4 ( t = 0 voldoet niet)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De coördinaten van A zijn  32 , 8 a ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "y' t ( ) = 2 a - 2 at",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "y' t = ( ) 0 geeft t =; hieruit volgt dat (1, ) 1 a de coördinaten van B zijn",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De richtingscoëfficiënt van AB is 9  =- 5 a 3 ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "- 3 a =-  geeft 1 a = 5",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "3\n27 9\n8 a - a\n32 - 1\n27\n5 3\nof\n- x' t = ( ) 0 geeft t = 4 ( t = 0 voldoet niet) (1p)\n3\n- De coördinaten van A zijn  32, 8 a  (1p)\n27 9\n- y' t ( ) = 2 a - 2 at (1p)\n- y' t = ( ) 0 geeft t =; hieruit volgt dat (1, ) 1 a de coördinaten van B zijn (1p)\n- De driehoek ASB (met S het snijpunt van de verticale lijn door A en\nde horizontale lijn door B ) moet gelijkbenig zijn, dus 1 a = 5 1\n9 27\n- 1 a = 5 geeft a = 5 (1p)\n9 27 3\nof\nVraag Antwoord Scores\n- De baan van deze vraag ontstaat uit de baan van de vorige vraag door\neen vermenigvuldiging ten opzichte van de x-as met factor 1 2 a 1\n- x' t = ( ) 0 geeft t = 4 ( t = 0 voldoet niet) (1p)\n3\n- Voor a = 2 zijn de coördinaten van A  32, 16  (1p)\n27 9\n- y' t = ( ) 0 geeft t =; hieruit volgt (voor a = 2) dat (1, 2) de coördinaten 1\nvan B zijn\n1\n- Dus (voor a = 2) is de richtingscoëfficiënt van AB gelijk aan\n2 - 16\n9  =- 6  1\n1 - 32 5\n27\n- (Dus voor de vermenigvuldigingsfactor 1 2 a geldt) 1 a ×- 6 =- en 1\n2 5\nhieruit volgt a = 5 1\n3\nVraag Antwoord Scores\nGebroken gonio",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2026-1-q13",
+      "exam_id": "vwo-wiskunde-b-2026-1",
+      "question_number": 13,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "gebroken"
+      ],
+      "group_title": "Gebroken gonio",
+      "intro_text": "De functie f wordt gegeven door:\n1 + 2sin( ) x\nf x ( ) = voor 0  x  en  x  3\n1 + cos( ) x\nDe lijn met vergelijking y = snijdt de grafiek van f in de punten A, B en 1\nC, met x A  x B  x C. Zie de figuur. Hierin zijn de twee verticale\nasymptoten gestippeld weergegeven.\nfiguur",
+      "question_text": "Toon op algebraïsche wijze aan dat AB = BC.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2026-1/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "f x = geeft 2sin( ) ( ) 1 x = cos( ) x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus tan( ) x = 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oplossingen zijn periodiek met periode  (of: het oplossen van de vergelijking geeft x = 0,46... +×) dus AB k = BC =",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2026-1-q14",
+      "exam_id": "vwo-wiskunde-b-2026-1",
+      "question_number": 14,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "grafiek",
+        "gebroken"
+      ],
+      "group_title": "Gebroken gonio",
+      "intro_text": "De grafiek van f heeft een top T. Deze ligt onder de x-as. Zie de figuur.\nVoor de x-coördinaat van T geldt: 5cos ( ) 2 x + 8cos( ) x + 3 = 0",
+      "question_text": "Bewijs dat dit juist is.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "= 2cos( ) x =- sin( ) x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "f ' x  =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "f ' x =  0 als 2cos( ) x + 2cos ( ) 2 x + sin( ) x + 2sin ( ) 2 x = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( sin ( ) 2 x + cos ( ) 2 x = dus) 2cos( ) 1 x + 2 + sin( ) x = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "2cos( ) x + 2 =- sin( ) x kwadrateren geeft 4cos ( ) 2 x + 8cos( ) x + 4 = sin ( ) 2 x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Gebruikmaken van sin ( ) 2 x =- 1 cos ( ) 2 x geeft 5cos ( ) 2 x + 8cos( ) x + 3 = 0",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "d(1 2sin( )) + x en d(1 cos( )) + x\nd x d x\n(1 cos( )) 2cos( ) + x × x - (1 2sin( )) + x ×- sin( ) x\n(1 cos( )) + x 2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2026-1-q15",
+      "exam_id": "vwo-wiskunde-b-2026-1",
+      "question_number": 15,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "gebroken"
+      ],
+      "group_title": "Gebroken gonio",
+      "intro_text": null,
+      "question_text": "Bereken algebraïsch de y-coördinaat van T.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Substitutie van p = cos( ) x in 5cos ( ) 2 x + 8cos( ) x + 3 = 0 geeft 5 p 2 + 8 p + 3 = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een algebraïsche berekening waaruit volgt p =- 0,6 of p =- 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "cos( ) x =- 0,6 ( cos( ) x =-  voldoet niet) 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "cos( ) x =- 0,6 geeft sin( ) x =- 0,8 of sin( ) x = 0,8",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De y-coördinaat van T is dus –1,5 (6,5 voldoet niet)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores\nBegrensde inhoud",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2026-1-q16",
+      "exam_id": "vwo-wiskunde-b-2026-1",
+      "question_number": 16,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek"
+      ],
+      "group_title": "Begrensde inhoud",
+      "intro_text": "figuur 1\nDe functie f wordt gegeven door\nf x ( ) = e - x - e - 2 x.\nIn figuur 1 is de grafiek van f weergegeven.\nDe grafiek snijdt de x-as in de oorsprong.\nOok is voor een waarde van p  0 de lijn met\nvergelijking x = p weergegeven.\nWe bekijken het gebied dat wordt begrensd\ndoor de lijn met vergelijking x = p, de x-as en\nde grafiek van f.\nDit gebied is in figuur 1 met grijs weergegeven.\nHet grijze gebied wordt gewenteld om de x-as.\nZo ontstaat een omwentelingslichaam.\nZie figuur 2. figuur 2\nDe inhoud van het omwentelingslichaam\nis L. Hiervoor geldt: p\nL = 1  - - 2 p + 8e - 3 p - 3e - 4 p \np 12 π 1 6e",
+      "question_text": "Bewijs dat bovenstaande formule voor L p\njuist is.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2026-1/fig-p10-02.png",
+        "/exam-assets/vwo-wiskunde-b-2026-1/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "L =    e - x - e - 2 x  d x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": " e - e  = e - 2e + e",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een primitieve van e - 2 x + e - 4 x is - 1 e - 2 x - 1 e - 4 x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een primitieve van 2e - 3 x is - 2 - 3 x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "x = p geeft - 1 e - 2 p + 2 e - 3 p - 1 e - 4 p en x = 0 geeft - 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De rest van de afleiding van L = 1  - - 2 p + 8e - 3 p - 3e - 4 p ",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "p 2\np\n0\n- x - 2 x 2 - 2 x - 3 x - 4 x\n2 4\n3 e\n2 3 4 12\np 12 π 1 6e",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2026-1-q17",
+      "exam_id": "vwo-wiskunde-b-2026-1",
+      "question_number": 17,
+      "subject": "Wiskunde B",
+      "topic": "Integraalrekening",
+      "subtopics": [
+        "inhoud"
+      ],
+      "group_title": "Begrensde inhoud",
+      "intro_text": "Als p onbegrensd toeneemt, nadert L tot p\neen limietwaarde L. Er is een waarde van p\nwaarvoor L gelijk is aan de helft van de p\nlimietwaarde L.",
+      "question_text": "Bereken deze waarde van p.\nRond je eindantwoord af op twee decimalen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2026-1/fig-p10-02.png",
+        "/exam-assets/vwo-wiskunde-b-2026-1/fig-p10-03.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het inzicht dat L = 1  (of 0,26…)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De vergelijking L = 1 π 1 6e  - - 2 p + 8e - 3 p - 3e - 4 p  = 1 π (of: p 12 24 1 6e - - 2 p + 8e - 3 p - 3e - 4 p = 1 ) moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde waarde van p is 0,95",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "12\n2\n5 Aanleveren scores\nVerwerk de scores van de alfabetisch eerste vijf kandidaten per examinator in de\napplicatie Wolf. Cito gebruikt deze gegevens voor de analyse van de examens.\nOm de gegevens voor dit doel met Cito uit te wisselen dient u ze uiterlijk op 22 mei te\naccorderen.\nOok na 22 mei kunt u nog tot en met 10 juni gegevens voor Cito accorderen. Deze\ngegevens worden niet meer meegenomen in de hierboven genoemde analyses, maar\nworden wel meegenomen bij het genereren van de groepsrapportage.\nNa accordering voor Cito kunt u in Wolf de gegevens nog wijzigen om ze vervolgens vrij\nte geven voor het overleg met de externe corrector. Deze optie is relevant als u Wolf\nook gebruikt voor uitwisseling van de gegevens met de externe corrector.\nTweede tijdvak\nOok in het tweede tijdvak wordt de normering mede gebaseerd op door kandidaten\nbehaalde scores. Wissel te zijner tijd ook voor al uw tweede-tijdvak-kandidaten de\nscores uit met Cito via Wolf. Dit geldt niet voor de aangewezen vakken.\n6 Bronvermeldingen\nAlle figuren Stichting Cito Instituut voor Toetsontwikkeling, 2025\neinde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": null
+}

@@ -1,7 +1,11 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-import { createQuestionBank, QuestionBankRepository } from '@/lib/questionBank';
+import {
+  compareExamsCanonical,
+  createQuestionBank,
+  QuestionBankRepository,
+} from '@/lib/questionBank';
 import { Exam } from '@/types/exam';
 
 const DEFAULT_EXAMS_DIR = path.join(process.cwd(), 'data', 'exams');
@@ -27,6 +31,8 @@ export function loadExamsFromDirectory(examsDir: string = DEFAULT_EXAMS_DIR): Ex
     const parsed = JSON.parse(raw) as Exam;
     exams.push(parsed);
   }
+
+  exams.sort(compareExamsCanonical);
 
   return exams;
 }

@@ -1,0 +1,937 @@
+{
+  "id": "vwo-scheikunde-2022-1",
+  "subject": "Scheikunde",
+  "year": 2022,
+  "period": 1,
+  "title": "VWO Scheikunde 2022 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 1.3,
+  "max_points": 64,
+  "source_url": "https://www.examenblad.nl/2022/vwo/vakken/exacte-vakken/scheikunde-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-scheikunde-2022-1-q01",
+      "exam_id": "vwo-scheikunde-2022-1",
+      "question_number": 1,
+      "subject": "Scheikunde",
+      "topic": "Groene Chemie & Materialen",
+      "subtopics": [
+        "e-factor",
+        "rendement",
+        "groene chemie"
+      ],
+      "group_title": "Groene chemie met dimethylcarbonaat",
+      "intro_text": "Polycarbonaat is een veelgebruikte kunststof die wordt verwerkt in de\nomhulsels van elektronische apparatuur en in auto’s. Begin deze eeuw\nwerd het grootste deel van alle polycarbonaat nog geproduceerd door\nmiddel van de condensatie-polymerisatie van bisfenol-A en fosgeen.\nDe totaalvergelijking van alle reacties in dit productieproces van\npolycarbonaat is in figuur 1 vereenvoudigd weergegeven.\nfiguur 1\nBij dit productieproces worden de beginstoffen gemengd volgens de\nmolverhoudingen in figuur 1. De molaire massa’s van de stoffen uit\nfiguur 1 zijn in de tabel gegeven.\ntabel\nstof molaire massa\n(g mol–1)\nbisfenol-A 228\nfosgeen 98,9\nNaOH 40,0\nmonomeereenheid polycarbonaat 254\nNaCl 58,4\nH2O 18,0\nDit productieproces heeft een rendement van 92%.",
+      "question_text": "Bereken de E-factor van dit productieproces van polycarbonaat.\nBij dit proces komt een grote hoeveelheid afval vrij. In een studie is een\nnieuw productieproces onderzocht dat minder afval veroorzaakt. In het\nonderzochte proces wordt eerst dimethylcarbonaat (DMC) uit methanol\ngevormd.\nOp de uitwerkbijlage bij vraag 7 is het blokschema van het nieuwe proces\nonvolledig weergegeven. In figuur 2 is reactie 1 gegeven, dit is de reactie\ndie in reactor 1 (R1) verloopt.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2022-1/fig-p02-01.png",
+        "/exam-assets/vwo-scheikunde-2022-1/fig-p02-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste berekening zijn:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste berekening zijn:\n 92 \n 228 + 98,9 + 2  40,0  -  254  \n 10 2\n= 0,74\n 92 \n 254  \n 10 2 \nof\nUitgaande van 1 mol bisfenol-A geldt:\nDe massa beginstoffen is 228 + 98,9 + 2  40,0 = 406,9 (g).\n 92  2\nDe massa product is  254   = 2,34 10 (g). ×\n 10 2 \n406,9 - 2,34 10 × 2\nDe E-factor is dus = 0,74.\n2,34 10 × 2\n- gebruik van de juiste molaire massa’s en verwerking van de\nbijbehorende coëfficiënten 1\n- de rest van de berekening juist (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2022-1-q02",
+      "exam_id": "vwo-scheikunde-2022-1",
+      "question_number": 2,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k",
+        "reactiewarmte"
+      ],
+      "group_title": "Groene chemie met dimethylcarbonaat",
+      "intro_text": "figuur 2\nDe reactiewarmte van de reactie naar rechts is +0,67·105 J per mol DMC.\nDe vormingswarmte van CH3OH (g) bedraagt –2,02·105 J mol–1.",
+      "question_text": "Bereken de vormingswarmte van DMC.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2022-1/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste berekening zijn:",
+          "points": 3,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste berekening zijn:\n + 0,67 - 2  2,02 - 3,94 + 2,42 10 =  × 5 - 4,89 10 J mol- × 5 1\nof\nDe reactiewarmte is - E + E =+ 0,67 10 (J mol ), dus × 5 - 1\nbegin eind\n+ 0,67 10 = × 5 -  2   - 2,02 10 × 5  +  - 3,94 10 × 5   +   E  +  - 2,42 10 × 5  .\n   DMC \nDe vormingswarmte van DMC is - 4,89 10 J mol. × 5 - 1\n- juiste absolute waardes van de vormingswarmtes (1p)\n- verwerking van de coëfficiënten (1p)\n- rest van de berekening juist en de eenheid juist (1p)\nOpmerking\nDe volgende berekening goed rekenen:\n+ 0,67 - 2  2,02 - 3,94 + 2,42 = - 4,89 10 J mol- × 5 1\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2022-1-q03",
+      "exam_id": "vwo-scheikunde-2022-1",
+      "question_number": 3,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "katalysator",
+        "k"
+      ],
+      "group_title": "Groene chemie met dimethylcarbonaat",
+      "intro_text": "Om een zo hoog mogelijke omzettingssnelheid te bereiken, is in het\nonderzoek gebruikgemaakt van een katalysator voor reactie 1.\nOp de uitwerkbijlage is in diagram 1 het energiediagram van de vorming\nvan DMC zonder katalysator onvolledig weergegeven.\nDaarnaast is in diagram 2 het energiediagram van de vorming van DMC\nmét katalysator onvolledig weergegeven. In beide diagrammen ontbreken\nde energieniveaus van de geactiveerde toestand en die van de\nreactieproducten. Beide diagrammen zijn op dezelfde schaal\nweergegeven.",
+      "question_text": "Laat zien welke invloed de katalysator heeft op reactie 1, door op de\nuitwerkbijlage in beide energiediagrammen de ontbrekende\nenergieniveaus met bijbehorende bijschriften te tekenen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2022-1/worksheet-q03.png",
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juist antwoord zijn:",
+          "points": 3,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\nof\n- het niveau van de geactiveerde toestand in energiediagram 1 hoger\ngetekend dan in energiediagram 2 en bijschrift juist 1\n- het niveau van de reactieproducten in energiediagram 1 hoger dan het\nniveau van de beginstoffen en lager dan het niveau van de geactiveerde\ntoestand getekend en bijschrift juist 1\n- het niveau van de reactieproducten in energiediagram 2 op dezelfde\nhoogte getekend als in energiediagram 1 en bijschrift juist 1\nOpmerking\nAls in het antwoord bij één of meer van de getekende energieniveaus geen\nbijschrift of een onjuist bijschrift is gezet, dit slechts eenmaal aanrekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2022-1-q04",
+      "exam_id": "vwo-scheikunde-2022-1",
+      "question_number": 4,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "evenwicht",
+        "k"
+      ],
+      "group_title": "Groene chemie met dimethylcarbonaat",
+      "intro_text": null,
+      "question_text": "Geef de evenwichtsvoorwaarde voor reactie 1. Gebruik DMC als\naanduiding voor dimethylcarbonaat.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "K = (Q) en inzicht dat stoffen links van de pijl in de noemer van Q staan en stoffen rechts van de pijl in de teller van Q",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "in Q de concentraties / de partiële drukken opgenomen met de juiste exponenten en vermenigvuldigd",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n DMC  H O  p DMC × p H O\nK = 2 of K = 2\n CH OH  2 CO  p 2 × p\n3 2 CH OH 3 CO 2\nOpmerking\nAls de kandidaat Kz noteert in plaats van K, dit niet aanrekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2022-1-q05",
+      "exam_id": "vwo-scheikunde-2022-1",
+      "question_number": 5,
+      "subject": "Scheikunde",
+      "topic": "Groene Chemie & Materialen",
+      "subtopics": [
+        "rendement",
+        "groene chemie",
+        "afval"
+      ],
+      "group_title": "Groene chemie met dimethylcarbonaat",
+      "intro_text": "In R1 wordt ook continu de stof cyanopyridine toegevoegd. Deze stof\nreageert met het in reactie 1 gevormde water. De toevoer van\ncyanopyridine is zo afgesteld dat geen water R1 verlaat.",
+      "question_text": "Leg uit dat het toevoegen van de stof cyanopyridine het rendement van de\nvorming van dimethylcarbonaat verhoogt.\nIn R1 reageert 1 mol cyanopyridine met 1 mol water,\nwaarbij uitsluitend 1 mol picolinamide wordt gevormd.\nDe structuurformule van picolinamide is hiernaast\nweergegeven.\nIn scheidingsruimte 1 (S1) wordt het reactiemengsel gescheiden door\nmiddel van destillatie. De overmaat CO2 en methanol wordt als twee\naparte stofstromen gerecirculeerd naar R1. De overige stoffen worden\ngescheiden in afzonderlijke stromen, te weten DMC, cyanopyridine en\npicolinamide. In R1 ontstaan ook NH3 en andere bijproducten, die de\nfabriek verlaten als afval.\nDe cyanopyridine en picolinamide hebben de hoogste kookpunten van de\naanwezige stoffen. Het picolinamide verlaat S1 aan de onderzijde omdat\nhet een hoger kookpunt heeft dan cyanopyridine.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2022-1/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "water / een reactieproduct wordt onttrokken aan het evenwicht",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "het evenwicht verschuift naar rechts / wordt aflopend",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nHet water / Een reactieproduct wordt aan het reactiemengsel onttrokken.\nHet evenwicht verschuift daardoor naar rechts / wordt aflopend (waardoor\nhet rendement van de vorming van DMC omhoog gaat).",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2022-1-q06",
+      "exam_id": "vwo-scheikunde-2022-1",
+      "question_number": 6,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "amide",
+        "structuurformule"
+      ],
+      "group_title": "Groene chemie met dimethylcarbonaat",
+      "intro_text": null,
+      "question_text": "Voer de volgende opdrachten uit:\n- Teken de structuurformule van cyanopyridine.\n- Verklaar dat het kookpunt van picolinamide hoger is dan dat van\ncyanopyridine. Gebruik hierbij begrippen op microniveau.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2022-1/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "een structuurformule die voldoet aan de molecuulformule C6H4N2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de ~C≡N-groep juist",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "een relevant verschil in de structuur/massa/grootte van de moleculen van beide stoffen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de soort binding die hiermee samenhangt",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- De structuurformule van cyanopyridine is.\nIn een molecuul picolinamide komt een NH-/CO-/NH2-groep voor en in\neen molecuul cyanopyridine niet. Moleculen picolinamide vormen dus\nonderling waterstofbruggen (en moleculen cyanopyridine niet,\nwaardoor het kookpunt van picolinamide hoger is).\n- De structuurformule van cyanopyridine is.\nEen molecuul picolinamide heeft een grotere molecuulmassa\n(C6H6N2O, massa = ±122 u) / is een groter molecuul dan een molecuul\ncyanopyridine (C6H4N2, massa = ±104 u). Moleculen picolinamide\nhebben dus sterkere vanderwaalsbindingen met elkaar dan moleculen\ncyanopyridine (waardoor het kookpunt van picolinamide hoger is).\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2022-1-q07",
+      "exam_id": "vwo-scheikunde-2022-1",
+      "question_number": 7,
+      "subject": "Scheikunde",
+      "topic": "Groene Chemie & Materialen",
+      "subtopics": [
+        "groene chemie",
+        "blokschema",
+        "afval"
+      ],
+      "group_title": "Groene chemie met dimethylcarbonaat",
+      "intro_text": "Het in R1 ontstane picolinamide wordt in reactor 4 volledig omgezet tot\nwater en cyanopyridine. De cyanopyridine wordt hergebruikt, terwijl het\nwater als afvalstroom de fabriek verlaat.\nIn R4 zijn de omstandigheden zo gekozen dat de reactieproducten als\ngescheiden stofstromen vrijkomen.\nIn het blokschema op de uitwerkbijlage ontbreken R4 en de stofstromen\nvan cyanopyridine, picolinamide en water.",
+      "question_text": "Maak het blokschema op de uitwerkbijlage compleet.\n- Teken R4.\n- Teken de ontbrekende stofstromen van cyanopyridine, picolinamide en\nwater. Houd daarbij rekening met hergebruik van stoffen.\n- Je hoeft niets aan te geven tussen R1 en S1.\n- Geef de stoffen in het schema weer met de volgende cijfers:\n1 cyanopyridine\n2 picolinamide\n3 water\nDe stroom van DMC uit S1 wordt doorgevoerd naar reactor 2 (R2).\nIn R2 verloopt reactie 2, waarbij het tussenproduct DPC wordt gevormd.\nIn reactor 3 (R3) wordt uiteindelijk via reactie 3 het polycarbonaat\ngevormd. In figuur 3 zijn beide reacties weergegeven.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2022-1/worksheet-q07.png",
+      "rubric": [
+        {
+          "criterion": "R4 en de stofstroom van 3/water juist",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de stofstroom van 2/picolinamide juist en 1 en 2 op de juiste plaats bij de stofstromen uit S1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de stofstroom van 1/cyanopyridine juist",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nOpmerkingen\n- Als uit het antwoord blijkt dat in het proces netto geen cyanopyridine\nwordt verbruikt, dit goed rekenen.\n- Als één of meer extra stofstromen bij of tussen R1/S1/R4 zijn getekend,\nvoor deze vraag maximaal 2 scorepunten toekennen.\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 7 moeten altijd het tweede en derde scorepunt worden toegekend, ongeacht of er wel of geen antwoord gegeven is, en ongeacht het gegeven antwoord. Toelichting De instructie in vraag 7 dat de kandidaat niets hoeft aan te geven tussen R1 en S1 heeft geleid tot verwarring. NB a. Als het werk al naar de tweede corrector is gezonden, past de tweede corrector deze aanvulling op het correctievoorschrift toe in zowel de eigen toegekende scores als in de door de eerste corrector toegekende scores en meldt deze wijziging aan de eerste corrector. De tweede corrector vermeldt daarbij dat deze lat",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2022-1-q08",
+      "exam_id": "vwo-scheikunde-2022-1",
+      "question_number": 8,
+      "subject": "Scheikunde",
+      "topic": "Groene Chemie & Materialen",
+      "subtopics": [
+        "rendement",
+        "groene chemie",
+        "blokschema"
+      ],
+      "group_title": "Groene chemie met dimethylcarbonaat",
+      "intro_text": "figuur 3\nReactie 2 en reactie 3 verlopen met een rendement van 100%.\nIn het proces bevinden zich de scheidingsruimten S2 en S3.\nIn S2 wordt het methanol gescheiden van het DPC en in S3 wordt het\nfenol gescheiden van het polycarbonaat.\nHet methanol afkomstig uit S1 en S2 wordt\ngerecirculeerd naar R1. In een van de nevenreacties\nin R1 ontstaan ammoniak en stof Z.\nDe structuurformule van stof Z is hiernaast\nweergegeven.\nDe stofstromen van methanol naar R1 zijn in het blokschema bij vraag 7\nonvolledig weergegeven. Bij scheidingsprocessen treedt geen verlies van\nmethanol op.",
+      "question_text": "Leid af met behulp van de reacties die optreden in R1 en R2 of de\nrecirculatie van methanol van S1 en S2 naar R1 een gesloten systeem is,\nof dat er in het proces netto methanol wordt verbruikt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2022-1/fig-p05-02.png",
+        "/exam-assets/vwo-scheikunde-2022-1/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat in reacties 1 en 2 netto geen methanol wordt verbruikt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "in R1 reageert methanol (ook) met picolinamide / tot stof Z",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nIn reacties 1 en 2 wordt evenveel methanol verbruikt als gevormd, dus daar\nwordt netto geen methanol verbruikt.\nIn R1 reageert methanol ook met picolinamide / tot stof Z.\nMethanol wordt dus verbruikt. / Er is aanvoer van buiten nodig. / De\nrecirculatie is niet gesloten.\nVraag Antwoord Scores\nAutobanden",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2022-1-q09",
+      "exam_id": "vwo-scheikunde-2022-1",
+      "question_number": 9,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "polymeer",
+        "additie",
+        "structuurformule"
+      ],
+      "group_title": "Autobanden",
+      "intro_text": "Het rubber van een autoband bestaat uit een mengsel van verschillende\npolymeren, waaronder natuurrubber. Natuurrubber kan worden opgevat\nals een polymeer van isopreen (2-methylbuta-1,3-dieen). De vorming van\nnatuurrubber uit isopreen is in figuur 1 schematisch weergegeven. De\npolymeerketens in natuurrubber ontstaan door cis-1,4-additie van\nisopreen. De isopreen-eenheden worden dan aan elkaar gebonden via de\nkoolstofatomen C1 en C4 van isopreen. De koolstofatomen C1 en C4\nrondom de dubbele bindingen in natuurrubber staan uitsluitend in de\ncis-configuratie.\nfiguur 1\nIn autobanden wordt ook synthetisch poly-isopreen verwerkt.\nBij de productie van synthetisch poly-isopreen worden polymeerketens\ngevormd waarbij de monomeer-eenheden op vier verschillende manieren\nin de keten zijn opgenomen. Behalve de cis-1,4-additie verlopen er\nnamelijk ook andere additiereacties.",
+      "question_text": "Teken de structuurformules van de drie andere monomeereenheden die\nvoorkomen in synthetisch poly-isopreen. Neem aan dat er geen crosslinks\nworden gevormd.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2022-1/fig-p06-01.png",
+        "/exam-assets/vwo-scheikunde-2022-1/fig-p06-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juist antwoord is:",
+          "points": 3,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nper juiste structuur 1\nIndien behalve de drie juiste structuurformules nog één of meer onjuiste\nstructuurformules zijn gegeven 2\nOpmerkingen\n- Als een juiste structuur is weergegeven met bijvoorbeeld ~[…]n~, dit\nniet aanrekenen.\n- Als ook het monomeer is weergegeven dat door cis-1,4-additie is\nontstaan, dit niet beoordelen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2022-1-q10",
+      "exam_id": "vwo-scheikunde-2022-1",
+      "question_number": 10,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "polymeer"
+      ],
+      "group_title": "Autobanden",
+      "intro_text": "In figuur 2 is weergegeven dat de\npolymeerketens in natuurrubber in\nopgerolde vorm voorkomen. Ook is\nweergegeven dat wanneer natuurrubber\nwordt opgerekt, de ketens zich gedeeltelijk\nstrekken. Hierdoor worden zogeheten\nkristallijne gebieden gevormd. Bij synthetisch poly-isopreen is het aandeel\nkristallijne gebieden dat bij het oprekken wordt gevormd kleiner.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Verklaar dat kristallijne gebieden zich kunnen vormen bij het oprekken\nvan natuurrubber.\n- Verklaar dat bij synthetisch poly-isopreen het aandeel kristallijne\ngebieden bij het oprekken kleiner is.\nDoordat de kristallijne gebieden ontstaan in het rubber, zijn de delen van\nde autoband waarin natuurrubber is verwerkt beter bestand tegen\nvervorming. Dit kan worden verklaard met behulp van de interacties\ntussen de polymeerketens. In de ongeordende gebieden en in de\nkristallijne gebieden zijn de sterktes van deze interacties verschillend.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2022-1/fig-p06-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat het oprekken ertoe leidt dat polymeerketens in dezelfde richting / evenwijdig aan elkaar komen te liggen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "notie dat de polymeerketens van synthetisch poly-isopreen zich minder geordend stapelen doordat de polymeerketens minder regelmatig van structuur zijn dan die van natuurrubber",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nBij het oprekken komen polymeerketens in dezelfde richting / evenwijdig\naan elkaar te liggen. Omdat de monomeereenheden van natuurrubber\nallemaal op dezelfde wijze zijn opgenomen in de keten hebben de ketens\ndezelfde regelmatige opbouw, waardoor de ketens zich geordend kunnen\nstapelen (tot een kristallijn gebied).\nIn synthetisch poly-isopreen zijn de monomeereenheden op verschillende\nmanieren opgenomen in de ketens. Hierdoor zijn de ketens minder\nregelmatig van structuur / zijn er verschillende zijketens. Hierdoor zullen\nde ketens zich minder geordend stapelen dan die van natuurrubber (en is het\naandeel kristallijne gebieden kleiner).\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2022-1-q11",
+      "exam_id": "vwo-scheikunde-2022-1",
+      "question_number": 11,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "polymeer"
+      ],
+      "group_title": "Autobanden",
+      "intro_text": null,
+      "question_text": "Leg uit dat de aanwezigheid van kristallijne gebieden een autoband beter\nbestand tegen vervorming maakt. Gebruik hierbij begrippen op\nmicroniveau.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "de ketens liggen dichter op elkaar / het contactoppervlak tussen de polymeerketens is groot",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de vanderwaalsbindingen zijn daardoor sterker",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nIn de kristallijne gebieden liggen de polymeerketens dicht op elkaar\ngestapeld / is het contactoppervlak tussen de polymeerketens groot.\nDaardoor zijn de vanderwaalsbindingen sterker.\nOpmerking\nAls ook begrippen op macroniveau zijn gebruikt, voor deze vraag maximaal\n1 scorepunt toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2022-1-q12",
+      "exam_id": "vwo-scheikunde-2022-1",
+      "question_number": 12,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "polymeer"
+      ],
+      "group_title": "Autobanden",
+      "intro_text": "Behalve natuurrubber bevat een autoband ook SBR. SBR is een\ncopolymeer van styreen (fenyletheen, C8H8) en buta-1,3-dieen (C4H6) in\nde massaverhouding 25: 75.",
+      "question_text": "Bereken het aantal monomeereenheden buta-1,3-dieen per\nmonomeereenheid styreen in SBR.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste berekening zijn:",
+          "points": 3,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste berekening zijn:\n75 25\n54,1 104 =: 5,8 (monomeereenheden)\nof\nPer 100 g SBR is er 75 1,39 (mol) buta-1,3-dieen en\n54,1 =\n25 - 1\n= 2,40 10 (mol) × styreen.\n104\n1,39\nEr zijn dus 2,40 10- = 1 5,8 monomeereenheden buta-1,3-dieen per eenheid\n×\nstyreen.\n- de molaire massa’s juist (1p)\n- omrekening van de gegeven verhouding naar de chemische hoeveelheid\nvan beide stoffen, bijvoorbeeld per 100 g SBR 1\n- rest van de berekening juist (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2022-1-q13",
+      "exam_id": "vwo-scheikunde-2022-1",
+      "question_number": 13,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "kb"
+      ],
+      "group_title": "Autobanden",
+      "intro_text": "In de volgende stap van de fabricage van autobanden worden crosslinks\ngevormd tussen de copolymeerketens door toevoeging van zwavel.\nDe zwavel wordt in een mal gemengd met natuurrubber en SBR.\nVervolgens wordt het mengsel enige tijd op een hoge temperatuur\ngehouden, waarbij de crosslinks worden gevormd. Alleen onverzadigde\npolymeren kunnen met zwavel crosslinks vormen.\nDe vorming van crosslinks is in figuur 3 schematisch weergegeven.\nfiguur 3\nIn de eerste stap van het reactiemechanisme van de vorming van\ncrosslinks wordt een C–H-binding op C1 verbroken. Hierbij wordt een\nH• radicaal afgesplitst zodat op C1 een ongepaard elektron overblijft.\nVan het in het polymeer gevormde radicaal bestaan twee grensstructuren.\nBeide grensstructuren zijn op de uitwerkbijlage onvolledig weergegeven.",
+      "question_text": "Maak op de uitwerkbijlage de beide grensstructuren van het in het\npolymeer gevormde radicaal compleet.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2022-1/fig-p07-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2022-1/worksheet-q13.png",
+      "rubric": [
+        {
+          "criterion": "per juiste structuur 1",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "per juiste structuur 1\nOpmerking\nAls een minteken is genoteerd in plaats van de radicaal-stip, voor deze\nvraag maximaal 1 scorepunt toekennen.\nVraag Antwoord Scores\nNiacine",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2022-1-q14",
+      "exam_id": "vwo-scheikunde-2022-1",
+      "question_number": 14,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "amine",
+        "structuurformule"
+      ],
+      "group_title": "Niacine",
+      "intro_text": "Niacine (vitamine B3) is een vitamine die van belang is voor het\nfunctioneren van een groot deel van de enzymsystemen in het lichaam.\nEr bestaan productieprocessen om niacine uit goedkope fossiele\ngrondstoffen te produceren. In de eerste stap van zo’n proces wordt\npicoline gevormd. In de tweede stap wordt picoline omgezet tot niacine.\nDe structuurformules van picoline en niacine zijn in figuur 1 weergegeven.\nfiguur 1\nIn de eerste stap wordt picoline gemaakt uit propanal, prop-2-enal en\nammoniak. Prop-2-enal is een aldehyde met molecuulformule C3H4O.\nIn deze reactie worden behalve picoline ook water en nog één andere stof\ngevormd.",
+      "question_text": "Geef de vergelijking van deze vorming van picoline. Gebruik\nstructuurformules voor de organische deeltjes.\nNiacine kan ook worden gemaakt op basis van de stof quinolinezuur\nwaarbij wordt gebruikgemaakt van micro-organismen.\nOm de productie van quinolinezuur in het micro-organisme zo hoog\nmogelijk te maken, hebben onderzoekers genetisch gemodificeerde\nmicro-organismen gekweekt. Als gevolg van de modificatie scheiden deze\nmicro-organismen meer quinolinezuur uit.\nIn figuur 2 is deze biosynthese schematisch weergegeven. Binnen de cel\nzijn drie enzymen (P, Q en R) betrokken bij de vorming van quinolinezuur.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2022-1/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "links van de pijl de juiste structuurformule van propanal",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "links van de pijl de juiste structuurformule van prop-2-enal",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "links van de pijl NH3 en rechts van de pijl H2O en H2 en de structuurformule van picoline juist",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de elementbalans juist bij uitsluitend de juiste formules links en rechts van de pijl",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nIndien het volgende antwoord is gegeven: 3\nOpmerking\nAls ammoniak en/of water en/of waterstof met een structuurformule zijn\nweergegeven, dit niet aanrekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2022-1-q15",
+      "exam_id": "vwo-scheikunde-2022-1",
+      "question_number": 15,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "kb"
+      ],
+      "group_title": "Niacine",
+      "intro_text": "figuur 2\nStof Y wordt door enzym Q omgezet tot quinolinezuur. Stof Y reageert\nechter ook snel en zonder hulp van enzymen tot allerlei nevenproducten.\nDe snelheid van iedere enzymatische omzetting in dit proces wordt\nbepaald door de concentratie van het betrokken enzym.\nIn de genetisch gemodificeerde micro-organismen waren de concentraties\nvan de enzymen P, Q en R afwijkend.\nHierbij waren er twee doelstellingen:\n1 zo min mogelijk andere stoffen dan quinolinezuur produceren;\n2 zo veel mogelijk quinolinezuur per tijdseenheid produceren.\nBij een presentatie van het onderzoek gebruikten de onderzoekers een\ntabel waaruit blijkt hoe de concentratie van elk enzym moest veranderen\nom beide doelstellingen te realiseren. Op de uitwerkbijlage is deze tabel\nonvolledig weergegeven.",
+      "question_text": "Zet in de tabel op de uitwerkbijlage achter elk enzym een kruisje in de\njuiste kolom. Elke kolom moet hierbij één kruisje bevatten.\nAlle stoffen in figuur 2 reageren in de molverhouding 1:1. In figuur 2 is ook\naangegeven dat een deel van het gevormde quinolinezuur de cel verlaat.\nBij een van de proeven werd zo een oplossing met daarin 5,5 g\nquinolinezuur verkregen. Het quinolinezuur werd vervolgens door de\nonderzoekers omgezet tot niacine. Hierbij werd 3,8 g niacine gevormd.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2022-1/fig-p10-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2022-1/worksheet-q15.png",
+      "rubric": [
+        {
+          "criterion": "concentratie lager concentratie hoger concentratie veel",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "concentratie lager concentratie hoger concentratie veel\ndan normaal dan normaal hoger dan normaal\nP X\nQ X\nR X\nindien drie rijen juist 2\nindien twee rijen juist 1\nindien één of geen rij(en) juist 0\nVraag Antwoord Scores\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 15 moet indien drie rijen juist 2 indien twee rijen juist 1 indien één of geen rijen juist 0 vervangen worden door: • P hoger en Q veel hoger 1 • R lager 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2022-1-q16",
+      "exam_id": "vwo-scheikunde-2022-1",
+      "question_number": 16,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur"
+      ],
+      "group_title": "Niacine",
+      "intro_text": null,
+      "question_text": "Bereken het rendement van deze omzetting.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste berekening zijn:",
+          "points": 3,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste berekening zijn:\n 3,8 \n \n 123 =\n0,94 ( 94%) =\n 5,5 \n \n 167 \nof\n5,5 - 2\nEr is = 3,29 10 (mol) × quinolinezuur gebruikt.\n167\nHieruit kan maximaal 3,29 10 × - 2  123 = 4,05 (g) niacine worden gevormd.\nHet rendement is 3,8 0,94 ( 94%). =\n4,05 =\n- de molaire massa’s juist (1p)\n- omrekening van de gegeven massa quinolinezuur naar de massa niacine\ndie maximaal kan worden gevormd 1\n- omrekening naar het rendement (1p)\nof\n3,8 - 2 5,5 - 2\nEr is = 3,09 10 (mol) × niacine gevormd uit = 3,29 10 (mol) ×\n123 167\nquinolinezuur.\n3,09 10 × - 2\nHet rendement is - = 0,94 ( 94%). =\n3,29 10 × 2\n- de molaire massa’s juist (1p)\n- berekening van de chemische hoeveelheid van beide stoffen (1p)\n- omrekening naar het rendement (1p)\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2022-1-q17",
+      "exam_id": "vwo-scheikunde-2022-1",
+      "question_number": 17,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "ph",
+        "kz"
+      ],
+      "group_title": "Niacine",
+      "intro_text": "Halverwege de twintigste eeuw is ontdekt dat niacine ook kan worden\ntoegepast als geneesmiddel. Uit onderzoek naar de werking van niacine\nbleek dat het zuurrest-ion van niacine aan een receptoreiwit bindt.\nNiacine is een zwak zuur. In water treedt het evenwicht uit figuur 3 op.\nfiguur 3\nDe pH in de vloeistof rondom het receptoreiwit is zodanig, dat meer dan\n90% van alle niacine-deeltjes voorkomt als zuurrest-ion. De waarde van\nde Kz van niacine bij de heersende omstandigheden is 1,3·10–5.",
+      "question_text": "Bereken de pH waarbij 90% van alle niacine-deeltjes voorkomt als\nzuurrest-ion. Geef de uitkomst in het juiste aantal significante cijfers.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2022-1/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "de evenwichtsvoorwaarde juist, eventueel reeds gedeeltelijk ingevuld",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "- =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "rest van de berekening",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de uitkomst van de pH-berekening gegeven in twee decimalen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\n[H O ][~COO ] + - [~COOH]\nK = 3 of [H O ] + = K\nz [~COOH] 3 z [~COO ] -\n+ - 5 0,10 - 6\n[H O ] 3 = 1,3 10 ×  = 1,4 10 ×\n0,90\npH =- log1,4 10 × - 6 = 5,84\ngebruik van [~COOH] 0,10\n[~COO ] 0,90",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2022-1-q18",
+      "exam_id": "vwo-scheikunde-2022-1",
+      "question_number": 18,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "ph",
+        "h3o+"
+      ],
+      "group_title": "Niacine",
+      "intro_text": null,
+      "question_text": "Leg uit of de pH van de vloeistof rondom het receptoreiwit hoger of lager\nis dan de berekende waarde.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2022-1/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "als de [~COO–] stijgt (ten opzichte van de [~COOH]), dan moet de [H3O+]/[H+] lager zijn",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- Als de [~COO–] stijgt (ten opzichte van de [~COOH]), dan moet de\n[H3O+]/[H+] lager zijn. Dat betekent dat de pH hoger is (dan 5,84).\n-\n- Dan is in de berekening de [~COO ] > 9. Dan is de [H3O+]/[H+] lager\n[~COOH]\ndan 1,4 · 10–6. De pH is dus hoger (dan 5,84).\nOpmerking\nAls een onjuist antwoord op vraag 18 het consequente gevolg is van een\nonjuist antwoord op vraag 17, dit niet aanrekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2022-1-q19",
+      "exam_id": "vwo-scheikunde-2022-1",
+      "question_number": 19,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "base"
+      ],
+      "group_title": "Niacine",
+      "intro_text": "In figuur 4 is een gedeelte van de coderende streng van het menselijk\nDNA weergegeven, beginnend bij de base met nummer 1072.\nDe code voor het receptoreiwit begint bij de base met nummer 1. In het\nweergegeven gedeelte bevindt zich het stopcodon voor het receptoreiwit.\nfiguur 4",
+      "question_text": "Bepaal met behulp van figuur 4 het aantal aminozuureenheden in de\neiwitketen van het receptoreiwit.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "herkenning van het juiste einde van de keten / herkenning van het stopcodon",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente berekening van het aantal aminozuureenheden",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nHet deel tot en met base 1071 codeert voor 1071 = 357 aminozuureenheden.\n3\nIn de weergegeven basen bevindt zich het stopcodon TAA. / In het mRNA\nbevindt zich het stopcodon UAA.\nVóór het stopcodon zijn 18 basen / 6 codons aanwezig, dus het eiwit bevat\n357 + 6 = 363 aminozuureenheden.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2022-1-q20",
+      "exam_id": "vwo-scheikunde-2022-1",
+      "question_number": 20,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "structuurformule",
+        "eiwit"
+      ],
+      "group_title": "Niacine",
+      "intro_text": null,
+      "question_text": "Teken met behulp van figuur 4 de structuurformule van het uiteinde van\nde eiwitketen van het receptoreiwit. Dit gedeelte moet bestaan uit de\nlaatste twee aminozuureenheden.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "de juiste aminozuureenheden afgeleid uit de DNA-code",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de restgroepen consequent juist weergegeven",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de peptidegroep juist weergegeven",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "het begin van het fragment juist weergegeven, bijvoorbeeld met ~, en het einde met een carboxylgroep en de rest van de structuurformule juist",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\n(De laatste twee codons vóór het stopcodon zijn TCT CCT.\nIn het mRNA zijn dit UCU CCU. Deze codons coderen voor serine en\nproline.)\nOpmerking\nAls een onjuist antwoord op vraag 20 het consequente gevolg is van een\nonjuist antwoord op vraag 19, dit niet aanrekenen.\nVraag Antwoord Scores\nEen pleister voor stroom",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2022-1-q21",
+      "exam_id": "vwo-scheikunde-2022-1",
+      "question_number": 21,
+      "subject": "Scheikunde",
+      "topic": "Redox & Elektrochemie",
+      "subtopics": [
+        "elektrode",
+        "brandstofcel"
+      ],
+      "group_title": "Een pleister voor stroom",
+      "intro_text": "Onderzoekers hebben een pleister ontwikkeld die stroom kan opwekken\nals hij op de huid is geplakt. Op de pleister is een brandstofcel\naangebracht. Met de geleverde energie kunnen bijvoorbeeld medische\nsensoren worden gevoed.\nDe elektrodes van de brandstofcel zijn aangebracht op een onderlaag van\neen niet-geleidend polymeer. De vorming van dit polymeer uit de\nmonomeren is in figuur 1 vereenvoudigd weergegeven.\nfiguur 1\nOp de uitwerkbijlage is het mechanisme van een van de stappen in de\nvorming van het polymeer onvolledig weergegeven.",
+      "question_text": "Maak op de uitwerkbijlage het mechanisme compleet.\n- Teken in het omkaderde deel de niet-bindende elektronenparen.\n- Geef in het omkaderde deel met pijlen weer hoe elektronenparen\nworden verplaatst tijdens de reactie.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2022-1/fig-p12-01.png",
+        "/exam-assets/vwo-scheikunde-2022-1/fig-p12-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2022-1/worksheet-q21.png",
+      "rubric": [
+        {
+          "criterion": "de niet-bindende elektronenparen juist",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de pijlen juist",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nOpmerking\nHet volgende antwoord goed rekenen:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2022-1-q22",
+      "exam_id": "vwo-scheikunde-2022-1",
+      "question_number": 22,
+      "subject": "Scheikunde",
+      "topic": "Redox & Elektrochemie",
+      "subtopics": [
+        "halfreactie",
+        "elektrode",
+        "spanning"
+      ],
+      "group_title": "Een pleister voor stroom",
+      "intro_text": "Op de onderlaag zijn poreuze elektrodes aangebracht. Op de negatieve\nelektrodes is het enzym lactaat-oxidase (LOx) aanwezig. Op de positieve\nelektrodes is Ag2O aangebracht.\nIn figuur 2 is schematisch weergegeven welke reacties in de elektrodes\nverlopen.\nfiguur 2\nTijdens lichamelijke inspanning ontstaat in de spieren melkzuur\n(2-hydroxypropaanzuur, C3H6O3). Een deel van het melkzuur wordt met\nhet zweet uitgescheiden. In zweet bevinden zich hierdoor H+-ionen en\nlactaat-ionen (de zuurrest-ionen van melkzuur).\nHet enzym (LOx) maakt de omzetting van de lactaat-ionen naar\nC3H3O3 –-ionen mogelijk.",
+      "question_text": "Geef met behulp van figuur 2 de vergelijkingen van beide halfreacties.\nGebruik molecuulformules voor organische deeltjes.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Ag2O  +  2 H+  +  2 e–    2 Ag  +  H2O",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Ag2O + 2 H+ + 2 e–  2 Ag + H2O\nC3H5O3 -  C3H3O3 - + 2 H+ + 2 e–\nper juiste halfreactie 1\nOpmerkingen\n- Als evenwichtstekens zijn gebruikt in plaats van reactiepijlen, dit niet\naanrekenen.\n- Als de halfreactie van het lactaat-ion (deels) met juiste\nstructuurformules is gegeven, dit niet aanrekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2022-1-q23",
+      "exam_id": "vwo-scheikunde-2022-1",
+      "question_number": 23,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "reactiesnelheid",
+        "katalysator",
+        "k"
+      ],
+      "group_title": "Een pleister voor stroom",
+      "intro_text": "De onderzoekers hebben onderzocht hoe de stroomsterkte I afhangt van\nde concentratie lactaat. In figuur 3 zijn de resultaten van hun metingen\nvereenvoudigd weergegeven.\nfiguur 3\nFiguur 3 kan ook worden gelezen als een diagram waarin de\nreactiesnelheid van de omzetting van lactaat is uitgezet tegen de\nconcentratie lactaat. Men zorgde ervoor dat tijdens het experiment de\nhoeveelheid Ag2O en enzym niet veranderde.",
+      "question_text": "Verklaar dat bij hogere concentraties lactaat de reactiesnelheid minder\ntoeneemt dan bij lagere concentraties.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2022-1/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juist antwoord zijn:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- Bij hogere concentraties is de vorming van een enzymsubstraatcomplex\nde beperkende factor, door verzadiging van het enzym.\n- Het enzym LOx raakt dan verzadigd.\n- Terwijl de concentratie nog toeneemt, heeft het enzym LOx zijn\nmaximale omzettingssnelheid (TOF) al bereikt.\n- De beschikbare plaatsen op het enzym zijn vol.\n- Het enzym / De katalysator is de beperkende stap.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2022-1-q24",
+      "exam_id": "vwo-scheikunde-2022-1",
+      "question_number": 24,
+      "subject": "Scheikunde",
+      "topic": "Redox & Elektrochemie",
+      "subtopics": [
+        "brandstofcel",
+        "spanning"
+      ],
+      "group_title": "Een pleister voor stroom",
+      "intro_text": "In een praktijkproef werd een pleister op de arm van een sporter\nbevestigd. Tijdens lichamelijke inspanning werd gedurende 10 minuten\ngemiddeld een lading van 1,2·10–3 C per seconde getransporteerd.\nEen mol elektronen heeft een lading van 9,65·104 C.",
+      "question_text": "Bereken de massa in gram lactaat (C3H5O3 –) die in die tijd is omgezet.\nNeem aan dat in de brandstofcel geen andere reacties optreden.\nGeef de uitkomst in het juiste aantal significante cijfers.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste berekening zijn:",
+          "points": 4,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste berekening zijn:\n10  60  1,2  10 - 3\n9,65 10 × 4\n 89,1 = 3,3 10 (g) × - 4\n2\nof\nDe getransporteerde lading is 10  60  1,2  10 - 3 = 7,20 10 (C). × - 1\n7,20 10 × - 1\nEr is dan = 7,46 10 (mol) × - 6 elektronen getransporteerd.\n9,65 10 × 4\n7,46 10 × - 6\nDe massa lactaat is dus  89,1 = 3,3 10 (g). × - 4\n2\n- omrekening van de gegeven stroomsterkte naar de getransporteerde\nlading 1\n- omrekening naar de chemische hoeveelheid elektronen (1p)\n- omrekening naar de massa in gram lactaat (1p)\n- de uitkomst van de berekening gegeven in twee significante cijfers (1p)\nOpmerking\nAls een onjuist antwoord op vraag 24 het consequente gevolg is van een\nonjuist antwoord op vraag 22, dit niet aanrekenen.\n5 Aanleveren scores\nVerwerk de scores van de alfabetisch eerste vijf kandidaten per examinator in de\napplicatie Wolf. Cito gebruikt deze gegevens voor de analyse van de examens.\nOm de gegevens voor dit doel met Cito uit te wisselen dient u ze uiterlijk op 25 mei te\naccorderen.\nOok na 25 mei kunt u nog tot en met 8 juni gegevens voor Cito accorderen. Deze\ngegevens worden niet meer meegenomen in de hierboven genoemde analyses, maar\nworden wel meegenomen bij het genereren van de groepsrapportage.\nNa accordering voor Cito kunt u in Wolf de gegevens nog wijzigen om ze vervolgens vrij\nte geven voor het overleg met de externe corrector. Deze optie is relevant als u Wolf\nook gebruikt voor uitwisseling van de gegevens met de externe corrector.\neinde \naanvulling op het correctievoorschrift 2022-1\nscheikunde vwo\nCentraal examen vwo\nTijdvak 1\nCorrectievoorschrift\nAan de secretarissen van het eindexamen van de scholen voor vwo,\nBij het centraal examen scheikunde vwo:\nOp pagina 12, bij vraag 15 moet\nindien drie rijen juist 2\nindien twee rijen juist 1\nindien één of geen rijen juist 0\nvervangen worden door:\n- P hoger en Q veel hoger (1p)\n- R lager (1p)\nIk verzoek u dit bericht door te geven aan de correctoren scheikunde vwo.\nNamens het College voor Toetsen en Examens,\ndrs. P.J.J. Hendrikse,\nvoorzitter\nderde aanvulling op het correctievoorschrift 2022-1\nscheikunde vwo\nCentraal examen vwo\nTijdvak 1\nCorrectievoorschrift\nAan de secretarissen van het eindexamen van de scholen voor vwo,\nBij het centraal examen scheikunde vwo:\nMet deze derde aanvulling op het correctievoorschrift scheikunde vwo, komt de tweede\naanvulling te vervallen die op 20 mei aan de scholen is verstuurd.\nOp pagina 9 van het correctievoorschrift, bij vraag 7 moeten altijd het tweede en derde\nscorepunt worden toegekend, ongeacht of er wel of geen antwoord gegeven is, en\nongeacht het gegeven antwoord.\nToelichting\nDe instructie in vraag 7 dat de kandidaat niets hoeft aan te geven tussen R1 en S1\nheeft geleid tot verwarring.\nNB\na. Als het werk al naar de tweede corrector is gezonden, past de tweede corrector\ndeze aanvulling op het correctievoorschrift toe in zowel de eigen toegekende scores als\nin de door de eerste corrector toegekende scores en meldt deze wijziging aan de eerste\ncorrector. De tweede corrector vermeldt daarbij dat deze late wijziging een gevolg is van\nde aanvulling door het CvTE.\nb. Als eerste en tweede corrector al overeenstemming hebben bereikt over de scores\nvan de kandidaten, past de eerste corrector deze aanvulling op het correctievoorschrift\ntoe en meldt de hierdoor ontstane wijziging in de scores aan de tweede corrector. De\neerste corrector vermeldt daarbij dat deze late wijziging een gevolg is van de aanvulling\ndoor het CvTE.\nc. Als de aanvulling niet is verwerkt in de naar Cito gezonden Wolf-scores, voert Cito\ndezelfde wijziging door die de correctoren op de verzamelstaat doorvoeren. Dit dient om\nde onderzoeksgegevens gelijk te trekken aan de gegevens zoals die, na wijziging, in de\nschooladministratie voorkomen.\nHet CvTE is zich ervan bewust dat dit leidt tot enkele aanvullende handelingen van\nadministratieve aard. Deze extra werkzaamheden zijn in het belang van een goede\nbeoordeling van de kandidaten.\nIk verzoek u dit bericht door te geven aan de correctoren scheikunde vwo.\nNamens het College voor Toetsen en Examens,\ndrs. P.J.J. Hendrikse,\nvoorzitter",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q15: bij vraag 15 moet indien drie rijen juist 2 indien twee rijen juist 1 indien één of geen rijen juist 0 vervangen worden door: • P hoger en Q",
+    "aanvulling aanvulling_2.pdf q7: bij vraag 7 moeten altijd het tweede en derde scorepunt worden toegekend, ongeacht of er wel of geen antwoord gegeven is, en ongeacht het ge"
+  ]
+}

@@ -44,16 +44,26 @@ function prefixExamAssets(exam) {
   };
 }
 
+function compareExamsCanonical(a, b) {
+  return (
+    b.year - a.year ||
+    a.period - b.period ||
+    String(a.subject).localeCompare(String(b.subject), 'nl')
+  );
+}
+
 function generateExamsBundle() {
   const files = fs
     .readdirSync(DATA_DIR)
     .filter((f) => f.endsWith('.json'))
     .sort();
 
-  const exams = files.map((file) => {
-    const raw = fs.readFileSync(path.join(DATA_DIR, file), 'utf8');
-    return prefixExamAssets(JSON.parse(raw));
-  });
+  const exams = files
+    .map((file) => {
+      const raw = fs.readFileSync(path.join(DATA_DIR, file), 'utf8');
+      return prefixExamAssets(JSON.parse(raw));
+    })
+    .sort(compareExamsCanonical);
 
   fs.writeFileSync(
     BUNDLE_PATH,

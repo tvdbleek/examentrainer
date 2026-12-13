@@ -1,0 +1,746 @@
+{
+  "id": "vwo-wiskunde-b-2017-1",
+  "subject": "Wiskunde B",
+  "year": 2017,
+  "period": 1,
+  "title": "VWO Wiskunde B 2017 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 1.5,
+  "max_points": 69,
+  "source_url": "https://archief28.sitearchief.nl/archives/sitearchief/20230828000000/https://www.examenblad.nl/examen/wiskunde-b-vwo/2017/vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-b-2017-1-q01",
+      "exam_id": "vwo-wiskunde-b-2017-1",
+      "question_number": 1,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek"
+      ],
+      "group_title": "Rakende grafieken?",
+      "intro_text": "De functies f en g zijn gegeven door:\nf x ( ) = ln( ) x en\ng x ( ) = 1 ⋅ x 2\n2e",
+      "question_text": "Ga na met exacte berekening of de grafieken van f en g elkaar raken.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er moet gelden f x ( ) = g x ( ) en f ' x ( ) = g' x ( )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "f ' x = ( ) 1 en g' x ( ) = 1 ⋅ x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Uit f ' x ( ) = g' x ( ) volgt x = e ( x = − e voldoet niet)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "f ( e ) = 1 en ( g e ) = 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( ( f e ) = g ( e ) en f ' ( e ) = g' ( e ) , dus) de grafieken van f en g raken elkaar",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "x e\n2 2\nElektrische spanning",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2017-1-q02",
+      "exam_id": "vwo-wiskunde-b-2017-1",
+      "question_number": 2,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "sin",
+        "periode",
+        "amplitude"
+      ],
+      "group_title": "Elektrische spanning",
+      "intro_text": "De spanning op elektriciteitsdraden in het Nederlandse spanningsnet is\neen wisselspanning met formule U t ( ) = 325sin 100 ( π t ). Hierin is U de\nspanning in volt en t de tijd in seconden. De grafiek van deze\nwisselspanning is een sinusoïde met amplitude 325. In de figuur is één\nperiode van de grafiek weergegeven. Ook zijn de lijnen met vergelijking\nU = 230 en U = - 230 getekend.\nDe spanning op het stopcontact schommelt tussen –325 volt en +325 volt.\nToch zegt men in het algemeen dat de spanning op een stopcontact\n230 volt is. Dat komt omdat de zogenaamde effectieve waarde1) van de\nwisselspanning ongeveer 230 volt is.\nfiguur\nU\n(volt)\n230\n0,02\nO t (seconden) t (seconden) t (seconden)\n-230",
+      "question_text": "Bereken hoeveel procent van de tijd de spanning meer dan 230 volt\nvan 0 afwijkt.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2017-1/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vergelijking 230 = 325sin 100 t ( π ) moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Twee tijdstippen binnen één periode zijn bijvoorbeeld 0,0025 en 0,0075",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "⋅ = 25%",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(Vanwege symmetrie is het gevraagde percentage dus 2 25% ⋅ = ) 50% (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Dit geeft 0,0075 - 0,0025 100%\n0,02\nof\n- De vergelijkingen 230 = 325sin 100 t ( π ) en - 230 = 325sin 100 t ( π )\nmoeten worden opgelost 1\n- Beschrijven hoe deze vergelijkingen kunnen worden opgelost (1p)\n- Vier tijdstippen binnen één periode zijn bijvoorbeeld 0,0025; 0,0075;\n0,0125 en 0,0175 1\nDit geeft 0,0075 - 0,0025 100%\n- ⋅ = 25% en\n0,02\n0,0175 - 0,0125 100%\n⋅ = 25% 1\n0,02\n- Het gevraagde percentage is dus 50% (of nauwkeuriger) (1p)\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2017-1-q03",
+      "exam_id": "vwo-wiskunde-b-2017-1",
+      "question_number": 3,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "sin",
+        "periode"
+      ],
+      "group_title": "Elektrische spanning",
+      "intro_text": "De effectieve waarde van de wisselspanning geven we aan met U eff.\nDeze waarde kan worden berekend met de formule:\nT\n2 =  2\nT U ⋅ eff ( U t ( ) ) d t\n0\nHierin is T de periode van de spanning U.\nUitgaande van de gegeven formules kun je met de grafische\nrekenmachine berekenen dat U eff ongeveer 230 volt is.",
+      "question_text": "Bereken U eff in twee decimalen nauwkeurig.\nnoot 1 De effectieve waarde van een wisselspanning is de waarde van een gelijkspanning die\nevenveel vermogen levert als de wisselspanning.\nHet Nederlandse spanningsnet maakt gebruik van drie elektriciteitsdraden\ndie fasedraden worden genoemd: de spanningen U, 1 U en 2 U in deze 3\ndrie draden hebben namelijk een onderling faseverschil. Voor de spanning\nin twee van de drie fasedraden geldt:\nU t 1( ) = 325sin 100 ( π t )\nU ( ) t = 325sin 100 ( π - t 2 π )\n2 3\nVoor woonhuizen wordt doorgaans alleen de eerste fasedraad gebruikt\nmet een bijbehorende effectieve waarde van 230 volt. In fabrieken is voor\nmachines vaak een hogere effectieve waarde dan 230 volt nodig. De\nstroom die hiervoor nodig is, wordt krachtstroom genoemd. Hiervoor wordt\ngebruikgemaakt van twee van de drie fasedraden. De spanning U kracht die\neen machine dan krijgt, is het spanningsverschil tussen de twee\nfasedraden, bijvoorbeeld U 1 - U 2. Dan geldt:",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vergelijking 0,02 ⋅ U eff = ∫ 325sin 100 π t d t moet worden 0 opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 229,81 (volt)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "0,02\n2 ( ( ) ) 2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2017-1-q04",
+      "exam_id": "vwo-wiskunde-b-2017-1",
+      "question_number": 4,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "sin",
+        "cos",
+        "amplitude"
+      ],
+      "group_title": "Elektrische spanning",
+      "intro_text": "U ( ) t = U ( ) t - U ( ) t = 325 sin 100 ( ( π t ) - sin 100 ( π - t 2 π ) )\nkracht 1 2 3",
+      "question_text": "Bereken exact de maximale waarde van U kracht.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "U' ( ) t = 325 100 ( π ⋅ cos 100 ( π t ) − 100 π ⋅ cos 100 ( π t − 2 π ) )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "U' ( ) t = 0 geeft 100 π = t 100 π − t 2 π + k ⋅π (met k geheel) (welke 2 kracht 3 geen oplossingen heeft) of 100 π = − t ( 100 π − t 2 π + ) k ⋅π (met k geheel) 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "t = 1 (of een andere waarde van t waarvoor U maximaal is) (of 300 kracht t = 1 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een toelichting waaruit blijkt dat t = 1 de maximale waarde van 300 U kracht geeft, bijvoorbeeld met een grafiek",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De maximale waarde van U kracht is 325 3 (volt)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "kracht 3\n3\n75\nof\n- sin 100 ( π t ) - sin 100 ( π - t 2 π = )\n3\n 100 π - t (100 π - t 2 π)   100 π + t (100 π -π) t 2 \n2sin  3  ⋅ cos  3  2\n 2   2 \n- Dit is gelijkwaardig met 2sin ( 1 π ⋅ ) cos 100 t ( π -π 1 ) (1p)\n3 3\n- De bijbehorende grafiek is een sinusoïde met amplitude 3 (1p)\n- De maximale waarde van U kracht is 325 3 (volt) (1p)\nVraag Antwoord Scores\nBissectrice en cirkel",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2017-1-q05",
+      "exam_id": "vwo-wiskunde-b-2017-1",
+      "question_number": 5,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "middelpunt"
+      ],
+      "group_title": "Bissectrice en cirkel",
+      "intro_text": "AB is een koorde van een cirkel met middelpunt M. Op deze koorde is\neen gelijkbenige, stomphoekige driehoek ABC getekend met C op de\ncirkel en AC = BC. De raaklijn aan de cirkel in A snijdt lijn BC in punt D.\nZie figuur 1. Deze figuur staat vergroot op de uitwerkbijlage.\nfiguur 1\nB\nC\nM\nD\nA\nEr geldt: lijn AC is bissectrice van hoek BAD.",
+      "question_text": "Bewijs dit.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2017-1/fig-p06-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-b-2017-1/worksheet-q05.png",
+      "rubric": [
+        {
+          "criterion": "∠ CAD = ∠ CBA ; hoek tussen koorde en raaklijn",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "∠ CBA = ∠ CAB ; gelijkbenige driehoek",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus ∠ CAD = ∠ CAB (dus AC is bissectrice van hoek BAD)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2017-1-q06",
+      "exam_id": "vwo-wiskunde-b-2017-1",
+      "question_number": 6,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "sin",
+        "tan"
+      ],
+      "group_title": "Bissectrice en cirkel",
+      "intro_text": "In figuur 2 is de situatie van figuur 1 uitgebreid. Door A, C en D is een\ngestippelde cirkel getekend. Punt E is zo op lijnstuk AB gekozen, dat\nlijnstuk EC de gestippelde cirkel in een punt F snijdt.\nDe lijnstukken AC en DF snijden elkaar in punt G.\nFiguur 2 staat vergroot op de uitwerkbijlage.\nfiguur 2\nB\nC\nF M\nG E\nD\n× ×\nA",
+      "question_text": "Bewijs dat G op de cirkel door A, E en F ligt.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2017-1/fig-p06-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-b-2017-1/worksheet-q06.png",
+      "rubric": [
+        {
+          "criterion": "∠ CAD = ∠ CFD ; constante hoek",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "∠ EFG = 180 °−∠ CFG ; gestrekte hoek",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "∠ CAD = ∠ EAG (vorige vraag), dus ∠ EAG = ∠ CFD = ∠ CFG",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "∠ EAG + ∠ EFG = 180 ° , dus AEFG is een koordenvierhoek (; koordenvierhoek) (en dus ligt G op de cirkel door A, E en F)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- ∠ ACF = ∠ ADF, dus ∠ ACE = ∠ ADF; constante hoek (1p)\n- ∠ AGF = ∠ ADG + ∠ GAD = ∠ ADF + ∠ CAD; buitenhoek driehoek (1p)\n- ∠ CAE = ∠ CAD (vorige vraag) zodat\n∠ AEF = ∠ AEC = 180 °-∠ ACE -∠ CAE = 180 °-∠ ACE -∠ CAD; hoekensom driehoek 1\n- ∠ AGF + ∠ AEF = 180 °, dus AEFG is een koordenvierhoek\n(; koordenvierhoek) (en dus ligt G op de cirkel door A, E en F) 1\nof\n- ∠ ACF = ∠ ADF, dus ∠ ACE = ∠ ADG; constante hoek (1p)\n- ∠ CAD = ∠ CAE, dus ∠ GAD = ∠ CAE (vorige vraag) (1p)\n- ∆ AGD  ∆ AEC; hh, dus ∠ AGD = ∠ AEC (1p)\n- ∠ AGF = 180 °-∠ AGD; gestrekte hoek, dus\n∠ AGF + ∠ AEF = 180 °-∠ AGD + ∠ AEC = 180 °-∠ AGD + ∠ AGD = 180 °,\ndus AEFG is een koordenvierhoek (; koordenvierhoek) (en dus ligt G op\nde cirkel door A, E en F) 1\nVraag Antwoord Scores\nTwee sinusoïden",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2017-1-q07",
+      "exam_id": "vwo-wiskunde-b-2017-1",
+      "question_number": 7,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "sin",
+        "cos",
+        "tan"
+      ],
+      "group_title": "Twee sinusoïden",
+      "intro_text": "De functies f en g zijn gegeven door:\nf x ( ) = 1 sin 2 ( x - 2 π - ) 1 3 en\n2 3 4\ng x ( ) = sin ( x - 2 π )\n3\nIn de figuur zijn de grafieken van f en g weergegeven op het interval\n[0, 2 π. Verder is de lijn getekend met vergelijking x ] = p, met 0 < p < 2 π.\n3 3\nDeze lijn snijdt de grafiek van f in punt A en de grafiek van g in punt B.\nfiguur\ny\nO -- ϖ 2 x\n3\nf\ng\nA\nB\nx p =\nDe lengte van lijnstuk AB is afhankelijk van p. Voor een bepaalde waarde\nvan p is deze lengte maximaal.",
+      "question_text": "Bereken exact voor welke waarde van p de lengte van lijnstuk AB\nmaximaal is.",
+      "max_points": 7,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2017-1/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voor de lengte L van het lijnstuk geldt ( ) L p = f p ( ) − g p ( ) ( = 1 sin 2 ( p − 2 π − ) 1 3 − sin( p − 2 π ) )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "L' p ( ) = cos(2 p − 2 π − ) cos( p − 2 π )",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "L' p = ( ) 0 geeft 2 p − 2 π = p − 2 π + k ⋅π (met k geheel) of 2 3 3 2 p − 2 π = − ( p − 2 π) + k ⋅π (met k geheel) 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft p = k ⋅π (met k geheel) of 2 p = 4 π + k ⋅π (met k geheel) 2",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: p = 4 π (en de andere oplossingen voldoen niet)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 3 4 3\n3 3\n3 3\n9 3\n9\nof\n- Voor de gevraagde waarde van p geldt f ' p ( ) = g' p ( ) (1p)\n- f ' p ( ) = cos(2 p - 2 π ) (1p)\n3\n- g' p ( ) = cos( p - 2 π ) (1p)\n3\n- f ' p ( ) = g' p ( ) geeft 2 p - 2 π = p - 2 π + k ⋅π (met k geheel) of 2\n3 3\n2 p - 2 π = - ( p - 2 π) + k ⋅π (met k geheel) 2 1\n3 3\n- Dit geeft p = k ⋅π (met k geheel) of 2 p = 4 π + k ⋅π (met k geheel) 2 (2p)\n9 3\n- Het antwoord: p = 4 π (en de andere oplossingen voldoen niet) (1p)\n9\nof\nVraag Antwoord Scores\n- Voor de lengte L van het lijnstuk geldt ( ) L p = f p ( ) - g p ( )\n( = 1 sin 2 ( p - 2 π - ) 1 3 - sin( p - 2 π ) ) 1\n2 3 4 3\n- L p ( ) = 1 ( sin(2 ) cos p ⋅ ( 2 π - ) cos(2 ) sin p ⋅ ( 2 π ) ) - 1 3 -\n2 3 3 4\n( sin( )cos p ( 2 π - ) cos( )sin p ( 2 π ) ) = - 1 sin(2 ) p - 1 3 cos(2 ) ⋅ p - 1 3 +\n3 3 4 4 4\n1 sin( ) p + 1 3 cos( ) ⋅ p 1\n2 2\n- L' p ( ) = - 1 cos(2 ) p + 1 3 sin(2 ) ⋅ p + 1 cos( ) p - 1 3 sin( ) ⋅ p (1p)\n2 2 2 2\n- 1 (cos( ) p - cos(2 )) p + 1 3(sin(2 ) p - sin( )) p = 0, dus\n2 2\n1 ( - 2sin 1 ( 1 p ) ⋅ sin ( - 1 p ) ) + 1 3 2sin ( ( 1 p ) ⋅ cos 1 ( 1 p ) ) = 0 1\n2 2 2 2 2 2\n- sin ( 1 p ) ⋅ sin 1 ( 1 p ) + 3 sin ⋅ ( 1 p ) ⋅ cos 1 ( 1 p ) = 0, dus sin ( 1 p = ) 0 of\n2 2 2 2 2\nsin 1 ( 1 p ) + 3 cos 1 ⋅ ( 1 p ) = 0; uit sin ( 1 p = ) 0 volgt p = k ⋅π (met 2\n2 2 2\nk geheel) 1\n- Uit sin 1 ( 1 p ) + 3 cos 1 ⋅ ( 1 p ) = 0 volgt tan 1 ( 1 p = - ) 3, dus\n2 2 2\np = -π + 2 k ⋅π (met k geheel) 2 1\n9 3\n- Het antwoord: p = 4 π (en de andere oplossingen voldoen niet) (1p)\n9\nOpmerkingen\n- Als de kandidaat niet expliciet met p heeft gewerkt (maar bijvoorbeeld\nmet x), hiervoor geen scorepunten in mindering brengen.\n- Als bij het eerste of het tweede antwoordalternatief alleen\n2 p - 2 π = p - 2 π + k ⋅π wordt opgelost, met als conclusie 2\n3 3\n‘geen oplossingen’, voor deze vraag maximaal 4 scorepunten\ntoekennen.\n- Als bij het derde antwoordalternatief alleen sin ( 1 p = ) 0 wordt\n2\nopgelost, met als conclusie ‘geen oplossingen’, voor deze vraag\nmaximaal 4 scorepunten toekennen.\nVraag Antwoord Scores\nSinus en parabool",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2017-1-q08",
+      "exam_id": "vwo-wiskunde-b-2017-1",
+      "question_number": 8,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "domein"
+      ],
+      "group_title": "Sinus en parabool",
+      "intro_text": "Op het domein [0, ] π is de functie f gegeven door:\nf x ( ) = 3sin( ) x - 2sin ( ) 2 x\nDe grafiek van f snijdt de x-as in de punten (0, 0) en (, 0) π. Zie figuur 1.\nfiguur 1\ny\nf\nA P B\ny = 1\nO ϖ x\nDe lijn met vergelijking y = raakt de grafiek van f in het punt P( 1 1 2, 1 π ).\nDeze lijn heeft nog twee andere punten met de grafiek van f\ngemeenschappelijk.",
+      "question_text": "Bereken exact de afstand tussen deze twee andere punten.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2017-1/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "3sin( ) x − 2sin ( ) 2 x = 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking op exacte wijze kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "sin( ) x = 1 (sin( ) x = hoort bij P) 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De x-coördinaten van de twee andere punten zijn x = 1 π en x = 5 π",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 2 3 π",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2\n6 6",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2017-1-q09",
+      "exam_id": "vwo-wiskunde-b-2017-1",
+      "question_number": 9,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek"
+      ],
+      "group_title": "Sinus en parabool",
+      "intro_text": "V is het gebied dat wordt ingesloten door de x-as en de grafiek van f.\nZie figuur 2.\nfiguur 2\ny\nf\nV\nO ϖ x",
+      "question_text": "Bereken exact de oppervlakte van V.\nIn figuur 3 is opnieuw de grafiek van f getekend. Ook is de parabool door\n(0, 0) getekend die de grafiek is van een functie g die is gegeven door:",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2017-1/fig-p08-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De oppervlakte is ∫ f x ( ) d x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Uit cos(2 ) x = − 1 2sin ( ) 2 x volgt − 2sin ( ) 2 x = cos(2 ) 1 x −, dus f x ( ) = 3sin( ) x + cos(2 ) 1 x −",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oppervlakte is ∫ (3sin( ) x + cos(2 ) 1) d x − x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een primitieve van 3sin( ) x + cos(2 ) 1 x − is − 3cos( ) x + 1 sin(2 ) x − x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oppervlakte is 6 −π",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "π\n0\nπ\n0\n2\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2017-1-q10",
+      "exam_id": "vwo-wiskunde-b-2017-1",
+      "question_number": 10,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "sin",
+        "cos",
+        "tan"
+      ],
+      "group_title": "Sinus en parabool",
+      "intro_text": "g x ( ) = ax 2 + bx, waarbij a en b constanten zijn.\nDeze constanten zijn zo gekozen dat:\n- het punt (, 0) π op de parabool ligt én\n- de grafiek van f en de parabool in het punt (0, 0) dezelfde helling\nhebben én\n- de grafiek van f en de parabool in het punt (, 0) π dezelfde helling\nhebben.\nfiguur 3\ny\ng\nf\nO ϖ x",
+      "question_text": "Bereken exact de waarden van a en b.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2017-1/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "f ′ ( ) x = 3cos( ) x − 4sin( )cos( ) x x",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "g x ′ ( ) = 2 ax + b",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "g ′ (0) = f ′ (0) geeft b = 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "g π = ( ) 0 en b = 3 geeft aπ + π = 2 3 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt a = − 3 (of een gelijkwaardige uitdrukking)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "π\nof\n- f ′ ( ) x = 3cos( ) x - 4sin( )cos( ) x x (2p)\n- g x ′ ( ) = 2 ax + b (1p)\n- g ′ (0) = f ′ (0) geeft b = 3 (1p)\n- g ′ π = ( ) f ′ π en ( ) b = 3 geeft 2 aπ + 3 = - (of 3 g ′ 2( 1 π = ) 0 geeft aπ + 3 = 0 ) (1p)\n- Hieruit volgt a = - 3 (of een gelijkwaardige uitdrukking) (1p)\nπ\nof\n- f ′ ( ) x = 3cos( ) x - 4sin( )cos( ) x x (2p)\n- g x ′ ( ) = 2 ax + b (1p)\n- g π = ( ) 0 geeft b = -π a (1p)\n- g ′ π = ( ) f ′ π en b ( ) = -π geeft a aπ = - 3 (1p)\n- Hieruit volgt a = - 3 (of een gelijkwaardige uitdrukking) en b = 3 (1p)\nπ\nof\n- f ′ ( ) x = 3cos( ) x - 4sin( )cos( ) x x (2p)\n- g π = ( ) 0 geeft g x ( ) = ax x ( -π = ) ax 2 -π, dus b a x = -π (of a x = - b\ntop 2 a\ngeeft b = -π) a 1\n- g x ′ ( ) = 2 ax -π a (1p)\n- g ′ (0) = f ′ (0) geeft -π = a 3 (1p)\n- Hieruit volgt a = - 3 (of een gelijkwaardige uitdrukking) en b = 3 (1p)\nπ\nOpmerkingen\n- Omdat gegeven is dat er waarden van a en b bestaan waarvoor aan de\ndrie voorwaarden is voldaan, hoeft na berekening van deze waarden uit\ntwee van de drie voorwaarden de derde voorwaarde niet gecontroleerd\nte worden.\n- Als een kandidaat bij het differentiëren de kettingregel niet of niet\ncorrect heeft toegepast, voor deze vraag maximaal 4 scorepunten\ntoekennen.\nVraag Antwoord Scores\nBrandwerendheid van een deur",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2017-1-q11",
+      "exam_id": "vwo-wiskunde-b-2017-1",
+      "question_number": 11,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "bereik"
+      ],
+      "group_title": "Brandwerendheid van een deur",
+      "intro_text": "De (lucht)temperatuur tijdens een bepaald soort natuurlijke brand kan\nworden beschreven met het volgende model:\n- ln ( ) 6ln( ) 9 2 t + t -\nT nat( ) t = 20 + 1050 e ⋅\nHierin is T nat de temperatuur in °C en t de tijd in minuten vanaf het begin\nvan de brand. De bijbehorende grafiek is weergegeven in figuur 1.\nfiguur 1 natuurlijke brand\ntemperatuur 1200\n(ºC)\nTnat\n800\n400\n0\n0 20 40 60 80 100\ntijd (minuten)\nIn de figuur is te zien dat de temperatuur bij deze natuurlijke brand een\nmaximum bereikt.",
+      "question_text": "Bereken exact deze maximale temperatuur.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2017-1/fig-p10-01.png",
+        "/exam-assets/vwo-wiskunde-b-2017-1/fig-p10-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "T' nat ( ) t = 1050 e ⋅ ⋅  + ",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "T' nat( ) t = 0 geeft + = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft ln( ) t = 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De maximale temperatuur is 20 1050 + ⋅ e 0 = 1070 (ºC)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "- ln ( ) 6ln( ) 9 2 t + t -  - 2ln( ) t 6 \n t t \n- 2ln( ) t 6\nt t\nof\n- (ln( ) 3) t - 2\n- De herleiding tot 20 1050 e + ⋅ (2p)\n- Dit is maximaal als - (ln( ) t - 3) 2 maximaal is (1p)\n- Dat is het geval als ln( ) t = 3 (1p)\n- De maximale temperatuur is 20 1050 + ⋅ e 0 = 1070 (ºC) (1p)\nof\n- T is maximaal als - ln ( ) 2 t + 6ln( ) t - 9 (2p)\nnat maximaal is\nd ( 2 ) - 2ln( ) t 6\n- - ln ( ) t + 6ln( ) t - 9 = + (1p)\nd t t t\n- 2ln( ) t 6\n- + = 0 geeft ln( ) t = 3 (1p)\nt t\n- De maximale temperatuur is 20 1050 + ⋅ e 0 = 1070 (ºC) (1p)\nOpmerking\nAls in het eerste antwoordalternatief voor T' nat( ) t de uitdrukking\n- ln ( ) 6ln( ) 9 2 t + t -  6 \n1050 ⋅ e ⋅-  2ln( ) t +  wordt gegeven, dan één van de twee\n t \nscorepunten voor de afgeleide functie toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2017-1-q12",
+      "exam_id": "vwo-wiskunde-b-2017-1",
+      "question_number": 12,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "grafiek",
+        "bereik"
+      ],
+      "group_title": "Brandwerendheid van een deur",
+      "intro_text": "Deuren worden getest op hun brandwerendheid door ze in een\nlaboratorium aan een brand bloot te stellen.\nDe temperatuur tijdens zo’n laboratoriumbrand verloopt anders dan bij\nde natuurlijke brand, namelijk volgens de formule:\nT lab( ) t = 20 + 345 log(8 ⋅ t + 1)\nHierin is T lab de temperatuur in °C en t de tijd in minuten vanaf het begin\nvan de brand. De bijbehorende grafiek is weergegeven in figuur 2.\nfiguur 2 laboratoriumbrand\ntemperatuur\n(ºC) Tlab\n800\n400\n300 ºC\n(0,69; 300)\n0 0 20 30 40 60 80\ntijd (minuten)\nTemperaturen onder de 300 °C leveren geen blijvende schade aan de\ndeur op. Pas vanaf een temperatuur van 300 °C heeft een deur onder de\nbrand te lijden. Het tijdstip t waarop deze temperatuur bij de\nlaboratoriumbrand wordt bereikt, is afgerond op twee decimalen 0,69. Zie\nfiguur 2.",
+      "question_text": "Bereken algebraïsch het tijdstip t waarop de temperatuur bij de\nlaboratoriumbrand de waarde 300 °C bereikt. Rond je antwoord af op drie\ndecimalen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vergelijking 20 + 345 log(8 ⋅ t + 1) = 300 moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "log(8 t + 1) = 280 (of 0,8116)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: t ≈ 0,685 (minuten)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Vraag Antwoord Scores",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "345\n8 t + = 1 10 345 280 (of 6,4803) 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2017-1-q13",
+      "exam_id": "vwo-wiskunde-b-2017-1",
+      "question_number": 13,
+      "subject": "Wiskunde B",
+      "topic": "Integraalrekening",
+      "subtopics": [
+        "integraal",
+        "oppervlakte"
+      ],
+      "group_title": "Brandwerendheid van een deur",
+      "intro_text": "In de rest van deze opgave bekijken we een deur die wordt blootgesteld\naan een laboratoriumbrand. Deze deur blijkt precies 30 minuten stand te\nhouden. Men vraagt zich af hoe berekend kan worden of zo’n deur tijdens\nde natuurlijke brand óók 30 minuten standhoudt.\nIn figuur 3 is het vlakdeel grijs gemaakt dat wordt ingesloten door de\ngrafiek van T lab, de horizontale lijn met vergelijking T = 300 en de\nverticale lijn met vergelijking t = 30.\nfiguur 3 laboratoriumbrand\ntemperatuur\n(ºC) Tlab\n800\n400\n300 ºC\n(0,69; 300)\n0 0 20 30 40 60 80\ntijd (minuten)\nDe Amerikaan Simon Ingber deed in 1928 de volgende veronderstelling:\nDe deur bezwijkt tijdens de natuurlijke brand op dát tijdstip bt, waarvoor\ngeldt dat de oppervlakte tussen de grafiek van T nat, de horizontale lijn met\nvergelijking T = 300 en de verticale lijn met vergelijking t = t b gelijk is aan\nde oppervlakte van het grijze vlakdeel in figuur 3.",
+      "question_text": "Onderzoek of volgens de veronderstelling van Ingber de deur tijdens de\nnatuurlijke brand minstens 30 minuten standhoudt.",
+      "max_points": 7,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2017-1/fig-p11-02.png",
+        "/exam-assets/vwo-wiskunde-b-2017-1/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De oppervlakte van het grijze vlakdeel in figuur 3 is 30 ∫ ( 20 + 345 log(8 ⋅ t + 1) − 300 d ) t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Deze oppervlakte is (ongeveer) 11 929",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe de vergelijking T nat( ) t = 300 kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft t ≈ 6,36 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oppervlakte bij de natuurlijke brand is 30 2 ∫ (20 1050 e + ⋅ − ln ( ) 6ln( ) 9 t + t − − 300)d t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Deze oppervlakte is (ongeveer) 14 242",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(14 242 > 11929 , dus) de deur houdt tijdens de natuurlijke brand niet minstens 30 minuten stand",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "0,69\n6,36\nof\n- De oppervlakte van het grijze vlakdeel in figuur 3 is\n30\n∫ ( 20 + 345 log(8 ⋅ t + 1) - 300 d ) t 1\n0,69\n- Deze oppervlakte is (ongeveer) 11 929 (1p)\n- Beschrijven hoe de vergelijking T nat( ) t = 300 kan worden opgelost (1p)\n- Dit geeft t ≈ 6,36 (of nauwkeuriger) (1p)\n- Beschrijven hoe de vergelijking\nx 2\n∫ (20 1050 e + ⋅ - ln ( ) 6ln( ) 9 t + t - - 300)d t = 11 929 kan worden opgelost 1\n6,36\n- Dit geeft x ≈ 26 (1p)\n- ( 26 < 30, dus) de deur houdt tijdens de natuurlijke brand niet minstens\n30 minuten stand 1\nOpmerkingen\n- In plaats van de ondergrens 0,69 van de eerste integraal mag ook de\nnauwkeuriger waarde gebruikt worden die in de vorige vraag is\nberekend.\n- Als in één of beide integralen de term 300 is vergeten, voor deze vraag\nmaximaal 6 scorepunten toekennen.\nVraag Antwoord Scores\nParallellogram met verlengde diagonaal",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2017-1-q14",
+      "exam_id": "vwo-wiskunde-b-2017-1",
+      "question_number": 14,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "snijpunt"
+      ],
+      "group_title": "Parallellogram met verlengde diagonaal",
+      "intro_text": "Gegeven is parallellogram ABCD. Punt E ligt op het verlengde van\ndiagonaal AC zodanig dat CE=AC. Zie de figuur, die ook staat afgebeeld\nop de uitwerkbijlage.\nfiguur\nE\nC\nD\nB\nA\nPunt C is het snijpunt van de zwaartelijnen van driehoek DBE.",
+      "question_text": "Bewijs dit.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2017-1/fig-p12-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-b-2017-1/worksheet-q14.png",
+      "rubric": [
+        {
+          "criterion": "AC deelt BD middendoor; parallellogram",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Noem het snijpunt van AC en BD punt S, dan is lijn ES een zwaartelijn van driehoek DBE (; zwaartelijn driehoek)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "BD deelt AC middendoor (dus CS = 1 2 ·CA = 1 2 ·CE)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "C ligt op zwaartelijn ES met EC : CS = 2 : 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "C is dus het snijpunt van de zwaartelijnen van driehoek DBE (want er is maar één punt Z op ES met EZ : CZ = 2 : 1) (; zwaartelijnen driehoek)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- AC deelt DB middendoor; parallellogram (1p)\n- C ligt op zwaartelijn EA van driehoek DBE (; zwaartelijn driehoek) (1p)\n- Noem het snijpunt van BC en DE punt T, dan geldt\n∠ ADE = ∠ CTE; parallellogram, F-hoeken en ∠ DEA = ∠ TEC, dus\n∆ ADE  ∆ CTE; hh 1\n- C is het midden van AE, dus T is het midden van DE en dus ligt C op\nzwaartelijn BT van driehoek DBE (; zwaartelijn driehoek) 1\n- C is dus het snijpunt van de zwaartelijnen van driehoek DBE\n(; zwaartelijnen driehoek) 1\nof\n- Noem het snijpunt van CD en BE punt P (1p)\n- Dan geldt ∠ ABE = ∠ CPE en ∠ BAE = ∠ PCE; parallellogram, F-\nhoeken, dus ∆ ABE  ∆ CPE; hh 1\n- C is het midden van AE, dus P is het midden van BE en dus ligt C op\nzwaartelijn DP van driehoek DBE (; zwaartelijn driehoek) 1\n- Uit eenzelfde redenering met het punt Q, het snijpunt van BC en DE,\nvolgt dat C op zwaartelijn BQ van driehoek DBE ligt 1\n- C is dus het snijpunt van de zwaartelijnen van driehoek DBE\n(; zwaartelijnen driehoek) 1\n5 Aanleveren scores\nVerwerk de scores van de alfabetisch eerste vijf kandidaten per examinator in de\napplicatie Wolf. Accordeer deze gegevens voor Cito uiterlijk op 23 mei.\nOok na 23 mei kunt u nog tot 14 juni gegevens voor Cito accorderen. Alle gegevens die\nvóór 14 juni zijn geaccordeerd, worden meegenomen bij het genereren van de\ngroepsrapportage.\nNa accordering voor Cito kunt u in de webbased versie van Wolf de gegevens nog\nwijzigen om ze vervolgens vrij te geven voor het overleg met de externe corrector.\nDeze optie is relevant als u Wolf ook gebruikt voor uitwisseling van de gegevens met de\nexterne corrector.\ntweede tijdvak\nOok in het tweede tijdvak wordt de normering mede gebaseerd op door kandidaten\nbehaalde scores. Wissel te zijner tijd ook voor al uw tweede-tijdvak-kandidaten de\nscores uit met Cito via Wolf. Dit geldt niet voor de aangewezen vakken.\neinde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": null
+}

@@ -1,0 +1,1149 @@
+{
+  "id": "vwo-natuurkunde-2026-2",
+  "subject": "Natuurkunde",
+  "year": 2026,
+  "period": 2,
+  "title": "VWO Natuurkunde 2026 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 2.1,
+  "max_points": 73,
+  "source_url": "https://www.examenblad.nl/2026/vwo/vakken/exacte-vakken/natuurkunde-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-natuurkunde-2026-2-q01",
+      "exam_id": "vwo-natuurkunde-2026-2",
+      "question_number": 1,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "verval",
+        "kern",
+        "bèta"
+      ],
+      "group_title": "Lost and found",
+      "intro_text": "Bij een Australisch mijnbouwbedrijf gebruikt men in een sensor voor\nbodemonderzoek een capsule met radioactief cesium-137.\nCesium-137 kan op verschillende manieren vervallen naar een stabiele\ndochterkern. In figuur 1 zijn de twee meest voorkomende vervalprocessen\nweergegeven.\nfiguur 1",
+      "question_text": "Leg uit welk element in figuur 1 bedoeld wordt met X.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2026-2/fig-p02-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2026-2/worksheet-q01.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat bij bèta-min-verval het atoomnummer met 1 toeneemt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n 137 Cs  137 Ba + 0 e \n55 56 - 1\nBij het verval van Cs-137 naar X wordt een bèta-min-deeltje uitgezonden.\nHet atoomnummer neemt dus met 1 toe van 55 naar 56. Dit is het\natoomnummer van het element barium.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-2-q02",
+      "exam_id": "vwo-natuurkunde-2026-2",
+      "question_number": 2,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "halveringstijd",
+        "activiteit"
+      ],
+      "group_title": "Lost and found",
+      "intro_text": "De capsule moet vervangen worden zodra de activiteit van het cesium\nmet 30% is afgenomen.",
+      "question_text": "Bepaal na hoeveel jaar de cesiumcapsule vervangen moet worden.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2026-2/fig-p02-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2026-2/worksheet-q02.png",
+      "rubric": [
+        {
+          "criterion": "gebruik van A = A  met t = 30 y",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat A = 0,70",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: t = 15 (j)\nvoorbeeld van een antwoord:\nWanneer de capsule vervangen wordt heeft deze nog 100% - 30% = 70%\nvan de oorspronkelijke activiteit. Uit figuur 1 / Binas-tabel 25A /\nScienceData-tabel 1.11 volgt dat de halveringstijd van Cs-137 gelijk is aan\n30 jaar.\n1 t t / 12 A  1  t /30\nA  \nEr geldt A = 0  , dus = 0,70 = .\n 2  A 0  2 \nt  1 log(0,70)\nHieruit volgt: log(0,70) = × log = t 30 × = 15 (j).\n30 2 log( ) 1\n2\n1  t t / 12\n0   12\n 2 \nA\n0\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-2-q03",
+      "exam_id": "vwo-natuurkunde-2026-2",
+      "question_number": 3,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "straling",
+        "verval",
+        "foton"
+      ],
+      "group_title": "Lost and found",
+      "intro_text": "Om de capsule te vervangen wordt de sensor naar een onderhoudslocatie\ngebracht. In januari 2023 ontdekten werknemers van het mijnbouwbedrijf\ndat ergens langs een 1400 km lange route een capsule was zoekgeraakt.\nDe Australische overheid was bang dat iemand de capsule langs de weg\nzou vinden, en deze zonder na te denken in zijn of haar broekzak zou\nsteken.\nDe wand van de capsule absorbeert alle bètastraling, maar laat de\ngammastraling ten gevolge van vervalproces (1b) uit figuur 1 grotendeels\ndoor. Deze gammastraling kan leiden tot schade aan menselijk weefsel.\nEen gemiddelde persoon heeft een massa van 74 kg. Op 1,0 m afstand\nvan de capsule absorbeert deze persoon per uur 3·1012 fotonen van\n662 keV. Tabel 1 geeft dosisequivalenten van verschillende röntgenfoto’s.\ntabel 1\nequivalente dosis per foto\ngebit 5 µSv\nhart en longen 70 µSv\nonderrug 0,6 mSv\nIn de Australische media werd beweerd dat het dosisequivalent dat een\npersoon op 1 meter van de capsule in 1 uur zou ontvangen, overeenkomt\nmet het dosisequivalent van zeven röntgenfoto’s.",
+      "question_text": "Leg met een berekening uit met welk type röntgenfoto in tabel 1 het\ndosisequivalent in deze bewering is vergeleken.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2026-2/fig-p03-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2026-2/worksheet-q03.png",
+      "rubric": [
+        {
+          "criterion": "gebruik van H = w D R en D =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat E = N E ×",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening van H",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nHet dosisequivalent ten gevolge van de straling van de capsule is\nE\nH = w D R = w R. (De weegfactor wR van gammastraling is 1.)\nm\nDe geabsorbeerde stralingsenergie in een uur is\nE = × = 3 10 × 12 × 662 10 × 3 × 1,60 10 × - 19 = 0,32 J.\nN E\nDaarmee is het dosisequivalent in een uur\n0,32 - 3\nH =× 1 = 4,3 10 × Sv = 4,3 mSv.\n74\nDit komt overeen met zeven keer het dosisequivalent ten gevolge van een\nröntgenfoto van de onderrug.\nE\nm",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-2-q04",
+      "exam_id": "vwo-natuurkunde-2026-2",
+      "question_number": 4,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "straling",
+        "verval",
+        "activiteit"
+      ],
+      "group_title": "Lost and found",
+      "intro_text": "Er werd een zoekactie gestart waarbij een auto met een stralingsdetector\nlangs de route reed. Zie figuur 2. Deze figuur is niet op schaal getekend.\nfiguur 2\nDe activiteit van het cesium in de capsule is 19 GBq. Vervalproces (1b)\nkomt voor bij 85% van alle cesium-137-kernen die vervallen. De wand van\nde capsule laat 96% van de gammastraling door. De oppervlakte van de\ndetector is 6,3 cm². Voor een bruikbaar signaal moeten er per seconde\nminimaal 2,0×103 gammafotonen op dit oppervlak vallen.",
+      "question_text": "Bereken de maximale afstand waarop de capsule nog gedetecteerd kan\nworden.\nDe capsule is gevonden in de berm op twee meter van de weg. Uit een\nrekenmodel blijkt dat passerende automobilisten weinig gevaar hebben\nondervonden van de straling uit de capsule. Het model berekent het\ndosisequivalent dat een persoon per seconde ontvangt op verschillende\nposities x langs de weg. Op de uitwerkbijlage staat een grafiek met het\nresultaat van die berekening. Op x = 0 bevindt de auto zich het dichtst bij\nde capsule.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2026-2/fig-p03-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "correct toepassen van de factoren 0,85 en 0,96",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat het aantal fotonen per s per m² evenredig is met",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat het aantal fotonen dat op de detector valt evenredig is met de oppervlakte van de detector",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: r = 20 m\nvoorbeeld van een antwoord:\nEr komen per seconde 19 10 × 9 × 0,85 0,96 × = 15,5 10 × 9 gammafotonen uit de\ncapsule. Deze fotonen worden in alle richtingen verspreid, dus op een\nafstand r is het aantal fotonen dat per seconde door een vierkante meter\n15,5 10 × 9\ngaat gelijk aan. Op het detectoroppervlak van 6,3 cm² komen per\n4 r  2\n15,5 10 × 9 9,77 10 × 6\nseconde × 6,3 10 × - 4 = fotonen terecht.\n4π r 2 4π r 2\nEr moeten minimaal 2,0×103 fotonen op het detectoroppervlak vallen.\n9,77 10 × 6 9,77 10 × 6\nHieruit volgt 2,0 10 × 3 =  r = = 20 m.\n4π r 2 4π 2,0 10 × × 3\n1\nr 2\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-2-q05",
+      "exam_id": "vwo-natuurkunde-2026-2",
+      "question_number": 5,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid"
+      ],
+      "group_title": "Lost and found",
+      "intro_text": "Neem aan dat een automobilist de capsule passeert met een constante\nsnelheid van 90 km h- 1.",
+      "question_text": "Bepaal met behulp van de figuur op de uitwerkbijlage het extra\ndosisequivalent dat de automobilist op het weergegeven traject\nondervindt. Noteer je antwoord in één significant cijfer.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2026-2/worksheet-q05.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat H = gemiddelde dosisequivalent per seconde × t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "schatten van het gemiddelde dosisequivalent per seconde",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van s = vt , met v constant",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling en significantie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: H = 0,05 μSv ( 0,04 μSv  H  0,06 μSv )\nvoorbeelden van een antwoord:\nmethode 1\nHet gemiddelde dosisequivalent per seconde is in het weergegeven traject\n0,03 µSv s- 1. De automobilist rijdt met een constante snelheid van\n- 1 - 1 s  x 40\n90 km h = 25 ms en doet t = = = = 1,6 s over het traject. Het\nv v 25\nextra dosisequivalent is H = 0,03 1,6 × = 0,048 μSv. Afronden op 1\nsignificant cijfer geeft H = 0,05 μSv.\nVraag Antwoord Scores\nmethode 2\nDe horizontale as kan worden omgezet in een tijd-as, waarbij iedere\nverplaatsing van 5 m langs de as overeenkomt met een tijdsduur\n x 5,0\n= t = = 0,20 s.\nv gem (90 / 3,6)\nHet oppervlak onder de grafiek geeft dan het totale extra dosisequivalent.\nEr liggen 23 hokjes onder de grafiek, waarbij ieder hokje overeenkomt met\neen extra dosisequivalent van 0,01μSvs - × 1 0,20 s = 0,002 μSv. Het totale\nextra dosisequivalent is 23 0,002 × = 0,046 μSv. Afronden op 1 significant\ncijfer geeft H = 0,05 μSv.\n- inzicht dat de horizontale as omgerekend kan worden naar een tijd-as\nen dat H dan overeenkomt met de oppervlakte onder de grafiek 1\n- toepassen van een juiste methode om de oppervlakte onder de grafiek te\nbepalen 1\n x\n- gebruik van v gem = (1p)\nt\n- completeren van de bepaling en significantie (1p)\nVraag Antwoord Scores\nSporen op Phobos",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-2-q06",
+      "exam_id": "vwo-natuurkunde-2026-2",
+      "question_number": 6,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "versnelling"
+      ],
+      "group_title": "Sporen op Phobos",
+      "intro_text": "In 1977 maakte de ruimtesonde Viking 1 een foto van Phobos. Zie\nfiguur 1. Phobos is een maan van de planeet Mars.\nIn tabel 1 staan de gegevens over Phobos die bij deze opgave gebruikt\nmoeten worden.\nfiguur 1 tabel 1\ngemiddelde straal (R) 1,11×104 m\nomtrek 6,9×104 m\nvalversnelling (g) 5,7×10- 3 m s- 2\nmassa (M) 1,07×1016 kg\nIn figuur 1 zijn een grote inslagkrater en lange sporen over het oppervlak\nte zien. Over het ontstaan van de sporen zijn verschillende hypotheses\nopgesteld. Een daarvan luidt dat er rotsblokken werden weggeslingerd\ntijdens de inslag waardoor de krater ontstond. Deze rotsblokken kwamen\nmet een snelheid in het gebied buiten de krater neer en werden na het\nneerkomen langzaam afgeremd door de schuifwrijvingskracht. Daarbij\nwerden de sporen over het oppervlak van Phobos getrokken.\nModel 1\nMen onderzoekt deze hypothese eerst met een eenvoudig model. Daarin\nwordt de kromming van het oppervlak van Phobos verwaarloosd. In het\nmodel gelden de volgende regels:\n1 Er werken drie krachten op het rotsblok: de zwaartekracht Fz, de\nnormaalkracht FN en de schuifwrijvingskracht Fw.\n2 De schuifwrijvingskracht is gelijk aan F w = 0,25 × F N.\n3 Het rotsblok schuift over een horizontaal vlak, waarbij F N = F z.\nSommige sporen lopen helemaal om Phobos heen. Volgens model 1 komt\neen rotsblok met een beginsnelheid van 14 m s- 1 na precies 1 ronde van\n6,9×104 m tot stilstand.",
+      "question_text": "Toon dit aan.\nDe beginsnelheid van 14 m s- 1 die volgt uit model 1 is groter dan de\nontsnappingssnelheid van een object op Phobos.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2026-2/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van  E k = W",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van E = 1 mv 2 en W = Fs",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat F = 0,25 × mg met g = 5,7 10 × - 3 ms - 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeelden van een antwoord:\nmethode 1\nTen gevolge van de schuifwrijvingskracht neemt de kinetische energie van\nhet rotsblok af. Er geldt  E = W met  E =- ( ) 1 mv 2 en\nk k 2 begin\n W = W w =- ( ) F s w. De schuifwrijvingskracht Fw is gelijk aan\n0,25 × F N = 0,25 × F z = 0,25 × mg.\n E 1 mv 2 2 v 2 × 2\nk 2 begin begin 2 14 4\nHieruit volgt s = = = = = 6,9 10 m ×.\nF 0,25 × mg g 5,7 10 × - 3\nw\nk 2\nw\nmethode 2\nOmdat de schuifwrijvingskracht constant is, is de beweging eenparig\n v\nvertraagd. Uit F res = ma en F w = 0,25 × mg volgt a = 0,25 g. Met a gem =\nt\n v 14 3\nvolgt hieruit voor de remtijd: = t = = 9,82 10 s ×.\na 0,25 5,7 10 × × - 3\nv begin + v eind 14 + 0 -\nDe gemiddelde snelheid is v = = = 7,0 ms 1, dus de\ngem 2 2\nremafstand is = x v ×= t 7,0 9,82 10 × × 3 = 6,9 10 m × 4.\ngem\n v\n- gebruik van F res = ma en a gem = (1p)\nt\n- inzicht dat F = 0,25 × mg met g = 5,7 10 × - 3 ms - 2 (1p)\nw\n x 1\n- gebruik van v gem = en inzicht dat v gem = v begin (1p)\nt 2\n- completeren van de berekening (1p)\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-2-q07",
+      "exam_id": "vwo-natuurkunde-2026-2",
+      "question_number": 7,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid"
+      ],
+      "group_title": "Sporen op Phobos",
+      "intro_text": null,
+      "question_text": "Bereken deze ontsnappingssnelheid met behulp van de gegevens in\ntabel 1.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2026-2/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat mv o = G",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "opzoeken van G en gebruik van R en M van Phobos",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: v = 11,3 ms - 1\no\nvoorbeeld van een antwoord:\nmM 1 2\n(Bij de ontsnappingssnelheid geldt: E g + E k =- G + mv o = 0.)\nR 2\n1 2 mM\nUit mv o = G volgt\n2 R\n2 GM 2 6,67 10 × × - 11 × 1,07 10 × 16\nv = = = 11,3 ms - 1.\no R 1,11 10 × 4\n1 2 mM\n2 R\nOpmerking\nBij een berekening waarin niet consequent is omgegaan met de mintekens\nmag het derde scorepunt niet worden toegekend.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-2-q08",
+      "exam_id": "vwo-natuurkunde-2026-2",
+      "question_number": 8,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "energie"
+      ],
+      "group_title": "Sporen op Phobos",
+      "intro_text": "Een rotsblok met de beginsnelheid die volgt uit model 1 zou van Phobos\nontsnappen en geen spoor over het oppervlak trekken. Er is dus een\ngedetailleerder model nodig om de hypothese over het ontstaan van de\nsporen te toetsen.\nModel 2\nIn model 2 wordt aangenomen dat Phobos bolvormig is en dat het\nrotsblok in een cirkelbaan over het oppervlak van Phobos beweegt.\nFiguur 2 toont het bijbehorende computermodel. De afgelegde afstand s\nwordt (in regel 7) steeds met een stapje ter grootte van ds opgehoogd,\nwaarna de andere grootheden opnieuw worden berekend.\nfiguur 2\nmodelformules startwaardes\n1 2E s = 0 (m)\nv = k\nm\n2 mv 2 d s = 10 (m)\nF =\nmpz R\n3 F = F - F f = 0,25\nN z mpz\n4 F = f F m = 1,0 10 (kg) × 4\nw N\n5 d E =- F d s R = 1,11 10 (m) × 4\nk w\n6 E = E + d E g = 5,7 10 × - 3 (ms - 2 )\nk k k\n7 s = s + d s F = mg (N)\nz\n8 als E  0 dan stop eindals v = 7,5 (ms - 1 )\nk\n9 E = 1 mv 2 (J)\nk 2\nIn figuur 3 is voor beide modellen de grafiek van de kinetische energie Ek\nvan het rotsblok als functie van s getekend. Bij gelijke beginsnelheid is de\nlengte van het spoor volgens model 2 veel groter dan volgens model 1.\nfiguur 3\nIn figuur 3 is te zien dat het energieverlies per afgelegde meter aan het\neind van het spoor bij beide modellen even groot is.",
+      "question_text": "Leg uit hoe dit resultaat verklaard wordt met behulp van de modelregels\nvan model 2 en model 1.\nMet model 2 is de lengte van het spoor bij verschillende beginsnelheden\nvan het rotsblok bepaald. Zie figuur 4.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2026-2/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de snelheid en benodigde Fmpz aan het eind van het spoor klein zijn",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat daardoor Fw aan het eind van het spoor in beide modellen vrijwel even groot is",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nNaarmate het rotsblok dichter bij het eind van het spoor komt, wordt zijn\nsnelheid kleiner, waardoor ook de benodigde middelpuntzoekende kracht\nkleiner wordt. De wrijvingskracht in model 2 benadert dan steeds meer die\nin model 1 (waardoor de afname van de kinetische energie per afgelegde\nmeter aan het einde van het spoor gelijk is aan die in model 1).\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 8 moet • inzicht dat de snelheid en benodigde Fmpz aan het eind van het spoor klein zijn 1 • inzicht dat daardoor Fw aan het eind van het spoor in beide modellen vrijwel even groot is 1 vervangen worden door: • inzicht dat Fw als gevolg van de benodigde Fmpz in model 2 kleiner is dan in model 1 1 • inzicht dat Fw aan het eind van het spoor in beide modellen vrijwel even groot is 1 Toelichting: In vraag 8 kan de verwijzing naar “dit resultaat” geïnterpreteerd worden als een verwijzing naar beide uitspraken over figuur 3. De nieuwe formulering van het eerste scorepunt is op beide uitsp",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-2-q09",
+      "exam_id": "vwo-natuurkunde-2026-2",
+      "question_number": 9,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid"
+      ],
+      "group_title": "Sporen op Phobos",
+      "intro_text": "figuur 4\nUit figuur 4 blijkt dat het rotsblok precies een volledige ronde over het\noppervlak van Phobos kan maken bij een beginsnelheid die lager is dan\nde ontsnappingssnelheid.",
+      "question_text": "Bepaal deze beginsnelheid. Noteer je antwoord in drie significante cijfers.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2026-2/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "uitkomst: v = 7,78 ms - 1",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: v = 7,78 ms - 1\nb\nOpmerking\nv = 7,77 ms - 1 ook goedrekenen.\nb\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-2-q10",
+      "exam_id": "vwo-natuurkunde-2026-2",
+      "question_number": 10,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "wrijving"
+      ],
+      "group_title": "Sporen op Phobos",
+      "intro_text": "In figuur 4 is ook te zien dat de lengte van het spoor bij grotere\nbeginsnelheden steeds sterker toeneemt. Bij een bepaalde beginsnelheid\nvgrens blijft het rotsblok oneindig lang door bewegen in de cirkelbaan over\nhet oppervlak van Phobos. Het computermodel geeft dan geen uitkomst\nvoor de lengte van het spoor. vgrens is kleiner dan de\nontsnappingssnelheid.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Bereken vgrens.\n- Geef aan wat er met het rotsblok gebeurt bij beginsnelheden tussen\nvgrens en de ontsnappingssnelheid.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat F N = 0 / inzicht dat F z = F mpz",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van F z = mg en F mpz = met r = R Phobos",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat het rotsblok voor v grens  v  v o in een baan boven het oppervlak van Phobos beweegt",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: v = 8,0 ms - 1\ngrens\nvoorbeelden van een antwoord:\nmethode 1\n- Het rotsblok kan oneindig lang door bewegen als er geen\nwrijvingskracht is. Dit betekent dat de normaalkracht nul is. Aan het\noppervlak van Phobos geldt dan (volgens modelregel 3) dat\n0 = F z - F mpz. Hieruit volgt F z = F mpz dus\nmv 2\nmg = grens  v = gR = 5,7 10 × - 3 × 1,11 10 × 4 = 8,0 ms - 1.\nR grens\n- Het rotsblok beweegt voor v grens  v  v o in een baan boven het\noppervlak van Phobos.\nmv 2\nr\nmethode 2\nmv 2 mM\n- In een cirkelbaan geldt F mpz = F g dus = G, waarbij de kleinst\nr r 2\nmogelijke baanstraal gelijk is aan de straal R van Phobos. Hieruit volgt\nv 2 × 16\ngrens M M - 11 1,07 10 - 1\n= G en v grens = G R = 6,67 10 × × = 8,02 ms.\nR R 2 1,11 10 × 4\n- Het rotsblok beweegt voor v grens  v  v o in een baan boven het\noppervlak van Phobos.\n- inzicht dat F mpz = F g (1p)\nmv 2 mM\n- gebruik van F = en F g = G met r = R Phobos (1p)\nmpz r r 2\n- completeren van de berekening (1p)\n- inzicht dat het rotsblok voor v grens  v  v o in een baan boven het\noppervlak van Phobos beweegt 1\nVraag Antwoord Scores\nMunt krimpen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-2-q11",
+      "exam_id": "vwo-natuurkunde-2026-2",
+      "question_number": 11,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [],
+      "group_title": "Munt krimpen",
+      "intro_text": "Een webshop verkoopt ‘gekrompen’ munten. Figuur 1 toont een munt voor\nhet krimpen en een munt na het krimpen.\nfiguur 1\nNa het krimpen is de diameter van de munt kleiner geworden en de dikte\nvan de munt toegenomen.",
+      "question_text": "Bepaal met behulp van figuur 1 hoeveel keer zo dik de munt is geworden.\nNoteer je antwoord in twee significante cijfers.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2026-2/fig-p10-01.png",
+        "/exam-assets/vwo-natuurkunde-2026-2/fig-p10-02.png",
+        "/exam-assets/vwo-natuurkunde-2026-2/fig-p10-03.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "bepalen van beide diameters met een marge van 1 mm",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van V = π r h met d = 2 r / inzicht dat h ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling en significantie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 1,9\nvoorbeeld van een antwoord:\nVoor het krimpen is de diameter (op de foto in figuur 1) gelijk aan 3,0 cm,\nen na het krimpen is de diameter 2,2 cm. Het volume van de munt wordt\ngegeven door V = π r h 2 = 1 π d h 2, hierin komt h overeen met de dikte van de\n4\n 2\n3,0 =\nmunt. Het volume blijft gelijk, en d2 neemt af met een factor   1,9.\n 2,2 \nDe munt wordt dus 1,9 keer zo dik.\n2 1\nd 2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-2-q12",
+      "exam_id": "vwo-natuurkunde-2026-2",
+      "question_number": 12,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "spoel",
+        "veld"
+      ],
+      "group_title": "Munt krimpen",
+      "intro_text": "Om het krimpen uit te voeren, wordt de munt in een spoel geplaatst. De\nspoel wordt via twee aansluitpunten en een schakelaar aangesloten op\neen hoogspanningsbron. Zie de foto in figuur 2 en de tekening in figuur 3.\nfiguur 2 figuur 3\nTijdens het krimpen van de munt wordt de stroom zo groot dat een\ngewone schakelaar zou smelten. Daarom wordt de stroomkring gesloten\ndoor twee massieve metalen bollen dicht bij elkaar te brengen. Zie\nfiguur 4.\nfiguur 4\nIn de gesloten toestand van de schakelaar is de elektrische veldsterkte\ntussen de bollen groot, waardoor de tussenliggende luchtmoleculen\nioniseren. De lucht wordt dan geleidend en er vindt een ontlading plaats.\nIn figuur 5 staan vier schetsen van het elektrisch veld en van de netto\nladingsverdeling op de buitenkant van de bollen.\nfiguur 5",
+      "question_text": "Welke schets in figuur 5 (I, II, III of IV) geeft het elektrisch veld en de\nladingsverdeling vlak voor het moment van de ontlading het best weer?",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2026-2/fig-p11-01.png",
+        "/exam-assets/vwo-natuurkunde-2026-2/fig-p11-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Antwoord: B",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Antwoord: B",
+      "is_multiple_choice": true,
+      "options": [
+        "A schets I",
+        "B schets II",
+        "C schets III",
+        "D schets IV Tijdens de ontlading loopt er een stroom Ispoel door de spoel en ontstaat er binnen de spoel een magnetisch veld loodrecht op het vooraanzicht van de munt. Figuur 6 toont het (Ispoel,t)-diagram."
+      ],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-2-q13",
+      "exam_id": "vwo-natuurkunde-2026-2",
+      "question_number": 13,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "magnetisch",
+        "inductie",
+        "flux"
+      ],
+      "group_title": "Munt krimpen",
+      "intro_text": "figuur 6 figuur 7\nDoor elektromagnetische inductie gaan vrije elektronen langs de rand van\nde munt bewegen. Zie figuur 7. Dit leidt tot een elektrische stroom die we\nde inductiestroom noemen.",
+      "question_text": "Geef aan op welk tijdstip in het (Ispoel,t)-diagram van figuur 6 de\ninductiestroom in de munt maximaal is. Licht je antwoord toe.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2026-2/fig-p12-01.png",
+        "/exam-assets/vwo-natuurkunde-2026-2/fig-p12-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "noteren van het juiste tijdstip",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat elektromagnetische inductie maximaal is wanneer de fluxverandering maximaal is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de fluxverandering evenredig is met de verandering van Ispoel",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: t = 11μs\nvoorbeeld van een antwoord:\nDe inductiestroom is maximaal op het tijdstip t = 11μs.\nElektromagnetische inductie ontstaat bij een veranderende flux. De flux\ndoor de munt verandert als het magnetisch veld in de spoel verandert ten\ngevolge van de veranderende Ispoel. In figuur 6 is te zien dat Ispoel direct na\nhet inschakelen het sterkst verandert, dus dan is de inductiestroom in de\nmunt maximaal.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-2-q14",
+      "exam_id": "vwo-natuurkunde-2026-2",
+      "question_number": 14,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "magnetisch",
+        "lorentzkracht"
+      ],
+      "group_title": "Munt krimpen",
+      "intro_text": "Ten gevolge van het magnetisch veld van figuur 8\nde spoel ondervinden de elektronen die\nlangs de rand van de munt bewegen een\nlorentzkracht. De lorentzkracht is naar het\nmidden van de munt gericht. Hierdoor\nwordt de rand van de munt naar binnen\ngeperst en krimpt de munt. In figuur 8 is\nde lorentzkracht aangegeven met pijlen.\nOok is een winding van de spoel\ngetekend.\nOp de uitwerkbijlage staan twee zinnen over de situatie in figuur 8.",
+      "question_text": "Omcirkel in elke zin op de uitwerkbijlage het juiste alternatief.\nOm de munt te laten krimpen moet de hoogspanningsbron vermogen\nleveren. De spanning die wordt gebruikt is 7 kV. In figuur 9 staan een\naantal voorbeelden van (gemiddelde) elektrische vermogens.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2026-2/fig-p12-03.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2026-2/worksheet-q14.png",
+      "rubric": [
+        {
+          "criterion": "Het magnetisch veld wijst loodrecht het papier uit.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De stroom door de winding loopt van B naar A.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nBij de antwoordcombinatie ‘in’ en ‘van A naar B’: 1 scorepunt toekennen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-2-q15",
+      "exam_id": "vwo-natuurkunde-2026-2",
+      "question_number": 15,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "energie",
+        "vermogen"
+      ],
+      "group_title": "Munt krimpen",
+      "intro_text": "figuur 9",
+      "question_text": "Bepaal met behulp van figuur 6 bij welk voorbeeld in figuur 9 het\nvermogen van dezelfde orde van grootte is als het maximale opgenomen\nvermogen tijdens het krimpen van de munt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2026-2/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van P = UI",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de maximale stroomsterkte moet worden bepaald",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling en consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nVoor het maximale vermogen geldt P = UI max, en uit figuur 6 volgt dat\nI = 52 kA. Dus P = 7 10 × 3 × 52 10 × 3 = 3,6 10 W × 8. Dit is van dezelfde orde\nmax\nvan grootte als het vermogen van een energiecentrale.\nVraag Antwoord Scores\nKneedbare weerstand",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-2-q16",
+      "exam_id": "vwo-natuurkunde-2026-2",
+      "question_number": 16,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "weerstand",
+        "schakeling"
+      ],
+      "group_title": "Kneedbare weerstand",
+      "intro_text": "Van elektrisch geleidende klei is een cilinder gevormd. Door meetsnoeren\nin de klei te steken kan de cilinder worden opgenomen in een elektrische\nschakeling. Zie figuur 1.\nfiguur 1\nIn de schakeling van figuur 2 wordt met een spanningsmeter de spanning\nover een deel van de cilinder gemeten.\nfiguur 2",
+      "question_text": "Leg uit dat de spanningsmeter in figuur 2 een spanning van 3,0 V\naangeeft.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2026-2/fig-p14-02.png",
+        "/exam-assets/vwo-natuurkunde-2026-2/fig-p14-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat U BC = U tot",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat R = 1 R en conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nIn een serieschakeling is de verhouding tussen de spanningen hetzelfde als\nde verhouding tussen de weerstanden. Tussen B en C bevindt zich een\nkwart van de totale lengte van de kleirol, dus een kwart van de totale\nweerstand. De spanning tussen B en C is een kwart van de totale spanning\n(dus 3,0 V).\nR BC\nR tot\nBC 4 tot",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-2-q17",
+      "exam_id": "vwo-natuurkunde-2026-2",
+      "question_number": 17,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "weerstand",
+        "schakeling"
+      ],
+      "group_title": "Kneedbare weerstand",
+      "intro_text": "De spanningsmeter wordt vervangen door een lampje dat optimaal brandt\nbij 3,0 V. Zie figuur 3.\nfiguur 3\nIn de schakeling van figuur 3 brandt het lampje niet optimaal.",
+      "question_text": "Leg uit of aansluitpunt B van het lampje richting punt A of richting punt C\nverplaatst moet worden om het lampje wel optimaal te laten branden.\nBij een volgende proef wordt van de klei een gelijkzijdige driehoek PQR\ngemaakt, zie figuur 4.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2026-2/fig-p14-03.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de vervangingsweerstand tussen B en C kleiner wordt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie over de spanning die over het lampje staat",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie over de richting waarin het aansluitpunt verplaatst moet worden",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nHet lampje staat parallel aan het gedeelte BC van de kleirol. Daardoor is de\nvervangingsweerstand tussen B en C nu kleiner dan in figuur 2. De\nspanning tussen B en C is dan lager (dan 3,0 V, waardoor het lampje niet\noptimaal brandt). Om de vervangingsweerstand / de spanning tussen B en C\nte verhogen, moet er een groter deel van de weerstand van de kleirol\nparallel aan het lampje geschakeld worden. Het aansluitpunt moet dus\nrichting A verplaatst worden.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-2-q18",
+      "exam_id": "vwo-natuurkunde-2026-2",
+      "question_number": 18,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "stroomsterkte",
+        "weerstand"
+      ],
+      "group_title": "Kneedbare weerstand",
+      "intro_text": "figuur 4\nDe twee aansluitsnoeren van de spanningsbron worden bij punt P en\npunt R in de klei gestoken, en de totale stroomsterkte I wordt gemeten.\nVervolgens wordt het linker aansluitsnoer in stapjes vanaf P via Q naar R\nverplaatst. We noemen de afstand waarover de aansluiting van het linker\naansluitsnoer is verplaatst s. Zie figuur 4. Het rechter aansluitsnoer wordt\nniet verplaatst.\nOp de uitwerkbijlage staat een (I,s)-diagram. De totale stroomsterkte voor\nde situatie dat het linker aansluitpunt in P ligt (s = 0), is hierin aangegeven.",
+      "question_text": "Voer de volgende opdrachten uit in het diagram op de uitwerkbijlage:\n- Geef de totale stroomsterkte aan voor de situatie dat het linker\naansluitsnoer zich in punt Q bevindt.\n- Schets het verloop van de (I,s)-grafiek vanaf P tot aan R.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2026-2/fig-p15-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2026-2/worksheet-q18.png",
+      "rubric": [
+        {
+          "criterion": "stroomsterkte bij Q gelijk aan die bij P",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "halverwege tussen P en Q een minimum",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "continu stijgende grafiek vanaf Q",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nOpmerking\nHet tweede scorepunt niet toekennen als het minimum op of onder I = 0 ligt.\nVraag Antwoord Scores\nTemperatuurbepaling uit lijnverbreding",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-2-q19",
+      "exam_id": "vwo-natuurkunde-2026-2",
+      "question_number": 19,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "lading"
+      ],
+      "group_title": "Temperatuurbepaling uit lijnverbreding",
+      "intro_text": "In een gasontladingslamp bevindt zich een gas in een afgesloten buis. Als\nde lamp wordt aangezet, komen de gasatomen in een aangeslagen\ntoestand en zenden vervolgens licht uit.\nIn figuur 1 staat het spectrum van een gasontladingslamp die gevuld is\nmet een mengsel van waterstofgas en een ander gas.\nfiguur 1",
+      "question_text": "Geef aan welk ander gas aanwezig is in de lamp. Gebruik tabel 20 uit\nBinas of tabel 5.1e uit ScienceData.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2026-2/fig-p16-01.png",
+        "/exam-assets/vwo-natuurkunde-2026-2/fig-p16-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "helium",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "helium",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-2-q20",
+      "exam_id": "vwo-natuurkunde-2026-2",
+      "question_number": 20,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "golflengte",
+        "staand",
+        "spectrum"
+      ],
+      "group_title": "Temperatuurbepaling uit lijnverbreding",
+      "intro_text": "De emissielijn bij 656 nm wordt uitgezonden door waterstofatomen die\nterugvallen van de tweede naar de eerste aangeslagen toestand. Deze\nemissielijn wordt H genoemd. Figuur 2 toont een nauwkeurige meting\nvan het spectrum rond de H-lijn.\nfiguur 2\nUit figuur 2 blijkt dat H bij 656,28 nm ligt. Om de golflengte van H ook\nmet deze nauwkeurigheid te berekenen, moeten de energieniveaus\n(in eV) van het waterstofatoom nauwkeurig bekend zijn. Er geldt:\n13,5983\nE =- (1)\nn n 2\nOok moet er rekening worden gehouden met het feit dat de meting van\nhet spectrum in figuur 2 in lucht is uitgevoerd. In lucht is de lichtsnelheid\nkleiner dan in vacuüm, namelijk c = 2,99706 10 ms × 8 - 1.\nlucht",
+      "question_text": "Toon met bovenstaande gegevens aan dat de golflengte van H in lucht\ngelijk is aan 656,28 nm.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat E f = E 3 - E 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van formule (1) en omrekenen van eV naar J",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van E f =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe H-lijn hoort bij de overgang van de tweede naar de eerste aangeslagen\ntoestand, dus van n = 3 naar n = 2. De bijbehorende fotonenergie is:\n13,5983 13,5983\nE f = E 3 - E 2 =- - - = 1,88865 eV.\n3 2 2 2\nhc\nEr geldt E f =, waaruit volgt dat de golflengte in lucht gelijk is aan\n\nhc 6,62607 10 × - 34 × 2,99706 10 × 8\n = = = 6,56279 10 × - 9 m = 656,28 nm.\nE 1,88865 1,60218 10 × × - 19\nf\nhc\n\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-2-q21",
+      "exam_id": "vwo-natuurkunde-2026-2",
+      "question_number": 21,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "energie",
+        "kinetisch"
+      ],
+      "group_title": "Temperatuurbepaling uit lijnverbreding",
+      "intro_text": "In figuur 2 is te zien dat de H-lijn een breedte heeft. Er worden dus ook\nfotonen waargenomen met een iets grotere en iets kleinere golflengte dan\n656,28 nm. De oorzaak hiervan is het dopplereffect ten gevolge van de\nbeweging van de waterstofatomen in de lamp.\nIn figuur 3 is een dwarsdoorsnede van de lamp getekend. Hierin is de\nwillekeurige beweging van de waterstofatomen schematisch\nweergegeven. De pijlen geven de richting en grootte van de snelheid van\nindividuele atomen aan. Het licht dat de atomen uitzenden, wordt\nwaargenomen met een spectrometer die zich aan de rechterkant van de\nlamp bevindt.\nfiguur 3\nOp de uitwerkbijlage staat figuur 3 met alleen de atomen 1, 2 en 3. Deze\ndrie atomen behoren tot de snelst bewegende waterstofatomen in de\nlamp. De H-lijn uit figuur 2 staat ook op de uitwerkbijlage. Er zijn daar vijf\nverschillende golflengtegebieden A t/m E aangegeven. Het uitgezonden\nlicht van elk van de drie atomen wordt door de spectrometer in een ander\ngolflengtegebied waargenomen.",
+      "question_text": "Kruis in de tabel op de uitwerkbijlage bij elk atoom het juiste\ngolflengtegebied aan.\nAls de temperatuur T van het gas in de lamp figuur 4\nhoger wordt, neemt de gemiddelde\nkinetische energie van de gasatomen toe.\nHet dopplereffect wordt dan sterker en de\nemissielijn breder. De breedte b van een\nemissielijn wordt gemeten op de helft van de\nmaximale intensiteit. Zie figuur 4.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2026-2/fig-p18-01.png",
+        "/exam-assets/vwo-natuurkunde-2026-2/fig-p17-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2026-2/worksheet-q21.png",
+      "rubric": [
+        {
+          "criterion": "atoom 1 correct",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "atoom 2 en 3 correct",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "atoom waargenomen golflengte van H ligt in gebied\nA B C D E\n1 x\n2 x\n3 x",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-2-q22",
+      "exam_id": "vwo-natuurkunde-2026-2",
+      "question_number": 22,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "energie",
+        "kinetisch"
+      ],
+      "group_title": "Temperatuurbepaling uit lijnverbreding",
+      "intro_text": "De fotonen die worden waargenomen bij een\ndopplerverschuiving   = 1 2 b zijn uitgezonden\ndoor gasatomen die met een kinetische energie E k,x = ln 2 × k T B naar de\nspectrometer toe of van de spectrometer af bewegen. Hieruit volgt het\nverband tussen de breedte van de emissielijn en de temperatuur van het\ngas:\nb  T (2)",
+      "question_text": "Leid dit verband af.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat    v",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat v  E k",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de afleiding",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nxv\nVoor de dopplerverschuiving geldt   = , met vx de snelheid van de\nc\ngasatomen naar de spectrometer toe of van de spectrometer af. Hieruit volgt\ndat    xv. De kinetische energie van de gasatomen is\nE = 1 mv 2 = ln 2 × kT, dus v  T. Combineren van beide\nk,x 2 x x\nevenredigheden met b = 2  geeft b  T.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-2-q23",
+      "exam_id": "vwo-natuurkunde-2026-2",
+      "question_number": 23,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "golflengte",
+        "veer"
+      ],
+      "group_title": "Temperatuurbepaling uit lijnverbreding",
+      "intro_text": "De spectrale resolutie van een bepaald type spectrometer is 12 pm. Dit\nbetekent dat deze spectrometer één waarde van de intensiteit meet per\ngolflengtebandje van 12 pm breed. Deze golflengtebandjes zijn te zien in\nde meting van de H-lijn in figuur 5. De stippellijn geeft de vorm van de\nemissielijn die het best past bij de intensiteiten in de golflengtebandjes.\nfiguur 5\nWetenschappers hebben uit figuur 5 bepaald dat de temperatuur van het\nwaterstofgas gelijk is aan 5,9⋅103 K. Zij willen met dezelfde spectrometer\nook meten aan een andere gasontladingslamp, met een temperatuur van\nongeveer 500 K.",
+      "question_text": "Toon met behulp van formule (2) aan of de temperatuur van deze andere\nlamp met dezelfde spectrometer gemeten kan worden.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2026-2/fig-p18-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van b  T en berekenen van de verhouding van de breedtes",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "bepalen van het aantal meetpunten binnen b bij 5,9×103 K",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat er meerdere golflengtebandjes / meetpunten nodig zijn om b te bepalen en consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeelden van een antwoord:\nmethode 1\n5,9 10 × 3\nDe temperatuur van de andere gasontladingslamp is = 11,8 keer zo\n500\n11,8 1 2 = 3,4 keer zo smal. Bij 5,9×103 K\nklein, dus de emissielijn wordt\nvallen er maar 3 golflengtebandjes / meetpunten binnen de breedte b.\nDaarom zal bij temperaturen rond 500 K de volledige breedte van de\nemissielijn binnen 1 golflengtebandje vallen. De breedte kan dan niet\nafgelezen worden en de temperatuur niet bepaald worden.\nmethode 2\n5,9 10 × 3\nDe temperatuur van de andere gasontladingslamp is = 11,8 keer zo\n500\n11,8 1 2 = 3,4\nklein, dus de breedte van de emissielijn is keer zo klein. Bij\n5,9×103 K is de breedte van de emissielijn ongeveer 0,032 nm. De breedte\nbij 500 K wordt 0,032 = 0,0094 nm = 9,4 pm en dit is kleiner dan de\n3,4\nspectrale resolutie. Het is niet mogelijk om de temperatuur nauwkeurig te\nbepalen.\n- bepalen van b bij 5,9×103 K (1p)\n- gebruik van b  T en berekenen van b bij 500 K (1p)\n- inzicht dat de breedte bij 500 K vergeleken moet worden met de\nspectrale resolutie en consequente conclusie 1\nVraag Antwoord Scores\nWolfstoon",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-2-q24",
+      "exam_id": "vwo-natuurkunde-2026-2",
+      "question_number": 24,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "trilling",
+        "frequentie",
+        "amplitude"
+      ],
+      "group_title": "Wolfstoon",
+      "intro_text": "Een cello is een snaarinstrument. Met een strijkstok wordt een van de\nsnaren in trilling gebracht. De positie van een vinger die op de snaar\nwordt gezet, bepaalt de frequentie van de gespeelde toon. De lucht in de\nklankkast trilt mee, waardoor een duidelijk hoorbaar geluid ontstaat.\nfiguur 1\nIn figuur 1 zijn het voorblad en de klankkast van de cello aangegeven. Het\nvoorblad heeft een eigenfrequentie. Als die frequentie wordt gespeeld,\nkan resonantie optreden. De trillingsenergie wordt dan steeds verplaatst\nvan de trillende snaar en meetrillende lucht in de klankkast, naar het\nhouten voorblad en weer terug. Daardoor varieert de amplitude van het\ngeluid sterk. Men noemt dit een zweving, het geluid hiervan klinkt\nonprettig. De frequentie waarbij de resonantie plaatsvindt, noemt men de\nwolfstoon van de cello.\nOp de uitwerkbijlage is een geluidsregistratie weergegeven van een cello\nwaarop de wolfstoon wordt gespeeld.",
+      "question_text": "Bepaal de frequentie van de gespeelde toon. Noteer je antwoord in twee\nsignificante cijfers.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2026-2/fig-p19-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2026-2/worksheet-q24.png",
+      "rubric": [
+        {
+          "criterion": "keuze van de juiste trilling voor de gespeelde toon",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat f =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling en significantie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: f = 2,1 10 Hz × 2 (met een marge van 0,1×102 Hz)\nvoorbeeld van een antwoord:\nUit de figuur op de uitwerkbijlage blijkt dat de gespeelde toon 21 trillingen\n21 2\nheeft in 0,10 s. De frequentie is dus f = = 2,1 10 Hz ×.\n0,10\naantal trillingen\n t",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-2-q25",
+      "exam_id": "vwo-natuurkunde-2026-2",
+      "question_number": 25,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "trilling",
+        "frequentie",
+        "veer"
+      ],
+      "group_title": "Wolfstoon",
+      "intro_text": "Let op: de laatste vragen van dit examen staan op de volgende pagina.\nEen cellobouwer wil de frequentie fwt waarbij de wolfstoon optreedt\nveranderen naar een andere frequentie die minder vaak gespeeld wordt.\nHij schaaft op sommige plekken een beetje hout van het voorblad weg en\nconstateert dat fwt na het schaven kleiner is geworden. Het voorblad van\nde cello kan worden gemodelleerd als een massa-veersysteem.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Leg uit dat de afname van fwt niet kan worden verklaard door de\nverandering van de massa van het voorblad.\n- Geef aan hoe de afname van fwt wel verklaard kan worden met het\nmodel van het massa-veersysteem.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van T = 2π m",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat m door het schaven afneemt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van f = en completeren van de uitleg",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de veerconstante C moet afnemen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- De formule voor de trillingstijd van een massa-veersysteem is\nT = 2π m. Door het wegschaven van het hout wordt de massa van het\nC\nvoorblad kleiner. Daardoor zou T kleiner worden en zou de frequentie\n1\nf wt = juist toenemen.\nT\n- Als de veerconstante C door het schaven (met een grotere factor dan de\nmassa) kleiner wordt, leidt dit tot een toename van T en afname van fwt.\nC\n1\nT",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2026-2-q26",
+      "exam_id": "vwo-natuurkunde-2026-2",
+      "question_number": 26,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "frequentie"
+      ],
+      "group_title": "Wolfstoon",
+      "intro_text": "Door het schaven is de wolfstoon verschoven naar een minder vaak\ngespeelde frequentie. Als een cellospeler deze toonhoogte toch nodig\nheeft, kan hij de zweving verminderen door ‘vibrato’ te spelen. De vinger\nvan de linkerhand wordt daarbij snel heen en weer bewogen rond de\npositie waar de snaar normaal gesproken ingedrukt wordt. Zie figuur 2.\nfiguur 2",
+      "question_text": "Leg uit waarom het bewegen van de vinger de zweving bij de wolfstoon\nvermindert.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2026-2/fig-p20-01.png",
+        "/exam-assets/vwo-natuurkunde-2026-2/fig-p20-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de snaarlengte varieert",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de frequentie dan (vaak) afwijkt van de eigenfrequentie van het voorblad",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDoor de afwisselend iets kortere en iets langere snaarlengte is de gespeelde\ntoon ook steeds wat hoger en wat lager. Als de gespeelde toon hoger of\nlager is, wijkt deze af van de eigenfrequentie van het voorblad (waardoor\ndit minder zal resoneren).\n5 Aanleveren scores\nVerwerk de scores van alle kandidaten per examinator in de applicatie Wolf.\nAccordeer deze gegevens voor Cito uiterlijk op 22 juni.\n6 Bronvermeldingen\nPhobos\nfiguur 1 foto: NASA/NSSDCA\noverige figuren Stichting Cito Instituut voor Toetsontwikkeling, 2026\nMunt krimpen\nfiguur 1 physics girl www.youtube.com/watch?v=d2TDXKfBaMQ\noverige figuren Stichting Cito Instituut voor Toetsontwikkeling, 2026\noverige figuren Stichting Cito Instituut voor Toetsontwikkeling, 2026\neinde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q8: bij vraag 8 moet • inzicht dat de snelheid en benodigde Fmpz aan het eind van het spoor klein zijn 1 • inzicht dat daardoor Fw aan het eind "
+  ]
+}

@@ -1,9 +1,18 @@
 'use client';
 
 import {
+  BookOpen,
+  Check,
   CheckCircle2,
+  ChevronLeft,
   Circle,
+  Eye,
+  EyeOff,
+  FileText,
   Filter,
+  FlaskConical,
+  Layers,
+  PenTool,
   RotateCcw,
   Search,
   SlidersHorizontal,
@@ -12,11 +21,21 @@ import React, { useEffect, useMemo, useState } from 'react';
 
 import { MathMarkdown } from '@/components/MathMarkdown';
 import { QuestionDetailView } from '@/components/QuestionDetailView';
+import { WorksheetCanvas } from '@/components/WorksheetCanvas';
+import { BinasSidebar } from '@/components/sidebars/BinasSidebar';
+import { FormulaCardSidebar } from '@/components/sidebars/FormulaCardSidebar';
 import {
+  getAllProgress,
   getCompletedQuestionIds,
+  saveQuestionProgress,
   toggleQuestionCompleted,
 } from '@/lib/progressStorage';
-import { QuestionSortOrder, filterQuestions } from '@/lib/questionBank';
+import {
+  QuestionSortOrder,
+  filterQuestions,
+  formatTopicOptionLabel,
+  getTopicStatsForSubject,
+} from '@/lib/questionBank';
 import { cn } from '@/lib/utils';
 import {
   EnrichedQuestion,
@@ -25,6 +44,9 @@ import {
   SUBJECT_TOPICS,
   Subject,
 } from '@/types/exam';
+
+const FORMULA_SUBJECTS: readonly Subject[] = ['Wiskunde B', 'Wiskunde D'];
+const BINAS_SUBJECTS: readonly Subject[] = ['Natuurkunde', 'Scheikunde', 'Biologie'];
 
 export interface QuestionBankViewProps {
   exams: Exam[];
@@ -56,15 +78,37 @@ export function QuestionBankView({
   const [sortBy, setSortBy] = useState<QuestionSortOrder>('year_desc');
   const [completedIds, setCompletedIds] = useState<Set<string>>(new Set());
   const [activeQuestionId, setActiveQuestionId] = useState<string | null>(null);
+  const [topicPracticeMode, setTopicPracticeMode] = useState<boolean>(false);
+  const [practiceSortOrder, setPracticeSortOrder] = useState<'year_desc' | 'year_asc'>('year_desc');
+  const [openAnswers, setOpenAnswers] = useState<Record<string, boolean>>({});
+  const [openCanvases, setOpenCanvases] = useState<Record<string, boolean>>({});
+  const [selectedMcOptions, setSelectedMcOptions] = useState<Record<string, string>>({});
+  const [rubricChecksByQuestion, setRubricChecksByQuestion] = useState<Record<string, boolean[]>>({});
+  const [selfScoresByQuestion, setSelfScoresByQuestion] = useState<Record<string, number | null>>({});
+  const [showFormulaSidebar, setShowFormulaSidebar] = useState(false);
+  const [showBinasSidebar, setShowBinasSidebar] = useState(false);
 
   useEffect(() => {
     setCompletedIds(getCompletedQuestionIds());
+    const allProgress = getAllProgress();
+    const initialScores: Record<string, number | null> = {};
+    for (const [qId, entry] of Object.entries(allProgress)) {
+      initialScores[qId] = entry.self_score ?? null;
+    }
+    setSelfScoresByQuestion(initialScores);
   }, [onlyCompleted]);
 
-  // Reset topic when subject changes
+  // Reset topic and inline practice mode when subject changes
   useEffect(() => {
     setSelectedTopic('ALL');
+    setTopicPracticeMode(false);
   }, [selectedSubject]);
+
+  useEffect(() => {
+    if (selectedSubject === 'ALL' || selectedTopic === 'ALL') {
+      setTopicPracticeMode(false);
+    }
+  }, [selectedSubject, selectedTopic]);
 
   const availableTopics = useMemo(() => {
     if (selectedSubject === 'ALL') {
@@ -72,6 +116,13 @@ export function QuestionBankView({
     }
     return SUBJECT_TOPICS[selectedSubject];
   }, [selectedSubject]);
+
+  const topicStats = useMemo(() => {
+    if (selectedSubject === 'ALL') {
+      return new Map();
+    }
+    return getTopicStatsForSubject(exams, selectedSubject);
+  }, [exams, selectedSubject]);
 
   const filteredQuestions = useMemo(() => {
     return filterQuestions(exams, {
@@ -96,6 +147,16 @@ export function QuestionBankView({
     completedIds,
   ]);
 
+  const practiceQuestions = useMemo(() => {
+    const items = [...filteredQuestions];
+    items.sort((a, b) =>
+      practiceSortOrder === 'year_asc'
+        ? a.year - b.year || a.period - b.period || a.question_number - b.question_number
+        : b.year - a.year || a.period - b.period || a.question_number - b.question_number
+    );
+    return items;
+  }, [filteredQuestions, practiceSortOrder]);
+
   const activeIndex = useMemo(() => {
     if (!activeQuestionId) return -1;
     return filteredQuestions.findIndex((q) => q.id === activeQuestionId);
@@ -106,12 +167,37 @@ export function QuestionBankView({
 
   const handleToggleComplete = (
     e: React.MouseEvent,
-    questionId: string
+    questionId: string,
+    selfScore?: number | null
   ) => {
     e.stopPropagation();
-    toggleQuestionCompleted(questionId);
+    toggleQuestionCompleted(questionId, undefined, selfScore);
     setCompletedIds(getCompletedQuestionIds());
     onProgressUpdated?.();
+  };
+
+  const handleTogglePracticeCriterion = (q: EnrichedQuestion, idx: number) => {
+    const current = rubricChecksByQuestion[q.id] ?? q.rubric.map(() => false);
+    const next = [...current];
+    next[idx] = !next[idx];
+    setRubricChecksByQuestion((prev) => ({ ...prev, [q.id]: next }));
+
+    const newScore = q.rubric.reduce(
+      (sum, crit, i) => sum + (next[i] ? crit.points : 0),
+      0
+    );
+    setSelfScoresByQuestion((prev) => ({ ...prev, [q.id]: newScore }));
+
+    const allProgress = getAllProgress();
+    const existing = allProgress[q.id];
+    saveQuestionProgress({
+      question_id: q.id,
+      completed: existing?.completed ?? completedIds.has(q.id),
+      self_score: newScore,
+      completed_at: existing?.completed_at ?? null,
+      notes: existing?.notes ?? null,
+      canvas_annotation_data_url: existing?.canvas_annotation_data_url ?? null,
+    });
   };
 
   const resetFilters = () => {
@@ -121,7 +207,394 @@ export function QuestionBankView({
     setMaxDifficulty(10);
     setSearchQuery('');
     setSortBy('year_desc');
+    setTopicPracticeMode(false);
   };
+
+  const enterTopicPracticeMode = () => {
+    setPracticeSortOrder(sortBy === 'year_asc' ? 'year_asc' : 'year_desc');
+    setOpenAnswers({});
+    setOpenCanvases({});
+    setTopicPracticeMode(true);
+  };
+
+  if (topicPracticeMode && selectedSubject !== 'ALL' && selectedTopic !== 'ALL') {
+    const showFormulaButton = FORMULA_SUBJECTS.includes(selectedSubject);
+    const showBinasButton = BINAS_SUBJECTS.includes(selectedSubject);
+    const practiceYears = practiceQuestions.map((q) => q.year);
+    const minYr = practiceYears.length > 0 ? Math.min(...practiceYears) : null;
+    const maxYr = practiceYears.length > 0 ? Math.max(...practiceYears) : null;
+    const yearSpanLabel =
+      minYr !== null && maxYr !== null
+        ? minYr === maxYr
+          ? `${minYr}`
+          : `${minYr}–${maxYr}`
+        : '';
+
+    return (
+      <div className="space-y-4" data-testid="topic-practice-session">
+        {/* Top Toolbar */}
+        <div className="sticky top-[5.5rem] z-20 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-[var(--border-color)] bg-[var(--bg-surface)]/95 backdrop-blur px-4 py-3 shadow-sm">
+          <div className="flex flex-wrap items-center gap-2.5">
+            <button
+              type="button"
+              onClick={() => setTopicPracticeMode(false)}
+              className="inline-flex items-center gap-1.5 rounded-lg border border-[var(--border-color)] bg-[var(--bg-page)] px-3 py-1.5 text-xs font-semibold text-[var(--text-primary)] hover:bg-[var(--bg-surface-muted)]"
+            >
+              <ChevronLeft className="h-4 w-4" />
+              Terug naar overzicht
+            </button>
+            <div>
+              <h2 className="text-sm sm:text-base font-bold text-[var(--text-primary)]">
+                {selectedSubject} &bull; {selectedTopic}
+              </h2>
+              <p className="text-xs text-[var(--text-secondary)]">
+                Alle {practiceQuestions.length} vragen
+                {yearSpanLabel ? ` (${yearSpanLabel})` : ''} &bull;{' '}
+                {practiceSortOrder === 'year_desc'
+                  ? 'Nieuwste jaar eerst'
+                  : 'Oudste jaar eerst'}
+              </p>
+            </div>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-2">
+            <button
+              type="button"
+              data-testid="topic-practice-sort-toggle"
+              onClick={() =>
+                setPracticeSortOrder((prev) =>
+                  prev === 'year_desc' ? 'year_asc' : 'year_desc'
+                )
+              }
+              className="inline-flex items-center gap-1.5 rounded-lg border border-[var(--border-color)] bg-[var(--bg-page)] px-3 py-1.5 text-xs font-semibold text-[var(--text-primary)] hover:bg-[var(--bg-surface-muted)]"
+            >
+              {practiceSortOrder === 'year_desc'
+                ? 'Sortering: Nieuwste jaar eerst'
+                : 'Sortering: Oudste jaar eerst'}
+            </button>
+
+            {showFormulaButton && (
+              <button
+                type="button"
+                onClick={() => {
+                  setShowBinasSidebar(false);
+                  setShowFormulaSidebar((prev) => !prev);
+                }}
+                className="inline-flex items-center gap-1.5 rounded-lg border border-[var(--border-color)] bg-[var(--accent-soft)] px-3 py-1.5 text-xs font-semibold text-[var(--accent-primary)] hover:opacity-90"
+              >
+                <BookOpen className="h-4 w-4" />
+                Formulekaart
+              </button>
+            )}
+
+            {showBinasButton && (
+              <button
+                type="button"
+                onClick={() => {
+                  setShowFormulaSidebar(false);
+                  setShowBinasSidebar((prev) => !prev);
+                }}
+                className="inline-flex items-center gap-1.5 rounded-lg border border-[var(--border-color)] bg-[var(--accent-soft)] px-3 py-1.5 text-xs font-semibold text-[var(--accent-primary)] hover:opacity-90"
+              >
+                <FlaskConical className="h-4 w-4" />
+                Binas
+              </button>
+            )}
+          </div>
+        </div>
+
+        {/* Continuous All-Questions List */}
+        <div className="space-y-4">
+          {practiceQuestions.map((q, index) => {
+            const isDone = completedIds.has(q.id);
+            const answerVisible = openAnswers[q.id] ?? false;
+            const canvasOpen = openCanvases[q.id] ?? false;
+            const checkedCriteria =
+              rubricChecksByQuestion[q.id] ?? q.rubric.map(() => false);
+            const rubricAwardedTotal = q.rubric.reduce(
+              (sum, crit, i) => sum + (checkedCriteria[i] ? crit.points : 0),
+              0
+            );
+            const currentSelfScore = selfScoresByQuestion[q.id] ?? rubricAwardedTotal;
+            const selectedOption = selectedMcOptions[q.id] ?? null;
+
+            return (
+              <article
+                key={q.id}
+                data-testid={`topic-practice-item-${q.id}`}
+                data-year={q.year}
+                className={cn(
+                  'rounded-xl border bg-[var(--bg-surface)] p-4 sm:p-6 shadow-sm space-y-4',
+                  isDone
+                    ? 'border-emerald-400/70 dark:border-emerald-700/70'
+                    : 'border-[var(--border-color)]'
+                )}
+              >
+                {/* Question Header */}
+                <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border-color)] pb-3">
+                  <div className="flex flex-wrap items-center gap-2">
+                    <span className="rounded-md bg-[var(--accent-primary)] px-2.5 py-1 text-xs font-bold text-white">
+                      #{index + 1} &bull; {q.year} tv{q.period}
+                    </span>
+                    <span className="text-xs font-medium text-[var(--text-secondary)]">
+                      {q.exam_title} &bull; Vraag {q.question_number}
+                    </span>
+                    <span className="rounded-md border border-[var(--border-color)] bg-[var(--bg-surface-muted)] px-2 py-0.5 text-xs font-semibold text-[var(--text-primary)]">
+                      {q.max_points}p
+                    </span>
+                    <span
+                      className={cn(
+                        'rounded-md border px-2 py-0.5 text-xs font-semibold',
+                        difficultyBadgeStyle(q.difficulty_category)
+                      )}
+                    >
+                      Niveau {q.difficulty_level}/10
+                    </span>
+                  </div>
+
+                  <button
+                    type="button"
+                    onClick={(e) => handleToggleComplete(e, q.id, currentSelfScore)}
+                    className={cn(
+                      'inline-flex items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-semibold transition',
+                      isDone
+                        ? 'border-emerald-500 bg-emerald-600 text-white hover:bg-emerald-700'
+                        : 'border-[var(--border-color)] bg-[var(--bg-page)] text-[var(--text-primary)] hover:bg-[var(--bg-surface-muted)]'
+                    )}
+                  >
+                    <CheckCircle2 className="h-3.5 w-3.5" />
+                    {isDone ? '✓ Voltooid' : 'Markeer voltooid'}
+                  </button>
+                </div>
+
+                {/* Expandable Context Pane */}
+                {q.context && (
+                  <details className="rounded-lg border border-[var(--border-color)] bg-[var(--bg-page)] p-3">
+                    <summary className="cursor-pointer inline-flex items-center gap-1.5 text-xs font-bold text-[var(--accent-primary)]">
+                      <FileText className="h-3.5 w-3.5" />
+                      Brontekst: {q.context.title}
+                    </summary>
+                    <div className="mt-3 max-h-80 overflow-y-auto space-y-3 border-t border-[var(--border-color)] pt-3">
+                      {q.context.paragraphs && q.context.paragraphs.length > 0 ? (
+                        q.context.paragraphs.map((para, pIdx) => (
+                          <div
+                            key={`${q.context!.id}-p-${para.number}-${pIdx}`}
+                            className="grid grid-cols-[2.75rem_1fr] gap-2.5 items-start"
+                          >
+                            <div className="select-none pt-0.5 text-right font-mono text-xs text-[var(--text-secondary)]">
+                              <span className="inline-block rounded bg-[var(--bg-surface-muted)] px-1.5 py-0.5 font-semibold">
+                                [{para.number}]
+                              </span>
+                            </div>
+                            <div className="text-sm leading-relaxed text-[var(--text-primary)]">
+                              <MathMarkdown content={para.text} />
+                            </div>
+                          </div>
+                        ))
+                      ) : (
+                        <div className="text-sm leading-relaxed text-[var(--text-primary)]">
+                          <MathMarkdown content={q.context.content} />
+                        </div>
+                      )}
+                      {q.context.images.length > 0 && (
+                        <div className="space-y-2 pt-2 border-t border-[var(--border-color)]">
+                          {q.context.images.map((src) => (
+                            <img
+                              key={src}
+                              src={src}
+                              alt={`Bijlage bij ${q.context!.title}`}
+                              className="max-w-full rounded border border-[var(--border-color)] bg-white"
+                            />
+                          ))}
+                        </div>
+                      )}
+                    </div>
+                  </details>
+                )}
+
+                {q.group_title && (
+                  <h3 className="text-sm font-bold text-[var(--text-primary)]">
+                    {q.group_title}
+                  </h3>
+                )}
+
+                {q.intro_text && (
+                  <div className="rounded-lg border border-[var(--border-color)] bg-[var(--bg-surface-muted)] p-3 text-sm text-[var(--text-primary)]">
+                    <MathMarkdown content={q.intro_text} />
+                  </div>
+                )}
+
+                {q.images.length > 0 && (
+                  <div className="grid grid-cols-1 gap-2">
+                    {q.images.map((src, imgIdx) => (
+                      <figure
+                        key={src}
+                        className="overflow-hidden rounded-lg border border-[var(--border-color)] bg-white p-2"
+                      >
+                        <img
+                          src={src}
+                          alt={`Figuur ${imgIdx + 1} bij vraag ${q.question_number}`}
+                          className="mx-auto max-h-80 w-auto object-contain"
+                        />
+                      </figure>
+                    ))}
+                  </div>
+                )}
+
+                <div className="text-sm sm:text-base text-[var(--text-primary)]">
+                  <MathMarkdown content={q.question_text} />
+                </div>
+
+                {q.is_multiple_choice && q.options.length > 0 && (
+                  <div className="space-y-2">
+                    {q.options.map((option, optIdx) => {
+                      const isSelected = selectedOption === option;
+                      return (
+                        <button
+                          key={`${optIdx}-${option}`}
+                          type="button"
+                          onClick={() =>
+                            setSelectedMcOptions((prev) => ({
+                              ...prev,
+                              [q.id]: option,
+                            }))
+                          }
+                          className={cn(
+                            'flex w-full items-start gap-3 rounded-lg border px-3.5 py-2 text-left text-sm transition',
+                            isSelected
+                              ? 'border-[var(--accent-primary)] bg-[var(--accent-soft)] text-[var(--text-primary)] ring-1 ring-[var(--accent-primary)]'
+                              : 'border-[var(--border-color)] bg-[var(--bg-page)] text-[var(--text-primary)] hover:bg-[var(--bg-surface-muted)]'
+                          )}
+                        >
+                          <MathMarkdown content={option} inline />
+                        </button>
+                      );
+                    })}
+                  </div>
+                )}
+
+                {/* Lazy On-Demand WorksheetCanvas */}
+                {q.worksheet_image && (
+                  <div className="space-y-2">
+                    <button
+                      type="button"
+                      data-testid={`toggle-canvas-${q.id}`}
+                      onClick={() =>
+                        setOpenCanvases((prev) => ({
+                          ...prev,
+                          [q.id]: !canvasOpen,
+                        }))
+                      }
+                      className="inline-flex items-center gap-1.5 rounded-lg border border-[var(--border-color)] bg-[var(--bg-page)] px-3 py-1.5 text-xs font-semibold text-[var(--text-primary)] hover:bg-[var(--bg-surface-muted)]"
+                    >
+                      <PenTool className="h-3.5 w-3.5 text-[var(--accent-primary)]" />
+                      {canvasOpen
+                        ? 'Sluit tekenveld (uitwerkbijlage)'
+                        : 'Open tekenveld (uitwerkbijlage)'}
+                    </button>
+                    {canvasOpen && (
+                      <WorksheetCanvas
+                        questionId={q.id}
+                        worksheetImage={q.worksheet_image}
+                        title={`Uitwerkbijlage vraag ${q.question_number} (${q.year})`}
+                      />
+                    )}
+                  </div>
+                )}
+
+                {/* Self-scoring rubric & model answer */}
+                <div className="border-t border-[var(--border-color)] pt-3">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <span className="text-xs text-[var(--text-secondary)]">
+                      Zelfscore: <strong className="text-[var(--text-primary)]">{currentSelfScore}</strong> / {q.max_points} pt
+                    </span>
+                    <button
+                      type="button"
+                      onClick={() =>
+                        setOpenAnswers((prev) => ({
+                          ...prev,
+                          [q.id]: !answerVisible,
+                        }))
+                      }
+                      className="inline-flex items-center gap-1.5 rounded-lg bg-[var(--accent-primary)] px-3 py-1.5 text-xs font-semibold text-white hover:bg-[var(--accent-hover)]"
+                    >
+                      {answerVisible ? (
+                        <>
+                          <EyeOff className="h-3.5 w-3.5" />
+                          Verberg uitwerking
+                        </>
+                      ) : (
+                        <>
+                          <Eye className="h-3.5 w-3.5" />
+                          Toon uitwerking
+                        </>
+                      )}
+                    </button>
+                  </div>
+
+                  {answerVisible && (
+                    <div className="mt-3 space-y-3 rounded-lg border border-[var(--border-color)] bg-[var(--bg-page)] p-3.5">
+                      <div>
+                        <div className="mb-1 text-xs font-bold uppercase tracking-wide text-[var(--accent-primary)]">
+                          Modelantwoord
+                        </div>
+                        <div className="text-sm">
+                          <MathMarkdown content={q.model_answer} />
+                        </div>
+                      </div>
+                      <div className="divide-y divide-[var(--border-color)] rounded border border-[var(--border-color)] bg-[var(--bg-surface)]">
+                        {q.rubric.map((crit, cIdx) => {
+                          const checked = checkedCriteria[cIdx] ?? false;
+                          return (
+                            <label
+                              key={cIdx}
+                              className="flex cursor-pointer items-start gap-2.5 px-3 py-2 text-xs sm:text-sm"
+                            >
+                              <input
+                                type="checkbox"
+                                checked={checked}
+                                onChange={() => handleTogglePracticeCriterion(q, cIdx)}
+                                className="mt-1 h-4 w-4 accent-[var(--accent-primary)]"
+                              />
+                              <span className="flex-1">
+                                <MathMarkdown content={crit.criterion} inline />
+                              </span>
+                              <span
+                                className={cn(
+                                  'shrink-0 rounded px-2 py-0.5 text-xs font-bold',
+                                  checked
+                                    ? 'bg-emerald-100 text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300'
+                                    : 'bg-[var(--bg-surface-muted)] text-[var(--text-secondary)]'
+                                )}
+                              >
+                                {checked && <Check className="mr-0.5 inline h-3 w-3" />}
+                                {crit.points}p
+                              </span>
+                            </label>
+                          );
+                        })}
+                      </div>
+                    </div>
+                  )}
+                </div>
+              </article>
+            );
+          })}
+        </div>
+
+        <FormulaCardSidebar
+          isOpen={showFormulaSidebar}
+          onClose={() => setShowFormulaSidebar(false)}
+          subject={selectedSubject}
+        />
+        <BinasSidebar
+          isOpen={showBinasSidebar}
+          onClose={() => setShowBinasSidebar(false)}
+          subject={selectedSubject}
+        />
+      </div>
+    );
+  }
 
   if (activeQuestion) {
     return (
@@ -240,7 +713,7 @@ export function QuestionBankView({
               </option>
               {availableTopics.map((topic) => (
                 <option key={topic} value={topic}>
-                  {topic}
+                  {formatTopicOptionLabel(topic, topicStats.get(topic))}
                 </option>
               ))}
             </select>
@@ -305,6 +778,26 @@ export function QuestionBankView({
             </select>
           </div>
         </div>
+
+        {selectedSubject !== 'ALL' &&
+          selectedTopic !== 'ALL' &&
+          filteredQuestions.length > 0 && (
+            <div className="flex flex-wrap items-center justify-between gap-3 rounded-lg border border-[var(--accent-primary)]/30 bg-[var(--accent-soft)] px-4 py-2.5">
+              <div className="text-xs text-[var(--text-primary)]">
+                <strong>{selectedTopic}</strong>: {filteredQuestions.length}{' '}
+                {filteredQuestions.length === 1 ? 'vraag' : 'vragen'} beschikbaar over alle jaren.
+              </div>
+              <button
+                type="button"
+                data-testid="topic-practice-all-btn"
+                onClick={enterTopicPracticeMode}
+                className="inline-flex items-center gap-1.5 rounded-lg bg-[var(--accent-primary)] px-3.5 py-2 text-xs font-bold text-white shadow-sm hover:bg-[var(--accent-hover)] transition"
+              >
+                <Layers className="h-3.5 w-3.5" />
+                Alle {filteredQuestions.length} vragen van &apos;{selectedTopic}&apos; in één keer oefenen
+              </button>
+            </div>
+          )}
       </section>
 
       {/* Question Cards List */}
@@ -338,6 +831,7 @@ export function QuestionBankView({
                   }
                 }}
                 data-testid={`question-card-${q.id}`}
+                data-year={q.year}
                 className={cn(
                   'group cursor-pointer rounded-xl border bg-[var(--bg-surface)] p-4 shadow-sm transition hover:border-[var(--accent-primary)] hover:shadow-md',
                   isDone

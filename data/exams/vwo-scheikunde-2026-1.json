@@ -1,0 +1,1046 @@
+{
+  "id": "vwo-scheikunde-2026-1",
+  "subject": "Scheikunde",
+  "year": 2026,
+  "period": 1,
+  "title": "VWO Scheikunde 2026 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 1.6,
+  "max_points": 68,
+  "source_url": "https://www.examenblad.nl/2026/vwo/vakken/exacte-vakken/scheikunde-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-scheikunde-2026-1-q01",
+      "exam_id": "vwo-scheikunde-2026-1",
+      "question_number": 1,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur"
+      ],
+      "group_title": "Bubbelbad",
+      "intro_text": "Een bubbelbad is een verwarmd zitbad voor meerdere personen. De\nwatertemperatuur is meestal zo rond de 37 °C. Het water in een\nbubbelbad moet vrij worden gehouden van micro-organismen zoals\nbacteriën en van zogeheten zwemmersvuil (bijvoorbeeld zweet,\ncosmetica). Oplossingen van onderchlorigzuur (HClO) en\nnatriumhypochloriet (NaClO) zijn hiervoor effectieve middelen. Beide\noplossingen bevatten een sterke oxidator die zwemmersvuil afbreekt.\nHet chlooratoom in HClO en ClO‒ wordt ‘actief chloor’ genoemd, en kan\nworden beschouwd als een Cl+ deeltje. Dit Cl+ is een reactief deeltje.",
+      "question_text": "Geef de lewisstructuur van Cl+ en leg uit dat Cl+ een reactief deeltje is.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2026-1/fig-p02-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "de lewisstructuur",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente uitleg",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\nCl+ heeft een elektronenpaar te weinig / Cl+ voldoet niet aan de oktetregel /\nCl+ is een (bi)radicaal (en is daarom reactief).",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-1-q02",
+      "exam_id": "vwo-scheikunde-2026-1",
+      "question_number": 2,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "evenwicht",
+        "k"
+      ],
+      "group_title": "Bubbelbad",
+      "intro_text": "Een molecuul HClO kan het celmembraan van micro-organismen\npasseren en bacteriën doden. Een celmembraan kan worden voorgesteld\nals een dubbellaag van fosfolipide-deeltjes (figuur 1).\nfiguur 1\nHet ClO‒-ion kan het celmembraan niet passeren.",
+      "question_text": "Leg uit dat het ClO‒-ion het celmembraan niet kan passeren. Maak\neventueel gebruik van je informatieboek.\nIn een bubbelbad waarin HClO en ClO‒ aanwezig zijn, treedt evenwicht 1\nop.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "een relevante eigenschap van fosfolipide / het celmembraan",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de rest van de verklaring",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van goed te rekenen antwoorden zijn:\n- Het celmembraan heeft een apolaire interne omgeving (door de lange\napolaire vetzuurresten). Het hypochloriet-ion heeft een negatieve lading\nen kan dit dus niet passeren / zal in het polaire water blijven.\n- Het hypochloriet-ion heeft een negatieve lading. Fosfolipide heeft ook\neen negatieve lading (aan de buitenkant) en stoot het hypochloriet-ion\naf.\n- Fosfolipide heeft een positieve lading (aan de buitenkant). Het\nhypochloriet-ion heeft een negatieve lading en wordt dus (aan de\nbuitenkant van de cel) aangetrokken (en vastgehouden) door\nfosfolipide.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-1-q03",
+      "exam_id": "vwo-scheikunde-2026-1",
+      "question_number": 3,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "ph",
+        "kz",
+        "h3o+"
+      ],
+      "group_title": "Bubbelbad",
+      "intro_text": "HClO + H2O H3O+ + ClO‒ (evenwicht 1)\n H O +  ClO - \nmet =  3  \nK z.\n HClO \nEen bubbelbad heeft een gemiddelde temperatuur van 37 °C.\nDe Kz-waarde van HClO bij die temperatuur is 6·10–8.\nOmdat HClO-deeltjes beter de cel binnendringen dan ClO‒, is het\nreinigend vermogen van een oplossing van actief chloor vooral afhankelijk\nvan de hoeveelheid HClO.\nDe ligging van evenwicht 1 is afhankelijk van de temperatuur, waardoor\nook de totaal reinigende werking afhankelijk is van de temperatuur.",
+      "question_text": "Leg uit met behulp van de evenwichtsvoorwaarde of de totaal reinigende\nwerking bij 37 °C hoger of lager is dan die bij 25 °C.\n- Gebruik Binas-tabel 49 of ScienceData-tabel 9.1.c.\n- Ga ervan uit dat de pH-waarde van water onafhankelijk is van de\ntemperatuur.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2026-1/fig-p03-01.png",
+        "/exam-assets/vwo-scheikunde-2026-1/fig-p03-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "de Kz-waarde van HClO bij 25 °C is 4,0∙10‒8 en dat is lager dan die bij 37 °C / de Kz-waarde van HClO bij 25 °C is lager dan die bij 37 °C",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequent gevolg voor de verhouding [ClO ]:[HClO] -",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nDe Kz-waarde van HClO bij 25 °C is 4,0 · 10‒8 en dat is lager dan die bij\n-\n37 °C. De verhouding [ClO ] is bij 37 °C dus hoger (bij gelijke pH) dan\n[HClO]\ndie bij 25 °C. ClO– heeft een minder sterk reinigende werking dan HClO,\ndus bij 37 °C is de reinigende werking lager.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-1-q04",
+      "exam_id": "vwo-scheikunde-2026-1",
+      "question_number": 4,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "h3o+"
+      ],
+      "group_title": "Bubbelbad",
+      "intro_text": "HClO en ClO‒ zijn niet bestand tegen uv-straling. Ze worden afgebroken\ntot reactieproducten die nauwelijks een reinigende werking hebben.\nZo wordt HClO in water afgebroken tot zoutzuur en zuurstof.",
+      "question_text": "Geef de vergelijking voor deze afbraak van HClO.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2026-1/fig-p03-02.png",
+        "/exam-assets/vwo-scheikunde-2026-1/fig-p03-03.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "voor de pijl HClO en na de pijl O2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "na de pijl H3O+ en Cl‒ en de elementbalans",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\n2 HClO + 2 H2O  2 H3O+ + 2 Cl‒ + O2\nOpmerking\nHet volgende antwoord goed rekenen:\n2 HClO  2 H+ + 2 Cl‒ + O2\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 4 moet Een voorbeeld van een juist antwoord is: 2 HClO + 2 H2O → 2 H3O+ + 2 Cl‒ + O2 • voor de pijl HClO en na de pijl O2 1 • na de pijl H3O+ en Cl‒ en de elementbalans 1 Opmerking Het volgende antwoord goed rekenen: 2 HClO → 2 H+ + 2 Cl‒ + O2 vervangen worden door: Een voorbeeld van een juist antwoord is: 2 HClO + 2 H2O → 2 H3O+ + 2 Cl‒ + O2 • voor de pijl HClO en H2O en na de pijl O2 1 • na de pijl H3O+ en Cl‒ en de elementbalans en de ladingbalans 1 Opmerking Het volgende antwoord goed rekenen: 2 HClO → 2 H+ + 2 Cl‒ + O2\n- bij vraag 4 moet Een voorbeeld van een juist antwoord is: 2 HClO + 2 H2O  2 H3O+ + 2 Cl‒ + O2 • voor de pijl HClO en na de pijl O2 1 • na de pijl H3O+ en Cl‒ en de elementbalans 1 Opmerking Het volgende antwoord goed rekenen: 2 HClO  2 H+ + 2 Cl‒ + O2 vervangen worden door: Voorbeelden van een juist antwoord zijn: 2 HClO + 2 H2O  2 H3O+ + 2 Cl‒ + O2 • voor de pijl HClO en H2O en na de pijl O2 1 • na de pijl H3O+ en Cl‒ en de elementbalans en de ladingbalans 1 of 2 HClO  2 H+ + 2 Cl‒ + O2 • voor de pijl HClO en na de pijl O2 1 • na de pijl H+ en Cl‒ en de elementbalans en de ladingbalans 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-1-q05",
+      "exam_id": "vwo-scheikunde-2026-1",
+      "question_number": 5,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "kb"
+      ],
+      "group_title": "Bubbelbad",
+      "intro_text": "In bubbelbaden die worden blootgesteld aan zonlicht kan daarom beter\nhet uv-bestendige trichloorisocyanuurzuur (TCCA) worden gebruikt.\nTCCA wordt industrieel gemaakt uit ureum, natronloog en chloor. Hierbij\nwordt onder andere het tussenproduct cyanuurzuur (H3Cy) gevormd.\nDe optredende omzettingen zijn in figuur 2 onvolledig weergegeven.\nfiguur 2",
+      "question_text": "Noteer op de uitwerkbijlage de formules van de deeltjes P, Q, R en S.\nElk chlooratoom in TCCA kan ook optreden als ‘actief chlooratoom’,\nomdat in een oplossing van TCCA in water reactie 1 optreedt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2026-1/fig-p04-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2026-1/worksheet-q05.png",
+      "rubric": [
+        {
+          "criterion": "P juist",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Q en R juist",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "S juist",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "deeltje formule\nP NH3\nQ OH‒ (+ Na+)\nR H2O (+ Na+)\nS Cl2\nOpmerking\nAls voor P, R of S structuurformules zijn gebruikt, dit goedrekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-1-q06",
+      "exam_id": "vwo-scheikunde-2026-1",
+      "question_number": 6,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": "Bubbelbad",
+      "intro_text": "Bregje en Martin gebruiken TCCA-tabletten voor het reinigen van hun\nbubbelbad. Enkele gegevens van het bad en de tabletten staan in de\ntabel.\ntabel\ndichtheid van het water 1,0 · 103 kg m‒3\nmassa TCCA in een tablet 10 g\nmolaire massa TCCA 232 g mol‒1\nwaterinhoud bubbelbad 2,3 m3\nElk TCCA-tablet genereert in het bubbelbad een gehalte ‘actief chloor’\nvan 2,0 massa-ppm Cl.",
+      "question_text": "Toon dit aan. Neem aan dat de dichtheid van het badwater niet verandert\ndoor toevoeging van tabletten.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2026-1/fig-p04-02.png",
+        "/exam-assets/vwo-scheikunde-2026-1/fig-p04-03.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "omrekening van de gegeven massa TCCA naar de chemische hoeveelheid TCCA per tablet",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekening naar de chemische hoeveelheid HClO/chlooratomen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekening naar het gehalte ‘actief chloor’ in massa-ppm",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\n10 - 2\nDe chemische hoeveelheid TCCA in een tablet is = 4,31 10 (mol). ×\n232\nDe chemische hoeveelheid HClO/chlooratomen is\n4,31 10 × - 2  3 = 1,29 10 (mol). × - 1\nDe massa chlooratomen (is de massa Cl+) is 1,29 10 × - 1  35,5 = 4,59 (g).\n4,59 6\nHet gehalte ‘actief chloor’ is 10  10 = 2,0 (massa-ppm).\n2,3 1,0 10  × 3  3\nOpmerking\nAls in de totale massa de massa van het tablet (10 g) is meegerekend, dit\nniet aanrekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-1-q07",
+      "exam_id": "vwo-scheikunde-2026-1",
+      "question_number": 7,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": "Bubbelbad",
+      "intro_text": "Wanneer de TCCA op is, voegen zij een nieuw tablet aan het water toe.\nMet elk tablet stijgt de concentratie van H3Cy.\nMen adviseert het bubbelbadwater te verversen als het gehalte H3Cy\nboven 65 massa-ppm komt.",
+      "question_text": "Bereken na hoeveel TCCA-tabletten Bregje en Martin het water moeten\nverversen. De molaire massa van H3Cy is 129 g mol‒1.\nNeem aan dat de totale massa van het badwater niet verandert door\ntoevoeging van tabletten.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2026-1/fig-p04-03.png",
+        "/exam-assets/vwo-scheikunde-2026-1/fig-p04-04.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "berekening van de chemische hoeveelheid H3Cy",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekening naar het aantal tabletten",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\nDe massa H3Cy in het bubbelbad is 65 10  - 6  2,3 10 × 3  10 3 = 1,50 10 (g). × 2\n1,50 10  2\nDe chemische hoeveelheid H3Cy is = 1,16 (mol).\n129\n(1 mol H3Cy ontstaat uit 1 mol TCCA.)\nHet aantal tabletten is 1,16  232\n= 26,9. Dus na 27 tabletten moeten ze het\n10\nwater verversen.\nOpmerking\nDe uitkomst 26 tabletten goedrekenen.\nVraag Antwoord Scores\nBio-SAP uit kleding",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-1-q08",
+      "exam_id": "vwo-scheikunde-2026-1",
+      "question_number": 8,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "kb",
+        "oh-"
+      ],
+      "group_title": "Bio-SAP uit kleding",
+      "intro_text": "Een superabsorberend polymeer (SAP) is een materiaal dat grote\nhoeveelheden water kan absorberen. Dit kan bijvoorbeeld worden\ntoegepast in luiers. Onderzoekers hebben een biologisch afbreekbaar\nsuperabsorberend polymeer (bio-SAP) ontwikkeld op basis van gebruikt\nkatoen. Katoen bestaat voornamelijk uit cellulose en voor een klein deel\nuit pectine. Pectine is een polysacharide opgebouwd uit eenheden\n()-D-galacturonzuur.\nEen eenheid ()-D-galacturonzuur kan worden voorgesteld als een\neenheid ()-D-galactose, waarin de oriëntatie van de OH-groep op C1\nanders is. Verder is de CH2OH-groep vervangen door een carboxylgroep.\nIn pectine zijn de eenheden ()-D-galacturonzuur aan elkaar verbonden\ndoor middel van de OH-groepen aan de C-atomen met nummers 1 en 4.",
+      "question_text": "Teken de structuurformule van een fragment uit het midden van een keten\nvan pectine. Dit fragment moet bestaan uit twee eenheden\n()-D-galacturonzuur.\n- Gebruik de ruimtelijke notatie die ook in je informatieboek wordt\ngehanteerd.\n- Gebruik Binas-tabel 67F1 of ScienceData-tabel 13.1.d.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "de ringstructuren van ()-D-galacturonzuur weergegeven met de juiste oriëntatie van het O-atoom aan C1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de carboxylgroepen juist",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "juiste koppeling tussen twee eenheden en begin en einde van het fragment juist weergegeven, bijvoorbeeld met ~",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-1-q09",
+      "exam_id": "vwo-scheikunde-2026-1",
+      "question_number": 9,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "ph",
+        "poh"
+      ],
+      "group_title": "Bio-SAP uit kleding",
+      "intro_text": "In de productie van het bio-SAP wordt eerst cellulose gewonnen uit\ngebruikt katoen, waarna de cellulose wordt omgezet tot carboxy-\nmethylcellulose (CMC). De omzetting vindt plaats in oplossing A bij 30 °C.\nOplossing A wordt bereid door ethanol (C2H6O) en natriumhydroxide\n(NaOH) in een molverhouding van 1: 1 in water op te lossen.\nHet uiteindelijke massapercentage van ethanol en natriumhydroxide\nsamen bedraagt 18%. De dichtheid van oplossing A is 1,13×103 kg m–3.",
+      "question_text": "Bereken de pH van oplossing A bij 30 °C. Maak onder andere gebruik van\neen gegeven uit Binas-tabel 50A of ScienceData-tabel 9.1.e.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "berekening per liter van de gezamenlijke massa van NaOH en C2H5OH",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekening naar de chemische hoeveelheid NaOH en C2H5OH",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekening naar de pOH",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekening naar de pH met behulp van de Kw bij 30 °C",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\nPer liter is de massa van NaOH en C2H5OH samen\n18 3 2\n10  1,13 10 × = 2,03 10 (g). ×\n2\nDe molaire massa van NaOH en C2H5OH samen is\n40,0 + 46,1 = 86,1 (g mol ). - 1\nDe chemische hoeveelheid NaOH (en C2H5OH) per liter mengsel is dus\n2,03 10 × 2\n= 2,36 (mol), dus [OH ] - = 2,36 (mol L ). - 1\n86,1\npOH = - log 2,36 =- 0,373.\nBij 30 °C geldt: pH + pOH = 13,83.\npH = 13,83 - - 0,373 = 14,20.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-1-q10",
+      "exam_id": "vwo-scheikunde-2026-1",
+      "question_number": 10,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "kb",
+        "oh-"
+      ],
+      "group_title": "Bio-SAP uit kleding",
+      "intro_text": "Als eerste stap wordt cellulose toegevoegd aan oplossing A. Vervolgens\nwordt monochloor-ethaanzuur toegevoegd aan het reactiemengsel.\nIn de optredende reacties wordt een klein deel van de OH-groepen in\ncellulose omgezet tot OCH2COO–-groepen.\nBij deze reactie ontstaan behalve CMC ook chloride-ionen en water.\nDe omzetting van een OH-groep van cellulose is op de uitwerkbijlage\nonvolledig weergegeven.",
+      "question_text": "Maak op de uitwerkbijlage de reactievergelijking compleet.\nGebruik structuurformules voor de organische deeltjes.\nOm de gevormde CMC te kunnen omzetten tot het bio-SAP, worden eerst\nde nog aanwezige negatief geladen groepen geneutraliseerd met een\nzure oplossing. Vervolgens wordt CMC gemengd met citroenzuur (zie de\nfiguur). CMC wordt dan door condensatiereacties omgezet tot het bio-\nSAP.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2026-1/worksheet-q10.png",
+      "rubric": [
+        {
+          "criterion": "links van de pijl de structuurformule van monochloor-ethaanzuur",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "rechts van de pijl de juiste weergave van de OCH2COO–-groep",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de elementbalans en de ladingsbalans bij uitsluitend de juiste formules links en rechts van de pijl",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-1-q11",
+      "exam_id": "vwo-scheikunde-2026-1",
+      "question_number": 11,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "ester",
+        "polymeer"
+      ],
+      "group_title": "Bio-SAP uit kleding",
+      "intro_text": "figuur",
+      "question_text": "Voer de volgende opdrachten uit:\n- Geef aan welke karakteristieke groepen worden gevormd bij deze\nreacties.\n- Leg uit of er een netwerkpolymeer kan ontstaan.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2026-1/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "estergroepen/esters",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat een molecuul citroenzuur drie/meerdere zuurgroepen bevat",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat crosslinks kunnen worden gevormd en consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nEr worden estergroepen/esters gevormd.\nIn een molecuul citroenzuur zijn drie/meerdere zuurgroepen aanwezig.\nMoleculen citroenzuur kunnen dus crosslinks vormen tussen de CMC-\nketens waardoor een netwerkpolymeer ontstaat.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-1-q12",
+      "exam_id": "vwo-scheikunde-2026-1",
+      "question_number": 12,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur"
+      ],
+      "group_title": "Bio-SAP uit kleding",
+      "intro_text": "Om het bio-SAP te maken hebben de onderzoekers CMC volledig laten\nreageren met citroenzuur in de massaverhouding\nCMC: citroenzuur = 9,0: 1,0. De gemiddelde molaire massa van de\ngebruikte CMC bedraagt 152×103 g mol–1.\nHet gemiddelde aantal monomeereenheden per CMC-molecuul is 6,2×102.",
+      "question_text": "Bereken het aantal monomeereenheden CMC per molecuul citroenzuur in\nhet materiaal. Geef de uitkomst in het juiste aantal significante cijfers.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste berekening zijn:",
+          "points": 4,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste berekening zijn:\n152 10 × 3\nPer mol CMC is een massa citroenzuur nodig van = 1,69 10 (g) × 4\n9\nom het bio-SAP te maken.\nDe chemische hoeveelheid citroenzuur per mol CMC is\n1,69 10 × 4\n= 8,80 10 (mol). × 1\n192\nDe chemische hoeveelheid citroenzuur per mol CMC-eenheden is\n8,80 10 × 1\n= 1,42 10 × - 1 (mol).\n6,2 10 × 2\nHet aantal monomeereenheden CMC per molecuul citroenzuur is\n1,00\n1,42 10- = 1 7,0.\n×\nof\nPer mol citroenzuur is een massa CMC nodig van 192  9 = 1,73 10 (g) × 3 om\nhet bio-SAP te maken.\nDe chemische hoeveelheid CMC per mol citroenzuur is\n1,73 10 × 3\n= 1,14 10 × - 2 (mol).\n152 10 × 3\nHet aantal monomeereenheden CMC per molecuul citroenzuur is\n1,14 10 × - 2  6,2 10 × 2 = 7,0.\nof\nVraag Antwoord Scores\nDe chemische hoeveelheid CMC in 10,0 gram mengsel is\n9,0 - 5\n= 5,92 10 × (mol).\n152 10 × 3\nDit bevat 5,92 1 × 0 –5  6,2 × 1 0 2 = 3, 67 × 10 (m - 2 ol ) monomeereenheden.\nDe chemische hoeveelheid citroenzuur in 10,0 gram mengsel is\n1,0 - 3\n= 5,21 10 (mol). ×\n192\nHet aantal monomeereenheden CMC per molecuul citroenzuur is\n3,67 10 × - 2\n= 7,0.\n5,21 10 × - 3\n- verwerking van de factor 9 (1p)\n- verwerking van de molaire massa’s van CMC en citroenzuur (1p)\n- verwerking van de gemiddelde ketenlengte van CMC (1p)\n- significantie (1p)\nVraag Antwoord Scores\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 12 moet de volgende opmerking worden toegevoegd: Opmerking Als de omrekening naar de gevraagde verhouding ontbreekt of onjuist is, voor vraag 12 maximaal 3 scorepunten toekennen. NB a. Als het werk al naar de tweede corrector is gezonden, past de tweede corrector deze aanvulling op het correctievoorschrift toe in zowel de eigen toegekende scores als in de door de eerste corrector toegekende scores en meldt deze wijziging aan de eerste corrector. De tweede corrector vermeldt daarbij dat deze late wijziging een gevolg is van de aanvulling door het CvTE. b. Als eerste en tweede correcto",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-1-q13",
+      "exam_id": "vwo-scheikunde-2026-1",
+      "question_number": 13,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "base",
+        "ph",
+        "oh-"
+      ],
+      "group_title": "Bio-SAP uit kleding",
+      "intro_text": "Ten slotte wordt het gevormde bio-SAP nog behandeld met een base.\nDoor deze behandeling zijn in het materiaal weer OCH2COO–-groepen\naanwezig met daaraan gebonden natriumionen. Wanneer water wordt\nopgenomen in dit bio-SAP gaan de OCH2COO–-groepen elkaar afstoten.\nHierdoor ontstaat meer afstand tussen de ketens waardoor het materiaal\nzeer veel water kan opnemen.\nWanneer dit bio-SAP wordt toegepast in luiers, is de hoeveelheid water\ndie kan worden opgenomen afhankelijk van de pH van de urine.",
+      "question_text": "Leg uit of het materiaal bij lagere pH meer of minder water kan\nopnemen dan bij pH = 7. Betrek in je antwoord de interacties die een rol\nspelen bij het opnemen van water door bio-SAP.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de COO–-groepen zijn omgezet tot COOH-groepen / dat de COO–-groepen een H+ opnemen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de relevante interacties",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een goed te rekenen antwoord zijn:\n- Bij lagere pH zijn de COO–-groepen (deels) omgezet tot COOH-\ngroepen. Omdat er minder negatieve groepen zijn, zal er minder\nafstoting zijn tussen de ketens. De afstand tussen de ketens wordt\nhierdoor kleiner, waardoor er minder plaats is om watermoleculen via\ndipool-dipoolbindingen/waterstofbruggen te binden. Hierdoor kan bio-\nSAP bij lagere pH minder water opnemen (dan bij pH=7).\n- Bij lagere pH zijn de COO–-groepen (deels) omgezet tot COOH-\ngroepen. De waterstofbrug tussen watermoleculen en COOH-groepen is\nminder sterk dan de ion-dipoolbinding/hydratatie van COO–-groepen\ndoor watermoleculen. Hierdoor kan bio-SAP bij lagere pH minder water\nopnemen (dan bij pH=7).\n- Bij lagere pH zijn de COO–-groepen (deels) omgezet tot COOH-\ngroepen. De hoeveelheid waterstofbruggen die tussen de ketens kunnen\nworden gevormd neemt daardoor toe. De afstand tussen de ketens\nneemt hierdoor af, waardoor bio-SAP bij lagere pH minder water kan\nopnemen (dan bij pH=7).\n- Bij lagere pH zijn de COO–-groepen (deels) omgezet tot COOH-\ngroepen. Omdat er minder negatieve groepen aanwezig zijn, kunnen\nnatrium-ionen het materiaal verlaten. Er is tussen de ketens dus minder\nhydratatie van de natrium-ionen mogelijk, waardoor de opname van\nwater minder is.\nVraag Antwoord Scores\nDHA en zelfbruiners",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-1-q14",
+      "exam_id": "vwo-scheikunde-2026-1",
+      "question_number": 14,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "kb"
+      ],
+      "group_title": "DHA en zelfbruiners",
+      "intro_text": "Van nature wordt de huid bruin onder invloed van de zon. Bij de\nnatuurlijke bruinkleuring van de huid spelen melaninen een belangrijke\nrol. Deze groep stoffen wordt in het lichaam vooral gesynthetiseerd uit de\naminozuren tyrosine en cysteïne. Op de uitwerkbijlage is een mogelijke\nstructuurformule van feomelanine weergegeven.\nBij de vorming van een molecuul van deze stof worden van twee cysteïne-\neenheden uitsluitend H-atomen afgesplitst.",
+      "question_text": "Omcirkel op de uitwerkbijlage alle atomen die afkomstig zijn van deze\ntwee cysteïne-eenheden.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2026-1/fig-p07-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2026-1/worksheet-q14.png",
+      "rubric": [
+        {
+          "criterion": "Zie correctievoorschrift.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-1-q15",
+      "exam_id": "vwo-scheikunde-2026-1",
+      "question_number": 15,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "kb",
+        "h3o+"
+      ],
+      "group_title": "DHA en zelfbruiners",
+      "intro_text": "Om ook zonder zon de huid te bruinen, kan een\nzelfbruiner worden gebruikt. Dat is meestal een\ncrème die DHA bevat (figuur 1).\nDHA is een klein acyclisch koolhydraat.\nWanneer een oplossing van DHA langzaam wordt ingedampt, vormt zich\neen dimeer. Het O-atoom van een OH-groep van het ene molecuul DHA\nvalt hierbij als nucleofiel aan op het C-atoom van de C=O-groep van het\nandere molecuul DHA. Deze reactie kan ook worden opgevat als de\nadditie van een OH-groep aan de C=O-groep. Omdat dit tweemaal\ngebeurt, vormt zich het cyclische dimeer van DHA (figuur 2).\nfiguur 2",
+      "question_text": "Geef op de uitwerkbijlage bij elk O-atoom met een cijfer aan of deze\nafkomstig is uit een C=O-groep of uit een OH-groep van DHA.\nGebruik hiervoor de volgende cijfers:\n1 voor een O-atoom afkomstig uit een C=O-groep van DHA.\n2 voor een O-atoom afkomstig uit een OH-groep van DHA.\nDHA vormt in de huid een bruine kleur doordat het reageert met\naminozuureenheden. Op de uitwerkbijlage is een stap uit het mechanisme\nvan de reactie van DHA met een aminozuureenheid weergegeven.\nIn deze stap spelen H2O-moleculen en H3O+-ionen een rol.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2026-1/fig-p07-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2026-1/worksheet-q15.png",
+      "rubric": [
+        {
+          "criterion": "de O-atomen in de ethergroepen aangeduid met 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de rest van de O-atomen juist",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Indien het volgende antwoord is gegeven 1\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-1-q16",
+      "exam_id": "vwo-scheikunde-2026-1",
+      "question_number": 16,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "kb"
+      ],
+      "group_title": "DHA en zelfbruiners",
+      "intro_text": null,
+      "question_text": "Voer op de uitwerkbijlage de volgende opdrachten uit:\n- Teken in het omkaderde deel de niet-bindende elektronenparen.\n- Geef in het omkaderde deel met pijlen weer hoe elektronenparen\nworden verplaatst tijdens de reactie.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2026-1/worksheet-q16.png",
+      "rubric": [
+        {
+          "criterion": "de niet-bindende elektronenparen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de pijlen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-1-q17",
+      "exam_id": "vwo-scheikunde-2026-1",
+      "question_number": 17,
+      "subject": "Scheikunde",
+      "topic": "Redox & Elektrochemie",
+      "subtopics": [
+        "halfreactie",
+        "elektrode"
+      ],
+      "group_title": "DHA en zelfbruiners",
+      "intro_text": "DHA kan elektrochemisch worden geproduceerd\nop basis van glycerol (propaan-1,2,3-triol).\nIn figuur 3 is deze elektrochemische omzetting onvolledig weergegeven.\nAan de ene elektrode verloopt de omzetting van glycerol tot DHA, terwijl\naan de andere elektrode waterstof wordt gevormd.\nTijdens een experiment werd in een tijd van 3,0 uur een hoeveelheid van\n8,4 mol DHA gevormd.",
+      "question_text": "Geef de vergelijkingen van de halfreacties die verlopen en geef de\ntotaalvergelijking. Gebruik molecuulformules.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2026-1/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "de molecuulformule/structuurformule van glycerol",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de rest van de halfvergelijking van glycerol",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de halfvergelijking van de vorming van waterstof en de halfvergelijkingen in de juiste verhouding opgeteld",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "H+ en e– links en rechts van de pijl tegen elkaar weggestreept",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "C3H8O3  C3H6O3 + 2 H+ + 2 e–\n2 H+ + 2 e–  H2\nC3H8O3  C3H6O3 + H2\nIndien het volgende antwoord is gegeven 3\nC3H8O3 + 2 OH–  C3H6O3 + 2 H2O + 2 e–\n2 H2O + 2 e–  H2 + 2 OH–\nC3H8O3  C3H6O3 + H2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-1-q18",
+      "exam_id": "vwo-scheikunde-2026-1",
+      "question_number": 18,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": "DHA en zelfbruiners",
+      "intro_text": null,
+      "question_text": "Bereken de minimale stroomsterkte in ampère die nodig was tijdens het\nexperiment. 1 A = 1 C s–1.\nGeef de uitkomst in het juiste aantal significante cijfers.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "omrekening van de chemische hoeveelheid DHA naar de getransporteerde lading",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekening naar de stroomsterkte",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "significantie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\nDe getransporteerde lading is 8,4 10  -  6 2  9,65 × 10 4 = 1, 62 (C).\n1,62 - 4\nDe gemiddelde stroomsterkte is = 1,5 10 (A). ×\n3,0  60  60\nOpmerking\nAls een onjuist antwoord op vraag 18 het consequente gevolg is van een\nonjuist antwoord op vraag 17, dit niet aanrekenen.\nVraag Antwoord Scores\nDe productie van propeenoxide",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-1-q19",
+      "exam_id": "vwo-scheikunde-2026-1",
+      "question_number": 19,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "ph",
+        "kb"
+      ],
+      "group_title": "De productie van propeenoxide",
+      "intro_text": "Propeenoxide (figuur 1) wordt onder andere gebruikt als\ngrondstof voor de productie van koelmiddelen.\nOp de uitwerkbijlage bij vraag 24 is het blokschema van\neen veelgebruikte productiemethode van propeenoxide\nonvolledig weergegeven.\nDe productie start in reactor 1 (R1) met de reactie van 2-methylpropaan\nmet lucht. Hierbij wordt de stof MPHO gevormd. In figuur 2 is een deel\nvan het mechanisme van deze reactie weergegeven.\nfiguur 2\nIn het mechanisme komt het MPO-radicaal voor. De structuurformule van\ndit deeltje is niet weergegeven in figuur 2.",
+      "question_text": "Teken de lewisstructuur van het MPO-radicaal.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2026-1/fig-p09-02.png",
+        "/exam-assets/vwo-scheikunde-2026-1/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "de niet-bindende elektronen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de rest van de structuur",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-1-q20",
+      "exam_id": "vwo-scheikunde-2026-1",
+      "question_number": 20,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "ph"
+      ],
+      "group_title": "De productie van propeenoxide",
+      "intro_text": "In R1 wordt behalve MPHO ook 2-methylpropaan-2-ol gevormd. Tevens\nontstaan hier de belangrijkste nevenproducten propanon en water.\nHet reactiemengsel afkomstig uit R1 bevat geen zuurstof meer.\nHet mengsel wordt in scheidingsruimte 1 (S1) gedestilleerd. De gasstroom\ndie S1 verlaat, bevat stikstof, propanon en 2-methylpropaan.\nDe andere stroom is vloeibaar en bevat MPHO, 2-methylpropaan-2-ol en\nwater. Het kookpunt van MPHO is hoger dan dat van\n2-methylpropaan-2-ol.",
+      "question_text": "Geef aan tussen welke temperatuurgrenzen het mengsel afkomstig uit R1\nmoet worden gedestilleerd.\nGebruik in je antwoord gegevens uit je informatieboek.\nDe gasstroom vanuit S1 met stikstof, propanon en 2-methylpropaan wordt\nnaar een koeler geleid. Het propanon wordt vanuit de koeler afgevoerd als\nafval. De rest van de gasstroom wordt van de koeler teruggevoerd naar\nR1. Het is noodzakelijk om een deel van de gasstroom die van de koeler\nnaar R1 gaat, af te voeren als afvalstroom.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "de kookpunten van propanon en 2-methylpropaan-2-ol",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nHet kookpunt van propanon is 329 K (en van 2-methylpropaan 261 K).\nHet kookpunt van 2-methylpropaan-2-ol is 355/356 K (en van water\n373 K). Dus 329 K < T scheiding < 355/356 K.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-1-q21",
+      "exam_id": "vwo-scheikunde-2026-1",
+      "question_number": 21,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "ph"
+      ],
+      "group_title": "De productie van propeenoxide",
+      "intro_text": null,
+      "question_text": "Leg uit dat een deel van deze gasstroom moet worden afgevoerd.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat stikstof steeds wordt aangevoerd",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequent gevolg",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\n(In deze gasstroom is nog stikstof aanwezig.) Omdat steeds nieuwe lucht\nwordt aangevoerd, wordt ook steeds stikstof aangevoerd in R1.\nStikstof hoopt zich dus op (tenzij een deel van de gasstroom wordt\nafgevoerd).\nOpmerking\nDe volgende antwoorden goedrekenen:\n- De CO2/argon uit de aangevoerde lucht wordt niet verbruikt. Door een\ndeel van de gasstroom af te voeren wordt ophoping voorkomen.\n- Omdat steeds nieuwe lucht wordt aangevoerd, wordt ook steeds stikstof\naangevoerd in R1. Door een deel van de gasstroom af te voeren wordt\ndrukopbouw voorkomen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-1-q22",
+      "exam_id": "vwo-scheikunde-2026-1",
+      "question_number": 22,
+      "subject": "Scheikunde",
+      "topic": "Groene Chemie & Materialen",
+      "subtopics": [
+        "atoomeconomie",
+        "e-factor",
+        "afval"
+      ],
+      "group_title": "De productie van propeenoxide",
+      "intro_text": "De vloeistofstroom afkomstig uit S1 wordt doorgevoerd naar reactor 2\n(R2). In R2 wordt propeen toegevoegd. MPHO en propeen worden in R2\nvolledig omgezet tot propeenoxide en (extra) 2-methylpropaan-2-ol (vanaf\nnu 2-MP-ol). De totaalreactie van het proces in R1 en R2 is hieronder\ngegeven.\ntotaalreactie\nC3H6 + O2 + C4H10 → C3H6O + C4H10O\npropeen 2-methylpropaan propeenoxide 2-MP-ol\nDe grondstoffen zijn in dit proces zo gekozen, dat niet alleen\npropeenoxide maar ook het bijproduct 2-MP-ol kan worden verkocht.\nBij de gelijktijdige vorming van 1,0·103 mol propeenoxide en 1,0·103 mol\n2-MP-ol ontstaat 7,80 kg afval. Dit afval bestaat uit de afvalstroom vanuit\nde koeler en vervuild proceswater.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Geef aan wat de atoomeconomie van de totaalreactie is.\n- Bereken de E-factor van het totale proces.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "de atoomeconomie is 100%",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de molaire massa’s",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekening van de chemische hoeveelheid propeenoxide naar de totale massa product",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "rest van de berekening juist",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nDe atoomeconomie is 100% (want alle gebruikte atomen komen in de\ngewenste producten uit).\nDe massa propeenoxide is 1,0 10 × 3  58,1 10  - 3 = 58,1 (kg).\nDe massa 2-MP-ol is 1,0 10 × 3  74,1 10  - 3 = 74,1 (kg).\n7,80 - 2\nE-factor = = 5,9 10 ×\n 58,1 + 74,1 \nOpmerking\nAls is genoteerd/berekend dat de atoomeconomie (veel) kleiner is dan\n100%, omdat bij de productie van propeenoxide ook 2-MP-ol wordt\ngevormd, dit goedrekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-1-q23",
+      "exam_id": "vwo-scheikunde-2026-1",
+      "question_number": 23,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "kz"
+      ],
+      "group_title": "De productie van propeenoxide",
+      "intro_text": "Water, 2-MP-ol en propeenoxide afkomstig uit R2 zijn volledig mengbaar.\nIn scheidingsruimte 2 (S2) worden deze stoffen door gefractioneerde\ndestillatie gescheiden in drie afzonderlijke stromen.\nDat propeenoxide volledig mengbaar is met water, kan onder andere\nworden verklaard uit de afwijkende bindingshoeken rondom het O-atoom.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Leg uit hoe groot de verwachte bindingshoek C-O-C in een molecuul\npropeenoxide is volgens de VSEPR-theorie.\n- Leg uit, met behulp van figuur 1, hoe groot de bindingshoek C-O-C in\nhet molecuul propeenoxide is.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "het omringingsgetal van het O-atoom is 4 / het O-atoom wordt omringd door vier elektronenparen, waardoor de verwachte bindingshoek 109° is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "in een gelijkzijdige driehoek is deze bindingshoek 60°",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nHet omringingsgetal van het O-atoom is 4 / het O-atoom wordt omringd\ndoor vier elektronenparen, waardoor de verwachte bindingshoek (ongeveer)\n109° is. Het O-atoom is onderdeel van een gelijkzijdige driehoek, waardoor\nde bindingshoek (ongeveer) 60° is.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-1-q24",
+      "exam_id": "vwo-scheikunde-2026-1",
+      "question_number": 24,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "kb"
+      ],
+      "group_title": "De productie van propeenoxide",
+      "intro_text": "In het blokschema ontbreken S2 en enkele stofstromen.",
+      "question_text": "Maak op de uitwerkbijlage het blokschema compleet.\n- Teken S2.\n- Teken ontbrekende pijlen en noteer ontbrekende stoffen bij alle pijlen.\nHoud hierbij rekening met hergebruik van stoffen.\n- Bij stofstromen aangeduid met een * hoef je niets aan te geven.\nHet eindproduct propeenoxide kan vervolgens worden omgezet tot het\npolymeer PPG. Een keten van PPG wordt in enkele stappen gevormd:\nstap 1 reactie van propeenoxide met water tot propaan-1,2-diol\nstap 2 reactie van propaan-1,2-diol met n moleculen propeenoxide\nstap 3 terminatie",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2026-1/worksheet-q24.png",
+      "rubric": [
+        {
+          "criterion": "de stofstromen van MPHO en propanon",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de stofstromen van 2-methylpropaan en stikstof en de afvalstroom vanuit de koeler aangegeven op de juiste plaats",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de stofstromen van propeen en propeenoxide",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de stofstromen van 2-MP-ol en water",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nOpmerking\nDe volgorde van de uitstromen uit S2 niet beoordelen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2026-1-q25",
+      "exam_id": "vwo-scheikunde-2026-1",
+      "question_number": 25,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "polymeer",
+        "structuurformule"
+      ],
+      "group_title": "De productie van propeenoxide",
+      "intro_text": "Het mechanisme van stap 2 is in figuur 3 weergegeven.\nfiguur 3",
+      "question_text": "Teken de structuurformule van een fragment uit het midden van een\nmolecuul van het ontstane polymeer. Dit gedeelte moet zijn ontstaan uit drie\nmoleculen propeenoxide.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2026-1/fig-p11-01.png",
+        "/exam-assets/vwo-scheikunde-2026-1/fig-p11-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "de monomeereenheden hebben een hoofdketen van twee C-atomen en een O-atoom",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de methylgroepen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "begin en einde van het fragment weergegeven met ~ en de rest van de structuurformule",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n5 Aanleveren scores\nVerwerk de scores van de alfabetisch eerste vijf kandidaten per examinator in de\napplicatie Wolf. Cito gebruikt deze gegevens voor de analyse van de examens.\nOm de gegevens voor dit doel met Cito uit te wisselen dient u ze uiterlijk op 28 mei te\naccorderen.\nOok na 28 mei kunt u nog tot en met 10 juni gegevens voor Cito accorderen. Deze\ngegevens worden niet meer meegenomen in de hierboven genoemde analyses, maar\nworden wel meegenomen bij het genereren van de groepsrapportage.\nNa accordering voor Cito kunt u in Wolf de gegevens nog wijzigen om ze vervolgens vrij\nte geven voor het overleg met de externe corrector. Deze optie is relevant als u Wolf\nook gebruikt voor uitwisseling van de gegevens met de externe corrector.\nTweede tijdvak\nOok in het tweede tijdvak wordt de normering mede gebaseerd op door kandidaten\nbehaalde scores. Wissel te zijner tijd ook voor al uw tweede-tijdvak-kandidaten de\nscores uit met Cito via Wolf. Dit geldt niet voor de aangewezen vakken.\n6 Bronvermeldingen\nAlle figuren: Stichting Cito Instituut voor Toetsontwikkeling, 2026\nBubbelbad\nopgave naar aanleiding van\nS. Fukazaki, Biocontrol Science, 2006, Vol.11, No.4,147-157\nBio-SAP uit kleding\nopgave naar aanleiding van\nC. Lacoste et al, European Polymer Journal 116 (2019) 38-44\nDHA en zelfbruiners\nopgave naar aanleiding van\nR. Ciriminna et al, ChemistryOpen 2018, 7, 233-236\nen\nC. Liu et al, Applied Catalysis B: Environmental 265 (2020) 118543\nDe productie van propeenoxide\nopgave naar aanleiding van\nT.A. Nijhuis et al, Ind. Eng. Chem. Res. 2006, 45, 3447-3459\neinde  einde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q4: bij vraag 4 moet Een voorbeeld van een juist antwoord is: 2 HClO + 2 H2O → 2 H3O+ + 2 Cl‒ + O2 • voor de pijl HClO en na de pijl O2 1 • na d",
+    "aanvulling aanvulling_2.pdf q4: bij vraag 4 moet Een voorbeeld van een juist antwoord is: 2 HClO + 2 H2O  2 H3O+ + 2 Cl‒ + O2 • voor de pijl HClO en na de pijl O2 1 • na d",
+    "aanvulling aanvulling_2.pdf q12: bij vraag 12 moet de volgende opmerking worden toegevoegd: Opmerking Als de omrekening naar de gevraagde verhouding ontbreekt of onjuist is,"
+  ]
+}

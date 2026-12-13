@@ -1,0 +1,840 @@
+{
+  "id": "vwo-wiskunde-b-2019-1",
+  "subject": "Wiskunde B",
+  "year": 2019,
+  "period": 1,
+  "title": "VWO Wiskunde B 2019 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 1.8,
+  "max_points": 80,
+  "source_url": "https://www.examenblad.nl/2019/vwo/vakken/exacte-vakken/wiskunde-b-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-b-2019-1-q01",
+      "exam_id": "vwo-wiskunde-b-2019-1",
+      "question_number": 1,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "middelpunt",
+        "straal"
+      ],
+      "group_title": "Lijnen door de oorsprong en een cirkel",
+      "intro_text": "Gegeven is cirkel c met middelpunt (1, 7) en straal 5.\n x   1\n  =× t  is een vectorvoorstelling van een lijn k door de oorsprong.\n y   2\nLijn k snijdt cirkel c in twee punten.",
+      "question_text": "Bereken exact de coördinaten van deze snijpunten.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een vergelijking van c is ( x − 1 ) 2 + ( y − 7 ) 2 = 25",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor de snijpunten geldt ( t − 1) 2 + (2 t − 7) 2 = 25",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Herleiden tot 5 t 2 − 30 t + 25 = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een exacte berekening waaruit volgt t = of 1 t = 5",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De snijpunten zijn (1, 2) en (5,10)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Een vergelijking van c is ( x - 1 ) 2 + ( y - 7 ) 2 = 25 (1p)\n- Voor de snijpunten geldt (omdat x = 1 y een vergelijking van k is)\n2\n( 1 ) 2 2\ny - 1 + ( y - 7 ) = 25 1\n2\n- Herleiden tot 5 y 2 - 15 y + 25 = 0 (1p)\n4\n- Een exacte berekening waaruit volgt y = 2 of y = 10 (1p)\n- De snijpunten zijn (1, 2) en (5,10) (1p)\nRechts van het snijpunt",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2019-1-q02",
+      "exam_id": "vwo-wiskunde-b-2019-1",
+      "question_number": 2,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "snijpunt"
+      ],
+      "group_title": "Rechts van het snijpunt",
+      "intro_text": "De functies f en g zijn gegeven door: figuur\nf x ( ) = 3cos(2 ) x - 2 x en y\ng x ( ) = 3 - 2 x\nDe grafiek van g snijdt de x-as in punt A. g\nDe grafiek van f heeft diverse toppen, alle\nA\nmet een positieve x-coördinaat. O x\nPunt B is de derde van deze toppen.\nZie de figuur.\nf\nEr geldt: punt B ligt rechts van punt A.",
+      "question_text": "Toon dit aan met behulp van de afgeleide\nvan f. B",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2019-1/fig-p03-01.png",
+        "/exam-assets/vwo-wiskunde-b-2019-1/fig-p03-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De x-coördinaat van A is 4,5",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De afgeleide van f  is f ' x ( ) = − 6sin(2 ) x −",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe uit de vergelijking − 6sin(2 ) x − = 0 de 2 x x-coördinaat van B gevonden kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Deze x-coördinaat is 4,7...( > 4,5 ), dus B ligt rechts van A",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "1\n2 x\n1\nOpmerking\nAls de kandidaat bij het differentiëren de kettingregel niet of niet correct\nheeft toegepast, voor deze vraag maximaal 3 scorepunten toekennen.\nVraag Antwoord Scores\nAltijd raak",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2019-1-q03",
+      "exam_id": "vwo-wiskunde-b-2019-1",
+      "question_number": 3,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "verschuiving"
+      ],
+      "group_title": "Altijd raak",
+      "intro_text": "Voor p  is de functie 1 pf gegeven door:\npf ( ) x = p + x - p\nIn figuur 1 is voor enkele waarden van p de grafiek van pf weergegeven\nen ook lijn k met vergelijking y = x + 1.\n4\nfiguur 1\ny\nk\nf7\nf4\nf3\nf1\nO x\nLijn k raakt de grafiek van pf voor elke waarde van p . 1",
+      "question_text": "Bewijs dit.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2019-1/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "pf ' x ( ) =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In het raakpunt moet gelden = 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt x = 1 + p",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "pf ( 1 + p ) = p + 1 + p − p = p + 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "x = 1 + p invullen in de vergelijking van k geeft y = 1 + p + 1 = p + 1 , 4 4 4 2 dus lijn k raakt de grafiek van pf voor elke toegestane waarde van p",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "1\n2 x - p\n1\n2 x - p\n4\n4 4 2\nof\n1\n- Bekijk g x ( ) = x, dan g' x ( ) = (1p)\n2 x\n1 1\n- In het raakpunt moet gelden =, dus 1 x = 4 (1p)\n2 x\n- g ( ) 1 = 1 en x = 1 invullen in de vergelijking van k geeft y = 1 + 1 = 1,\n4 2 4 4 4 2\ndus lijn k raakt de grafiek van g 1\n- De grafiek van pf ontstaat uit de grafiek van g door deze p naar rechts\nen p omhoog te verschuiven 1\n(Deze verschuiving komt overeen met de vector p  \n-   en) dat is de\n p \nrichtingsvector van lijn k, dus lijn k raakt de grafiek van pf voor elke\ntoegestane waarde van p 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2019-1-q04",
+      "exam_id": "vwo-wiskunde-b-2019-1",
+      "question_number": 4,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "grafiek"
+      ],
+      "group_title": "Altijd raak",
+      "intro_text": "Voor p  heeft de grafiek van 1 pf een randpunt, ook wel beginpunt\ngenoemd. De randpunten van de grafieken in figuur 1 zijn met een stip\naangegeven.\nEr geldt voor elke p : het randpunt van de grafiek van 1 pf ligt op de\ngrafiek van pf -. 1",
+      "question_text": "Bewijs dat inderdaad voor p  geldt: het randpunt van de grafiek van 1 pf",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De x-coördinaat van het randpunt van de grafiek van pf is p",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "pf − 1( ) x = p −+ 1 x − p + 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "f p − 1( ) p = p = f p ( ) p (, dus het randpunt van de grafiek van pf ligt op de grafiek van pf −) 1",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2019-1-q05",
+      "exam_id": "vwo-wiskunde-b-2019-1",
+      "question_number": 5,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "grafiek"
+      ],
+      "group_title": "Altijd raak",
+      "intro_text": "ligt op de grafiek van pf -. 1\nPunt A(1,1) is het randpunt van de grafiek van 1f. Punt B(2, 2) is het\nrandpunt van de grafiek van 2f. B ligt dus op de grafiek van 1f.\nDoor de punten A en B gaat een lijn l.\nV is het vlakdeel dat wordt ingesloten door lijn l en de grafiek van 1f.\nZie figuur 2.\nfiguur 2\nf2\nB\nf1\nV\nl\nA",
+      "question_text": "Bereken exact de oppervlakte van V.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2019-1/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een vergelijking van lijn l is y = x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oppervlakte is gelijk aan ( ∫ 1 + x −− 1 x ) d x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een primitieve van 1 + x −− 1 x is x + ( x − 1 ) − x",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "De oppervlakte is gelijk aan 1 6",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2\n1\n2 3 2 1 2\n3 2\nVraag Antwoord Scores\nSlingshot\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 5 moet het volgende worden toegevoegd: Opmerking Voor het derde antwoordelement mogen 0, 1 of 2 scorepunten worden toegekend. en Op pagina 8,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2019-1-q06",
+      "exam_id": "vwo-wiskunde-b-2019-1",
+      "question_number": 6,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [],
+      "group_title": "Slingshot",
+      "intro_text": "De Slingshot is een kermisattractie. foto\nTussen de toppen van twee palen hangt aan\ntwee identieke elastische koorden een capsule\ndie plaats biedt aan twee personen. Zie de foto.\nDe capsule wordt allereerst omlaag getrokken\ntot aan de grond. Op dat moment gaan er twee\npersonen in de capsule zitten. Vervolgens wordt\nde capsule losgelaten. De capsule schiet dan\nrecht omhoog. Daarna valt hij recht omlaag,\ngaat weer omhoog, enzovoorts. Na enige tijd\nkomt de capsule stil te hangen.\nGegeven is:\n- De palen staan 14 m uit elkaar.\n- De palen staan verticaal.\n- De palen zijn 20 m hoog.\n- Zonder uitrekking heeft elk koord een lengte van 8 m.\n- Elk koord trekt aan de capsule met een kracht die afhangt van de\nlengte van het uitgerekte koord. De grootte van deze kracht kan\nberekend worden met de formule:\nF = 0,6 ( × L - 8)\nk\nHierbij is F de grootte van de kracht in kN (kilonewton) en L de k\nlengte van het uitgerekte koord in m (met L  8 ).\nfiguur 1\n14 m\nA B\nIn figuur 1 is de beginsituatie\nweergegeven. De capsule is aangegeven\nmet het punt C en de toppen van de palen\nmet A en B.\nDe capsule bevindt zich op de grond,\nmidden tussen de palen.\nBeide koorden, CA en CB, zijn dan flink\n20 m\nuitgerekt en staan strak.",
+      "question_text": "Bereken de grootte van de kracht in kN\nwaarmee een koord in de beginsituatie Fk Fk\naan de capsule trekt. Geef je\neindantwoord in één decimaal.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2019-1/fig-p06-02.png",
+        "/exam-assets/vwo-wiskunde-b-2019-1/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "L = 20 2 + 7 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "L = 21,18... (of L − 8 = 13,18... )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "F = k 7,9 (kN)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2019-1-q07",
+      "exam_id": "vwo-wiskunde-b-2019-1",
+      "question_number": 7,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "cos",
+        "tan"
+      ],
+      "group_title": "Slingshot",
+      "intro_text": "C\nDe twee krachten kun je weergeven met twee vectoren.\nDe som van deze twee vectoren is een vector die een verticale kracht\nweergeeft met grootte F. De grootte van deze kracht kan berekend kv\nworden met de volgende formule:\nF = 2 × F × cos( \nkv k\nHierin is  de hoek tussen een koord en de verticale vector. Zie figuur 2.\nfiguur 2 figuur 3\n14 m 14 m\nA B A B\nx\nFkv x Fk Fk\nC\n20 m Fk α α Fk 20 m\nFz\nC\nOp de capsule, inclusief de twee personen, werkt niet alleen de kracht\nvan beide koorden, maar ook de zwaartekracht F, die recht naar z\nbeneden is gericht. Zie figuur 3. Deze zwaartekracht bedraagt 1,8 kN.\nIn figuur 2 en figuur 3 is ook het hoogteverschil tussen C en de toppen\nvan de palen met x aangegeven.\nNa een aantal keren op en neer te zijn geslingerd, is de capsule tot\nstilstand gekomen. Op dat moment heft de zwaartekracht de twee\nkrachten op die door de koorden samen worden uitgeoefend.\nEr geldt dan dus: F = F\nkv z\nDe hoogte waarop de capsule tot stilstand komt, is te berekenen door\neerst F in x uit te drukken. kv",
+      "question_text": "Druk F uit in x en bereken daarmee hoe hoog de capsule boven de kv\ngrond hangt als hij tot stilstand is gekomen. Geef je eindantwoord in\ngehele meters.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2019-1/fig-p07-01.png",
+        "/exam-assets/vwo-wiskunde-b-2019-1/fig-p07-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "L = x 2 + 49",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "cos( α) =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "F kv = 2 0,6 ⋅ ⋅ x + 49 − 8 ⋅",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De vergelijking 2 0,6 ⋅ ⋅ x + 49 − 8 ⋅ = 1,8 moet worden x 2 + 49 opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking wordt opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "x = 7,25... , dus het antwoord is 13 (m)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "x\nL\n( 2 ) x\nx 2 + 49\n( 2 ) x\nEen logaritmische functie en haar afgeleide",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2019-1-q08",
+      "exam_id": "vwo-wiskunde-b-2019-1",
+      "question_number": 8,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "snijpunt"
+      ],
+      "group_title": "Een logaritmische functie en haar afgeleide",
+      "intro_text": "De functies f en g worden gegeven door:\nf x ( ) = x ln( ) x - x + 1\ng x ( ) = f ' x ( )",
+      "question_text": "Bereken exact de x-coördinaten van de snijpunten van de grafieken\nvan f en g.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "g x ( ) = ⋅ 1 ln( ) x + x ⋅ 1 − 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Uit f x ( ) = g x ( ) volgt x ln ( ) x − x + = 1 ln ( ) x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt ( x − 1 ln ) ( ) x = x − 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt x −= 1 0 of ln( ) x = 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus x = of 1 x = e",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "x\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2019-1-q09",
+      "exam_id": "vwo-wiskunde-b-2019-1",
+      "question_number": 9,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "snijpunt"
+      ],
+      "group_title": "Een logaritmische functie en haar afgeleide",
+      "intro_text": "Er is één waarde van p waarvoor geldt:\n2 p\n g x ( ) d x = 0\np\nVoor deze waarde van p is de situatie in de figuur geschetst.\nfiguur\ny\ng\np\n2p x",
+      "question_text": "Bereken exact deze waarde van p. Schrijf je eindantwoord in de vorm\np = a e, waarbij a een getal is.",
+      "max_points": 7,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2019-1/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "∫ g x ( ) d x = f ( 2 p ) − f ( ) p",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "f ( 2 p ) − f ( ) p = 2 p ⋅ ln(2 ) p − 2 p + − 1 ( p ⋅ ln( ) p − p + 1 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Uit ∫ g x ( ) d x = 0 volgt 2 p ⋅ ln(2 ) p − p ⋅ ln( ) p = p",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "2ln(2 ) p − ln( ) p = ( 1 p = 0 voldoet niet)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het linkerlid is gelijk aan ln  = ln(4 ) p , dus de vergelijking  p    ln(4 ) p = moet worden opgelost 1",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt p = 1 4 e",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 p\np\n2 p\np\n ( 2 p ) 2 \nof\n2 p\n- ∫ g x ( ) d x = f ( 2 p ) - f ( ) p (1p)\np\n- f ( 2 p ) - f ( ) p = 2 p ⋅ ln(2 ) p - 2 p + - 1 ( p ⋅ ln( ) p - p + 1 ) (1p)\n2 p\n- Uit ∫ g x ( ) d x = 0 volgt 2 p ⋅ ln(2 ) p - p ⋅ ln( ) p = p (1p)\np\n- 2ln(2 ) p - ln( ) p = ( 1 p = 0 voldoet niet) (1p)\n- Het linkerlid is gelijk aan 2(ln(2) + ln( )) p - ln( ) p = 2ln(2) + ln( ) p, dus de\nvergelijking ln( ) p = - 1 2ln(2) moet worden opgelost 2\n- Een exacte berekening waaruit volgt p = 1 4 e (1p)\nof\n- De oppervlaktes van de vlakdelen moeten gelijk zijn en het snijpunt van\nde grafiek met de x-as ligt bij x =, dus de vergelijking 1\n1 2 p\n- ∫ g x ( ) d x = ∫ g x ( ) d x moet worden opgelost 1\np 1\n- Hieruit volgt de vergelijking ( - f (1) - f p ( ) ) = f (2 ) p - f (1) (1p)\n- Dit geeft p ⋅ ln( ) p - p + = 1 2 p ⋅ ln(2 ) p - 2 p + 1 (1p)\n- 2ln(2 ) p - ln( ) p = ( 1 p = 0 voldoet niet) (1p)\n ( 2 p ) 2 \n- Het linkerlid is gelijk aan ln  = ln(4 ) p, dus de vergelijking\n p \n \nln(4 ) p = moet worden opgelost 1 2\n- Hieruit volgt p = 1 4 e (1p)\nVraag Antwoord Scores\nGebroken goniometrische functie\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 9 moet het volgende worden toegevoegd: Opmerking Voor het vijfde antwoordelement van het eerste, tweede en derde antwoordalternatief mogen 0, 1 of 2 scorepunten worden toegekend. en Op pagina 13 en 14,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2019-1-q10",
+      "exam_id": "vwo-wiskunde-b-2019-1",
+      "question_number": 10,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "snijpunt"
+      ],
+      "group_title": "Gebroken goniometrische functie",
+      "intro_text": "De functie f is gegeven door: figuur 1\ncos( ) x y\nf x ( ) =\n- sin ( ) 2 x\nf\nLijn k is de lijn met vergelijking\ny = 2.\nA B k\nLijn k en de grafiek van f hebben\noneindig veel snijpunten. De punten\nA en B zijn de twee snijpunten met O x\nde kleinste positieve x-coördinaten.\nDeze zijn in figuur 1 aangegeven.",
+      "question_text": "Bereken exact de x-coördinaten van A en B.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2019-1/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vergelijking = 2 moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "= 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt 2 cos ( ) ⋅ 2 x − cos( ) x − 2 = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking exact opgelost kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft cos( ) x = − 1 2 ( cos( ) x = 2 heeft geen oplossingen)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt dat de x-coördinaten van A en B 3 4 π en 5 4 π zijn",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "cos( ) x\n- sin ( ) 2 x\ncos( ) x\ncos ( ) 1 2 x -\n2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2019-1-q11",
+      "exam_id": "vwo-wiskunde-b-2019-1",
+      "question_number": 11,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "asymptoot"
+      ],
+      "group_title": "Gebroken goniometrische functie",
+      "intro_text": "Voor elke waarde van p is de functie pf gegeven door:\ncos( ) x\nf ( ) x =\np p - sin ( ) 2 x",
+      "question_text": "Onderzoek of er waarden van p zijn waarvoor de grafiek van pf\nperforaties heeft.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De teller en de noemer moeten (voor dezelfde waarde van x) gelijk zijn aan 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De teller is 0 als x = 1 π + k ⋅π",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor al deze waarden van x geldt: sin ( ) 2 x = 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(Voor al deze waarden van x geldt:) de noemer is 0 als p = 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "f x 1 ( ) = = =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "lim f x 1 ( ) (en de limiet voor de andere waarden van x) bestaat niet, dus x →π 1 2 de grafiek van 1f heeft geen perforatie (dus er is geen waarde van p waarvoor de grafiek van pf een perforatie heeft)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2\ncos( ) x cos( ) x 1\n1 sin ( ) - 2 x cos ( ) 2 x cos( ) x\nof\n- De teller en de noemer moeten (voor dezelfde waarde van x) gelijk zijn\naan 0 1\n- De teller is 0 als x = 1 π + k ⋅π (1p)\n2\n- Voor al deze waarden van x geldt: sin ( ) 2 x = 1 (1p)\n- (Voor al deze waarden van x geldt:) de noemer is 0 als p = 1 (1p)\n- De onderbouwde constatering dat de grafiek van 1f bij x = 1 π (en voor\n2\nde andere waarden van x) een verticale asymptoot heeft 1\n- Dus de grafiek van 1f heeft geen perforatie (dus er is geen waarde van\np waarvoor de grafiek van pf een perforatie heeft) 1\nof\nVraag Antwoord Scores\n- De teller en de noemer moeten (voor dezelfde waarde van x) gelijk zijn\naan 0 1\n- De noemer is 0 als sin ( ) 2 x = p; dan geldt cos ( ) 2 x = - 1 p, dus\ncos( ) x = ± 1 - p 1\n- De teller is voor zo’n waarde van x gelijk aan 0 als p = 1 (1p)\ncos( ) x cos( ) x 1\n- f x 1 ( ) = = = (1p)\n1 sin ( ) - 2 x cos ( ) 2 x cos( ) x\n- cos( ) x = 0 als x = 1 π + k ⋅π (1p)\n2\n- lim f x 1 ( ) (en de limiet voor de andere waarden van x) bestaat niet, dus\nx →π 1 2\nde grafiek van 1f heeft geen perforatie (dus er is geen waarde van p\nwaarvoor de grafiek van pf een perforatie heeft) 1\nOpmerking\nAls de kandidaat de functies pf niet op hun hele domein beschouwt en bij\nhet oplossen van cos( ) x = 0 bijvoorbeeld alleen de oplossing x = 1 π\n2\ngebruikt, voor deze vraag hoogstens 5 scorepunten toekennen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2019-1-q12",
+      "exam_id": "vwo-wiskunde-b-2019-1",
+      "question_number": 12,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek",
+        "gebroken"
+      ],
+      "group_title": "Gebroken goniometrische functie",
+      "intro_text": "In de rest van de opgave beperken we ons tot waarden van p waarvoor\ngeldt: p  0\nDe punten op de grafiek van pf met x-coördinaten 0,  en 2 noemen\nwe respectievelijk P, Q en R.\nIn figuur 2 is voor een waarde van p de grafiek van pf weergegeven.\nOok zijn de lijnstukken PQ en QR weergegeven.\nfiguur 2\ny\nfp\nP R\nO x\nQ\nEr zijn waarden van p waarvoor PQ en QR loodrecht op elkaar staan.",
+      "question_text": "Bereken exact deze waarden van p.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2019-1/fig-p09-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De punten zijn P( 0, p , Q( 1 ) π − , 1 ) en R( 2π , p 1 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De richtingscoëfficiënt van PQ is − π en van QR 2 pπ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "PQ en QR staan loodrecht op elkaar als − ⋅ = − = − 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt p = −π of p = π",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "p\n2\np\n2 2 4\np π p π p 2 π 2\n2 2\nof\n- De punten zijn P( 0, p, Q( 1 ) π -, 1 ) en R( 2π, p 1 ) (1p)\np\n  π    π \n- PQ =  2  en QR =  2  (1p)\n -   \n p   p \n   π  π  4\n- PQ en QR staan loodrecht op elkaar als   ⋅  = π - 2 = 0 (1p)\n - 2  2  p 2\n p  p \n2 2\n- Hieruit volgt p = -π of p = π (1p)\nof\n- De punten zijn P( 0, p, Q( 1 ) π -, 1 ) en R( 2π, p 1 ) (1p)\np\n- Omdat driehoek PQR symmetrisch is ten opzichte van de verticale lijn\ndoor Q en x Q - x P = π, staan PQ en QR loodrecht op elkaar als ook\ny P - y Q = π 1\n- Dus als ( 1 -- 1 = ) 2 p = π (1p)\np p\n2 2\n- Hieruit volgt p = -π of p = π (1p)\nof\n- De punten zijn P( 0, p, Q( 1 ) π -, 1 ) en R( 2π, p 1 ) (1p)\np\n2 2\n- De lengte van PQ en van QR is π + ( ) 2 (of het kwadraat is\np\n2 2 2\nπ + ( ) ) 1\np\n2 2 2 2 2\n- PQ en QR staan loodrecht op elkaar als π + ( ) 2 + π + ( ) 2 = ( 2 π ),\np p\n2 4\ndus als π = 1\np 2\n2 2\n- Hieruit volgt p = -π of p = π (1p)\nVraag Antwoord Scores\nDriehoek met bewegend hoekpunt",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2019-1-q13",
+      "exam_id": "vwo-wiskunde-b-2019-1",
+      "question_number": 13,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "coördinaten"
+      ],
+      "group_title": "Driehoek met bewegend hoekpunt",
+      "intro_text": "Lijn k gaat door de punten A (0,10) en B (40, 0).\nDe baan van een punt P is gegeven door de volgende\nbewegingsvergelijkingen:\n x = 18 + 5 t\n\n y = 30 - 3 t\nDe baan van punt P is de lijn m. Zie de figuur.\nfiguur\ny\n40\nP\n30\n20 m\n10 A\nk\nB\nO 10 20 30 40 50 50 50 60 70 70 70 x\nBij bijna elke positie van punt P vormen de punten A, B en P een\ndriehoek ABP. Er is één uitzondering.",
+      "question_text": "Bereken de coördinaten van P zodat A, B en P niet de hoekpunten van\neen driehoek vormen.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2019-1/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Als P op lijn k ligt, vormen A, B en P niet de hoekpunten van een driehoek",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een vergelijking van k is y = 10 − 1 x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "P ligt op k als 30 − 3 t = 10 − 1 (18 + 5 ) t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft t = 14",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De coördinaten van P zijn dan (88, − 12)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "4\n4\nof\n- Als P op lijn k ligt, vormen A, B en P niet de hoekpunten van een\ndriehoek 1\n- Een vergelijking van k is y = 10 - 1 x (1p)\n4\n- Een vergelijking van m is y = - 3 x + 40 4 (1p)\n5 5\n- P ligt op k als - 3 x + 40 4 = 10 - 1 x (1p)\n5 5 4\n- Dit geeft x = 88, waaruit volgt dat de coördinaten van P dan (88, - 12)\nzijn 1\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2019-1-q14",
+      "exam_id": "vwo-wiskunde-b-2019-1",
+      "question_number": 14,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "afstand",
+        "loodlijn"
+      ],
+      "group_title": "Driehoek met bewegend hoekpunt",
+      "intro_text": null,
+      "question_text": "Onderzoek op algebraïsche wijze of er een positie van P is, zó dat\ndriehoek ABP een rechte hoek heeft bij P én driehoek ABP een\ngelijkbenige driehoek is.",
+      "max_points": 8,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "AP =  ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "BP =  ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "∠ APB = 90 °, dus ( AP BP ⋅ = 0 , dus) (18 + 5 )( 22 t − + 5 ) t + (20 − 3 )(30 t − 3 ) t = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Herleiden tot 2 t − 5 t + 6 = 0 (of 34 t 2 − 170 t + 204 = 0 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft ( t − 3)( t − 2) = 0 (of t = )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "t = 2 geeft P (28, 24) en t = 3 geeft P (33, 21)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Berekenen van de lengtes van AP en BP (voor beide gevallen)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "AP ≠ BP , dus driehoek ABP is dan niet gelijkbenig (dus zo’n punt P is er niet)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "  18 + 5 t \n 20 - 3 t \n  - 22 + 5 t \n 30 - 3 t \n\n5 ± ( 5) - 2 -⋅⋅ 4 1 6\n2 1 ⋅\nof\n- AB is de diagonaal van het vierkant met hoekpunten A, B en P, dus P\nmoet liggen op de andere diagonaal (de middelloodlijn van AB) op\nafstand 1 2 AB van het midden van het vierkant 1\n- M (20, 5) is het midden van lijnstuk AB (en van het vierkant) (1p)\n  20 \n- AM =   (1p)\n - 5 \n    20   5   25 \n- Voor P moet gelden: OP = OM + AM L =   +   =   waarbij\n 5   20   25 \n \nAM L de vector is die je krijgt als je vector AM 90º linksom draait 2\n- Een berekening die aantoont dat het punt (25, 25) niet op lijn m ligt (2p)\n- De conclusie dat driehoek ABP dan niet gelijkbenig is (dus zo’n punt P\nis er niet) 1\nof\n- ∠ APB = 90 °, dus P ligt op de cirkel met middellijn AB (1p)\n- De cirkel met middellijn AB heeft vergelijking ( x - 20) 2 + ( y - 5) 2 = 425 (1p)\n- Snijden met lijn m geeft (18 + 5 t - 20) 2 + (30 - 3 t - 5) 2 = 425 (1p)\n- Herleiden tot 2 t - 5 t + 6 = 0 (of 34 t 2 - 170 t + 204 = 0 ) (1p)\n5 ± ( 5) - 2 -⋅⋅ 4 1 6\n- Dit geeft ( t - 3)( t - 2) = 0 (of t = ) (1p)\n2 1 ⋅\n- t = 2 geeft P (28, 24) en t = 3 geeft P (33, 21) (1p)\n- Berekenen van de lengtes van AP en BP (voor beide gevallen) (1p)\n- AP ≠ BP, dus driehoek ABP is dan niet gelijkbenig (dus zo’n punt P is\ner niet) 1\nof\nVraag Antwoord Scores\n- ∠ APB = 90 °, dus AP 2 + BP 2 = AB 2 (1p)\n- (18 + 5 ) t 2 + (20 - 3 ) t 2 + - ( 22 + 5 ) t 2 + (30 - 3 ) t 2 = 10 2 + 40 2 = 1700 (2p)\n- Herleiden tot 2 t - 5 t + 6 = 0 (of 68 t 2 - 340 t + 408 = 0 ) (1p)\n5 ± ( 5) - 2 -⋅⋅ 4 1 6\n- Dit geeft ( t - 3)( t - 2) = 0 (of t = ) (1p)\n2 1 ⋅\n- t = 2 geeft P (28, 24) en t = 3 geeft P (33, 21) (1p)\n- Berekenen van de lengtes van AP en BP (voor beide gevallen) (1p)\n- AP ≠ BP, dus driehoek ABP is dan niet gelijkbenig (dus zo’n punt P is\ner niet) 1\nof\n- Dan geldt AP = BP (1p)\n- AP 2 = BP 2 geeft (18 + 5 ) t 2 + (20 - 3 ) t 2 = - ( 22 + 5 ) t 2 + (30 - 3 ) t 2 (1p)\n- Herleiden tot 60 t + 724 = - 400 t + 1384 (1p)\n- Dit geeft t = 33 ( = 1,43... ) (1p)\n23\n- P (25 4, 25 16 ) ( = (25,17...; 25,69...) ) (1p)\n23 23\nAP (= BP) = ( 4 ) 2 ( 16 ) 2 42\n- 25 + 15 = 880 ( = 29,66... ) (1p)\n23 23 529\n- AB = 1700 ( = 41,23... ) (1p)\n- AB ≠ AP ⋅ 2, dus hoek P is dan niet recht (dus zo’n punt P is er niet) (1p)\nof\n- Dan ligt P op de middelloodlijn van AB (want PA en PB zijn dan even\nlang) 1\n- Een vergelijking van deze middelloodlijn is y - 5 = 4 ( x - 20 ) (of\ny = 4 x - 75 ) 1\n- Snijden met lijn m geeft 30 - 3 t - 5 = 4 18 ( + 5 t - 20 ) (1p)\n- Dit geeft t = 33 ( = 1,43... ) (1p)\n23\n- Dus P (25 4, 25 16 ) ( = (25,17...; 25,69...) ) (1p)\n23 23\n2 ( 4 ) 2 ( 16 ) 2 42\n- AP = 25 + 15 = 880 ( = 880,07... ) (1p)\n23 23 529\n- AB = 2 10 2 + 40 2 = 1700 (1p)\n- 1700 ≠ 2 880 ⋅ 42, dus hoek P is dan niet recht (dus zo’n punt P is er\n529\nniet) 1\nVraag Antwoord Scores\nAfgeknotte paraboloïde\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 14 moet het volgende worden toegevoegd: Opmerkingen - Voor het vierde en vijfde antwoordelement van het tweede antwoordalternatief mogen 0, 1 of 2 scorepunten worden toegekend. - Voor het tweede antwoordelement van het vierde antwoordalternatief mogen 0, 1 of 2 scorepunten worden toegekend.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2019-1-q15",
+      "exam_id": "vwo-wiskunde-b-2019-1",
+      "question_number": 15,
+      "subject": "Wiskunde B",
+      "topic": "Integraalrekening",
+      "subtopics": [
+        "primitieve",
+        "oppervlakte",
+        "inhoud"
+      ],
+      "group_title": "Afgeknotte paraboloïde",
+      "intro_text": "De functie f is gegeven door f x ( ) = x. De grafiek van f is getekend in\nfiguur 1, samen met de lijnen met vergelijkingen x = a en x = b, waarbij\n0  a  b. Midden tussen de punten (, 0) a en (, 0) b ligt het punt (, 0) m.\nDe grafiek van f, de x-as en de twee verticale lijnen sluiten een gebied in.\nDit gebied, in figuur 1 met grijs aangegeven, wordt gewenteld om de x-as.\nHet omwentelingslichaam is een zogenaamde afgeknotte paraboloïde.\nDeze is afgebeeld in figuur 2.\nfiguur 1 figuur 2\ny\nf\nO a m b x a m b\nBij de omwenteling beschrijft elk punt van de grafiek een cirkel.\nDe oppervlakte van de cirkel die beschreven wordt door het punt (, m m )\nnoemen we A. De cirkelschijf met deze oppervlakte is met donkergrijs\naangegeven in figuur 2.\nfiguur 3\nIn figuur 3 staat de afgeknotte paraboloïde b\neen kwartslag gedraaid. In die figuur is ook\nde hoogte h van de afgeknotte paraboloïde\naangegeven. m h\na\nVoor de inhoud V van de afgeknotte paraboloïde geldt de formule:\nV = h A ×",
+      "question_text": "Bewijs dit.",
+      "max_points": 7,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2019-1/fig-p11-04.png",
+        "/exam-assets/vwo-wiskunde-b-2019-1/fig-p11-01.png",
+        "/exam-assets/vwo-wiskunde-b-2019-1/fig-p11-02.png",
+        "/exam-assets/vwo-wiskunde-b-2019-1/fig-p11-03.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "V = π∫ ( x ) d x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een primitieve van ( x ) ( = x ) is 1 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus V = π ( 1 b 2 − 1 a 2 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "m = 1 2 ( a + b )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "A = π⋅ ( m ) = π m = π⋅ 1 2 ( a + b )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "h = b − a",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "h A ⋅ = ( b − a ) ⋅π⋅ 1 ( a + b ) = π⋅ 1 ( b 2 − a 2 ) = π ( 1 b 2 − 1 a 2 ) ( = V )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "b 2\na\n2\n2 x\n2 2\n2\n2 2 2 2\nof\nb 2\n- V = π∫ ( x ) d x (1p)\na\n2\n- Een primitieve van ( x ) ( = x ) is 1 2 (1p)\n2 x\n- a = m - 1 h en b = m + 1 h (1p)\n2 2\n- Dus V = 1 π ( ( m + 1 h ) 2 - ( m - 1 h ) 2 ) (1p)\n2 2 2\n- V = 1 π ( 2 mh ) = π mh (1p)\n2\n2\n- A = π⋅ ( m ) = π m (1p)\n- Dus h A ⋅ = h ⋅π m ( = V ) (1p)\n5 Aanleveren scores\nVerwerk de scores van de alfabetisch eerste vijf kandidaten per examinator in de\napplicatie Wolf. Accordeer deze gegevens voor Cito uiterlijk op 31 mei.\nMeteen aansluitend op deze datum start Cito met de analyse van de examens.\nOok na 31 mei kunt u nog tot en met 11 juni gegevens voor Cito accorderen. Deze\ngegevens worden niet meer meegenomen in de hierboven genoemde analyses, maar\nworden wel meegenomen bij het genereren van de groepsrapportage.\nNa accordering voor Cito kunt u in Wolf de gegevens nog wijzigen om ze vervolgens vrij\nte geven voor het overleg met de externe corrector. Deze optie is relevant als u Wolf\nook gebruikt voor uitwisseling van de gegevens met de externe corrector.\ntweede tijdvak\nOok in het tweede tijdvak wordt de normering mede gebaseerd op door kandidaten\nbehaalde scores. Wissel te zijner tijd ook voor al uw tweede-tijdvak-kandidaten de\nscores uit met Cito via Wolf. Dit geldt niet voor de aangewezen vakken.\neinde \naanvulling op het correctievoorschrift 2019-1\nwiskunde B vwo\nCentraal examen vwo\nTijdvak 1\nCorrectievoorschrift\nAan de secretarissen van het eindexamen van de scholen voor vwo,\nBij het centraal examen wiskunde B vwo:\nOp pagina 6, bij vraag 5 moet het volgende worden toegevoegd:\nOpmerking\nVoor het derde antwoordelement mogen 0, 1 of 2 scorepunten worden toegekend.\nen\nOp pagina 8, bij vraag 9 moet het volgende worden toegevoegd:\nOpmerking\nVoor het vijfde antwoordelement van het eerste, tweede en derde antwoordalternatief\nmogen 0, 1 of 2 scorepunten worden toegekend.\nen\nOp pagina 13 en 14, bij vraag 14 moet het volgende worden toegevoegd:\nOpmerkingen\n- Voor het vierde en vijfde antwoordelement van het tweede antwoordalternatief\nmogen 0, 1 of 2 scorepunten worden toegekend.\n- Voor het tweede antwoordelement van het vierde antwoordalternatief mogen 0, 1 of\n2 scorepunten worden toegekend.\nIk verzoek u dit bericht door te geven aan de correctoren wiskunde B vwo.\nNamens het College voor Toetsen en Examens,\ndrs. P.J.J. Hendrikse,\nvoorzitter",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q5: bij vraag 5 moet het volgende worden toegevoegd: Opmerking Voor het derde antwoordelement mogen 0, 1 of 2 scorepunten worden toegekend. en O",
+    "aanvulling aanvulling.pdf q9: bij vraag 9 moet het volgende worden toegevoegd: Opmerking Voor het vijfde antwoordelement van het eerste, tweede en derde antwoordalternati",
+    "aanvulling aanvulling.pdf q14: bij vraag 14 moet het volgende worden toegevoegd: Opmerkingen - Voor het vierde en vijfde antwoordelement van het tweede antwoordalternatief"
+  ]
+}

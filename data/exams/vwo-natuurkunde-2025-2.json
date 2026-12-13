@@ -1,0 +1,1089 @@
+{
+  "id": "vwo-natuurkunde-2025-2",
+  "subject": "Natuurkunde",
+  "year": 2025,
+  "period": 2,
+  "title": "VWO Natuurkunde 2025 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 1.6,
+  "max_points": 75,
+  "source_url": "https://www.examenblad.nl/2025/vwo/vakken/exacte-vakken/natuurkunde-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-natuurkunde-2025-2-q01",
+      "exam_id": "vwo-natuurkunde-2025-2",
+      "question_number": 1,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "stroomsterkte",
+        "weerstand"
+      ],
+      "group_title": "Lampjespracticum",
+      "intro_text": "In een practicum worden de eigenschappen van een gloeilampje\nonderzocht. In figuur 1 is hiervan het (I,U)-diagram weergegeven.\nfiguur 1",
+      "question_text": "Leg met behulp van figuur 1 uit of het lampje beschouwd kan worden als\neen PTC of als een NTC.\nfiguur 2\nTwee van deze lampjes worden in serie\naangesloten op een regelbare\ngelijkspanningsbron. Zie figuur 2.\nEen spanningsmeter wordt toegevoegd\naan de schakeling om de spanning over\nlampje L1 te meten.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2025-2/fig-p02-02.png",
+        "/exam-assets/vwo-natuurkunde-2025-2/fig-p02-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat uit figuur 1 volgt dat de weerstand toeneemt met toenemende stroomsterkte",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht in het verband tussen de stroomsterkte en de temperatuur",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nIn figuur 1 is te zien dat U\nI, dus de weerstand, groter wordt als I groter\nwordt. Bij een grotere stroomsterkte zal ook de temperatuur van het\ngloeilampje toenemen. De weerstand neemt dus toe als de temperatuur\ntoeneemt. Het lampje kan dus beschouwd worden als een PTC.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-2-q02",
+      "exam_id": "vwo-natuurkunde-2025-2",
+      "question_number": 2,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "stroomsterkte",
+        "weerstand"
+      ],
+      "group_title": "Lampjespracticum",
+      "intro_text": "De spanningsbron wordt zo ingesteld dat de spanningsmeter 5,0 V\naangeeft.",
+      "question_text": "Bepaal met behulp van figuur 1 de grootte van de totale weerstand van\nbeide lampjes samen. Noteer je antwoord in twee significante cijfers.\nVervolgens wordt parallel aan lampje L1 een ohmse weerstand\ntoegevoegd. De bronspanning blijft gelijk en toch gaan beide lampjes\nhierdoor anders branden. Met een stroommeter wordt de totale\nstroomsterkte gemeten.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2025-2/fig-p02-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "bepalen van de stroomsterkte bij 5,0 V, met een marge van 1 mA",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van U = IR",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht in serieschakeling",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling en significantie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 1,6·102 Ω\nvoorbeeld van een antwoord:\nDe stroomsterkte door L1 bij U = 5,0 V is 64 mA.\nU 5,0\nVoor de weerstand van L1 geldt: R = = = 78,1 . De lampjes staan\nI 0,064\nin serie, dus de vervangingsweerstand is gelijk aan 2R, dus 1,6·102 Ω.\nopmerking\nAls de kandidaat het inzicht in de serieschakeling niet toont, kan ook de\nlaatste deelscore niet toegekend worden.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-2-q03",
+      "exam_id": "vwo-natuurkunde-2025-2",
+      "question_number": 3,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "schakeling"
+      ],
+      "group_title": "Lampjespracticum",
+      "intro_text": null,
+      "question_text": "Maak op de uitwerkbijlage het schakelschema van de opstelling compleet,\ninclusief beide meters.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2025-2/worksheet-q03.png",
+      "rubric": [
+        {
+          "criterion": "weerstand parallel aan L1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "stroommeter in de hoofdtak in serie met de spanningsbron en spanningsmeter parallel aan lampje L1",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nopmerking\nAls bijvoorbeeld door het tekenen van extra verbindingen een niet-\nwerkende schakeling is ontstaan: maximaal 1 scorepunt toekennen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-2-q04",
+      "exam_id": "vwo-natuurkunde-2025-2",
+      "question_number": 4,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "stroomsterkte",
+        "weerstand"
+      ],
+      "group_title": "Lampjespracticum",
+      "intro_text": null,
+      "question_text": "Voer de volgende opdrachten uit:\n- Leg uit of de totale stroomsterkte nu groter of kleiner is geworden.\n- Leg voor elk lampje uit of dit nu feller of minder fel brandt dan eerst.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de totale vervangingsweerstand kleiner wordt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie ten aanzien van de stroomsterkte",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de stroomsterkte door L2 gelijk is aan de totale stroomsterkte en consequente conclusie ten aanzien van de felheid van L2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht in de spanning over L1 en consequente conclusie ten aanzien van de felheid van L1",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- Door de extra (parallelle) weerstand wordt de weerstand van het\nlinkerdeel van de serieschakeling kleiner en dus wordt de totale\nweerstand van de schakeling kleiner. Omdat de bronspanning gelijk\nblijft wordt dus de totale stroomsterkte groter.\n- De stroomsterkte door L2 is gelijk aan de totale stroomsterkte, dus dit\nlampje zal feller branden. Omdat de stroomsterkte door L2 groter wordt,\nwordt de spanning over L2 groter. Omdat de totale spanning gelijk blijft,\nwordt dus de spanning over L1 kleiner. Dit lampje zal dus minder fel\nbranden.\nVraag Antwoord Scores\nSpringende hydrogelballetjes",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-2-q05",
+      "exam_id": "vwo-natuurkunde-2025-2",
+      "question_number": 5,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "energie",
+        "massa",
+        "beweging"
+      ],
+      "group_title": "Springende hydrogelballetjes",
+      "intro_text": "Op internet zijn verschillende filmpjes te vinden van hydrogelballetjes, die\nin een hete koekenpan hevig op en neer stuiteren. Zie figuur 1.\nfiguur 1\nHydrogelballetjes zijn elastische\nballetjes die voor het grootste deel\nuit water bestaan. Ze hebben een\nmassa van 1,75 gram per balletje.\nNathalie en Karim zijn gefascineerd door de filmpjes en onderzoeken de\nbeweging van de hydrogelballetjes. In hun eerste experiment laten ze een\nhydrogelballetje los vanaf een hoogte van 9,2 cm boven een koude\nkoekenpan. Met behulp van videometen maken ze een (y,t)-diagram van\nde beweging van het balletje. Zie figuur 2. Hierin is y de positie van de\nonderkant van het balletje.\nfiguur 2\nDe hele stuiterbeweging is de beweging van top tot top. Nathalie en Karim\ndelen deze beweging op in drie delen:\nI het naar beneden vallen van het balletje\nII het stuiteren op de koekenpan, dit noemen ze de “stuit”\nIII het naar boven bewegen van het balletje\nNa een stuit bereikt het balletje een kleinere maximale hoogte dan\ndaarvoor. Het balletje verliest dus energie.\nOp de uitwerkbijlage staat een deel van figuur 2 vergroot weergegeven.",
+      "question_text": "Bepaal met behulp van de figuur op de uitwerkbijlage het energieverlies\nvan het balletje tijdens de eerste hele stuiterbeweging. Noteer je antwoord\nin twee significante cijfers.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2025-2/worksheet-q05.png",
+      "rubric": [
+        {
+          "criterion": "bepalen van de hoogte na de stuit tussen 6,7 cm en 6,8 cm",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van E z = mgh",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 4,1 × 10 - 4 J\nvoorbeeld van een antwoord:\nHet balletje wordt losgelaten op een hoogte van 9,2 cm. In de figuur is te\nzien dat het balletje na de stuit een hoogte bereikt van 6,8 cm.\nDe afname in zwaarte-energie is dus:\n E = mg h  = 1,7 5 × 10 - 3 × 9,81 0 ×, 02 4 = 4,1 10 × - 4 J.\nz\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 5 moet bij de laatste deelscore • completeren van de bepaling 1 vervangen worden door: • completeren van de bepaling en significantie 1 en Op pagina 16,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-2-q06",
+      "exam_id": "vwo-natuurkunde-2025-2",
+      "question_number": 6,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "energie"
+      ],
+      "group_title": "Springende hydrogelballetjes",
+      "intro_text": "Nathalie en Karim willen weten wat de oorzaak van het energieverlies is.\nDaarvoor hebben ze twee mogelijkheden bedacht:\n1 Het energieverlies wordt veroorzaakt door luchtweerstand.\n2 Het energieverlies wordt veroorzaakt tijdens de stuit.\nmogelijkheid 1\nHet energieverlies door de luchtweerstand kan berekend worden uit de\nbeginhoogte van 9,2 cm en de snelheid waarmee het balletje de pan\nraakt. Helaas blijkt de bepaling van deze snelheid uit de beschikbare\nmetingen zo onnauwkeurig te zijn dat het energieverlies zowel 0% als\n13% kan zijn en alles daar tussenin.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Bereken de snelheid waarmee het balletje de pan raakt als het\nenergieverlies door luchtweerstand gelijk is aan 13%.\n- Toon aan dat deze snelheid zonder energieverlies door\nluchtweerstand even groot is, als je de berekende snelheden in het\njuiste aantal significante cijfers noteert.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat E = k (1 - verliespercentage) E × z",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van E = mgh en E = 1 mv 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekeningen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "significantie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 1,3 ms- 1\nvoorbeeld van een antwoord:\n- bij 13% energieverlies: E k = 0,87 E z, dus\nv = 0,87 2 × gh = 0,87 2 9,81 0,092 ×× × = 1,25 ms - 1\n- bij 0% energieverlies: E k = E z, dus\nv = 2 gh = 2 9,81 0,092 × × = 1,34 ms - 1\nAangezien de beginhoogte gegeven is in twee significante cijfers, moet\nde berekende snelheid ook in twee cijfers genoteerd worden, dus in\nbeide gevallen 1,3 m s-1.\nz k 2\nOpmerking\nAls de kandidaat het verliespercentage toepast op de berekende snelheid,\nmaximaal 1 scorepunt toekennen\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-2-q07",
+      "exam_id": "vwo-natuurkunde-2025-2",
+      "question_number": 7,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "energie",
+        "kinetisch"
+      ],
+      "group_title": "Springende hydrogelballetjes",
+      "intro_text": "mogelijkheid 2",
+      "question_text": "Leg uit hoe je met behulp van de figuur op de uitwerkbijlage zou kunnen\nbepalen hoe groot het energieverlies, in procenten, is tijdens de stuit. Laat\nduidelijk zien hoe je de figuur hierbij moet gebruiken.\nHelaas blijken de metingen van Nathalie en Karim te onnauwkeurig om te\nbepalen wat de oorzaak van het energieverlies is. Onderzoekers in Leiden\nhebben het gedrag van de hydrogelballetjes ook onderzocht. Om het\nenergieverlies nauwkeurig te kunnen bepalen hebben zij de\nstuiterbeweging gefilmd met een hogesnelheidscamera. Ze lieten de\nballetjes van verschillende hoogtes vallen op een koude koekenpan. Bij\nelke valhoogte h bepaalden zij hoe groot het energieverlies is bij één\nstuiterbeweging. Zie figuur 3.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2025-2/worksheet-q07.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat de hellingen van de raaklijnen bepaald moet worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "tekenen van de raaklijnen vlak voor en direct na de stuit",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat E berekend moet worden k",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat energieverli es = ( 1 0%) × 0",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe hellingen van de raaklijnen vlak voor ( t = 0,137 s ) en direct na de stuit\n( t = 0,144 s ) zijn gelijk aan de respectievelijke snelheden.\nHiermee is met E = 1 mv 2 de kinetische energie te berekenen.\nk 2\nHet energieverlies wordt dan gegeven door:\nE k,voor - E k,na\nenergieverli es = ( 1 0%) × 0.\nE k,voor\nE k,voor - E k,na\nE k,voor",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-2-q08",
+      "exam_id": "vwo-natuurkunde-2025-2",
+      "question_number": 8,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "energie",
+        "massa"
+      ],
+      "group_title": "Springende hydrogelballetjes",
+      "intro_text": "figuur 3\nVervolgens lieten de onderzoekers de balletjes vallen op een hete\nkoekenpan. Ze namen waar dat de balletjes gedurende enkele minuten\nbleven stuiteren en dat hun stuiterhoogte al na een paar seconden niet\nmeer afnam. Dit laatste noemen we de ‘stabiele situatie’. De massa van\nde balletjes verandert in deze situatie niet.\nIn figuur 4 is het y(t)-diagram weergegeven van balletjes die stuiteren op\neen hete koekenpan.\nfiguur 4\nDe figuren 3 en 4 zijn vergroot op de uitwerkbijlage weergegeven.",
+      "question_text": "Bepaal met behulp van de figuren op de uitwerkbijlage hoeveel energie de\nhete koekenpan per stuit overdraagt aan het balletje tijdens de stabiele\nsituatie. Noteer je antwoord in één significant cijfer.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2025-2/fig-p07-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2025-2/worksheet-q08.png",
+      "rubric": [
+        {
+          "criterion": "aflezen van de stabiele stuiterhoogte",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "aflezen van de energie-overdracht per stuit en significantie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 9 × 10- 5 J of 1 × 10- 4 J\nvoorbeeld van een antwoord:\nIn figuur 4 is te zien dat bij een stuiterhoogte van ongeveer 4 cm deze niet\nverandert. In figuur 3 is af te lezen dat dan de energie-overdracht per stuit\ngelijk is aan 1 × 10- 4 J.\nVraag Antwoord Scores\nSterrenlicht",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-2-q09",
+      "exam_id": "vwo-natuurkunde-2025-2",
+      "question_number": 9,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "tralie",
+        "spectrum"
+      ],
+      "group_title": "Sterrenlicht",
+      "intro_text": "Het spectrum van een ster is een belangrijke bron van informatie over de\nnatuurkundige eigenschappen ervan. Om dit spectrum zichtbaar te maken\nis niet per se een dure ingewikkelde professionele telescoop nodig. Dit\nkan al met een amateurtelescoop en een gewone digitale camera waar\neen tralie voor geplaatst wordt. Zie figuur 1.\nfiguur 1\nDe afbuighoek α van de eerste-orde-maxima hangt af van de kleur van\nhet sterrenlicht. De cameralens beeldt deze maxima af op een beeldchip.\nHierbij geldt: hoe groter hoek α, des te verder het afgebeelde maximum\nvan het midden van de chip ligt.\nOp de chip worden nu beide eerste-orde-spectra van de ster zichtbaar.\nHet nulde-orde-maximum is een afbeelding van de ster zelf. Zie figuur 2.\nfiguur 2\nEr zijn tralies verkrijgbaar met 200 lijnen per millimeter en met 100 lijnen\nper millimeter. Met beide tralies worden de eerste-orde-spectra op de chip\nafgebeeld. Om deze spectra zo nauwkeurig mogelijk te kunnen\nwaarnemen moet de afbeelding zo groot mogelijk zijn.",
+      "question_text": "Leg uit welke van de tralies hiervoor gekozen moet worden.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2025-2/fig-p08-02.png",
+        "/exam-assets/vwo-natuurkunde-2025-2/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht in het verband tussen het aantal lijnen per millimeter en d",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht in het verband tussen d en de afbuighoek en consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nHet tralie met 200 lijnen per millimeter heeft de kleinste tralieconstante d.\nVoor de afbuighoek geldt dat d sin  = n , dus bij de kleinste d hoort de\ngrootste . Bij dit tralie is dus de afbeelding het grootst. (En dus moet het\ntralie met 200 lijnen pet millimeter gekozen worden.)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-2-q10",
+      "exam_id": "vwo-natuurkunde-2025-2",
+      "question_number": 10,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "golflengte",
+        "interferentie",
+        "tralie"
+      ],
+      "group_title": "Sterrenlicht",
+      "intro_text": "In figuur 2 zijn met Gr de plekken aangegeven waar groen licht, met een\ngolflengte van 0,58 μm, wordt afgebeeld. Het gebruikte tralie heeft\n100 lijnen per millimeter.",
+      "question_text": "Bereken de afbuighoek α waarover het licht met deze kleur door het tralie\nwordt afgebogen.\nLuna vergelijkt de afbeelding die met behulp van een tralie gemaakt wordt\nmet het interferentiepatroon van een dubbele spleet. Zij weet dat dit\ninterferentiepatroon een weergave is van de waarschijnlijkheid om het\nfoton op een bepaalde plaats te kunnen detecteren. Bij een tralie liggen\nde plaatsen van de maxima op de chip bij een gegeven golflengte vast.\nHieruit concludeert Luna dat fotonen met dezelfde golflengte bij een tralie\nop dezelfde plaats op de chip vallen en dat er dus geen sprake is van een\nwaarschijnlijkheidsverdeling voor de detectie van fotonen op de chip.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van d sin  n = n  , met n = 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat d =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 3,3\nvoorbeeld van een antwoord:\nn \nVoor de afbuighoek geldt: d sin  n = n , dus sin = n.\nd\n1 - 5\nDe tralieconstante is gelijk aan: d = - = 1,00 10 × m.\n100 mm 1\n1 0,58 10 × × - 6\nInvullen van de gegevens geeft: sin  = = 0,058, dus = 3,3 .\n1,00 10 × - 5\n1\naantal lijnen per mm",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-2-q11",
+      "exam_id": "vwo-natuurkunde-2025-2",
+      "question_number": 11,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "golflengte",
+        "tralie"
+      ],
+      "group_title": "Sterrenlicht",
+      "intro_text": null,
+      "question_text": "Leg uit dat Luna geen gelijk heeft.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat per golflengte meerdere maxima ontstaan",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de plaats waar één foton terecht komt niet vast ligt",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nBij een tralie ontstaan meerdere maxima per golflengte. Het is dus nog\nsteeds niet mogelijk om precies te voorspellen op welke plaats een foton op\nde chip valt. Er is dus wel degelijk sprake van een\nwaarschijnlijkheidsverdeling. (Dus Luna heeft geen gelijk.)\nVraag Antwoord Scores\nExperiment van Millikan",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-2-q12",
+      "exam_id": "vwo-natuurkunde-2025-2",
+      "question_number": 12,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "zwaartekracht"
+      ],
+      "group_title": "Experiment van Millikan",
+      "intro_text": "In 1909 voerden Robert Millikan en Harvey Fletcher een experiment uit\nwaarmee ze de lading van het elektron bepaalden. In figuur 1 staat een\nopstelling voor dit experiment afgebeeld. In figuur 2 is de opstelling\nschematisch weergegeven. In het bovenste gedeelte wordt olie verneveld\ntot kleine druppeltjes. De druppeltjes krijgen met behulp van ioniserende\nstraling een lading. Door een kleine opening in de bovenste van twee\nplaten kunnen enkele druppels omlaag vallen in het onderste gedeelte.\nTussen deze platen kan een homogeen elektrisch veld gecreëerd worden\ndoor een spanningsbron aan te sluiten op de platen. Wanneer daar geen\nspanning over staat, vallen de druppels naar beneden. Als er wel een\nspanning staat kunnen de druppels ook omhoog bewegen. Tijdens het\nexperiment lieten Millikan en Fletcher een druppel een aantal keren op en\nneer bewegen.\nfiguur 1 figuur 2\nOm de lading van één zo’n druppel te bepalen moet eerst de straal van\ndie druppel bepaald worden. Deze kan bepaald worden door de\nvalsnelheid van de druppel te meten op het moment dat er geen spanning\nover de platen staat. Tijdens het vallen werken er dan twee krachten op\nde druppel, de zwaartekracht Fz en de wrijvingskracht Fw.\nVoor de wrijvingskracht geldt:\nF = 6π  rv (1)\nw\nHierin is:\n-  de viscositeit van de lucht, ook wel stroperigheid genoemd\n- r de straal van de druppel\n- v de snelheid van de druppel\nDe grootte van de viscositeit is 1,828 10- × 5, uitgedrukt in SI-eenheden.",
+      "question_text": "Leid met behulp van formule (1) de eenheid van de viscositeit  af in\n(grond)eenheden van het SI, zoals ze staan in Binas-tabel 3A en\nScienceData-tabel 1.3a.\nDe bolvormige druppel valt met een constante valsnelheid. Door deze\nsnelheid te meten kan de straal van een druppel bepaald worden. Voor de\nstraal geldt dan:\n9  v\nr = (2)\n2 g  olie",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2025-2/fig-p11-01.png",
+        "/exam-assets/vwo-natuurkunde-2025-2/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "invullen van de eenheden in formule (1)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van N = kg ms- 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de afleiding",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nF w\nOmschrijven van formule (1) geeft: =.\n6πrv\n[ F w ] N\nDus voor de eenheden geldt: [  ] = =.\n[ ][ ] r v m ms - 1\nkg ms - 2\nInvullen van N = kg ms- 2 geeft uiteindelijk: [  ] = = kg m - 1 s - 1.\nm m s - 1\nOpmerking\nAls de kandidaat het tweede scorepunt niet behaalt mag het laatste\nscorepunt niet worden toegekend.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-2-q13",
+      "exam_id": "vwo-natuurkunde-2025-2",
+      "question_number": 13,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "versnelling"
+      ],
+      "group_title": "Experiment van Millikan",
+      "intro_text": "Hierin is:\n- g de valversnelling\n-  de dichtheid van de olie\nolie\nDe overige grootheden zijn dezelfde als in formule (1).",
+      "question_text": "Leid formule (2) af met behulp van formule (1) en formules uit het\ninformatieboek.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2025-2/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat F w = F z",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van formule (1) en F z = mg",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van = en V = r",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de afleiding",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe constante snelheid betekent dat er krachtenevenwicht is: F w = F z.\nInvullen van formule (1) en F z = mg geeft: 6π rv  = mg.\nVoor de massa van de druppel geldt: m =  V =  × 4 π r 3.\nolie olie 3\n9  v\nInvullen en uitwerken levert dan: r =.\n2 g  olie\nm 4 π 3\nV 3\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-2-q14",
+      "exam_id": "vwo-natuurkunde-2025-2",
+      "question_number": 14,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "snelheid",
+        "zwaartekracht"
+      ],
+      "group_title": "Experiment van Millikan",
+      "intro_text": "Tijdens het vallen werkt er eigenlijk nog een tweede omhoog gerichte\nkracht op de druppel. Dit is de opwaartse kracht. De grootte van deze\nkracht is gelijk aan de zwaartekracht op de hoeveelheid lucht die door de\ndruppel wordt verplaatst. Het volume van de verplaatste lucht is dus gelijk\naan het volume van de oliedruppel.\nDe opwaartse kracht is verwaarloosbaar klein ten opzichte van de\nzwaartekracht op de druppel.\nMillikan vond voor de druppel een valsnelheid van 0,084 cm s-1. De straal\nvan de druppel is dan gelijk aan 2,7 μm.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Toon aan dat de dichtheid van de olie, die Millikan gebruikte, gelijk is\naan 9,7 10 kgm- × 2 3.\n- Leg uit dat de opwaartse kracht verwaarloosbaar is ten opzichte van\nde zwaartekracht op de druppel.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van formule (2)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat F z   olie / inzicht dat F op   lucht",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat  olie   lucht",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- Omschrijven van formule (2) en invullen van de gegevens geeft:\n9  v 9 1,828 10 × × - 5 × 0,084 10 × - 2\n = = = 9,7 10 kgm × 2 - 3.\nolie 2 gr 2 2 9,81 (2,7 1 × × × 0 - 6 2 )\n- De zwaartekracht op de druppel is gelijk aan F z =  olieVg. De opwaartse\nkracht is gelijk aan F op =  luc htV g. De dichtheid van lucht is veel\nkleiner dan de dichtheid van de olie. (Dus de opwaartse kracht is\nverwaarloosbaar ten opzichte van de zwaartekracht.)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-2-q15",
+      "exam_id": "vwo-natuurkunde-2025-2",
+      "question_number": 15,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "elektron",
+        "veld"
+      ],
+      "group_title": "Experiment van Millikan",
+      "intro_text": "Door de ioniserende-stralingsbron ontstaan er in het bovenste gedeelte\nvan de opstelling vrije elektronen in de lucht. Deze elektronen hechten\naan de oliedruppel, waardoor de druppel een lading krijgt.\nOm het homogene elektrisch veld te maken wordt een spanning\naangesloten tussen de platen. Zie figuur 2.\nVoor de elektrische veldsterkte tussen de platen geldt:\nU\nE = (3)\nd\nHierin is:\n- E de sterkte van het elektrisch veld\n- U de spanning\n- d de afstand tussen de platen\nDe gebruikte spanning is 5,1 kV. De afstand tussen de platen is 16 mm.\nDe richting van het elektrisch veld is zodanig dat de druppel uiteindelijk\nmet een constante snelheid omhoog beweegt.\nEen deel van figuur 2 staat ook op de uitwerkbijlage.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Teken in de figuur op de uitwerkbijlage het elektrisch veld tussen de\nplaten. Gebruik daarbij minimaal vijf veldlijnen.\n- Toon aan dat de grootte van het elektrisch veld tussen de platen gelijk\nis aan 3,2 × 10 5 NC- 1.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2025-2/worksheet-q15.png",
+      "rubric": [
+        {
+          "criterion": "tekenen van minimaal vijf verticale veldlijnen op gelijke onderlinge afstand",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de richting van het veld naar beneden is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van formule (1) en completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n-\nU 5,1 10 × 3\n- Invullen van formule (1) geeft: E = = = 3,2 10 NC × 5 - 1.\nd 16 10 × - 3\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-2-q16",
+      "exam_id": "vwo-natuurkunde-2025-2",
+      "question_number": 16,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "zwaartekracht",
+        "wrijving"
+      ],
+      "group_title": "Experiment van Millikan",
+      "intro_text": "Op de uitwerkbijlage staat de druppel weergegeven. In de figuur zijn de\nzwaartekracht en de wrijvingskracht op de druppel op schaal\nweergegeven.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Teken in de figuur op de uitwerkbijlage de elektrische kracht op de\ndruppel.\n- Bepaal de lading van de druppel. Noteer je antwoord in twee\nsignificante cijfers.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2025-2/worksheet-q16.png",
+      "rubric": [
+        {
+          "criterion": "tekenen van F zodanig dat el F el = F z + F w",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van F z = mg , = en V = r",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "bepalen van F el",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van F el = qE",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling en significantie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 2,8 10 × - 18 C met een marge van 0,1 10 × - 18 C\nvoorbeeld van een antwoord:\n-\n- De grootte van de zwaartekracht is gelijk aan\n4 π 2,7 10 - 6 3 2 - 13\nF = mg =  ×  × 9,7 10 × × 9,81 = 7,8 10 × N.\nz 3\nDe grootte van de elektrische kracht volgt uit de tekening en is gelijk\naan 8,9 × 10 - 13 N. Voor deze kracht geldt: F = qE. Dus de lading van\nel\nF 8,9 10 × - 13\nde druppel is gelijk aan q = el = = 2,8 10 × - 18 C.\nE 3, 2 10 × 5\nm 4 π 3\nV 3\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-2-q17",
+      "exam_id": "vwo-natuurkunde-2025-2",
+      "question_number": 17,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "lading"
+      ],
+      "group_title": "Experiment van Millikan",
+      "intro_text": "Millikan heeft op deze manier de lading voor veel verschillende druppels\nbepaald. Hij kwam erachter dat de lading elke keer een veelvoud van\nhetzelfde getal was. Dit getal is het elementair ladingsquantum. In figuur 3\nstaat de lading van 15 verschillende druppels op een horizontale as. De\nstreepjes boven de as geven de verschillende metingen aan. Je mag\naannemen dat het elementair ladingsquantum uit deze metingen te\nbepalen is.\nIn 1909 drukte men de lading standaard uit in ESU. Er geldt:\n1 ESU = 3,34 10 × - 10 C.\nfiguur 3",
+      "question_text": "Bepaal met behulp van figuur 3 het elementair ladingsquantum in\ncoulomb. Noteer je antwoord in drie significante cijfers.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2025-2/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de kleinste afstand tussen de streepjes overeenkomt met e",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekenen van ESU naar C",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling en significantie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 1,62 × 10 - 19 C, met een marge van 0,05 × 10 - 19 C\nvoorbeeld van een antwoord:\nDe afstand tussen twee streepjes is steeds een veelvoud van het elementair\nladingsquantum. De kleinste afstand tussen twee streepjes komt dan\novereen met het elementair ladingsquantum. Deze kleinste afstand past 33\nkeer tussen 0 en 160 × 10 - 10 ESU. Dus er geldt:\n33 e = 160 × 10 - 10 × 3,34 × 10 - 10 C.\nDus e = 1,62 × 10 - 19 C.\nVraag Antwoord Scores\nLever zichtbaar maken",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-2-q18",
+      "exam_id": "vwo-natuurkunde-2025-2",
+      "question_number": 18,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "straling",
+        "foton",
+        "röntgen"
+      ],
+      "group_title": "Lever zichtbaar maken",
+      "intro_text": "Voor een bepaald medisch onderzoek figuur 1\nis het nodig om de lever van een patiënt in\nbeeld te brengen. Dit kan onder andere\nmet röntgenstralen. De patiënt ligt dan\nboven een röntgenbron en boven de\npatiënt bevindt zich een fotodetector die\nmeet hoeveel röntgenstraling er door de\npatiënt heen gaat. Dit is schematisch\nweergegeven in figuur 1.\nDe röntgenfotonen hebben een energie\nvan 100 keV. De romp van de patiënt laat gemiddeld 1,2% van de fotonen\ndoor. Neem aan dat de gemiddelde halveringsdikte van lichaamsweefsel\ngelijk is aan de halveringsdikte van water.",
+      "question_text": "Bereken de gemiddelde dikte van de romp van de patiënt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2025-2/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van I = 0   12",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "opzoeken van d",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 26 cm\nvoorbeeld van een antwoord:\nd\nI  1  d\nVoor de doorgelaten intensiteit geldt: I = 0   12. De halveringsdikte van\n 2 \nwater bij een fotonenergie van 100 keV is 4,1 cm.\nd\nI  1  4 1,\nInvullen van de gegevens: = 0,012 = .\nI 0  2 \nUitwerken levert d = 26 cm.\nd\nI  1  d\n 2 \n12",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-2-q19",
+      "exam_id": "vwo-natuurkunde-2025-2",
+      "question_number": 19,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "straling",
+        "foton",
+        "röntgen"
+      ],
+      "group_title": "Lever zichtbaar maken",
+      "intro_text": "De halveringsdikte van de lever verschilt enigszins van de halveringsdikte\nvan ander lichaamsweefsel. Door dit verschil is het mogelijk om op de\nröntgenfoto de lever te onderscheiden van het omliggende\nlichaamsweefsel. Voor leverweefsel geldt:\nd 1, leverweefsel = 0,9 × d 1, water\n2 2\nOm de lever goed te kunnen zien moet het contrast in de afbeelding zo\ngroot mogelijk zijn. Dit contrast wordt gedefinieerd als de verhouding van\nde doorgelaten intensiteiten van lever- en lichaamsweefsel. In\nformulevorm:\n I \n \n I 0 \ncontrast leverweefsel (1)\n= \nI\n \n I 0 \nlicha amswe efse l\nOp de uitwerkbijlage staat een grafiek waarin voor water de doorgelaten\nstralingsintensiteit ten opzichte van de opvallende intensiteit van de\nröntgenstraling is uitgezet tegen het aantal halveringsdiktes van water.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Teken in de figuur op de uitwerkbijlage de grafiek voor leverweefsel.\n- Leg met behulp van de grafiek en Binas-tabel 28F of ScienceData-\ntabel 5.9 uit of het contrast het grootst is bij kleine of juist grote\nfotonenergie.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2025-2/fig-p13-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2025-2/worksheet-q19.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat de grafiek voor leverweefsel een rechte lijn is met hetzelfde beginpunt als de grafiek voor water",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van formule (1) en tekenen van de grafiek voor leverweefsel, I I met eindpunt tussen = 0,002 en = 0,003",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht in het verband tussen het contrast en het aantal halveringsdiktes",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht in het verband tussen de fotonenergie en de halveringsdikte",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n I \nUit de figuur blijkt dat   gelijk is aan 0,004 bij acht\n I 0 \nlichaamsweefsel\n I \nhalveringsdiktes. Omdat d 1, leverweefsel = 0,9 × d 1, water, is  \n2 2  I \n0 leverweefsel\ndus gelijk aan 0,004 bij 0,9 maal acht halveringsdiktes van water, dus\nbij 7,2d 12,water.\nVraag Antwoord Scores\n- De verhouding van de doorgelaten intensiteiten bij water\n(lichaamsweefsel) en de lever is groter als het aantal halveringsdiktes\ngroter wordt. Dus het contrast is groter bij een groot aantal\nhalveringsdiktes. Voor een zo groot mogelijk contrast moet de\nhalveringsdikte dus zo klein mogelijk zijn.\nDe halveringsdikte is kleiner bij kleinere fotonenergieën, dus de lever is\nbeter zichtbaar bij kleinere fotonenergieën.\nI 0 I 0\nVraag Antwoord Scores\nWASP\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 19 moet bij de tweede deelscore • gebruik van formule (1) en tekenen van de grafiek voor leverweefsel, met eindpunt tussen 0 0,002 I I = en 0 0,003 I I = 1 vervangen worden door: • gebruik van 1 1 2 2, leverweefsel, water 0,9 d d = ⋅ en tekenen van de grafiek voor leverweefsel, met eindpunt tussen 0 0,002 I I = en 0 0,003 I I = 1 en de volgende opmerking worden toegevoegd: Opmerking Het derde scorepunt “inzicht in het verband tussen het contrast en het aantal halveringsdiktes” kan toegekend worden als: • de kandidaat, overeenkomstig het voorbeeld van een antwoord, het inzicht toont",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-2-q20",
+      "exam_id": "vwo-natuurkunde-2025-2",
+      "question_number": 20,
+      "subject": "Natuurkunde",
+      "topic": "Astrofysica",
+      "subtopics": [
+        "ster",
+        "planeet",
+        "zon"
+      ],
+      "group_title": "WASP",
+      "intro_text": "WASP-31b is een zogenaamde exoplaneet. Exoplaneten zijn planeten die\nniet om de zon draaien, maar om een andere ster. De exoplaneet WASP-\n31b draait om de ster WASP-31. Zie figuur 1 voor een zogenaamde\nartist’s impression. In de rest van deze opgave wordt WASP-31b de\nexoplaneet genoemd en WASP-31 de ster.\nIn 2021 is een team van Europese astronomen erin geslaagd om de\naanwezigheid van verschillende moleculen aan te tonen in de atmosfeer\nvan de exoplaneet.\nfiguur 1\nHet totale stralingsvermogen P van de ster is 2,0 keer zo groot als dat van\nde zon. De oppervlaktetemperatuur van de ster is 6,30·103 K.\nOp de uitwerkbijlage staat een Hertzsprung-Russelldiagram weergegeven.",
+      "question_text": "Teken in het diagram op de uitwerkbijlage de positie van de ster. Licht je\nantwoord toe met een berekening.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2025-2/fig-p14-01.png",
+        "/exam-assets/vwo-natuurkunde-2025-2/fig-p14-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2025-2/worksheet-q20.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat logT berekend moet worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat log   berekend moet worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening en consequent aangeven van de ster in het HR-diagram met een marge van 0,01 op de horizontale as en 0,1 op de verticale as",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nVoor de ster geldt:\n3  P =\nlog T = log(6,30 × 10 ) = 3, 0 8 en log   log(2,0) = 0,30\n P zon \n P \n P zon \nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-2-q21",
+      "exam_id": "vwo-natuurkunde-2025-2",
+      "question_number": 21,
+      "subject": "Natuurkunde",
+      "topic": "Astrofysica",
+      "subtopics": [
+        "ster",
+        "planeet",
+        "exoplaneet"
+      ],
+      "group_title": "WASP",
+      "intro_text": "Exoplaneten worden vaak ontdekt met figuur 2\nbehulp van de zogenaamde\ntransitmethode. Als de exoplaneet\nvoor een ster langs beweegt, wordt\ndat een transit genoemd. Zie figuur 2.\nTijdens een transit wordt een figuur 3\ngedeelte van het licht van de ster\ngeblokkeerd en zal de gemeten\nintensiteit van de ster tijdelijk\nafnemen. Zie figuur 3.\nDe exoplaneet behoort tot de zogenaamde ‘hete jupiters’, een type\nexoplaneet dat goed te observeren is via de transitmethode. Deze hete\njupiters kenmerken zich doordat:\n- ze relatief groot zijn, namelijk vergelijkbaar met de grootte van de\nplaneet Jupiter,\n- de baanstraal relatief klein is en de exoplaneet daardoor een kleine\nomlooptijd heeft.",
+      "question_text": "Geef, voor elk van beide kenmerken, een reden waardoor dit kenmerk\nzorgt voor een grotere kans op ontdekking via de transitmethode.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2025-2/fig-p15-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat een grotere planeet méér licht blokkeert / leidt tot een grotere dip in de gemeten intensiteit van de ster",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat een kleinere omlooptijd van de exoplaneet tot gevolg heeft dat er meer transits per tijdseenheid waar te nemen zijn",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- Bij een grotere exoplaneet wordt er tijdens een transit méér licht van de\nster geblokkeerd. Dat leidt tot een grotere (en makkelijker waar te\nnemen) dip in de intensiteit van de ster.\n- Als de omlooptijd van de exoplaneet kleiner is, zullen er méér transits\nper tijdseenheid plaatsvinden waardoor ook de kans groter wordt dat de\ntransit waargenomen wordt.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-2-q22",
+      "exam_id": "vwo-natuurkunde-2025-2",
+      "question_number": 22,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "massa",
+        "baan"
+      ],
+      "group_title": "WASP",
+      "intro_text": "De massa van de ster is 1,2 keer zo groot als de massa van de zon. De\nexoplaneet voert een cirkelbeweging uit met een baansnelheid van\n1,5 × 10 5 ms- 1.",
+      "question_text": "Bereken de verhouding tussen de baanstraal van de exoplaneet en die\nvan Jupiter.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat F mpz = F g",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van F mpz = en F = G",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "opzoeken van G en m zon en Jupiter r",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 9,0 10- × 3\nvoorbeeld van een antwoord:\nVoor de eenparige cirkelbeweging van de exoplaneet geldt F mpz = F g met\nm v 2 m × 1,2 m\nF = exoplanee t en F = G exoplaneet zon. Omschrijven en invullen\nmpz r g r 2\nex oplaneet exoplaneet\nG × 1,2 m 6,674 10 × - 11 × 1,2 1,988 10 × × 30\ngeeft: r = zon = = 7,08 10 m × 9.\nexoplaneet v 2 (1,5 10 × 5 2 )\nr 7,08 10 × 9\nDus exoplaneet = = 9,0 10 × - 3.\nr 0,788 10 × 12\nJupite r\nmv 2 mM\nr g r 2\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-2-q23",
+      "exam_id": "vwo-natuurkunde-2025-2",
+      "question_number": 23,
+      "subject": "Natuurkunde",
+      "topic": "Astrofysica",
+      "subtopics": [
+        "ster",
+        "planeet",
+        "exoplaneet"
+      ],
+      "group_title": "WASP",
+      "intro_text": "De exoplaneet heeft een eigen atmosfeer. Het licht van de ster kan hier\ndoorheen schijnen (transmissie). Zie figuur 4. Door dit licht te\nonderzoeken kan informatie verkregen worden over de samenstelling van\nde atmosfeer van de exoplaneet.\nfiguur 4",
+      "question_text": "Geef aan of het licht dat op aarde wordt waargenomen een\nabsorptiespectrum of een emissiespectrum van de atmosfeer van de\nexoplaneet laat zien.\nDoor de transit van de exoplaneet bij verschillende golflengtes waar te\nnemen, kan de atmosfeer van de exoplaneet onderzocht worden. Dit\nprincipe kan duidelijk gemaakt worden aan de hand van een simulatie,\nwaarin het effect wordt berekend van de atmosfeer van de exoplaneet op\nde gemeten intensiteit bij verschillende golflengtes. Door een bepaalde\nsamenstelling van de atmosfeer van de exoplaneet aan te nemen, kan\nberekend worden hoe de meting van figuur 3 eruit zou zien bij\nverschillende golflengtes. Drie van deze simulaties staan in figuur 5.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2025-2/fig-p15-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het betreft hier een absorptiespectrum.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Het betreft hier een absorptiespectrum.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2025-2-q24",
+      "exam_id": "vwo-natuurkunde-2025-2",
+      "question_number": 24,
+      "subject": "Natuurkunde",
+      "topic": "Astrofysica",
+      "subtopics": [
+        "ster",
+        "planeet",
+        "planck"
+      ],
+      "group_title": "WASP",
+      "intro_text": "figuur 5\nIn het model waarmee deze berekeningen zijn gedaan, is uitgegaan van\ntwee opties: óf het licht van de betreffende golflengte gaat ongehinderd\ndoor de atmosfeer van de exoplaneet heen, óf het wordt volledig\ntegengehouden.\nMet behulp van de grafieken van figuur 5 is het mogelijk het spectrum te\nreconstrueren dat tijdens een transit gemeten wordt. In figuur 6 zijn\nvier mogelijkheden weergegeven. De stippellijn geeft hierbij de situatie\naan wanneer het licht niet zou worden tegengehouden door de atmosfeer.\nLet op: de laatste vraag van dit examen staat op de volgende pagina.\nfiguur 6",
+      "question_text": "Leg uit welk spectrum in figuur 6 (I, II, III of IV) overeenkomt met de\nsimulaties in figuur 5.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2025-2/fig-p17-02.png",
+        "/exam-assets/vwo-natuurkunde-2025-2/fig-p17-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat het maximum van het spectrum in het zichtbare licht valt en consequente keuze voor spectrum III of IV",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat het rode en blauwe licht in de atmosfeer geabsorbeerd worden en groen niet en consequente keuze voor spectrum I of III",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nEr wordt gekeken naar het licht dat afkomstig is van de ster. De\ntemperatuur van de ster is 6,30·103 K. Bij deze temperatuur ligt het\nmaximum van de (planck-)kromme in het blauwe licht. De spectra I en II\nzijn dus niet juist. (spectrum III of IV is dus juist.)\nDe simulatie van het groene licht toont een minder diepe en smallere dip\ndan de grafieken van het rode en het blauwe licht. Het groene licht van de\nster wordt dus niet geabsorbeerd door de atmosfeer. Het blauwe en het rode\nlicht wél. Dit is te zien in de spectra I en III.\nSpectrum III geeft dus het juiste spectrum weer.\n5 Aanleveren scores\nVerwerk de scores van alle kandidaten per examinator in de applicatie Wolf.\nAccordeer deze gegevens voor Cito uiterlijk op 23 juni.\n6 Bronvermeldingen\nExperiment van Millikan\nfiguur 2 Oil drop experiment - Wikipedia\nWasp\nfiguur 1 https://www.esa.int/ESA_Multimedia/Images/2018/03/Hot_exoplanet\noverige figuren Stichting Cito Instituut voor Toetsontwikkeling, 2025\neinde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q5: bij vraag 5 moet bij de laatste deelscore • completeren van de bepaling 1 vervangen worden door: • completeren van de bepaling en significan",
+    "aanvulling aanvulling.pdf q19: bij vraag 19 moet bij de tweede deelscore • gebruik van formule (1) en tekenen van de grafiek voor leverweefsel, met eindpunt tussen 0 0,002"
+  ]
+}

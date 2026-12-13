@@ -1,0 +1,1116 @@
+{
+  "id": "vwo-natuurkunde-2021-1",
+  "subject": "Natuurkunde",
+  "year": 2021,
+  "period": 1,
+  "title": "VWO Natuurkunde 2021 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 1.1,
+  "max_points": 78,
+  "source_url": "https://www.examenblad.nl/2021/vwo/vakken/exacte-vakken/natuurkunde-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-natuurkunde-2021-1-q01",
+      "exam_id": "vwo-natuurkunde-2021-1",
+      "question_number": 1,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "straling"
+      ],
+      "group_title": "ESA. De kosmische achtergrondstraling",
+      "intro_text": "wordt nu waargenomen als microgolfstraling.\nDe opnamen voor de kaart van figuur 1 kunnen vanwege de\naardatmosfeer niet vanaf het aardoppervlak gemaakt zijn.",
+      "question_text": "Geef hiervoor een reden.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2021-1/fig-p02-01.png",
+        "/exam-assets/vwo-natuurkunde-2021-1/fig-p02-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "voorbeelden van een antwoord:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeelden van een antwoord:\n- De aardatmosfeer laat niet alle straling uit het microgolfgebied door.\n- De condities van de aardatmosfeer verschillen in de tijd.\n- In de atmosfeer is te veel microgolfstraling uit de omgeving aanwezig.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-1-q02",
+      "exam_id": "vwo-natuurkunde-2021-1",
+      "question_number": 2,
+      "subject": "Natuurkunde",
+      "topic": "Astrofysica",
+      "subtopics": [
+        "zon",
+        "planck",
+        "omlooptijd"
+      ],
+      "group_title": "ESA. De kosmische achtergrondstraling",
+      "intro_text": "De Planck-satelliet draait rondjes om de zon. Hij heeft zijn metingen\nverricht vanuit een speciaal punt in de ruimte: het Lagrangepunt L2. Het\nLagrangepunt L2 ligt in het verlengde van de verbindingslijn van de zon\nnaar de aarde en in dit punt is de omlooptijd van de satelliet gelijk aan die\nvan de aarde. Zie figuur 2.\nfiguur 2\nVW-1023-a-o\nThijs voert een modelstudie uit om te bepalen op welke afstand van de\naarde het Lagrangepunt L2 zich bevindt. In zijn model is de x-as de\nverbindingslijn van de zon naar de aarde. Thijs beperkt zich in zijn\nonderzoek tot het gebied op de x-as waarvoor geldt dat de afstand x tot\nhet middelpunt van de aarde kleiner is dan 2,0 10 m × 9\nen groter dan of\ngelijk aan de straal van de aarde. Zie figuur 3. Deze figuur is niet op\nschaal. In zijn model definieert Thijs de richting naar rechts in de figuur\nals positief. Hoewel het Lagrangepunt L2 rechts van de aarde ligt, bekijkt\nThijs dus ook wat er gebeurt bij negatieve waarden van x.\nfiguur 3\nThijs berekent met zijn model hoe de gravitatieversnelling ten gevolge van\nde zon, a g, zon, en die ten gevolge van de aarde, a g, aarde, afhangen van x\n(zie figuur 4).\nfiguur 4\nThijs heeft ervoor gezorgd dat zijn model zo goed mogelijk aan de\nwerkelijkheid voldoet.",
+      "question_text": "Beantwoord de volgende twee vragen:\n- Bij welke x wordt de waarde van a g, aarde maximaal in het model?\n- Geef de grootte van deze maximale waarde van a g, aarde.\nVW-1023-a-o\nVan de modelwaarden van a g, zon en a g, aarde zijn in figuur 4 alleen de\ngrafieklijnen bij negatieve waarden van x weergegeven. In figuur 5 zijn\nvier mogelijkheden gegeven van hoe de gehele grafiek, tot x = 2,0 10 m × 9,\nkan lopen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2021-1/fig-p03-01.png",
+        "/exam-assets/vwo-natuurkunde-2021-1/fig-p03-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de maximale waarde wordt bereikt bij x = r aarde",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de maximale waarde van a g, aarde gelijk is aan 9,8 (m s- 2)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- De maximale waarde wordt bereikt bij x = r aarde.\n- De maximale waarde van a g, aarde is 9,8 m s- 2.\nOpmerking\nBij de beoordeling van deze vraag hoeft geen rekening gehouden te worden\nmet significantie.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-1-q03",
+      "exam_id": "vwo-natuurkunde-2021-1",
+      "question_number": 3,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "versnelling"
+      ],
+      "group_title": "ESA. De kosmische achtergrondstraling",
+      "intro_text": null,
+      "question_text": "Leg uit welke van de vier grafieken (I, II, III of IV) de situatie juist\nweergeeft.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2021-1/fig-p04-01.png",
+        "/exam-assets/vwo-natuurkunde-2021-1/fig-p04-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat a g, zon niet beïnvloed wordt door de aanwezigheid van de aarde",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat het teken van a g, aarde verandert als je van negatieve naar positieve waarden van x gaat",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente keuze voor de grafiek",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe gravitatieversnelling ten gevolge van de zon, a g, zon, wordt niet beïnvloed\ndoor de aanwezigheid van de aarde. De grafieklijn loopt vrijwel rechtdoor.\nDe gravitatieversnelling ten gevolge van de aarde, a g, aarde, verandert van\nrichting bij positieve waarden van x en wordt dus negatief. Het juiste\nantwoord is grafiek IV.\nVW-1023-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-1-q04",
+      "exam_id": "vwo-natuurkunde-2021-1",
+      "question_number": 4,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "versnelling",
+        "baan"
+      ],
+      "group_title": "ESA. De kosmische achtergrondstraling",
+      "intro_text": "figuur 5\nVW-1023-a-o\nAls een voorwerp een cirkelbeweging om een hemellichaam beschrijft,\ngeldt de volgende formule:\nT =r 2 (1)\na\nHierin is:\n- T de omlooptijd om het hemellichaam in s\n- r de baanstraal in m\n- a de grootte van de gravitatieversnelling ten gevolge van het\nhemellichaam in m s- 2",
+      "question_text": "Leid formule (1) af gebruikmakend van formules uit een tabellenboek.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat F g = F mpz",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van F mpz = en F = m a",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van v =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de afleiding",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nmv 2\nEr geldt: F = F, met F mpz = en F = m a.\ng, hemellichaam mpz r g, hemellichaam\n2 r \nVoor de omloopsnelheid geldt: v =.\nT\n4  2 mr 4  2 r\nInvullen geeft: F g, hemellichaam =, en dus: a =.\nT 2 T 2\nr\nOmschrijven geeft: T = 2.\na\nmv 2\nr\n2 r \nT",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-1-q05",
+      "exam_id": "vwo-natuurkunde-2021-1",
+      "question_number": 5,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "kracht",
+        "versnelling",
+        "baan"
+      ],
+      "group_title": "ESA. De kosmische achtergrondstraling",
+      "intro_text": "De Planck-satelliet in het Lagrangepunt L2 ondervindt zowel een\ngravitatiekracht van de zon als een gravitatiekracht van de aarde. Als\ngevolg daarvan luidt de formule voor de omlooptijd van de satelliet als\nvolgt:\nr\nT = 2 (2)\na g, res\nHierin is:\n- T de omlooptijd om de zon in s\n- r de baanstraal in m\n- a g, res de grootte van de gravitatieversnelling ten gevolge van de\nresulterende gravitatiekracht in m s- 2\nDe baanstraal van de Planck-satelliet in het Lagrangepunt L2 is groter dan\nde baanstraal van de aarde. Toch is de omlooptijd T van de Planck-\nsatelliet gelijk aan die van de aarde.",
+      "question_text": "Leg dat uit met behulp van formule (2).",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat bij een grotere waarde van r ook a g, res groter moet worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat in het Lagrangepunt L2 a g, zon en a g, aarde gelijk gericht zijn, waardoor a g, res in het Lagrangepunt L2 groter zal zijn (dan op aarde)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nAls T gelijk moet zijn bij een grotere waarde van r, dan zal ook a g, res groter\nmoeten zijn. Bij waarden van r groter dan de baanstraal van de aarde zijn\na g, zon en a g, aarde gelijk gericht. De grootte van de resulterende versnelling zal\ndus groter zijn dan de grootte van a g, zon.\nVW-1023-a-c\nVraag Antwoord Scores\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 5 moeten altijd 2 scorepunten worden toegekend, ongeacht of er wel of geen antwoord gegeven is, en ongeacht het gegeven antwoord. Toelichting: Uit het correctievoorschrift valt op te maken dat de bedoeling van de vraag is om uit te leggen waarom het mogelijk is dat in het Lagrangepunt L2 de omlooptijd van de Planck- satelliet gelijk is aan die van de aarde. De vraagstelling is echter zodanig dat strikt genomen gevraagd wordt om aan te tonen dat dit daadwerkelijk zo is, wat binnen het kader van de opgave onmogelijk is. en Op pagina 11,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-1-q06",
+      "exam_id": "vwo-natuurkunde-2021-1",
+      "question_number": 6,
+      "subject": "Natuurkunde",
+      "topic": "Astrofysica",
+      "subtopics": [
+        "zon",
+        "omlooptijd"
+      ],
+      "group_title": "ESA. De kosmische achtergrondstraling",
+      "intro_text": "Om te bepalen op welke afstand van de aarde het Lagrangepunt L2 zich\nbevindt, berekent Thijs met zijn model bij verschillende waarden van x de\nomlooptijd T om de zon van een voorwerp dat zich bevindt op de\nverbindingslijn van de zon naar de aarde. Hij beperkt zich tot alleen de\npositieve waarden van x. Zijn resultaten zijn weergegeven in figuur 6.\nFiguur 6 staat ook op de uitwerkbijlage.\nVW-1023-a-o\nfiguur 6\nT zon is de berekende omlooptijd als alleen de zon aanwezig zou zijn.\nT zon + aarde is de berekende omlooptijd als er rekening wordt gehouden met\nde aanwezigheid van zowel de zon als de aarde.",
+      "question_text": "Bepaal met behulp van de figuur op de uitwerkbijlage de afstand van het\nLagrangepunt L2 tot het midden van de aarde.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2021-1/fig-p06-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2021-1/worksheet-q06.png",
+      "rubric": [
+        {
+          "criterion": "inzicht dat de omlooptijd van de aarde af te lezen is op de grafieklijn van Tzon bij x = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de grafieklijn Tzon+aarde bij de omlooptijd van de aarde moet worden afgelezen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: x = 1,5·109 m (met een marge van 0,1·109 m)\nvoorbeeld van een bepaling:\nDe omlooptijd van de aarde om de zon is te bepalen door de grafieklijn Tzon\naf te lezen bij x = 0 (T = 3,16·107 s). De omlooptijd in het Lagrangepunt L2\nis gelijk aan de omlooptijd van de aarde. In het Lagrangepunt L2 wordt de\nomlooptijd bepaald door het gravitatieveld van aarde plus zon. Op\nx = 1,5·109 m is de omlooptijd van een satelliet gelijk aan die van de aarde.\nOpmerking\nAls de kandidaat voor de omlooptijd van de aarde om de zon een waarde\ngebaseerd op 365 dagen of een waarde uit een tabellenboek gebruikt, dit\nniet aanrekenen.\nVW-1023-a-c\nVraag Antwoord Scores\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 6 moet uitkomst: x = 1,5·109 m (met een marge van 0,1·109 m) vervangen worden door: uitkomst: x = 1,50·109 m (met een marge van 0,1·109 m) en Op pagina 9,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-1-q07",
+      "exam_id": "vwo-natuurkunde-2021-1",
+      "question_number": 7,
+      "subject": "Natuurkunde",
+      "topic": "Astrofysica",
+      "subtopics": [
+        "planck",
+        "wien",
+        "temperatuur"
+      ],
+      "group_title": "ESA. De kosmische achtergrondstraling",
+      "intro_text": "De Planck-satelliet verrichtte metingen vanuit het Lagrangepunt L2. In\nfiguur 7 staat de stralingskromme van de kosmische achtergrondstraling\ndie de satelliet heeft gemeten.\nfiguur 7\nDe temperatuur van de kosmische achtergrondstraling is gedefinieerd als\nde temperatuur van een voorwerp met de stralingskromme van figuur 7.",
+      "question_text": "Bepaal de temperatuur van de kosmische achtergrondstraling.\nVW-1023-a-o",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2021-1/fig-p06-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "aflezen van  max",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van  max T = k W",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: T = 2,76 K ( 2,40 K  T  2,80 K )\nvoorbeeld van een bepaling:\nHet maximum van de grafiek ligt bij:  max = 1,05 mm.\nMet de wet van Wien,  max T = k W, is de bijbehorende temperatuur uit te\nrekenen.\nk 2,898 10 × - 3\nDit geeft: T = W = = 2,76 K.\n 1,05 10 × - 3\nmax\nCirkelgolf\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 7 moet de volgende opmerking worden toegevoegd: Opmerking Als de kandidaat de oppervlakte onder de grafiek bepaalt en vervolgens met de wet van Stefan-Boltzmann de temperatuur berekent, maximaal 2 punten toekennen. Let op: door een fout in de verticale schaal van de figuur levert de methode via de wet van Stefan-Boltzman een andere numerieke waarde dan in het beoordelingsmodel staat. Toelichting: Voor een bepaling van de temperatuur met behulp van de wet van Stefan-Boltzmann is de complete Planck-kromme nodig. Daarom worden niet alle punten toegekend aan deze oplossingsmethode. Dit g",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-1-q08",
+      "exam_id": "vwo-natuurkunde-2021-1",
+      "question_number": 8,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "trilling",
+        "frequentie",
+        "golflengte"
+      ],
+      "group_title": "Cirkelgolf",
+      "intro_text": "Roland en Arno bouwen de opstelling zoals figuur 1\nschematisch weergegeven in figuur 1. In deze\nopstelling is een toongenerator verbonden met een\ntrillingsapparaat. Aan het trillingsapparaat is een\ncirkelvormige metalen lus gekoppeld. Deze lus\nheeft een diameter van 24,5 cm.\nBij bepaalde ingestelde frequenties op de\ntoongenerator ontstaat er een staande golf in de\ncirkelvormige lus. In figuur 2 is een voorbeeld van\nzo’n staande golf te zien.\nfiguur 2\nDe plek waar de lus aan het trillingsapparaat bevestigd is, mag\nbeschouwd worden als een knoop.\nRoland en Arno trekken op basis van figuur 2 de conclusie dat de\ngolfsnelheid in de lus niet overal gelijk kan zijn.",
+      "question_text": "Leg uit hoe dit volgt uit figuur 2 met behulp van een formule uit een\ntabellenboek.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2021-1/fig-p07-01.png",
+        "/exam-assets/vwo-natuurkunde-2021-1/fig-p07-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat v = f  met benoemen van de constante frequentie",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de (halve) golflengte op de lus niet overal gelijk is",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nIn figuur 2 is te zien dat de (halve) golflengte op de lus niet overal gelijk is.\nDe frequentie is echter constant. Omdat geldt dat v = f  kan dit alleen\nverklaard worden met een golfsnelheid in de lus die niet overal gelijk is.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-1-q09",
+      "exam_id": "vwo-natuurkunde-2021-1",
+      "question_number": 9,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "frequentie",
+        "golflengte",
+        "staand"
+      ],
+      "group_title": "Cirkelgolf",
+      "intro_text": "Op het moment dat de foto van figuur 2 gemaakt werd, stond de\ntoongenerator ingesteld op 69 Hz.",
+      "question_text": "Bepaal de gemiddelde golfsnelheid in de lus bij deze frequentie.\nVW-1023-a-o\nRoland en Arno variëren de frequentie van de toongenerator en kijken\nwanneer er een staande golf in de lus ontstaat. Hun waarnemingen staan\nin figuur 3.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat er zich 5 2  in de lus bevindt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van l =× d",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "gebruik van v = f ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: v = 21 m s- 1\nvoorbeeld van een bepaling:\nIn de lus zijn vijf buiken te zien. Er bevindt zich dus 5 2  in de lus.\nVoor het gemiddelde van de golflengte geldt dan:\n2  d 2 × 0,245\n = = = 0,308 m.\n5 5\nVoor de gemiddelde golfsnelheid geldt dan: v = f  = 69 0,308 × = 21m s - 1\nVW-1023-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-1-q10",
+      "exam_id": "vwo-natuurkunde-2021-1",
+      "question_number": 10,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "trilling",
+        "staand",
+        "interferentie"
+      ],
+      "group_title": "Cirkelgolf",
+      "intro_text": "figuur 3 figuur 4\naantal buiken f (Hz)\n3 19\n5 69\n1,6 10 × 2\n7\n2,6 10 × 2\n9\n3,8 10 × 2\n11\nHet valt Roland en Arno op dat er alleen staande golven met een oneven\naantal buiken in de lus ontstaan. In het bovenste punt van de lus ontstaat\ndus altijd een buik.\nIn de lus beweegt een golf in de richting van de wijzers van de klok en\neen golf in de tegengestelde richting. Dit is schematisch weergegeven in\nfiguur 4.\nDeze twee lopende golven interfereren met elkaar. Op plaatsen met\nconstructieve interferentie ontstaan buiken en op plaatsen met\ndestructieve interferentie ontstaan knopen.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Leg uit dat er in het bovenste punt van de lus alleen een buik kan\nontstaan.\n- Geef aan waarom er in die situatie alleen staande golven kunnen\nontstaan met een oneven aantal buiken.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2021-1/fig-p08-01.png",
+        "/exam-assets/vwo-natuurkunde-2021-1/fig-p08-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de beide golven tegelijkertijd (vertrekken bij het trillingsapparaat en) aankomen in het bovenste punt van de lus",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de golven in het bovenste punt van de lus (nog steeds) faseverschil 0 hebben",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "benoemen dat met bovenin een buik en onderin een knoop het aantal buiken altijd oneven moet zijn",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- Het trillingsapparaat zorgt ervoor dat er twee lopende golven ontstaan\nin de lus: één in de richting van de wijzers van de klok en één in de\ntegengestelde richting. Deze golven hebben bij het trillingsapparaat een\nfaseverschil ten opzichte van elkaar van 0 en bereiken op hetzelfde\nmoment het bovenste punt van de lus. (De beide golven hebben op dat\nmoment dezelfde afstand afgelegd.) In het bovenste punt van de lus\nmoet dus altijd sprake zijn van een faseverschil 0 en dus constructieve\ninterferentie.\n- Omdat er een knoop zit bij het trillingsapparaat en een buik in het\nbovenste punt van de lus, is het alleen mogelijk om een oneven aantal\nknopen (of buiken) in de lus te realiseren.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-1-q11",
+      "exam_id": "vwo-natuurkunde-2021-1",
+      "question_number": 11,
+      "subject": "Natuurkunde",
+      "topic": "Trillingen & Golven",
+      "subtopics": [
+        "trilling",
+        "frequentie"
+      ],
+      "group_title": "Cirkelgolf",
+      "intro_text": "Roland en Arno gaan op zoek naar het verband tussen de frequentie van\nhet trillingsapparaat en het aantal buiken dat in de lus ontstaat. Uit de\nmeetresultaten in figuur 3 trekken ze de conclusie dat er onmogelijk\nsprake kan zijn van een recht evenredig verband.",
+      "question_text": "Toon met een berekening aan dat die conclusie juist is.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht in de voorwaarden voor een recht evenredig verband",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de verhouding van twee verschillende frequenties vergeleken moet worden met de verhouding van de twee bijbehorende aantallen buiken",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekeningen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nDe metingen 1 en 4 kunnen met elkaar vergeleken worden. Het aantal\nbuiken in meting 4 is een factor 3 groter dan het aantal buiken in meting 1.\nDe frequentie is niet een factor 3 groter (en dus is er geen recht evenredig\nverband).\nOpmerking\nBij de beoordeling van deze vraag hoeft geen rekening gehouden te worden\nmet significantie.\nVW-1023-a -c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-1-q12",
+      "exam_id": "vwo-natuurkunde-2021-1",
+      "question_number": 12,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "drachten"
+      ],
+      "group_title": "Cirkelgolf",
+      "intro_text": "Via een trial-and-errormethode komen Roland en Arno tot het volgende\nverband tussen de frequentie en het aantal buiken in de lus:\nf = cn 2 (1)\nHierin is:\n- f de frequentie in Hz\n- c een constante\n- n het aantal buiken in de lus\nVW-1023-a-o\nIn de grafiek van figuur 5 staan de meetresultaten uit figuur 3 grafisch\nweergegeven na een coördinatentransformatie. Het bijschrift bij beide\nassen is nog niet gegeven.\nfiguur 5",
+      "question_text": "Voer de volgende opdrachten uit:\n- Geef het bijschrift dat vermeld moet worden bij de horizontale as.\n- Geef het bijschrift dat vermeld moet worden bij de verticale as.\n- Bepaal met behulp van figuur 5 de constante c in formule (1). Geef je\nantwoord in drie significante cijfers en met de juiste eenheid.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2021-1/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat 2n staat uitgezet op de horizontale as van de grafiek",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat f in Hz staat uitgezet op de verticale as van de grafiek",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat c gelijk is aan de helling van de trendlijn",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequent bepalen van de eenheid",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: c = 3,18 s- 1 (met een marge van 0,05 s- 1)\nvoorbeeld van een antwoord:\n- Op de horizontale as staat: 2n (-).\n- Op de verticale as staat: f (Hz).\n- De waarde voor de constante c in de formule volgt uit de helling van de\n350 - 1\ntrendlijn. Dus: c = = 3,18 s.\n110\nOpmerkingen\n- Als de kandidaat het antwoord noteert in meer of minder dan drie\nsignificante cijfers, het laatste scorepunt niet toekennen.\n- Als de kandidaat het vierde scorepunt niet behaald heeft, kan hij/zij het\nvijfde scorepunt nog behalen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-1-q13",
+      "exam_id": "vwo-natuurkunde-2021-1",
+      "question_number": 13,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "alfa",
+        "drachten"
+      ],
+      "group_title": "Cirkelgolf",
+      "intro_text": "Roland en Arno vragen zich af of de constante c wel in drie significante\ncijfers mag worden opgegeven. Roland denkt dat de waarde moet worden\nopgegeven in één significant cijfer omdat het aantal buiken ook in één\nsignificant cijfer is opgegeven. Arno denkt dat met de gebruikte methode\nde waarde in drie significante cijfers kan worden opgegeven, hoewel de\nfrequenties in twee significante cijfers zijn bepaald.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Geef aan waarom Roland geen gelijk heeft.\n- Leg uit dat de gedachte van Arno verdedigbaar is.\nVW-1023-a-o",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "benoemen dat de telwaarde geen invloed heeft op het aantal significante cijfers",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de constante bepaald wordt uit meerdere meetwaardes",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de meetwaarden op een rechte lijn liggen (na coördinatentransformatie)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- Het aantal buiken is een telwaarde. Deze waarde heeft geen invloed op\nhet aantal significante cijfers. (Roland heeft dus geen gelijk.)\n- De constante c wordt bepaald uit meerdere meetwaardes die (na een\ncoördinatentransfomatie) liggen op een rechte trendlijn. Dit vergroot de\nnauwkeurigheid van de bepaling. (Daarom is de gedachte van Arno\nverdedigbaar om een significant cijfer meer te gebruiken.)\nVW-1023-a-c\nVraag Antwoord Scores\nAlfanuclidetherapie\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 13 moet • benoemen dat de telwaarde geen invloed heeft op het aantal significante cijfers 1 • inzicht dat de constante bepaald wordt uit meerdere meetwaardes 1 • inzicht dat de meetwaarden op een rechte lijn liggen (na coördinatentransformatie) 1 vervangen worden door: • benoemen dat de telwaarde geen invloed heeft op het aantal significante cijfers 1 • inzicht dat de constante bepaald wordt uit meerdere meetwaardes / inzicht dat de meetwaarden op een rechte lijn liggen (na coördinatentransformatie) 2 Toelichting: Op grond van de vraagstelling is een van beide inzichten voldoende voo",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-1-q14",
+      "exam_id": "vwo-natuurkunde-2021-1",
+      "question_number": 14,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "straling",
+        "kern",
+        "alfa"
+      ],
+      "group_title": "Alfanuclidetherapie",
+      "intro_text": "In de nuclidetherapie worden tumoren figuur 1\nvan binnen in het lichaam bestraald met\nbehulp van instabiele atoomkernen. Deze\natoomkernen kunnen alfa- of bètastralers\nzijn.\nDoor de instabiele atoomkernen te\nkoppelen aan een zogenaamde dragerstof,\neen stof die zich specifiek aan de tumor\nkan hechten, kan een heel gerichte\nbestraling worden bereikt. Zie figuur 1.\nBij het afremmen van de alfa- of\nbètadeeltjes tijdens hun weg door het\ntumorweefsel, komt energie vrij. Wanneer\ndeze energie plaatselijk groot genoeg is,\nzal dat leiden tot het afsterven van\ntumorcellen.\nDe hoeveelheid energie die een ioniserend deeltje per eenheid van\nweglengte afgeeft aan de omringende materie wordt de LET-waarde\ngenoemd. LET staat voor ‘lineaire energie-overdracht’ en is gedefinieerd\nvolgens:\n=- E d\nLET -waarde (1)\nd x\nHierin is:\n- E de energie in keV\n- x de weglengte in μm\nDe LET-waarde kan ook geïnterpreteerd worden als de ‘stopkracht’ die\nwerkt op het deeltje. De eenheid van LET-waarde is keV μm-1.",
+      "question_text": "Leid af dat ook newton (N) een eenheid van LET-waarde is.\nVW-1023-a-o\nAlfastralers leiden in het algemeen tot hogere LET-waarden dan\nbètastralers, en zijn om die reden geschikter voor nuclidetherapie.\nVan twee alfastralers, I en II, is gemeten hoe de LET-waarde varieert met\nde afgelegde weg in water. Zie figuur 2. Het gedrag in water is\nvergelijkbaar met dat in weefsel.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2021-1/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat [ ] E = Nm",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de afleiding",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n E Nm\n LET -waarde  = = = N\n x m",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-1-q15",
+      "exam_id": "vwo-natuurkunde-2021-1",
+      "question_number": 15,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "energie"
+      ],
+      "group_title": "Alfanuclidetherapie",
+      "intro_text": "figuur 2\nIn figuur 2 is te zien dat de LET-waarde een maximum heeft. Voordat dit\nmaximum bereikt wordt, geldt voor een alfadeeltje: hoe lager de snelheid,\nhoe hoger de LET-waarde.",
+      "question_text": "Leg dit uit met behulp van figuur 2.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2021-1/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat de LET-waarde toeneemt als het deeltje verder doordringt in het water",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de snelheid afneemt als het deeltje verder doordringt in het water",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nNaarmate een alfadeeltje verder doordringt / naar rechts gaat, neemt de\nsnelheid ervan af. (Het deeltje geeft immers energie af aan het water.) Bij\nhet verder doordringen in het water neemt de LET-waarde toe. Een\nalfadeeltje heeft dus de hoogste LET-waarde bij lagere snelheden.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-1-q16",
+      "exam_id": "vwo-natuurkunde-2021-1",
+      "question_number": 16,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "snelheid",
+        "energie",
+        "kinetisch"
+      ],
+      "group_title": "Alfanuclidetherapie",
+      "intro_text": "De alfadeeltjes van alfastraler I hebben bij binnenkomst een hogere LET-\nwaarde dan de alfadeeltjes van alfastraler II. Alfadeeltjes van alfastraler I\nkomen dus met een lagere kinetische energie het water in dan\nalfadeeltjes van alfastraler II.",
+      "question_text": "Leg uit op welke andere twee manieren dat is af leiden uit figuur 2.\nVW-1023-a-o\nAlfastralers zijn geschikter voor nuclidetherapie dan bètastralers, maar ze\nkennen ook een praktisch nadeel dat bij het gebruik van bètastralers niet\noptreedt. Het uitzenden van een alfadeeltje leidt tot een grote terugslag\nvan de dochterkern. Door deze terugslag kan de dochterkern zich\nlosrukken van de dragerstof. Een dochterkern is zelf vaak ook instabiel.\nZie de schematische weergave in figuur 3.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "benoemen van het verschil in oppervlak onder de grafieklijnen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat een kleiner oppervlak onder de grafiek een lagere kinetische energie betekent",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "benoemen van het verschil in dracht",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat een lagere snelheid leidt tot een kleinere dracht",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- Het oppervlak onder de grafiek is een maat voor de kinetische energie\nbij binnenkomst. Het oppervlak onder grafiek I is kleiner dan dat onder\ngrafiek II.\n- Deeltjes met een hogere snelheid bij binnenkomst dringen dieper het\nwater in. Alfadeeltjes van alfastraler I hebben een kleinere dracht\n(48 μm) dan alfadeeltjes van alfastraler II (86 μm).\nVW-1023-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-1-q17",
+      "exam_id": "vwo-natuurkunde-2021-1",
+      "question_number": 17,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "straling",
+        "kern",
+        "alfa"
+      ],
+      "group_title": "Alfanuclidetherapie",
+      "intro_text": "figuur 3",
+      "question_text": "Leg uit welk nadeel er optreedt voor de patiënt wanneer de dochterkern\nloskomt van de dragerstof.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2021-1/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht (impliciet) dat de dochterkernen zich door het lichaam kunnen verspreiden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat er hierdoor gezond weefsel bestraald wordt",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\nWanneer de dochterkern loskomt van de dragerstof kan deze door het\nlichaam gaan zwerven. Doordat de dochterkern óók instabiel is, kan deze zo\ngezond weefsel bestralen.\nOpmerking\nAls de kandidaat antwoordt dat de tumor minder straling ontvangt wanneer\nde dochterkernen van Actinium-225 losschieten, dit goed rekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-1-q18",
+      "exam_id": "vwo-natuurkunde-2021-1",
+      "question_number": 18,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "energie",
+        "kinetisch",
+        "impuls"
+      ],
+      "group_title": "Alfanuclidetherapie",
+      "intro_text": "De grootte van de terugslag is recht evenredig met de grootte van de\nimpuls van het uitgezonden deeltje.\nVoor de impuls van een deeltje geldt:\np = 2 E m (2)\nk\nHierin is:\n- p de impuls in kg m s -1\n- Ek de kinetische energie in J\n- m de massa in kg",
+      "question_text": "Voer de volgende opdrachten uit:\n- Leid formule (2) af gebruikmakend van formules uit een tabellenboek.\n- Toon aan dat, bij gelijke energieën, de impuls van een alfadeeltje\n85 maal zo groot is als de impuls van een bètadeeltje.\nVW-1023-a-o\nOm te voorkomen dat de dochterkern zich losrukt van de dragerstof, is\naan de TU Delft onderzocht of het mogelijk is om alfastralers in te\nkapselen in kleine bolletjes, zogenaamde polymeersomen. De\ndochterkernen van de alfastralers blijven dan gevangen in het\npolymeersoom. Als alfastraler wordt vaak Actinium-225 gebruikt. In\nfiguur 4 is dit schematisch weergegeven.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 10,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik E = 1 mv 2 met p = mv",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de afleiding",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de gevraagde verhouding gelijk is aan",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "opzoeken van de massa’s van een alfadeeltje en een elektron",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n1 2 = 2 E k\n- Uit E k = 2 mv en p mv volgt dat p = m = 2 E m k.\nm\n- m = 5,49 10 × - 4 u\nmalfa = 4,00 u, e, dus de massa van een alfadeeltje is\n7286 maal die van een elektron. Hieruit volgt dat de impuls van een\nalfadeeltje 7286 = 85 maal zo groot is als die van een elektron.\nk 2\nm alfa\nm e\nOpmerking\nBij de beoordeling van deze vraag hoeft geen rekening gehouden te worden\nmet significantie.\nVW-1023-a -c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-1-q19",
+      "exam_id": "vwo-natuurkunde-2021-1",
+      "question_number": 19,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "verval",
+        "activiteit",
+        "alfa"
+      ],
+      "group_title": "Alfanuclidetherapie",
+      "intro_text": "figuur 4\nEr zijn tests uitgevoerd met polymeersomen die bij inbreng in het lichaam\nelk een hoeveelheid Actinium-225 bevatten met een activiteit van\n0,10 kBq.",
+      "question_text": "Bereken de massa Actinium-225 per polymeersoom bij inbreng in het\nlichaam.\nVW-1023-a-o\nIn figuur 5 is de meest voorkomende vervalreeks gegeven van Actinium-\n225 tot aan het stabiele Bismuth-209.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2021-1/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van A = N",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "opzoeken van de halfwaardetijd van Actinium-225",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat m = Nm Ac",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: m = 4,7 10 × - 17 kg\nvoorbeeld van een berekening:\nln2\nEr geldt: A = N.\nt 1\n2\nVoor de hoeveelheid atomen Actinium-225 in één polymeersoom volgt:\nt 1 8,64 10 × 5\nN = A 2 = 1,0 10 × 2 × = 1,25 10 × 8.\nln 2 ln 2\nVoor de totale massa geldt dan:\nm = Nm = 1,25 10 × 8 × 225 1,66 10 × × - 27 = 4,7 10 × - 17 kg.\nAc\nln 2\nt 1\n2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-1-q20",
+      "exam_id": "vwo-natuurkunde-2021-1",
+      "question_number": 20,
+      "subject": "Natuurkunde",
+      "topic": "Straling & Materie",
+      "subtopics": [
+        "verval",
+        "kern",
+        "alfa"
+      ],
+      "group_title": "Alfanuclidetherapie",
+      "intro_text": "figuur 5\nHet dosisequivalent dat de tumor ontvangt, wordt groter doordat de\ndochterkernen van Actinium-225 gevangen blijven in het polymeersoom.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Geef twee redenen waarom er in de bepaling van het dosisequivalent\nalleen rekening gehouden hoeft te worden met het alfaverval.\n- Bepaal, met behulp van figuur 5, hoeveel keer zo groot dit\ndosisequivalent is bij gebruik van een polymeersoom.\nVW-1023-a-o",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2021-1/fig-p14-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "benoemen grotere weegfactor van de alfadeeltjes / groter doordringend vermogen van de bètadeeltjes",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "benoemen grotere energie van de alfadeeltjes",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat de totale energie van de vrijkomende alfadeeltjes vergeleken moet worden met de energie van het eerste alfadeeltje",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: 4,8\nvoorbeeld van een antwoord:\n- Het dosisequivalent wordt met name bepaald door het alfaverval. De\nalfadeeltjes hebben een grotere weegfactor én veel meer energie.\n- Gedurende de vervalreeks vindt er vier keer alfaverval plaats. Hierbij\nkomt 5,8 + 6,3 + 7,1 + 8,4 = 27,6 MeV vrij.\nDat is: 27,6 4,8 keer zo veel.\n5,8 =\nVW-1023-a-c\nVraag Antwoord Scores\nZonnepanelen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-1-q21",
+      "exam_id": "vwo-natuurkunde-2021-1",
+      "question_number": 21,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "stroomsterkte",
+        "weerstand"
+      ],
+      "group_title": "Zonnepanelen",
+      "intro_text": "Een zonnepaneel bestaat uit figuur 1\neen aantal zonnecellen die in serie\ngeschakeld zijn. Zonnepanelen kunnen\nweer in een grotere schakeling\nopgenomen worden en bijvoorbeeld op\neen dak geplaatst worden. Zie figuur 1.\nFemke en Lotta onderzoeken hoe het\nvermogen dat een zonnecel levert,\nafhangt van de grootte van de\nweerstand die erop is aangesloten. Ze\nleggen één zonnecel in de zon. Op de\nzonnecel schijnt de zon met een\nconstante intensiteit. Ze sluiten een\nvariabele weerstand op de zonnecel\naan en meten dan de stroom door en de\nspanning over de zonnecel. Zie figuur 2.\nZe berekenen het vermogen dat de\nzonnecel levert en zetten hun resultaten\nin een grafiek, zie figuur 3.\nfiguur 2 figuur 3\nBij een spanning van 0,50 V is het vermogen dat de zonnecel levert\nmaximaal. De stroomsterkte is dan 2,7 A.",
+      "question_text": "Toon dat aan.\nVW-1023-a-o\nEén zonnepaneel bestaat uit 24 zonnecellen die in serie geschakeld zijn.\nDe spanning van elke zonnecel wordt stabiel op 0,50 V gehouden. Op de\nuitwerkbijlage staat een vereenvoudigd symbool van één zonnepaneel\ngetekend.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2021-1/fig-p15-01.png",
+        "/exam-assets/vwo-natuurkunde-2021-1/fig-p15-02.png",
+        "/exam-assets/vwo-natuurkunde-2021-1/fig-p15-03.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van P = U I ×",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "aflezen van P uit figuur 3 met een marge van 0,02 W",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een berekening:\nAflezen in figuur 3 bij U = 0,50 V geeft P = 1,35 W.\nEr geldt: P = U I ×,\nP 1,35\ninvullen levert: I = = = 2,7 A.\nU 0,50",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-1-q22",
+      "exam_id": "vwo-natuurkunde-2021-1",
+      "question_number": 22,
+      "subject": "Natuurkunde",
+      "topic": "Elektriciteit & Magnetisme",
+      "subtopics": [
+        "spanning",
+        "stroomsterkte",
+        "schakeling"
+      ],
+      "group_title": "Zonnepanelen",
+      "intro_text": null,
+      "question_text": "Voer de volgende opdrachten uit:\n- Toon aan dat de spanning over één zonnepaneel 12 V is.\n- Teken op de uitwerkbijlage nog 5 zonnepanelen en verbind de\n6 zonnepanelen zodat ze gezamenlijk een spanning van 36 V leveren.\n- Bereken de stroomsterkte die deze schakeling levert als elk paneel\nbelicht wordt met dezelfde zonne-intensiteit als in het onderzoek van\nFemke en Lotta.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2021-1/worksheet-q22.png",
+      "rubric": [
+        {
+          "criterion": "uitkomst: I = 5,4 A",
+          "points": 5,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst: I = 5,4 A\nvoorbeeld van een antwoord:\n- Er staan 24 zonnecellen met een spanning van 0,50 V in serie.\nDit geeft: U = 24 0,50 × = 12 V.\n- (De spanning moet 36 V zijn en de stroomsterkte door ieder paneel\nmoet hetzelfde zijn. Dit betekent dat er 3 panelen in serie staan en twee\nseries van 3 panelen parallel / dat er 3 groepen van 2 parallel\ngeschakelde panelen in serie staan.)\nVW-1023-a-c\nVraag Antwoord Scores\nof\n- (Een paneel levert een stroomsterkte van 2,7 A. Iedere serie van\npanelen levert dus ook 2,7 A. Er staan twee series van drie panelen\nparallel / er staan drie groepen van twee parallel geschakelde panelen in\nserie.) Dus geldt voor de stroomsterkte die de set panelen levert:\nI =× 2 2,7 = 5,4 A.\n- gebruik van de spanningsregel bij serieschakeling (1p)\n- inzicht dat drie (groepen van) panelen in serie staan (1p)\n- inzicht dat de stroomsterkte door elk paneel gelijk moet zijn (1p)\n- consequent gebruik van de stroomregels (1p)\n- completeren van de berekeningen (1p)\nOpmerking\nAls een niet naar behoren werkende schakeling is getekend, bijvoorbeeld\ndoor extra verbindingen: maximaal vier scorepunten toekennen.\nVW-1023-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-1-q23",
+      "exam_id": "vwo-natuurkunde-2021-1",
+      "question_number": 23,
+      "subject": "Natuurkunde",
+      "topic": "Astrofysica",
+      "subtopics": [
+        "ster",
+        "zon"
+      ],
+      "group_title": "Zonnepanelen",
+      "intro_text": "Een zonnecel is gemaakt van een zogenaamd halfgeleidermateriaal. In\neen halfgeleider kan een elektron slechts in banden van zeer dicht bij\nelkaar gelegen energieniveaus bestaan. Twee van zulke banden zijn de\nvalentieband en de geleidingsband. Daartussen zit bij een halfgeleider\neen energiesprong, de zogeheten bandgap (zie figuur 4). In de\ngrondtoestand is de valentieband volledig bezet met elektronen. De\ngeleidingsband is dan nog niet met elektronen bezet.\nfiguur 4\nEen foton kan één elektron vrijmaken uit het atoomrooster. Dit gebeurt\nalleen als de energie van dat foton groot genoeg is (groter dan de\nbandgap). Het elektron gaat dan van een energieniveau in de\nvalentieband naar een energieniveau in de geleidingsband. Als er\nelektronen in de geleidingsband zitten, wordt het materiaal geleidend en\nkan er een stroom gaan lopen.\nFemke merkt op dat het bovenstaande proces lijkt op het foto-elektrisch\neffect.",
+      "question_text": "Geef een overeenkomst en een verschil tussen het bovenstaande proces\nen het foto-elektrisch effect.\nVW-1023-a-o\nfiguur 5",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-natuurkunde-2021-1/fig-p17-01.png",
+        "/exam-assets/vwo-natuurkunde-2021-1/fig-p16-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "benoemen dat in beide gevallen fotonen elektronen losmaken",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "benoemen dat bij een halfgeleider het elektron op het moment van losmaken het materiaal niet verlaat en bij het foto-elektrisch effect wel",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n- In beide gevallen maakt één foton één elektron los.\n- Bij een halfgeleider blijft het elektron op het moment van losmaken in\nhet materiaal; bij het foto-elektrisch effect verlaat het elektron het\nmateriaal.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-1-q24",
+      "exam_id": "vwo-natuurkunde-2021-1",
+      "question_number": 24,
+      "subject": "Natuurkunde",
+      "topic": "Mechanica",
+      "subtopics": [
+        "energie"
+      ],
+      "group_title": "Zonnepanelen",
+      "intro_text": "materiaal bandgap in eV\nCdTe 1,58\nGe 0,72\nInSb 0,23\nPbSe 0,27\nSi 1,10\nZnS 3,60\nZnSe 2,70\nIn figuur 5 staat voor verschillende materialen de bandgap weergegeven.\nFemke en Lotta gebruiken een zonnecel gemaakt van silicium. Een\nbepaald foton brengt een elektron in de geleidingsband van deze\nzonnecel.",
+      "question_text": "Bepaal met behulp van figuur 5 wat de golflengte van dit foton maximaal\nkan zijn.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "gebruik van E f = met E = f 1,10 eV",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekenen van eV naar J",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "completeren van de bepaling",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst:  = 1,13 10 × - 6 m\nvoorbeeld van een bepaling:\nDe waarde van de bandgap van silicium is 1,10 eV.\nDit is gelijk aan de (minimale) energie van het foton.\nhc\nEr geldt: E f =.\n\n6,626 10 × - 34 × 2,998 10 × 8\nInvullen geeft: 1,10 1,602 10 × × - 19 =.\n\nDit geeft als maximale golflengte:  = 1,13 10 × - 6 m.\nhc\n\nVW-1023-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-natuurkunde-2021-1-q25",
+      "exam_id": "vwo-natuurkunde-2021-1",
+      "question_number": 25,
+      "subject": "Natuurkunde",
+      "topic": "Astrofysica",
+      "subtopics": [
+        "zon",
+        "planck",
+        "omlooptijd"
+      ],
+      "group_title": "Zonnepanelen",
+      "intro_text": "Zonlicht bestaat uit fotonen van verschillende energieën. Fotonen met\nmeer energie dan nodig is om de bandgap te overbruggen, geven het\noverschot van hun energie af in de vorm van warmte. Hiermee daalt het\nrendement van een zonnecel. Om het rendement te verhogen worden\ndunne laagjes van andere halfgeleiders op het silicium aangebracht. Deze\nlaagjes zijn zo dun dat fotonen erdoorheen kunnen gaan.\nOp de uitwerkbijlage staat schematisch een dwarsdoorsnede van een\nzonnecel getekend, met drie dunne laagjes op het silicium. Ieder laagje is\ngemaakt van een ander materiaal uit figuur 5.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Geef op de uitwerkbijlage in iedere laag aan van welk materiaal uit\nfiguur 5 deze laag gemaakt is.\n- Leg je antwoord uit.\nVW-1023-a-o einde ",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-natuurkunde-2021-1/worksheet-q25.png",
+      "rubric": [
+        {
+          "criterion": "keuze van de juiste stoffen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "keuze van de juiste volgorde",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat bij een grote bandgap fotonen met veel energie geabsorbeerd worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat fotonen met de meeste energie het eerst geabsorbeerd moeten worden",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een antwoord:\n-\nZnS\nZnSe\nCdTe\n(silicium)\n- De stof met de grootste bandgap absorbeert fotonen met de meeste\nenergie. Fotonen met de meeste energie moeten als eerste geabsorbeerd\nworden (om te voorkomen dat deze fotonen zorgen voor\nrendementsverlies in lager liggend materiaal). Dus moet de stof met de\ngrootste bandgap bovenop.\n- Vervolgens komen de andere stoffen met een bandgap groter dan die\nvan silicium, waarbij van boven naar beneden de bandgap steeds kleiner\nwordt. Dan is er maar één mogelijke oplossing.\nOpmerking\nAls de kandidaat alleen de eerste deelstreep beantwoordt en geen\ntoelichting geeft, maximaal 2 scorepunten toekennen.\nVW-1023-a -c\n5 Aanleveren scores\nVerwerk de scores van de alfabetisch eerste vijf kandidaten per examinator in de\napplicatie Wolf. Cito gebruikt deze gegevens voor de analyse van de examens.\nOm de gegevens voor dit doel met Cito uit te wisselen dient u ze uiterlijk op 4 juni te\naccorderen.\nOok na 4 juni kunt u nog tot en met 9 juni gegevens voor Cito accorderen. Deze\ngegevens worden niet meer meegenomen in de hierboven genoemde analyses, maar\nworden wel meegenomen bij het genereren van de groepsrapportage.\nNa accordering voor Cito kunt u in Wolf de gegevens nog wijzigen om ze vervolgens vrij\nte geven voor het overleg met de externe corrector. Deze optie is relevant als u Wolf\nook gebruikt voor uitwisseling van de gegevens met de externe corrector.\nVW -1023-a-c einde \naanvulling op het correctievoorschrift 2021-1\nnatuurkunde vwo\nCentraal examen vwo\nTijdvak 1\nCorrectievoorschrift\nAan de secretarissen van het eindexamen van de scholen voor vwo,\nBij het centraal examen natuurkunde vwo:\nOp pagina 7 van het correctievoorschrift, bij vraag 5 moeten altijd 2 scorepunten\nworden toegekend, ongeacht of er wel of geen antwoord gegeven is, en ongeacht het\ngegeven antwoord.\nToelichting:\nUit het correctievoorschrift valt op te maken dat de bedoeling van de vraag is om uit te\nleggen waarom het mogelijk is dat in het Lagrangepunt L2 de omlooptijd van de Planck-\nsatelliet gelijk is aan die van de aarde. De vraagstelling is echter zodanig dat strikt\ngenomen gevraagd wordt om aan te tonen dat dit daadwerkelijk zo is, wat binnen het\nkader van de opgave onmogelijk is.\nen\nOp pagina 11, bij vraag 13 moet\n- benoemen dat de telwaarde geen invloed heeft op het aantal significante cijfers 1\n- inzicht dat de constante bepaald wordt uit meerdere meetwaardes (1p)\n- inzicht dat de meetwaarden op een rechte lijn liggen\n(na coördinatentransformatie) 1\nvervangen worden door:\n- benoemen dat de telwaarde geen invloed heeft op het aantal significante cijfers 1\n- inzicht dat de constante bepaald wordt uit meerdere meetwaardes /\ninzicht dat de meetwaarden op een rechte lijn liggen\n(na coördinatentransformatie) 2\nToelichting:\nOp grond van de vraagstelling is een van beide inzichten voldoende voor de laatste 2\nscorepunten.\nIk verzoek u dit bericht door te geven aan de correctoren natuurkunde vwo.\nNamens het College voor Toetsen en Examens,\ndrs. P.J.J. Hendrikse,\nvoorzitter\ntweede aanvulling op het correctievoorschrift 2021-1\nnatuurkunde vwo\nCentraal examen vwo\nTijdvak 1\nCorrectievoorschrift\nAan de secretarissen van het eindexamen van de scholen voor vwo,\nBij het centraal examen natuurkunde vwo:\nOp pagina 8, bij vraag 6 moet\nuitkomst: x = 1,5·109 m (met een marge van 0,1·109 m)\nvervangen worden door:\nuitkomst: x = 1,50·109 m (met een marge van 0,1·109 m)\nen\nOp pagina 9, bij vraag 7 moet de volgende opmerking worden toegevoegd:\nOpmerking\nAls de kandidaat de oppervlakte onder de grafiek bepaalt en vervolgens met de wet van\nStefan-Boltzmann de temperatuur berekent, maximaal 2 punten toekennen.\nLet op: door een fout in de verticale schaal van de figuur levert de methode via de wet\nvan Stefan-Boltzman een andere numerieke waarde dan in het beoordelingsmodel staat.\nToelichting:\nVoor een bepaling van de temperatuur met behulp van de wet van Stefan-Boltzmann is\nde complete Planck-kromme nodig. Daarom worden niet alle punten toegekend aan\ndeze oplossingsmethode.\nDit geldt ook als de kandidaat de grafiek heeft geëxtrapoleerd, omdat er dan sprake is\nvan een schatting en niet van een bepaling.\nIk verzoek u dit bericht door te geven aan de correctoren natuurkunde vwo.\nNamens het College voor Toetsen en Examens,\ndrs. P.J.J. Hendrikse,\nvoorzitter",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q5: bij vraag 5 moeten altijd 2 scorepunten worden toegekend, ongeacht of er wel of geen antwoord gegeven is, en ongeacht het gegeven antwoord. ",
+    "aanvulling aanvulling.pdf q13: bij vraag 13 moet • benoemen dat de telwaarde geen invloed heeft op het aantal significante cijfers 1 • inzicht dat de constante bepaald wor",
+    "aanvulling aanvulling_2.pdf q6: bij vraag 6 moet uitkomst: x = 1,5·109 m (met een marge van 0,1·109 m) vervangen worden door: uitkomst: x = 1,50·109 m (met een marge van 0,",
+    "aanvulling aanvulling_2.pdf q7: bij vraag 7 moet de volgende opmerking worden toegevoegd: Opmerking Als de kandidaat de oppervlakte onder de grafiek bepaalt en vervolgens m"
+  ]
+}

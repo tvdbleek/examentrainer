@@ -1,0 +1,737 @@
+{
+  "id": "vwo-wiskunde-b-2017-2",
+  "subject": "Wiskunde B",
+  "year": 2017,
+  "period": 2,
+  "title": "VWO Wiskunde B 2017 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 1.5,
+  "max_points": 71,
+  "source_url": "https://archief28.sitearchief.nl/archives/sitearchief/20230828000000/https://www.examenblad.nl/examen/wiskunde-b-vwo/2017/vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-b-2017-2-q01",
+      "exam_id": "vwo-wiskunde-b-2017-2",
+      "question_number": 1,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek"
+      ],
+      "group_title": "Twee machten van 2",
+      "intro_text": "De functie f is gegeven door: figuur 1\ny\nf x ( ) = 2 x + 2 - 2 x\nf\nIn figuur 1 is een deel van de grafiek\nvan f weergegeven.\nDe functie heeft één extreme waarde\nen dat is een minimum.",
+      "question_text": "Bereken exact de waarde van x\nwaarvoor f x minimaal is. ( )\n–1 –1 O 1 x",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2017-2/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "f ' x ( ) = ln(2) 2 ⋅ x + ln(2) 2 ⋅ − 2 x ⋅− 2",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Uit f ' x = ( ) 0 volgt dat 2 x = 2 2 ⋅ − 2 x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus 2 3 x = 2 (of 2 x = 2 − 2 x + 1 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt x = 1",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "3",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2017-2-q02",
+      "exam_id": "vwo-wiskunde-b-2017-2",
+      "question_number": 2,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "grafiek"
+      ],
+      "group_title": "Twee machten van 2",
+      "intro_text": "In figuur 2 is het gebied grijs gemaakt dat wordt begrensd door de grafiek\nvan f, de x-as en de lijnen met vergelijkingen x =- en 1 x =. 1\nIn figuur 3 is het rechthoekige gebied grijs gemaakt dat wordt begrensd\ndoor de x-as en de lijnen met vergelijkingen x =-, 1 x = en y 1 = k.\nDe waarde van k is zo gekozen dat het grijze gebied uit figuur 2 en het\ngrijze gebied uit figuur 3 dezelfde oppervlakte hebben.\nfiguur 2 figuur 3\ny y\nf f\ny = k\n–1 –1 O 1 x –1 –1 O 1 x",
+      "question_text": "Bereken algebraïsch de waarde van k. Rond je eindantwoord af op twee\ndecimalen.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2017-2/fig-p04-02.png",
+        "/exam-assets/vwo-wiskunde-b-2017-2/fig-p04-03.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een primitieve van 2x is ⋅ 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een primitieve van 2 is ⋅ 2 ⋅−",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oppervlakte tussen de grafiek van f en de x-as is  2 1   1 4   −  −  −  ( ≈ 4,869 )",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "De oppervlakte van het rechthoekige gebied is 2k , dus de gevraagde waarde van k is 2,43",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "1 x\nln(2)\n- 2 x 1 - 2 x 1\nln(2) 2\n ln(2) 8ln(2)   2ln(2) 2ln(2) \nVraag Antwoord Scores\nDe stelling van Ptolemaeus",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2017-2-q03",
+      "exam_id": "vwo-wiskunde-b-2017-2",
+      "question_number": 3,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [],
+      "group_title": "De stelling van Ptolemaeus",
+      "intro_text": "De Griekse wiskundige Ptolemaeus leefde van 87 tot 150 na Christus.\nIn een van zijn stellingen formuleert hij het volgende verband tussen de\nlengtes van de twee diagonalen en de vier zijden van een\nkoordenvierhoek ABCD:\nAC BD × = AB CD × + AD BC ×\nIn deze opgave gaan we deze stelling van Ptolemaeus in stappen bewijzen.\nIn de figuur is een koordenvierhoek ABCD getekend. Verder is op het\nverlengde van zijde AB, aan de kant van B, punt P getekend waarvoor\ngeldt:  ACD = PCB.\nfiguur\nC\nD\nA B P\nDe driehoeken ACD en PCB zijn gelijkvormig.",
+      "question_text": "Bewijs dit. Je kunt hierbij gebruikmaken van de figuur op de uitwerkbijlage.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2017-2/fig-p05-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-b-2017-2/worksheet-q03.png",
+      "rubric": [
+        {
+          "criterion": "∠ ABC = 180 °−∠ ADC ; koordenvierhoek",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "∠ ABC = 180 °−∠ CBP ; gestrekte hoek",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus ∠ ADC = ∠ CBP",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(Ook geldt ∠ ACD = ∠ PCB , dus) ∆ ACD ∼∆ PCB ; hh",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2017-2-q04",
+      "exam_id": "vwo-wiskunde-b-2017-2",
+      "question_number": 4,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "tan"
+      ],
+      "group_title": "De stelling van Ptolemaeus",
+      "intro_text": "Ook de driehoeken BCD en PCA zijn gelijkvormig.",
+      "question_text": "Bewijs dit. Je kunt hierbij gebruikmaken van de figuur op de uitwerkbijlage.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-b-2017-2/worksheet-q04.png",
+      "rubric": [
+        {
+          "criterion": "∠ CAB = ∠ CDB ; constante hoek",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "∠ DCB = ∠ ACD + ∠ ACB en ∠ ACP = ∠ ACB + ∠ PCB",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Wegens ∠ ACD = ∠ PCB geldt ∠ DCB = ∠ ACP",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus ∆ BCD ∼∆ PCA ; hh",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- ∠ CBD = ∠ CAD; constante hoek (1p)\n- Uit de vorige vraag volgt ∠ CAD = ∠ CPB, dus ∠ CBD = ∠ CPB (1p)\n- ∠ CDB = ∠ CAB; constante hoek (1p)\n- Dus ∆ BCD ∼∆ PCA; hh (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2017-2-q05",
+      "exam_id": "vwo-wiskunde-b-2017-2",
+      "question_number": 5,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "straal"
+      ],
+      "group_title": "De stelling van Ptolemaeus",
+      "intro_text": "Uit de gelijkvormigheid van de driehoeken BCD en PCA volgt de\nuitdrukking\nAP CD × = AC BD ×\nUit de gelijkvormigheid van de driehoeken ACD en PCB volgt voor\nBP CD × een soortgelijke uitdrukking.",
+      "question_text": "Bewijs met behulp van deze uitdrukkingen de stelling van Ptolemaeus:\nAC BD × = AB CD × + AD BC ×",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Uit ∆ ACD ∼∆ PCB volgt BP CD ⋅ = AD BC ⋅",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt BP = en uit de gegeven uitdrukking volgt CD AC BD ⋅ AP =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "AP = AB + BP = AB +",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft AC BD ⋅ = AB CD ⋅ + AD BC ⋅",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "AD BC ⋅\nCD, dus AC BD ⋅ AD BC ⋅\nCD CD\nof\n- Uit ∆ ACD ∼∆ PCB volgt BP CD ⋅ = AD BC ⋅ (1p)\n- (Wegens AP CD ⋅ = AC BD ⋅ en AP = AB + BP geldt)\nAC BD ⋅ = ( AB + BP ) ⋅ CD 1\n- Dit geeft AC BD ⋅ = AB CD ⋅ + BP CD ⋅ (1p)\n- Wegens BP CD ⋅ = AD BC ⋅ geeft dit AC BD ⋅ = AB CD ⋅ + AD BC ⋅ (1p)\nof\n- Uit ∆ ACD ∼∆ PCB volgt BP CD ⋅ = AD BC ⋅ (1p)\n- (Wegens AP CD ⋅ = AC BD ⋅ geldt)\nAP CD ⋅ - BP CD ⋅ = AC BD ⋅ - AD BC ⋅ 1\n- Het linkerlid is gelijk aan ( AP - BP ) ⋅ CD = AB CD ⋅ (1p)\n- Samen geeft dit AB CD ⋅ = AC BD ⋅ - AD BC ⋅, dus\nAC BD ⋅ = AB CD ⋅ + AD BC ⋅ 1\nVraag Antwoord Scores\nStraal van een waterstraal",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2017-2-q06",
+      "exam_id": "vwo-wiskunde-b-2017-2",
+      "question_number": 6,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "straal"
+      ],
+      "group_title": "Straal van een waterstraal",
+      "intro_text": "In deze opgave kijken we naar figuur 1\nwater dat uit een cirkelvormige\nkraanopening stroomt. cirkel op hoogte h0\nmet straal r0\nIn figuur 1 is de vorm van de en stroomsnelheid v0\nwaterstraal getekend. Op elke\nhoogte is de horizontale\nx = h0 - h x = h0 - h x = h0 - h\ndoorsnede van de waterstraal een\ncirkel. De straal van die cirkel\nwordt naar beneden toe steeds\nkleiner. cirkel op hoogte h\nmet straal r\nOp hoogte h heeft de horizontale en stroomsnelheid v\ndoorsnede straal r en is de\nstroomsnelheid van het water v.\nh\nDe kraanopening heeft straal 0r en\nbevindt zich op hoogte 0h.\nDe snelheid waarmee het water uit\nde kraan stroomt, is 0v.\nHet hoogteverschil 0h - h geven\nwe aan met x.\nIn de formules van deze opgave is meter de eenheid van lengte en meter\nper seconde de eenheid van snelheid.\nUit de (natuurkundige) Wet van behoud van energie volgt:\nv 2 + 2 gh = v 2 + 2 gh (1)\n0 0\nHierin is g de valversnelling van 9,81 m/s2.\nDe hoeveelheid water die per seconde op een bepaalde hoogte\nvoorbijstroomt, is voor elke hoogte gelijk. Hieruit is af te leiden:\nr 2 × v = r 2 × v (2)\n0 0\nDoor formule 1 en formule 2 te combineren kan worden aangetoond:\nv 2\n4 0\nr = r × 2 + (3)\n0 v 0 2 gx",
+      "question_text": "Toon door formule 1 en formule 2 te combineren aan dat formule 3 juist is.\nEen bepaalde kraan heeft een opening met een diameter van 2 cm. De\nopening bevindt zich 30 cm boven een oppervlak. De kraan wordt zo ver\nopengedraaid dat 0v = 0,5 m/s.\nIn figuur 2 is voor deze waterkraan de grafiek getekend die het verband\nweergeeft tussen het hoogteverschil x en de straal r.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2017-2/fig-p06-02.png",
+        "/exam-assets/vwo-wiskunde-b-2017-2/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er geldt v 2 = v 2 + 2 gh − 2 gh (uit formule 1)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit is gelijk aan v 2 + 2 ( g h − h ) = v 2 + 2 gx",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Ook geldt r = r 0 ⋅ (uit formule 2)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Combineren geeft r = r 0 ⋅",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "r 2 = r 2 ⋅ 0 dus (omdat r en r0 beide positief zijn) 0 v 2 + 2 gx 0 v 2 r = r ⋅ 4 0",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "0 0\n0 0 0\n2 2 v 0\nv\n2 2 v 0\nv 2 + 2 gx\n0\nv 2\n0 v 2 + 2 gx\n0\nof\n- Er geldt v 2 = v 2 + 2 gh - 2 gh (uit formule 1) (1p)\n0 0\n- Dit is gelijk aan v 2 + 2 ( g h - h ) = v 2 + 2 gx (1p)\n0 0 0\nr 4 ⋅ v 2\n- Uit formule 2 volgt r 4 ⋅ v 2 = r 4 ⋅ v 2 en dus r 4 = 0 0 (1p)\n0 0 v 2\nv 2\n- Dit combineren met v 2 = v 2 + 2 gx geeft r 4 = r 4 ⋅ 0 (1p)\n0 0 v 2 + 2 gx\n0\nv 2\n- Dan (omdat r en r0 beide positief zijn) volgt r = r ⋅ 4 0 (1p)\n0 v 2 + 2 gx\n0",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2017-2-q07",
+      "exam_id": "vwo-wiskunde-b-2017-2",
+      "question_number": 7,
+      "subject": "Wiskunde B",
+      "topic": "Integraalrekening",
+      "subtopics": [
+        "inhoud",
+        "omwentelingslichaam"
+      ],
+      "group_title": "Straal van een waterstraal",
+      "intro_text": "figuur 2\nr\n0,01\nO 0,1 0,2 0,3 x\nAls deze grafiek wordt gewenteld om de horizontale x-as, ontstaat de\nvorm van de waterstraal (90 graden linksom gedraaid).\nDe inhoud van het omwentelingslichaam is gelijk aan de hoeveelheid\nwater waaruit de waterstraal op een bepaald moment bestaat.",
+      "question_text": "Bereken deze hoeveelheid. Rond je eindantwoord af op een geheel aantal\ncm3.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2017-2/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De inhoud is gelijk aan π⋅∫ r 2 d x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "r = 0,01 ⋅ 4",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe π⋅ ∫  0,01 ⋅ 4  d x berekend kan  0,5 2 + ⋅ 2 9,81 ⋅ x  0   worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft 3,2 10− ⋅ 5 (m3)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord 32 (cm3) (of 0,000032 m3)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "0,3\n0\n0,5 2\n0,5 2 + ⋅ 2 9,81 ⋅ x\n0,3 2\n 0,5 2 \nVraag Antwoord Scores\nSinus en het kwadraat van sinus",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2017-2-q08",
+      "exam_id": "vwo-wiskunde-b-2017-2",
+      "question_number": 8,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "functie",
+        "grafiek"
+      ],
+      "group_title": "Sinus en het kwadraat van sinus",
+      "intro_text": "Voor 0  x  1  zijn de functies f en g gegeven door f x ( ) = sin( ) x en\n2\ng x ( ) = sin ( ) 2 x. De grafieken van f en g snijden elkaar in O en 1 ,1).\n2(\nV is het vlakdeel dat wordt begrensd door de twee grafieken.\nIn figuur 1 is V grijs gemaakt.\nfiguur 1\ny\n1\nf\ng\nV\nO 1 x\n-- ϖ 2",
+      "question_text": "Bereken exact de oppervlakte van V.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2017-2/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De oppervlakte van V is ( ∫ sin( ) x − sin ( ) d 2 x ) x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een primitieve van sin( ) x is − cos( ) x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( sin ( ) 2 x = 1 − 1 cos(2 ) x , dus) een primitieve van sin ( ) 2 x is 2 2 1 x − 1 4 sin(2 ) x",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "∫ ( sin( ) x − sin ( ) d x ) x = −  cos( ) x − x + sin(2 ) x  = − 1 π",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "1 2 π\n0\n2\n1 2 π\n2 1 1 1 2 π 1\n 2 4  0 4\n0\nof\n- Een primitieve van sin( ) x is - cos( ) x (1p)\n1 2 π\n- ∫ sin( ) d x x = - cos( 1 π + ) cos(0) = 1 (1p)\n2\n0\n- (De grafiek van g is puntsymmetrisch in ( 1 π, ) 1 dus)\n4 2\n1 2 π\n∫ g x ( ) d x = 1 ⋅π⋅1= 1 1 π 2\n2 2 4\n0\n- Dus de oppervlakte van V is 1- 1 π (1p)\n4",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2017-2-q09",
+      "exam_id": "vwo-wiskunde-b-2017-2",
+      "question_number": 9,
+      "subject": "Wiskunde B",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "grafiek"
+      ],
+      "group_title": "Sinus en het kwadraat van sinus",
+      "intro_text": "De lijn met vergelijking x = p, met 0  p  1 , snijdt de grafiek van f in\n2\nhet punt A en die van g in het punt B. Zie figuur 2.\nfiguur 2\ny\nx = p\n1\nf\ng\nA\nB\nO 1 x\n-- ϖ 2\nDe lengte van lijnstuk AB is afhankelijk van p.",
+      "question_text": "Bereken exact de maximale lengte van lijnstuk AB.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2017-2/fig-p08-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De lengte van lijnstuk AB is sin( ) p − sin ( ) 2 p",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De afgeleide van sin( ) p − sin ( ) 2 p is cos( ) p − 2sin( )cos( ) p p",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "cos( ) p − 2sin( )cos( ) p p = 0 geeft cos( ) p = 0 of 1 2sin( ) − p = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "AB is maximaal als sin( ) p = 1 (voor cos( ) p = 0 is AB minimaal)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 1 4",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2\nVraag Antwoord Scores\nDe vergelijking van Arrhenius",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2017-2-q10",
+      "exam_id": "vwo-wiskunde-b-2017-2",
+      "question_number": 10,
+      "subject": "Wiskunde B",
+      "topic": "Goniometrie",
+      "subtopics": [
+        "tan"
+      ],
+      "group_title": "De vergelijking van Arrhenius",
+      "intro_text": "Om een chemische reactie tot stand te brengen is een\nbepaalde hoeveelheid activeringsenergie nodig. De\nZweedse scheikundige en Nobelprijswinnaar Svante\nArrhenius heeft een vergelijking opgesteld die het\nverband aangeeft tussen het aantal reagerende\nmoleculen, de temperatuur en de activeringsenergie:\n E \n-  \nk = A × e  8,314 T \nHierin is\n- A de constante van Arrhenius;\n- E de activeringsenergie (in joule per mol);\n- T de temperatuur (in kelvin);\n- k een getal dat aangeeft hoeveel moleculen er per seconde reageren.\nDe vergelijking van Arrhenius kun je herleiden tot de volgende vorm:\n A \nE = 8,314 T × ln  \n k ",
+      "question_text": "Geef een herleiding waaruit dit blijkt.\nE en A hebben voor elk soort reactie een eigen waarde. De waarden van\nE en A hangen niet af van de temperatuur. Omdat ze niet direct te meten\nzijn, meet men bij een reactie de waarde van k bij twee verschillende\ntemperaturen. Hieruit zijn dan met de vergelijking van Arrhenius de bij die\nreactie horende waarden van E en A te berekenen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2017-2/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Uit de vergelijking van Arrhenius volgt = e  ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "−   = ln ( )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "ln ( ) ( = ln ( ) ) = ln ( )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus E = 8,314 T ⋅ ln ( ) A",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": " E \nk - 8,314 T \nA\n E  k\n 8,314 T  A\nE k ( k - 1 ) A\n8,314 T = - A A k\nk\nof\n  E  \n - 8,314 T  \n- Uit de vergelijking van Arrhenius volgt ln( ) k = ln A ⋅ e   (1p)\n \n \nE\n- ln( ) k = ln( ) A - (1p)\n8,314 T\nE A\n- ln( ) A - ln( ) k = ln ( ) (1p)\n8,314 T = k\n- Dus E = 8,314 T ⋅ ln ( ) A (1p)\nk\nof\nA E A\n- Als E = 8,314 T ⋅ ln ( ) dan moet gelden ln ( ) (1p)\nk 8,314 T = k\nE\n- Dan is T = ln( ) A - ln( ) k (1p)\n8,314\n  E  \n- E  - 8,314 T  \n- Dus ln( ) k = ln( ) A + = ln( ) A + ln e   (1p)\n8,314 T  \n \n  E  \n - 8,314 T  \n- Dus ln( ) k = ln A ⋅ e   (en dat komt overeen met de gegeven\n \n \nformule) 1\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2017-2-q11",
+      "exam_id": "vwo-wiskunde-b-2017-2",
+      "question_number": 11,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel"
+      ],
+      "group_title": "De vergelijking van Arrhenius",
+      "intro_text": "Als voorbeeld bekijken we de chemische reactie waarbij stikstofdioxide\nwordt omgezet naar stikstofmonoxide en zuurstof.\nVoor deze reactie is in een proef vastgesteld dat k = 2,7·10–2 als T = 500\nen dat k = 2,4·10–1 als T = 550.",
+      "question_text": "Bereken de waarde van E van deze reactie. Geef je eindantwoord in de\nvorm a × 10 5, met a afgerond op één decimaal.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er moet gelden 8,314 500 ln ⋅ ⋅  −  = 8,314 550 ln ⋅ ⋅  − ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking opgelost kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde waarde van E is 1,0 10 ⋅ 5 (J/mol)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": " A   A \n 2,7 10 ⋅ 2   2,4 10 ⋅ 1 \nof\n E   E \n- 2 - 8,314 500 ⋅  - 1 - 8,314 550 ⋅ \n- 2,7 10 ⋅ = A ⋅ e   en 2,4 10 ⋅ = A ⋅ e   dus\n2,7 10 ⋅ - 2 - E - E\n= e 8,314 500 ⋅:e 8,314 550 ⋅ 1\n2,4 10 ⋅ - 1\n- Beschrijven hoe deze vergelijking opgelost kan worden (1p)\n- De gevraagde waarde van E is 1,0 10 ⋅ 5 (J/mol) (1p)\nOp een cirkel",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2017-2-q12",
+      "exam_id": "vwo-wiskunde-b-2017-2",
+      "question_number": 12,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "middelpunt",
+        "loodlijn"
+      ],
+      "group_title": "Op een cirkel",
+      "intro_text": "Op de cirkel met middelpunt O(0, 0) ligt punt A(0, - 1). Punt P beweegt\n x = cos( ) \nover de cirkel volgens de bewegingsvergelijkingen \n y = sin( ) \nwaarbij  (met 0  1 ) de draaihoek in radialen is ten opzichte van\n2\nde positieve x-as.\nfiguur 1\nDe raaklijnen aan de cirkel in de\npunten A en P snijden elkaar in een y\npunt S. In figuur 1 is een mogelijke\nsituatie getekend. P\nVoor de x-coördinaat van S geldt: α\nO x\n1 + sin( ) \nx =\ncos( ) \nA S",
+      "question_text": "Bewijs dit. Je kunt hierbij gebruikmaken van de figuur op de\nuitwerkbijlage.",
+      "max_points": 7,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2017-2/fig-p10-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-b-2017-2/worksheet-q12.png",
+      "rubric": [
+        {
+          "criterion": "− α is de richtingscoëfficiënt van de raaklijn in P",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een vergelijking van de raaklijn in P is cos( ) α y − sin( ) α = − ⋅ ( x − cos( )) α",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Snijden met de raaklijn in A geeft −− 1 sin( ) α = − ⋅ ( x − cos( )) α",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "− x = −− 1 sin( ) α − = = sin( ) α sin( ) α sin( ) α − sin( ) 1 α − =",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "x = ⋅− =",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "cos( ) α\nsin( )\nsin( ) α\ncos( ) α\nsin( ) α\ncos( ) α cos ( ) 2 α - sin( ) α - sin ( ) 2 α - cos ( ) 2 α\nsin( ) α\n- sin( ) 1 α - sin( ) α 1 sin( ) + α\nsin( ) α cos( ) α cos( ) α\nof\nVraag Antwoord Scores\n- De loodlijn vanuit P op de x-as snijdt de x-as in B en lijn AS in C, dan\nzijn de driehoeken OBP en PCS gelijkvormig (want (wegens\n∠ OPB + ∠ CPS = 90 °; raaklijn en ∠ CSP + ∠ CPS = 90 °; hoekensom\ndriehoek geldt) ∠ OPB = ∠ CSP en ∠ OBP = ∠ PCS; hh) 2\nDus CS PC\n- = (1p)\nBP OB\nCS sin( ) 1 α +\n- Dit geeft = (1p)\nsin( ) α cos( ) α\nsin ( ) 2 α + sin( ) α\n- CS = (1p)\ncos( ) α\nsin ( ) 2 α + sin( ) α\n- Voor de x-coördinaat van S geldt x = cos( ) α + (1p)\ncos( ) α\ncos ( ) 2 α + sin ( ) 2 α + sin( ) α 1 sin( ) + α\n- x = = (1p)\ncos( ) α cos( ) α\nof\n- De driehoeken OAS en OPS zijn congruent\n( OP = OA; ∠ OAS = ∠ OPS = 90; ° OS = OS; ZZR) en dus SA = SP 1\n- Dus voor de x-coördinaat van S geldt x = ( x - cos( )) α 2 + (1 sin( )) + α 2 (2p)\n- Dit geeft x 2 = x 2 - 2 x ⋅ cos( ) α + cos ( ) 1 2 α + + 2sin( ) α + sin ( ) 2 α (2p)\n- Hieruit volgt 2 x⋅ cos( ) α = 2 + 2sin( ) α (1p)\n2 + 2sin( ) α 1 sin( ) + α\n- Dus x = = (1p)\n2cos( ) α cos( ) α\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2017-2-q13",
+      "exam_id": "vwo-wiskunde-b-2017-2",
+      "question_number": 13,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "loodlijn",
+        "middelloodlijn"
+      ],
+      "group_title": "Op een cirkel",
+      "intro_text": "figuur 2\nPunt Q op de cirkel is het beeld van\nP bij spiegeling in de y-as. Als P\nover de cirkel beweegt, veranderen y\nde posities van Q en van S. Bij deze\nbeweging blijven de lijnstukken AS\nen PQ evenwijdig. Q P\n1 α\nVoor 0   is er een positie O x\n2\nvan P waarbij de lijnstukken PQ en\nAS even lang zijn.\nIn figuur 2 is deze situatie getekend. A S",
+      "question_text": "Bereken voor deze situatie exact de omtrek van vierhoek ASPQ.",
+      "max_points": 8,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2017-2/fig-p10-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(De coördinaten van Q zijn ( cos( ), sin( )) − α α , dus) PQ = 2cos( ) α",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "AS = dus uit AS = PQ 2cos( ) α",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit herleiden tot 2sin ( ) 2 α + sin( ) 1 α −= 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(2sin( ) 1)(sin( ) 1) α − α + = 0 geeft sin( ) α = 1 of sin( ) α = − 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dan volgt (omdat 0 < α < 1 π) α = 1 π",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "AS = PQ = (2 cos( ⋅ 1 π = ) ) 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Q( − 1 3, 1 ) en A( 0, − 1 ) dus AQ = 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(AS en PQ zijn evenwijdig en even lang, dus AQ = PS en dus) de omtrek van ASPQ is 4 3",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "1 sin( ) + α volgt 1 sin( ) + α =\ncos( ) α cos( ) α\n2\n2 6\n6\n2 2\nof\n- (De coördinaten van Q zijn ( cos( ), sin( )) - α α, dus) de\nrichtingscoëfficiënt van AQ is sin( ) 1 α +\n- cos( ) α en de richtingscoëfficiënt van\ncos( ) α\nde raaklijn in P is - 1\nsin( ) α\n- (De lijnstukken PQ en AS zijn evenwijdig en even lang, dus lijnstuk AQ\nis evenwijdig aan de raaklijn aan de cirkel in P ofwel)\nsin( ) 1 α + - cos( ) α\n= 1\n- cos( ) α sin( ) α\n- Dit herleiden tot 2sin ( ) 2 α + sin( ) 1 α -= 0 (1p)\n- (2sin( ) 1)(sin( ) 1) α - α + = 0 geeft sin( ) α = 1 of sin( ) α = - 1 (1p)\n2\n- Dan volgt (omdat 0 < α < 1 π) α = 1 π (1p)\n2 6\n- AS = PQ = (2 cos( ⋅ 1 π = ) ) 3 (1p)\n6\n- Q( - 1 3, 1 ) en A( 0, - 1 ) dus AQ = 3 (1p)\n2 2\n- (AS en PQ zijn evenwijdig en even lang, dus AQ = PS en dus) de\nomtrek van ASPQ is 4 3 1\nOpmerking\nAls bij de beantwoording van deze vraag gebruik is gemaakt van de\nraaklijneigenschap (dus PS = AS ) zonder deze expliciet te noemen,\nhiervoor 1 scorepunt in mindering brengen.\nVraag Antwoord Scores\nMiddelloodlijn en koordenvierhoek",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-b-2017-2-q14",
+      "exam_id": "vwo-wiskunde-b-2017-2",
+      "question_number": 14,
+      "subject": "Wiskunde B",
+      "topic": "Meetkunde met Coördinaten",
+      "subtopics": [
+        "cirkel",
+        "middelpunt",
+        "straal"
+      ],
+      "group_title": "Middelloodlijn en koordenvierhoek",
+      "intro_text": "Gegeven is een scherphoekige driehoek ABC waarin de middelloodlijn\nvan AB zijde BC snijdt. De cirkel door de punten A, B en C heeft als\nmiddelpunt M. De middelloodlijn van AB gaat dus door M. Deze\nmiddelloodlijn snijdt AB in punt R en BC in punt S. Zie de figuur.\nIn de figuur is ook vierhoek AMSC aangegeven.\nfiguur\nC\nS\nM\nA R B",
+      "question_text": "Bewijs dat vierhoek AMSC een koordenvierhoek is. Je kunt hierbij\ngebruikmaken van de figuur op de uitwerkbijlage.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-b-2017-2/fig-p11-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-b-2017-2/worksheet-q14.png",
+      "rubric": [
+        {
+          "criterion": "∠ ACS ( = ∠ ACB ) = 1 ∠ AMB ; omtrekshoek",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "AR = BR en ∠ ARM = ∠ BRM ( 90 ) = ° ; middelloodlijn",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( MR = MR ,) dus ∆ AMR ≅∆ BMR ; ZHZ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt ∠ AMR = ∠ BMR , dus ∠ AMR = 1 ∠ AMB",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "∠ AMS = 180 °−∠ AMR ; gestrekte hoek",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "∠ ACS + ∠ AMS = 1 ∠ AMB + 180 °− 1 ∠ AMB = 180  dus AMSC is een 2 2 koordenvierhoek (; koordenvierhoek)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2\n2\nof\n- ∠ ACS ( = ∠ ACB ) = 1 ∠ AMB; omtrekshoek (1p)\n2\n- AM = BM; middelloodlijn of straal (1p)\n- ∠ ARM = ∠ BRM = 90 ° (en MR = MR ), dus ∆ AMR ≅∆ BMR; ZZR (1p)\n- Hieruit volgt ∠ AMR = ∠ BMR, dus ∠ AMR = 1 ∠ AMB (1p)\n2\n- ∠ AMS = 180 °-∠ AMR; gestrekte hoek (1p)\n- ∠ ACS + ∠ AMS = 1 ∠ AMB + 180  - 1 ∠ AMB = 180 ° dus AMSC is een\n2 2\nkoordenvierhoek (; koordenvierhoek) 1\nof\n- AM = CM, dus ∠ MAC = ∠ MCA; cirkel, gelijkbenige driehoek (1p)\n- ∠ AMC = 180 °-∠ 2 MAC; hoekensom driehoek (1p)\n- ∠ ABC = 1 ∠ AMC; omtrekshoek (1p)\n2\n- Dus ∠ MAC = 90 °- 1 ∠ AMC = 90 °-∠ ABC (1p)\n2\n- ∠ MSC ( = ∠ RSC ) = ∠ BRS + ∠ RBS = 90 °+ ∠ ABC; buitenhoek driehoek,\nmiddelloodlijn 1\n- ∠ MAC + ∠ MSC = 180 ° dus AMSC is een koordenvierhoek\n(; koordenvierhoek) 1\nof\n- ∠ ACS ( = ∠ ACB ) = 1 ∠ AMB; omtrekshoek (1p)\n2\n- AM = BM; middelloodlijn of straal (1p)\n- ( MR = MR en) AR = BR dus ∆ AMR ≅∆ BMR; ZZZ (1p)\n- ∠ AMB = 180 °-⋅∠ 2 MAB, dus ∠ ACS = 90 °-∠ MAB; hoekensom\ndriehoek 1\n- ∠ AMS = ∠ ARM + ∠ RAM = 90 °+ ∠ RAM ( = 90 °+ ∠ BAM ); buitenhoek\ndriehoek 1\n- ∠ ACS + ∠ AMS = 90 °-∠ MAB + 90 °+ ∠ BAM = 180 ° dus AMSC is een\nkoordenvierhoek (; koordenvierhoek) 1\nof\nVraag Antwoord Scores\n- Het verlengde van AM snijdt de cirkel in een punt D, dan is AD een\nmiddellijn 1\n- ∠ ABD = 90 ; Thales (1p)\n- ∠ ADB = ∠ AMR; F-hoeken (1p)\n- ∠ AMR + ∠ AMS = 180 ; gestrekte hoek (1p)\n- ∠ ADB = ∠ ACB ( = ∠ ACS ); constante hoek (1p)\n- ∠ ACS + ∠ AMS = 180  dus AMSC is een koordenvierhoek\n(; koordenvierhoek) 1\n5 Aanleveren scores\nVerwerk de scores van alle kandidaten per examinator in de applicatie Wolf.\nAccordeer deze gegevens voor Cito uiterlijk op 26 juni.\neinde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": null
+}

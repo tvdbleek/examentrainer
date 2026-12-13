@@ -1,0 +1,1054 @@
+{
+  "id": "vwo-scheikunde-2019-1",
+  "subject": "Scheikunde",
+  "year": 2019,
+  "period": 1,
+  "title": "VWO Scheikunde 2019 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 1.6,
+  "max_points": 67,
+  "source_url": "https://www.examenblad.nl/2019/vwo/vakken/exacte-vakken/scheikunde-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-scheikunde-2019-1-q01",
+      "exam_id": "vwo-scheikunde-2019-1",
+      "question_number": 1,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur"
+      ],
+      "group_title": "Afvalhout als grondstof",
+      "intro_text": "Caprolactam is een belangrijke grondstof waar onder andere nylon van\nwordt gemaakt. Tot nu toe werd caprolactam geproduceerd uit aardolie.\nVanwege de toekomstige schaarste van aardolie wordt er gezocht naar\nhernieuwbare grondstoffen voor caprolactam. Een nieuwe ontwikkeling\nbetreft de toepassing van afvalhout als grondstof voor caprolactam. Een\nbelangrijk tussenproduct hierbij is levulinezuur (C5H8O3).\nDe structuurformule van levulinezuur is hieronder weergegeven.\nO O\nCH3 C CH2 CH2 C OH\nlevulinezuur\nDe stappen die verlopen bij de omzetting van afvalhout tot uiteindelijk\ncaprolactam zijn hieronder verkort weergegeven.\nafvalhout  suikers  levulinezuur  caprolactam\nVoor de productie van levulinezuur wordt een batch bereid van pulp\n(gemalen afvalhout), geconcentreerd zwavelzuur en water. Het ontstane\nreactiemengsel bevat 21 massa% afvalhout en 3,0 massa% zwavelzuur.\nEen batch bevat 200 kg reactiemengsel.",
+      "question_text": "Bereken het volume in L geconcentreerd zwavelzuur dat nodig is per\nbatch. Maak gebruik van de volgende gegevens:\n- Geconcentreerd zwavelzuur bevat 98,0 massa% zwavelzuur.\n- Geconcentreerd zwavelzuur heeft een dichtheid van 1,832 kg L–1.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste berekening zijn:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste berekening zijn:\n3,0 10 2\n200 × ×\n10 2 98,0\n= 3,3(L)\n1,832\nof\n3,0 10 2\nDe massa geconcentreerd zwavelzuur is 200 × × = 6,12 (kg).\n10 2 98,0\n6,12\nHet volume is 1,832 = 3,3 (L).\n- berekening van de massa geconcentreerd zwavelzuur (1p)\n- omrekening naar het volume in L geconcentreerd zwavelzuur (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-1-q02",
+      "exam_id": "vwo-scheikunde-2019-1",
+      "question_number": 2,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "kb"
+      ],
+      "group_title": "Afvalhout als grondstof",
+      "intro_text": "Een vereenvoudigd en onvolledig blokschema voor de productie van\nlevulinezuur is op de uitwerkbijlage bij vraag 4 weergegeven. Het proces\nbestaat uit een aantal stappen:\n- In een mengkamer M wordt de batch bereid, waarna het\nreactiemengsel naar reactor R1 wordt geleid.\n- In R1 wordt de cellulose uit de pulp eerst omgezet tot onder andere\ndisachariden zoals maltose. Hieruit worden vervolgens levulinezuur,\nmethaanzuur en water gevormd. Er ontstaan tevens bijproducten.\nOnder de gebruikte omstandigheden verdampt het ontstane\nmethaanzuur en wordt het afgevoerd uit R1.\nHet zwavelzuur treedt in R1 op als katalysator.",
+      "question_text": "Geef de vergelijking van de omzetting van maltose tot levulinezuur,\nmethaanzuur en water.\n- Gebruik molecuulformules.\n- Gebruik Binas-tabel 67F of ScienceData-tabel 13.1.d.\n- Vervolgens wordt de in R1 ontstane suspensie gescheiden in\nscheidingsruimte 1 (S1). Het vaste afval met daarin alle pulpresten en\neen deel van het water en zwavelzuur wordt afgevoerd. De rest van\nhet mengsel wordt naar scheidingsruimte 2 (S2) gevoerd.\n- In S2 wordt 4-methyl-pentaan-2-on (MIBK) aan het filtraat\ntoegevoegd.\nLevulinezuur en alle bijproducten van de reactie in R1 lossen op in het\nMIBK en de rest van het zwavelzuur en water niet.\n- Het deel van het mengsel met daarin levulinezuur wordt doorgevoerd\nnaar scheidingsruimte 3 (S3).\n- In S3 wordt levulinezuur afgescheiden van MIBK en de bijproducten\ndoor middel van gefractioneerde destillatie. De bijproducten verlaten\nS3 aan de onderzijde. De stof met het laagste kookpunt komt boven\nuit S3.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "links van de pijl C12H22O11",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "rechts van de pijl C5H8O3, CH2O2/HCOOH en H2O",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de elementbalans juist in een vergelijking met uitsluitend de juiste formules",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "C12H22O11 → 2 C5H8O3 + 2 CH2O2/HCOOH + H2O\nVraag Antwoord Scores\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 2 moet worden toegevoegd: Indien in een juiste reactievergelijking in plaats van molecuulformules geheel of gedeeltelijk is gebruikgemaakt van de structuurformules 2 en Op pagina 17,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-1-q03",
+      "exam_id": "vwo-scheikunde-2019-1",
+      "question_number": 3,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "kb",
+        "oh-"
+      ],
+      "group_title": "Afvalhout als grondstof",
+      "intro_text": null,
+      "question_text": "Leg uit op microniveau welke stof een lager kookpunt heeft: MIBK of\nlevulinezuur.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "een relevant verschil in de moleculen van beide stoffen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de soort binding die hiermee samenhangt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- (MIBK is 4-methyl-pentaan-2-on.) In een molecuul levulinezuur komt\neen OH-groep / COOH-groep voor en in een molecuul MIBK niet\n(terwijl de rest van het molecuul vergelijkbaar is van opbouw).\nMoleculen levulinezuur vormen dus onderling waterstofbruggen (en\nmoleculen MIBK niet). MIBK heeft dus het laagste kookpunt.\n- Een molecuul levulinezuur heeft een grotere molecuulmassa (C5H8O3,\nmassa= ±116 u) dan een molecuul MIBK (C6H12O, massa= ±100 u).\nMoleculen levulinezuur hebben dus een sterkere vanderwaalsbinding\nmet elkaar dan moleculen MIBK. MIBK heeft dus het laagste kookpunt.\nOpmerking\nWanneer in de uitleg ook begrippen op macroniveau zijn gebruikt, de eerste\ndeelscore niet toekennen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-1-q04",
+      "exam_id": "vwo-scheikunde-2019-1",
+      "question_number": 4,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "kb"
+      ],
+      "group_title": "Afvalhout als grondstof",
+      "intro_text": null,
+      "question_text": "Maak het blokschema op de uitwerkbijlage compleet.\n- Noteer ontbrekende pijlen en ontbrekende stoffen bij de pijlen.\n- Houd daarbij rekening met hergebruik van stoffen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2019-1/fig-p03-01.png",
+        "/exam-assets/vwo-scheikunde-2019-1/fig-p03-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2019-1/worksheet-q04.png",
+      "rubric": [
+        {
+          "criterion": "de stofstroom van methaanzuur juist",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de stofstromen van zwavelzuur en water juist",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de stofstromen van MIBK, levulinezuur en bijproducten juist",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de stofstromen uit S3 in de juiste volgorde van kookpunt aangegeven",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nOpmerkingen\n- Wanneer uit S2 een extra stroom van zwavelzuur en water naar buiten\nis aangegeven, dit niet aanrekenen.\n- Wanneer een fout in de stofstromen uit S3 het consequente gevolg is\nvan een onjuist antwoord op vraag 3, dit hier niet aanrekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-1-q05",
+      "exam_id": "vwo-scheikunde-2019-1",
+      "question_number": 5,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "kb"
+      ],
+      "group_title": "Afvalhout als grondstof",
+      "intro_text": "De uiteindelijke omzetting van levulinezuur tot caprolactam is in de figuur\nweergegeven.\nfiguur\nH\nO O N O\nCH3 C CH2 CH2 C OH\ncaprolactam\nlevulinezuur\nH2\nH2O H2O\nCO en H2\nH3C O O O\nGVL CH2 CH CH2 CH2 C NH2 PA\nCH3OH CH3OH\nNH3\nOH O O\nCH3 CH CH2 CH2 C O CH3 CH2 CH CH2 CH2 C O CH3\nHMP H2O MP\nDe omzetting van de stof GVL tot HMP wordt gekatalyseerd door\nH+-ionen. Het O-atoom van de ketongroep van GVL neemt hierbij eerst\neen H+-ion op. Hierbij wordt een deeltje X gevormd. De Lewisstructuur\nvan het deeltje X is op de uitwerkbijlage onvolledig weergegeven. Het\ndeeltje Y is een grensstructuur van deeltje X.\nVervolgens valt het O-atoom van methanol als nucleofiel aan op\ndeeltje Y, waarbij HMP ontstaat.\nIn het deeltje Y komt een atoom voor waarbij niet wordt voldaan aan de\noktetregel.",
+      "question_text": "Maak op de uitwerkbijlage de grensstructuur van beide deeltjes af.\nGeef formele lading(en) aan.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2019-1/worksheet-q05.png",
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juist antwoord is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nper juiste structuur 1\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-1-q06",
+      "exam_id": "vwo-scheikunde-2019-1",
+      "question_number": 6,
+      "subject": "Scheikunde",
+      "topic": "Groene Chemie & Materialen",
+      "subtopics": [
+        "rendement",
+        "afval"
+      ],
+      "group_title": "Afvalhout als grondstof",
+      "intro_text": "Het totale rendement van de omzettingen van levulinezuur tot\ncaprolactam is nog laag.",
+      "question_text": "Geef met behulp van de figuur de totaalvergelijking voor de omzetting van\nlevulinezuur tot caprolactam. Gebruik molecuulformules.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "links van de pijl C5H8O3, H2, CO en NH3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "rechts van de pijl H2O en C6H11NO",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de elementbalans juist in een vergelijking met uitsluitend de juiste formules",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "C5H8O3 + 3 H2 + CO + NH3 → C6H11NO + 3 H2O\nIndien in een juiste reactievergelijking in plaats van molecuulformules\ngeheel of gedeeltelijk is gebruikgemaakt van de structuurformules 2\nIndien de volgende vergelijking is gegeven 2\nC5H8O3 + 2 H2 + CO + NH3 → C6H9NO + 3 H2O",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-1-q07",
+      "exam_id": "vwo-scheikunde-2019-1",
+      "question_number": 7,
+      "subject": "Scheikunde",
+      "topic": "Groene Chemie & Materialen",
+      "subtopics": [
+        "atoomeconomie",
+        "afval"
+      ],
+      "group_title": "Afvalhout als grondstof",
+      "intro_text": null,
+      "question_text": "Bereken de atoomeconomie van de omzetting van levulinezuur tot\ncaprolactam volgens de figuur.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste berekening zijn:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste berekening zijn:\n113 2\n18,0 × 10 = 67,7(%)\n113 + 3 ×\nof\n113 2\n116 × 10 = 67,6(%)\n3 × 2,02 + 28,0 + 17,0 +\n- juiste waarden van de molaire massa’s (1p)\n- verwerking van de coëfficiënten en de rest van de berekening (1p)\nOpmerkingen\n- Fouten in de significantie hier niet aanrekenen.\n- Wanneer de omrekening naar procent is weggelaten, dit niet\naanrekenen.\n- Wanneer een onjuist antwoord op vraag 7 het consequente gevolg is\nvan een onjuist antwoord op vraag 6, dit hier niet aanrekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-1-q08",
+      "exam_id": "vwo-scheikunde-2019-1",
+      "question_number": 8,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "base"
+      ],
+      "group_title": "Afvalhout als grondstof",
+      "intro_text": "Deze productie van caprolactam is ontworpen zodat afvalhout nuttig kan\nworden gebruikt als hernieuwbare grondstof. Toch kan het proces als\ngeheel nog niet groen worden genoemd op basis van de uitgangspunten\nvan de groene chemie.",
+      "question_text": "Geef twee argumenten voor de stelling dat deze productie van\ncaprolactam nog niet groen kan worden genoemd.\n- Baseer je argumenten op de uitgangspunten 7, 8 en/of 12.\n- Gebruik Binas-tabel 97F of ScienceData-tabel 38.6.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van juiste argumenten zijn:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van juiste argumenten zijn:\n- Bij punt 7: Behalve afvalhout zijn ook\nzwavelzuur/waterstof/ammoniak/CO nodig. Dat zijn geen hernieuwbare\ngrondstoffen.\n- Bij punt 8: Uit de figuur blijkt dat de productie veel tussenstappen\nheeft.\n- Bij punt 12: Eén van de beginstoffen is het gevaarlijke\nzwavelzuur/H2/CO. / Er wordt het brandbare methanol gebruikt.\nper juist argument 1\nVraag Antwoord Scores\nTeixobactine",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-1-q09",
+      "exam_id": "vwo-scheikunde-2019-1",
+      "question_number": 9,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "kb"
+      ],
+      "group_title": "Teixobactine",
+      "intro_text": "In 2015 is een nieuw soort antibioticum ontdekt, het zogeheten\nteixobactine. Teixobactine wordt gemaakt door een bepaald type\nbodembacterie om zich te verdedigen tegen andere bacteriën.\nIn deze bacterie wordt teixobactine gemaakt door een zeer groot enzym:\neen zogeheten niet-ribosomaal peptide synthetase (NRPS).\nDe aminozuurvolgorde voor teixobactine is niet gecodeerd via mRNA,\nmaar direct vastgelegd in de structuur van het betrokken NRPS-enzym.\nHet NRPS-enzym bestaat uit elf katalytische delen (modules) die ieder\néén aminozuur aan de peptideketen toevoegen.\nHoe een module van het NRPS telkens één aminozuur (AZ) aan de\npeptideketen toevoegt, is in de figuur vereenvoudigd weergegeven. Met\nAZn zijn aminozuren uit het midden van de groeiende peptideketen\nweergegeven.\nfiguur\nmodule 5 module 6 module 5 module 6\nS S S S\nH+\nAZ5 AZ6 AZ6\nAZ4 AZ5\nAZ4\nOp de uitwerkbijlage is de figuur gedeeltelijk weergegeven met\nstructuurformules.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Geef op de uitwerkbijlage links van de reactiepijl de niet-bindende\nelektronenparen weer.\n- Geef met pijlen weer hoe elektronenparen worden verplaatst tijdens\ndeze reactie.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2019-1/fig-p05-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2019-1/worksheet-q09.png",
+      "rubric": [
+        {
+          "criterion": "de niet-bindende elektronenparen juist",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de pijlen juist",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nOpmerkingen\n- Wanneer rechts van de reactiepijl onjuiste pijlen en/of onjuiste\nelektronenparen zijn weergegeven, dit niet aanrekenen.\n- Wanneer het volgende antwoord is gegeven:\ndit goed rekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-1-q10",
+      "exam_id": "vwo-scheikunde-2019-1",
+      "question_number": 10,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "kb"
+      ],
+      "group_title": "Teixobactine",
+      "intro_text": "Aan module 1 wordt als eerste gemethyleerd fenylalanine gekoppeld.\nIn dit fenylalanine is op de aminogroep een H-atoom vervangen door een\nmethylgroep. Aan module 2 wordt isoleucine gekoppeld, waarna de beide\naminozuren aan elkaar worden gekoppeld zoals in de figuur is\nweergegeven.",
+      "question_text": "Geef de structuurformule van module 2 waaraan isoleucine en\ngemethyleerd fenylalanine zijn gekoppeld.Geef module 2 en de binding\nmet het koolstofatoom van de zuurgroep van Ile als volgt weer:\nO\nmodule 2 S C\nHet uiteindelijk gevormde polypeptide is op de uitwerkbijlage schematisch\nweergegeven als beginstof voor de omzetting tot teixobactine.\nIn de figuur op de uitwerkbijlage staat de letter R symbool voor de niet-\nweergegeven delen van de peptideketen. In de structuur van het\npolypeptide is een aminozuureenheid enduracididine aanwezig. Dit\nenduracididine is aangegeven met een pijl. Dit aminozuur wordt door de\nbacterie gevormd uit een niet-cyclisch aminozuur. Tijdens deze reactie\nontstaat een ringstructuur en worden twee H-atomen afgesplitst.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "de restgroepen juist",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de volgorde van de aminozuureenheden juist en de peptidegroep juist",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "het uiteinde van het fragment weergegeven als                en de rest van de structuurformule juist",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-1-q11",
+      "exam_id": "vwo-scheikunde-2019-1",
+      "question_number": 11,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur"
+      ],
+      "group_title": "Teixobactine",
+      "intro_text": null,
+      "question_text": "Geef de structuurformule van het aminozuur enduracididine en geef de\nnaam van het aminozuur waaruit enduracididine wordt gevormd.\nGebruik Binas-tabel 67H1 of ScienceData tabel 13.7.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "arginine",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de carboxylgroep en de aminogroep juist",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de restgroep juist en de rest van de structuurformule juist",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nEnduracididine is afgeleid van arginine.\nOpmerking\nWanneer het volgende antwoord is gegeven, dit goed rekenen:\n‘Enduracididine is afgeleid van arginine.’\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-1-q12",
+      "exam_id": "vwo-scheikunde-2019-1",
+      "question_number": 12,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "kb",
+        "oh-"
+      ],
+      "group_title": "Teixobactine",
+      "intro_text": "Wanneer alle aminozuren aan de peptideketen zijn toegevoegd, treedt\nringsluiting op, waardoor de keten van module 11 wordt afgesplitst. Deze\nreactie is op de uitwerkbijlage weergegeven.\nBij de ringsluiting ontstaat een ester. Uit de figuur op de uitwerkbijlage valt\naf te leiden welke atoomgroepen in de peptideketen betrokken zijn in deze\nreactie.",
+      "question_text": "Voer de volgende opdrachten uit:\n- Omcirkel op de uitwerkbijlage rechts van de reactiepijl de gevormde\nestergroep.\n- Omcirkel op de uitwerkbijlage links van de reactiepijl zowel het\nnucleofiele als het elektrofiele atoom.\n- Geef bij elk omcirkeld atoom aan of het als nucleofiel of als elektrofiel\noptreedt in de reactie.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "rechts van de pijl de estergroep omcirkeld (met bijschrift)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "links van de pijl het juiste O-atoom omcirkeld en aangegeven als nucleofiel (atoom)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "links van de pijl het juiste C-atoom omcirkeld en aangegeven als elektrofiel (atoom)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nOpmerkingen\n- Wanneer links van de pijl de juiste OH-groep als geheel is omcirkeld,\ndit niet aanrekenen.\n- Wanneer rechts van de pijl uitsluitend het O-atoom uit de estergroep is\nomcirkeld, dit niet aanrekenen.\n- Wanneer rechts van de pijl ook C-atomen naast de estergroep zijn\nomcirkeld, dit goed rekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-1-q13",
+      "exam_id": "vwo-scheikunde-2019-1",
+      "question_number": 13,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "amine"
+      ],
+      "group_title": "Teixobactine",
+      "intro_text": "Om de effectiviteit van teixobactine te onderzoeken, besmetten de\nonderzoekers een aantal muizen met de moeilijk te bestrijden\nMRSA-bacterie. Vervolgens diende men teixobactine of het reeds\nbekende antibioticum vancomycine toe. Men vergeleek hierbij de\nPD-50-waarde (Protective Dose). Dit is de dosis (mg kg–1) antibioticum\nwaarbij de helft van de besmette muizen wordt beschermd tegen de\nMRSA-bacterie. In de tabel zijn enkele gegevens van beide antibiotica\nweergegeven.\ntabel\nantibioticum molaire massa (g mol–1) PD-50 (mg kg–1)\nvancomycine 1,45·103 2,75\nteixobactine 1,24·103 0,20",
+      "question_text": "Bereken met behulp van de tabel hoeveel moleculen vancomycine nodig\nzijn om net zo effectief te zijn als één molecuul teixobactine.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2019-1/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste berekening zijn:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste berekening zijn:\n 2,75 10 ⋅ - 3 \n 3 \n 1,45 10 ⋅ =\n12 (moleculen vancomycine)\n 0,20 10 ⋅ - 3 \n 3 \n 1,24 10 ⋅ \nof\n2,75 10 ⋅ - 3\nBij de PD-50 is er per kg = 1,90 10 ⋅ - 6 mol vancomycine en\n1,45 10 ⋅ 3\n0,20 10 ⋅ - 3\n= 1,61 10 ⋅ - 7 mol teixobactine.\n1,24 10 ⋅ 3\n1,90 10 ⋅ - 6\nPer molecuul teixobactine zijn dus = 12 moleculen vancomycine\n1,61 10 ⋅ - 7\nnodig om net zo effectief te zijn.\n- berekening van de chemische hoeveelheid van beide stoffen (1p)\n- omrekening naar de verhouding (1p)\nMelamine detecteren in voeding",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-1-q14",
+      "exam_id": "vwo-scheikunde-2019-1",
+      "question_number": 14,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "titratie",
+        "h3o+"
+      ],
+      "group_title": "Melamine detecteren in voeding",
+      "intro_text": "Melkpoeder voor babymelk bevat eiwitten die een baby nodig heeft om te\ngroeien. Om het eiwitgehalte in melkpoeder te bepalen wordt gebruik-\ngemaakt van de Kjeldahl-methode. De Kjeldahl-methode bestaat uit de\nvolgende stappen:\n1 Alle stikstofatomen in het melkpoeder worden omgezet tot\nammoniumionen.\n2 Aan de ontstane oplossing wordt een overmaat kaliloog toegevoegd.\nHierbij treedt de volgende reactie op:\nNH4 + + OH–  NH3 + H2O\n3 Door het mengsel te verwarmen komt de ammoniak vrij als gas. De\nammoniak wordt vervolgens door een boorzuuroplossing geleid.\nHierbij treedt de volgende reactie op:\nH3BO3 + NH3  NH4 + + H2BO3 –\n4 Het mengsel dat is ontstaan na het doorleiden van ammoniak, wordt\nmet zoutzuur getitreerd. Hierbij treedt de volgende reactie op:\nH2BO3 – + H3O+  H3BO3 + H2O\nUit het titratieresultaat kan het massapercentage stikstof (N) worden\nberekend.",
+      "question_text": "Leg uit of de overmaat kaliloog in stap 2 nauwkeurig bekend moet zijn.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juist antwoord zijn:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- Het is niet nodig om de hoeveelheid kaliloog nauwkeurig te weten,\nomdat de overmaat kaliloog de verdere reacties niet stoort.\n- Het is niet nodig om de hoeveelheid kaliloog nauwkeurig te weten,\nomdat het toevoegen van extra kaliloog niet zorgt voor het ontstaan van\nextra ammoniak/NH3.\n- Het is niet nodig om de hoeveelheid kaliloog nauwkeurig te weten,\nomdat de kaliloog alleen wordt gebruikt voor de omzetting van NH4 + tot\nNH3 / in stap 2.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-1-q15",
+      "exam_id": "vwo-scheikunde-2019-1",
+      "question_number": 15,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "titratie",
+        "h3o+"
+      ],
+      "group_title": "Melamine detecteren in voeding",
+      "intro_text": "Henrike en Marjel bepalen het eiwitgehalte in een bepaald soort\nmelkpoeder volgens de Kjeldahl-methode.\nZe wegen 0,505 g melkpoeder af. Bij de titratie gebruiken ze zoutzuur met\neen concentratie van 0,102 M. Ze lezen een beginstand van 2,25 mL en\neen eindstand van 7,84 mL af.\nHet massapercentage stikstof (N) in een monster kan worden\nomgerekend naar het massapercentage eiwit door te vermenigvuldigen\nmet 6,38.",
+      "question_text": "Bereken het massapercentage eiwit in het melkpoeder.\nNeem aan dat de molverhouding H3O+ en N 1: 1 is.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste berekening zijn:",
+          "points": 3,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste berekening zijn:\n( 7,84 - 2,25 ) × 10 - 3 × 0,102 × 1 × 14,0\n× 10 2 × 6,38 = 10,1(%)\n0,505\nof\nIn de titratie is ( 7,84 - 2,25 ) × 10 - 3 × 0,102 = 5,702 10 ⋅ - 4 (mol) H3O+\ntoegevoegd.\nIn het monster is dus 5,702 10 ⋅ - 4 × 14,0 = 7,983 10 ⋅ - 3 (g) stikstof (N)\naanwezig.\n7,983 10 ⋅ - 3\nHet massapercentage eiwit is × 10 2 × 6,38 = 10,1(%).\n0,505\n- berekening van de chemische hoeveelheid H3O+ die is toegevoegd (1p)\n- omrekening naar de massa stikstof (N) in het monster (1p)\n- omrekening naar het massapercentage eiwit (1p)\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-1-q16",
+      "exam_id": "vwo-scheikunde-2019-1",
+      "question_number": 16,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "amine",
+        "structuurformule",
+        "eiwit"
+      ],
+      "group_title": "Melamine detecteren in voeding",
+      "intro_text": "Een nadeel van de Kjeldahl-methode is, dat alle\nNH2\nstikstofatomen worden bepaald en de methode dus\nN C\nniet selectief is voor eiwitten. Hierdoor bleef het in\nChina lang onopgemerkt dat men de stikstofrijke stof H2N C N\nmelamine aan melkpoeder toevoegde om het N C\neiwitgehalte hoger te doen lijken. De structuurformule melamine NH2\nvan melamine is hiernaast weergegeven.\nEen handelaar had melamine toegevoegd aan een partij melkpoeder,\nbestemd voor de bereiding van 5,0·103 L melk. Het gehalte stikstof in het\npoeder was hierdoor voldoende om 7,5·103 L melk te kunnen bereiden.",
+      "question_text": "Bereken de massa in g melamine die deze handelaar had toegevoegd.\nMelk bevat gemiddeld 3,3 gram eiwit per 100 mL melk.\nIn 2007 kwam het schandaal aan het licht omdat veel O H\nbaby’s ziek werden. Ook huisdierenvoer bleek C N\nverontreinigd. In dit voer was behalve melamine ook\nH N C O\ncyanuurzuur aanwezig. De structuurformule van\nC N\ncyanuurzuur is hiernaast weergegeven. Het bleek dat\ndeze stoffen in de nieren kristallen vormen die het O H\ncyanuurzuur\nnierweefsel aantasten.\nDe vorming van deze kristallen wordt veroorzaakt doordat moleculen van\nbeide stoffen waterstofbruggen vormen met elkaar, waardoor platte lagen\nworden gevormd. Op de uitwerkbijlage is een molecuul melamine\nweergegeven.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2019-1/fig-p07-01.png",
+        "/exam-assets/vwo-scheikunde-2019-1/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste berekening zijn:",
+          "points": 3,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste berekening zijn:\n ( 7,5 10 ⋅ 3 - 5,0 10 ⋅ 3 ) × 10 × 3,3 \n \n 6,38 \n × 1 4\n× 126 = 1,9 10 (g) ⋅\n14,0 6\nof\nDe handelaar heeft een hoeveelheid melamine toegevoegd die evenveel\nstikstof bevat als ( 7,5 10 ⋅ 3 - 5,0 10 ⋅ 3 ) × 10 × 3,3 = 8,25 10 (g) ⋅ 4 eiwit.\n 8,25 10 ⋅ 4 \n \n 6,38  2\nHierin is = 9,24 10 (mol) ⋅ stikstof (N) aanwezig.\n14,0\n2 1 4\nDe handelaar heeft 9,24 10 ⋅ × × 126 = 1,9 10 (g) ⋅ melamine gebruikt.\n6\n- berekening van de massa eiwit die moet worden aangevuld (1p)\n- omrekening naar de chemische hoeveelheid stikstof (N) (1p)\n- omrekening naar de massa in g melamine (1p)\nOpmerkingen\n- Wanneer in vraag 15 een onjuiste molaire massa van stikstof is gebruikt\nen dezelfde fout in vraag 16 opnieuw is gemaakt, dit hier niet\naanrekenen.\n- Wanneer in vraag 15 de factor 6,38 niet of onjuist is gebruikt en\ndezelfde fout in vraag 16 opnieuw is gemaakt, dit hier niet aanrekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-1-q17",
+      "exam_id": "vwo-scheikunde-2019-1",
+      "question_number": 17,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "kb"
+      ],
+      "group_title": "Melamine detecteren in voeding",
+      "intro_text": null,
+      "question_text": "Geef op de uitwerkbijlage weer hoe een molecuul cyanuurzuur door\nmiddel van drie waterstofbruggen aan een molecuul melamine is\ngebonden. Geef elke waterstofbrug weer met een stippellijn.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2019-1/fig-p08-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2019-1/worksheet-q17.png",
+      "rubric": [
+        {
+          "criterion": "de structuurformule van cyanuurzuur weergegeven en één waterstofbrug juist",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de andere waterstofbruggen juist",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-1-q18",
+      "exam_id": "vwo-scheikunde-2019-1",
+      "question_number": 18,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "amine",
+        "eiwit",
+        "peptide"
+      ],
+      "group_title": "Melamine detecteren in voeding",
+      "intro_text": "Om melamine te detecteren in voeding is een methode ontwikkeld die\ngebruikmaakt van gefunctionaliseerde goud-nanodeeltjes (GGN’s).\nIn figuur 1 is een GGN weergegeven. Aan het oppervlak van een goud-\nnanodeeltje zijn enkele functionele groepen (R) gekoppeld.\nElke R-groep eindigt met een cyclische ethergroep, bestaande uit\nzes ~O–CH2–CH2~ eenheden in een ring. De ethergroep is in figuur 1\nvereenvoudigd weergegeven.\nDe ethergroep vormt waterstofbruggen met een NH2-groep van een\nmelamine-molecuul. De binding van de ethergroep met een NH2-groep is\nzeer specifiek en is veel sterker dan de binding aan andere groepen of\nmoleculen. Elke R-groep kan één molecuul melamine binden.\nfiguur 1\nR cyclische ethergroep\nH H\nO O N\nR\nR H N C\nO O\nAu S (CH2)6 N C N N\nR\nO H N C\nR R O\nN\nH\nH\nGGN melamine-molecuul\nAls GGN’s worden toegevoegd aan een mengsel waarin melamine\naanwezig is, vormen zich netwerken waarin vele GGN’s en moleculen\nmelamine aan elkaar gebonden zijn met waterstofbruggen.",
+      "question_text": "Leg uit op microniveau dat deze netwerken ontstaan als in een mengsel\nmelamine en GGN’s aanwezig zijn.\nIn de netwerken van melamine en GGN’s is de afstand tussen de\nverschillende GGN’s klein. Door de kleine afstand ontstaat een interactie\ntussen de aanwezige deeltjes goud. Deze interactie veroorzaakt een\nspecifieke kleur.\nAls GGN’s aan een eiwit-oplossing worden toegevoegd, binden de GGN’s\naan de eiwitketens. Toch blijkt dan geen kleuring te ontstaan, waardoor\nde meting aan melamine in eiwitrijke mengsels dus niet wordt verstoord.\nDe GGN’s binden niet aan de aanwezige peptidegroepen in eiwitten.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2019-1/fig-p08-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat een molecuul melamine meerdere GGN’s kan binden / notie dat een GGN meerdere moleculen melamine kan binden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "rest van de uitleg",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- Een molecuul melamine heeft drie/meerdere NH2-groepen die elk aan\nhet uiteinde van een andere GGN gebonden kunnen worden. De\nbetrokken GGN’s kunnen vervolgens met de overige R-groepen weer\nmoleculen melamine binden (waardoor een netwerk ontstaat).\n- Een GGN heeft meerdere R-groepen waar een molecuul melamine aan\nkan binden. Elk molecuul melamine kan vervolgens weer aan een\nvolgend GGN binden, enzovoorts.\nOpmerking\nWanneer begrippen op macroniveau zijn gebruikt het eerste scorepunt niet\ntoekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-1-q19",
+      "exam_id": "vwo-scheikunde-2019-1",
+      "question_number": 19,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "amine",
+        "eiwit"
+      ],
+      "group_title": "Melamine detecteren in voeding",
+      "intro_text": null,
+      "question_text": "- Leg uit dat GGN’s wel binden aan eiwitten,\n- maar dat er geen kleuring ontstaat wanneer GGN’s aan een eiwit-\noplossing worden toegevoegd.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat in eiwitten NH2-groepen aanwezig zijn in de restgroepen van aminozuureenheden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de afstand tussen de GGN’s is te groot (waardoor geen kleur ontstaat)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nIn eiwitketens bevinden zich aminozuureenheden (Arg/Lys/Asn/Gln) met\neen NH2-groep in de restgroep. Omdat deze aminozuureenheden\nwillekeurig door de eiwitketen zijn verspreid, zijn de afstanden tussen de\nGGN’s te groot.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-1-q20",
+      "exam_id": "vwo-scheikunde-2019-1",
+      "question_number": 20,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "amine"
+      ],
+      "group_title": "Melamine detecteren in voeding",
+      "intro_text": "Het blijkt dat de kleur van het mengsel van GGN’s en melamine\nafhankelijk is van het gehalte melamine, waardoor bepaling van het\ngehalte melamine mogelijk wordt.\nDe onderzoekers hebben een serie monsters bereid waarin uitsluitend\nmelamine aanwezig was. Hiervan hebben ze met behulp van de GGN’s de\nkleuring bepaald. De resultaten van de metingen zijn in figuur 2\nweergegeven. Het gehalte melamine in de monsters is hierbij uitgedrukt\nals gehalte N in massa-ppm.\nfiguur 2\n1,0\n0,8\nsignaal\n0,6\n0,4\n0,2\n0,0\n0,0 0,2 0,4 0,6\ngehalte N (massa-ppm)\nDe onderzoekers hebben vervolgens een monster melk onderzocht, dat\nwas bereid met verontreinigd melkpoeder. Het gemeten signaal bedroeg\n0,68. De grenswaarde (TGG) van melamine voor baby’s bedraagt 0,50 mg\nmelamine per kg lichaamsgewicht.",
+      "question_text": "Bereken met behulp van figuur 2 of de grenswaarde in dit geval wordt\noverschreden.\n- Neem aan dat een baby van 5,0 kg gemiddeld 750 mL van deze melk\ndrinkt per dag.\n- De dichtheid van melk bedraagt 1,02·103 kg m–3.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2019-1/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste berekening zijn:",
+          "points": 4,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste berekening zijn:\n- 6 3 - 6 126 6\n750 × 10 × 1,02 10 ⋅ × 0,39 × 10 × × 10\n6 × 14,0\n= 4,5 10 ⋅ - 1 (mg melamine per dag).\nDe toegestane dosis is 5 × 0,50 = 2,5 (mg melamine per dag).\nDe norm wordt dus niet overschreden.\nof\nVolgens de ijklijn bevat de melk 0,39 massa-ppm melamine.\nPer dag drinkt een baby 750 × 10 - 6 × 1,02 10 ⋅ 3 = 7,65 10 ⋅ - 1 (kg) melk.\nPer dag krijgt een baby dus\n- 1 - 6 3 3 126 - 1\n7,65 10 ⋅ × 0,39 × 10 × 10 × 10 × = 4,5 10 ⋅ (mg) melamine\n6 × 14,0\nbinnen.\nDe toegestane dosis is 5 × 0,50 = 2,5 ( mg melamine per dag ).\nDe norm wordt dus niet overschreden.\n- de afgelezen waarde ligt tussen 0,38 (massa-ppm) en 0,40 (massa-ppm) (1p)\n- berekening van de massa geconsumeerde melk per dag (1p)\n- omrekening naar de dosis melamine (1p)\n- berekening van de toegestane dosis melamine (eventueel impliciet) en\nconsequente conclusie 1\nOpmerkingen\n- Fouten in de significantie hier niet aanrekenen.\n- Wanneer in vraag 15 een onjuiste molaire massa van stikstof is gebruikt\nen dezelfde fout in vraag 20 opnieuw is gemaakt, dit hier niet\naanrekenen.\n- Wanneer in vraag 16 een onjuiste molaire massa van melamine is\ngebruikt en dezelfde fout in vraag 20 opnieuw is gemaakt, dit hier niet\naanrekenen.\n- Wanneer in vraag 16 de molverhouding 1:6 niet of onjuist is gebruikt\nen dezelfde fout in vraag 20 opnieuw is gemaakt, dit hier niet\naanrekenen.\nVraag Antwoord Scores\nAmmoniak en energie uit afvalwater\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 20 moet bij de eerste deelscore • de afgelezen waarde ligt tussen 0,38 (massa-ppm) en 0,40 (massa-ppm) 1 vervangen worden door: • de afgelezen waarde is 0,39 (massa-ppm), waarbij 0,38 (massa-ppm) ≤ gehalte N ≤ 0,40 (massa-ppm) 1 en Op pagina 21,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-1-q21",
+      "exam_id": "vwo-scheikunde-2019-1",
+      "question_number": 21,
+      "subject": "Scheikunde",
+      "topic": "Groene Chemie & Materialen",
+      "subtopics": [
+        "afval",
+        "koolstofdioxide"
+      ],
+      "group_title": "Ammoniak en energie uit afvalwater",
+      "intro_text": "Wereldwijd wordt jaarlijks ongeveer 1,0·108 ton ammoniak (NH3)\ngeproduceerd om stikstofrijke verbindingen te maken voor kunstmest.\nIn fabrieken wordt hiervoor aardgas gebruikt als energiebron en als bron\nvan waterstofatomen.\nHet totaalproces kan worden gezien als een reactie van methaan met\nzuurstof, water en stikstof. Als reactieproducten ontstaan koolstofdioxide\nen ammoniak. In het proces wordt gemiddeld een mol methaan ingevoerd\nper mol N2. Het water wordt als vloeistof in het proces ingevoerd.",
+      "question_text": "Geef de reactievergelijking van deze productie van ammoniak.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "juiste formules links en rechts van de pijl",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de elementbalans juist in een vergelijking met uitsluitend de juiste formules",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- 2 CH4 + O2 + 2 H2O + 2 N2 → 2 CO2 + 4 NH3\n- 9 CH4 + 6 O2 + 6 H2O + 8 N2 → 9 CO2 + 16 NH3",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-1-q22",
+      "exam_id": "vwo-scheikunde-2019-1",
+      "question_number": 22,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k",
+        "reactiewarmte"
+      ],
+      "group_title": "Ammoniak en energie uit afvalwater",
+      "intro_text": null,
+      "question_text": "Bereken de reactiewarmte van het totaalproces in joule per mol\nammoniak.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste berekening zijn:",
+          "points": 3,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste berekening zijn:\n- E + E = -  0,5 × ( - 0,75 10 ⋅ 5 ) + 0,5 × ( - 2,86 10 ⋅ 5 ) \nbegin eind  \n+  0,5 × ( - 3,94 10 ⋅ 5 ) + ( - 0,459 10 ⋅ 5 )  = - 0,62 10 (J mol ⋅ 5 - 1 )\n \nof\n 9 ( 5 ) 6 ( 5 ) \n- E begin + E eind = -  × - 0,75 10 ⋅ + × - 2,86 10 ⋅ \n 16 16 \n 9 ( 5 ) ( 5 )  5 - 1\n+  × - 3,94 10 ⋅ + - 0,459 10 ⋅  = - 1,18 10 (J mol ⋅ )\n 16 \n- juiste absolute waarden van de vormingswarmtes (1p)\n- verwerking van de coëfficiënten (1p)\n- rest van de berekening (1p)\nOpmerkingen\n- Fouten in de significantie hier niet aanrekenen.\n- Wanneer een berekening is gegeven als\n‘ 0,5 × 0,75 + 0,5 × 2,86 - 0,5 × 3,94 - 0,459 = - 0,62 10 (J mol ⋅ 5 - 1 ) ’,\ndit goed rekenen.\n- Wanneer een onjuist antwoord op vraag 22 het consequente gevolg is\nvan een onjuist antwoord op vraag 21, dit hier niet aanrekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-1-q23",
+      "exam_id": "vwo-scheikunde-2019-1",
+      "question_number": 23,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "eiwit"
+      ],
+      "group_title": "Ammoniak en energie uit afvalwater",
+      "intro_text": "De kunstmest levert de stikstofverbindingen die noodzakelijk zijn voor een\ngoede groei van gewassen.",
+      "question_text": "Noem twee soorten biologische macromoleculen waarvoor de opname\nvan stikstofverbindingen essentieel is.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2019-1/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van juiste biologische macromoleculen zijn:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van juiste biologische macromoleculen zijn:\n- eiwitten/enzymen\n- DNA\n- RNA\nindien twee juist 1\nindien een of geen juist 0",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-1-q24",
+      "exam_id": "vwo-scheikunde-2019-1",
+      "question_number": 24,
+      "subject": "Scheikunde",
+      "topic": "Redox & Elektrochemie",
+      "subtopics": [
+        "halfreactie",
+        "elektrode",
+        "brandstofcel"
+      ],
+      "group_title": "Ammoniak en energie uit afvalwater",
+      "intro_text": "In een Nederlandse onderzoeksgroep is onderzocht of het mogelijk is om\nammoniak uit urine te winnen met een brandstofcel. In verse urine is de\nmeeste stikstof gebonden als ureum. Wanneer urine in afvalwater\nterechtkomt, wordt het ureum door micro-organismen gehydrolyseerd tot\nammoniak en koolzuur (H2CO3). In het onderzoek is urine gemengd met\nafvalwater. Bij de gebruikte pH van het mengsel is het uit ureum\ngevormde ammoniak volledig omgezet tot NH4 +.\nIn figuur 1 is de gebruikte brandstofcel schematisch weergegeven.\nfiguur 1\nNH3 (g)\nlucht O2 lucht en NH3\n_ dun laagje water\nOH op de elektrode\npositieve\nmembraan positieve elektrode (poreus)\nNH4+\nionen\nurine\nafvalwater uitstroom\nlamp _ _\nbiofilm CH3COO HCO3 negatieve\nelektrode\nDe negatieve elektrode is bedekt met een dunne laag micro-organismen\n(biofilm) die organische verbindingen afbreken. De elektronen die hierbij\nvrijkomen gaan via een externe stroomkring naar de positieve elektrode.\nAan de positieve elektrode verloopt de onderstaande halfreactie:\nO2 + 2 H2O + 4 e–  4 OH–\nIn afvalwater zijn onder andere ethanoaat-ionen aanwezig.",
+      "question_text": "Geef aan de hand van figuur 1 de vergelijking voor de halfreactie van\nethanoaat aan de negatieve elektrode van de brandstofcel.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "links van de pijl CH3COO– en rechts van de pijl HCO3 – en de C-balans juist",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "links van de pijl H2O en de O-balans juist",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "rechts van de pijl H+ en e– en de H-balans en de ladingsbalans juist",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "CH3COO– + 4 H2O → 2 HCO3 – + 9 H+ + 8 e–\nIndien de volgende vergelijking is gegeven 2\nCH3COO– + 9 OH– → 2 HCO3 – + 5 H2O + 8 e–",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-1-q25",
+      "exam_id": "vwo-scheikunde-2019-1",
+      "question_number": 25,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "ph"
+      ],
+      "group_title": "Ammoniak en energie uit afvalwater",
+      "intro_text": "De positieve elektrode is poreus, zodat de in het afvalwater en de urine\naanwezige positieve ionen erdoorheen kunnen bewegen.\nWanneer tijdens stroomlevering uitsluitend ionen zoals Na+ en K+ het\nmembraan en de poreuze elektrode passeren, stijgt de pH in het\nwaterlaagje op de positieve elektrode.\nWanneer tijdens stroomlevering uitsluitend NH4 + en H+ door het\nmembraan gaan, blijft de pH in het waterlaagje op de positieve elektrode\ngelijk.",
+      "question_text": "Leg uit dat tijdens stroomlevering de pH in het waterlaagje bij de positieve\nelektrode gelijk blijft wanneer uitsluitend NH4 + en H+ het membraan\npasseren.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "notie dat per OH–-ion dat ontstaat, één positief deeltje het membraan moet passeren (om de elektroneutraliteit te herstellen)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "NH4 +-ionen en H+-ionen reageren met OH–-ionen (en conclusie)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\n(Bij de halfreactie van zuurstof in water bij de positieve elektrode ontstaan\nOH–-ionen.) Per OH–-ion dat ontstaat moet één positief deeltje het\nmembraan passeren (om de elektroneutraliteit te herstellen). Wanneer\nNH4 +-ionen of H+-ionen het membraan passeren, reageren deze met OH–-\nionen (waardoor de pH gelijk blijft).",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-1-q26",
+      "exam_id": "vwo-scheikunde-2019-1",
+      "question_number": 26,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur"
+      ],
+      "group_title": "Ammoniak en energie uit afvalwater",
+      "intro_text": "Wanneer NH4 + door het membraan gaat, wordt dit in het waterlaagje\nomgezet tot NH3. Op de positieve elektrode is slechts een dun laagje\nwater aanwezig, zodat de gevormde ammoniak snel uit het water ontwijkt\nen door de luchtstroom wordt meegevoerd.\nOm de zo gevormde ammoniak om te zetten tot een stof die in kunstmest\nkan worden verwerkt, wordt de uitgaande luchtstroom door een oplossing\ngeleid. In veel soorten kunstmest is ammoniumnitraat verwerkt.",
+      "question_text": "Geef aan welke stof in water moet worden opgelost om op deze wijze een\noplossing met ammoniumnitraat te verkrijgen.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "salpeterzuur/HNO3",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "salpeterzuur/HNO3\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-1-q27",
+      "exam_id": "vwo-scheikunde-2019-1",
+      "question_number": 27,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "ph"
+      ],
+      "group_title": "Ammoniak en energie uit afvalwater",
+      "intro_text": "De onderzoekers wilden bepalen welk deel van het ladingstransport door\nhet membraan van de brandstofcel plaatsvond via NH4 +.\nHiertoe hebben de onderzoekers op regelmatige tijdstippen de\nhoeveelheid ammoniak bepaald die zich in de luchtstroom bevond.",
+      "question_text": "Beschrijf globaal hoe de onderzoekers de hoeveelheid ammoniak in de\nluchtstroom hebben bepaald.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "een juiste techniek genoemd",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "toelichting hoe de gebruikte techniek leidt tot een bepaling van de hoeveelheid ammoniak",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- De onderzoekers leidden de lucht met NH3 in water / een zure\noplossing. (Om de zoveel tijd hebben ze de ontstane oplossing\nvervangen door vers water / een verse oplossing.) De ontstane\noplossingen van NH3 hebben ze getitreerd met een geschikte oplossing.\n- De onderzoekers leidden de lucht met NH3 in water. Ze volgden het\nverloop van de pH tijdens het experiment (waardoor ze het gehalte\nkonden berekenen).\n- De onderzoekers namen (op regelmatige tijdstippen) een monster van\nde lucht met NH3 en brachten dat in een gaschromatograaf. Vervolgens\nhebben ze het piekoppervlak / de piekhoogte van de NH3 gemeten (en\nvergeleken met een referentie).\n- De onderzoekers namen (op regelmatige tijdstippen) een monster van\nde lucht met NH3 en brachten dat in een massaspectrometer. Vervolgens\nhebben ze de piekhoogte van de NH3 gemeten (en vergeleken met een\nreferentie).\n- De onderzoekers namen (op regelmatige tijdstippen) een monster van\nde lucht met NH3 en koelden dat sterk af. Vervolgens bepaalden ze de\nmassa van het gecondenseerde NH3.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2019-1-q28",
+      "exam_id": "vwo-scheikunde-2019-1",
+      "question_number": 28,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "base"
+      ],
+      "group_title": "Ammoniak en energie uit afvalwater",
+      "intro_text": "Let op: de laatste vraag van dit examen staat op de volgende pagina.\nIn figuur 2 is het resultaat van de metingen aan het ladingstransport door\nNH4 + weergegeven.\nfiguur 2\n2,0\nladings-\ntransport 1,5\nNH4+\n(103 C) 1,0\n0,5\n0\n0 1,0 2,0 3,0 4,0 5,0\ntotaal ladingstransport (103 C)",
+      "question_text": "Bereken met behulp van figuur 2 de massa in g ammoniak die door het\nmembraan is gepasseerd, wanneer het totale ladingstransport\n3,0·103 C is. Een mol NH4 + heeft een lading van 9,65·104 C.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2019-1/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste berekening zijn:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste berekening zijn:\n1,60 × 10 3\n× 17,0 = 2,82 10 ⋅ - 1 (g)\n9,65 10 ⋅ 4\nof\nHet ladingstransport door NH4 + is dan 1,60⋅103 C.\n1,60 × 10 3\nDan is = 1,658 10 ⋅ - 2 (mol) NH4 + (is gelijk aan het aantal mol\n9,65 10 ⋅ 4\nNH3) door het membraan gepasseerd.\nDe massa ammoniak is 1,658 10 ⋅ - 2 × 17,0 = 2,82 10 ⋅ - 1 (g).\n- de afgelezen waarde ligt tussen 1,5⋅103 (C) en 1,7⋅103 (C) en\nberekening van de chemische hoeveelheid NH4 + (is gelijk aan de\nchemische hoeveelheid NH3) 1\n- omrekening naar de massa in g ammoniak (1p)\nOpmerkingen\n- Fouten in de significantie hier niet aanrekenen.\n- Wanneer bij de berekening is gebruikgemaakt van de molaire massa\nvan NH4 +, dit niet aanrekenen.\n5 Aanleveren scores\nVerwerk de scores van de alfabetisch eerste vijf kandidaten per examinator in de\napplicatie Wolf. Accordeer deze gegevens voor Cito uiterlijk op 24 mei.\nMeteen aansluitend op deze datum start Cito met de analyse van de examens.\nOok na 24 mei kunt u nog tot en met 11 juni gegevens voor Cito accorderen. Deze\ngegevens worden niet meer meegenomen in de hierboven genoemde analyses, maar\nworden wel meegenomen bij het genereren van de groepsrapportage.\nNa accordering voor Cito kunt u in Wolf de gegevens nog wijzigen om ze vervolgens vrij\nte geven voor het overleg met de externe corrector. Deze optie is relevant als u Wolf\nook gebruikt voor uitwisseling van de gegevens met de externe corrector.\ntweede tijdvak\nOok in het tweede tijdvak wordt de normering mede gebaseerd op door kandidaten\nbehaalde scores. Wissel te zijner tijd ook voor al uw tweede-tijdvak-kandidaten de\nscores uit met Cito via Wolf. Dit geldt niet voor de aangewezen vakken.\neinde \naanvulling op het correctievoorschrift 2019-1\nscheikunde vwo\nCentraal examen vwo\nTijdvak 1\nCorrectievoorschrift\nAan de secretarissen van het eindexamen van de scholen voor vwo,\nBij het centraal examen scheikunde vwo:\nOp pagina 5, bij vraag 2 moet worden toegevoegd:\nIndien in een juiste reactievergelijking in plaats van molecuulformules geheel of\ngedeeltelijk is gebruikgemaakt van de structuurformules 2\nen\nOp pagina 17, bij vraag 20 moet bij de eerste deelscore\n- de afgelezen waarde ligt tussen 0,38 (massa-ppm) en 0,40 (massa-ppm) (1p)\nvervangen worden door:\n- de afgelezen waarde is 0,39 (massa-ppm), waarbij 0,38 (massa-ppm) ≤ gehalte\nN ≤ 0,40 (massa-ppm) 1\nen\nOp pagina 21, bij vraag 28 moet bij de eerste deelscore\n- de afgelezen waarde ligt tussen 1,5·103 (C) en 1,7·103 (C) en berekening\nvan de chemische hoeveelheid NH4 + (is gelijk aan de chemische\nhoeveelheid NH3) 1\nvervangen worden door:\n- berekening van de chemische hoeveelheid NH4 + (is gelijk aan de chemische\nhoeveelheid NH3), waarbij 1,50·103 (C) ≤ ladingstransport ≤ 1,70·103 (C) 1\nIk verzoek u dit bericht door te geven aan de correctoren scheikunde vwo.\nNamens het College voor Toetsen en Examens,\ndrs. P.J.J. Hendrikse,\nvoorzitter\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 28 moet bij de eerste deelscore • de afgelezen waarde ligt tussen 1,5⸱103 (C) en 1,7⸱103 (C) en berekening van de chemische hoeveelheid NH4 + (is gelijk aan de chemische hoeveelheid NH3) 1 vervangen worden door: • berekening van de chemische hoeveelheid NH4 + (is gelijk aan de chemische hoeveelheid NH3), waarbij 1,50 · 103 (C) ≤ ladingstransport ≤ 1,70 · 103 (C) 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q2: bij vraag 2 moet worden toegevoegd: Indien in een juiste reactievergelijking in plaats van molecuulformules geheel of gedeeltelijk is gebrui",
+    "aanvulling aanvulling.pdf q20: bij vraag 20 moet bij de eerste deelscore • de afgelezen waarde ligt tussen 0,38 (massa-ppm) en 0,40 (massa-ppm) 1 vervangen worden door: • ",
+    "aanvulling aanvulling.pdf q28: bij vraag 28 moet bij de eerste deelscore • de afgelezen waarde ligt tussen 1,5⸱103 (C) en 1,7⸱103 (C) en berekening van de chemische hoevee"
+  ]
+}

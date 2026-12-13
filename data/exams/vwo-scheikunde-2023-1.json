@@ -1,0 +1,1024 @@
+{
+  "id": "vwo-scheikunde-2023-1",
+  "subject": "Scheikunde",
+  "year": 2023,
+  "period": 1,
+  "title": "VWO Scheikunde 2023 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 1.2,
+  "max_points": 66,
+  "source_url": "https://www.examenblad.nl/2023/vwo/vakken/exacte-vakken/scheikunde-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-scheikunde-2023-1-q01",
+      "exam_id": "vwo-scheikunde-2023-1",
+      "question_number": 1,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur"
+      ],
+      "group_title": "Biodiesel uit algen",
+      "intro_text": "In het project Algaeparc van Wageningen University & Research wordt\nonderzoek gedaan naar de productie van biodiesel uit algenolie.\nAlgenolie is een mengsel van triglyceriden, dat in een aantal stappen in de\nalgen wordt gevormd:\n– Door fotosynthese ontstaat eerst glucose, waarbij tevens zuurstof ontstaat.\n– Glucose wordt vervolgens met een deel van deze zuurstof volledig omgezet\ntot pyrodruivenzuur (C3H4O3) en water.\n– Pyrodruivenzuur wordt ten slotte omgezet tot algenolie.\nUit het onderzoek bleek onder andere dat de algengroei wordt geremd door de\nontstane zuurstof. Bij een bepaalde algensoort neemt de vorming van algenolie\nsterk af als het gehalte zuurstof, dat na de omzettingen is overgebleven in de\nbioreactor, hoger is dan 44,2 g m–3.\nDe algen groeien in een buisvormige bioreactor die afgesloten is van de\nbuitenlucht.",
+      "question_text": "Geef de reactievergelijking van de omzetting van glucose tot pyrodruivenzuur.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "links van de pijl C6H12O6 en rechts van de pijl C3H4O3 en H2O",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "links van pijl O2 en de elementbalans in een vergelijking met uitsluitend de juiste formules",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "C6H12O6 + O2 → 2 C3H4O3 + 2 H2O",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2023-1-q02",
+      "exam_id": "vwo-scheikunde-2023-1",
+      "question_number": 2,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur"
+      ],
+      "group_title": "Biodiesel uit algen",
+      "intro_text": null,
+      "question_text": "Bereken de massa in gram pyrodruivenzuur die maximaal per liter is ontstaan\nals het gehalte zuurstof in de bioreactor 44,2 g m–3 bedraagt.\nDe molaire massa van pyrodruivenzuur bedraagt 88,1 g mol–1.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "inzicht dat per 2 mol C3H4O3 er 5 mol O2 ontstaat",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "per liter omrekening van het gehalte O2 naar de chemische hoeveelheid O2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekening naar de chemische hoeveelheid pyrodruivenzuur die ontstaat",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekening naar de massa in gram pyrodruivenzuur",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\n(6 CO2 + 6 H2O → C6H12O6 + 6 O2\nC6H12O6 + O2 → 2 C3H4O3 + 2 H2O\n6 CO2 + 6 H2O → 2 C3H4O3 + 2 H2O + 5 O2)\nBij de vorming van 2 mol C3H4O3 is netto 5 mol O2 ontstaan.\n44,2 10 ⋅ - 3\nPer liter is er dan = 1,381 10 (mol) ⋅ - 3 O2.\n32,0\n- 3 2 - 4\nDus is er 1,381 10 ⋅ × = 5,525 10 (mol) ⋅ pyrodruivenzuur gevormd.\n5\nDe massa is 5,525 10 ⋅ - 4 × 88,1 = 4,87 10 (g) ⋅ - 2 pyrodruivenzuur.\nOpmerking\nAls een onjuist antwoord op vraag 2 het consequente gevolg is van een\nonjuist antwoord op vraag 1, dit niet aanrekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2023-1-q03",
+      "exam_id": "vwo-scheikunde-2023-1",
+      "question_number": 3,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur"
+      ],
+      "group_title": "Biodiesel uit algen",
+      "intro_text": "De onverzadigde vetzuren die in de triglyceriden van algenolie zijn gebonden,\nhebben enkele structuurkenmerken gemeenschappelijk:\n– De CH=CH-groepen hebben uitsluitend de cis-configuratie.\n– In de koolwaterstofrest bevindt zich een herhalende atoomgroep die\nvereenvoudigd kan worden weergegeven als –(CH=CH–CH2) –.\nEen voorbeeld van een veelvoorkomend vetzuur in algenolie is linolzuur.\nLinolzuur kan worden aangeduid met de verkorte notatie 18:2 ω-6.\nDeze verkorte notatie geeft informatie over:\n– het totaal aantal C-atomen: 18;\n– het aantal C=C-bindingen: 2;\n– het plaatsnummer van de eerste CH=CH-groep vanaf de CH3-groep.\nHet vetzuur DHA in de algenolie heeft als verkorte notatie 22:6 ω-3.",
+      "question_text": "Teken de structuurformule van DHA. Houd hierbij rekening met de\nstereochemie.\nAls er voldoende algen zijn gekweekt, wordt de algenolie uit het mengsel\ngeëxtraheerd. Biodiesel wordt verkregen door de reactie van algenolie met\nmethanol. Deze reactie is hieronder vereenvoudigd weergegeven met de juiste\ncoëfficiënten.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "de zuurgroep en een hoofdketen van 22 koolstofatomen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de eerste C=C-binding tussen C3 en C4, geteld vanaf de CH3-groep",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "zes cis-(CH=CH–CH2)-groepen en de rest van de structuurformule",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2023-1-q04",
+      "exam_id": "vwo-scheikunde-2023-1",
+      "question_number": 4,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur"
+      ],
+      "group_title": "Biodiesel uit algen",
+      "intro_text": "1 triglyceride + 3 methanol → glycerol + 3 vetzuur-methylesters\nalgenolie biodiesel\nBij een proefproductie werd 500 g algenolie en voldoende methanol ingevoerd.\nDe gemiddelde molaire massa van algenolie was 884 g mol–1.\nOp deze wijze werd 0,392 L biodiesel verkregen.\nDe dichtheid van de geproduceerde biodiesel is 0,874·103 kg m–3 met een\ngemiddelde molaire massa van 296 g mol–1.",
+      "question_text": "Bereken het rendement van de vorming van biodiesel.\nGeef de uitkomst in het juiste aantal significante cijfers.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "omrekening van de massa algenolie naar de chemische hoeveelheid biodiesel",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekening naar de massa biodiesel",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekening naar het volume biodiesel",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "berekening van het rendement in %",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "significantie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\nEr is 500 0,5656 (mol) algenolie. Hieruit kan maximaal\n884 =\n0,5656 × 3 = 1,697 (mol) biodiesel worden gevormd.\nDe massa biodiesel is 1,697 × 296 = 5,023 10 (g). ⋅ 2\n5,023 10 ⋅ 2\nHet volume biodiesel is = 5,747 10 (L). ⋅ - 1\n0,874 10 ⋅ 3\n0,392 2\nHet rendement is 5,747 10-× 1 10 = 68,2(%).\n⋅\nof\nVraag Antwoord Scores\nDe massa biodiesel die is gevormd is 0,392 × 0,874 10 ⋅ 3 = 3,426 10 (g). ⋅ 2\n3,426 10 ⋅ 2\nDe chemische hoeveelheid biodiesel is = 1,157 (mol).\n296\n1,157 - 1\nDie is gevormd uit = 3,858 10 (mol) ⋅ algenolie.\n3\nDe massa benodigde algenolie is 3,858 10 ⋅ - 1 × 884 = 3,411 10 (g). ⋅ 2\n3,411 10 ⋅ 2\nHet rendement is × 10 2 = 68,2(%).\n500\n- omrekening van het volume biodiesel naar de massa biodiesel (1p)\n- omrekening naar de chemische hoeveelheid algenolie (1p)\n- omrekening naar de massa algenolie (1p)\n- berekening van het rendement in % (1p)\n- significantie (1p)\nof\nEr is 500 0,5656 (mol) algenolie. Hieruit kan maximaal\n884 =\n0,5656 × 3 = 1,697 (mol) biodiesel worden gevormd.\nDe massa biodiesel die is gevormd is 0,392 × 0,874 10 ⋅ 3 = 3,426 10 (g). ⋅ 2\n3,426 10 ⋅ 2\nDe chemische hoeveelheid biodiesel is = 1,157 (mol).\n296\n1,157 2\nHet rendement is 1,697 × 10 = 68,2(%).\n- omrekening van de massa algenolie naar de chemische hoeveelheid\nbiodiesel 1\n- omrekening van het volume biodiesel naar de massa biodiesel (1p)\n- omrekening naar de chemische hoeveelheid biodiesel (1p)\n- berekening van het rendement in % (1p)\n- significantie (1p)\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2023-1-q05",
+      "exam_id": "vwo-scheikunde-2023-1",
+      "question_number": 5,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "kb"
+      ],
+      "group_title": "Biodiesel uit algen",
+      "intro_text": "Op de uitwerkbijlage is het blokschema van de omzetting van algenolie tot\nbiodiesel onvolledig weergegeven.\nAan een reactor (R1) met daarin het enzym lipase worden de algenolie en een\nondermaat methanol toegevoegd.\nIn een scheidingsruimte (S1) wordt de ontstane glycerol gescheiden van de\noverige stoffen.\nDe omzetting van de algenolie is na één reactor niet volledig. Door om en om\nmeerdere reactoren en scheidingsruimtes te plaatsen, wordt een zo hoog\nmogelijke omzetting bereikt. De ondermaat methanol is zo gekozen dat de\nhoeveelheid methanol na elke reactor te verwaarlozen is.\nIn het uiteindelijke proces werden 10 reactoren en scheidingsruimtes gebruikt.\nIn het blokschema is met één blok de herhaling van reactoren R2 t/m R9 en\nscheidingsruimtes S2 t/m S9 aangegeven.\nIn R10 wordt een overmaat methanol toegevoegd zodat de algenolie volledig\nwordt omgezet tot biodiesel. In S10 wordt ten slotte biodiesel afgescheiden van\nhet mengsel afkomstig uit R10.",
+      "question_text": "Maak op de uitwerkbijlage het blokschema compleet.\n– Teken R10 en S10.\n– Teken de ontbrekende pijlen.\n– Geef bij alle pijlen de ontbrekende stofstromen aan met de volgende\nnummers:\n1 algenolie\n2 biodiesel\n3 glycerol\n4 methanol",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2023-1/worksheet-q05.png",
+      "rubric": [
+        {
+          "criterion": "R10 en S10 getekend en de stofstroom van 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de stofstroom van 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de stofstromen van 3 en 4",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerkingen\n- Als de instroom van 1,2 en/of de uitstroom van 1,2 rondom RS2 t/m RS9\nniet zijn weergegeven, dit niet aanrekenen.\n- Als de instromen van 1 en 4 naar R1 als één stofstroom zijn\nweergegeven, dit niet aanrekenen.\n- Als de uitstroom uit S10 van 3 en 4 als afzonderlijke stromen is\nweergegeven, dit goed rekenen.\nGerolsteiner®",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2023-1-q06",
+      "exam_id": "vwo-scheikunde-2023-1",
+      "question_number": 6,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur"
+      ],
+      "group_title": "Gerolsteiner®",
+      "intro_text": "Gerolsteiner® is een Duits merk koolzuurhoudend mineraalwater uit Gerolstein,\neen kleine stad in de Eifel. In de ondergrond van Gerolstein bevindt zich het\ngesteente dolomiet. Dolomiet reageert met opgelost koolstofdioxide dat\nafkomstig is uit neerslag of uit dieper gelegen aardlagen.\nIn figuur 1 is schematisch weergegeven hoe koolzuurhoudende neerslag in\ncontact komt met dolomiet, waardoor Gerolsteiner® mineraalwater wordt\ngevormd.\nfiguur 1\nneerslag + CO2\nneerslag + CO2\naard-\noppervlak\ndolomiet: bron H2O + CO2\nCax Mg(1-x) CO3 He\nMg2\nHCO3\nCa2\nH2O\nHe\naard-\nCO2\nmantel\nDe waarde van x in de verhoudingsformule van dolomiet ligt tussen nul en een.",
+      "question_text": "Geef met behulp van figuur 1 de vergelijking van de reactie van dolomiet met\nopgelost koolstofdioxide.\nIn het mineraalwater is ook een beetje helium opgelost. Het helium blijkt zowel\nuit 3He als uit 4He te bestaan. De verhouding tussen de heliumisotopen hangt\naf van de herkomst van het helium.\nDit gegeven hebben onderzoekers gebruikt om te bepalen of het opgeloste\nCO2 in Gerolsteiner® mineraalwater uitsluitend afkomstig is uit neerslag of ook\nuit dieper gelegen aardlagen.\n4He ontstaat door het radioactief verval van 238U. Bij dit radioactief verval\nontstaat nog één ander deeltje.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2023-1/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "links van de pijl H2O + CO2 en rechts van de pijl HCO3 –",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "links van pijl CaxMg(1–x)CO3 en rechts van de pijl Ca2+ en Mg2+",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de elementbalans in een vergelijking met uitsluitend de juiste formules",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "CaxMg(1–x)CO3 + H2O + CO2 → x Ca2+ + (1–x) Mg2+ + 2 HCO3 –\nOpmerking\nHet volgende antwoord goed rekenen:\nCaxMg(1–x)CO3 + H2CO3 → x Ca2+ + (1–x) Mg2+ + 2 HCO3 –\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2023-1-q07",
+      "exam_id": "vwo-scheikunde-2023-1",
+      "question_number": 7,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [],
+      "group_title": "Gerolsteiner®",
+      "intro_text": null,
+      "question_text": "Geef het symbool en het aantal neutronen van dit deeltje.\nNoteer je antwoord als volgt:\nsymbool:...\naantal neutronen:...",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "symbool: Th",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "aantal neutronen: 144",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2023-1-q08",
+      "exam_id": "vwo-scheikunde-2023-1",
+      "question_number": 8,
+      "subject": "Scheikunde",
+      "topic": "Analytische Chemie",
+      "subtopics": [
+        "spectrometrie",
+        "analyse"
+      ],
+      "group_title": "Gerolsteiner®",
+      "intro_text": "Na afscheiding van het helium van de overige gassen kan de verhouding\n3 He\n4 He worden bepaald met behulp van een analysetechniek.",
+      "question_text": "Geef de analysetechniek die geschikt is voor het bepalen van de\n3 He\nverhouding 4 He.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "massaspectrometrie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "massaspectrometrie",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2023-1-q09",
+      "exam_id": "vwo-scheikunde-2023-1",
+      "question_number": 9,
+      "subject": "Scheikunde",
+      "topic": "Reactiesnelheid & Evenwicht",
+      "subtopics": [
+        "k"
+      ],
+      "group_title": "Gerolsteiner®",
+      "intro_text": "3 He\nIn neerslag komt de verhouding He overeen met het voorkomen in de natuur.\n4\nIn de dieper gelegen aardlagen is die verhouding hoger.\nDe onderzoekers hebben vastgesteld dat de concentratie 4He in Gerolsteiner®\novereenkomt met 4 · 10–6 M.\nDe concentratie 3He in Gerolsteiner® is 3 · 10–11 M.",
+      "question_text": "Leg uit met behulp van een berekening of de gevonden concentraties erop\nwijzen dat de opgeloste gassen in Gerolsteiner® uitsluitend afkomstig zijn uit\nneerslag of ook uit dieper gelegen aardlagen.\nGebruik Binas-tabel 25A of ScienceData-tabel 1.11.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "berekening van de verhouding bij Gerolsteiner®",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de waarde bij natuurlijk voorkomen en conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n3 He 3 10 ⋅ - 11\n- In Gerolsteiner® is de verhouding = = 7,5 10. ⋅ - 6\n4 He 4 10 ⋅ - 6\n3 He 0,00014\nDe verhouding bij natuurlijk voorkomen is = = 1,4 10. ⋅ - 6\n4 He 10 2\nIn Gerolsteiner® is de verhouding hoger, wat wijst op (gedeeltelijke)\nherkomst uit dieper gelegen aardlagen.\n3 He 3 10 ⋅ - 11\n- In Gerolsteiner® is de verhouding = = 7,5 10. ⋅ - 6\n4 He 4 10 ⋅ - 6\nDat betekent dat er ongeveer 8 10 (%) ⋅ - 4 3He voorkomt.\nHet natuurlijk voorkomen van 3He is 0,00014%.\nIn Gerolsteiner® is het percentage 3He hoger / de verhouding hoger, wat\nwijst op (gedeeltelijke) herkomst uit dieper gelegen aardlagen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2023-1-q10",
+      "exam_id": "vwo-scheikunde-2023-1",
+      "question_number": 10,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "kb"
+      ],
+      "group_title": "Gerolsteiner®",
+      "intro_text": "De oplosbaarheid van CO2 in water is 2,3 g L-1 (T = 283 K, p=p0).\nCO2 is daarmee ruim 30 keer beter oplosbaar dan O2 onder dezelfde\nomstandigheden. Dit wordt onder andere veroorzaakt door elektrostatische\ninteracties. Deze interacties treden op tussen moleculen CO2 en H2O maar niet\ntussen moleculen O2 en H2O.",
+      "question_text": "Voer de volgende opdrachten uit:\n– Teken de lewisstructuren van CO2 en H2O. Geef hierbij de juiste\nbindingshoeken weer.\n– Geef partiële ladingen aan.\n– Geef in de tekening met een stippellijn een elektrostatische interactie aan\ntussen beide moleculen.\nDe koolzuurhoudende variant van Gerolsteiner® mineraalwater heet\nGerolsteiner® Sprudel en is vergelijkbaar met SPA® Intense (ook wel bekend\nals SPA® Rood).\nIn de tabel zijn enkele gegevens van Gerolsteiner® Sprudel en SPA® Intense\ngegeven.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "de lewisstructuren met bindingshoeken",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de partiële ladingen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de interactie(s) consequent aangegeven",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2023-1-q11",
+      "exam_id": "vwo-scheikunde-2023-1",
+      "question_number": 11,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "ph",
+        "kz"
+      ],
+      "group_title": "Gerolsteiner®",
+      "intro_text": "tabel\ngehalte in Gerolsteiner® Sprudel gehalte in SPA® Intense\n(mg L-1) (mg L-1)\nHCO3 - 1816 18\nH2CO3 8,3 8,2\nIn koolzuurhoudend water stelt zich onder andere evenwicht 1 in.\nH2CO3 (aq) + H2O (l) H3O (aq) + HCO3 (aq) (evenwicht 1)\nDe pH van Gerolsteiner® Sprudel is 5,95. De pH van SPA® Intense is 3,95.",
+      "question_text": "Verklaar met behulp van de tabel dat de pH van Gerolsteiner® Sprudel hoger is\ndan de pH van SPA® Intense. Gebruik hierbij de Kz van H2CO3.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2023-1/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "K = 3 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de [HCO3 −] is hoger (in Gerolsteiner® Sprudel dan in SPA® Intense) terwijl in beide soorten de [H2CO3] vrijwel gelijk is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "redenering met Kz dat de [H3O+] lager is",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nIn Gerolsteiner® Sprudel is de [HCO3 -] hoger dan in SPA® Intense.\nIn beide soorten is [H2CO3] vrijwel gelijk.\n[HCO ][H O ] - +\nDe Kz van H2CO3 is K = 3 3. Om dezelfde waarde van de\nz [H CO ]\n2 3\nconcentratiebreuk te behouden, moet in Gerolsteiner® Sprudel de [H3O+]\nlager zijn.\n[HCO ][H O ] - +\nz [H CO ]\n2 3\nIndien een antwoord als het volgende is gegeven: 2\nIn Gerolsteiner® Sprudel is de [HCO3 -] hoger dan in SPA® Intense.\nIn beide soorten is [H2CO3] vrijwel gelijk. Hierdoor ligt evenwicht 1 meer\nnaar links waardoor de [H3O+] lager is (en de pH dus hoger is).\nVraag Antwoord Scores\nGlyfosaat\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 11 moet de volgende opmerking worden toegevoegd: Opmerking Het volgende antwoord goed rekenen: In Gerolsteiner® Sprudel is rechts van de pijl de [HCO3 -] hoger dan in SPA® Intense. In beide soorten is [H2CO3] vrijwel gelijk. Omdat de waarde van Kz gelijk is in beide gevallen, moet rechts van de pijl [H3O+] lager zijn (en de pH dus hoger). en Op pagina 17,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2023-1-q12",
+      "exam_id": "vwo-scheikunde-2023-1",
+      "question_number": 12,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "ph",
+        "kz"
+      ],
+      "group_title": "Glyfosaat",
+      "intro_text": "Glyfosaat (H2Glyf) wordt wereldwijd op grote schaal gebruikt als\nonkruidverdelgingsmiddel. In water komt glyfosaat vooral voor in de vorm van\nGlyf 2- en HGlyf -.\nDe Kz van HGlyf - bedraagt 2,5 · 10-6.",
+      "question_text": "Bereken hoeveel procent van glyfosaat aanwezig is als HGlyf - bij\npH = 7,00. Neem aan dat alleen HGlyf - en Glyf 2- aanwezig zijn.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "berekening van de [H3O+]",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de evenwichtsvoorwaarde, eventueel reeds gedeeltelijk ingevuld",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "uitwerken van de berekening tot −= 25 (eventueel impliciet)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "rest van de berekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\n[H O ] = 10 + - 7,00 = 1,00 10 (mol L ). ⋅ - 7 - 1\n3\n[Glyf 2 - ][H O ] + [Glyf 2 - ] K\nK = 3 of -= z\nz [HGlyf ] - [HGlyf ] [H O ] +\n3\n[Glyf 2 - ] 2,5 10 ⋅ - 6\nDe verhouding = 7 = 25.\n[HGlyf ] - 1,00 10 ⋅ -\n1 2\nHet percentage HGlyf– is 1 × 10 = 3,8(%).\n25 +\n[Glyf 2 - ]\n[HGlyf ]",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2023-1-q13",
+      "exam_id": "vwo-scheikunde-2023-1",
+      "question_number": 13,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "structuurformule"
+      ],
+      "group_title": "Glyfosaat",
+      "intro_text": "Het Glyf 2- blokkeert het enzym EPSPS in planten. Dit enzym speelt een\nbelangrijke rol bij de aanmaak van aromatische aminozuren. EPSPS\nkatalyseert de omzetting die is weergegeven in figuur 1.\nfiguur 1\nO O O O\nC enzym C\nO CH2\nEPSPS CH2\nO P C O O\nO O C C O\nP OH O X P O C\nO O O\nO OH O OH O\nS3P PEP EPSP\nBij deze omzetting ontstaat ook het deeltje X.",
+      "question_text": "Geef de formule van het deeltje X.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2023-1/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "HPO4 2−",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "HPO4 2-\nOpmerking\nEen juiste structuurformule goed rekenen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2023-1-q14",
+      "exam_id": "vwo-scheikunde-2023-1",
+      "question_number": 14,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "kz"
+      ],
+      "group_title": "Glyfosaat",
+      "intro_text": "In het mechanisme van de omzetting uit figuur 1 neemt een koolstofatoom in\nhet deeltje PEP eerst een H+-ion op. Het gevormde deeltje PEP-H+ heeft sterke\novereenkomsten met het deeltje Glyf 2- wat\nbetreft ladingsverdeling. De structuurformule O H H O\nvan Glyf 2- is hiernaast weergegeven. P N C\nO CH2 CH2 O\nIn de structuur van het deeltje PEP-H+ heeft O\néén C-atoom geen volledig oktet. Glyf 2",
+      "question_text": "Teken een mogelijke structuurformule van PEP-H+.\nDe binding van glyfosaat aan EPSPS is onomkeerbaar, waardoor de aanmaak\nvan aromatische aminozuren geheel tot stilstand komt.\nOnderzoekers hebben een bacterie ontdekt die glyfosaat-resistent is.\nDe resistentie wordt veroorzaakt door een mutatie in de genetische code voor\nhet enzym EPSPS. Het werkzame enzym dat in de bacterie aanwezig is, wordt\naangeduid als CP4. In CP4 is op positie 100 een alanine-eenheid aanwezig,\nwaar in EPSPS een glycine-eenheid aanwezig is.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2023-1/fig-p07-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "het extra H-atoom aan het juiste C-atoom gebonden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de positieve lading consequent geplaatst en de rest van de structuurformule",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nOpmerking\nHet volgende antwoord goed rekenen:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2023-1-q15",
+      "exam_id": "vwo-scheikunde-2023-1",
+      "question_number": 15,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "base",
+        "kb"
+      ],
+      "group_title": "Glyfosaat",
+      "intro_text": null,
+      "question_text": "Geef op de uitwerkbijlage de symbolen van het basenpaar waarin de\ngenetische code voor CP4 verschilt van EPSPS.\nGebruik Binas-tabel 71G of ScienceData-tabel 16.9.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-scheikunde-2023-1/worksheet-q15.png",
+      "rubric": [
+        {
+          "criterion": "de basen op de coderende streng van zowel CP4 als EPSPS",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de basen op de matrijsstreng consequent",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nCP4 EPSPS\nbase op de coderende streng C G\nbase op de matrijsstreng G C\nOpmerking\nAls de kandidaat de juiste codons heeft genoteerd, dit goed rekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2023-1-q16",
+      "exam_id": "vwo-scheikunde-2023-1",
+      "question_number": 16,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "base"
+      ],
+      "group_title": "Glyfosaat",
+      "intro_text": "Om de wereldvoedselopbrengst te verhogen zijn veel gewassen tegenwoordig\ngenetisch gemodificeerd, zodat met glyfosaat uitsluitend het onkruid wordt\nbestreden. Per jaar wordt ruim 650.000 ton glyfosaat geproduceerd.\nHet DEA-proces staat bekend als het meest ‘groene’ van de verschillende\nproductiemethoden.\nDit proces start met de omzetting van DEA met natronloog tot DSIDA.\nDeze reactie is weergegeven in figuur 2. DSIDA is een zout dat bestaat uit\nNa+-ionen en C4H5NO4 2–-ionen.\nfiguur 2\nH H H H O H H O\nHO C C N C C OH 2 OH C C N C C 4 H2\nH H H H H O H H H O\nDEA negatief ion van DSIDA",
+      "question_text": "Leg uit, aan de hand van formules uit figuur 2, of de omzetting van DEA tot\nDSIDA een zuur-basereactie is of een redoxreactie.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "relevante deeltjes genoemd, waaruit blijkt dat er elektronen zijn overgedragen / waaruit blijkt dat er geen H+-ionen zijn overgedragen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- Uit OH- wordt H2 gevormd. Dit kan alleen als er elektronen worden\nuitgewisseld, dus is het een redoxreactie.\n- Het OH- wordt niet omgezet tot H2O/water. Het is dus geen zuur-base\nreactie, maar een redoxreactie.\n- Het OH- wordt niet omgezet tot O2–/oxide. Het is dus geen zuur-base\nreactie, maar een redoxreactie.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2023-1-q17",
+      "exam_id": "vwo-scheikunde-2023-1",
+      "question_number": 17,
+      "subject": "Scheikunde",
+      "topic": "Redox & Elektrochemie",
+      "subtopics": [
+        "batterij"
+      ],
+      "group_title": "Glyfosaat",
+      "intro_text": "In een fabriek wordt glyfosaat geproduceerd in batches. Per batch wordt\n8,3 · 103 kg DSIDA gevormd uit DEA.\nDe omzetting van DEA tot DSIDA heeft een rendement van 86,4%.",
+      "question_text": "Bereken de massa in kilogram natriumhydroxide die moet worden gebruikt\nper batch.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "de molaire massa’s van DSIDA en natriumhydroxide",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekening van de massa DSIDA naar de chemische hoeveelheid DSIDA",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekening naar de massa NaOH die nodig is volgens figuur 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekening met het rendement naar de massa in kg NaOH",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste berekening zijn:\n8,3 10 × 3  10 3\nEr wordt = 4,69 10 (mol) × 4 DSIDA geproduceerd.\n177\nVolgens figuur 2 is hiervoor 4,69 10 × 4  2 = 9,38 10 (mol) × 4 NaOH nodig.\nDit heeft een massa van 9,38 10 × 4  40,0 10  - 3 = 3,75 10 (kg). × 3\nRekening houdend met het rendement is er dus\n10 2\n3,75 10 × 3  = 4,3 10 (kg) × 3 NaOH nodig.\n86,4\nof\n8,3 10 × 3  10 3\nEr wordt = 4,69 10 (mol) × 4 DSIDA geproduceerd.\n177\nVolgens figuur 2 is hiervoor 4,69 10 × 4  2 = 9,38 10 (mol) × 4 NaOH nodig.\nRekening houdend met het rendement is dat\n10 2\n9,38 10 × 4  = 1,09 10 (mol) × 5 NaOH.\n86,4\nDit heeft een massa van 1,09 10 × 5  40,0 10  - 3 = 4,3 10 (kg). × 3\n- de molaire massa’s van DSIDA en natriumhydroxide (1p)\n- omrekening van de massa DSIDA naar de chemische hoeveelheid\nDSIDA 1\n- omrekening met het rendement naar de chemische hoeveelheid NaOH (1p)\n- omrekening naar de massa in kg NaOH (1p)\nVraag Antwoord Scores\nLithium-luchtbatterij",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2023-1-q18",
+      "exam_id": "vwo-scheikunde-2023-1",
+      "question_number": 18,
+      "subject": "Scheikunde",
+      "topic": "Redox & Elektrochemie",
+      "subtopics": [
+        "oxidator",
+        "reductor",
+        "batterij"
+      ],
+      "group_title": "Lithium-luchtbatterij",
+      "intro_text": "Om in een batterij zoveel mogelijk lading op te slaan in zo weinig mogelijk\nmassa, worden batterijen ontworpen waarin zuurstof uit de lucht als\noxidator optreedt. In zo’n batterij is dan alleen de reductor opgeslagen.\nDe eigenschappen van de reductor bepalen dan in hoge mate de\nladingsdichtheid. Ladingsdichtheid is gedefinieerd als de hoeveelheid\nlading per massa-eenheid. De aluminium-luchtbatterij is bijvoorbeeld al\nverkrijgbaar en veel onderzoek wordt verricht aan de lithium-luchtbatterij.",
+      "question_text": "Leid met behulp van een berekening af welke van deze twee batterijen de\nhoogste ladingsdichtheid heeft.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "berekening van de ladingsdichtheid van een van beide metalen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "vergelijking met de andere berekende waarde en conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- 1 mol lithium levert 1 mol elektronen. De ladingsdichtheid van lithium\n1\nis dus 6,94 = 0,144 (mol elektronen per gram). 1 mol aluminium levert\n3\n3 mol elektronen. De ladingsdichtheid van aluminium is 26,98 = 0,111\n(mol elektronen per gram). Lithium heeft dus de hoogste\nladingsdichtheid.\n1 3\n- 6,94 is groter dan 26,98, dus lithium heeft de hoogste\nladingsdichtheid.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2023-1-q19",
+      "exam_id": "vwo-scheikunde-2023-1",
+      "question_number": 19,
+      "subject": "Scheikunde",
+      "topic": "Redox & Elektrochemie",
+      "subtopics": [
+        "reductor",
+        "halfreactie",
+        "elektrode"
+      ],
+      "group_title": "Lithium-luchtbatterij",
+      "intro_text": "In figuur 1 is een lithium-luchtbatterij figuur 1\nschematisch weergegeven.\nIn deze opgave worden eerst de\nelektroden en dan het membraan behuizing Li O2\nbesproken.\nmembraan poreuze elektrode\nI de elektroden\nOp het grensvlak van het lithium en het membraan verloopt bij stroomlevering\nhalfreactie 1.\nLi → Li+ + e– (halfreactie 1)",
+      "question_text": "Leg uit of de lithiumelektrode bij stroomlevering de positieve of de negatieve\nelektrode is.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-scheikunde-2023-1/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "in halfreactie 1 ontstaan elektronen / reageert lithium als reductor",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nIn halfreactie 1 ontstaan elektronen / reageert lithium als reductor. De\nlithiumelektrode is dus de negatieve elektrode.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2023-1-q20",
+      "exam_id": "vwo-scheikunde-2023-1",
+      "question_number": 20,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "polymeer",
+        "eiwit",
+        "peptide"
+      ],
+      "group_title": "Lithium-luchtbatterij",
+      "intro_text": "Een onderzoeksgroep heeft voor de poreuze elektrode een elektrode-materiaal\nontwikkeld op basis van een polymeer. In het materiaal zijn katalysatordeeltjes\naanwezig, die de omzetting van zuurstof katalyseren.\nBij deze omzetting wordt onder andere het O2 –-ion gevormd.\nDit ion is erg reactief en tast organische oplosmiddelen en membranen aan.\nEen van beide atomen in het O2 –-ion voldoet niet aan de oktetregel.",
+      "question_text": "Voer de volgende opdrachten uit:\n– Teken een grensstructuur van het O2 –-ion. Geef hierbij (de) formele\nlading(en) aan.\n– Leg uit waarom het O2 –-ion zo reactief is.\nDe katalysator die door de onderzoeksgroep werd gebruikt, is erg duur en door\nde vele bijreacties raakte het elektrodemateriaal snel beschadigd.\nEen andere onderzoeksgroep heeft een elektrodemateriaal ontwikkeld op basis\nvan een eiwit. Dit materiaal bleek de genoemde nadelen minder te vertonen.\nDe eerste stappen in de productie van dit materiaal waren globaal als volgt:\n– Het DNA van een virus wordt gemodificeerd.\n– Het virus produceert een eiwit.\n– Aan een oplossing van dit eiwit wordt in licht basisch milieu een oplossing\nmet daarin Mn2+-ionen toegevoegd.\nDe Mn2+-ionen binden aan de peptideketens door middel van ion-bindingen.\nDe onderzoekers hebben de genetische code voor het eiwit veranderd met als\ndoel dat de peptideketens meer Mn2+-ionen konden binden.\nHieronder zijn met behulp van de 1-lettersymbolen van aminozuren de\nvolgordes weergegeven van de aminozuureenheden in een deel van het\noorspronkelijke eiwit en in een deel van het genetisch gemodificeerde eiwit.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "de grensstructuur",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "het O2 –-ion is een radicaal want het heeft een ongepaard elektron / want het heeft een oneven aantal elektronen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nHet O2 –-ion is een radicaal want het heeft een ongepaard elektron / want het\nheeft een oneven aantal elektronen. Radicalen zijn zeer reactief.\nOpmerking\nDe volgende grensstructuur goed rekenen:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2023-1-q21",
+      "exam_id": "vwo-scheikunde-2023-1",
+      "question_number": 21,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "zuur",
+        "ph"
+      ],
+      "group_title": "Lithium-luchtbatterij",
+      "intro_text": "peptideketen A ~ADVYESALPDPAKAAFN~\npeptideketen B ~ADVYESALPDPAEAAFE~",
+      "question_text": "Leg uit welke peptideketen bij hogere pH het meest Mn2+-ionen kan binden:\npeptideketen A of peptideketen B.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "een relevant verschil tussen beide peptideketens",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "inzicht dat bij hogere pH negatieve ladingen ontstaan in de restgroepen van zure aminozuureenheden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- Het verschil tussen beide peptideketens is dat er in peptideketen B twee\neenheden glutaminezuur meer aanwezig zijn. De eenheden\nglutaminezuur bevatten een zure restgroep (terwijl in peptideketen A op\ndie plaatsen een basische en een neutrale restgroep aanwezig zijn).\nDeze restgroepen kunnen bij hogere pH een H+ afgeven en daarmee\nmeer negatieve ladingen vormen op peptideketen B (dan op A).\nPeptideketen B kan hierdoor meer positieve ionen / meer Mn2+-ionen\nbinden.\n- Het doel van de modificatie was om meer positieve ionen / meer\nMn2+-ionen te binden. Dat houdt in dat er op de peptideketen meer\nnegatieve lading aanwezig moet zijn. Negatief geladen groepen kunnen\nontstaan uit zure restgroepen van aminozuureenheden / uit restgroepen\ndie een H+-ion afstaan. In peptideketen A zijn aminozuureenheden\naanwezig met een basische (K) en een neutrale (N) zijgroep. In\npeptideketen B zijn die vervangen door (twee) aminozuureenheden met\neen zure restgroep.\nBij hogere pH kan peptideketen B hierdoor meer positieve ionen / meer\nMn2+ binden.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2023-1-q22",
+      "exam_id": "vwo-scheikunde-2023-1",
+      "question_number": 22,
+      "subject": "Scheikunde",
+      "topic": "Koolstofchemie",
+      "subtopics": [
+        "polymeer",
+        "additie"
+      ],
+      "group_title": "Lithium-luchtbatterij",
+      "intro_text": "II het membraan\nHet membraan in de lithium-luchtbatterij is een composiet die CH2 CH3\nbestaat uit een polymeer en een zogeheten ionische vloeistof. N\nEen ionische vloeistof is een zout dat bij kamertemperatuur\nvloeibaar is. Hiernaast is een van de aanwezige ionen van het N CH3\ngebruikte zout weergegeven. De lading van het ion is hierbij\nweggelaten.",
+      "question_text": "Leid af wat de lading is van dit ion.\nAls polymeer voor het membraan gebruikten de onderzoekers het copolymeer\nPVDF-HFP. Dit copolymeer is door polyadditie ontstaan uit 1,1-difluoretheen en\nhexafluorpropeen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "het ion bevat een N-atoom met vier atoombindingen / vier bindende elektronenparen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "consequente conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nHet ion bevat een N-atoom met vier atoombindingen / vier bindende\nelektronenparen. Dit atoom heeft een formele lading van 1+. (De aanwezige\nC- en H-atomen hebben geen formele lading.) Het ion heeft dus ook de\nlading 1+.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2023-1-q23",
+      "exam_id": "vwo-scheikunde-2023-1",
+      "question_number": 23,
+      "subject": "Scheikunde",
+      "topic": "Redox & Elektrochemie",
+      "subtopics": [
+        "batterij"
+      ],
+      "group_title": "Lithium-luchtbatterij",
+      "intro_text": null,
+      "question_text": "Teken de structuurformule van een gedeelte van een molecuul PVDF-HFP.\nDit gedeelte moet komen uit het midden van het molecuul en moet bestaan uit\néén eenheid van beide monomeren.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "een hoofdketen van vier C-atomen verbonden door C–C-bindingen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de zijgroep ~CF3 en de overige F-atomen op de juiste posities",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "de uiteinden weergegeven, bijvoorbeeld met ~ en de rest van de structuurformule",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2023-1-q24",
+      "exam_id": "vwo-scheikunde-2023-1",
+      "question_number": 24,
+      "subject": "Scheikunde",
+      "topic": "Redox & Elektrochemie",
+      "subtopics": [
+        "batterij"
+      ],
+      "group_title": "Lithium-luchtbatterij",
+      "intro_text": "Het lithium in de batterij mag niet in contact komen met lucht of water.\nHet membraan moet daarom heel precies in vorm worden gebracht.\nEen materiaal kan op twee manieren in vorm worden gebracht:\n1 door het te smelten, waarna het in een mal kan worden gespoten;\n2 door bewerkingen, zoals snijden en slijpen.",
+      "question_text": "Leg uit of het copolymeer PVDF-HFP in de juiste vorm kan worden gebracht\ndoor het materiaal te smelten, waarna het in een mal kan worden gespoten.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "het copolymeer heeft geen reactieve zijgroepen / kan geen crosslinks vormen / is een ketenpolymeer",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "het materiaal is dus een thermoplast en conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nHet copolymeer heeft geen reactieve zijgroepen / kan geen crosslinks\nvormen / is een ketenpolymeer. Het is dus een thermoplast, zodat het door\nspuitgieten in vorm kan worden gebracht.\nVraag Antwoord Scores\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 24 moet Een voorbeeld van een juist antwoord is: Het copolymeer heeft geen reactieve zijgroepen / kan geen crosslinks vormen / is een ketenpolymeer. Het is dus een thermoplast, zodat het door spuitgieten in vorm kan worden gebracht. • het copolymeer heeft geen reactieve zijgroepen / kan geen crosslinks vormen / is een ketenpolymeer 1 • het materiaal is dus een thermoplast en conclusie 1 vervangen worden door VW-1028-a-23-1-c-A Een voorbeeld van een juist antwoord is: Het copolymeer heeft geen reactieve zijgroepen / kan geen crosslinks vormen / is een ketenpolymeer. Het is dus een the",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-scheikunde-2023-1-q25",
+      "exam_id": "vwo-scheikunde-2023-1",
+      "question_number": 25,
+      "subject": "Scheikunde",
+      "topic": "Zuren & Basen",
+      "subtopics": [
+        "base",
+        "ph",
+        "kz"
+      ],
+      "group_title": "Lithium-luchtbatterij",
+      "intro_text": "De totaalvergelijking van de omzettingen die verlopen in de lithium-luchtbatterij\nis hieronder weergegeven.\n2 Li + O2 → Li2O2\nOmdat de lithium-luchtbatterij oplaadbaar is, kan deze batterij worden gebruikt\nin bijvoorbeeld een auto. Het nuttig rendement bij de omzetting van chemische\nenergie naar bewegingsenergie is hierbij 70%. De rest van de energie gaat\nverloren aan warmteontwikkeling en wrijving. De onderzoekers hebben een\nlithium-luchtbatterij gemaakt die 45 g lithium bevatte. De vormingswarmte van\nLi2O2 is –6,43 · 105 J mol–1.",
+      "question_text": "Bereken de maximale nuttige energie in joule die door deze lithium-luchtbatterij\nkan worden geleverd.\nGeef de uitkomst in het juiste aantal significante cijfers.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "omrekening van de gegeven massa lithium naar de chemische hoeveelheid Li2O2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekening naar de maximale chemische energie",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "omrekening naar de maximale bewegingsenergie in joule",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "significantie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\nEr is dan 45 6,48 (mol) lithium, waaruit 6,48 = 3,24 (mol) Li2O2 wordt\n6,94 = 2\ngevormd.\nDe maximale chemische energie is 3,24 × 6,43 ⋅ 1 0 5 = 2,08 10 (J ⋅ 6 ).\n6 70 6\nDe maximale nuttige energie 2,0 8 10 × ⋅ 2 = 1,5 ⋅ 10 (J).\n10\nOpmerkingen\n- De uitkomst –1,5·106 (J) goed rekenen.\n- Als de kandidaat bij vraag 18 en bij vraag 25 dezelfde onjuiste molaire\nmassa van lithium heeft gebruikt, dit hier niet aanrekenen.\n5 Aanleveren scores\nVerwerk de scores van de alfabetisch eerste vijf kandidaten per examinator in de\napplicatie Wolf. Cito gebruikt deze gegevens voor de analyse van de examens.\nOm de gegevens voor dit doel met Cito uit te wisselen dient u ze uiterlijk op 1 juni te\naccorderen.\nOok na 1 juni kunt u nog tot en met 13 juni gegevens voor Cito accorderen. Deze\ngegevens worden niet meer meegenomen in de hierboven genoemde analyses, maar\nworden wel meegenomen bij het genereren van de groepsrapportage.\nNa accordering voor Cito kunt u in Wolf de gegevens nog wijzigen om ze vervolgens vrij\nte geven voor het overleg met de externe corrector. Deze optie is relevant als u Wolf\nook gebruikt voor uitwisseling van de gegevens met de externe corrector.\ntweede tijdvak\nOok in het tweede tijdvak wordt de normering mede gebaseerd op door kandidaten\nbehaalde scores. Wissel te zijner tijd ook voor al uw tweede-tijdvak-kandidaten de\nscores uit met Cito via Wolf. Dit geldt niet voor de aangewezen vakken.\n6 Bronvermeldingen\nAlle figuren: Stichting Cito Instituut voor Toetsontwikkeling, 2023\neinde \naanvulling op het correctievoorschrift 2023-1\nscheikunde vwo\nCentraal examen vwo\nTijdvak 1\nCorrectievoorschrift\nAan de secretarissen van het eindexamen van de scholen voor vwo,\nBij het centraal examen scheikunde vwo:\nOp pagina 11, bij vraag 11 moet de volgende opmerking worden toegevoegd:\nOpmerking\nHet volgende antwoord goed rekenen:\nIn Gerolsteiner® Sprudel is rechts van de pijl de [HCO3 -] hoger dan in SPA® Intense.\nIn beide soorten is [H2CO3] vrijwel gelijk.\nOmdat de waarde van Kz gelijk is in beide gevallen, moet rechts van de pijl [H3O+] lager\nzijn (en de pH dus hoger).\nen\nOp pagina 17, bij vraag 24 moet\nEen voorbeeld van een juist antwoord is:\nHet copolymeer heeft geen reactieve zijgroepen / kan geen crosslinks\nvormen / is een ketenpolymeer. Het is dus een thermoplast, zodat het door\nspuitgieten in vorm kan worden gebracht.\n- het copolymeer heeft geen reactieve zijgroepen / kan geen crosslinks\nvormen / is een ketenpolymeer 1\n- het materiaal is dus een thermoplast en conclusie (1p)\nvervangen worden door\nEen voorbeeld van een juist antwoord is:\nHet copolymeer heeft geen reactieve zijgroepen / kan geen crosslinks vormen /\nis een ketenpolymeer. Het is dus een thermoplast, zodat het door spuitgieten\nin vorm kan worden gebracht.\n- het copolymeer heeft geen reactieve zijgroepen / kan geen crosslinks\nvormen / is een ketenpolymeer 1\n- consequente conclusie (1p)\nOpmerking\nAls een onjuist antwoord op vraag 24 het consequente gevolg is van een onjuist\nantwoord op vraag 23, dit niet aanrekenen.\nIk verzoek u dit bericht door te geven aan de correctoren scheikunde vwo.\nNamens het College voor Toetsen en Examens,\ndrs. J.H. van der Vegt,\nvoorzitter",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q11: bij vraag 11 moet de volgende opmerking worden toegevoegd: Opmerking Het volgende antwoord goed rekenen: In Gerolsteiner® Sprudel is rechts ",
+    "aanvulling aanvulling.pdf q24: bij vraag 24 moet Een voorbeeld van een juist antwoord is: Het copolymeer heeft geen reactieve zijgroepen / kan geen crosslinks vormen / is "
+  ]
+}
