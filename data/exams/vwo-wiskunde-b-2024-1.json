@@ -18,8 +18,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Grafiek aflezen",
+        "Bewijzen & Afleiden"
       ],
       "group_title": "Stijgend en horizontaal",
       "intro_text": "De functie f wordt gegeven door f x ( ) = x 5 - 3 x x.\nIn figuur 1 is de grafiek van f weergegeven.\nfiguur 1\nOp de grafiek ligt het punt A(1, - 2).",
@@ -63,7 +63,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "grafiek"
+        "Berekenen",
+        "Grafiek"
       ],
       "group_title": "Stijgend en horizontaal",
       "intro_text": "Het lijnstuk PQ is horizontaal en heeft lengte 1 2.\nDe eindpunten P en Q van dit lijnstuk liggen op de grafiek van f.\nZie figuur 2.\nfiguur 2",
@@ -111,8 +112,9 @@
       "subject": "Wiskunde B",
       "topic": "Integraalrekening",
       "subtopics": [
-        "primitieve",
-        "oppervlakte"
+        "Berekenen",
+        "Algebraïsch / Exact",
+        "Integraal & Oppervlakte"
       ],
       "group_title": "Wachttijden",
       "intro_text": "Een wachttijd is de tijd die je op een dienst moet wachten. Denk hierbij\nbijvoorbeeld aan de tijd die nodig is om een medewerker van een\nklantenservice aan de telefoon te krijgen of de tijd die nodig is voordat je\nwordt geholpen bij de bakker.\nIn 1909 ontwikkelde de Deense wiskundige Agner Erlang een wiskundig\nmodel om te berekenen in hoeveel procent van de gevallen bepaalde\nwachttijden voorkomen. Dit percentage komt overeen met de oppervlakte\nonder een grafiek.\nIn deze opgave gaan we uit van een dienst waarbij het volgende model\nvan Erlang hoort:\n- 1 t\nf t ( ) = 50e 2 met t  0\nHierbij is t de tijd in minuten.\nStel dat je wilt weten in hoeveel procent van de gevallen de wachttijd\ntussen 3 en 4 minuten ligt. Je bepaalt dan de oppervlakte van het gebied\ndat wordt ingesloten door de grafiek van f, de t as en de lijnen met\nvergelijking t = 3 en t = 4. Deze oppervlakte blijkt (afgerond) 8,8 te zijn.\nDit wil zeggen dat in 8,8% van alle gevallen de wachttijd tussen 3 en 4\nminuten ligt. Zie de figuur.\nfiguur",
@@ -155,7 +157,8 @@
       "subject": "Wiskunde B",
       "topic": "Integraalrekening",
       "subtopics": [
-        "primitieve"
+        "Bewijzen & Afleiden",
+        "Integraal & Oppervlakte"
       ],
       "group_title": "Wachttijden",
       "intro_text": " 1 1 ",
@@ -195,7 +198,10 @@
       "question_number": 5,
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
-      "subtopics": [],
+      "subtopics": [
+        "Berekenen",
+        "Algebraïsch / Exact"
+      ],
       "group_title": "Wachttijden",
       "intro_text": null,
       "question_text": "Bereken algebraïsch de gemiddelde wachttijd in minuten voor de situatie\n- 1 t\nmet f t ( ) = 50e 2. Geef je eindantwoord als geheel getal.",
@@ -240,9 +246,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "logaritme"
+        "Grafiek aflezen",
+        "Raaklijn & Helling"
       ],
       "group_title": "Verschuiven",
       "intro_text": "De functie f wordt gegeven door f x ( ) = (3 x - 7) 2.\nDe grafiek van f wordt naar rechts en omhoog verschoven. Hierdoor\nontstaat de grafiek van de functie g.\nDe grafiek van g gaat door het punt A  5, 40. De helling van de raaklijn in \nA aan de grafiek van g is 6 -.",
@@ -293,9 +298,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "inverse"
+        "Berekenen",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Logaritme, wortel en exponent",
       "intro_text": "De functie f wordt gegeven door f x = ( ) 2 log  1 + 8x .\nDe functie g is de inverse functie van f.\nIn de figuur zijn de grafieken van f en g weergegeven.\nfiguur\nHet gestippelde lijnstuk in de figuur is het kortst mogelijke verticale\nlijnstuk dat de grafieken van f en g met elkaar verbindt.",
@@ -349,8 +354,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "grafiek",
-        "logaritme"
+        "Grafiek",
+        "Logaritme"
       ],
       "group_title": "Logaritme, wortel en exponent",
       "intro_text": "Op de grafiek van f ligt punt P met x-coördinaat p en punt Q met\nx-coördinaat p +. 1\nVoor elke waarde van p kan het verschil y - y worden bepaald.\nQ P",
@@ -406,9 +411,7 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "sin",
-        "cos",
-        "tan"
+        "Berekenen"
       ],
       "group_title": "Klavertje drie",
       "intro_text": "Het punt P beweegt over een baan gegeven door de volgende\nbewegingsvergelijkingen:\n x ( ) t = 4cos( ) t + cos(4 ) t\nP met t in seconden en 0  t  2π\n\n y ( ) t = 4sin( ) t + sin(4 ) t\nP\nDe baan waarover punt P beweegt, is weergegeven in de figuur.\nHet punt Q beweegt ook over deze baan. Punt Q loopt  seconden voor\nop punt P. De bewegingsvergelijkingen van Q zijn dus:\nx Q ( ) t = 4cos( t + π) + cos(4( t + π))\n met t in seconden en 0  t  2π\n y ( ) t = 4sin( t + π) + sin(4( t + π))\nQ\nEr zijn twee momenten waarop P en Q recht boven elkaar liggen, dus dan\ngeldt x = x. In de figuur is zo’n situatie weergegeven.\nP Q\nfiguur",
@@ -461,9 +464,8 @@
       "subject": "Wiskunde B",
       "topic": "Differentiaalrekening",
       "subtopics": [
-        "afgeleide",
-        "raaklijn",
-        "helling"
+        "Berekenen",
+        "Raaklijn & Helling"
       ],
       "group_title": "Klavertje drie",
       "intro_text": "Op tijdstip t = 2  bevindt het punt P zich in  - 2, 2 1 1 3 .\n3 2 2",
@@ -519,9 +521,7 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "sin",
-        "cos",
-        "tan"
+        "Berekenen"
       ],
       "group_title": "Halve cirkel",
       "intro_text": "Gegeven zijn de punten A( 1, 0) - en B(3, 0). Verder is gegeven de cirkel c\nmet middellijn AB. De lijn k gaat door de oorsprong O en snijdt cirkel c in\npunt P. De afstand tussen O en P is gelijk is aan 2 1. In figuur 1 zijn lijn k\n2\nen de bovenste helft van cirkel c getekend.\nfiguur 1",
@@ -569,8 +569,7 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "sin",
-        "cos"
+        "Berekenen"
       ],
       "group_title": "Halve cirkel",
       "intro_text": "In figuur 2 is de driehoek BRO getekend met  BRO = 90 , punt R boven\nde x-as en OR =. De lijn door B en R snijdt c in het punt S. Driehoek BSA 1\nis dan een driehoek met  ASB = 90 . Vierhoek AORS is grijs\nweergegeven.\nfiguur 2",
@@ -623,9 +622,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "asymptoot"
+        "Bewijzen & Afleiden",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Top, asymptoot en geen perforatie",
       "intro_text": "Voor elke waarde van a wordt de functie af gegeven door:\nax 2 - 2\nf ( ) x =\na x 2 + a\nEr bestaat geen waarde van a waarvoor de grafiek van af een perforatie\nheeft.",
@@ -671,9 +670,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "grafiek",
-        "asymptoot",
-        "snijpunt"
+        "Berekenen",
+        "Grafiek",
+        "Asymptoot"
       ],
       "group_title": "Top, asymptoot en geen perforatie",
       "intro_text": "In het volgende onderdeel zijn de mogelijke waarden van a de positieve\ngetallen, dus a  0.\nDe grafiek van af heeft één top T en deze ligt op de y-as. Verder heeft de\ngrafiek van af een horizontale asymptoot. Punt S is het snijpunt van de\nhorizontale asymptoot en de y-as. Als voorbeeld is in de figuur de grafiek\nvan 3f weergegeven.\nfiguur\nDe lengte van lijnstuk ST is afhankelijk van a. Deze lengte heeft een\nminimum.",
@@ -731,7 +730,7 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "tan"
+        "Berekenen"
       ],
       "group_title": "Vereenvoudigde sterrenkunde",
       "intro_text": "De Wet van Titius-Bode1) is een wet uit de astronomie die door Johann\nTitius werd opgesteld in de achttiende eeuw. Deze wet legt een verband\ntussen het rangnummer van een planeet en de afstand van die planeet\ntot de zon. Met het rangnummer van een planeet wordt bedoeld: ‘de\nzoveelste planeet geteld vanaf de zon’. De planeet die het dichtst bij de\nzon staat krijgt nummer 1, de volgende 2 enzovoorts.\nDe wet luidt:\na = 0,4 + 0,3 2n × - 2\nHierin is a de afstand van de planeet tot de zon uitgedrukt in AE\n(Astronomische Eenheid, 1 AE = afstand van de aarde tot de zon) en is n\nhet rangnummer van de planeet.\nSaturnus heeft volgens de Wet van Titius-Bode een afstand van 10 AE tot\nde zon.",
@@ -770,9 +769,8 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "middelpunt",
-        "afstand"
+        "Bewijzen & Afleiden",
+        "Astrofysica & Quantum"
       ],
       "group_title": "Vereenvoudigde sterrenkunde",
       "intro_text": "We bekijken de planeten figuur 1 (afstanden in AE)\nMars, Venus en de aarde.\nWe gaan uit van het\nvolgende eenvoudige\nmodel:\nDe drie planeten draaien\nieder in een cirkelvormige\nbaan met de zon als\nmiddelpunt. De drie\nbanen liggen in één plat\nvlak.\nDe afstand van Venus tot\nde zon is 0,7 AE, de\nafstand van de aarde tot\nde zon is 1,0 AE en de\nafstand van Mars tot de\nzon is 1,6 AE.\nHet is mogelijk dat de drie planeten op één lijn liggen waarbij Venus\nprecies midden tussen Mars en de aarde in ligt. Deze situatie is\nweergegeven in figuur 1.\nnoot 1 Er is geen wetenschappelijke onderbouwing voor deze wet en er wordt tegenwoordig\naangenomen dat de wet alleen berust op een toevallige overeenkomst met de\nwerkelijke afstanden.\nDe afstand in AE van de aarde tot Venus is d en hoek AVZ in graden is .\nMet behulp van figuur 1 kan het volgende verband tussen d en  worden\ngevonden:\nd 2 - 0,51 d 2 - 2,07\n=\ncos( )  cos(180  -  )",
@@ -813,9 +811,8 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "sin",
-        "cos",
-        "tan"
+        "Berekenen",
+        "Algebraïsch / Exact"
       ],
       "group_title": "Vereenvoudigde sterrenkunde",
       "intro_text": null,
@@ -856,9 +853,8 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "straal",
-        "afstand"
+        "Berekenen",
+        "Astrofysica & Quantum"
       ],
       "group_title": "Vereenvoudigde sterrenkunde",
       "intro_text": "Meestal wordt gezegd dat de planeten in ons zonnestelsel om de zon\ndraaien. Dat klopt echter niet helemaal: de zon en de planeten draaien\nallemaal om hun gemeenschappelijke zwaartepunt.\nStel dat het zonnestelsel alleen zou bestaan uit Jupiter en de zon. We\nbeschouwen deze twee hemellichamen als twee puntmassa’s.\nJupiter is verreweg de zwaarste planeet in ons zonnestelsel met een\nmassa van 2 10 × 27 kg en een afstand tot de zon van 8 10 × 8 km. De zon\nheeft een massa van 2 10 × 30 kg. Zie figuur 2 (niet op schaal).\nfiguur 2\nDe kleine cirkel in figuur 2 is de baan van de zon om het zwaartepunt.",

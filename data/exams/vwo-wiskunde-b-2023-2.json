@@ -18,9 +18,8 @@
       "subject": "Wiskunde B",
       "topic": "Differentiaalrekening",
       "subtopics": [
-        "raaklijn",
-        "kettingregel",
-        "productregel"
+        "Berekenen",
+        "Raaklijn & Helling"
       ],
       "group_title": "Gebroken functie",
       "intro_text": "De functie f wordt gegeven door:\nx 2 - 2 x\nf x ( ) =\nx - 3\nDe lijn l is de raaklijn aan de grafiek van f in O.\nZie de figuur.\nfiguur",
@@ -58,9 +57,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "asymptoot"
+        "Berekenen",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Gebroken functie",
       "intro_text": "De grafiek van f heeft een scheve asymptoot en een verticale asymptoot.\nDeze twee asymptoten snijden elkaar in het punt S.\nDe grafiek van f ondergaat een translatie van 2 naar rechts en b omhoog.\nDe grafiek die zo ontstaat, hoort bij de functie g. De waarde van b is zó\ngekozen dat S op de grafiek van g ligt.",
@@ -116,9 +115,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "snijpunt"
+        "Berekenen",
+        "Goniometrie & Cirkels"
       ],
       "group_title": "Sinus en cosinus getransformeerd",
       "intro_text": "De functie f wordt gegeven door f x ( ) = 2sin( x - . 1 )\n3\nHet lijnstuk AB verbindt de punten A (12,1)  en B (16,1) .\nDe grafiek van f snijdt dit lijnstuk in meerdere punten.",
@@ -164,9 +162,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "domein"
+        "Berekenen",
+        "Goniometrie & Cirkels"
       ],
       "group_title": "Sinus en cosinus getransformeerd",
       "intro_text": "De functie g wordt gegeven door g x ( ) = 2cos( x - 3 + ) 2.\n4\nVoor elke waarde van a snijdt de verticale lijn met vergelijking x = a de\ngrafieken van f en g elk in één punt. Het midden van deze twee punten\nligt voor sommige waarden van a op de x-as. Op het domein [0,2 ]  is dat\nvoor twee waarden van a het geval. Zie figuur 1.\nfiguur 1",
@@ -209,8 +206,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "grafiek",
-        "vermenigvuldiging"
+        "Berekenen",
+        "Goniometrie & Cirkels"
       ],
       "group_title": "Sinus en cosinus getransformeerd",
       "intro_text": "figuur 2\nJe kunt de grafiek van h laten ontstaan uit de grafiek van f door middel\nvan meerdere translaties en één vermenigvuldiging ten opzichte van de\nx-as. Neem aan dat dit een vermenigvuldiging is met factor p. Daarbij\ngeldt dat p  0.",
@@ -258,9 +255,8 @@
       "subject": "Wiskunde B",
       "topic": "Vectoren",
       "subtopics": [
-        "vector",
-        "richtingsvector",
-        "loodrecht"
+        "Berekenen",
+        "Ruimtemeetkunde & Vectoren"
       ],
       "group_title": "Projectie op een lijn",
       "intro_text": "Gegeven zijn de punten A( 2, - - 2), B(2, 2) en C (1,8 ) 3 4.\n5 5\nLijn l is de lijn met de vectorvoorstelling:\n x   1  3 \n  =  +× t  \n y   9  - 1 \nHet punt C is de loodrechte projectie van A op lijn l en het punt D is de\nloodrechte projectie van B op lijn l.\nZie de figuur.\nfiguur\nLijnstuk AB is k keer zo lang als lijnstuk CD. Hierin is k een geheel\ngetal.",
@@ -323,9 +319,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "snijpunt"
+        "Bewijzen & Afleiden",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Twee e-machten",
       "intro_text": "De functies f en g worden gegeven door f x = ( ) e x - en 1 g x ( ) = 3 1  - e x - .\nIn de figuur zijn de grafieken van f en g weergegeven.\nfiguur\nDe x-coördinaten van de enige twee snijpunten van de grafieken van\nf en g zijn x = 0 en x = ln(3).",
@@ -373,8 +369,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Berekenen",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Twee e-machten",
       "intro_text": "De grafieken van deze functies sluiten een vlakdeel in. In de figuur is dit\nvlakdeel grijs gemaakt.",
@@ -420,8 +417,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Berekenen",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Twee e-machten",
       "intro_text": "De functie h wordt gegeven door:\nf x \nh x  =\ng x \nDe grafiek van h heeft één perforatie.",
@@ -462,9 +460,8 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "sin",
-        "cos",
-        "tan"
+        "Berekenen",
+        "Algebraïsch / Exact"
       ],
       "group_title": "Basketbal",
       "intro_text": "In deze opgave kijken we naar de baan van\neen basketbal, wanneer een speler deze mikt\nop de basket, het cirkelvormige doel. We\ngebruiken hiervoor een wiskundig model,\nwaarbij we de bal als een punt beschouwen.\nWe nemen aan dat de bal vanaf 2,55 meter\nhoogte wordt losgelaten.\nVoor de baan van de bal geldt:\nx t ( ) = v × cos( ) × t\n\n y t ( ) = v × sin( ) ×- t 4,9 t 2 + 2,55\nHierbij geldt:\n- t is de tijd in seconden vanaf het moment van loslaten;\n- x is de horizontale afstand van de bal tot de speler in meters;\n- y is de hoogte van de bal in meters;\n- v is de snelheid in meters per seconde van de bal op het moment van\nloslaten;\n-  is de grootte van de hoek in graden tussen de werprichting en een\nhorizontale lijn op het moment van loslaten.\nDe vorm van de baan is afhankelijk van de parameters v en .\nZie figuur 1, waarin een deel van de baan is getekend.\nfiguur 1\nEen basketballer staat op een horizontale afstand van 6 meter van het\nmidden van de basket. De basket hangt op een hoogte van 3,05 meter.\nDe basketballer gooit de bal met een bepaalde snelheid onder een hoek \nvan 60. In deze situatie geldt:\nx t ( ) = v × cos(60 ) × t\n\n y t ( ) = v × sin(60 ) ×- t 4,9 t 2 + 2,55\nAls de bal op een horizontale afstand van 6 meter vanaf de speler een\nhoogte van 3,05 meter heeft, scoort hij.",
@@ -515,9 +512,8 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "sin",
-        "cos",
-        "tan"
+        "Berekenen",
+        "Algebraïsch / Exact"
       ],
       "group_title": "Basketbal",
       "intro_text": "Op een ander moment staat de basketballer opnieuw op een horizontale\nafstand van 6 meter van het midden van de basket. Hij gooit de bal onder\neen hoek  van 50, nu met een snelheid van 8 meters per seconde.\nIn deze situatie geldt:\nx t ( ) = 8cos(50 ) × t\n\n y t ( ) = 8sin(50 ) ×- t 4,9 t 2 + 2,55\nDe bal gaat dan onder een bepaalde hoek  door de basket. Deze hoek is\nin figuur 2 aangegeven.\nfiguur 2",
@@ -570,9 +566,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "wortelfunctie"
+        "Berekenen",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Absolute waarde en wortelfunctie",
       "intro_text": "De functie f wordt gegeven door f x ( ) =- + 3 x × x + 3 met x -. 3\nDe grafiek van f heeft links van de y-as een top T. Zie figuur 1.\nfiguur 1",
@@ -621,9 +617,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "wortelfunctie"
+        "Berekenen",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Absolute waarde en wortelfunctie",
       "intro_text": "Lijn k is de lijn door het randpunt P( 3, - - 3) van de grafiek van f en de\noorsprong O.\nLijn k snijdt de grafiek van f rechts van de y-as in het punt S. Zie figuur 2.\nfiguur 2",
@@ -676,8 +672,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "wortelfunctie"
+        "Berekenen",
+        "Integraal & Oppervlakte"
       ],
       "group_title": "Absolute waarde en wortelfunctie",
       "intro_text": "figuur 3\nGebied V wordt gewenteld om lijn l.",
@@ -730,8 +726,8 @@
       "subject": "Wiskunde B",
       "topic": "Differentiaalrekening",
       "subtopics": [
-        "helling",
-        "maximum"
+        "Grafiek aflezen",
+        "Raaklijn & Helling"
       ],
       "group_title": "Boogbrug",
       "intro_text": "In Amsterdam komen boogbruggen voor. Zie de foto.\nfoto\nIn een andere stad moet een soortgelijke brug worden gemaakt.\nHet aanzicht van het wegdek, gezien vanaf het water, wordt door het\nvolgende model beschreven:\nf x ( ) = 0,00004 x 4 - 0,012 x 2 + 2,3 met 10 -  x  10\nHierin is x in meters en f x de hoogte van het wegdek in meters ten ( )\nopzichte van het water. In figuur 1 is de grafiek van f weergegeven.\nfiguur 1\nDe ontwerper heeft als eis gesteld dat het hellingspercentage van het\nwegdek maximaal 12% mag zijn. Dit wil zeggen dat de absolute waarde\nvan de helling van f overal kleiner dan of gelijk aan 0,12 moet zijn. Dit kun\nje controleren door te bepalen hoe groot het maximum van de absolute\nwaarde van de helling is.",
@@ -785,9 +781,9 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "middelpunt",
-        "straal"
+        "Berekenen",
+        "Cirkel",
+        "Middelpunt"
       ],
       "group_title": "Boogbrug",
       "intro_text": "Het middelpunt M van de doorgang ligt 5 meter rechts van de oorsprong.\nHet punt P p f p (, ( )) is een punt op het wegdek. Om de straal van de\ndoorgang te berekenen houdt de ontwerper rekening met de eis dat het\npunt op het wegdek met de kleinste afstand tot de doorgang zich op\n0,30 meter van de doorgang moet bevinden.\nIn figuur 2 is de doorgang weergegeven die aan deze eis voldoet. In deze\nsituatie geldt:\n- de lengte van lijnstuk PM is minimaal én\n- de lengte van lijnstuk PR is 0,30 meter, waarbij R het snijpunt is van\nPM en de halve cirkel.\nfiguur 2",
@@ -845,9 +841,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "snijpunt",
-        "wortelfunctie"
+        "Functie",
+        "Snijpunt",
+        "Wortelfunctie"
       ],
       "group_title": "Rechthoek met drie cirkels",
       "intro_text": "In de figuur is een rechthoek ABCD getekend met daarin drie cirkels. Ook\nis de diagonaal BD getekend. Hierdoor ontstaan de driehoeken ABD en\nBCD. Gegeven is verder:\n- de drie cirkels hebben dezelfde straal r;\n- de onderste cirkel heeft middelpunt M en raakt aan elke zijde van\ndriehoek ABD. Deze cirkel raakt zijde BD in het punt F. Er geldt dus\ndat MF loodrecht op zijde BD staat;\n- de bovenste cirkel heeft middelpunt N en raakt aan elke zijde van\ndriehoek BCD. Deze cirkel raakt zijde BD in het punt G. Er geldt dus\ndat NG loodrecht op zijde BD staat;\n- het middelpunt S van de middelste cirkel is het snijpunt van FG en\nMN;\n- de middelste cirkel raakt aan de bovenste en aan de onderste cirkel.\nIn de figuur is vierhoek MFNG figuur\naangegeven. Deze vierhoek is te\nverdelen in twee rechthoekige\ndriehoeken MFG en FNG.",

@@ -18,8 +18,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Berekenen",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Rakende grafieken?",
       "intro_text": "De functies f en g zijn gegeven door:\nf x ( ) = ln( ) x en\ng x ( ) = 1 ⋅ x 2\n2e",
@@ -70,9 +71,8 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "sin",
-        "periode",
-        "amplitude"
+        "Berekenen",
+        "Elektrische Schakeling"
       ],
       "group_title": "Elektrische spanning",
       "intro_text": "De spanning op elektriciteitsdraden in het Nederlandse spanningsnet is\neen wisselspanning met formule U t ( ) = 325sin 100 ( π t ). Hierin is U de\nspanning in volt en t de tijd in seconden. De grafiek van deze\nwisselspanning is een sinusoïde met amplitude 325. In de figuur is één\nperiode van de grafiek weergegeven. Ook zijn de lijnen met vergelijking\nU = 230 en U = - 230 getekend.\nDe spanning op het stopcontact schommelt tussen –325 volt en +325 volt.\nToch zegt men in het algemeen dat de spanning op een stopcontact\n230 volt is. Dat komt omdat de zogenaamde effectieve waarde1) van de\nwisselspanning ongeveer 230 volt is.\nfiguur\nU\n(volt)\n230\n0,02\nO t (seconden) t (seconden) t (seconden)\n-230",
@@ -125,8 +125,8 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "sin",
-        "periode"
+        "Berekenen",
+        "Elektrische Schakeling"
       ],
       "group_title": "Elektrische spanning",
       "intro_text": "De effectieve waarde van de wisselspanning geven we aan met U eff.\nDeze waarde kan worden berekend met de formule:\nT\n2 =  2\nT U ⋅ eff ( U t ( ) ) d t\n0\nHierin is T de periode van de spanning U.\nUitgaande van de gegeven formules kun je met de grafische\nrekenmachine berekenen dat U eff ongeveer 230 volt is.",
@@ -167,9 +167,8 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "sin",
-        "cos",
-        "amplitude"
+        "Berekenen",
+        "Elektrische Schakeling"
       ],
       "group_title": "Elektrische spanning",
       "intro_text": "U ( ) t = U ( ) t - U ( ) t = 325 sin 100 ( ( π t ) - sin 100 ( π - t 2 π ) )\nkracht 1 2 3",
@@ -220,8 +219,9 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "middelpunt"
+        "Uitwerkbijlage",
+        "Bewijzen & Afleiden",
+        "Raaklijn & Helling"
       ],
       "group_title": "Bissectrice en cirkel",
       "intro_text": "AB is een koorde van een cirkel met middelpunt M. Op deze koorde is\neen gelijkbenige, stomphoekige driehoek ABC getekend met C op de\ncirkel en AC = BC. De raaklijn aan de cirkel in A snijdt lijn BC in punt D.\nZie figuur 1. Deze figuur staat vergroot op de uitwerkbijlage.\nfiguur 1\nB\nC\nM\nD\nA\nEr geldt: lijn AC is bissectrice van hoek BAD.",
@@ -264,8 +264,8 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "sin",
-        "tan"
+        "Uitwerkbijlage",
+        "Bewijzen & Afleiden"
       ],
       "group_title": "Bissectrice en cirkel",
       "intro_text": "In figuur 2 is de situatie van figuur 1 uitgebreid. Door A, C en D is een\ngestippelde cirkel getekend. Punt E is zo op lijnstuk AB gekozen, dat\nlijnstuk EC de gestippelde cirkel in een punt F snijdt.\nDe lijnstukken AC en DF snijden elkaar in punt G.\nFiguur 2 staat vergroot op de uitwerkbijlage.\nfiguur 2\nB\nC\nF M\nG E\nD\n× ×\nA",
@@ -313,9 +313,7 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "sin",
-        "cos",
-        "tan"
+        "Berekenen"
       ],
       "group_title": "Twee sinusoïden",
       "intro_text": "De functies f en g zijn gegeven door:\nf x ( ) = 1 sin 2 ( x - 2 π - ) 1 3 en\n2 3 4\ng x ( ) = sin ( x - 2 π )\n3\nIn de figuur zijn de grafieken van f en g weergegeven op het interval\n[0, 2 π. Verder is de lijn getekend met vergelijking x ] = p, met 0 < p < 2 π.\n3 3\nDeze lijn snijdt de grafiek van f in punt A en de grafiek van g in punt B.\nfiguur\ny\nO -- ϖ 2 x\n3\nf\ng\nA\nB\nx p =\nDe lengte van lijnstuk AB is afhankelijk van p. Voor een bepaalde waarde\nvan p is deze lengte maximaal.",
@@ -368,9 +366,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "domein"
+        "Berekenen",
+        "Goniometrie & Cirkels"
       ],
       "group_title": "Sinus en parabool",
       "intro_text": "Op het domein [0, ] π is de functie f gegeven door:\nf x ( ) = 3sin( ) x - 2sin ( ) 2 x\nDe grafiek van f snijdt de x-as in de punten (0, 0) en (, 0) π. Zie figuur 1.\nfiguur 1\ny\nf\nA P B\ny = 1\nO ϖ x\nDe lijn met vergelijking y = raakt de grafiek van f in het punt P( 1 1 2, 1 π ).\nDeze lijn heeft nog twee andere punten met de grafiek van f\ngemeenschappelijk.",
@@ -423,8 +420,10 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Grafiek tekenen",
+        "Berekenen",
+        "Tekenen & Construeren",
+        "Goniometrie & Cirkels"
       ],
       "group_title": "Sinus en parabool",
       "intro_text": "V is het gebied dat wordt ingesloten door de x-as en de grafiek van f.\nZie figuur 2.\nfiguur 2\ny\nf\nV\nO ϖ x",
@@ -477,9 +476,9 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "sin",
-        "cos",
-        "tan"
+        "Berekenen",
+        "Raaklijn & Helling",
+        "Goniometrie & Cirkels"
       ],
       "group_title": "Sinus en parabool",
       "intro_text": "g x ( ) = ax 2 + bx, waarbij a en b constanten zijn.\nDeze constanten zijn zo gekozen dat:\n- het punt (, 0) π op de parabool ligt én\n- de grafiek van f en de parabool in het punt (0, 0) dezelfde helling\nhebben én\n- de grafiek van f en de parabool in het punt (, 0) π dezelfde helling\nhebben.\nfiguur 3\ny\ng\nf\nO ϖ x",
@@ -532,9 +531,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "bereik"
+        "Berekenen",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Brandwerendheid van een deur",
       "intro_text": "De (lucht)temperatuur tijdens een bepaald soort natuurlijke brand kan\nworden beschreven met het volgende model:\n- ln ( ) 6ln( ) 9 2 t + t -\nT nat( ) t = 20 + 1050 e ⋅\nHierin is T nat de temperatuur in °C en t de tijd in minuten vanaf het begin\nvan de brand. De bijbehorende grafiek is weergegeven in figuur 1.\nfiguur 1 natuurlijke brand\ntemperatuur 1200\n(ºC)\nTnat\n800\n400\n0\n0 20 40 60 80 100\ntijd (minuten)\nIn de figuur is te zien dat de temperatuur bij deze natuurlijke brand een\nmaximum bereikt.",
@@ -583,8 +582,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "grafiek",
-        "bereik"
+        "Berekenen",
+        "Algebraïsch / Exact"
       ],
       "group_title": "Brandwerendheid van een deur",
       "intro_text": "Deuren worden getest op hun brandwerendheid door ze in een\nlaboratorium aan een brand bloot te stellen.\nDe temperatuur tijdens zo’n laboratoriumbrand verloopt anders dan bij\nde natuurlijke brand, namelijk volgens de formule:\nT lab( ) t = 20 + 345 log(8 ⋅ t + 1)\nHierin is T lab de temperatuur in °C en t de tijd in minuten vanaf het begin\nvan de brand. De bijbehorende grafiek is weergegeven in figuur 2.\nfiguur 2 laboratoriumbrand\ntemperatuur\n(ºC) Tlab\n800\n400\n300 ºC\n(0,69; 300)\n0 0 20 30 40 60 80\ntijd (minuten)\nTemperaturen onder de 300 °C leveren geen blijvende schade aan de\ndeur op. Pas vanaf een temperatuur van 300 °C heeft een deur onder de\nbrand te lijden. Het tijdstip t waarop deze temperatuur bij de\nlaboratoriumbrand wordt bereikt, is afgerond op twee decimalen 0,69. Zie\nfiguur 2.",
@@ -630,8 +629,9 @@
       "subject": "Wiskunde B",
       "topic": "Integraalrekening",
       "subtopics": [
-        "integraal",
-        "oppervlakte"
+        "Berekenen",
+        "Integraal",
+        "Oppervlakte"
       ],
       "group_title": "Brandwerendheid van een deur",
       "intro_text": "In de rest van deze opgave bekijken we een deur die wordt blootgesteld\naan een laboratoriumbrand. Deze deur blijkt precies 30 minuten stand te\nhouden. Men vraagt zich af hoe berekend kan worden of zo’n deur tijdens\nde natuurlijke brand óók 30 minuten standhoudt.\nIn figuur 3 is het vlakdeel grijs gemaakt dat wordt ingesloten door de\ngrafiek van T lab, de horizontale lijn met vergelijking T = 300 en de\nverticale lijn met vergelijking t = 30.\nfiguur 3 laboratoriumbrand\ntemperatuur\n(ºC) Tlab\n800\n400\n300 ºC\n(0,69; 300)\n0 0 20 30 40 60 80\ntijd (minuten)\nDe Amerikaan Simon Ingber deed in 1928 de volgende veronderstelling:\nDe deur bezwijkt tijdens de natuurlijke brand op dát tijdstip bt, waarvoor\ngeldt dat de oppervlakte tussen de grafiek van T nat, de horizontale lijn met\nvergelijking T = 300 en de verticale lijn met vergelijking t = t b gelijk is aan\nde oppervlakte van het grijze vlakdeel in figuur 3.",
@@ -695,7 +695,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "snijpunt"
+        "Uitwerkbijlage",
+        "Bewijzen & Afleiden"
       ],
       "group_title": "Parallellogram met verlengde diagonaal",
       "intro_text": "Gegeven is parallellogram ABCD. Punt E ligt op het verlengde van\ndiagonaal AC zodanig dat CE=AC. Zie de figuur, die ook staat afgebeeld\nop de uitwerkbijlage.\nfiguur\nE\nC\nD\nB\nA\nPunt C is het snijpunt van de zwaartelijnen van driehoek DBE.",

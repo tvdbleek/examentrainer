@@ -18,8 +18,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "gebroken"
+        "Berekenen",
+        "Functie",
+        "Gebroken"
       ],
       "group_title": "Een gebroken functie",
       "intro_text": "1\nDe functie f wordt voor x  0 gegeven door f x ( ) = 2 x +.\nx\nDe functie f heeft een minimum.",
@@ -60,9 +61,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "asymptoot"
+        "Bewijzen & Afleiden",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Een gebroken functie",
       "intro_text": "Lijn k is de scheve asymptoot van de grafiek van f.\nHet vlakdeel V wordt ingesloten door de grafiek van f, lijn k en de lijnen\nmet vergelijking x = a en x = 2 a met a  0. In de figuur is dit vlakdeel\nvoor een zekere waarde van a grijsgemaakt.\nfiguur\nDe oppervlakte van dit vlakdeel is onafhankelijk van de waarde van a.",
@@ -115,9 +116,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "gebroken"
+        "Berekenen",
+        "Integraal & Oppervlakte"
       ],
       "group_title": "Een gebroken functie",
       "intro_text": "Verder is gegeven de lijn met vergelijking y = 3. Deze lijn en de grafiek\nvan f sluiten een vlakdeel W in dat wordt gewenteld om de lijn met\nvergelijking y = 3.",
@@ -163,9 +163,9 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "middelpunt",
-        "straal"
+        "Berekenen",
+        "Algebraïsch / Exact",
+        "Integraal & Oppervlakte"
       ],
       "group_title": "Buigen van metalen platen",
       "intro_text": "In de werktuigbouw moeten vaak metalen platen in een bepaalde hoek\nworden gebogen. Een van de technieken die daarbij worden gebruikt is\nvrijbuigen. Daarbij ligt de metalen plaat op een matrijs met een bepaalde\nvorm. Hierna wordt een stempel met kracht op de plaat gedrukt, zodat\ndeze de gewenste vorm krijgt. In figuur 1 is dit in een vooraanzicht\nweergegeven. In figuur 2 zie je een voorbeeld van een metalen plaat na\nhet buigen.\nfiguur 1 figuur 2\nTijdens het vrijbuigen treedt vervorming op: aan de buitenkant rekt het\nmetaal iets op en aan de binnenkant wordt het samengedrukt. In het\ninwendige van de metalen plaat bevindt zich de neutrale lijn: de lengte\nhiervan blijft gelijk na vervorming. In deze opgave nemen we aan dat de\ndikte van de plaat bij het buigen gelijk blijft.\nIn figuur 3 is het vooraanzicht van een metalen plaat met een dikte van\nd mm zowel vóór als na het buigen weergegeven. Wanneer de plaat wordt\ngebogen over een hoek van 45°, verandert rechthoek ABCD in de vorm\nA'B'C'D'. Hierbij is boog C'D' de boog van een cirkel met middelpunt M\nen straal 2d en A'B' de boog van een cirkel met middelpunt M en straal\n3d. De neutrale lijn P'Q' is een cirkelboog op een afstand van 0,4d van\nboog C'D'. Verder geldt dat de lengte van de neutrale lijn gelijk blijft, dus\nde lengte van boog P'Q' is gelijk aan de lengte van PQ.\nfiguur 3",
@@ -220,7 +220,8 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "tan"
+        "Berekenen",
+        "Algebraïsch / Exact"
       ],
       "group_title": "Buigen van metalen platen",
       "intro_text": "Hierbij is:\n- F de benodigde kracht (in kN/m);\n- R een constante die afhangt van het soort metaal;\n- d de dikte van het metaal (in mm);\n- V de breedte van de opening van de matrijs (in mm).\nVoor het buigen van een metalen plaat met een dikte van 10 mm op een\nmatrijs met een opening van 200 mm is een kracht van 420 kN/m nodig.\nAls je deze metalen plaat zou buigen op een matrijs met een opening van\n100 mm is meer kracht nodig.",
@@ -261,7 +262,8 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "parabool"
+        "Berekenen",
+        "Parabool"
       ],
       "group_title": "Buigen van metalen platen",
       "intro_text": "Om bij een gegeven plaatdikte de breedte van de opening van de matrijs\nte berekenen, wordt de volgende formule gebruikt:\nV = d 1,75 (formule 2)\nDoor formule 1 en formule 2 te combineren krijg je een formule die de\nbenodigde kracht F uitdrukt in R en d.\nEr is een plaatdikte d waarbij de benodigde kracht F minimaal is.",
@@ -307,8 +309,8 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "lijnstuk",
-        "parabool"
+        "Bewijzen & Afleiden",
+        "Ruimtemeetkunde & Vectoren"
       ],
       "group_title": "Gedraaide parabool",
       "intro_text": "De bewegingsvergelijkingen van een punt P worden gegeven door:\nx P ( ) t = 2 t\n\ny ( ) t = 2 t 2\n P\n\nPunt M is het midden van lijnstuk OP. Vector MP wordt rechtsom\n\ngeroteerd om M over 90. Zo ontstaat de beeldvector MQ.\nIn figuur 1 is voor een waarde van t de situatie weergegeven.\nfiguur 1\nTijdens de beweging van P beschrijft ook\nhet punt Q een baan. In figuur 1 is deze\nbaan gestippeld weergegeven.\nDe bewegingsvergelijkingen van Q\nworden gegeven door:\n x ( ) t =+ t t 2\n Q\ny ( ) t = t 2 - t\n Q",
@@ -351,7 +353,8 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "parabool"
+        "Berekenen",
+        "Parabool"
       ],
       "group_title": "Gedraaide parabool",
       "intro_text": "De snelheid waarmee P beweegt, is gegeven door 4 16t + 2.\nVoor elke waarde van t is deze snelheid een factor c keer zo groot als de\nsnelheid van Q.",
@@ -392,8 +395,9 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "lijnstuk",
-        "parabool"
+        "Bewijzen & Afleiden",
+        "Lijnstuk",
+        "Parabool"
       ],
       "group_title": "Gedraaide parabool",
       "intro_text": "Voor elke waarde van t wordt de lengte L van lijnstuk PQ bepaald.\nEr geldt:\nL = t × 2 t 2 + 2\nfiguur 2",
@@ -436,8 +440,9 @@
       "subject": "Wiskunde B",
       "topic": "Differentiaalrekening",
       "subtopics": [
-        "afgeleide",
-        "helling"
+        "Grafiek aflezen",
+        "Berekenen",
+        "Raaklijn & Helling"
       ],
       "group_title": "Gedraaide parabool",
       "intro_text": "In figuur 2 is de grafiek van L weergegeven.\nIn de oorsprong, bij t = 0, zien we een knik.\nAls t vanaf links of vanaf rechts tot 0 nadert,\nnadert de waarde van L in beide situaties ook\ntot 0. De helling van de grafiek van L nadert\nechter niet in beide situaties tot dezelfde\nwaarde.",
@@ -485,8 +490,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Berekenen",
+        "Goniometrie & Cirkels"
       ],
       "group_title": "Absolute sinus",
       "intro_text": "De functie f wordt gegeven door f x ( ) = sin( ) x + 1 3.\n2\nIn de figuur is de grafiek van f als doorgetrokken lijn weergegeven.\nfiguur\nIn de figuur zijn de toppen A en B van de grafiek van f aangegeven.\nA en B zijn de toppen die horen bij de eerste twee maxima van f rechts\nvan de y-as.\nEr bestaat een sinusoïde die gegeven wordt door ( ) g x = a + b sin( ) x,\nwaarvan twee opeenvolgende toppen samenvallen met de punten A en B.\nDe grafiek van g is in de figuur gestippeld weergegeven.",
@@ -530,8 +535,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Berekenen",
+        "Goniometrie & Cirkels"
       ],
       "group_title": "Absolute sinus",
       "intro_text": "De grafiek van f en de x-as sluiten twee soorten vlakdelen in: kleine\nvlakdelen en grote vlakdelen. In de figuur is een van de kleine vlakdelen\ngrijsgemaakt.",
@@ -582,9 +587,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "snijpunt"
+        "Bewijzen & Afleiden",
+        "Raaklijn & Helling"
       ],
       "group_title": "Logaritmische functies",
       "intro_text": "De functie f wordt gegeven door: figuur 1\nf x ( ) = ln( ) x\nDe functie g wordt gegeven door:\ng x ( ) =+ 1 e 2 ×  1 ln( ) - x \nIn figuur 1 zijn de grafieken van f en g\nweergegeven. De raaklijnen aan de\ngrafieken van f en g snijden elkaar\nloodrecht in het snijpunt.",
@@ -642,8 +646,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Berekenen",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Logaritmische functies",
       "intro_text": "In figuur 2 zijn de grafieken van f en figuur 2\ng opnieuw weergegeven.\nOok is voor een waarde van q de lijn\nmet vergelijking y = q weergegeven.\nDeze lijn snijdt de grafiek van g in\npunt A en de grafiek van f in punt B,\nwaarbij punt A links van punt B ligt.\nEr geldt dat AB = 3.",
@@ -691,8 +696,9 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "lijnstuk",
-        "coördinaten"
+        "Bewijzen & Afleiden",
+        "Lijnstuk",
+        "Coördinaten"
       ],
       "group_title": "Bissectrice in een rechthoek",
       "intro_text": "Gegeven is rechthoek OABC met O 0, 0, A  8, 0 en C  0, 4. \nDe punten F en E zijn de middens van respectievelijk OA en BC. Op de\nnegatieve y-as ligt punt P 0, p. Punt D is het snijpunt van het verlengde \nvan lijnstuk PF en lijnstuk AC. Zie figuur 1.\nfiguur 1\nDe lijn door E en F is de bissectrice van hoek PED.",
@@ -745,9 +751,9 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "middelpunt",
-        "coördinaten"
+        "Berekenen",
+        "Cirkel",
+        "Middelpunt"
       ],
       "group_title": "Bissectrice in een rechthoek",
       "intro_text": "M 4, 2 is het snijpunt van AC en EF. Cirkel c heeft middelpunt M en gaat \ndoor D. Afhankelijk van de positie van punt P (en dus van de waarde van\np) is de cirkel groter of kleiner. Er is precies één waarde van p waarvoor\ncirkel c raakt aan OA en BC. In figuur 2 is deze situatie weergegeven.\nfiguur 2",
@@ -805,8 +811,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Berekenen",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Exponentiële breuk",
       "intro_text": "1\nDe functie f wordt gegeven door f x = ( ).\ne x + 1\nDe grafiek van f heeft twee horizontale asymptoten.",
@@ -847,7 +854,8 @@
       "subject": "Wiskunde B",
       "topic": "Differentiaalrekening",
       "subtopics": [
-        "kettingregel"
+        "Bewijzen & Afleiden",
+        "Integraal & Oppervlakte"
       ],
       "group_title": "Exponentiële breuk",
       "intro_text": "Een primitieve van f is F x ( ) = x - ln e  x + 1 .",
@@ -883,7 +891,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "grafiek"
+        "Bewijzen & Afleiden",
+        "Grafiek"
       ],
       "group_title": "Exponentiële breuk",
       "intro_text": "Lijn k heeft vergelijking x = a, met a  0.\nDe grafiek van f, de x-as, de y-as en lijn k sluiten een vlakdeel in. De\noppervlakte van dit vlakdeel is voor elke waarde van a kleiner dan ln 2. ",

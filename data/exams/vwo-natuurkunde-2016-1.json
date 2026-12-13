@@ -18,9 +18,8 @@
       "subject": "Natuurkunde",
       "topic": "Elektriciteit & Magnetisme",
       "subtopics": [
-        "spanning",
-        "stroomsterkte",
-        "weerstand"
+        "Berekenen",
+        "Elektrische Schakeling"
       ],
       "group_title": "Gekleurde LED’s",
       "intro_text": "Een LED (Light Emitting Diode) is een diode die licht uitzendt als deze in\nde doorlaatrichting geschakeld is. In figuur 1 staan de (U,I)-\nkarakteristieken van een aantal LED’s met verschillende kleuren.\nfiguur 1\n1,90\nU groen\n(V)\n1,85\ngeel\n1,80\n1,75\n1,70 rood\n1,65\n1,60\n1,55\n1,50\n1,45\n0\n0 0,2 0,4 0,6 0,8 1,0 1,2 1,4 1,6 1,8 2,0\nI (mA)\nIn figuur 2 is een schakeling getekend figuur 2\nwaarin een rode LED in serie geschakeld U = 3,00 V\nis met een weerstand. + -\nDe spanning U = 3,00 V.\nDoor de rode LED in figuur 2 loopt een\nstroomsterkte van 0,60 mA.",
@@ -64,9 +63,8 @@
       "subject": "Natuurkunde",
       "topic": "Elektriciteit & Magnetisme",
       "subtopics": [
-        "spanning",
-        "stroomsterkte",
-        "weerstand"
+        "Verklaren & Uitleggen",
+        "Elektrische Schakeling"
       ],
       "group_title": "Gekleurde LED’s",
       "intro_text": null,
@@ -104,7 +102,8 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "energie"
+        "Verklaren & Uitleggen",
+        "Energie"
       ],
       "group_title": "Gekleurde LED’s",
       "intro_text": "figuur 3\nU\n+ -\nLED\nA B\nIn figuur 4 staan vier schema’s met energieniveaus van de\ngeleidings-elektronen weergegeven.\nfiguur 4\nA A B B\nE\nB B A A\nI II III IV\nIn één van de schema’s is het proces waarbij in een LED licht ontstaat\njuist weergegeven.",
@@ -145,9 +144,10 @@
       "subject": "Natuurkunde",
       "topic": "Elektriciteit & Magnetisme",
       "subtopics": [
-        "spanning",
-        "stroomsterkte",
-        "elektron"
+        "Berekenen",
+        "Elektrische Schakeling",
+        "Optica & Golven",
+        "Straling & Kernfysica"
       ],
       "group_title": "Gekleurde LED’s",
       "intro_text": "Een bepaalde, blauwe, LED zendt fotonen uit met een golflengte van\n470 nm en zendt een vermogen van 0,075 W aan licht uit. De\nstroomsterkte door de LED bedraagt 50 mA.\nUit deze gegevens volgt dat niet bij alle geleidings-elektronen die door\ndeze LED gaan, een ‘blauw’ foton vrijkomt. Dit gebeurt slechts bij een\nbepaald percentage van de geleidings-elektronen.",
@@ -193,8 +193,8 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "kracht",
-        "massa"
+        "Berekenen",
+        "Krachten & Beweging"
       ],
       "group_title": "kabel duizenden kilometers omhoog klimmen. Wat je nodig hebt is een strakke",
       "intro_text": "kabel en een slimme manier van klimmen.\nkabel figuur 1\nIn figuur 1 is de gravitatiekracht F\nop een voorwerp als functie van de (in N)\nhoogte boven het aardoppervlak\nweergegeven. Ook is de Fmpz\nmiddelpuntzoekende kracht\nweergegeven die nodig is voor dat Fg\nvoorwerp als het beweegt met\ndezelfde omlooptijd als de aarde.",
@@ -243,9 +243,8 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "kracht",
-        "snelheid",
-        "massa"
+        "Uitwerkbijlage",
+        "Berekenen"
       ],
       "group_title": "kabel duizenden kilometers omhoog klimmen. Wat je nodig hebt is een strakke",
       "intro_text": "figuur 2\nB geostationaire hoogte\nIn dat geval staat de kabel strak gespannen.",
@@ -288,8 +287,8 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "snelheid",
-        "arbeid"
+        "Uitwerkbijlage",
+        "Berekenen"
       ],
       "group_title": "MODELREGELS STARTWAARDEN",
       "intro_text": "in SI-eenheden\n1 rx = Ra + x t = 0\n2 mtot = m_lift + m_brandstof dt = 10\n3 Fg = G * Ma * mtot / rx^2 Ra = 6,371E6\n4 Fmpz = mtot * 4π^2 *rx / (24*3600)^2 Ma = 5,972E24\n5 Fmotor = Fg - Fmpz G = 6,6726E-11\n6 dx = v * dt m_lift = 1000\n7 x = x + dx m_brandstof = 10000\n8 dW = Fmotor * dx verbrandingswarmte = 30E6\n9 dm_brandstof = ……………………………… x = 0\n10 m_brandstof= m_brandstof - dm_brandstof v = 27,8\n11 als x > 4,0E7 Dan stop Eindals\n12 t = t + dt\nFg = G * Ma*mtot/rx2 rx\nMa Fg Ra\nMa = 5,972.1024 rx = Ra + x\nRa = 6,371.106\nG\nG = 6,6726.10-11 m_lift\nmtot m_lift = 1000\nmtot = m_lift + m_brandstof\nverbrandingswarmte\n= 30.106 Fmpz\nFmpz = mtot * 4ϖ2 * rx/(24 * 3600)2\nm_brandstof Fmotor\n= 10.103 Fmotor = Fg - Fmpz\nm_brandstof = x = 0\nm_brandstof - dm_brandstof x x = x + dx\ndW v\ndx = v * dt Als x > 4,0.107\ndm_brandstof =............. dW = Fmotor*dx v = 27,8 Dan stop\nEindals\nII I SI-eenheden",
@@ -330,9 +329,9 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "kracht",
-        "arbeid",
-        "massa"
+        "Verklaren & Uitleggen",
+        "Kracht",
+        "Arbeid"
       ],
       "group_title": "MODELREGELS STARTWAARDEN",
       "intro_text": "De resultaten van het model staan weergegeven in figuur 4 als de lift\nbegint met 10·103 kg brandstof (gestippelde lijn) en met 5,0·103 kg\nbrandstof (getrokken lijn). Je ziet dat bij de lift die begint met 10·103 kg\nbrandstof op het eind 1,2·103 kg brandstof over is en dus 8,8·103 kg\nverbruikt is.\nfiguur 4\nmbrandstof 10\n( · 103 kg)\n8\n6\n4\n2\n0\n0 5 10 15 20 25 30 35 40\nh (103 km)\nEen lift die start met minder dan 8,8·103 kg (bijvoorbeeld 5,0·103 kg) komt\nook boven en heeft zelfs brandstof over.",
@@ -375,9 +374,10 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "kracht",
-        "snelheid",
-        "versnelling"
+        "Uitwerkbijlage",
+        "Lijnen tekenen",
+        "Grafiek tekenen",
+        "Tekenen & Construeren"
       ],
       "group_title": "MODELREGELS STARTWAARDEN",
       "intro_text": "Het model gaat uit van een lift met constante figuur 5\nsnelheid. In werkelijkheid kan dat niet.\nv\nVolgens een ander model start de lift met (ms-1)\nvoldoende brandstof vanuit stilstand en 15\nneemt de snelheid toe zoals weergegeven\nin figuur 5. Na 1,0 dag is de massa van de 10\nlift met brandstof gelijk aan 6,0·103 kg.\nFiguur 5 staat vergroot weergegeven op 5\nde uitwerkbijlage.\n0\n0 0,5 1,0 1,5 2,0",
@@ -425,7 +425,8 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "snelheid"
+        "Uitwerkbijlage",
+        "Snelheid"
       ],
       "group_title": "MODELREGELS STARTWAARDEN",
       "intro_text": null,
@@ -466,7 +467,8 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "beweging"
+        "Bewijzen & Afleiden",
+        "Beweging"
       ],
       "group_title": "Vliegen",
       "intro_text": "Vogels en vleermuizen, figuur 1\nmaar ook insecten, x\nbewegen zich voort\ndoor hun vleugels op\nen neer te bewegen.\nDe verticale afstand\ntussen de uiterste d\nstanden van de\nvleugeltippen noemen\nwe de slaggrootte d.\nDe afstand die\nhorizontaal bij een volledige op- en neergaande beweging wordt\nafgelegd, noemen we x. In figuur 1 zijn deze grootheden aangegeven.\nDe verhouding d wordt het getal van Strouhal (St) genoemd.\nx\nUit biomechanisch onderzoek blijkt dat voor zeer uiteenlopende vliegende\ndieren geldt: St = 0,30. Het getal van Strouhal is een voorbeeld van een\ndimensieloze grootheid. Een dimensieloze grootheid heeft geen eenheid.",
@@ -499,8 +501,9 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "snelheid",
-        "beweging"
+        "Berekenen",
+        "Bewijzen & Afleiden",
+        "Evenwicht & Reactiesnelheid"
       ],
       "group_title": "Vliegen",
       "intro_text": "Het getal van Strouhal kan in de praktijk berekend worden met:\nf d ⋅\nSt =. (1)\nv\nHierin is:\n- St het getal van Strouhal;\n- f de slagfrequentie in Hz;\n- d de slaggrootte in m;\n- v de vliegsnelheid in m s-1.\nd",
@@ -536,7 +539,7 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "snelheid"
+        "Snelheid"
       ],
       "group_title": "Vliegen",
       "intro_text": "figuur 2a figuur 2b figuur 2c",
@@ -569,8 +572,9 @@
       "subject": "Natuurkunde",
       "topic": "Straling & Materie",
       "subtopics": [
-        "alfa",
-        "drachten"
+        "Uitwerkbijlage",
+        "Tekenen & Construeren",
+        "Verklaren & Uitleggen"
       ],
       "group_title": "Vliegen",
       "intro_text": "De vliegbeweging van twee figuur 3\nverschillende vogels wordt u u u 0,20\nvergeleken. Beide vogels (m) (m) (m) A\nhebben bij x = 0 m de 0,10\nvleugeltip in de laagste\nO\nstand. 0\n0 0,10 0,10 0,10 0,20 0,20 0,20 0,30 0,30 0,30 0,40 0,40 0,40 0,50 0,50 0,50 0,60 0,60 0,60 0,70 0,70 0,70\nIn figuur 3 is de verticale x (m) x (m) x (m)\nuitwijking van de vleugeltip -0,10\nvan vogel 1 als functie van\nde horizontale afstand x -0,20\n0\nweergegeven. In de figuur is\ntussen de oorsprong (O) en de hoogste vleugelstand (A) een rechte\nstippellijn getrokken.\nVogel 1 bereikt zijn uiterste vleugelstand (A) bij x = 0,50 m.\nVogel 2 is groter en bereikt zijn uiterste stand (B) bij x = 0,60 m.\nFiguur 3 staat vergroot op de uitwerkbijlage.",
@@ -613,8 +617,9 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "snelheid",
-        "massa"
+        "Uitwerkbijlage",
+        "Bewijzen & Afleiden",
+        "Verklaren & Uitleggen"
       ],
       "group_title": "Vliegen",
       "intro_text": "…… ∝ k p.\nHierin is:\n- ∝ evenredig met;\n- k schaalfactor;\n- p een getal, afhankelijk van de betreffende grootheid.\nDe vliegsnelheid hangt alleen af van de massa m en de\nm\nvleugeloppervlakte A van de vogel: v ∝.\nA\nDe schaalwet voor de slagfrequentie luidt: f ∝ k p.",
@@ -665,9 +670,8 @@
       "subject": "Natuurkunde",
       "topic": "Trillingen & Golven",
       "subtopics": [
-        "trilling",
-        "frequentie",
-        "veer"
+        "Berekenen",
+        "Optica & Golven"
       ],
       "group_title": "te zijn: om dat te begrijpen is een quantumfysisch model nodig!",
       "intro_text": "De trillingsfrequentie f van dit massa-veersysteem is 6,92 10 Hz. ⋅ 13\nHiermee kan met het klassieke model de veerconstante berekend worden.",
@@ -711,9 +715,8 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "snelheid",
-        "energie",
-        "massa"
+        "Berekenen",
+        "Verklaren & Uitleggen"
       ],
       "group_title": "te zijn: om dat te begrijpen is een quantumfysisch model nodig!",
       "intro_text": "In figuur 1 is de klassieke waarschijnlijkheidsverdeling P(u) van het\ntrillende H-atoom in het massa-veersysteem gegeven met amplitude\nA = 5,54 10 ⋅ - 11 m.\nKlassieke waarschijnlijkheidsverdeling\nfiguur 1\nP (u) P (u) P (u)\n0\n-60 -40 -20 0 20 40 60\nu (pm)\nI H\nA 0 A\nUit de oppervlakte tussen twee posities onder de\nwaarschijnlijkheidsverdeling is het percentage van de tijd te berekenen\ndat een trillende massa zich tussen die twee posities bevindt.",
@@ -754,9 +757,11 @@
       "subject": "Natuurkunde",
       "topic": "Trillingen & Golven",
       "subtopics": [
-        "frequentie",
-        "veer",
-        "spectrum"
+        "Uitwerkbijlage",
+        "Tekenen & Construeren",
+        "Berekenen",
+        "Bewijzen & Afleiden",
+        "Verklaren & Uitleggen"
       ],
       "group_title": "te zijn: om dat te begrijpen is een quantumfysisch model nodig!",
       "intro_text": "Het spectrum van waterstofjodidegas is een lijnenspectrum. In dit\nspectrum zijn onder andere drie lijnen te zien. Zie figuur 2.\nfiguur 2\nA B C\n0,6 0,8 1,0 1,2 1,4 1,6 1,8 2,0 2,2\nf (·1014 Hz)\nDit lijnenspectrum is niet te verklaren met het klassieke model van het\nmassa-veersysteem.\nBlijkbaar heeft het HI-molecuul discrete energieniveaus.\nUit het spectrum van figuur 2 kan men het figuur 3\nenergie-niveau-schema van HI afleiden. E n=3\nDit is in figuur 3 weergegeven.\nDe energieniveaus worden aangegeven met de\nquantumgetallen n = 0, 1, 2, …. n=2\nFiguur 3 staat ook op de uitwerkbijlage.",
@@ -805,9 +810,8 @@
       "subject": "Natuurkunde",
       "topic": "Quantumwereld & Relativiteit",
       "subtopics": [
-        "quantum",
-        "waterstof",
-        "put"
+        "Quantum",
+        "Waterstof"
       ],
       "group_title": "te zijn: om dat te begrijpen is een quantumfysisch model nodig!",
       "intro_text": null,
@@ -848,9 +852,9 @@
       "subject": "Natuurkunde",
       "topic": "Quantumwereld & Relativiteit",
       "subtopics": [
-        "quantum",
-        "heisenberg",
-        "waterstof"
+        "Quantum",
+        "Heisenberg",
+        "Waterstof"
       ],
       "group_title": "te zijn: om dat te begrijpen is een quantumfysisch model nodig!",
       "intro_text": "In de quantumfysica is het uitgesloten dat het waterstofatoom in het\nmolecuul HI helemaal stilstaat.",
@@ -886,9 +890,8 @@
       "subject": "Natuurkunde",
       "topic": "Straling & Materie",
       "subtopics": [
-        "straling",
-        "verval",
-        "activiteit"
+        "Berekenen",
+        "Straling & Kernfysica"
       ],
       "group_title": "Onderzoek van bot met calcium-47",
       "intro_text": "In deze opgave bekijken we een patiënt waarbij de botten in de benen\nworden onderzocht. Hierbij gebruikt men calcium omdat dit gemakkelijk\ndoor het lichaam opgenomen en getransporteerd wordt naar de botten.\nDe patiënt krijgt een hoeveelheid van de instabiele isotoop calcium-47\ntoegediend, die bij verval een bèta-min-deeltje en gammastraling uitzendt:\n47 Ca → 47 Sc + β - + γ.\nDe gammastraling kan buiten het lichaam gedetecteerd worden. De arts\nkan zo zien of er met de botten iets bijzonders aan de hand is.\nBij het begin van het onderzoek krijgt de patiënt een hoeveelheid\ncalcium-47 toegediend met een activiteit van 2,5 MBq.",
@@ -934,9 +937,8 @@
       "subject": "Natuurkunde",
       "topic": "Straling & Materie",
       "subtopics": [
-        "straling",
-        "foton",
-        "gamma"
+        "Verklaren & Uitleggen",
+        "Straling & Kernfysica"
       ],
       "group_title": "Onderzoek van bot met calcium-47",
       "intro_text": "De benen van de patiënt worden onder een apparaat gelegd dat\ngammastraling meet. Zie figuur 1.\nfiguur 1\nmonitor\ncomputer\nrijen gammadetectoren\nloodplaat met\nopeningen\nIn het apparaat zijn honderden gammadetectoren in rijen naast elkaar\ngeplaatst. Onder de gammadetectoren bevindt zich een dikke loden plaat.\nOnder elke gammadetector zit in de plaat een smal gat.\nElke gammadetector registreert alleen de straling die uit het deel van het\nbeen recht onder de detector komt.",
@@ -969,7 +971,8 @@
       "subject": "Natuurkunde",
       "topic": "Straling & Materie",
       "subtopics": [
-        "absorptie"
+        "Berekenen",
+        "Absorptie"
       ],
       "group_title": "Onderzoek van bot met calcium-47",
       "intro_text": null,
@@ -1020,9 +1023,8 @@
       "subject": "Natuurkunde",
       "topic": "Straling & Materie",
       "subtopics": [
-        "straling",
-        "verval",
-        "halveringstijd"
+        "Verklaren & Uitleggen",
+        "Straling & Kernfysica"
       ],
       "group_title": "Onderzoek van bot met calcium-47",
       "intro_text": "Een nadeel van deze onderzoeksmethode is de stralingsbelasting van het\nbot. Deze ontstaat voornamelijk door absorptie van bèta-min-deeltjes.\nDeze zijn niet alleen afkomstig van calcium-47 maar ook van scandium-47\n(dat ontstaat bij het verval van calcium-47).\nFiguur 2 toont het verloop van de gezamenlijke activiteit van beide\nisotopen in het bot van het bovenbeen.\nfiguur 2\nA\n(Bq)\n0 4 8 12 16 20 24 28 32\nt (dag)",
@@ -1065,8 +1067,8 @@
       "subject": "Natuurkunde",
       "topic": "Straling & Materie",
       "subtopics": [
-        "halveringstijd",
-        "alfa"
+        "Halveringstijd",
+        "Alfa"
       ],
       "group_title": "Onderzoek van bot met calcium-47",
       "intro_text": "De nucleaire diagnostiek zoals die hierboven beschreven is, laat plaatsen\nvan het bot zien waar iets bijzonders aan de hand is. Die informatie kan\nniet worden verkregen met behulp van echoscopie of een MRI-scan.",

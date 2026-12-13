@@ -18,8 +18,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Berekenen",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Twee machten van 2",
       "intro_text": "De functie f is gegeven door: figuur 1\ny\nf x ( ) = 2 x + 2 - 2 x\nf\nIn figuur 1 is een deel van de grafiek\nvan f weergegeven.\nDe functie heeft één extreme waarde\nen dat is een minimum.",
@@ -67,7 +68,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "grafiek"
+        "Berekenen",
+        "Algebraïsch / Exact"
       ],
       "group_title": "Twee machten van 2",
       "intro_text": "In figuur 2 is het gebied grijs gemaakt dat wordt begrensd door de grafiek\nvan f, de x-as en de lijnen met vergelijkingen x =- en 1 x =. 1\nIn figuur 3 is het rechthoekige gebied grijs gemaakt dat wordt begrensd\ndoor de x-as en de lijnen met vergelijkingen x =-, 1 x = en y 1 = k.\nDe waarde van k is zo gekozen dat het grijze gebied uit figuur 2 en het\ngrijze gebied uit figuur 3 dezelfde oppervlakte hebben.\nfiguur 2 figuur 3\ny y\nf f\ny = k\n–1 –1 O 1 x –1 –1 O 1 x",
@@ -115,7 +117,10 @@
       "question_number": 3,
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
-      "subtopics": [],
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Bewijzen & Afleiden"
+      ],
       "group_title": "De stelling van Ptolemaeus",
       "intro_text": "De Griekse wiskundige Ptolemaeus leefde van 87 tot 150 na Christus.\nIn een van zijn stellingen formuleert hij het volgende verband tussen de\nlengtes van de twee diagonalen en de vier zijden van een\nkoordenvierhoek ABCD:\nAC BD × = AB CD × + AD BC ×\nIn deze opgave gaan we deze stelling van Ptolemaeus in stappen bewijzen.\nIn de figuur is een koordenvierhoek ABCD getekend. Verder is op het\nverlengde van zijde AB, aan de kant van B, punt P getekend waarvoor\ngeldt:  ACD = PCB.\nfiguur\nC\nD\nA B P\nDe driehoeken ACD en PCB zijn gelijkvormig.",
       "question_text": "Bewijs dit. Je kunt hierbij gebruikmaken van de figuur op de uitwerkbijlage.",
@@ -162,7 +167,8 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "tan"
+        "Uitwerkbijlage",
+        "Bewijzen & Afleiden"
       ],
       "group_title": "De stelling van Ptolemaeus",
       "intro_text": "Ook de driehoeken BCD en PCA zijn gelijkvormig.",
@@ -208,7 +214,8 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "straal"
+        "Bewijzen & Afleiden",
+        "Straal"
       ],
       "group_title": "De stelling van Ptolemaeus",
       "intro_text": "Uit de gelijkvormigheid van de driehoeken BCD en PCA volgt de\nuitdrukking\nAP CD × = AC BD ×\nUit de gelijkvormigheid van de driehoeken ACD en PCB volgt voor\nBP CD × een soortgelijke uitdrukking.",
@@ -254,8 +261,8 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "straal"
+        "Grafiek tekenen",
+        "Tekenen & Construeren"
       ],
       "group_title": "Straal van een waterstraal",
       "intro_text": "In deze opgave kijken we naar figuur 1\nwater dat uit een cirkelvormige\nkraanopening stroomt. cirkel op hoogte h0\nmet straal r0\nIn figuur 1 is de vorm van de en stroomsnelheid v0\nwaterstraal getekend. Op elke\nhoogte is de horizontale\nx = h0 - h x = h0 - h x = h0 - h\ndoorsnede van de waterstraal een\ncirkel. De straal van die cirkel\nwordt naar beneden toe steeds\nkleiner. cirkel op hoogte h\nmet straal r\nOp hoogte h heeft de horizontale en stroomsnelheid v\ndoorsnede straal r en is de\nstroomsnelheid van het water v.\nh\nDe kraanopening heeft straal 0r en\nbevindt zich op hoogte 0h.\nDe snelheid waarmee het water uit\nde kraan stroomt, is 0v.\nHet hoogteverschil 0h - h geven\nwe aan met x.\nIn de formules van deze opgave is meter de eenheid van lengte en meter\nper seconde de eenheid van snelheid.\nUit de (natuurkundige) Wet van behoud van energie volgt:\nv 2 + 2 gh = v 2 + 2 gh (1)\n0 0\nHierin is g de valversnelling van 9,81 m/s2.\nDe hoeveelheid water die per seconde op een bepaalde hoogte\nvoorbijstroomt, is voor elke hoogte gelijk. Hieruit is af te leiden:\nr 2 × v = r 2 × v (2)\n0 0\nDoor formule 1 en formule 2 te combineren kan worden aangetoond:\nv 2\n4 0\nr = r × 2 + (3)\n0 v 0 2 gx",
@@ -309,8 +316,8 @@
       "subject": "Wiskunde B",
       "topic": "Integraalrekening",
       "subtopics": [
-        "inhoud",
-        "omwentelingslichaam"
+        "Berekenen",
+        "Integraal & Oppervlakte"
       ],
       "group_title": "Straal van een waterstraal",
       "intro_text": "figuur 2\nr\n0,01\nO 0,1 0,2 0,3 x\nAls deze grafiek wordt gewenteld om de horizontale x-as, ontstaat de\nvorm van de waterstraal (90 graden linksom gedraaid).\nDe inhoud van het omwentelingslichaam is gelijk aan de hoeveelheid\nwater waaruit de waterstraal op een bepaald moment bestaat.",
@@ -363,8 +370,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Berekenen",
+        "Goniometrie & Cirkels"
       ],
       "group_title": "Sinus en het kwadraat van sinus",
       "intro_text": "Voor 0  x  1  zijn de functies f en g gegeven door f x ( ) = sin( ) x en\n2\ng x ( ) = sin ( ) 2 x. De grafieken van f en g snijden elkaar in O en 1 ,1).\n2(\nV is het vlakdeel dat wordt begrensd door de twee grafieken.\nIn figuur 1 is V grijs gemaakt.\nfiguur 1\ny\n1\nf\ng\nV\nO 1 x\n-- ϖ 2",
@@ -412,7 +419,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "grafiek"
+        "Berekenen",
+        "Goniometrie & Cirkels"
       ],
       "group_title": "Sinus en het kwadraat van sinus",
       "intro_text": "De lijn met vergelijking x = p, met 0  p  1 , snijdt de grafiek van f in\n2\nhet punt A en die van g in het punt B. Zie figuur 2.\nfiguur 2\ny\nx = p\n1\nf\ng\nA\nB\nO 1 x\n-- ϖ 2\nDe lengte van lijnstuk AB is afhankelijk van p.",
@@ -465,7 +473,8 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "tan"
+        "Berekenen",
+        "Evenwicht & Reactiesnelheid"
       ],
       "group_title": "De vergelijking van Arrhenius",
       "intro_text": "Om een chemische reactie tot stand te brengen is een\nbepaalde hoeveelheid activeringsenergie nodig. De\nZweedse scheikundige en Nobelprijswinnaar Svante\nArrhenius heeft een vergelijking opgesteld die het\nverband aangeeft tussen het aantal reagerende\nmoleculen, de temperatuur en de activeringsenergie:\n E \n-  \nk = A × e  8,314 T \nHierin is\n- A de constante van Arrhenius;\n- E de activeringsenergie (in joule per mol);\n- T de temperatuur (in kelvin);\n- k een getal dat aangeeft hoeveel moleculen er per seconde reageren.\nDe vergelijking van Arrhenius kun je herleiden tot de volgende vorm:\n A \nE = 8,314 T × ln  \n k ",
@@ -513,7 +522,8 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel"
+        "Berekenen",
+        "Ecologie & Kringlopen"
       ],
       "group_title": "De vergelijking van Arrhenius",
       "intro_text": "Als voorbeeld bekijken we de chemische reactie waarbij stikstofdioxide\nwordt omgezet naar stikstofmonoxide en zuurstof.\nVoor deze reactie is in een proef vastgesteld dat k = 2,7·10–2 als T = 500\nen dat k = 2,4·10–1 als T = 550.",
@@ -554,9 +564,10 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "middelpunt",
-        "loodlijn"
+        "Uitwerkbijlage",
+        "Bewijzen & Afleiden",
+        "Raaklijn & Helling",
+        "Goniometrie & Cirkels"
       ],
       "group_title": "Op een cirkel",
       "intro_text": "Op de cirkel met middelpunt O(0, 0) ligt punt A(0, - 1). Punt P beweegt\n x = cos( ) \nover de cirkel volgens de bewegingsvergelijkingen \n y = sin( ) \nwaarbij  (met 0  1 ) de draaihoek in radialen is ten opzichte van\n2\nde positieve x-as.\nfiguur 1\nDe raaklijnen aan de cirkel in de\npunten A en P snijden elkaar in een y\npunt S. In figuur 1 is een mogelijke\nsituatie getekend. P\nVoor de x-coördinaat van S geldt: α\nO x\n1 + sin( ) \nx =\ncos( ) \nA S",
@@ -609,9 +620,9 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "loodlijn",
-        "middelloodlijn"
+        "Berekenen",
+        "Cirkel",
+        "Loodlijn"
       ],
       "group_title": "Op een cirkel",
       "intro_text": "figuur 2\nPunt Q op de cirkel is het beeld van\nP bij spiegeling in de y-as. Als P\nover de cirkel beweegt, veranderen y\nde posities van Q en van S. Bij deze\nbeweging blijven de lijnstukken AS\nen PQ evenwijdig. Q P\n1 α\nVoor 0   is er een positie O x\n2\nvan P waarbij de lijnstukken PQ en\nAS even lang zijn.\nIn figuur 2 is deze situatie getekend. A S",
@@ -679,9 +690,8 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "middelpunt",
-        "straal"
+        "Uitwerkbijlage",
+        "Bewijzen & Afleiden"
       ],
       "group_title": "Middelloodlijn en koordenvierhoek",
       "intro_text": "Gegeven is een scherphoekige driehoek ABC waarin de middelloodlijn\nvan AB zijde BC snijdt. De cirkel door de punten A, B en C heeft als\nmiddelpunt M. De middelloodlijn van AB gaat dus door M. Deze\nmiddelloodlijn snijdt AB in punt R en BC in punt S. Zie de figuur.\nIn de figuur is ook vierhoek AMSC aangegeven.\nfiguur\nC\nS\nM\nA R B",

@@ -75,9 +75,133 @@ export function formatTopicOptionLabel(topic: string, stats?: TopicStats): strin
   return `${topic} (${countLabel})`;
 }
 
+export const ACTION_QUICK_TAGS: readonly string[] = [
+  'Lijnen tekenen',
+  'Tekenen & Construeren',
+  'Uitwerkbijlage',
+  'Grafiek tekenen',
+  'Grafiek aflezen',
+  'Vectoren & Krachten tekenen',
+  'Structuurformule tekenen',
+  'Reactievergelijking',
+  'Berekenen',
+  'Bewijzen & Afleiden',
+  'Verklaren & Uitleggen',
+  'Tabel invullen',
+  'Meerkeuzevraag',
+  'Citeervraag',
+] as const;
+
+const SEARCH_TOKEN_EXPANSIONS: Readonly<Record<string, readonly string[]>> = {
+  lein: ['lijnen tekenen', 'lijn', 'raaklijn', 'hulplijn', 'lichtstraal', 'vector', 'pijl'],
+  leinen: ['lijnen tekenen', 'lijn', 'raaklijn', 'hulplijn', 'lichtstraal', 'vector', 'pijl'],
+  lijn: ['lijnen tekenen', 'lijn', 'raaklijn', 'hulplijn', 'lichtstraal', 'symmetrielijn', 'hoogtelijn', 'veldlijn'],
+  lijnen: ['lijnen tekenen', 'lijn', 'raaklijn', 'hulplijn', 'lichtstraal', 'symmetrielijn', 'hoogtelijn', 'veldlijn'],
+  teken: ['tekenen & construeren', 'lijnen tekenen', 'grafiek tekenen', 'structuurformule tekenen', 'teken', 'construeer', 'schets'],
+  tekenen: ['tekenen & construeren', 'lijnen tekenen', 'grafiek tekenen', 'structuurformule tekenen', 'teken', 'construeer', 'schets'],
+  schets: ['tekenen & construeren', 'grafiek tekenen', 'schets'],
+  schetsen: ['tekenen & construeren', 'grafiek tekenen', 'schets'],
+  construeren: ['tekenen & construeren', 'lijnen tekenen', 'vectoren & krachten tekenen', 'construeer', 'constructie'],
+  constructie: ['tekenen & construeren', 'lijnen tekenen', 'vectoren & krachten tekenen', 'construeer', 'constructie'],
+  uitwerk: ['uitwerkbijlage'],
+  bijlage: ['uitwerkbijlage'],
+  uitwerkbijlage: ['uitwerkbijlage'],
+  grafiek: ['grafiek tekenen', 'grafiek aflezen', 'grafiek', 'diagram'],
+  grafieken: ['grafiek tekenen', 'grafiek aflezen', 'grafiek', 'diagram'],
+  diagram: ['grafiek tekenen', 'grafiek aflezen', 'diagram', 'grafiek'],
+  pijl: ['vectoren & krachten tekenen', 'lijnen tekenen', 'pijl', 'vector'],
+  pijlen: ['vectoren & krachten tekenen', 'lijnen tekenen', 'pijl', 'vector'],
+  vector: ['vectoren & krachten tekenen', 'vector', 'kracht'],
+  vectoren: ['vectoren & krachten tekenen', 'vector', 'kracht'],
+  bewijs: ['bewijzen & afleiden', 'bewijs', 'leid af', 'toon aan'],
+  bewijzen: ['bewijzen & afleiden', 'bewijs', 'leid af', 'toon aan'],
+  afleiden: ['bewijzen & afleiden', 'leid af', 'afleiden'],
+  uitleg: ['verklaren & uitleggen', 'verklaar', 'leg uit', 'beredeneer'],
+  uitleggen: ['verklaren & uitleggen', 'verklaar', 'leg uit', 'beredeneer'],
+  verklaren: ['verklaren & uitleggen', 'verklaar', 'leg uit', 'beredeneer'],
+  waarom: ['verklaren & uitleggen', 'waarom', 'verklaar'],
+  rekenen: ['berekenen', 'bereken'],
+  bereken: ['berekenen', 'bereken'],
+  berekenen: ['berekenen', 'bereken'],
+  structuur: ['structuurformule tekenen', 'structuurformule', 'lewis'],
+  structuurformule: ['structuurformule tekenen', 'structuurformule'],
+  reactie: ['reactievergelijking', 'halfreactie', 'reactie'],
+  vergelijking: ['reactievergelijking', 'vergelijking'],
+  meerkeuze: ['meerkeuzevraag'],
+  mc: ['meerkeuzevraag'],
+  citeer: ['citeervraag', 'citeer', 'quote'],
+  citeren: ['citeervraag', 'citeer', 'quote'],
+};
+
+/**
+ * Context-aware, multi-word, and Dutch synonym/typo-tolerant search matcher
+ * over a question, its action/concept tags, its linked ExamContext, and its rubric.
+ */
+export function matchesQuestionSearch(
+  enriched: EnrichedQuestion,
+  rawQuery: string
+): boolean {
+  const normalized = rawQuery.trim().toLowerCase();
+  if (!normalized) return true;
+
+  const rubricText = enriched.rubric
+    .map((r) => `${r.criterion} ${r.notes ?? ''}`)
+    .join(' ');
+
+  const haystack = [
+    enriched.question_text,
+    enriched.topic,
+    enriched.subject,
+    enriched.subtopics.join(' '),
+    enriched.group_title ?? '',
+    enriched.intro_text ?? '',
+    enriched.exam_title,
+    enriched.context?.title ?? '',
+    enriched.context?.content ?? '',
+    rubricText,
+    enriched.worksheet_image ? 'uitwerkbijlage tekenen' : '',
+    enriched.is_multiple_choice ? 'meerkeuzevraag' : '',
+  ]
+    .join(' ')
+    .toLowerCase();
+
+  if (haystack.includes(normalized)) {
+    return true;
+  }
+
+  const tokens = normalized.split(/\s+/).filter((t) => t.length > 0);
+  if (tokens.length === 0) return true;
+
+  return tokens.every((token) => {
+    if (haystack.includes(token)) {
+      return true;
+    }
+    const variants = SEARCH_TOKEN_EXPANSIONS[token];
+    if (variants) {
+      return variants.some((v) => haystack.includes(v));
+    }
+    return false;
+  });
+}
+
+export function getTagCounts(
+  exams: readonly Exam[],
+  filter: Omit<QuestionFilter, 'tag'> = {}
+): Map<string, number> {
+  const base = filterQuestions(exams, { ...filter, tag: 'ALL' });
+  const counts = new Map<string, number>();
+  for (const q of base) {
+    for (const tag of q.subtopics) {
+      counts.set(tag, (counts.get(tag) ?? 0) + 1);
+    }
+  }
+  return counts;
+}
+
 export interface QuestionFilter {
   subject?: Subject | 'ALL';
   topic?: string | 'ALL';
+  tag?: string | 'ALL';
   minDifficulty?: number;
   maxDifficulty?: number;
   searchQuery?: string;
@@ -191,6 +315,13 @@ export function filterQuestions(
       if (filter.topic && filter.topic !== 'ALL' && q.topic !== filter.topic) {
         continue;
       }
+      if (filter.tag && filter.tag !== 'ALL') {
+        const tagLower = filter.tag.toLowerCase();
+        const hasTag = q.subtopics.some((t) => t.toLowerCase() === tagLower);
+        if (!hasTag) {
+          continue;
+        }
+      }
       if (q.difficulty_level < minDiff || q.difficulty_level > maxDiff) {
         continue;
       }
@@ -200,23 +331,8 @@ export function filterQuestions(
 
       const enriched = enrichQuestion(q, exam);
 
-      if (search.length > 0) {
-        const haystack = [
-          enriched.question_text,
-          enriched.topic,
-          enriched.subtopics.join(' '),
-          enriched.group_title ?? '',
-          enriched.intro_text ?? '',
-          enriched.exam_title,
-          enriched.context?.title ?? '',
-          enriched.context?.content ?? '',
-        ]
-          .join(' ')
-          .toLowerCase();
-
-        if (!haystack.includes(search)) {
-          continue;
-        }
+      if (search.length > 0 && !matchesQuestionSearch(enriched, search)) {
+        continue;
       }
 
       results.push(enriched);

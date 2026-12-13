@@ -18,7 +18,7 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "tan"
+        "Berekenen"
       ],
       "group_title": "Beweging over twee lijnen",
       "intro_text": "Voor t  0 beweegt het punt P volgens de bewegingsvergelijkingen:\n x ( ) t = 8 t 2\n P\ny ( ) t = 4 - 4 t 2\n P\nVoor t  0 beweegt tegelijkertijd het punt Q volgens de\nbewegingsvergelijkingen:\nx ( ) t =+ 1 3 t\n Q\n y ( ) t = 4 t\nQ\nHierbij is t de tijd.\nZowel de baan van P als de baan van Q is een deel van een lijn.\nIn figuur 1 zijn deze banen weergegeven.\nfiguur 1\nIn figuur 1 is de positie van P en van Q voor een waarde van t\nweergegeven. Er geldt:\n- P ligt onder de x-as en Q ligt boven de x-as én\n- P en Q hebben gelijke afstand tot de x-as.",
@@ -60,7 +60,9 @@
       "question_number": 2,
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
-      "subtopics": [],
+      "subtopics": [
+        "Bewijzen & Afleiden"
+      ],
       "group_title": "Beweging over twee lijnen",
       "intro_text": null,
       "question_text": "Bewijs dat op t = 5 de snelheid van P inderdaad acht keer zo groot is\nals de snelheid van Q.",
@@ -105,8 +107,8 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "lijnstuk",
-        "coördinaten"
+        "Berekenen",
+        "Raaklijn & Helling"
       ],
       "group_title": "Beweging over twee lijnen",
       "intro_text": "In figuur 2 zijn opnieuw de banen van P en Q weergegeven. Ook is voor\nt = 1 en voor t = 1 1 het lijnstuk PQ weergegeven. De helling van lijnstuk\n2 2\nPQ is afhankelijk van t.\nfiguur 2\nOp een tijdstip t is de helling van lijnstuk PQ gelijk aan 4 3.",
@@ -154,9 +156,10 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "sin",
-        "cos",
-        "tan"
+        "Uitwerkbijlage",
+        "Berekenen",
+        "Algebraïsch / Exact",
+        "Elektrische Schakeling"
       ],
       "group_title": "Opbrengst van zonnepanelen",
       "intro_text": "Op het platte dak van de uitbouw van foto\neen huis aan de Parallelweg 10A\nworden tien even grote\nzonnepanelen geïnstalleerd.\nDe panelen worden op een stalen\nframe gemonteerd dat gekanteld is\nin de richting van het zuiden. Op\nhet horizontale platte dak worden\nze in twee rijen achter elkaar\ngeplaatst. Zie de foto.\nVoorafgaand aan de installatie heeft de leverancier een tekening gemaakt\nvan een zijaanzicht van de opstelling van de panelen. Zie figuur 1, die ook\nvergroot op de uitwerkbijlage staat. In die situatie verwacht de leverancier\nmaximale energieopbrengst.\nfiguur 1\nMet behulp van deze tekening berekent de leverancier de lengte b (in cm)\nvan de te gebruiken panelen. In de tekening geldt:\n- de punten P, Q, R en S zijn de hoekpunten van twee panelen; punt P\nligt recht boven de linker dakrand en punt S recht boven de rechter\ndakrand;\n- de panelen maken een hoek van 30 met het dakoppervlak;\n- de lengte van de dakrand is 172 cm;\n- de lengte van PQ en van RS is b cm;\n- b is zo gekozen dat een zonnestraal door Q, die een hoek van 28\nmet de dakrand maakt, in R terecht komt; in dat geval ligt de achterste\nrij panelen niet in de schaduw van de voorste rij panelen.\nDe rand en de dikte van de zonnepanelen worden in deze opgave buiten\nbeschouwing gelaten.",
@@ -210,8 +213,7 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "sin",
-        "cos"
+        "Berekenen"
       ],
       "group_title": "Opbrengst van zonnepanelen",
       "intro_text": "figuur 2\nDe formule bij deze kromme is van de vorm:\nP = p cos( qt ) + sin(2 qt ) met 0  q  0,4\nA\nHierbij is t de tijd in uren met t = 7 om 7.00 uur.\nDe kromme gaat onder andere door de punten (9;1,0) en (18; 2,9).",
@@ -259,8 +261,10 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "sin",
-        "cos"
+        "Berekenen",
+        "Integraal & Oppervlakte",
+        "Elektrische Schakeling",
+        "Redox & Elektrochemie"
       ],
       "group_title": "Opbrengst van zonnepanelen",
       "intro_text": "De buren op huisnummer 10B hebben ook zonnepanelen. De\nenergieopbrengst van deze panelen wordt direct gebruikt of direct\nteruggeleverd aan de energiemaatschappij. Eventueel energieverlies\nwordt in deze opgave buiten beschouwing gelaten.\nDe energieopbrengst wordt onder andere gebruikt voor het opladen van\neen elektrische auto. Alle elektriciteit die tijdens het opladen wordt\nopgewekt, wordt direct in de accu van de auto opgeslagen. Zo wordt de\naccu met enkel zonne-energie opgeladen.\nOp 31 augustus wordt het geleverde vermogen P in kW tussen B\nzonsopkomst en zonsondergang van de zonnepanelen op dit adres in een\nmodel benaderd met de formule:\nP =- 4,8cos(0,23 ) t\nB\nHierbij is t de tijd in uren met t = 7 om 7.00 uur.\nDe grafiek van P is in figuur 3 weergegeven. B\nfiguur 3\nDe energieopbrengst E in kWh tussen twee tijdstippen 1t en 2t is te\nberekenen met de integraal:\nt 2\nE = P B d t met 1 t  t\n2\nt 1\nOm 11.00 uur wordt de elektrische auto aan de laadpaal gekoppeld.\nDe accu, met opslagcapaciteit 72 kWh, is op dat tijdstip voor de helft\nopgeladen.\nt 2\nMet behulp van de integraal  P B d t kan worden berekend hoe lang\n11\nhet duurt tot de accu voor driekwart is opgeladen met de elektriciteit die\ndoor de panelen is opgewekt.",
@@ -313,8 +317,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Berekenen",
+        "Algebraïsch / Exact"
       ],
       "group_title": "Vierkant en driehoek",
       "intro_text": "De functie f wordt gegeven door f x ( ) = ln(3 ) x.\nIn figuur 1 zijn de grafiek van f en het vierkant PQRS weergegeven.\nfiguur 1\nVoor vierkant PQRS geldt:\n- elke zijde is evenwijdig met de x-as of de y-as;\n- de hoekpunten P en R liggen op de grafiek van f;\n- de x-coördinaat van R is drie keer zo groot als de x-coördinaat p\nvan P.",
@@ -362,7 +366,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "grafiek"
+        "Bewijzen & Afleiden",
+        "Raaklijn & Helling"
       ],
       "group_title": "Vierkant en driehoek",
       "intro_text": "De lijn met vergelijking y = a snijdt de y-as in punt A en de grafiek van\nf in punt B. De raaklijn in het punt B aan de grafiek van f snijdt de y-as in\npunt C. Zie figuur 2.\nfiguur 2\nEr geldt: voor elke waarde van a heeft lijnstuk AC lengte 1.",
@@ -410,7 +415,8 @@
       "subject": "Wiskunde B",
       "topic": "Integraalrekening",
       "subtopics": [
-        "oppervlakte"
+        "Bewijzen & Afleiden",
+        "Oppervlakte"
       ],
       "group_title": "Vierkant en driehoek",
       "intro_text": "figuur 3\nAls a varieert, varieert de lengte van zijde CD.\nAls L de lengte van zijde CD is, dan geldt voor de oppervlakte van de\ndriehoek:\nOpp( ACD ) = 1 L 2 - L 4\n2",
@@ -453,7 +459,8 @@
       "subject": "Wiskunde B",
       "topic": "Integraalrekening",
       "subtopics": [
-        "oppervlakte"
+        "Berekenen",
+        "Oppervlakte"
       ],
       "group_title": "Vierkant en driehoek",
       "intro_text": null,
@@ -504,9 +511,8 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "loodlijn",
-        "middelloodlijn",
-        "lijnstuk"
+        "Berekenen",
+        "Ruimtemeetkunde & Vectoren"
       ],
       "group_title": "Twee lijnstukken met eindpunt P",
       "intro_text": "Gegeven zijn de punten A(5,4) en B(8,5). Verder is een punt P p q (, )\ngegeven dat niet samenvalt met A of B.\nIn figuur 1 en 2 zijn voor twee posities van P de lijnstukken AP en BP\ngetekend.\nfiguur 1 figuur 2\nPunt P kan zo worden gekozen, dat P op de x-as ligt en AP en BP even\nlang zijn.",
@@ -550,8 +556,9 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "lijnstuk",
-        "coördinaten"
+        "Bewijzen & Afleiden",
+        "Lijnstuk",
+        "Coördinaten"
       ],
       "group_title": "Twee lijnstukken met eindpunt P",
       "intro_text": "figuur 3 figuur 4\nDe coördinaten van M zijn onafhankelijk van de positie van punt P.",
@@ -610,9 +617,10 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "snijpunt"
+        "Grafiek aflezen",
+        "Bewijzen & Afleiden",
+        "Raaklijn & Helling",
+        "Goniometrie & Cirkels"
       ],
       "group_title": "Wortel en sinus",
       "intro_text": "De functies f en g worden gegeven door f x ( ) = x en ( ) g x = x + sin( ) x.\nIn figuur 1 zijn de grafieken van f en g weergegeven.\nfiguur 1\nDe oorsprong O is een gemeenschappelijk punt van de twee grafieken.\nVerder snijden de grafieken elkaar achtereenvolgens in de\npunten S 1, S 2, S . 3,\nIn figuur 2 is een deel van figuur 2\nfiguur 1 rondom snijpunt S 2\nvergroot weergegeven.\nIn deze figuur zijn de raaklijnen\nin S aan de grafiek van f en de 2\ngrafiek van g gestippeld weergegeven.\n1\nDe helling van de grafiek van f in S is gelijk aan 2. De helling van\n2 \n1\nde grafiek van g in S is 2, dus twee keer zo groot.\n\nAls n een even getal is, geldt:\nIn de snijpunten S is de helling van de grafiek van g twee keer zo groot n\nals de helling van de grafiek van f.",
@@ -677,8 +685,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Bewijzen & Afleiden",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Drie keer over de lijn",
       "intro_text": "Voor x  0 en a  1 1 wordt de functie af gegeven door:\n2\n( ) x = a - x 2 ×+ x 3 x\naf\nDe grafiek van af heeft een knik met x-coördinaat a. Deze knik verdeelt\nde grafiek van af in twee delen. Links van deze knik bevindt zich een top\nvan de grafiek van af.\nDe y-coördinaat van deze top is te schrijven als:\ny = 2  1 a + 1  1 a + 1\ntop 3 3",
@@ -729,8 +738,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "grafiek",
-        "snijpunt"
+        "Berekenen",
+        "Grafiek",
+        "Snijpunt"
       ],
       "group_title": "Drie keer over de lijn",
       "intro_text": "In de figuur zijn de grafieken van 8f, f 20 en f 32 en de lijn l met\nvergelijking y = 16 weergegeven.\nfiguur\nAls a toeneemt, neemt de y-coördinaat  2 1 a + 1  1 a + 1 van de top toe.\n3 3\nOok de y-coördinaat af ( a van de knik neemt dan toe. )\nHet aantal gemeenschappelijke punten van de grafiek van af en lijn l\nhangt af van deze y-coördinaten. Zo snijden de grafiek van 8f en lijn l\nelkaar in één punt. De grafiek van f 20 snijdt lijn l in drie punten en de\ngrafiek van f 32 snijdt lijn l in één punt.\nDe waarden van a waarvoor de grafiek van af en lijn l drie snijpunten\nhebben, vormen een interval.",
@@ -783,8 +793,10 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Grafiek aflezen",
+        "Berekenen",
+        "Raaklijn & Helling",
+        "Integraal & Oppervlakte"
       ],
       "group_title": "Vlakdeel en rakende cirkel",
       "intro_text": "10e x\nDe functie f wordt gegeven door f x ( ) = - x - 1.\ne x + 1\nIn figuur 1 is de grafiek van f weergegeven.\nfiguur 1\nDe grafiek van f snijdt de y-as in het punt D.\nDe lijn k met vergelijking y = 1 1 x + 4 raakt de grafiek van f in D. D is het\n2\nenige punt van de grafiek van f dat op k ligt.\nDe grafiek van f snijdt de x-as in het punt E.\nV is het vlakdeel dat wordt ingesloten door de grafiek van f, lijn k en de\nverticale lijn door E. V wordt om de x-as gewenteld.",
@@ -827,7 +839,8 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel"
+        "Bewijzen & Afleiden",
+        "Cirkel"
       ],
       "group_title": "Vlakdeel en rakende cirkel",
       "intro_text": "figuur 2\nVergelijkingen van de scheve asymptoten zijn y =- - en x 1 y =- + x 9.",
@@ -870,9 +883,9 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "middelpunt",
-        "straal"
+        "Berekenen",
+        "Cirkel",
+        "Middelpunt"
       ],
       "group_title": "Vlakdeel en rakende cirkel",
       "intro_text": "In figuur 3 zijn de twee scheve asymptoten van de grafiek van f\nweergegeven. Ook is de cirkel met middelpunt M onder de x-as\nweergegeven. Deze cirkel raakt aan beide scheve asymptoten en\naan de x-as.\nfiguur 3",

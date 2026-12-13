@@ -18,8 +18,11 @@
       "subject": "Wiskunde B",
       "topic": "Differentiaalrekening",
       "subtopics": [
-        "raaklijn",
-        "helling"
+        "Lijnen tekenen",
+        "Berekenen",
+        "Bewijzen & Afleiden",
+        "Tekenen & Construeren",
+        "Raaklijn & Helling"
       ],
       "group_title": "Kromme K",
       "intro_text": "De kromme K is gegeven door de figuur\nbewegingsvergelijkingen:\n x t ( ) = cos ( ) 3 t\n met 0  t 1 \n= 3 2\n y t ( ) sin ( ) t\nIn de figuur is kromme K getekend. Ook is\nvoor een waarde van t in het bijbehorende\npunt van K de raaklijn aan K getekend.\nDe helling in het punt ( ( ), ( )) x t y t van K\nsin( ) t\nkan worden berekend met: -\ncos( ) t",
@@ -62,8 +65,8 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "sin",
-        "cos"
+        "Bewijzen & Afleiden",
+        "Raaklijn & Helling"
       ],
       "group_title": "Kromme K",
       "intro_text": "Een vergelijking van de raaklijn in het punt  x t ( ), y t ( )  van K is:\nsin( ) t\ny =- x + sin( ) t\ncos( ) t",
@@ -104,9 +107,8 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "sin",
-        "cos",
-        "tan"
+        "Bewijzen & Afleiden",
+        "Raaklijn & Helling"
       ],
       "group_title": "Kromme K",
       "intro_text": "De raaklijn snijdt de x-as in punt A en de y-as in punt B.",
@@ -147,7 +149,8 @@
       "subject": "Wiskunde B",
       "topic": "Vectoren",
       "subtopics": [
-        "vector"
+        "Berekenen",
+        "Ruimtemeetkunde & Vectoren"
       ],
       "group_title": "Vectoren spiegelen",
       "intro_text": "Wanneer een vector in een lijn wordt gespiegeld, wordt zowel het\nbeginpunt als het eindpunt van de vector in die lijn gespiegeld.\nHet resultaat is een nieuwe vector die het gespiegelde beginpunt en het\ngespiegelde eindpunt verbindt.\nfiguur 1\nIn figuur 1 is een voorbeeld weergegeven. \nDaarin wordt vector AB, met A 1,1 en \nB 2, 3, gespiegeld in de lijn met vergelijking \n\nx = 3. Het spiegelbeeld is dan vector CD,\nmet C 5,1 en D  4, 3. \n\nGegeven is punt F 7, 2 en vector OF .\n \nVector OF wordt in de x-as gespiegeld. Het spiegelbeeld is vector OG.\n   7 \nVoor één bepaalde combinatie van p en q geldt p OF × + q OG × = .\n - 3 ",
@@ -195,8 +198,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "snijpunt"
+        "Berekenen",
+        "Ruimtemeetkunde & Vectoren"
       ],
       "group_title": "Vectoren spiegelen",
       "intro_text": " x  3\nOok is gegeven de lijn k met vectorvoorstelling  =× t .\n y  4\nZie figuur 2.\n figuur 2\nVector OF wordt gespiegeld in lijn k.",
@@ -249,9 +252,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "snijpunt"
+        "Grafiek aflezen",
+        "Bewijzen & Afleiden",
+        "Raaklijn & Helling"
       ],
       "group_title": "Raaklijnen bij een vierdegraadsfunctie",
       "intro_text": "De functie pf is gegeven door: figuur 1\n( ) x = 1 x 4 - x 3 + px\npf 4\nDe lijn k heeft vergelijking y = px.\nLijn k raakt de grafiek van pf voor iedere\nwaarde van p in de oorsprong.\nDe lijn l is de raaklijn aan de grafiek van pf\nin het punt A met x-coördinaat 2.\nLijn l snijdt de y-as voor elke waarde van p\nin het punt B 0, 4. \nPunt M is het snijpunt van lijn k en lijn l.\nIn figuur 1 is de grafiek van pf\nweergegeven voor een waarde van p.\nDe raaklijnen k en l zijn gestippeld\nweergegeven.",
@@ -300,7 +303,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie"
+        "Berekenen",
+        "Raaklijn & Helling"
       ],
       "group_title": "Raaklijnen bij een vierdegraadsfunctie",
       "intro_text": null,
@@ -353,8 +357,8 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "tan",
-        "verdubbeling"
+        "Berekenen",
+        "Bewijzen & Afleiden"
       ],
       "group_title": "Bankenformules",
       "intro_text": "Op een spaarrekening wordt een bedrag gestort. Het jaarlijkse\nrentepercentage op deze spaarrekening is constant. Hierdoor groeit het\nbedrag op de spaarrekening exponentieel. Voor de spaarder is het\ninteressant om te weten na hoeveel jaar het bedrag is verdubbeld.\nln(2)\nDe verdubbelingstijd is exact te berekenen met de formule T =.\nln 1  + p \n100\nHierin is T de verdubbelingstijd in jaren en p het jaarlijkse\nrentepercentage.",
@@ -400,8 +404,11 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Lijnen tekenen",
+        "Grafiek tekenen",
+        "Bewijzen & Afleiden",
+        "Tekenen & Construeren",
+        "Raaklijn & Helling"
       ],
       "group_title": "Bankenformules",
       "intro_text": "Als je geen rekenmachine gebruikt, is de formule voor T onhandig.\nDaarom gebruiken bankmedewerkers, als zij de verdubbelingstijd willen\nweten, formules die de exacte verdubbelingstijd benaderen. Zulke\nformules noemen we bankenformules. Om zo’n bankenformule te vinden\nonderzoeken we eerst de noemer van de formule voor T. We bekijken dus\nde functie N gegeven door:\nN x = ( ) ln 1  + x  (met x  0 )\n100\nIn de figuur is de grafiek van N getekend. Ook is de raaklijn k aan de\ngrafiek van N in O getekend.\nfiguur\nEen vergelijking van k is y = 1 x. Als x  0 ligt de grafiek van N onder\n100\nlijn k. Verder geldt: als x groter wordt, dan wordt de verticale afstand\ntussen de grafiek van N en lijn k groter.",
@@ -444,7 +451,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "grafiek"
+        "Berekenen",
+        "Grafiek"
       ],
       "group_title": "Bankenformules",
       "intro_text": "ln(2) 100 ln(2) × 70\nT  ofwel T  \n1 p p p\n100\nDaarmee is een voorbeeld gevonden van een bankenformule: de exacte\nverdubbelingstijd T kan voor kleine positieve waarden van p benaderd\nworden door 70 p te berekenen. Deze benadering noemen we 1T.\nDe benadering met de formule T = 70 verschilt voor toenemende waarden\n1 p\nvan p steeds meer van de waarde volgens de exacte formule, waarmee\nde benadering dus steeds slechter wordt. Daarom wordt in de praktijk het\ngetal 70 in de teller aangepast als p groter wordt, bijvoorbeeld naar 72.\nDeze benadering noemen we T. 2\nIn de tabel wordt voor twee waarden van p de verdubbelingstijd in jaren\nvolgens de bankenformules T = 70 en T = 72 vergeleken met de\n1 p 2 p\nverdubbelingstijd volgens de exacte formule.\ntabel\nrentepercentage\np = 1,5 p = 5,5\nln(2)\nexacte formule T =\n + p  46,56 12,95\nln 1\n100\nbankenformule T = 70\n1 p 46,67 12,73\nbankenformule T = 72\n2 p 48,00 13,09\nIn de tabel is te zien dat voor p = 1,5 de bankenformule T = 70 een\n1 p\nbetere benadering geeft dan de bankenformule T = 72. In de tabel is ook\n2 p\nte zien dat voor p = 5,5 de benadering met T = 72 beter is dan met\n2 p\nT = 70.\n1 p\nVanaf een bepaald rentepercentage p geeft de formule T = 72 een betere\n2 p\nbenadering van de exacte verdubbelingstijd dan de formule T = 70.\n1 p",
@@ -497,8 +505,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Grafiek aflezen",
+        "Bewijzen & Afleiden",
+        "Raaklijn & Helling"
       ],
       "group_title": "Twee wortelgrafieken",
       "intro_text": "De functies f en g zijn gegeven door f x ( ) = 2 x en ( ) g x = 2 x.\nOp de grafiek van f ligt het punt P p, 2 p. \nDe helling van de grafiek van f in P is gelijk aan 1.\np\nDe lijn door O en P snijdt de grafiek van g in het punt Q. Deze situatie is\nweergegeven in figuur 1.\nfiguur 1\nDe helling van de grafiek van g in punt Q is voor elke waarde van p gelijk\naan de helling van de grafiek van f in punt P.",
@@ -557,7 +566,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "grafiek"
+        "Berekenen",
+        "Raaklijn & Helling"
       ],
       "group_title": "Twee wortelgrafieken",
       "intro_text": "We kiezen nu p = 4. Punt R ligt op de grafiek van g recht onder punt P.\nDe raaklijnen in P en R snijden elkaar in het punt S - 4, 0 . Zie figuur 2.\nfiguur 2\nHet lijnstuk PR en de grafieken van f en g sluiten een vlakdeel in. Dit\nvlakdeel is in figuur 2 grijsgemaakt.",
@@ -615,9 +625,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "asymptoot"
+        "Grafiek aflezen",
+        "Berekenen",
+        "Raaklijn & Helling"
       ],
       "group_title": "Asymptoten en raaklijnen",
       "intro_text": "- 1\nDe functie f is gegeven door f x ( ) = e x.\nIn figuur 1 is de grafiek van f weergegeven.\nfiguur 1\nDe grafiek van f heeft twee asymptoten. Daarom heeft de grafiek van de\ninverse functie van f ook twee asymptoten.",
@@ -658,8 +668,8 @@
       "subject": "Wiskunde B",
       "topic": "Differentiaalrekening",
       "subtopics": [
-        "raaklijn",
-        "buigpunt"
+        "Berekenen",
+        "Raaklijn & Helling"
       ],
       "group_title": "Asymptoten en raaklijnen",
       "intro_text": "figuur 2\nDe x-coördinaat van S hangt af van de positie van P op de grafiek van f.\nEr is een positie van P waarvoor de x-coördinaat van S maximaal is.",
@@ -715,9 +725,9 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "middelpunt",
-        "straal"
+        "Berekenen",
+        "Cirkel",
+        "Middelpunt"
       ],
       "group_title": "Driehoek in cirkel",
       "intro_text": "figuur 1\nEen lijn k gaat door de oorsprong O en\nmaakt een hoek  met de positieve x-as,\nmet 0  90 .\nOp de positieve x-as ligt een punt M zo\ndat de cirkel met middelpunt M en straal 1\nlijn k raakt. Punt A is het raakpunt en\nhoek OAM is dus 90.\nIn figuur 1 is de situatie voor een bepaalde waarde van  weergegeven.\nDe coördinaten van A x, y  kunnen worden uitgedrukt in .\nA A",
@@ -770,8 +780,9 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "middelpunt"
+        "Berekenen",
+        "Cirkel",
+        "Middelpunt"
       ],
       "group_title": "Driehoek in cirkel",
       "intro_text": "Voor elke hoek  (met 0  90 ) raakt lijn k de cirkel in punt A. Verder\nsnijdt de cirkel de x-as rechts van het middelpunt in een punt B. Op de\ncirkel ligt een punt C boven de x-as, zo dat de lijn door M en C hoek AMB\nmiddendoor deelt. De positie van M, en dus ook de oppervlakte van\ndriehoek MBC, hangt af van hoek . In figuur 2 en 3 is voor twee\nverschillende waarden van  de situatie weergegeven.\nfiguur 2 figuur 3\nAls  nadert naar 0, neemt de oppervlakte van driehoek MBC af tot een\ngrenswaarde.",

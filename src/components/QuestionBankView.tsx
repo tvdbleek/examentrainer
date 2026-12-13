@@ -16,6 +16,7 @@ import {
   RotateCcw,
   Search,
   SlidersHorizontal,
+  Tag,
 } from 'lucide-react';
 import React, { useEffect, useMemo, useState } from 'react';
 
@@ -33,9 +34,11 @@ import {
   toggleQuestionCompleted,
 } from '@/lib/progressStorage';
 import {
+  ACTION_QUICK_TAGS,
   QuestionSortOrder,
   filterQuestions,
   formatTopicOptionLabel,
+  getTagCounts,
   getTopicStatsForSubject,
 } from '@/lib/questionBank';
 import { cn } from '@/lib/utils';
@@ -74,6 +77,7 @@ export function QuestionBankView({
 }: QuestionBankViewProps) {
   const [selectedSubject, setSelectedSubject] = useState<Subject | 'ALL'>('ALL');
   const [selectedTopic, setSelectedTopic] = useState<string>('ALL');
+  const [selectedTag, setSelectedTag] = useState<string>('ALL');
   const [minDifficulty, setMinDifficulty] = useState<number>(1);
   const [maxDifficulty, setMaxDifficulty] = useState<number>(10);
   const [searchQuery, setSearchQuery] = useState<string>('');
@@ -131,6 +135,7 @@ export function QuestionBankView({
     return filterQuestions(exams, {
       subject: selectedSubject,
       topic: selectedTopic,
+      tag: selectedTag,
       minDifficulty: Math.min(minDifficulty, maxDifficulty),
       maxDifficulty: Math.max(minDifficulty, maxDifficulty),
       searchQuery,
@@ -142,10 +147,32 @@ export function QuestionBankView({
     exams,
     selectedSubject,
     selectedTopic,
+    selectedTag,
     minDifficulty,
     maxDifficulty,
     searchQuery,
     sortBy,
+    onlyCompleted,
+    completedIds,
+  ]);
+
+  const tagCounts = useMemo(() => {
+    return getTagCounts(exams, {
+      subject: selectedSubject,
+      topic: selectedTopic,
+      minDifficulty: Math.min(minDifficulty, maxDifficulty),
+      maxDifficulty: Math.max(minDifficulty, maxDifficulty),
+      searchQuery,
+      onlyCompleted,
+      completedIds,
+    });
+  }, [
+    exams,
+    selectedSubject,
+    selectedTopic,
+    minDifficulty,
+    maxDifficulty,
+    searchQuery,
     onlyCompleted,
     completedIds,
   ]);
@@ -233,6 +260,7 @@ export function QuestionBankView({
   const resetFilters = () => {
     setSelectedSubject('ALL');
     setSelectedTopic('ALL');
+    setSelectedTag('ALL');
     setMinDifficulty(1);
     setMaxDifficulty(10);
     setSearchQuery('');
@@ -722,7 +750,7 @@ export function QuestionBankView({
               aria-label="Zoek in vragen en bronteksten"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="Zoek trefwoord, begrip of brontekst..."
+              placeholder="Zoek op context, wat je moet doen (bijv. lijnen tekenen, grafiek, bewijzen)..."
               className="w-full rounded-lg border border-[var(--border-color)] bg-[var(--bg-page)] py-2 pl-9 pr-3 text-sm text-[var(--text-primary)] placeholder:text-[var(--text-secondary)]"
             />
           </div>
@@ -808,6 +836,61 @@ export function QuestionBankView({
               <option value="difficulty_asc">Moeilijkheid: 1 &rarr; 10</option>
               <option value="difficulty_desc">Moeilijkheid: 10 &rarr; 1</option>
             </select>
+          </div>
+        </div>
+
+        {/* Action & Skill Tag Quick-Filters */}
+        <div className="space-y-1.5" role="group" aria-label="Filter op taak of vaardigheid">
+          <div className="flex items-center gap-1.5 text-[11px] font-semibold text-[var(--text-secondary)]">
+            <Tag className="h-3.5 w-3.5 text-[var(--accent-primary)]" />
+            <span>Wat moet je doen? (Tags):</span>
+          </div>
+          <div className="flex flex-wrap gap-1.5">
+            <button
+              type="button"
+              onClick={() => setSelectedTag('ALL')}
+              className={cn(
+                'rounded-full border px-2.5 py-1 text-[11px] font-semibold transition',
+                selectedTag === 'ALL'
+                  ? 'border-[var(--accent-primary)] bg-[var(--accent-primary)] text-white'
+                  : 'border-[var(--border-color)] bg-[var(--bg-page)] text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
+              )}
+            >
+              Alle tags
+            </button>
+            {ACTION_QUICK_TAGS.filter((t) => (tagCounts.get(t) ?? 0) > 0 || selectedTag === t).map(
+              (tag) => {
+                const count = tagCounts.get(tag) ?? 0;
+                const active = selectedTag === tag;
+                return (
+                  <button
+                    key={tag}
+                    type="button"
+                    onClick={() => setSelectedTag(active ? 'ALL' : tag)}
+                    className={cn(
+                      'rounded-full border px-2.5 py-1 text-[11px] font-semibold transition',
+                      active
+                        ? 'border-[var(--accent-primary)] bg-[var(--accent-primary)] text-white'
+                        : 'border-[var(--border-color)] bg-[var(--bg-page)] text-[var(--text-primary)] hover:bg-[var(--bg-surface-muted)]'
+                    )}
+                  >
+                    {tag}{' '}
+                    <span className={cn('opacity-75', active ? 'text-white' : 'text-[var(--text-secondary)]')}>
+                      ({count})
+                    </span>
+                  </button>
+                );
+              }
+            )}
+            {selectedTag !== 'ALL' && !ACTION_QUICK_TAGS.includes(selectedTag) && (
+              <button
+                type="button"
+                onClick={() => setSelectedTag('ALL')}
+                className="rounded-full border border-[var(--accent-primary)] bg-[var(--accent-primary)] px-2.5 py-1 text-[11px] font-semibold text-white"
+              >
+                {selectedTag} &times;
+              </button>
+            )}
           </div>
         </div>
 
@@ -939,6 +1022,29 @@ export function QuestionBankView({
                 <div className="mt-2 line-clamp-3 text-sm text-[var(--text-primary)]">
                   <MathMarkdown content={q.question_text} />
                 </div>
+
+                {q.subtopics.length > 0 && (
+                  <div className="mt-2.5 flex flex-wrap gap-1.5">
+                    {q.subtopics.slice(0, 6).map((tag) => (
+                      <button
+                        key={tag}
+                        type="button"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          setSelectedTag((prev) => (prev === tag ? 'ALL' : tag));
+                        }}
+                        className={cn(
+                          'inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-[11px] font-medium transition',
+                          selectedTag === tag
+                            ? 'border-[var(--accent-primary)] bg-[var(--accent-primary)] text-white'
+                            : 'border-[var(--border-color)] bg-[var(--bg-page)] text-[var(--text-secondary)] hover:border-[var(--accent-primary)] hover:text-[var(--accent-primary)]'
+                        )}
+                      >
+                        #{tag}
+                      </button>
+                    ))}
+                  </div>
+                )}
 
                 <div className="mt-2 flex flex-wrap items-center gap-3 text-xs text-[var(--text-secondary)]">
                   {q.context && <span>Met brontekst ({q.context.title})</span>}

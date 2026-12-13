@@ -18,9 +18,9 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "kracht",
-        "snelheid",
-        "massa"
+        "Uitwerkbijlage",
+        "Berekenen",
+        "Ruimtemeetkunde & Vectoren"
       ],
       "group_title": "Vrije worp bij basketbal",
       "intro_text": "figuur 1 figuur 2\nbasketbal\nmassa bal 600 g\ndiameter bal 24 cm\nhoogte ring 3,05 m\ndiameter ring 45 cm\nhorizontale afstand van vrijeworplijn\ntot midden van de ring 4,6 m\nBij basketbal scoor je door de bal van bovenaf door een metalen ring te\ngooien waaraan een netje bevestigd is. Rens en Dyon onderzoeken de\nbeweging van de bal bij een vrije worp. Bij een vrije worp probeert de\nspeler de bal door de ring te gooien terwijl hij achter de ‘vrijeworplijn’\nstaat. Zie figuur 1. In figuur 2 staat een tabel met een aantal gegevens\nover basketbal.\nMet behulp van een videometing is de beweging van de bal na de worp\ngeanalyseerd. Je kunt de beweging van de bal beschouwen als een\ncombinatie van een horizontale beweging (in de x -richting) en een\nverticale beweging (in de y -richting). De videometing levert het\n(,x t )-diagram en het (,y t )-diagram van de beweging van het middelpunt\nvan de bal. Zie de figuren 3a en 3b. Hierin is x de horizontale afstand\nvanaf de vrijeworplijn en y de hoogte boven de grond. Op t = 0 s verlaat\nde bal de hand van de speler.\nDe grootheid snelheid is een vectorgrootheid, net als de grootheid kracht.\nJe kunt daarom de grootte van de snelheid op dezelfde manier uit haar\ncomponenten berekenen als bij kracht.\nfiguur 3a figuur 3b\nFiguur 3a en figuur 3b staan vergroot weergegeven op de uitwerkbijlage.",
@@ -66,9 +66,8 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "kracht",
-        "snelheid",
-        "arbeid"
+        "Uitwerkbijlage",
+        "Berekenen"
       ],
       "group_title": "Vrije worp bij basketbal",
       "intro_text": "In figuur 4 zijn foto’s te zien van een figuur 4\nandere vrije worp. Op de linker foto is het\nbegin van de worp te zien, waarbij de speler\nextra spierkracht begint uit te oefenen op de\nbal om hem een snelheid te geven. Op de\nrechter foto is het einde van de worp te zien,\nwaarbij de bal net is losgekomen van de hand\nvan de speler. Bij deze vrije worp verlaat de\nbal de hand met een snelheid van 7,1 m s. - 1\nFiguur 4 is vergroot weergegeven op de\nuitwerkbijlage.",
@@ -117,8 +116,9 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "snelheid",
-        "beweging"
+        "Berekenen",
+        "Snelheid",
+        "Beweging"
       ],
       "group_title": "Vrije worp bij basketbal",
       "intro_text": "Om een beter inzicht te krijgen in de beweging van de bal na de worp,\nontwerpen Rens en Dyon een vereenvoudigd model. Dit model is\nweergegeven in figuur 5. Ook hier is t = 0 s het moment dat de bal de\nhand van de speler verlaat.\nfiguur 5\nmodelformules startwaarden\nd x = v × d t x = 0,35 (m)\nx\nx = x + d x y = 2,32 (m)\nd v = g × d t = 4,6 (m s - 1 )\ny xv\nv y = v y + d v y v = 5,4 (m s - 1 )\ny\nd y = v y × d t - 2\ng =- 9,81 (m s )\ny = y + d y t =\n0 (s)\nt =+ t d t t =\nd 0,0001 (s)\nRens en Dyon laten de computer het model een aantal keren\ndoorrekenen. Rens kiest eerst een aantal keren een andere startwaarde\nvoor xv, zonder die van v te veranderen. Vervolgens zet hij de waarde y\nvan xv terug naar de oorspronkelijke startwaarde. Daarna varieert Dyon\neen aantal keren de startwaarde van v, zonder die van y xv te\nveranderen. De resultaten van vijf berekeningen zijn weergegeven in\nfiguur 6.\nfiguur 6\nIn het model is ingebouwd dat de berekeningen stoppen als aan twee\nvoorwaarden is voldaan. Deze voorwaarden worden in de instellingen van\nhet programma ingevoerd.",
@@ -156,7 +156,7 @@
       "subject": "Natuurkunde",
       "topic": "Astrofysica",
       "subtopics": [
-        "zon"
+        "Verklaren & Uitleggen"
       ],
       "group_title": "Vrije worp bij basketbal",
       "intro_text": "Bij resultaat C in figuur 6 wordt er gescoord.",
@@ -192,7 +192,8 @@
       "subject": "Natuurkunde",
       "topic": "Astrofysica",
       "subtopics": [
-        "zon"
+        "Uitwerkbijlage",
+        "Verklaren & Uitleggen"
       ],
       "group_title": "Vrije worp bij basketbal",
       "intro_text": "De verschillende resultaten in figuur 6 zijn het gevolg van variaties in de\nstartwaarde van xv door Rens of van variaties in de startwaarde van v y\ndoor Dyon. Op de uitwerkbijlage staat een tabel.",
@@ -233,7 +234,8 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "energie"
+        "Verklaren & Uitleggen",
+        "Astrofysica & Quantum"
       ],
       "group_title": "Qled-tv",
       "intro_text": "In het scherm van een Qled-tv valt violet licht figuur 1\nafkomstig uit leds op een laagje met quantum-\ndots. Quantum-dots zijn kleine bolletjes met\nafmetingen variërend van 1 tot 20 nm,\ngemaakt van een speciaal materiaal.\nIn figuur 1 staat een artist’s impression van\néén quantum-dot (opgebouwd uit atomen).\nDe quantum-dots absorberen het violette licht\nwaarmee ze bestraald worden en zenden\ndaarna zelf licht uit met een andere kleur dan\nviolet.\nVoor de werking van een Qled-tv zijn quantumdots nodig die blauw, groen\nof rood licht uitzenden. De kleur van het uitgezonden licht hangt af van de\ngrootte van de quantum-dot. Zie figuur 2.\nfiguur 2\nDe quantum-dots in een Qled-tv worden met violet licht bestraald.",
@@ -272,8 +274,10 @@
       "subject": "Natuurkunde",
       "topic": "Astrofysica",
       "subtopics": [
-        "ster",
-        "zon"
+        "Uitwerkbijlage",
+        "Verklaren & Uitleggen",
+        "Straling & Kernfysica",
+        "Astrofysica & Quantum"
       ],
       "group_title": "Qled-tv",
       "intro_text": "Halfgeleider\nEen quantum-dot is gemaakt van een figuur 3\nzogenaamd halfgeleidermateriaal. In\neen halfgeleider kan een elektron\nslechts in banden van zeer dicht bij\nelkaar gelegen energieniveaus\nbestaan. Voor de werking van een\nquantum-dot zijn slechts twee van deze\nenergiebanden van belang: de\nvalentieband en de geleidingsband.\nDaartussen zit bij een halfgeleider een\nenergieverschil, de zogeheten bandgap E gap. Zie figuur 3.\nAls een foton geabsorbeerd wordt maakt het één elektron vrij uit het\natoomrooster. De energie van dat foton moet daarvoor groot genoeg zijn.\nHet elektron gaat dan van een energieniveau in de valentieband naar een\nenergieniveau in de geleidingsband. Dit betekent dat het loskomt uit het\natoomrooster van de halfgeleider. Het achterblijvende gat in de\nvalentieband kan worden opgevat als een positief deeltje dat door het\nrooster beweegt. Het aangeslagen elektron en het achterblijvende gat\nworden samen een elektron-gatpaar genoemd.\nIn figuur 4 is van enkele halfgeleiders de bandgap gegeven.\nfiguur 4\nhalfgeleider Egap (eV)\nSi 1,12\nCdSe 1,74\nSi N 5,00\n3 4\nGaAs 1,43\nGaP 2,26\nNeem aan dat de fotonenergie van het gebruikte violette licht tussen\n2,75 eV en 3,10 eV ligt.",
@@ -311,9 +315,10 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "energie",
-        "kinetisch",
-        "massa"
+        "Berekenen",
+        "Krachten & Beweging",
+        "Optica & Golven",
+        "Astrofysica & Quantum"
       ],
       "group_title": "Qled-tv",
       "intro_text": "In goede benadering kunnen elektron en gat van een elektron-gatpaar\nworden opgevat als vrije deeltjes. Als gevolg van de invloed van het\natoomrooster op hun beweging zijn de massa’s van deze deeltjes echter\nniet gelijk aan de elektronmassa m. Ze krijgen beide een zogenaamde e\neffectieve massa m eff. Voor de halfgeleider die wordt gebruikt in een\nQled-tv geldt: m eff, elektron = 0,13 m e en m eff, gat = 0,45 m e.\nVoor de debroglie-golflengte  van het elektron of het gat geldt:\nB\nh\n= (1)\nB 2 m E\neff k\nHierin is:\n- h de constante van Planck\n- m eff de effectieve massa\n- E de kinetische energie k\nNeem voor de kinetische energie van het elektron 1eV.",
@@ -366,9 +371,9 @@
       "subject": "Natuurkunde",
       "topic": "Quantumwereld & Relativiteit",
       "subtopics": [
-        "quantum",
-        "opgesloten",
-        "put"
+        "Berekenen",
+        "Straling & Kernfysica",
+        "Astrofysica & Quantum"
       ],
       "group_title": "Qled-tv",
       "intro_text": "Quantum-dot\nIn een oneindig grote halfgeleider kan de energie van het elektron-gatpaar\nE eg elke waarde hebben boven de bandgap. In een quantum-dot wordt\nhet elektron-gatpaar in een kleine ruimte opgesloten. Daardoor worden de\nenergieniveaus van het elektron-gatpaar gequantiseerd. Hoe kleiner de\nruimte, hoe groter de afstand tussen de afzonderlijke energieniveaus. Zie\nfiguur 5.\nfiguur 5\nIn een vereenvoudigd model kan de quantum-dot beschouwd worden als\neen energieput met oneindig hoge wanden. Voor de nulpuntsenergie van\neen deeltje in deze energieput kan worden uitgegaan van een\neendimensionale put, waarvan de lengte L gelijk is aan de straal R van\nde quantum-dot. De energie E nul in figuur 5 is de som van de\nnulpuntsenergieën van elektron en gat in deze energieput. Dus\nE nul = E nul,elektron + E nul,gat.\nNa zijn ontstaan komt het elektron-gatpaar door wisselwerking met het\natoomrooster uiteindelijk in de grondtoestand van de energieput terecht.\nAls het elektron vervolgens terugvalt in het gat zendt de quantum-dot een\nfoton uit. In figuur 5 is dit schematisch weergegeven.\nVoor de energie van het uitgezonden foton E geldt: f\nC\nE = E + (2)\nf gap R 2\nHierin is C een constante met de eenheid J m, die afhangt van 2\nm eff, elektron, m eff, gat en h.",
@@ -414,8 +419,8 @@
       "subject": "Natuurkunde",
       "topic": "Elektriciteit & Magnetisme",
       "subtopics": [
-        "elektron",
-        "volt"
+        "Optica & Golven",
+        "Astrofysica & Quantum"
       ],
       "group_title": "Qled-tv",
       "intro_text": "Een fabrikant van Qled-tv’s wil quantum-dots selecteren die na bestraling\nmet het violette licht groen licht uitzenden met een golflengte van 534 nm.\nDoor een coördinatentransformatie toe te passen, is van formule (2) een\nlineaire grafiek gemaakt. Zie figuur 6.\nfiguur 6",
@@ -463,8 +468,9 @@
       "subject": "Natuurkunde",
       "topic": "Elektriciteit & Magnetisme",
       "subtopics": [
-        "spanning",
-        "weerstand"
+        "Berekenen",
+        "Elektrische Schakeling",
+        "Astrofysica & Quantum"
       ],
       "group_title": "Practicum warmtestraling",
       "intro_text": "Tess en Fem voeren een practicum uit over warmtestraling waarmee ze\nde constante van Stefan-Boltzmann gaan bepalen. Ze gebruiken de\nopstelling zoals weergegeven in figuur 1.\nfiguur 1\nIn de opstelling zie je een oven. In de oven is figuur 2\neen verwarmingselement aangesloten op\ngelijkspanning. Zie figuur 2.\nHet verwarmingselement bestaat uit een draad van\nconstantaan met een diameter van 4,0 10 × - 5 m en\neen lengte van 0,35 m. De spanning wordt ingesteld\nop 120 V.",
@@ -513,7 +519,9 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "vermogen"
+        "Berekenen",
+        "Verklaren & Uitleggen",
+        "Elektrische Schakeling"
       ],
       "group_title": "Practicum warmtestraling",
       "intro_text": "Het elektrisch vermogen dat het verwarmingselement opneemt, is\nomgekeerd evenredig met de soortelijke weerstand T. Daardoor\nverandert dit vermogen als de temperatuur toeneemt.\nTess en Fem discussiëren over de grootte van de verandering van de\nsoortelijke weerstand als de temperatuur toeneemt van 20 °C naar\n300 °C.\nTess beweert dat deze verandering kleiner dan 5% is.\nFem beweert dat deze verandering groter dan 5% is.",
@@ -556,8 +564,11 @@
       "subject": "Natuurkunde",
       "topic": "Straling & Materie",
       "subtopics": [
-        "straling",
-        "drachten"
+        "Uitwerkbijlage",
+        "Lijnen tekenen",
+        "Bewijzen & Afleiden",
+        "Tekenen & Construeren",
+        "Astrofysica & Quantum"
       ],
       "group_title": "Practicum warmtestraling",
       "intro_text": "In figuur 3 is de opstelling schematisch in bovenaanzicht getekend.\nfiguur 3\nDe temperatuur van de oven kan gevarieerd worden. Midden in de oven is\neen temperatuursensor geplaatst. De stralingsdetector staat vóór dit\ngeheel. De opstelling is zo afgesteld dat de stralingsdetector de\nuitgezonden stralingsintensiteit P in W m- 2 van de oven meet als functie\nA\nvan de temperatuur.\nTess en Fem maken van hun resultaten een grafiek waarin ze P uitzetten\nA\ntegen T 4. De grafiek staat in figuur 4. Figuur 4 staat ook op de\nuitwerkbijlage.\nfiguur 4",
@@ -610,8 +621,9 @@
       "subject": "Natuurkunde",
       "topic": "Astrofysica",
       "subtopics": [
-        "wien",
-        "temperatuur"
+        "Berekenen",
+        "Optica & Golven",
+        "Straling & Kernfysica"
       ],
       "group_title": "Practicum warmtestraling",
       "intro_text": "De oven bereikt uiteindelijk een maximale temperatuur van 383 °C.",
@@ -652,7 +664,7 @@
       "subject": "Natuurkunde",
       "topic": "Straling & Materie",
       "subtopics": [
-        "straling"
+        "Straling"
       ],
       "group_title": "Practicum warmtestraling",
       "intro_text": "figuur 5\nx (cm) I (W m-2)\n40 4810\n50 1740\n60 980\n70 620",
@@ -700,9 +712,9 @@
       "subject": "Natuurkunde",
       "topic": "Straling & Materie",
       "subtopics": [
-        "straling",
-        "verval",
-        "isotoop"
+        "Straling & Kernfysica",
+        "Straling",
+        "Verval"
       ],
       "group_title": "Om het hoekje",
       "intro_text": "Niels voert een practicum uit waarin hij het gedrag van bètadeeltjes in de\nlucht onderzoekt. Hij gebruikt een radioactief preparaat als bron voor\nβ- -deeltjes. Neem aan dat deze bron bij de start van het practicum maar\néén isotoop bevat. Tijdens het vervalproces van deze isotoop ontstaat\nYttrium-90 als vervalproduct. Bij dit vervalproces komt geen\ngammastraling vrij.",
@@ -743,9 +755,9 @@
       "subject": "Natuurkunde",
       "topic": "Straling & Materie",
       "subtopics": [
-        "straling",
-        "verval",
-        "kern"
+        "Straling",
+        "Verval",
+        "Kern"
       ],
       "group_title": "Om het hoekje",
       "intro_text": "Toch komt er gammastraling vrij uit de bron.",
@@ -778,9 +790,9 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "kracht",
-        "snelheid",
-        "zwaartekracht"
+        "Verklaren & Uitleggen",
+        "Krachten & Beweging",
+        "Straling & Kernfysica"
       ],
       "group_title": "Om het hoekje",
       "intro_text": "Niels bouwt de opstelling zoals weergegeven in figuur 1. Een loden blok is\nzó geplaatst dat straling niet in een rechte lijn van de bron naar de\nGeiger-Müller-sensor (GM-sensor) kan bewegen.\nfiguur 1\nVerwaarloos bij het vervolg van deze opgave de eventuele invloed van de\ngammastraling op de metingen.\nMet behulp van een sterke hoefijzermagneet wil Niels bètadeeltjes om het\nblok heen afbuigen richting de GM-sensor. Dit is weergegeven in figuur 2.\nfiguur 2",
@@ -823,9 +835,9 @@
       "subject": "Natuurkunde",
       "topic": "Elektriciteit & Magnetisme",
       "subtopics": [
-        "magnetisch",
-        "veld",
-        "lading"
+        "Magnetisch",
+        "Veld",
+        "Lading"
       ],
       "group_title": "Om het hoekje",
       "intro_text": "Hierin is:\n- B de sterkte van het magnetisch veld\n- q de lading van het bètadeeltje\n- r de straal van de cirkelbaan\n- m de massa van het bètadeeltje",
@@ -866,8 +878,8 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "snelheid",
-        "baan"
+        "Berekenen",
+        "Verklaren & Uitleggen"
       ],
       "group_title": "Om het hoekje",
       "intro_text": "Wanneer de snelheid van een deeltje groter is dan 10% van de\nlichtsnelheid, moet er rekening gehouden worden met zogenaamde\nrelativistische effecten.\nHet magnetisch veld tussen de polen is 0,1T. Niels bepaalt de\ngemiddelde straal van de cirkelbaan van de bètadeeltjes die op de GM-\nsensor vallen en vindt 0,20 m.",
@@ -908,7 +920,8 @@
       "subject": "Natuurkunde",
       "topic": "Straling & Materie",
       "subtopics": [
-        "straling"
+        "Straling & Kernfysica",
+        "Straling"
       ],
       "group_title": "Om het hoekje",
       "intro_text": "figuur 3\nreeks 1 reeks 2 reeks 3\nzonder bron met bron met bron\nzonder magneet zonder magneet met magneet\n(tellen per minuut) (tellen per minuut) (tellen per minuut)\n34 160 479\n27 155 497\n31 165 486",
@@ -941,9 +954,9 @@
       "subject": "Natuurkunde",
       "topic": "Straling & Materie",
       "subtopics": [
-        "straling",
-        "bèta",
-        "gamma"
+        "Straling & Kernfysica",
+        "Straling",
+        "Bèta"
       ],
       "group_title": "Om het hoekje",
       "intro_text": "In de tweede meetreeks worden de bètadeeltjes nog niet afgebogen door\nde magneet. Toch meet de GM-sensor al meer straling dan in de eerste\nmeetreeks.",
@@ -974,9 +987,10 @@
       "subject": "Natuurkunde",
       "topic": "Trillingen & Golven",
       "subtopics": [
-        "frequentie",
-        "golflengte",
-        "staand"
+        "Uitwerkbijlage",
+        "Berekenen",
+        "Verklaren & Uitleggen",
+        "Optica & Golven"
       ],
       "group_title": "Speciale fluit",
       "intro_text": "In figuur 1 zie je een speciale fluit met twee gesloten uiteinden en slechts\ndrie gaten. We gaan uit van een kamertemperatuur van 20 oC.\nfiguur 1\nHet middelste gat wordt gebruikt om de fluit aan te blazen. Zie figuur 2.\nDe andere twee gaten kunnen met een vinger afgesloten worden.\nfiguur 2\nDaniël en Jonathan gaan onderzoeken hoe de toonvorming in de fluit\nplaatsvindt.\nLet op: de laatste vragen van dit examen staan op de volgende pagina.\nOp de fluit kun je twee tonen spelen met één gat gesloten: toon I en\ntoon II. In figuur 3a en in figuur 3b zijn de twee mogelijkheden om een\ntoon te spelen met één gat gesloten schematisch weergegeven.\nEen wit bolletje betekent een geopend gat en een zwart bolletje een gat\ndat is gesloten met een vinger. De fluit wordt aangeblazen door het\nmiddelste gat, dat is aangegeven met grijs.\nfiguur 3a\nfiguur 3b\nVolgens het model van de staande golven ontstaat er bij het uiteinde aan\nde kant van het gesloten gat een knoop (K) en ergens in de buurt van het\nopen gat een buik (B). De plaats van de knoop bij toon I en toon II is\nweergegeven met een letter K. In beide gevallen is sprake van de\ngrondtoon.\nOp de uitwerkbijlage staat figuur 3a nogmaals weergegeven. De lengte\nvan de afbeelding van de fluit is precies de helft van de werkelijke lengte.\nDe frequentie van toon I is 6,0 10 Hz. × 2",
@@ -1035,7 +1049,9 @@
       "subject": "Natuurkunde",
       "topic": "Trillingen & Golven",
       "subtopics": [
-        "staand"
+        "Uitwerkbijlage",
+        "Berekenen",
+        "Optica & Golven"
       ],
       "group_title": "Speciale fluit",
       "intro_text": "Daniël blaast de fluit aan door het middelste gat, met beide andere gaten\nopen. Jonathan ontdekt dat de toon die daardoor ontstaat veel hoger is\ndan toon I en II.\nOp de uitwerkbijlage is de fluit in deze situatie schematisch weergegeven.",
@@ -1066,9 +1082,8 @@
       "subject": "Natuurkunde",
       "topic": "Trillingen & Golven",
       "subtopics": [
-        "frequentie",
-        "golflengte",
-        "geluid"
+        "Verklaren & Uitleggen",
+        "Optica & Golven"
       ],
       "group_title": "Speciale fluit",
       "intro_text": "Daniël en Jonathan hebben al een tijdje op de fluit geblazen, waardoor de\nlucht in de fluit een hogere temperatuur heeft gekregen.",

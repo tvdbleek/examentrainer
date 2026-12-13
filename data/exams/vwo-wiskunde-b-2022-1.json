@@ -18,9 +18,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "vermenigvuldiging"
+        "Bewijzen & Afleiden",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Inverse van ln(x)",
       "intro_text": "x\nDe functies pf en g zijn gegeven door pf ( ) x = p ln( ) x en g ( ) x = e p,\np p\nvoor p ≠ 0.\nDe functies pf en g zijn elkaars inverse. p\nfiguur 1",
@@ -58,9 +58,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "grafiek",
-        "snijpunt",
-        "inverse"
+        "Berekenen",
+        "Grafiek",
+        "Snijpunt"
       ],
       "group_title": "Inverse van ln(x)",
       "intro_text": null,
@@ -113,8 +113,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "grafiek",
-        "inverse"
+        "Berekenen",
+        "Raaklijn & Helling"
       ],
       "group_title": "Inverse van ln(x)",
       "intro_text": "O x\nfiguur 2\nEr bestaat een waarde van p waarbij de y\nlijn y = x de gemeenschappelijke raaklijn y = x\nis van de grafieken van pf en g. p\nDeze situatie is in figuur 2 weergegeven.",
@@ -162,8 +162,11 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "lijnstuk",
-        "coördinaten"
+        "Lijnen tekenen",
+        "Grafiek tekenen",
+        "Tekenen & Construeren",
+        "Berekenen",
+        "Raaklijn & Helling"
       ],
       "group_title": "Letter op het computerbeeldscherm",
       "intro_text": "De rand van een letter op een computerbeeldscherm is een\naaneenschakeling van meerdere krommen. Zo is de rand van de\n(uitvergrote) letter ‘a’ in figuur 1 gemaakt met behulp van zestien\nkrommen, die je in figuur 2 ziet.\nfiguur 1 figuur 2 figuur 3 figuur 4\nElk van de zestien krommen kan met een formule worden beschreven.\nComputers hebben die formules nodig om de letters op het scherm te\nkunnen tekenen. Als voorbeeld bekijken we de kromme K tussen A en B,\ndie in figuur 2 dikker is getekend.\nWe gaan ervan uit dat er vier gegevens bekend zijn:\n- de coördinaten van A;\n- de coördinaten van B;\n- de richting van de raaklijn in A aan de kromme;\n- de richting van de raaklijn in B aan de kromme.\nZie figuur 3. De vraag is nu hoe je uit deze vier gegevens een formule\nvoor de kromme K maakt.\nIn figuur 4 zie je de punten A en B en de twee raaklijnen, geplaatst in een\nassenstelsel. Gegeven is dat A de coördinaten ( 1, 4 ) heeft, B de\n15 3\ncoördinaten ( 1, 19 ), dat de raaklijn in B horizontaal is en dat de\n10\nrichtingscoëfficiënt van de raaklijn in A gelijk is aan 4. Het punt C is het\nsnijpunt van de twee raaklijnen en speelt een belangrijke rol bij de\nconstructie van de kromme K.",
@@ -206,7 +209,9 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "tan"
+        "Uitwerkbijlage",
+        "Lijnen tekenen",
+        "Tekenen & Construeren"
       ],
       "group_title": "Letter op het computerbeeldscherm",
       "intro_text": "Figuur 4 is op de uitwerkbijlage uitvergroot weergegeven.",
@@ -246,7 +251,9 @@
       "question_number": 6,
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
-      "subtopics": [],
+      "subtopics": [
+        "Bewijzen & Afleiden"
+      ],
       "group_title": "Letter op het computerbeeldscherm",
       "intro_text": "   \nOR is uit te drukken in t, OA, OB en OC. Er geldt voor elke waarde van t:\n   \nOR = (1 - t ) 2 ⋅ OA + t 2 ⋅ OB + 2 (1 t - t ) ⋅ OC",
       "question_text": "Bewijs dit.",
@@ -296,9 +303,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "snijpunt",
-        "gebroken"
+        "Bewijzen & Afleiden",
+        "Raaklijn & Helling",
+        "Ruimtemeetkunde & Vectoren"
       ],
       "group_title": "Letter op het computerbeeldscherm",
       "intro_text": "In de rest van deze opgave kijken we naar een ander voorbeeld. Het gaat\nniet meer om de letter ‘a’.\nDe coördinaten van A, B en C zijn nu als volgt: A(0, 4), B(2, 2) en\nC(3, 0). Ook nu is C het snijpunt van de raaklijnen in A en B.\n\nDe Bézierkromme van A, B en C is, volgens de formule voor OR, te\nbeschrijven met behulp van vectoren. Het is echter ook mogelijk deze\nBézierkromme met bewegingsvergelijkingen te beschrijven.\nWe bekijken het punt L met de volgende figuur 5\nbewegingsvergelijkingen:\n x t ( ) = - 4 t 2 + 6 t\n met 0 ≤≤ t 1\n y t ( ) = 6 t 2 - 8 t + 4\nDe baan van L is weergegeven in figuur 5.\nEr geldt: de baan van L is de Bézierkromme\ndie hoort bij de punten A, B en C.\n",
@@ -341,9 +348,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "gebroken"
+        "Bewijzen & Afleiden",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Gebroken sinusfunctie",
       "intro_text": "De functie f is voor -π < x < π gegeven door:\nsin( ) x\nf x ( ) =\nsin(2 ) x\nDe functie g is gegeven door g x ( ) = sin( ) x.\nIn de figuur zijn de grafieken van f en g weergegeven.\nfiguur",
@@ -406,8 +413,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Bewijzen & Afleiden",
+        "Raaklijn & Helling"
       ],
       "group_title": "Raaklijn verschuiven",
       "intro_text": "De functie f is gegeven door figuur\nf x ( ) = x 2 - 2 x x + x met x ≥ 0.\nIn de figuur is de grafiek van f met haar\nraaklijn k in de oorsprong weergegeven.\nDe grafiek van f heeft de\npunten (0, 0) en (1, 0) gemeenschappelijk\nmet de x-as.",
@@ -455,7 +462,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "grafiek"
+        "Berekenen",
+        "Raaklijn & Helling",
+        "Integraal & Oppervlakte"
       ],
       "group_title": "Raaklijn verschuiven",
       "intro_text": null,
@@ -498,8 +507,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "grafiek",
-        "verschuiving"
+        "Berekenen",
+        "Raaklijn & Helling",
+        "Ruimtemeetkunde & Vectoren"
       ],
       "group_title": "Raaklijn verschuiven",
       "intro_text": "Er is een waarde van a, met a ≠ 0, waarbij een verschuiving van de\n a\nraaklijn k over de vector 0  weer een raaklijn aan de grafiek van f geeft.\n",
@@ -560,9 +570,7 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "sin",
-        "cos",
-        "tan"
+        "Bewijzen & Afleiden"
       ],
       "group_title": "Vulkaan",
       "intro_text": "Een vulkaan kan op verschillende manieren\ntot uitbarsting komen. Bij een zogenoemde\nplinische uitbarsting wordt de druk binnen\nde vulkaan steeds groter totdat de vulkaan\nmet groot geweld tot uitbarsting komt. Bij de\nuitbarsting worden brokken gesmolten\nsteen weggeslingerd die lavabommen\nworden genoemd.\nIn een model van de baan van een lavabom wordt ervan uitgegaan dat op\nhet moment van de uitbarsting alle lavabommen een snelheid hebben van\n210 meter per seconde. Een tweede uitgangspunt is dat elke lavabom een\nparabolische baan beschrijft. De hoogte van de vulkaan ten opzichte van\nde grond is 2000 meter.\nIn figuur 1 zie je de banen van een aantal lavabommen die in het vlak door\nde x-as en de y-as bewegen.\nfiguur 1\nDe bewegingsvergelijkingen van een lavabom hangen af van de richting\nwaarin de lavabom tijdens de uitbarsting wordt weggeslingerd. In het\nmodel worden de volgende bewegingsvergelijkingen als uitgangspunt\ngenomen:\nx t ( ) = 210cos( ) α ⋅ t\n (1)\n y t ( ) = 2000 + 210sin( ) α ⋅- t 4,9 t 2\nHierbij is α de hoek die de baan van de lavabom op het moment van\nwegslingeren maakt met een horizontale lijn, waarbij 0 < α < π.\nVerder is t de tijd in seconden (waarbij t = 0 het moment van wegslingeren\nis) en zijn ( ) x t en ( ) y t in meters.\nVW-1025-a-o\nUitgaande van stelsel 1 kan de y-coördinaat van de baan worden\nuitgedrukt in x en α. Er geldt (voor α ≠ 1 π ):\n2\n1 2\ny = 2000 + tan( ) α ⋅ x - ⋅ x (2)\n9000cos ( ) 2 α",
@@ -603,8 +611,8 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "tan",
-        "radiaal"
+        "Berekenen",
+        "Radiaal"
       ],
       "group_title": "Vulkaan",
       "intro_text": "Een lavabom wordt onder een hoek α = (radiaal) weggeslingerd. Deze 1\nlavabom komt op een bepaalde afstand van de vulkaan op de grond.\nVoor dit punt geldt y = 0.",
@@ -645,9 +653,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "asymptoot",
-        "bereik"
+        "Bewijzen & Afleiden",
+        "Functie",
+        "Asymptoot"
       ],
       "group_title": "Vulkaan",
       "intro_text": "Formule 2 kan worden herleid tot:\n1 + tan ( ) 2 α\ny = - ⋅ x 2 + tan( ) α ⋅+ x 2000 (3)\n9000\nIn figuur 2 is bij de parabolische banen van een aantal lavabommen een\ngestippelde kromme getekend. Deze kromme stelt de uiterste grens voor\nvan het gebied dat door deze lavabommen kan worden bereikt.\nfiguur 2\nDe formule van de gestippelde kromme is:\n1 2\ny = - ⋅ x + 4250 (4)\n9000\nAlle banen van de lavabommen hebben precies één punt gemeen-\nschappelijk met de gestippelde kromme en raken dus aan deze kromme.",
@@ -695,9 +703,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "asymptoot"
+        "Bewijzen & Afleiden",
+        "Raaklijn & Helling"
       ],
       "group_title": "Scheve asymptoot",
       "intro_text": "2\nDe functie f is gegeven door f x ( ) = x +.\nx\nDe grafiek van f heeft een verticale asymptoot met vergelijking x = 0 en\neen scheve asymptoot.\nIn onderstaande figuur is voor x > 0 de grafiek van f weergegeven.\nDe scheve asymptoot is gestippeld weergegeven.\nfiguur\ny\nQ\nf\nP\nR\nO x\n2\nOp de grafiek van f ligt een willekeurig punt P (, p p + ).\np\nDe raaklijn aan de grafiek van f in P snijdt de verticale asymptoot in\npunt Q en de scheve asymptoot in punt R. Zie de figuur.",
@@ -765,9 +772,9 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "loodlijn",
-        "middelloodlijn"
+        "Berekenen",
+        "Cirkel",
+        "Loodlijn"
       ],
       "group_title": "Vlieger",
       "intro_text": "Gegeven zijn voor a > 0 de punten A(0, ) a, figuur 1\nB(1, 0), C(0, - 1) en D( 1, 0) -.\ny\nVierhoek ABCD is een vlieger. A\nIn figuur 1 is de vlieger getekend voor a = 2. 2\nDe middelloodlijn van een lijnstuk gaat door het midden\nvan dat lijnstuk en staat loodrecht op dat lijnstuk. D B\n-1 O 1 x\nVoor a = 2 gaat de middelloodlijn van lijnstuk AB niet -1 C\ndoor D.",
@@ -820,7 +827,7 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "tan"
+        "Bewijzen & Afleiden"
       ],
       "group_title": "Vlieger",
       "intro_text": "figuur 2 figuur 3\nIn de hoekpunten van de\nvlieger bevinden zich y y\npuntmassa’s: 2 2 A\n- in punt A met gewicht 2;\n1 A\n- in zowel B als D met gewicht 1;\n- in punt C met gewicht a. Z Z\nD B D B\n-1 O 1 x -1 O 1 x\nIn figuur 2 zijn de vlieger, de\npuntmassa’s en het zwaartepunt Z -1 C -1 C\nvan de puntmassa’s getekend voor\nhet geval a =. 1\nIn figuur 3 zijn de vlieger, de puntmassa’s en het zwaartepunt Z getekend\nvoor het geval a = 2.\nWanneer a groter wordt, verschuift het punt A(0, ) a over de y-as omhoog\nen neemt het gewicht in C toe. Ook het zwaartepunt Z van de vier\npuntmassa’s verandert dan van plaats. Wanneer a onbegrensd toeneemt,\nnadert het zwaartepunt Z tot een vast punt P.",

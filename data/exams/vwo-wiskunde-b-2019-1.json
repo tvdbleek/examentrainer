@@ -18,9 +18,8 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "middelpunt",
-        "straal"
+        "Berekenen",
+        "Ruimtemeetkunde & Vectoren"
       ],
       "group_title": "Lijnen door de oorsprong en een cirkel",
       "intro_text": "Gegeven is cirkel c met middelpunt (1, 7) en straal 5.\n x   1\n  =× t  is een vectorvoorstelling van een lijn k door de oorsprong.\n y   2\nLijn k snijdt cirkel c in twee punten.",
@@ -71,9 +70,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "snijpunt"
+        "Raaklijn & Helling",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Rechts van het snijpunt",
       "intro_text": "De functies f en g zijn gegeven door: figuur\nf x ( ) = 3cos(2 ) x - 2 x en y\ng x ( ) = 3 - 2 x\nDe grafiek van g snijdt de x-as in punt A. g\nDe grafiek van f heeft diverse toppen, alle\nA\nmet een positieve x-coördinaat. O x\nPunt B is de derde van deze toppen.\nZie de figuur.\nf\nEr geldt: punt B ligt rechts van punt A.",
@@ -122,9 +121,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "verschuiving"
+        "Bewijzen & Afleiden",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Altijd raak",
       "intro_text": "Voor p  is de functie 1 pf gegeven door:\npf ( ) x = p + x - p\nIn figuur 1 is voor enkele waarden van p de grafiek van pf weergegeven\nen ook lijn k met vergelijking y = x + 1.\n4\nfiguur 1\ny\nk\nf7\nf4\nf3\nf1\nO x\nLijn k raakt de grafiek van pf voor elke waarde van p . 1",
@@ -177,7 +176,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "grafiek"
+        "Bewijzen & Afleiden",
+        "Grafiek"
       ],
       "group_title": "Altijd raak",
       "intro_text": "Voor p  heeft de grafiek van 1 pf een randpunt, ook wel beginpunt\ngenoemd. De randpunten van de grafieken in figuur 1 zijn met een stip\naangegeven.\nEr geldt voor elke p : het randpunt van de grafiek van 1 pf ligt op de\ngrafiek van pf -. 1",
@@ -218,7 +218,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "grafiek"
+        "Berekenen",
+        "Grafiek"
       ],
       "group_title": "Altijd raak",
       "intro_text": "ligt op de grafiek van pf -. 1\nPunt A(1,1) is het randpunt van de grafiek van 1f. Punt B(2, 2) is het\nrandpunt van de grafiek van 2f. B ligt dus op de grafiek van 1f.\nDoor de punten A en B gaat een lijn l.\nV is het vlakdeel dat wordt ingesloten door lijn l en de grafiek van 1f.\nZie figuur 2.\nfiguur 2\nf2\nB\nf1\nV\nl\nA",
@@ -265,7 +266,9 @@
       "question_number": 6,
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
-      "subtopics": [],
+      "subtopics": [
+        "Berekenen"
+      ],
       "group_title": "Slingshot",
       "intro_text": "De Slingshot is een kermisattractie. foto\nTussen de toppen van twee palen hangt aan\ntwee identieke elastische koorden een capsule\ndie plaats biedt aan twee personen. Zie de foto.\nDe capsule wordt allereerst omlaag getrokken\ntot aan de grond. Op dat moment gaan er twee\npersonen in de capsule zitten. Vervolgens wordt\nde capsule losgelaten. De capsule schiet dan\nrecht omhoog. Daarna valt hij recht omlaag,\ngaat weer omhoog, enzovoorts. Na enige tijd\nkomt de capsule stil te hangen.\nGegeven is:\n- De palen staan 14 m uit elkaar.\n- De palen staan verticaal.\n- De palen zijn 20 m hoog.\n- Zonder uitrekking heeft elk koord een lengte van 8 m.\n- Elk koord trekt aan de capsule met een kracht die afhangt van de\nlengte van het uitgerekte koord. De grootte van deze kracht kan\nberekend worden met de formule:\nF = 0,6 ( × L - 8)\nk\nHierbij is F de grootte van de kracht in kN (kilonewton) en L de k\nlengte van het uitgerekte koord in m (met L  8 ).\nfiguur 1\n14 m\nA B\nIn figuur 1 is de beginsituatie\nweergegeven. De capsule is aangegeven\nmet het punt C en de toppen van de palen\nmet A en B.\nDe capsule bevindt zich op de grond,\nmidden tussen de palen.\nBeide koorden, CA en CB, zijn dan flink\n20 m\nuitgerekt en staan strak.",
       "question_text": "Bereken de grootte van de kracht in kN\nwaarmee een koord in de beginsituatie Fk Fk\naan de capsule trekt. Geef je\neindantwoord in één decimaal.",
@@ -308,8 +311,9 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "cos",
-        "tan"
+        "Berekenen",
+        "Krachten & Beweging",
+        "Ruimtemeetkunde & Vectoren"
       ],
       "group_title": "Slingshot",
       "intro_text": "C\nDe twee krachten kun je weergeven met twee vectoren.\nDe som van deze twee vectoren is een vector die een verticale kracht\nweergeeft met grootte F. De grootte van deze kracht kan berekend kv\nworden met de volgende formule:\nF = 2 × F × cos( \nkv k\nHierin is  de hoek tussen een koord en de verticale vector. Zie figuur 2.\nfiguur 2 figuur 3\n14 m 14 m\nA B A B\nx\nFkv x Fk Fk\nC\n20 m Fk α α Fk 20 m\nFz\nC\nOp de capsule, inclusief de twee personen, werkt niet alleen de kracht\nvan beide koorden, maar ook de zwaartekracht F, die recht naar z\nbeneden is gericht. Zie figuur 3. Deze zwaartekracht bedraagt 1,8 kN.\nIn figuur 2 en figuur 3 is ook het hoogteverschil tussen C en de toppen\nvan de palen met x aangegeven.\nNa een aantal keren op en neer te zijn geslingerd, is de capsule tot\nstilstand gekomen. Op dat moment heft de zwaartekracht de twee\nkrachten op die door de koorden samen worden uitgeoefend.\nEr geldt dan dus: F = F\nkv z\nDe hoogte waarop de capsule tot stilstand komt, is te berekenen door\neerst F in x uit te drukken. kv",
@@ -368,9 +372,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "snijpunt"
+        "Berekenen",
+        "Raaklijn & Helling"
       ],
       "group_title": "Een logaritmische functie en haar afgeleide",
       "intro_text": "De functies f en g worden gegeven door:\nf x ( ) = x ln( ) x - x + 1\ng x ( ) = f ' x ( )",
@@ -421,9 +424,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "snijpunt"
+        "Berekenen",
+        "Raaklijn & Helling"
       ],
       "group_title": "Een logaritmische functie en haar afgeleide",
       "intro_text": "Er is één waarde van p waarvoor geldt:\n2 p\n g x ( ) d x = 0\np\nVoor deze waarde van p is de situatie in de figuur geschetst.\nfiguur\ny\ng\np\n2p x",
@@ -481,9 +483,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "snijpunt"
+        "Berekenen",
+        "Goniometrie & Cirkels"
       ],
       "group_title": "Gebroken goniometrische functie",
       "intro_text": "De functie f is gegeven door: figuur 1\ncos( ) x y\nf x ( ) =\n- sin ( ) 2 x\nf\nLijn k is de lijn met vergelijking\ny = 2.\nA B k\nLijn k en de grafiek van f hebben\noneindig veel snijpunten. De punten\nA en B zijn de twee snijpunten met O x\nde kleinste positieve x-coördinaten.\nDeze zijn in figuur 1 aangegeven.",
@@ -541,9 +542,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "asymptoot"
+        "Goniometrie & Cirkels",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Gebroken goniometrische functie",
       "intro_text": "Voor elke waarde van p is de functie pf gegeven door:\ncos( ) x\nf ( ) x =\np p - sin ( ) 2 x",
@@ -599,9 +600,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "gebroken"
+        "Berekenen",
+        "Goniometrie & Cirkels"
       ],
       "group_title": "Gebroken goniometrische functie",
       "intro_text": "In de rest van de opgave beperken we ons tot waarden van p waarvoor\ngeldt: p  0\nDe punten op de grafiek van pf met x-coördinaten 0,  en 2 noemen\nwe respectievelijk P, Q en R.\nIn figuur 2 is voor een waarde van p de grafiek van pf weergegeven.\nOok zijn de lijnstukken PQ en QR weergegeven.\nfiguur 2\ny\nfp\nP R\nO x\nQ\nEr zijn waarden van p waarvoor PQ en QR loodrecht op elkaar staan.",
@@ -649,7 +649,8 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "coördinaten"
+        "Berekenen",
+        "Coördinaten"
       ],
       "group_title": "Driehoek met bewegend hoekpunt",
       "intro_text": "Lijn k gaat door de punten A (0,10) en B (40, 0).\nDe baan van een punt P is gegeven door de volgende\nbewegingsvergelijkingen:\n x = 18 + 5 t\n\n y = 30 - 3 t\nDe baan van punt P is de lijn m. Zie de figuur.\nfiguur\ny\n40\nP\n30\n20 m\n10 A\nk\nB\nO 10 20 30 40 50 50 50 60 70 70 70 x\nBij bijna elke positie van punt P vormen de punten A, B en P een\ndriehoek ABP. Er is één uitzondering.",
@@ -702,9 +703,9 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "afstand",
-        "loodlijn"
+        "Cirkel",
+        "Afstand",
+        "Loodlijn"
       ],
       "group_title": "Driehoek met bewegend hoekpunt",
       "intro_text": null,
@@ -770,9 +771,10 @@
       "subject": "Wiskunde B",
       "topic": "Integraalrekening",
       "subtopics": [
-        "primitieve",
-        "oppervlakte",
-        "inhoud"
+        "Grafiek tekenen",
+        "Bewijzen & Afleiden",
+        "Tekenen & Construeren",
+        "Integraal & Oppervlakte"
       ],
       "group_title": "Afgeknotte paraboloïde",
       "intro_text": "De functie f is gegeven door f x ( ) = x. De grafiek van f is getekend in\nfiguur 1, samen met de lijnen met vergelijkingen x = a en x = b, waarbij\n0  a  b. Midden tussen de punten (, 0) a en (, 0) b ligt het punt (, 0) m.\nDe grafiek van f, de x-as en de twee verticale lijnen sluiten een gebied in.\nDit gebied, in figuur 1 met grijs aangegeven, wordt gewenteld om de x-as.\nHet omwentelingslichaam is een zogenaamde afgeknotte paraboloïde.\nDeze is afgebeeld in figuur 2.\nfiguur 1 figuur 2\ny\nf\nO a m b x a m b\nBij de omwenteling beschrijft elk punt van de grafiek een cirkel.\nDe oppervlakte van de cirkel die beschreven wordt door het punt (, m m )\nnoemen we A. De cirkelschijf met deze oppervlakte is met donkergrijs\naangegeven in figuur 2.\nfiguur 3\nIn figuur 3 staat de afgeknotte paraboloïde b\neen kwartslag gedraaid. In die figuur is ook\nde hoogte h van de afgeknotte paraboloïde\naangegeven. m h\na\nVoor de inhoud V van de afgeknotte paraboloïde geldt de formule:\nV = h A ×",

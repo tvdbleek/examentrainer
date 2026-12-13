@@ -18,9 +18,9 @@
       "subject": "Natuurkunde",
       "topic": "Elektriciteit & Magnetisme",
       "subtopics": [
-        "spanning",
-        "stroomsterkte",
-        "schakeling"
+        "Uitwerkbijlage",
+        "Elektrische Schakeling",
+        "Redox & Elektrochemie"
       ],
       "group_title": "Elektrische scooter",
       "intro_text": "Mees heeft een elektrische scooter figuur 1\naangeschaft om daarmee naar school te\nreizen. Zie figuur 1. In het accupakket\nvan de scooter kan volgens de fabrikant\neen energie van 1,74 kWh opgeslagen\nworden.\nHet opladen van de accu gebeurt met\neen oplader die via een\nelektriciteitskabel aangesloten wordt op\nde netspanning van 230 V. De oplader\nzet de netspanning om naar de\nlaadspanning. Mees plaatst een\nstroommeter tussen het stopcontact en de oplader en meet de\nstoomsterkte tijdens het opladen.\nOp de uitwerkbijlage staat een schematische tekening van het\nstopcontact, de stroommeter en de kabels naar de oplader en scooter.",
@@ -54,7 +54,8 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "energie"
+        "Uitwerkbijlage",
+        "Redox & Elektrochemie"
       ],
       "group_title": "Elektrische scooter",
       "intro_text": "Om 15.20 uur sluit Mees de scooter aan op de oplader. Op dat moment is\nde accu nog voor 35% opgeladen. Van het opladen heeft Mees een\n(I,t)-diagram gemaakt, zie figuur 2. Deze figuur staat vergroot op de\nuitwerkbijlage.\nfiguur 2\nVW-1023-a-o\nOm 21.00 uur geeft de scooter aan dat de accu 100% opgeladen is. Mees\nbepaalt hoeveel energie er is gebruikt om de accu op te laden. Hij vindt\n1,3 kWh.",
@@ -95,7 +96,8 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "rendement"
+        "Berekenen",
+        "Evenwicht & Reactiesnelheid"
       ],
       "group_title": "Elektrische scooter",
       "intro_text": null,
@@ -141,9 +143,11 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "kracht",
-        "snelheid",
-        "energie"
+        "Grafiek tekenen",
+        "Verklaren & Uitleggen",
+        "Tekenen & Construeren",
+        "Krachten & Beweging",
+        "Elektrische Schakeling"
       ],
       "group_title": "Elektrische scooter",
       "intro_text": "In het achterwiel van de scooter zit een elektromotor met een maximaal\nvermogen van 1,5 kW. De motor is elektronisch begrensd, waardoor de\nscooter maximaal 25 km h-1 kan rijden.\nMees wil de maximum snelheid van scooter weten als deze onbegrensd\nzou zijn. Hij bepaalt de rol- en luchtweerstandskracht om deze snelheid te\nkunnen bepalen.\nVoor het bepalen van de rolweerstandskracht voert Mees een experiment\nuit. Hij meet bij verschillende beginsnelheden v0 de afstand s die nodig is\nom tot stilstand te komen zonder de remmen te gebruiken. Hij voert de\nmetingen uit op een vlakke, rechte, geasfalteerde weg. Omdat het die dag\neen beetje waait, besluit Mees de metingen ook uit te voeren in\ntegenovergestelde bewegingsrichting. Van zijn metingen heeft hij een\ntabel gemaakt (zie figuur 3).\nfiguur 3\nv - 1 ) s heen (m) s terug (m) s gem (m)\n0 (kmh\n4 4,2 5,2 4,7\n5 6,6 8,0 7,3\n6 8,5 10,0 9,3\n7 10,8 12,8 11,4\n8 14,4 17,0 15,7\n9 18,2 20,1 19,1",
@@ -182,9 +186,9 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "kracht",
-        "snelheid",
-        "energie"
+        "Verklaren & Uitleggen",
+        "Kracht",
+        "Snelheid"
       ],
       "group_title": "Elektrische scooter",
       "intro_text": null,
@@ -222,9 +226,9 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "kracht",
-        "arbeid",
-        "energie"
+        "Berekenen",
+        "Kracht",
+        "Arbeid"
       ],
       "group_title": "Elektrische scooter",
       "intro_text": null,
@@ -262,7 +266,7 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "s-t"
+        "Binas / Gegevens opzoeken"
       ],
       "group_title": "Elektrische scooter",
       "intro_text": "Mees vereenvoudigt de formule voor Fw,lucht tot:\nF = k v × 2 (1)\nw, lucht",
@@ -303,7 +307,8 @@
       "subject": "Natuurkunde",
       "topic": "Elektriciteit & Magnetisme",
       "subtopics": [
-        "weerstand"
+        "Uitwerkbijlage",
+        "Weerstand"
       ],
       "group_title": "Elektrische scooter",
       "intro_text": "Mees bepaalt de (getals)waarde van de constante k. Hierbij gebruikt hij\neen waarde van 1,2 voor de luchtweerstandscoëfficiënt c. Ook gebruikt w\nhij de schematische tekening van de scooter die is weergegeven op de\nuitwerkbijlage.\nMees vindt voor de constante k een waarde van 0,4.",
@@ -349,8 +354,9 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "snelheid",
-        "vermogen"
+        "Uitwerkbijlage",
+        "Berekenen",
+        "Elektrische Schakeling"
       ],
       "group_title": "Elektrische scooter",
       "intro_text": "Mees realiseert zich dat het verband tussen het vermogen dat de scooter\nlevert (Pmotor) en de snelheid van de scooter (v) te beschrijven is met de\nvolgende formule:\nP = F ×+ v k v × 3 (2)\nmotor w,rol\nVW-1023-a-o\nOmdat de bepaling in vraag 8 niet erg nauwkeurig uitgevoerd kan worden,\nlukt het Mees niet om de constante k op meer dan één significant cijfer te\nbepalen. Hij wil nagaan gaan wat hiervan de invloed is op de bepaling van\nde maximale snelheid van zijn scooter als die onbegrensd zou zijn. Met\nbehulp van formule 2 maakt hij figuur 5, waarbij hij voor verschillende\nmogelijke waarden van k het verband tussen P motor en de snelheid\nberekend heeft. Figuur 5 staat ook op de uitwerkbijlage.\nfiguur 5\nMet behulp van figuur 5 kan Mees de ondergrens en bovengrens bepalen\nvan de maximale snelheid van zijn scooter als die onbegrensd zou zijn.",
@@ -393,9 +399,9 @@
       "subject": "Natuurkunde",
       "topic": "Straling & Materie",
       "subtopics": [
-        "straling",
-        "verval",
-        "isotoop"
+        "Straling & Kernfysica",
+        "Straling",
+        "Verval"
       ],
       "group_title": "Lise Meitner",
       "intro_text": "figuur 1\nLise Meitner (1878-1968, zie figuur 1) werd\nin totaal 48 maal genomineerd voor een\nNobelprijs, maar kreeg de prijs nooit.\nRond 1910 deed Meitner onderzoek naar de\neigenschappen van β--straling. Ze\ngebruikte hierbij preparaten met thorium.\nHet bestaan van isotopen was in die tijd\nnog niet bekend. Nu weten we dat het\npreparaat niet alleen het instabiele\nThorium-232 bevatte, maar ook alle\nvervalproducten van Thorium-232 (ook wel\nde vervalreeks genoemd). Deze vervalreeks\neindigt bij het stabiele isotoop Pb-208.\nIn de vervalreeks van Th-232 zitten meerdere β--stralers. Meitner was\nvooral geïnteresseerd in twee specifieke β--stralers. Omdat Meitner nog\nniet in staat was om de afzonderlijke isotopen in het preparaat te\nidentificeren, noemde ze deze β--stralers ‘Th-A’ en ‘Th-B’. Zie figuur 2,\nde isotoop ’X’ is een onbekende α-straler.\nfiguur 2\nWat Meitner ‘Thorium A’ noemde blijkt een isotoop van lood te zijn.",
@@ -439,9 +445,9 @@
       "subject": "Natuurkunde",
       "topic": "Straling & Materie",
       "subtopics": [
-        "verval",
-        "halveringstijd",
-        "activiteit"
+        "Verklaren & Uitleggen",
+        "Straling & Kernfysica",
+        "Astrofysica & Quantum"
       ],
       "group_title": "Lise Meitner",
       "intro_text": "Een aantal van de gebruikte thorium-preparaten wordt nog steeds\nbewaard in het Max Planck Instituut in Berlijn. De activiteit van de twee\nβ--stralers, die beide een halveringstijd hebben van minder dan één dag,\nis in meer dan 100 jaar nauwelijks afgenomen.",
@@ -477,9 +483,9 @@
       "subject": "Natuurkunde",
       "topic": "Straling & Materie",
       "subtopics": [
-        "straling",
-        "foton",
-        "gamma"
+        "Berekenen",
+        "Straling",
+        "Foton"
       ],
       "group_title": "Lise Meitner",
       "intro_text": "figuur 3\nMeitner gebruikte ijzeren plaatjes (dikte 2,5 mm) om haar\nmeetinstrumenten van te maken. Dit materiaal houdt slechts een klein\ngedeelte van de gammafotonen van het preparaat tegen. In figuur 4 is\nvoor ijzer de relatie weergegeven tussen de energie van de\ngammastraling en de halveringsdikte.\nfiguur 4",
@@ -528,9 +534,9 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "kracht",
-        "snelheid",
-        "baan"
+        "Uitwerkbijlage",
+        "Krachten & Beweging",
+        "Straling & Kernfysica"
       ],
       "group_title": "Lise Meitner",
       "intro_text": "figuur 5\nHet thorium-preparaat is geplaatst bij I in figuur 5. Vervolgens wordt er\neen vacuüm gecreëerd in de spectrometer. De β--straling komt door een\nspleet (II in figuur 5) met hoge snelheid een halfronde ruimte in. Onder\ninvloed van een sterk homogeen magnetisch veld voeren de β--deeltjes\neen eenparige cirkelbeweging uit, waarna ze bij III op een fotogevoelige\nplaat terechtkomen. Op de plaats waar de β--deeltjes het fotogevoelige\nmateriaal treffen, vindt een verkleuring plaats. De verkleuring is een maat\nvoor het aantal deeltjes dat op die locatie de plaat heeft getroffen.\nFiguur 5 staat vereenvoudigd op de uitwerkbijlage.",
@@ -573,9 +579,8 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "kracht",
-        "energie",
-        "impuls"
+        "Krachten & Beweging",
+        "Zenuwstelsel & Hormonen"
       ],
       "group_title": "Lise Meitner",
       "intro_text": "figuur 6\nVoor de straal van de cirkelbaan die een bètadeeltje aflegt in de\nspectrometer geldt:\np\nr = (1)\nBq\nHierin is:\n- r de straal van de cirkelbaan\n- p de impuls van het β--deeltje\n- B de sterkte van het magnetisch veld in de spectrometer\n- q de lading van het β--deeltje",
@@ -628,8 +633,8 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "energie",
-        "baan"
+        "Verklaren & Uitleggen",
+        "Straling & Kernfysica"
       ],
       "group_title": "Lise Meitner",
       "intro_text": "In eerdere onderzoeken werd via vergelijkbare experimenten het gedrag\nvan α-deeltjes onderzocht. Hierbij produceerde elke α-straler een dunne\nscherpe lijn. Meitner was daarom erg verrast toen ze geen scherpe lijnen\nwaarnam, maar brede verkleurde gebieden (zie figuur 6). Dit leek direct in\nte gaan tegen de wet van behoud van energie, want Meitner ging ervan uit\ndat er tijdens bètaverval een vaste hoeveelheid energie vrijkwam voor het\nβ--deeltje.\nHet duurde nog vele jaren voordat deze baanbrekende waarnemingen van\nMeitner verklaard konden worden. Bij β--verval ontstaat naast het\nβ--deeltje namelijk nog een tweede deeltje, het neutrino.\nNeutrino’s krijgen tijdens bètaverval niet allemaal dezelfde hoeveelheid\nenergie mee.",
@@ -665,8 +670,9 @@
       "subject": "Natuurkunde",
       "topic": "Trillingen & Golven",
       "subtopics": [
-        "golflengte",
-        "interferentie"
+        "Optica & Golven",
+        "Golflengte",
+        "Interferentie"
       ],
       "group_title": "Dualiteit",
       "intro_text": "Een belangrijk principe in de quantumfysica is de golf-deeltjedualiteit.\nIn deze opgave passen we dit dualiteitsprincipe toe op het dubbelspleet-\nexperiment met licht. In dit experiment valt zichtbaar licht met één\ngolflengte op twee smalle spleten en ontstaat op een scherm achter de\nspleten een interferentiepatroon van maxima en minima. Zie figuur 1.\nfiguur 1",
@@ -699,8 +705,9 @@
       "subject": "Natuurkunde",
       "topic": "Straling & Materie",
       "subtopics": [
-        "foton",
-        "drachten"
+        "Verklaren & Uitleggen",
+        "Optica & Golven",
+        "Straling & Kernfysica"
       ],
       "group_title": "Dualiteit",
       "intro_text": "Bij het dubbelspleet-experiment kan het interferentiepatroon alleen\nontstaan als er bij elk van de twee spleten buiging optreedt.",
@@ -741,8 +748,10 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "energie",
-        "vermogen"
+        "Berekenen",
+        "Bewijzen & Afleiden",
+        "Elektrische Schakeling",
+        "Straling & Kernfysica"
       ],
       "group_title": "Dualiteit",
       "intro_text": "figuur 2\nDe aanwezigheid van de filter zorgt ervoor dat het vermogen van het\nlaserlicht ( = 635 nm ) achter de filter extreem laag is, 5 10 × - 10 W.\nHierdoor zal in de praktijk op elk tijdstip gemiddeld maar één foton te\nvinden zijn in het gebied tussen de filter en de dubbelspleet.",
@@ -795,7 +804,9 @@
       "subject": "Natuurkunde",
       "topic": "Straling & Materie",
       "subtopics": [
-        "foton"
+        "Verklaren & Uitleggen",
+        "Straling & Kernfysica",
+        "Kansrekening & Statistiek"
       ],
       "group_title": "Dualiteit",
       "intro_text": "figuur 3\nIn figuur 3 is de situatie weergegeven nadat er 1,0 10 × 10 fotonen zijn\ngedetecteerd. Uit figuur 3 volgt dat de kans (of waarschijnlijkheid) dat een\nfoton in de centrale piek (van detector 43 tot en met detector 55)\nterechtkomt 47% is.",
@@ -833,7 +844,9 @@
       "subject": "Natuurkunde",
       "topic": "Straling & Materie",
       "subtopics": [
-        "foton"
+        "Verklaren & Uitleggen",
+        "Straling & Kernfysica",
+        "Kansrekening & Statistiek"
       ],
       "group_title": "Dualiteit",
       "intro_text": "Bente is aanwezig bij het kofferexperiment in haar klas. Zij vraagt zich af\nwat er gebeurt wanneer het allereerste foton door de opstelling gaat.\nOmdat het patroon van figuur 3 dan nog moet worden opgebouwd, denkt\nze dat de kans 13% is dat de middelste detectoren (43 tot en met 55) dit\neerste foton detecteren.",
@@ -869,8 +882,8 @@
       "subject": "Natuurkunde",
       "topic": "Straling & Materie",
       "subtopics": [
-        "foton",
-        "drachten"
+        "Foton",
+        "Drachten"
       ],
       "group_title": "Dualiteit",
       "intro_text": "In het kofferexperiment vertoont licht zowel golfgedrag als\ndeeltjesgedrag (golf-deeltjedualiteit).",
@@ -906,8 +919,8 @@
       "subject": "Natuurkunde",
       "topic": "Trillingen & Golven",
       "subtopics": [
-        "trilling",
-        "frequentie"
+        "Uitwerkbijlage",
+        "Optica & Golven"
       ],
       "group_title": "Latin American Tower",
       "intro_text": "Op 19 september 1985 trilde de grond onder figuur 1\nMexico-Stad hevig gedurende drie minuten. Vele\ngebouwen stortten in, maar de 182 m hoge Latin\nAmerican Tower (zie figuur 1) doorstond de\naardbeving zonder noemenswaardige schade.\nHetzelfde gold voor de meeste lage gebouwen in de\nstad.\nGebouwen hebben eigenfrequenties die gemeten\nkunnen worden. Wanneer een gebouw tijdens een\naardbeving begint te trillen in zijn laagste\neigenfrequentie (de grondtoon, f grond ), kunnen er\nernstige beschadigingen aan het gebouw optreden.\nDe (u,t)-grafiek in figuur 2 laat een meting zien van de horizontale\nuitwijking van de top van de Latin American Tower na een kleinere\naardbeving dan die van 1985. De toren trilde daarbij in haar grondtoon.\nfiguur 2\nFiguur 2 is vergroot weergegeven op de uitwerkbijlage.",
@@ -951,9 +964,10 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "snelheid",
-        "versnelling",
-        "beweging"
+        "Uitwerkbijlage",
+        "Lijnen tekenen",
+        "Tekenen & Construeren",
+        "Krachten & Beweging"
       ],
       "group_title": "Latin American Tower",
       "intro_text": "Op de uitwerkbijlage is de beweging van de top van de toren in de eerste\nseconden van de meting te zien.",
@@ -999,7 +1013,8 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "snelheid"
+        "Berekenen",
+        "Optica & Golven"
       ],
       "group_title": "Latin American Tower",
       "intro_text": "Bij een liniaal die aan één kant is ingeklemd zijn de grond- en boventonen\nte berekenen met:\nv\nf = (2 n - 1) 4 (1)\nl\nHierin is:\n- f de frequentie van de grond- of boventoon\n- n een geheel getal dat verwijst naar de grond- of boventoon\n- v de golfsnelheid\n- l de lengte van de liniaal",
@@ -1035,7 +1050,9 @@
       "subject": "Natuurkunde",
       "topic": "Trillingen & Golven",
       "subtopics": [
-        "frequentie"
+        "Grafiek tekenen",
+        "Tekenen & Construeren",
+        "Kansrekening & Statistiek"
       ],
       "group_title": "Latin American Tower",
       "intro_text": "In figuur 3 zijn twee van de gemeten boventonen van de Latin American\nTower weergegeven.\nfiguur 3\nf (Hz)\neerste boventoon van de Latin American Tower 0,654\ntweede boventoon van de Latin American Tower 1,03\nSara formuleert de hypothese dat de verhouding tussen de eerste en de\ntweede boventoon van de Latin American Tower overeenkomt met die van\neen liniaal die aan één kant is ingeklemd.",
@@ -1083,7 +1100,8 @@
       "subject": "Natuurkunde",
       "topic": "Trillingen & Golven",
       "subtopics": [
-        "frequentie"
+        "Uitwerkbijlage",
+        "Frequentie"
       ],
       "group_title": "Latin American Tower",
       "intro_text": "figuur 4 figuur 5\ngrondfrequentie hoogte\n(Hz) (m)\n0,5 96\n1,5 32\n2,5 20\n4,0 12\nSara vermoedt dat de trendlijn in figuur 4 een omgekeerd evenredig\nverband laat zien. Ze bepaalt van een aantal punten op de trendlijn de\ncoördinaten. Haar resultaten zijn in figuur 5 weergegeven. Deze tabel\nstaat ook op de uitwerkbijlage.",
@@ -1121,9 +1139,10 @@
       "subject": "Natuurkunde",
       "topic": "Trillingen & Golven",
       "subtopics": [
-        "trilling",
-        "frequentie",
-        "resonantie"
+        "Uitwerkbijlage",
+        "Lijnen tekenen",
+        "Tekenen & Construeren",
+        "Optica & Golven"
       ],
       "group_title": "Latin American Tower",
       "intro_text": "Tijdens de aardbeving van 1985 begon de zachte bodem onder Mexico-\nStad heftig te trillen. Vooral gebouwen met een hoogte tussen 25 m en\n70 m liepen hierbij grote schade op. Uit dit gegeven kan, met behulp van\nde figuur op de uitwerkbijlage, bepaald worden tussen welke twee\nwaarden de frequentie van de bodemtrillingen waarschijnlijk heeft\ngelegen.",

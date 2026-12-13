@@ -18,8 +18,8 @@
       "subject": "Wiskunde B",
       "topic": "Differentiaalrekening",
       "subtopics": [
-        "afgeleide",
-        "raaklijn"
+        "Bewijzen & Afleiden",
+        "Raaklijn & Helling"
       ],
       "group_title": "Buigraaklijn",
       "intro_text": "De functie f is gegeven door f x ( ) = 2(2 x - 1) 3 + 3(2 x - 1) 2.\nVoor de afgeleide geldt: f ' x ( ) = 48 x 2 - 24 x",
@@ -60,8 +60,9 @@
       "subject": "Wiskunde B",
       "topic": "Differentiaalrekening",
       "subtopics": [
-        "raaklijn",
-        "buigpunt"
+        "Berekenen",
+        "Raaklijn",
+        "Buigpunt"
       ],
       "group_title": "Buigraaklijn",
       "intro_text": "De lijn k raakt de grafiek van f in het buigpunt.",
@@ -112,9 +113,9 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "middelpunt",
-        "straal"
+        "Berekenen",
+        "Cirkel",
+        "Middelpunt"
       ],
       "group_title": "Op de diagonaal van een vierkant",
       "intro_text": "Gegeven is een vierkant ABCD met zijde 2. Punt M is het midden van\nlijnstuk AB. Punt P ligt op diagonaal AC en valt niet samen met punt A of\npunt C. Zie de figuur.\nfiguur\nP kan zo worden gekozen dat de lijnstukken DP en MP loodrecht op\nelkaar staan.",
@@ -172,9 +173,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "bereik"
+        "Grafiek aflezen",
+        "Berekenen"
       ],
       "group_title": "Golvend ertussendoor",
       "intro_text": "1\nVoor 0 < x < 2π is de functie f gegeven door f x ( ) =.\n2sin( ) x\nIn figuur 1 is de grafiek van f weergegeven.\nfiguur 1",
@@ -222,9 +222,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "domein"
+        "Berekenen",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Golvend ertussendoor",
       "intro_text": "Voor elke waarde van a is de functie g gegeven door a g a ( ) x = a cos( ) x\nmet domein [0,2π].\nIn figuur 2 zijn voor een waarde van a de grafieken van f en g a\nweergegeven. In deze situatie hebben de grafieken van f en g geen a\npunten gemeenschappelijk. Als de waarde van a verandert, verandert de\namplitude van de grafiek van g. a\nfiguur 2",
@@ -277,8 +277,10 @@
       "subject": "Wiskunde B",
       "topic": "Differentiaalrekening",
       "subtopics": [
-        "afgeleide",
-        "helling"
+        "Grafiek aflezen",
+        "Verklaren & Uitleggen",
+        "Raaklijn & Helling",
+        "Afweer & Gezondheid"
       ],
       "group_title": "Efficiënt testen",
       "intro_text": "Een teek is een parasiet. Teken kunnen foto\ndrager zijn van de bacterie waarvan je de\nziekte van Lyme kunt krijgen. Ongeveer 20%\nvan de teken in Nederland is drager van deze\nbacterie.\nOm te onderzoeken of een persoon de ziekte\nvan Lyme heeft, neemt men een monster: er\nwordt wat bloed afgenomen.\nIn een laboratorium wil men 1000 monsters\ntesten op de aanwezigheid van de bacterie.\nIn het laboratorium kan elk van de monsters individueel getest worden. In\ndat geval zijn er 1000 tests nodig.\nEen alternatief is om van een aantal monsters een paar druppels te\nnemen, die bij elkaar te voegen en dan dit mengsel te testen. Als het\nmengsel de bacterie niet bevat, dan bevat geen van de monsters in het\nmengsel de bacterie. Als het mengsel de bacterie wel bevat, weet je nog\nniet welk monster de bacterie bevat en moeten alsnog de monsters in het\nmengsel stuk voor stuk worden getest.\nHet aantal monsters dat wordt samengevoegd voor één test is n. Als\nn = 2 worden dus telkens twee monsters samengevoegd voor een test, en\nals het mengsel de bacterie bevat, worden de twee monsters nog eens\napart getest. Het totale aantal tests T dat naar verwachting nodig is, hangt\naf van n volgens de volgende formule:\n 1 \nT = 1000 ⋅  1 + - 0,8n  (formule 1)\n n \nHierbij is n ≥ 2.\nfiguur\nWe bekijken nu eerst de grafiek van\ndeze formule voor T. Deze grafiek is\nweergegeven in de figuur hiernaast.\nDe grafiek heeft een laagste punt.",
@@ -321,7 +323,9 @@
       "question_number": 7,
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
-      "subtopics": [],
+      "subtopics": [
+        "Bewijzen & Afleiden"
+      ],
       "group_title": "Efficiënt testen",
       "intro_text": "Als er niet 1000, maar N monsters worden getest, dan ziet formule 1 er\nvoor willekeurige p als volgt uit:\n 1 n \nT n ( ) = N ⋅  1 + - ( 1 - p )  (formule 2)\n n \nHierin is ( ) T n het verwachte totale aantal tests, n het aantal monsters dat\nwordt samengevoegd en p de fractie besmette monsters.\nIn de praktijk werkt men in een laboratorium niet met de formule, maar\nmet een tabel. Als bekend is welke fractie van de teken (p) besmet is, dan\nkan in zo’n tabel worden afgelezen voor welke waarde van n het\nverwachte totale aantal tests ( ( ) T n ) zo laag mogelijk is.\nOm die laagste waarde te vinden wordt bepaald bij welke waarde van p\ngeldt: ( ) T n = T n ( + 1).\nEr geldt dan het volgende verband:\nn n ( + 1 ) ⋅ p ( 1 - p ) n = 1 (formule 3)",
       "question_text": "Bewijs dat dit verband juist is.",
@@ -365,7 +369,9 @@
       "question_number": 8,
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
-      "subtopics": [],
+      "subtopics": [
+        "Berekenen"
+      ],
       "group_title": "Efficiënt testen",
       "intro_text": "tabel\nMet behulp van formule 3 kunnen de grenswaarden\nvoor p worden bepaald. Voor een aantal waarden p n\nvan n staan de grenswaarden voor p weergegeven in 0,0656 4\nde tabel hiernaast. In de tabel is bijvoorbeeld te zien 0,0411 5\ndat voor waarden van p tussen 0,0411 en 0,0656 bij 0,0283 6\neen keuze van n = 5 het totale aantal tests zo klein\nmogelijk is. 0,0207 7\n0,0158 8\nVan een bepaalde besmetting is bekend dat p = 0,025. Men wil dat het\nverwachte totale aantal tests niet groter is dan 750. Met behulp van de\ntabel en formule 2 kan nu worden berekend van maximaal hoeveel\nmonsters N bepaald kan worden of ze besmet zijn of niet.",
       "question_text": "Bereken met behulp van de tabel en formule 2 van maximaal hoeveel\nmonsters N bepaald kan worden of ze besmet zijn of niet.",
@@ -407,8 +413,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Grafiek aflezen",
+        "Berekenen"
       ],
       "group_title": "Begrensde gebieden",
       "intro_text": "De functie f is gegeven door: figuur 1\n4\nf x ( ) =\nx + 1\nDe grafiek van f snijdt de y-as in het\npunt (0,4). In figuur 1 is de grafiek van f\nweergegeven. Ook is de rechthoek\nweergegeven die wordt begrensd door\nde x-as, de y-as, de lijn met vergelijking\ny = 4 en de lijn met vergelijking x = q met q > 0.\nDe grafiek van f verdeelt deze rechthoek in twee delen.\nEr is één waarde van q waarbij de oppervlaktes van deze twee delen even\ngroot zijn.",
@@ -472,9 +478,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "snijpunt"
+        "Berekenen",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Begrensde gebieden",
       "intro_text": "De functie g is de inverse functie van de\nfunctie f. Het gebied dat wordt ingesloten\ndoor de grafiek van f, de grafiek van g en\nde lijn met vergelijking x = 4 is in figuur 2\ngrijs gekleurd.",
@@ -527,9 +533,9 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "middelpunt",
-        "lijnstuk"
+        "Berekenen",
+        "Cirkel",
+        "Middelpunt"
       ],
       "group_title": "Cirkels en lijnen",
       "intro_text": "Voor 0 ≤≤π beweegt een punt P over een figuur 1 t 2\ncirkelvormige baan cP met middelpunt O( 0, 0 )\nvolgens de bewegingsvergelijkingen:\n x P ( ) t = 2cos( ) t\n\n y P ( ) t = 2sin( ) t\nVoor 0 ≤≤π beweegt tegelijkertijd een t 2\npunt Q over een cirkelvormige baan cQ volgens\nde bewegingsvergelijkingen:\nx Q ( ) t = 2 + cos( ) t\n\n y Q ( ) t = sin( ) t\nHoek POQ is afhankelijk van t. In figuur 1 zijn beide cirkels cP en cQ\nweergegeven. Ook zijn de lijnstukken OP en OQ weergegeven voor een\nwaarde van t waarvoor OP en OQ loodrecht op elkaar staan.",
@@ -582,8 +588,7 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "sin",
-        "cos"
+        "Bewijzen & Afleiden"
       ],
       "group_title": "Cirkels en lijnen",
       "intro_text": "De lijn door P en Q snijdt de x-as in punt A. De x-coördinaat van A is\nonafhankelijk van t.",
@@ -629,8 +634,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "asymptoot",
-        "snijpunt"
+        "Berekenen",
+        "Asymptoot",
+        "Snijpunt"
       ],
       "group_title": "Cirkels en lijnen",
       "intro_text": "Punt M is het midden van lijnstuk PQ. Op t = 0 beginnen P en Q vanaf\nde x-as naar boven te bewegen. Punt M beweegt dan mee naar boven.\nIn figuur 2, 3 en 4 is voor drie waarden van t de situatie weergegeven.\nfiguur 2 figuur 3 figuur 4\nVoor t ≈ 0,723 ligt punt M op cirkel cQ. Zie figuur 2.\nNa t ≈ 0,723 komt M in het gebied buiten cQ te liggen. Zie figuur 3.\nOp een zeker tijdstip ligt M op cirkel cP. Zie figuur 4.\nPunt M ligt een percentage van de tijd waarin de punten P en Q een\nvolledige baan doorlopen buiten cP en cQ.",
@@ -688,9 +694,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "asymptoot"
+        "Functie",
+        "Grafiek",
+        "Asymptoot"
       ],
       "group_title": "Asymptoot",
       "intro_text": "De functie f is gegeven door:\nx - 5\nf x ( ) = x - 1 +\n2 x - 5\nIn de figuur is de grafiek van f weergegeven. De grafiek heeft een\nknikpunt voor x =. Lijn k is een scheve asymptoot van de grafiek van f. 1\nOok deze scheve asymptoot is in de figuur weergegeven.\nfiguur",
@@ -733,8 +739,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "grafiek",
-        "asymptoot"
+        "Berekenen",
+        "Grafiek",
+        "Asymptoot"
       ],
       "group_title": "Asymptoot",
       "intro_text": "Een deel van de grafiek van f ligt onder de x-as.",
@@ -785,8 +792,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Berekenen",
+        "Raaklijn & Helling"
       ],
       "group_title": "Twee punten op een grafiek",
       "intro_text": "De functie f is gegeven door f x ( ) = x ⋅ ex.\nDe punten P en Q liggen op de grafiek van f.\nDe x-coördinaat van P is p en de x-coördinaat van Q is 2p.\nVoor een bepaalde waarde van p heeft de lijn door P en Q een\nrichtingscoëfficiënt van 6.",

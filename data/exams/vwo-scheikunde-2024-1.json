@@ -18,9 +18,9 @@
       "subject": "Scheikunde",
       "topic": "Reactiesnelheid & Evenwicht",
       "subtopics": [
-        "evenwicht",
-        "k",
-        "reactiewarmte"
+        "Berekenen",
+        "Evenwicht",
+        "Reactiewarmte"
       ],
       "group_title": "DME uit koolstofdioxide",
       "intro_text": "De stof methoxymethaan (DME, zie de figuur) staat figuur\nin de belangstelling als brandstof. DME kan namelijk\nworden gemaakt op basis van uitsluitend\nkoolstofdioxide en waterstof.\nIn een onderzoek is een voorstel voor een productieproces onderzocht.\nDit proces is opgebouwd uit twee opeenvolgende reacties, die hieronder\nzijn weergegeven.\nCO2 (g) + 3 H2 (g)  CH3OH (g) + H2O (g) (reactie 1)\n2 CH3OH (g)  CH3–O–CH3 (g) + H2O (g) (reactie 2)\nDe vormingswarmte van DME bedraagt –1,84 · 105 J mol–1.",
@@ -53,9 +53,9 @@
       "subject": "Scheikunde",
       "topic": "Reactiesnelheid & Evenwicht",
       "subtopics": [
-        "evenwicht",
-        "reactiesnelheid",
-        "concentratiebreuk"
+        "Uitwerkbijlage",
+        "Verklaren & Uitleggen",
+        "Evenwicht & Reactiesnelheid"
       ],
       "group_title": "DME uit koolstofdioxide",
       "intro_text": "Op de uitwerkbijlage bij vraag 4 staat een onvolledig blokschema van de\nproductie van DME volgens het ontwerp van de onderzoekers.\nIn reactor 1 (R1) treedt reactie 1 op. In scheidingsruimte 1 (S1) wordt de\nstofstroom gescheiden die afkomstig is uit R1. Water met de bijproducten\nverlaat S1 aan de onderzijde.\nHet methanol dat in R1 is gevormd, wordt doorgevoerd naar reactor 2\n(R2). In R2 treedt reactie 2 op.\nZowel in R1 als in R2 heerst een hoge temperatuur. Hierdoor is in beide\nreactoren de reactiesnelheid hoog. Ook zijn hierdoor de insteltijden van\nde evenwichten kort.\nDe druk in beide reactoren is niet gelijk. In R1 moet de druk hoog worden\ngehouden voor een zo hoog mogelijk rendement.",
@@ -86,7 +86,7 @@
       "subject": "Scheikunde",
       "topic": "Reactiesnelheid & Evenwicht",
       "subtopics": [
-        "k"
+        "Verklaren & Uitleggen"
       ],
       "group_title": "DME uit koolstofdioxide",
       "intro_text": null,
@@ -122,8 +122,11 @@
       "subject": "Scheikunde",
       "topic": "Groene Chemie & Materialen",
       "subtopics": [
-        "blokschema",
-        "koolstofdioxide"
+        "Uitwerkbijlage",
+        "Lijnen tekenen",
+        "Vectoren & Krachten tekenen",
+        "Binas / Gegevens opzoeken",
+        "Tekenen & Construeren"
       ],
       "group_title": "DME uit koolstofdioxide",
       "intro_text": null,
@@ -164,9 +167,9 @@
       "subject": "Scheikunde",
       "topic": "Groene Chemie & Materialen",
       "subtopics": [
-        "e-factor",
-        "rendement",
-        "afval"
+        "Berekenen",
+        "Verklaren & Uitleggen",
+        "Evenwicht & Reactiesnelheid"
       ],
       "group_title": "DME uit koolstofdioxide",
       "intro_text": "In een ander onderzoek is DME bereid volgens reactie 3.\nCO + 5 H2 + CO2  CH3–O–CH3 + 2 H2O (reactie 3)\nDe beginstoffen worden gemengd volgens de verhoudingen die zijn\nweergegeven in reactie 3. In verschillende experimenten tijdens dit\nonderzoek lag het rendement tussen 51% en 63%.",
@@ -207,9 +210,9 @@
       "subject": "Scheikunde",
       "topic": "Redox & Elektrochemie",
       "subtopics": [
-        "halfreactie",
-        "elektrode",
-        "elektrolyse"
+        "Reactievergelijking",
+        "Redox & Elektrochemie",
+        "Cel & Stofwisseling"
       ],
       "group_title": "Battolyser",
       "intro_text": "Onderzoekers van de TU Delft hebben de battolyser ontwikkeld.\nDe battolyser ontleent zijn naam aan twee functies: het is een oplaadbare\nbatterij die kan worden gebruikt voor energieopslag en voor de elektrolyse\nvan water. De vrijgekomen waterstof kan worden gebruikt als brandstof of\nals grondstof voor de productie van andere (brand)stoffen. In figuur 1 is\nde battolyser schematisch weergegeven voorafgaand aan het opladen.\nfiguur 1\nAls de batterij wordt opgeladen, wordt aan de linker elektrode\nijzer(II)hydroxide omgezet tot onder andere ijzer.\nAan de rechter elektrode wordt nikkel(II)hydroxide omgezet tot onder\nandere de vaste stof nikkel(III)oxidehydroxide, NiO(OH).\nDe elektrolyt-oplossing is natronloog. Tijdens de elektrolyse bewegen\nalleen hydroxide-ionen door het membraan.",
@@ -252,7 +255,8 @@
       "subject": "Scheikunde",
       "topic": "Redox & Elektrochemie",
       "subtopics": [
-        "elektrode"
+        "Verklaren & Uitleggen",
+        "Cel & Stofwisseling"
       ],
       "group_title": "Battolyser",
       "intro_text": null,
@@ -288,9 +292,10 @@
       "subject": "Scheikunde",
       "topic": "Redox & Elektrochemie",
       "subtopics": [
-        "halfreactie",
-        "elektrode",
-        "elektrolyse"
+        "Reactievergelijking",
+        "Berekenen",
+        "Redox & Elektrochemie",
+        "Evenwicht & Reactiesnelheid"
       ],
       "group_title": "Battolyser",
       "intro_text": "In een volledig opgeladen prototype van de battolyser werd 1,4 kg water\ngedurende 18 maanden geëlektrolyseerd.\nPer molecuul water dat wordt omgezet, worden twee elektronen\ngetransporteerd. Neem aan dat tijdens dit proces alle toegevoerde lading\nis gebruikt voor de elektrolyse van water.",
@@ -331,9 +336,8 @@
       "subject": "Scheikunde",
       "topic": "Reactiesnelheid & Evenwicht",
       "subtopics": [
-        "reactiesnelheid",
-        "activeringsenergie",
-        "k"
+        "Verklaren & Uitleggen",
+        "Evenwicht & Reactiesnelheid"
       ],
       "group_title": "Battolyser",
       "intro_text": "figuur 2",
@@ -371,7 +375,9 @@
       "subject": "Scheikunde",
       "topic": "Zuren & Basen",
       "subtopics": [
-        "zuur"
+        "Berekenen",
+        "Redox & Elektrochemie",
+        "Evenwicht & Reactiesnelheid"
       ],
       "group_title": "Battolyser",
       "intro_text": "Er zijn momenteel auto’s verkrijgbaar die waterstof gebruiken als\nenergiebron. Een van deze auto’s heeft een tank met daarin maximaal\n6,33 kg waterstof onder hoge druk. Onderzocht wordt of het mogelijk is\nom de risico’s van het gebruik van waterstof te verminderen door de\nwaterstof eerst om te zetten tot methaanzuur. Methaanzuur is een\nvloeistof die eenvoudig kan worden getankt en vervoerd.\nIn een auto wordt het methaanzuur dan in een reactor omgezet tot\nwaterstof volgens reactie 1.\nCH2O2  CO2 + H2 (reactie 1)\nDe ontstane waterstof wordt vervolgens in een brandstofcel geleid om\nelektrische energie op te wekken.\nReactie 1 heeft een rendement van 90,0%. De dichtheid van methaanzuur\nis 1,22×103 kg m–3.",
@@ -422,9 +428,8 @@
       "subject": "Scheikunde",
       "topic": "Zuren & Basen",
       "subtopics": [
-        "zuur",
-        "kz",
-        "kb"
+        "Uitwerkbijlage",
+        "Koolstofchemie & Polymeren"
       ],
       "group_title": "Microbolletjes",
       "intro_text": "Sommige geneesmiddelen worden ingekapseld in microbolletjes van\n0,1 tot 30 µm grootte. In figuur 1 is zo’n microbolletje vereenvoudigd\nweergegeven. De buitenkant van dit microbolletje bestaat uit fosfolipiden.\nIn dit microbolletje bevindt zich het geneesmiddel, ingekapseld in een\nspecifiek polymeer.\nfiguur 1\nIn het lichaam worden de fosfolipiden opgenomen. Daarna wordt het\npolymeer langzaam afgebroken, zodat het geneesmiddel geleidelijk\nvrijkomt. In figuur 2 is het copolymeer PLGA weergegeven. Dit is een van\nde weinige synthetische polymeren die zijn goedgekeurd voor deze\ntoepassing. De monomeren van PLGA zijn melkzuur en glycolzuur. Dat\nzijn lichaamseigen stoffen die door het lichaam kunnen worden afgevoerd.\nfiguur 2",
@@ -467,9 +472,7 @@
       "question_number": 12,
       "subject": "Scheikunde",
       "topic": "Reactiesnelheid & Evenwicht",
-      "subtopics": [
-        "k"
-      ],
+      "subtopics": [],
       "group_title": "Microbolletjes",
       "intro_text": "Een gangbare methode om een geneesmiddel op te sluiten in PLGA\nverloopt in twee stappen:\nstap 1 Het PLGA en het geneesmiddel worden samen opgelost in een\ngeschikt organisch oplosmiddel.\nstap 2 Onder hevig roeren wordt de oplossing geïnjecteerd in warm\nwater.\nIn stap 2 ontstaat een suspensie van PLGA met daarin ingekapseld het\ngeneesmiddel (PLGA-geneesmiddel). Het organisch oplosmiddel lost\nhierbij eerst in het water op, waarna het oplosmiddel snel verdampt en\nkan worden hergebruikt. Het gehele proces is schematisch weergegeven\nin figuur 3.\nfiguur 3\nIn stap 2 wordt het PLGA-geneesmiddel gescheiden van het organisch\noplosmiddel en het oplosmiddel wordt gescheiden van water.\nDeze processen kunnen worden opgevat als scheidingsmethoden.",
       "question_text": "Geef de namen van deze twee scheidingsmethoden.",
@@ -506,7 +509,7 @@
       "subject": "Scheikunde",
       "topic": "Zuren & Basen",
       "subtopics": [
-        "kb"
+        "Verklaren & Uitleggen"
       ],
       "group_title": "Microbolletjes",
       "intro_text": "De ‘encapsulation efficiency’ (EE) is een belangrijk criterium voor de\nbruikbaarheid van deze methode om een geneesmiddel in PLGA in te\nkapselen. De EE wordt uitgedrukt als het percentage van het gebruikte\ngeneesmiddel dat uiteindelijk in het PLGA-geneesmiddel aanwezig is.\nDe EE hangt af van de oplosbaarheid in water van zowel het\ngeneesmiddel als het organisch oplosmiddel in stap 2.",
@@ -542,7 +545,7 @@
       "subject": "Scheikunde",
       "topic": "Reactiesnelheid & Evenwicht",
       "subtopics": [
-        "k"
+        "Verklaren & Uitleggen"
       ],
       "group_title": "Microbolletjes",
       "intro_text": "Als oplosmiddel zijn dichloormethaan en tetrachloormethaan met elkaar\nvergeleken. De oplosbaarheid van deze stoffen in water verschilt.\nDit heeft onder andere te maken met het gegeven dat de\nC–Cl-binding een polaire atoombinding is.",
@@ -583,7 +586,8 @@
       "subject": "Scheikunde",
       "topic": "Zuren & Basen",
       "subtopics": [
-        "kb"
+        "Structuurformule tekenen",
+        "Tekenen & Construeren"
       ],
       "group_title": "Microbolletjes",
       "intro_text": "figuur 4\nDCEM is niet goed oplosbaar in water. In contact met een verdunde\nammoniak-oplossing ondergaat DCEM echter een zogenaamde\nammonolyse. Ammonolyse is vergelijkbaar met hydrolyse.\nHet mechanisme van deze ammonolyse is in figuur 5 onvolledig\nweergegeven. In de eerste stap van het mechanisme wordt uitsluitend\ndeeltje X gevormd, dat daarna snel uiteenvalt.\nfiguur 5",
@@ -627,8 +631,8 @@
       "subject": "Scheikunde",
       "topic": "Zuren & Basen",
       "subtopics": [
-        "base",
-        "ph"
+        "Verklaren & Uitleggen",
+        "Zuur-base & pH"
       ],
       "group_title": "Microbolletjes",
       "intro_text": "Veel geneesmiddelen zijn zwakke basen figuur 6\nof zwakke zuren. De oplosbaarheid in\nwater van deze stoffen hangt daarom\nonder andere af van de pH. In figuur 6 is\nde structuurformule van een\ngeneesmiddel weergegeven. Deze stof is\neen zwakke base.",
@@ -666,8 +670,11 @@
       "subject": "Scheikunde",
       "topic": "Koolstofchemie",
       "subtopics": [
-        "amine",
-        "structuurformule"
+        "Structuurformule tekenen",
+        "Tekenen & Construeren",
+        "Koolstofchemie & Polymeren",
+        "Cel & Stofwisseling",
+        "Ecologie & Kringlopen"
       ],
       "group_title": "Creatine",
       "intro_text": "Creatine speelt een belangrijke rol in de energiehuishouding van de\nspieren en de hersenen. In de biosynthese van creatine wordt onder\ninvloed van het enzym AGAT eerst de stof glycocyamine (zie figuur 1)\ngevormd uit de aminozuren glycine en arginine.\nfiguur 1\nBij de vorming van glycocyamine wordt het stikstofatoom van glycine aan\neen van de koolstofatomen in de restgroep van arginine gekoppeld.\nHierbij ontstaat ook ornithine.\nOrnithine is een aminozuur dat niet is vermeld in het informatieboek.",
@@ -705,8 +712,9 @@
       "subject": "Scheikunde",
       "topic": "Zuren & Basen",
       "subtopics": [
-        "ph",
-        "kb"
+        "Uitwerkbijlage",
+        "Zuur-base & pH",
+        "Cel & Stofwisseling"
       ],
       "group_title": "Creatine",
       "intro_text": "De glycocyamine wordt vervolgens omgezet tot creatine (zie figuur 2)\nonder invloed van het enzym GAMT.\nfiguur 2\nOp de uitwerkbijlage is weergegeven hoe een glycocyamine-deeltje in het\nactieve centrum van GAMT is gebonden. Bij de heersende pH hebben alle\naanwezige carboxylgroepen een H+ afgestaan.\nTussen dit glycocyamine-deeltje en GAMT bestaan elektrostatische\ninteracties. Door deze interacties (bindingstypen) heeft het glycocyamine-\ndeeltje een bepaalde ruimtelijke oriëntatie, waardoor de omzetting tot\ncreatine mogelijk wordt.\nNeem aan dat vanderwaalsbindingen geen rol spelen in de oriëntatie van\nhet glycocyamine-deeltje.",
@@ -739,7 +747,7 @@
       "subject": "Scheikunde",
       "topic": "Reactiesnelheid & Evenwicht",
       "subtopics": [
-        "k"
+        "Uitwerkbijlage"
       ],
       "group_title": "Creatine",
       "intro_text": null,
@@ -775,7 +783,7 @@
       "subject": "Scheikunde",
       "topic": "Reactiesnelheid & Evenwicht",
       "subtopics": [
-        "k"
+        "Berekenen"
       ],
       "group_title": "Creatine",
       "intro_text": "Creatine bevindt zich in spieren en de hersenen, om deze snel van\nenergie te kunnen voorzien. Een gezonde man heeft in zijn lichaam\ngemiddeld een voorraad van 1,7 g creatine per kg lichaamsgewicht.\nVan deze voorraad wordt gemiddeld 1,9 massaprocent per dag\nuitgescheiden. Uit metingen is gebleken dat per dag 20 massaprocent van\nde uitgescheiden creatine rechtstreeks wordt opgenomen uit voeding.\nDe rest wordt door het lichaam aangemaakt uit glycine en arginine (zie\nook figuur 4).",
@@ -826,9 +834,11 @@
       "subject": "Scheikunde",
       "topic": "Zuren & Basen",
       "subtopics": [
-        "zuur",
-        "base",
-        "kb"
+        "Uitwerkbijlage",
+        "Binas / Gegevens opzoeken",
+        "Koolstofchemie & Polymeren",
+        "DNA & Genetica",
+        "Cel & Stofwisseling"
       ],
       "group_title": "Creatine",
       "intro_text": "De aanmaak van creatine kan verstoord zijn doordat het enzym AGAT of\nhet enzym GAMT niet functioneert of zelfs niet aanwezig is in het lichaam.\nDeze zeldzame erfelijke stofwisselingsziektes zijn bekend als AGAT-\ndeficiëntie en GAMT-deficiëntie.\nEen bepaalde GAMT-deficiëntie wordt veroorzaakt doordat het enzym een\nafwijkende vorm heeft. In de peptideketen van deze GAMT* is op\npositie 44 een leucine-eenheid aanwezig waar in gezonde GAMT een\narginine-eenheid aanwezig is. Op het afwijkend DNA wijkt hierbij maar\néén basenpaar af van gezond DNA.\nDe code voor de eerste aminozuur-eenheid van GAMT begint bij het\nbasenpaar met nummer 1.",
@@ -869,9 +879,8 @@
       "subject": "Scheikunde",
       "topic": "Analytische Chemie",
       "subtopics": [
-        "chromatografie",
-        "retentietijd",
-        "piek"
+        "Berekenen",
+        "Verklaren & Uitleggen"
       ],
       "group_title": "Creatine",
       "intro_text": "Door de gehaltes van glycocyamine en creatine te onderzoeken, kan\nworden onderzocht of er sprake is van een van beide ziektes.\nBij de bepaling van het gehalte creatine wordt soms gebruikgemaakt van\nchromatografie. In een onderzoek is van een mengsel van bekende\nstoffen een chromatogram gemaakt. De stationaire fase was hierbij\napolair. Dit chromatogram is in figuur 3 weergegeven.\nfiguur 3\nIn figuur 3 zijn met pijlen twee pieken aangegeven. Een van beide pieken\nis afkomstig van creatine en de andere van asparaginezuur.\nVan deze stoffen is in een ander experiment de verdelingscoëfficiënt Kv\nbepaald in een tweelagen-systeem van water en de hydrofobe vloeistof\noctaan-1-ol. De Kv is een maat voor de polariteit van een stof. Deze\nverdelingscoëfficiënt kan worden berekend met formule 1:\n stof \nK = octaan-1-ol (formule 1)\nv  stof \nwater\nDe waarde van de Kv van creatine is 6,3 · 10–1 en die van asparaginezuur\nis 1,3 · 10–4.",
@@ -914,9 +923,8 @@
       "subject": "Scheikunde",
       "topic": "Zuren & Basen",
       "subtopics": [
-        "base",
-        "ph",
-        "kb"
+        "Uitwerkbijlage",
+        "Tabel invullen"
       ],
       "group_title": "Creatine",
       "intro_text": "In figuur 4 is de aanmaak van creatine vereenvoudigd samengevat.\nfiguur 4\nOp de uitwerkbijlage staan twee zinnen over de gehaltes van\nglycocyamine en creatine bij AGAT-deficiëntie en bij GAMT-deficiëntie.",

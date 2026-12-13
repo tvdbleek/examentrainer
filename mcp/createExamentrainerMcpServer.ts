@@ -7,9 +7,11 @@ import { z } from 'zod';
 import { calculateCvteGrade, formatDutchGrade } from '../src/lib/cvte';
 import {
   InsufficientQuestionsError,
+  enrichQuestion,
   generateExam,
   getTopicStatsForSubject,
   isQuestionExcluded,
+  matchesQuestionSearch,
 } from '../src/lib/questionBank';
 import { loadExamsFromDirectory } from '../src/lib/questionBankServer';
 import {
@@ -210,6 +212,10 @@ export function createExamentrainerMcpServer(
     {
       subject: SubjectEnum.optional().describe('Filter op VWO-vak'),
       topic: z.string().optional().describe('Filter op syllabus-onderwerp'),
+      tag: z
+        .string()
+        .optional()
+        .describe('Filter op actie- of concepttag, bijv. "Lijnen tekenen", "Tekenen & Construeren", "Uitwerkbijlage", "Berekenen"'),
       year: z.number().int().min(2000).max(2030).optional().describe('Filter op examenjaar'),
       min_difficulty: z
         .number()
@@ -242,6 +248,7 @@ export function createExamentrainerMcpServer(
     async ({
       subject,
       topic,
+      tag,
       year,
       min_difficulty,
       max_difficulty,
@@ -250,8 +257,9 @@ export function createExamentrainerMcpServer(
       limit,
     }) => {
       const exams = getExams();
-      const qLower = query?.trim().toLowerCase() ?? '';
+      const rawQuery = query?.trim() ?? '';
       const topicLower = topic?.trim().toLowerCase() ?? '';
+      const tagLower = tag?.trim().toLowerCase() ?? '';
 
       interface SearchRow {
         question_id: string;
@@ -261,6 +269,7 @@ export function createExamentrainerMcpServer(
         period: number;
         question_number: number;
         topic: string;
+        tags: string[];
         difficulty_level: number;
         difficulty_category: string;
         max_points: number;
@@ -275,30 +284,22 @@ export function createExamentrainerMcpServer(
         if (subject && exam.subject !== subject) continue;
         if (year !== undefined && exam.year !== year) continue;
 
-        const contextMap = new Map(exam.contexts.map((c) => [c.id, c]));
-
         for (const q of exam.questions) {
           if (isQuestionExcluded(q, exam)) continue;
           if (topicLower && q.topic.toLowerCase() !== topicLower) continue;
+          if (
+            tagLower &&
+            !q.subtopics.some((t) => t.toLowerCase() === tagLower)
+          )
+            continue;
           if (min_difficulty !== undefined && q.difficulty_level < min_difficulty)
             continue;
           if (max_difficulty !== undefined && q.difficulty_level > max_difficulty)
             continue;
 
-          if (qLower) {
-            const ctx = q.context_id ? contextMap.get(q.context_id) : undefined;
-            const haystack = [
-              q.question_text,
-              q.intro_text ?? '',
-              q.group_title ?? '',
-              q.topic,
-              ...q.subtopics,
-              ctx?.title ?? '',
-              ctx?.content ?? '',
-            ]
-              .join(' ')
-              .toLowerCase();
-            if (!haystack.includes(qLower)) continue;
+          if (rawQuery) {
+            const enriched = enrichQuestion(q, exam);
+            if (!matchesQuestionSearch(enriched, rawQuery)) continue;
           }
 
           matches.push({
@@ -309,6 +310,7 @@ export function createExamentrainerMcpServer(
             period: exam.period,
             question_number: q.question_number,
             topic: q.topic,
+            tags: q.subtopics,
             difficulty_level: q.difficulty_level,
             difficulty_category: q.difficulty_category,
             max_points: q.max_points,

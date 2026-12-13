@@ -18,9 +18,9 @@
       "subject": "Wiskunde D",
       "topic": "Complexe Getallen",
       "subtopics": [
-        "poolvoorstelling",
-        "rotatie",
-        "de Moivre"
+        "Berekenen",
+        "Algebraïsch / Exact",
+        "Complexe Getallen & Matrices"
       ],
       "group_title": "Opgave 1: Rotaties in het complexe vlak",
       "intro_text": "Gegeven is het complexe getal $z_1 = 1 + i\\sqrt{3}$ (zie figuur 1). Het punt $z_2$ ontstaat door $z_1$ over $\\frac{1}{2}\\pi$ tegen de klok in te draaien om de oorsprong.",
@@ -68,9 +68,8 @@
       "subject": "Wiskunde D",
       "topic": "Kansrekening & Statistiek",
       "subtopics": [
-        "hypothesetoetsen",
-        "normale benadering",
-        "p-waarde"
+        "Argumentatie & Redeneren",
+        "Evenwicht & Reactiesnelheid"
       ],
       "group_title": "Opgave 2: Kwaliteitscontrole zonnecellen",
       "intro_text": "Een fabrikant beweert dat ten minste $90\\%$ van zijn geproduceerde zonnecellen voldoet aan het vereiste rendement. Een onafhankelijk laboratorium test een aselecte steekproef van $n = 150$ zonnecellen en vindt dat $126$ cellen voldoen.",
@@ -111,8 +110,9 @@
       "subject": "Wiskunde D",
       "topic": "Matrices & Grafen",
       "subtopics": [
-        "overgangsmatrix",
-        "evenwichtsverdeling"
+        "Algebraïsch / Exact",
+        "Evenwicht & Reactiesnelheid",
+        "Complexe Getallen & Matrices"
       ],
       "group_title": "Opgave 3: Mobiliteitsmodel forenzen",
       "intro_text": "Forenzen in een regio kiezen jaarlijks tussen Fiets ($A$), OV ($B$) en Auto ($C$). De jaarlijkse overstapkansen zijn deels weergegeven in de overgangsgraaf van figuur 2, en de overgangsmatrix is:\n$$M = \\begin{pmatrix} 0{,}60 & 0{,}20 & 0{,}25 \\\\ 0{,}40 & 0{,}50 & 0{,}15 \\\\ 0{,}00 & 0{,}30 & 0{,}60 \\end{pmatrix}$$",
@@ -160,9 +160,10 @@
       "subject": "Wiskunde D",
       "topic": "Dynamische Modellen",
       "subtopics": [
-        "differentievergelijking",
-        "evenwichtswaarde",
-        "stabiliteit"
+        "Berekenen",
+        "Raaklijn & Helling",
+        "Evenwicht & Reactiesnelheid",
+        "Complexe Getallen & Matrices"
       ],
       "group_title": "Opgave 4: Vispopulatie met vaste vangst",
       "intro_text": "Een vispopulatie $N_t$ (in duizendtallen) in jaar $t$ wordt gemodelleerd met de differentievergelijking:\n$$N_{t+1} = 1{,}25 N_t - 0{,}01 N_t^2 - 1{,}2$$",
@@ -203,9 +204,8 @@
       "subject": "Wiskunde D",
       "topic": "Ruimtemeetkunde",
       "subtopics": [
-        "normaalvector",
-        "afstand punt tot vlak",
-        "kegelsnede"
+        "Berekenen",
+        "Ruimtemeetkunde & Vectoren"
       ],
       "group_title": "Opgave 5: Vlakken in een balk",
       "intro_text": "Gegeven is het vlak $V: 2x - y + 2z = 12$ en het punt $P(4, 1, 5)$ in een cartesisch assenstelsel.",

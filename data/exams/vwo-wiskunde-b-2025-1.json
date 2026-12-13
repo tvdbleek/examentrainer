@@ -18,8 +18,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Bewijzen & Afleiden",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Vierdegraadsfunctie",
       "intro_text": "De vierdegraadsfunctie f wordt gegeven door f x ( ) = x 4 - 30 x 2.\nDe grafiek van f heeft twee buigpunten met dezelfde y-coördinaat.\nDe y-coördinaat van de buigpunten is 125 -.",
@@ -65,8 +66,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Berekenen",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Vierdegraadsfunctie",
       "intro_text": "De lijn door de buigpunten B en C snijdt de grafiek van f in twee andere\npunten, A en D. Zie de figuur.\nfiguur",
@@ -114,8 +116,8 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "sin",
-        "cos"
+        "Berekenen",
+        "Raaklijn & Helling"
       ],
       "group_title": "Druppel",
       "intro_text": "De kromme K wordt gegeven door de volgende bewegingsvergelijkingen:\n x t ( ) = sin( ) t ×  cos( ) 1 t - \n met 0  t 2π\n y t ( ) = cos( ) t\nDeze kromme is weergegeven in de figuur.\nfiguur\nIn drie punten van deze kromme loopt de raaklijn aan de kromme verticaal.",
@@ -168,8 +170,7 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "sin",
-        "cos"
+        "Bewijzen & Afleiden"
       ],
       "group_title": "Druppel",
       "intro_text": "Voor de punten op kromme K geldt:\nx 2 =- y 4 + 2 y 3 - 2 y + 1",
@@ -215,8 +216,8 @@
       "subject": "Wiskunde B",
       "topic": "Integraalrekening",
       "subtopics": [
-        "inhoud",
-        "omwentelingslichaam"
+        "Berekenen",
+        "Integraal & Oppervlakte"
       ],
       "group_title": "Druppel",
       "intro_text": "Kromme K sluit een vlakdeel in dat symmetrisch is in de y-as. Door dit\nvlakdeel te wentelen om de y-as ontstaat een omwentelingslichaam in de\nvorm van een druppel.",
@@ -262,9 +263,8 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "middelpunt",
-        "straal"
+        "Uitwerkbijlage",
+        "Bewijzen & Afleiden"
       ],
       "group_title": "Cirkels in een cirkel",
       "intro_text": "Gegeven is de cirkel 1c met middelpunt M en straal 3.\nVerder zijn gegeven de cirkels 2c, 3c en 4c, zó dat geldt:\n- Cirkels 2c, 3c en 4c raken cirkel 1c.\n- Cirkel 2c heeft middelpunt N en straal 2.\n- Cirkel 3c heeft middelpunt P en straal r.\n- Cirkel 4c heeft middelpunt Q en straal r.\n- Cirkel 3c en 4c raken elkaar in punt S.\n- Cirkels 3c en 4c raken 2c.\nZie de figuur. Deze figuur staat ook op de uitwerkbijlage.\nfiguur\nEr geldt: MS = 9 - 6 r",
@@ -307,9 +307,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "inverse",
-        "wortelfunctie"
+        "Uitwerkbijlage",
+        "Berekenen"
       ],
       "group_title": "Cirkels in een cirkel",
       "intro_text": "Er geldt verder dat MN =. 1",
@@ -365,9 +364,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "inverse"
+        "Bewijzen & Afleiden",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Een wortelfunctie en haar inverse",
       "intro_text": "Voor x  0 worden de functies f en g gegeven door f x ( ) = 1 x 2 - en 1\n2\ng x ( ) = 2 x 2 + 2. De functies f en g zijn elkaars inverse.",
@@ -410,9 +409,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "inverse"
+        "Berekenen",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Een wortelfunctie en haar inverse",
       "intro_text": "Lijn k met vergelijking y =- + x a, met a  2, snijdt de grafiek van f in\npunt P en de grafiek van g in punt Q. Zie figuur 1.\nfiguur 1\nDe lengte van lijnstuk PQ is afhankelijk van a.\nEr geldt: PQ = 3 a 2 - 4 a 2 - 1\nEr is een waarde van a waarvoor de lengte van lijnstuk PQ minimaal is.",
@@ -460,9 +459,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "snijpunt"
+        "Berekenen",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Een wortelfunctie en haar inverse",
       "intro_text": "Vlakdeel V is het gebied dat begrensd wordt door de grafieken van f en g,\nde x-as, de y-as en lijn k. In figuur 2 is V grijs gemaakt.\nfiguur 2",
@@ -515,9 +514,9 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "cos",
-        "tan",
-        "evenwichtsstand"
+        "Grafiek aflezen",
+        "Krachten & Beweging",
+        "Evenwicht & Reactiesnelheid"
       ],
       "group_title": "Op en neer",
       "intro_text": "Twee leerlingen doen als volgt een onderzoek voor hun profielwerkstuk:\nEen metalen blokje hangt figuur 1\naan een lange veer die is\nbevestigd aan een plafond\nop een hoogte van 350 cm.\nHet blokje wordt recht naar\nbeneden getrokken en op\nt = 0 losgelaten. Het blokje\nbeweegt vervolgens op en\nneer. Zie figuur 1.\nDe afmetingen van het\nblokje en de wrijvingskracht\nworden verwaarloosd.\nZowel het blokje als de veer heeft een zwaartepunt. In deze opgave\nbekijken we eerst de zwaartepunten van het blokje en de veer apart.\nDe hoogte van het zwaartepunt van het blokje wordt benaderd door het\nvolgende model: Z blokje( ) t = 150 100cos(4 ) - t\nHierbij is Z blokje de hoogte van het zwaartepunt van het blokje in cm en\nt de tijd in seconden.\nHet zwaartepunt van de veer bevindt zich op elk moment in het midden\nvan de veer.",
@@ -560,8 +559,7 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "sin",
-        "cos"
+        "Berekenen"
       ],
       "group_title": "Op en neer",
       "intro_text": "figuur 2\nTijdens de opgaande beweging zijn er twee hoogtes waarop de snelheid\nvan het blokje gelijk is aan 255 cm/seconde.",
@@ -604,7 +602,7 @@
       "subject": "Wiskunde B",
       "topic": "Differentiaalrekening",
       "subtopics": [
-        "raaklijn"
+        "Raaklijn"
       ],
       "group_title": "Op en neer",
       "intro_text": "De hoogte van het zwaartepunt van de veer wordt benaderd door het\nvolgende model: Z veer( ) t = 250 - 50cos(4 ) t\nHierbij is Z veer de hoogte van het zwaartepunt van de veer in cm en t de tijd\nin seconden.\nEr kan ook gekeken worden naar het zwaartepunt van het blokje en de veer\nsamen. De massa van de veer is 600 gram en de massa van het blokje is\n1000 gram. Z totaal is de hoogte van het zwaartepunt van blokje en veer\nsamen.",
@@ -645,9 +643,9 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "middelpunt",
-        "loodlijn"
+        "Bewijzen & Afleiden",
+        "Raaklijn & Helling",
+        "Ruimtemeetkunde & Vectoren"
       ],
       "group_title": "Een raaklijn met twee cirkels",
       "intro_text": "Gegeven zijn de punten A ( 6, - - 6) en B ( 18, - - 2).\n x   0   1 \nLijn k is de lijn met vectorvoorstelling   =   + t  .\n y   20   - 1 \nEr bestaan twee cirkels 1c en 2c die voldoen aan de volgende eisen:\n- Punt A en punt B liggen op de cirkel.\n- De cirkel raakt aan lijn k.\nCirkel 1c heeft middelpunt M en raakt aan lijn k in het punt 1 1R.\nCirkel 2c heeft middelpunt M en raakt aan lijn k in het punt 2 R. 2\nZie de figuur. In de figuur is 2c vanwege de grootte slechts gedeeltelijk\nweergegeven. Middelpunt M valt buiten de figuur. 2\nfiguur\nVoor een willekeurig punt P op de middelloodlijn van AB geldt:\nP (, 3 p p + 32)\nDe loodrechte projectie van punt P op lijn k is P'. Zie de figuur.\nDe coördinaten van P' zijn ( - p - 6, p + 26).",
@@ -695,9 +693,8 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "straal",
-        "loodlijn"
+        "Berekenen",
+        "Raaklijn & Helling"
       ],
       "group_title": "Een raaklijn met twee cirkels",
       "intro_text": "M en 1 M liggen, net als P, op de middelloodlijn van AB. Als P samenvalt 2\nmet M, dan geldt dat PP' gelijk is aan de straal van de bijbehorende 1\ncirkel en dus ook gelijk aan PB en PA. Met behulp hiervan kunnen de\ncoördinaten van M en 1 M worden berekend. 2",
@@ -748,8 +745,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Grafiek aflezen",
+        "Berekenen"
       ],
       "group_title": "Logaritmische functies",
       "intro_text": "De functie f wordt gegeven door f x ( ) = ln( x + 1).\nDe functie g wordt gegeven door p g p ( ) x = ln( px ) voor 0  p . 1\nDe grafiek van g ligt geheel onder de grafiek van f. p\nIn figuur 1 is de grafiek van f weergegeven. figuur 1\nOok is voor een waarde van p de grafiek\nvan g weergegeven. p\nDe lijn met vergelijking x = a (met a  0 )\nsnijdt de grafieken van f en g in de p\npunten A en B.\nVoor p = is er een waarde van a 1\nwaarvoor geldt: OB = OA + 2",
@@ -798,7 +795,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie"
+        "Berekenen",
+        "Functie"
       ],
       "group_title": "Logaritmische functies",
       "intro_text": "Voor een bepaalde waarde van p geldt:\nals a onbegrensd toeneemt, nadert de afstand AB tot 1.",
@@ -846,8 +844,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Berekenen",
+        "Algebraïsch / Exact"
       ],
       "group_title": "Logaritmische functies",
       "intro_text": "De functie h q wordt gegeven door figuur 2\nqh x ( ) = 1 ln( - x ) + q.\n2\nIn figuur 2 is voor een bepaalde waarde van\nq de grafiek van qh weergegeven. Voor\ndeze waarde van q raakt de grafiek van qh\nde grafiek van f links van de y-as.",

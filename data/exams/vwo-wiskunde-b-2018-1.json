@@ -18,7 +18,8 @@
       "subject": "Wiskunde B",
       "topic": "Vectoren",
       "subtopics": [
-        "baan"
+        "Berekenen",
+        "Baan"
       ],
       "group_title": "Bewegend punt",
       "intro_text": "De beweging van een punt P figuur\nwordt gegeven door de volgende y\nbewegingsvergelijkingen:\n x t ( ) =- 1 t 2\n\n y t ( ) = (1 + t ) 2\nA\nIn de figuur is de baan van P\nweergegeven.\nO x\nDe baan van P snijdt de y-as in de oorsprong O en in punt A.\nZie de figuur.",
@@ -65,7 +66,9 @@
       "question_number": 2,
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
-      "subtopics": [],
+      "subtopics": [
+        "Bewijzen & Afleiden"
+      ],
       "group_title": "Bewegend punt",
       "intro_text": "Voor elke waarde van t bevindt P zich op de kromme met vergelijking:\n( x + y ) 2 = 4 y",
       "question_text": "Bewijs dit.",
@@ -110,8 +113,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Bewijzen & Afleiden",
+        "Raaklijn & Helling",
+        "Integraal & Oppervlakte"
       ],
       "group_title": "Lijn door de toppen",
       "intro_text": "Voor elke waarde van a met a  0 wordt de functie af gegeven door\nf ( ) x = x e a x.\na\nDe afgeleide functie ( ) = e ax + ax e ax.\naf ' wordt gegeven door af ' x\nIn figuur 1 zie je voor een aantal waarden van a de grafiek van af.\n1\nOok is de lijn l met vergelijking y = x weergegeven.\ne\nfiguur 1\ny\nl\nO x\nVoor elke waarde van a met a  0 heeft de grafiek van af precies één\ntop.",
@@ -159,9 +163,8 @@
       "subject": "Wiskunde B",
       "topic": "Differentiaalrekening",
       "subtopics": [
-        "afgeleide",
-        "maximum",
-        "kettingregel"
+        "Bewijzen & Afleiden",
+        "Integraal & Oppervlakte"
       ],
       "group_title": "Lijn door de toppen",
       "intro_text": null,
@@ -202,8 +205,10 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "grafiek",
-        "snijpunt"
+        "Grafiek tekenen",
+        "Grafiek aflezen",
+        "Berekenen",
+        "Tekenen & Construeren"
       ],
       "group_title": "Lijn door de toppen",
       "intro_text": "Voor 1f geldt f x 1( ) = x ex. In figuur 2 is de grafiek van 1f getekend, en ook\nlijn l. Het vlakdeel tussen lijn l en de grafiek van 1f is grijs gemaakt.\nfiguur 2\ny\nf1 l\nO x",
@@ -256,9 +261,9 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "middelpunt",
-        "straal"
+        "Berekenen",
+        "Cirkel",
+        "Middelpunt"
       ],
       "group_title": "Zwaartepunt en rakende cirkels",
       "intro_text": "Gegeven is cirkel c met middelpunt M (14, 8) en straal 10. Deze cirkel\nsnijdt de x-as in de punten A en B met x  x. Zie figuur 1.\nA B\nIn A bevindt zich een puntmassa met massa 3, in B een puntmassa met\nmassa 1 en in M een puntmassa met massa 2.\nfiguur 1\ny\nc\nM\nA B\nO x",
@@ -311,9 +316,8 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "middelpunt",
-        "straal"
+        "Uitwerkbijlage",
+        "Berekenen"
       ],
       "group_title": "Zwaartepunt en rakende cirkels",
       "intro_text": "De cirkel d met middelpunt N raakt de y-as in de oorsprong O en raakt\ncirkel c zoals weergegeven in figuur 2. Deze figuur staat ook op de\nuitwerkbijlage.\nfiguur 2\ny\nc\nM\nO N x\nd",
@@ -366,8 +370,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Berekenen",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Maxima en minima",
       "intro_text": "De functie f wordt gegeven door f x ( ) = 6sin( ) x - cos(2 ) x.\nDe grafiek van f heeft oneindig veel toppen.",
@@ -418,8 +423,7 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "sin",
-        "tan"
+        "Berekenen"
       ],
       "group_title": "Maxima en minima",
       "intro_text": "Een van de toppen is het punt P 1 1 -, 5 .\n2\nDe grafiek van f is symmetrisch ten opzichte van de verticale lijn door P.\nBoven P wordt een horizontaal lijnstuk van lengte 2 geplaatst, waarvan de\neindpunten op de grafiek van f liggen. Zie de figuur.\nfiguur\ny\nx = 1 ϖ 1 _\n2\nO x\nP",
@@ -462,8 +466,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Berekenen",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Sheffield Winter Garden",
       "intro_text": "Voor elke waarde van k met k  0 wordt de functie kf gegeven door:\n1 kx - kx\nkf ( ) x = (e + e )\n2 k\nDe grafiek van kf wordt een kettinglijn genoemd.\nOp de grafiek van kf worden twee punten P en Q met gelijke y-coördinaat\ngekozen. De lengte van het deel van de kettinglijn tussen P en Q noemen\nwe l. De top T van de kettinglijn ligt op de y-as. De afstand van T tot de\nhorizontale lijn PQ noemen we d. Zie figuur 1.\n8 d\nEr geldt: k = figuur 1\nl 2 - 4 d 2\ny\nP Q\nIn figuur 1 is voor k = 0,7, x =- en 3\nP\nx Q = 3 het bijbehorende deel van de kettinglijn\ngetekend.\nd",
@@ -511,9 +516,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "logaritme"
+        "Functie",
+        "Grafiek",
+        "Logaritme"
       ],
       "group_title": "Sheffield Winter Garden",
       "intro_text": "T\n-3 O 3 x\nAls het deel van de grafiek van kf foto\ntussen P en Q wordt gespiegeld in\nde x-as en vervolgens omhoog wordt\ngeschoven, ontstaat een boog.\nBij de bouw van de Sheffield Winter\nGarden, een in 2003 geopende\nplantenkas, is gebruikgemaakt van\ndergelijke bogen. Zie de foto.\nDe ontwerpers hebben een tekening figuur 2\ngemaakt van het vooraanzicht van het\ngebouw. Dit vooraanzicht bestaat uit\nacht bogen. Zie figuur 2. In de rest van\ndeze opgave kijken we naar de\ngrootste boog. Deze boog is in figuur 2\ndikker gedrukt.\nVoor de grootste boog in deze tekening geldt:\n- de lengte van de boog is 49,63 meter;\n- het hoogste punt van de boog bevindt zich 20,51 meter boven de\ngrond.\nBij deze grootste boog gaan we een functievoorschrift opstellen.\nWe kiezen daartoe een assenstelsel waarbij de x-as door de onderste\npunten van de boog gaat en de top van de boog op de y-as ligt.\nDe eenheden langs de assen zijn meters.\nIn dit assenstelsel wordt de boog weergegeven door de grafiek van een\nfunctie h.\nDe grafiek van deze functie h ontstaat door de grafiek van een functie kf\nte spiegelen in de x-as en de beeldgrafiek vervolgens omhoog te\nschuiven.\nEr is precies één waarde van k waarvoor de beeldgrafiek de juiste lengte\nen hoogte heeft.",
@@ -567,9 +572,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "inverse"
+        "Bewijzen & Afleiden",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Natuurlijke logaritme van de wortel",
       "intro_text": "De functie f wordt gegeven door f x ( ) = ln  x .\nDeze functie heeft een inverse functie f inv. Er geldt: f inv ( ) x = e x 2.",
@@ -612,9 +617,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "logaritme"
+        "Berekenen",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Natuurlijke logaritme van de wortel",
       "intro_text": "De grafiek van f inv wordt ten opzichte van de x-as met factor 1\n2\nvermenigvuldigd. Zo ontstaat de grafiek van de functie g.\nElke verticale lijn rechts van de y-as snijdt de grafiek van f in één punt en\nde grafiek van g in één punt. Het lijnstuk tussen deze twee punten heeft\neen lengte die afhangt van de plaats van de verticale lijn. Zie de figuur.\nfiguur\ny\ng\nf\nO x",
@@ -662,9 +667,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "logaritme"
+        "Berekenen",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Natuurlijke logaritme van de wortel",
       "intro_text": "De functie h wordt gegeven door:\nln  x \nh x ( ) =\nln( ) x\nDe grafiek van h heeft rechts van de y-as één perforatie.",
@@ -710,8 +715,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Grafiek tekenen",
+        "Berekenen",
+        "Tekenen & Construeren"
       ],
       "group_title": "Vierkant onder grafiek",
       "intro_text": "1\nVoor x  0 wordt de functie f gegeven door f x ( ) =.\nx\nIn de figuur is de grafiek van f getekend. Onder de grafiek is een vierkant\ngetekend met twee zijden evenwijdig aan de x-as en twee zijden\nevenwijdig aan de y-as.\nfiguur\ny\nf\nO 1 x\nHet vierkant heeft linksonder hoekpunt (1, 0). Het hoekpunt rechtsboven\nligt op de grafiek van f.",
@@ -759,9 +765,10 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "middelpunt",
-        "lijnstuk"
+        "Uitwerkbijlage",
+        "Berekenen",
+        "Goniometrie & Cirkels",
+        "Ruimtemeetkunde & Vectoren"
       ],
       "group_title": "Twee vierkanten op een kwartcirkel",
       "intro_text": "Gegeven zijn de punten A(1, 0) en B(0,1). Punt C bevindt zich op de\nkwartcirkel door A en B met middelpunt O(0, 0). Op de lijnstukken AC en\nBC worden twee vierkanten ADEC en BCFG getekend. Zie figuur 1.\nfiguur 1\ny G\nF E\nB\nC\nD\nt\nO A x\nDe grootte van hoek AOC (in radialen) noemen we t, met 0  t 1 π.\n2\nPunt C heeft dus coördinaten (cos( ), sin( )) t t.\nEr is een waarde van t waarvoor de oppervlakte van vierkant ADEC twee\nkeer zo groot is als de oppervlakte van vierkant BCFG.",
@@ -814,8 +821,8 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "sin",
-        "cos"
+        "Uitwerkbijlage",
+        "Bewijzen & Afleiden"
       ],
       "group_title": "Twee vierkanten op een kwartcirkel",
       "intro_text": "figuur 2\ny G\nF\nE\nB\nC\nD\nt\nO A x\n  1 sin( ) - t + cos( ) t \nVoor elke waarde van t met 0  t 1 π geldt: OF = \n2 sin( ) t + cos( ) t\n ",

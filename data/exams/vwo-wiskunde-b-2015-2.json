@@ -18,9 +18,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "domein"
+        "Grafiek tekenen",
+        "Bewijzen & Afleiden",
+        "Tekenen & Construeren"
       ],
       "group_title": "Het achtste deel",
       "intro_text": "Op het domein [ 9,0] - is de functie f gegeven door f x ( ) = x + 9.\nIn de figuur is de grafiek van f getekend en een lijn met vergelijking x = p\nmet 9 -  p  0.\nHet gebied dat wordt ingesloten door de grafiek van f, de x-as en deze lijn\nis met grijs aangegeven.\nfiguur\nx = p y\n3\n2\nf 1\n-9 -8 -7 -6 -5 -4 -3 -2 -1 O 1 x\nDe oppervlakte van het grijze gebied noemen we A. De waarde van A\nhangt af van de waarde van p. Er geldt:\n3\nA p ( ) = 2 ( p + 9) 2\n3\n3",
@@ -64,7 +64,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "grafiek"
+        "Berekenen",
+        "Grafiek"
       ],
       "group_title": "Het achtste deel",
       "intro_text": "Er is een waarde van p waarvoor A p het achtste deel is van de ( )\noppervlakte van het gebied dat wordt ingesloten door de grafiek van f, de\nx-as en de y-as.",
@@ -115,8 +116,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Berekenen",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Stuiterende bal",
       "intro_text": "Een bal wordt vanaf een bepaalde hoogte boven een vloer losgelaten en\nbegint vervolgens te stuiteren. In deze opgave bekijken we een wiskundig\nmodel van deze situatie.\nOp het moment van loslaten bevindt de onderkant van de bal zich h meter 0\nboven de vloer. De maximale hoogte van de onderkant van de bal tussen\ntwee keer stuiteren noemen we de stuithoogte. De stuithoogte na de eerste\nkeer stuiteren noemen we 1h, die na de tweede keer stuiteren h, enzovoort. 2\nAan de linkerkant van figuur 1 is de bal getekend op verschillende\nstuithoogtes. Rechts daarvan is de hoogte h van de stuiterende bal (in\nmeters) uitgezet tegen de tijd t (in seconden).\nfiguur 1\nh\nh0\nh1\nh2\nh3\nt\nIn deze opgave gaan we ervan uit dat de verhouding tussen twee\nopeenvolgende stuithoogtes constant is, dus h 1: h is gelijk aan 0 h 2: h, 1\nenzovoorts. Deze verhouding noemen we a. Voor de stuithoogte na n keer\nstuiteren geldt dan:\nh = h × a n\nn 0\nDe waarde van a hangt af van het soort bal.",
@@ -159,7 +161,8 @@
       "subject": "Wiskunde B",
       "topic": "Differentiaalrekening",
       "subtopics": [
-        "raaklijn"
+        "Berekenen",
+        "Raaklijn"
       ],
       "group_title": "Stuiterende bal",
       "intro_text": "De tijd in seconden tussen de n-de en de ( n + 1 )-ste keer stuiteren\nnoemen we de stuittijd T. In figuur 2 zijn drie stuittijden aangegeven. n\nfiguur 2\nh\nh0\nh1\nh2\nh3\n0\nt\nT1 T2 T3\nDe stuittijd T kan worden uitgedrukt in de stuithoogte n h. n\nEr geldt:\nh n\nT = 2 ×\nn 4,9\nEen bal wordt losgelaten vanaf hoogte h. De stuittijd 1T is 1,11 seconden 0\nen de stuittijd T is 0,68 seconden. 4",
@@ -212,9 +215,9 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "middelpunt",
-        "lijnstuk"
+        "Uitwerkbijlage",
+        "Bewijzen & Afleiden",
+        "Raaklijn & Helling"
       ],
       "group_title": "Snijdende raaklijnen",
       "intro_text": "Gegeven zijn cirkel c met middelpunt M en cirkel d met middelpunt N. Lijn\nk gaat door M en raakt d in punt A. Lijn l gaat door N en raakt c in punt B.\nDe punten A en B liggen aan dezelfde kant van MN. Punt S is het snijpunt\nvan k en l. De lijnen MB en NA snijden elkaar in punt C De lijn door.\nC en S snijdt lijnstuk MN in punt D.\nZie de figuur. Deze figuur staat ook op de uitwerkbijlage.\nfiguur\nC\nl\nB\nk\nA\nS\nc\nN d\nM D\nEr geldt:  ACS = NMS.",
@@ -267,8 +270,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Bewijzen & Afleiden",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Onveranderlijke lengte",
       "intro_text": "Voor a  1 is de functie af gegeven door:\n( ) x = a × e x - e 2 x\naf\nDe grafiek van af snijdt de x-as in het punt S(ln, 0) a. De grafiek van af\nheeft één top: punt T. De loodrechte projectie van T op de x-as is punt U.\nU ligt links van S op de x-as. Zie de figuur.\nfiguur\ny\nT\nfa\nO U S x\nDe x-coördinaten van de punten U en S zijn afhankelijk van de waarde\nvan a.",
@@ -326,9 +330,7 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "sin",
-        "cos",
-        "tan"
+        "Goniometrie & Cirkels"
       ],
       "group_title": "Over de muur",
       "intro_text": "In vroeger tijden probeerde men met een katapult kogels over\nvestingmuren te slingeren. In deze opgave bekijken we een katapult met\neen draaibare hefboom. Het linker deel van de hefboom is 4 meter lang.\nOp het einde daarvan ligt een kogel met middelpunt P. Aan het einde van\nhet rechter deel van de hefboom zit een contragewicht Q. In het begin\nwordt de hefboom horizontaal gehouden door een touw tussen de\nhefboom en de grond. De hoogte van de hefboom is dan 2 meter.\nIn figuur 1 is deze beginstand getekend in een assenstelsel met\noorsprong O op de grond. Punt P heeft dan coördinaten ( 4, 2) -.\nNadat het touw wordt doorgesneden, gaat de hefboom draaien in de\nrichting van de wijzers van de klok, tot deze draaiing door een verstelbaar\nstopblok wordt gestopt en de kogel wegvliegt. De draaihoek in de\neindstand wordt de stophoek α genoemd, met 0  1  radialen. In\n2\nfiguur 2 is de eindstand getekend.\nfiguur 1 figuur 2\nbeginstand eindstand\nP\ny y\n4\nstopblok stopblok\nP 4 α\nQ\nQ\ntouw 2 2\nO x O x",
@@ -367,7 +369,8 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "sin"
+        "Bewijzen & Afleiden",
+        "Goniometrie & Cirkels"
       ],
       "group_title": "Over de muur",
       "intro_text": "Hierin is t de tijd in seconden vanaf het moment dat de kogel de hefboom\nverlaat. Verder zijn ( ) x t en ( ) y t in meters en is  in radialen.\nVoor y top, de y-coördinaat van het hoogste punt van de baan van P, geldt:\ny = 2 + 24sin - 20sin 3 \ntop",
@@ -420,7 +423,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "bereik"
+        "Berekenen",
+        "Bewijzen & Afleiden"
       ],
       "group_title": "Over de muur",
       "intro_text": "Uit de formule voor y kan de waarde van de stophoek  worden\ntop\nberekend waarvoor de kogel de grootst mogelijke hoogte bereikt. In dit\noptimale geval zijn de bewegingsvergelijkingen voor P bij benadering\ngelijk aan:\nx t ( ) = 10,1 t - 3,1\n\n y t ( ) =- 5 t 2 + 12,3 t + 4,5",
@@ -466,9 +470,9 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "afstand",
-        "parabool"
+        "Berekenen",
+        "Cirkel",
+        "Afstand"
       ],
       "group_title": "Over de muur",
       "intro_text": "De stophoek is zo ingesteld dat de kogel zo hoog mogelijk komt. Als de\nkatapult, gemeten vanaf O, 24 meter van een 6 meter hoge vestingmuur\nstaat, komt de kogel niet over de muur.",
@@ -519,9 +523,8 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "middelpunt",
-        "loodlijn"
+        "Uitwerkbijlage",
+        "Bewijzen & Afleiden"
       ],
       "group_title": "Parabool en cirkel",
       "intro_text": "Een parabool heeft brandpunt F en richtlijn l. Op de parabool ligt een\npunt P. Punt P is de loodrechte projectie van P op l. Cirkel c heeft\nmiddelpunt F en gaat door P. De lijn door F evenwijdig aan PP snijdt c in \npunt Q. Lijn m gaat door Q en is evenwijdig met l.\nPunt P ligt zo op de parabool dat m de middelloodlijn van lijnstuk PP is. \nZie de figuur. Deze figuur staat ook op de uitwerkbijlage.\nfiguur\nc\nF\nP\nm\nQ\nl\nP′",
@@ -579,9 +582,8 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "middelpunt",
-        "hoek tussen"
+        "Uitwerkbijlage",
+        "Bewijzen & Afleiden"
       ],
       "group_title": "Koordenvierhoek maken",
       "intro_text": "Gegeven is een scherphoekige driehoek ABC. M is het middelpunt van de\nomgeschreven cirkel van driehoek ABC.\nZie figuur 1. Deze figuur staat ook op de uitwerkbijlage.\nfiguur 1\nC\nA\nM\nB\nEr geldt:  CBM = 90 -  CAB.",
@@ -629,8 +631,8 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "loodlijn",
-        "lijnstuk"
+        "Uitwerkbijlage",
+        "Bewijzen & Afleiden"
       ],
       "group_title": "Koordenvierhoek maken",
       "intro_text": "In de driehoek van figuur 1 maken we nu als volgt een vierhoek.\nKies een punt N op lijnstuk MB. De loodlijn in N op MB snijdt de\nlijnstukken AB en BC in respectievelijk punt P en punt Q.\nZie figuur 2. Deze figuur staat ook op de uitwerkbijlage.\nfiguur 2\nC\nA\nM Q\nN\nP\nB",
@@ -673,8 +675,7 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "sin",
-        "cos"
+        "Berekenen"
       ],
       "group_title": "Lemniscaat",
       "intro_text": "Punt P beweegt volgens de bewegingsvergelijkingen:\nx t ( ) = cos t\nt met 0  t 2\ny t ( ) = sin t × cos\nIn figuur 1 is de baan van P getekend. Deze baan wordt lemniscaat\ngenoemd.\nfiguur 1\ny\n1\n-1 1 x\nO\n-1\nTijdens de beweging passeert punt P vier keer de lijn met vergelijking\ny = 1.\n4",
@@ -717,8 +718,7 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "sin",
-        "cos"
+        "Berekenen"
       ],
       "group_title": "Lemniscaat",
       "intro_text": "De snelheid van P op tijdstip t is gelijk aan ( ( )) x t  2 + ( y t  ( )). 2\nP gaat twee keer door de oorsprong O, beide keren met even grote\nsnelheid.",
@@ -774,8 +774,7 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "sin",
-        "cos"
+        "Bewijzen & Afleiden"
       ],
       "group_title": "Lemniscaat",
       "intro_text": "Een vergelijking van de baan van P is: y 2 = x 2 (1 - x 2 ).",
@@ -816,8 +815,8 @@
       "subject": "Wiskunde B",
       "topic": "Integraalrekening",
       "subtopics": [
-        "inhoud",
-        "omwentelingslichaam"
+        "Berekenen",
+        "Integraal & Oppervlakte"
       ],
       "group_title": "Lemniscaat",
       "intro_text": "figuur 2\ny\n1\nV\n-1 1 x\nO\n-1",

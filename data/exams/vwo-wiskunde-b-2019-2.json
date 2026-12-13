@@ -18,8 +18,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Berekenen",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Minimale lengte",
       "intro_text": "De functie f wordt gegeven door f x ( ) = x x ( - 3) 2 + 2. Op de grafiek van f\nligt het punt P. Verder is gegeven het punt A(7, 0). Zie de figuur.\nDe lengte van lijnstuk AP hangt af van de positie van P. In de figuur is P\nzó gekozen dat de lengte van lijnstuk AP minimaal is.\nfiguur\ny\nf\nP\nA\nO x",
@@ -67,8 +68,7 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "sin",
-        "cos"
+        "Berekenen"
       ],
       "group_title": "Bewegend punt",
       "intro_text": "De beweging van een punt P wordt beschreven door de volgende\nbewegingsvergelijkingen:\n x t ( ) = cos(2 ) t - sin(2 ) t\n met 0  t 2\n y t ( ) = sin(2 ) t - sin( ) t\nOp verschillende tijdstippen figuur 1\nbevindt P zich op de x-as. Op y\neen van die tijdstippen bevindt P\nzich links van de y-as.\nZie figuur 1, waarin de positie\nvan P op dit tijdstip is\naangegeven.",
@@ -116,9 +116,8 @@
       "subject": "Wiskunde B",
       "topic": "Vectoren",
       "subtopics": [
-        "vector",
-        "baan",
-        "snelheidsvector"
+        "Berekenen",
+        "Algebraïsch / Exact"
       ],
       "group_title": "Bewegend punt",
       "intro_text": "P\nO x\nOp de tijdstippen t = 0 en t = figuur 2\nbevindt P zich in hetzelfde punt. y\nDit punt is met een stip\naangegeven in figuur 2.\nOok zijn de snelheidsvector van P\nop tijdstip t = 0 en de\nsnelheidsvector van P op\ntijdstip t = aangegeven.\nP\nO x",
@@ -176,8 +175,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Raaklijn & Helling",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Raaklijn in knikpunt",
       "intro_text": "De functie f wordt gegeven door:\nf x ( ) = x - 2 ×  1 x + 2  + 1\n2\nDe grafiek van f heeft een knik in het punt A. Dit punt verdeelt de grafiek\nin twee delen. De lijn l is de raaklijn in A aan het linkerdeel van de grafiek.\nZie de figuur.\nfiguur\ny\nf\nA\nO x\nl",
@@ -230,7 +230,8 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "tan"
+        "Berekenen",
+        "Algebraïsch / Exact"
       ],
       "group_title": "Optimale snijsnelheid",
       "intro_text": "In de metaalindustrie worden met een boormachine gaten in harde\nmaterialen geboord. Zie de foto.\nfoto\nDe levensduur van een boor is afhankelijk van de (snij)snelheid: dit is de\nsnelheid waarmee de buitenkant van de boor door het metaal snijdt. Bij\neen hoge snelheid zal de boor snel slijten waardoor de levensduur kort is.\nRond 1900 stelde F.W. Taylor het volgende verband vast:\nV T × m = C\nHierin is:\n– V de (snij)snelheid van de boor (in meter per minuut (m/min))\n(V ligt vaak tussen de 5 en 150 m/min),\n– T de levensduur (in minuten),\n– m een constante die afhangt van het materiaal waarvan de boor is\ngemaakt,\n– C een constante die afhangt van het materiaal waarin wordt geboord.\nDe waarden van m en C worden experimenteel bepaald.\nDe resultaten van een meting in een bepaalde situatie zijn:\n- Bij een snelheid van 20 m/min is de levensduur 116 minuten.\n- Bij een snelheid van 30 m/min is de levensduur 40 minuten.",
@@ -277,7 +278,9 @@
       "question_number": 6,
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
-      "subtopics": [],
+      "subtopics": [
+        "Berekenen"
+      ],
       "group_title": "Optimale snijsnelheid",
       "intro_text": "In een fabriek boort één boormachine 24 uur per dag dezelfde soort\ngaten. Het is belangrijk de snelheid van de boor goed in te stellen: een\nhoge snelheid betekent dat het boren van een gat minder tijd kost. Maar\ndaar staat tegenover dat de boor sneller vervangen moet worden.\nMen wil berekenen bij welke snelheid V het aantal geboorde gaten A per\n24 uur maximaal is.\nOm A uit te kunnen drukken in V doen we de volgende aannames:\na Het aantal gaten N dat in één minuut geboord kan worden, is recht\nevenredig met de snelheid V van de boor. Bij een snelheid van\n20 m/min boort deze boor 6 gaten in één minuut.\nb Met behulp van de formule van Taylor is te berekenen na hoeveel\nminuten boren de boor vervangen moet worden. Voor het boorproces\nin deze fabriek geldt C = 150 en m = 0,25, dus V T × 0,25 = 150.\nc Het vervangen van een boor kost telkens 2 minuten. De boormachine\nis dus maar een deel van de tijd bezig met boren.\nVoor dit deel d geldt: d = T\nT + 2\nd Voor het aantal geboorde gaten A per 24 uur geldt: A = 1440 × N d ×\nMet de aannames a, b, c en d kun je voor A de volgende formule\nopstellen:\n432 V\nA =\n2 4\n× V + 1\n150 4",
       "question_text": "Leid deze formule voor A af uit de aannames a, b, c en d.",
@@ -327,7 +330,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "grafiek"
+        "Berekenen",
+        "Algebraïsch / Exact"
       ],
       "group_title": "Optimale snijsnelheid",
       "intro_text": "In de figuur is de grafiek van A weergegeven voor 5  V  150.\nfiguur\n30 000\nA\n20 000\n10 000\nO 50 100 150\nV\nUit de grafiek blijkt dat er een snelheid is waarbij het aantal geboorde\ngaten per 24 uur maximaal is.",
@@ -380,9 +384,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "domein"
+        "Bewijzen & Afleiden",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Oppervlakte onder een sinusgrafiek",
       "intro_text": "De functie f met domein [0, ]  wordt gegeven door f x ( ) = 2sin( ) x.\nWe bekijken het gebied dat begrensd wordt door de grafiek van f, de x-as,\nde lijn met vergelijking x = p en de lijn met vergelijking x =- p. Hierin is\n0  p  1 . In figuur 1 is dit gebied grijs. De oppervlakte van het gebied\n2\nis A p. ( )\nfiguur 1\ny\n2\nf\n1\nO p π - p π x\nEr geldt: A p ( ) = 4cos( ) p.",
@@ -430,8 +434,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "grafiek",
-        "asymptoot"
+        "Berekenen",
+        "Grafiek",
+        "Asymptoot"
       ],
       "group_title": "Oppervlakte onder een sinusgrafiek",
       "intro_text": "De lijn met vergelijking x = p snijdt de grafiek van f in het punt P.\nDe lijn met vergelijking x =- p snijdt de grafiek van f in het punt Q.\nDe horizontale lijn door P en Q verdeelt het grijze gebied in twee delen.\nHet deel boven deze lijn is V, het deel onder deze lijn is W. Zie figuur 2.\nfiguur 2\ny\n2\nf\nV\nP Q\n1\nW\nO p π - p π x\nEr is één waarde van p waarvoor de oppervlakten van V en W aan elkaar\ngelijk zijn.",
@@ -479,9 +484,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "asymptoot"
+        "Bewijzen & Afleiden",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Horizontale en verticale asymptoot",
       "intro_text": "De functie f wordt gegeven door:\ne 2 x - 1000\nf x ( ) =\ne x - 10\nDe grafiek van f heeft een horizontale asymptoot en een verticale\nasymptoot. In de figuur is de grafiek van f met de beide asymptoten\nweergegeven. De twee asymptoten snijden elkaar in het punt B.\nHet punt A is het snijpunt van de horizontale asymptoot en de y-as.\nHet punt C is het snijpunt van de horizontale asymptoot en de grafiek\nvan f.\nfiguur\ny\nf\nA B C\nO x",
@@ -544,8 +549,11 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "afstand"
+        "Uitwerkbijlage",
+        "Lijnen tekenen",
+        "Vectoren & Krachten tekenen",
+        "Tekenen & Construeren",
+        "Ruimtemeetkunde & Vectoren"
       ],
       "group_title": "Wind aan zee",
       "intro_text": "Wind heeft een richting en een snelheid. Daarom kan wind als een vector\nworden weergegeven. In de figuren bij deze opgave wordt een wind met\neen snelheid van 1 m/s weergegeven als een vector van 1 cm.\nOp een warme zomerdag worden aan de kust de windrichting en de\nwindsnelheid door twee processen bepaald:\n- de luchtstroming van een gebied met hoge luchtdruk naar een gebied\nmet lage luchtdruk: dit is wind w.\nd\n- de luchtstroming die ontstaat doordat de temperatuur boven zee\nanders is dan boven land: dit is wind w. We gaan er in deze opgave\nz\nvan uit dat deze wind loodrecht op de kustlijn staat en richting het land\nwaait.\nIn figuur 1 is een voorbeeldsituatie getekend waarbij wind w in westelijke\nd\nrichting waait.\nfiguur 1\nN\nW O\nZ zee kustlijn kustlijn\nland\nwd O\nwz\nzee wr\nland\nDe resulterende wind w is de wind zoals die wordt ervaren door iemand\nr  \ndie zich aan de kust in punt O bevindt. Er geldt: w = w + w .\nr z d\nOp de uitwerkbijlage is een deel van een kust getekend. Er geldt:\n- De wind w waait met een snelheid van 4 m/s landinwaarts.\nz\n- De wind w waait met een snelheid van 6 m/s.\nd\n- De resulterende wind w waait evenwijdig met de kustlijn.\nr\nOp basis van bovenstaande drie gegevens zijn er twee mogelijkheden\nvoor w.\nd",
@@ -588,8 +596,9 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "sin",
-        "cos"
+        "Uitwerkbijlage",
+        "Berekenen",
+        "Algebraïsch / Exact"
       ],
       "group_title": "Wind aan zee",
       "intro_text": "figuur 2\nN\nW O\nZ kustlijn\n45º\nzee\n30º\n90º\nO\nwz\nwd\nwr land",
@@ -642,9 +651,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "snijpunt"
+        "Berekenen",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Twee logaritmische functies",
       "intro_text": "De functies f en g worden gegeven door:\nf x ( ) = log  x  en g x ( ) = log  x x  - 1\nDe lijn met vergelijking y = q snijdt de grafiek van f in het punt A en de\ngrafiek van g in het punt B. Zie figuur 1.\nfiguur 1\ny\ny = q A\nB\nO x\nf\ng\nEr zijn waarden van q waarvoor A links van B ligt en de lengte van lijnstuk\nAB gelijk is aan 3.",
@@ -692,7 +701,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie"
+        "Bewijzen & Afleiden",
+        "Functie"
       ],
       "group_title": "Twee logaritmische functies",
       "intro_text": "figuur 2\ny\nx = p\nD\nC\nO 10 E x\nf\ng\nDe verhouding tussen de lengte van lijnstuk CD en de lengte van lijnstuk\nCE hangt af van p. Er geldt:\nCD 2log( ) p - 2\n=\nCE log( ) p",
@@ -735,9 +745,9 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "straal",
-        "parabool"
+        "Berekenen",
+        "Cirkel",
+        "Straal"
       ],
       "group_title": "Twee logaritmische functies",
       "intro_text": "Als p onbegrensd toeneemt, nadert de verhouding CD tot een\nCE\ngrenswaarde.",
@@ -773,9 +783,9 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "middelpunt",
-        "straal"
+        "Berekenen",
+        "Cirkel",
+        "Middelpunt"
       ],
       "group_title": "Parabool en cirkel met variabele straal",
       "intro_text": "Gegeven is de parabool met vergelijking y = x 2 en een punt M(0, )r op\nde positieve y-as. We bekijken de cirkel met middelpunt M en straal r.\nHet punt O(0, 0) ligt op deze cirkel en op de gegeven parabool.\nAfhankelijk van de waarde van r hebben de cirkel en de parabool één\ngemeenschappelijk punt of drie gemeenschappelijke punten.\nIn figuur 1 is de situatie met r = 9 getekend, waarbij er één\n20\ngemeenschappelijk punt is. In figuur 2 is de situatie met r = getekend, 1\nmet drie gemeenschappelijke punten.\nfiguur 1 r = 9 figuur 2 r = 1\n20\ny y\nM\nM\nO x O x",
@@ -829,9 +839,8 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "straal",
-        "parabool"
+        "Berekenen",
+        "Ruimtemeetkunde & Vectoren"
       ],
       "group_title": "Parabool en cirkel met variabele straal",
       "intro_text": "De lijn k gaat door M en is evenwijdig aan de x-as.\nV is het gebied rechts van de y-as dat wordt ingesloten door de cirkel,\nde parabool en lijn k. In figuur 3 is dit gebied lichtgrijs gemaakt.\nW is het gebied rechts van de y-as dat wordt ingesloten door de cirkel,\nde y-as en lijn k. In figuur 3 is dit gebied donkergrijs gemaakt.\nfiguur 3\ny\nM k\nW V\nO x\nWanneer de cirkel wordt gewenteld om de y-as, ontstaat een bol met\ninhoud 4  3.\n3 r\nDe gebieden V en W worden gewenteld om de y-as.\nEr is een waarde van r waarvoor de inhoud van de omwentelingslichamen\nvan V en W aan elkaar gelijk zijn.",

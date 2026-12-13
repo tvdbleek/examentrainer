@@ -18,8 +18,8 @@
       "subject": "Scheikunde",
       "topic": "Reactiesnelheid & Evenwicht",
       "subtopics": [
-        "k",
-        "reactiewarmte"
+        "Berekenen",
+        "Binas / Gegevens opzoeken"
       ],
       "group_title": "Kerosine uit zonlicht",
       "intro_text": "Europese chemici zijn erin geslaagd om vliegtuigbrandstof (kerosine) te\nproduceren uit koolstofdioxide en water. De onderzoekers gebruikten voor\ndeze omzetting een zogeheten solar-reactor. Hierin wordt zonlicht\ngebundeld waardoor in de reactor een zeer hoge temperatuur ontstaat.\nDe reactie (reactie 1) tussen koolstofdioxide en water verloopt bij hoge\ntemperatuur (1000 K).\n4 H2O + 2 CO2  2 CO + 4 H2 + 3 O2 (reactie 1)",
@@ -60,7 +60,7 @@
       "subject": "Scheikunde",
       "topic": "Zuren & Basen",
       "subtopics": [
-        "zuur"
+        "Zuur"
       ],
       "group_title": "Kerosine uit zonlicht",
       "intro_text": "De gevormde zuurstof moet worden verwijderd voordat het gasmengsel\nverder kan worden gebruikt. De onderzoekers hebben hiervoor in de\nreactor een fijn gaas aangebracht, bedekt met cerium(III)oxide.\nAls cerium(III)oxide reageert met zuurstof ontstaat cerium(IV)oxide\n(reactie 2). Uiteindelijk wordt door reacties 1 en 2 een mengsel van CO en\nH2 verkregen.",
@@ -96,7 +96,9 @@
       "subject": "Scheikunde",
       "topic": "Zuren & Basen",
       "subtopics": [
-        "zuur"
+        "Uitwerkbijlage",
+        "Berekenen",
+        "Verklaren & Uitleggen"
       ],
       "group_title": "Kerosine uit zonlicht",
       "intro_text": null,
@@ -132,7 +134,7 @@
       "subject": "Scheikunde",
       "topic": "Zuren & Basen",
       "subtopics": [
-        "zuur"
+        "Zuur"
       ],
       "group_title": "Kerosine uit zonlicht",
       "intro_text": "Het in de reactor gevormde cerium(IV)oxide kan door sterke verhitting\nweer worden omgezet tot cerium(III)oxide (reactie 3).\nDe onderzoekers willen reacties 1 en 2 uitvoeren met een continue\ninstroom en uitstroom van de gassen.\nOm de productie van CO en H2 uit te voeren als een continuproces\nmoeten reacties 1 en 3 tegelijk plaatsvinden.",
@@ -172,9 +174,7 @@
       "question_number": 5,
       "subject": "Scheikunde",
       "topic": "Reactiesnelheid & Evenwicht",
-      "subtopics": [
-        "k"
-      ],
+      "subtopics": [],
       "group_title": "Kerosine uit zonlicht",
       "intro_text": null,
       "question_text": "Geef de vergelijking voor de vorming van deze kerosine met het Fischer-\nTropsch-proces.",
@@ -209,7 +209,7 @@
       "subject": "Scheikunde",
       "topic": "Zuren & Basen",
       "subtopics": [
-        "kb"
+        "Berekenen"
       ],
       "group_title": "Kerosine uit zonlicht",
       "intro_text": null,
@@ -250,7 +250,9 @@
       "subject": "Scheikunde",
       "topic": "Reactiesnelheid & Evenwicht",
       "subtopics": [
-        "k"
+        "Berekenen",
+        "Bewijzen & Afleiden",
+        "Ecologie & Kringlopen"
       ],
       "group_title": "KNOxOUTTM-verf",
       "intro_text": "Stikstofoxiden (NOx) worden voornamelijk uitgestoten door\nmotorvoertuigen en zijn een belangrijke veroorzaker van luchtvervuiling\nen zure regen. Vooral het roodbruine NO2 is giftig en een belangrijke\nveroorzaker van smog. In Makati, een grote stad in de Filipijnen, is een\ngroot project van start gegaan om de NOx-uitstoot te verminderen.\nHet gemeten gemiddelde volumepercentage NO2 op de plek van het\nproject (metrostation Guadalupe) was in 2009 meer dan 9,6·10–6 %.",
@@ -291,9 +293,9 @@
       "subject": "Scheikunde",
       "topic": "Redox & Elektrochemie",
       "subtopics": [
-        "redox",
-        "oxidator",
-        "reductor"
+        "Straling & Kernfysica",
+        "Zuur-base & pH",
+        "Evenwicht & Reactiesnelheid"
       ],
       "group_title": "KNOxOUTTM-verf",
       "intro_text": "In Makati verfde men het drukke metrostation Guadalupe met een\nspeciaal soort verf: de zogeheten KNOxOUT™-verf van de Filipijnse firma\nBoysen. Deze verf zorgde ervoor dat de NOx-concentratie drastisch\ndaalde. Dit succes is te danken aan de katalysator TiO2 die in de verf\nverwerkt is. TiO2 zet water- en zuurstofmoleculen onder invloed van\nuv-straling om volgens reactie 1.\nH2O + O2  H+ + HO• + O2 – (reactie 1)",
@@ -329,8 +331,9 @@
       "subject": "Scheikunde",
       "topic": "Zuren & Basen",
       "subtopics": [
-        "zuur",
-        "h3o+"
+        "Reactievergelijking",
+        "Zuur",
+        "H3o+"
       ],
       "group_title": "KNOxOUTTM-verf",
       "intro_text": null,
@@ -371,7 +374,8 @@
       "subject": "Scheikunde",
       "topic": "Zuren & Basen",
       "subtopics": [
-        "zuur"
+        "Berekenen",
+        "Verklaren & Uitleggen"
       ],
       "group_title": "KNOxOUTTM-verf",
       "intro_text": "In het experiment in Makati werd in totaal 4100 m2 muur geverfd.\nGemiddeld zette de verf per m2 muur 0,26 gram aan NOx per dag om tot\nsalpeterzuur. Er is gepland om de muur elke vijf jaar opnieuw te verven.",
@@ -417,7 +421,8 @@
       "subject": "Scheikunde",
       "topic": "Redox & Elektrochemie",
       "subtopics": [
-        "batterij"
+        "Structuurformule tekenen",
+        "Tekenen & Construeren"
       ],
       "group_title": "Batterijen opladen met NaSi",
       "intro_text": "In 2012 werd op een vakantiebeurs een draagbare batterijoplader\ngepresenteerd om bijvoorbeeld een mobieltje op te laden.\nIn de oplader bevindt zich een eenmalig te gebruiken capsule met\nnatriumsilicide. Het benodigde natriumsilicide wordt bereid door\nsiliciumpoeder en vloeibaar natrium met elkaar te laten reageren bij\n400 °C.\nDe verhoudingsformule van natriumsilicide is NaSi. Natriumsilicide is\nopgebouwd uit Na+ en Si4 4– ionen. Een Si4 4– ion heeft de vorm van een\ntetraëder. Op elk hoekpunt van de tetraëder is een Si deeltje aanwezig.",
@@ -458,7 +463,8 @@
       "subject": "Scheikunde",
       "topic": "Redox & Elektrochemie",
       "subtopics": [
-        "batterij"
+        "Berekenen",
+        "Evenwicht & Reactiesnelheid"
       ],
       "group_title": "Batterijen opladen met NaSi",
       "intro_text": "In de oplader wordt het natriumsilicide in contact gebracht met water,\nwaarbij waterstof ontstaat (reactie 1).\n2 NaSi (s) + 5 H2O (l)  Na2Si2O5 (s) + 5 H2 (g) (reactie 1)\nIn de technische toelichting bij de oplader staat dat een capsule 4,5 g\nnatriumsilicide-poeder bevat.\nPer capsule ontstaat 4,0 L waterstofgas (T = 298 K, p = p0).",
@@ -499,8 +505,8 @@
       "subject": "Scheikunde",
       "topic": "Redox & Elektrochemie",
       "subtopics": [
-        "brandstofcel",
-        "batterij"
+        "Reactievergelijking",
+        "Verklaren & Uitleggen"
       ],
       "group_title": "Batterijen opladen met NaSi",
       "intro_text": "De gevormde waterstof stroomt naar het andere deel van de oplader waar\nzich een waterstofbrandstofcel bevindt. In de waterstofbrandstofcel wordt\nde waterstof omgezet tot water.\nBijzonder aan deze oplader is dat de oplader voor gebruik moet worden\ngevuld met water. Een persbericht over deze oplader kreeg daarom als\ntitel ‘Mobieltje opladen met water’. Deze titel lijkt te suggereren dat de\noplader zijn energie uit water haalt.",
@@ -536,9 +542,8 @@
       "subject": "Scheikunde",
       "topic": "Groene Chemie & Materialen",
       "subtopics": [
-        "atoomeconomie",
-        "groene chemie",
-        "duurzaam"
+        "Binas / Gegevens opzoeken",
+        "Evenwicht & Reactiesnelheid"
       ],
       "group_title": "Batterijen opladen met NaSi",
       "intro_text": "De oplader wordt in persberichten aangeprezen als duurzaam.\nOm dat te onderbouwen, noemt de fabrikant de volgende punten:\n- natriumsilicide wordt bereid uit grondstoffen die zeer ruimschoots\naanwezig zijn op aarde: natriumchloride en siliciumdioxide (zand);\n- de reactie waarbij natriumsilicide wordt gevormd uit natrium en silicium\nkost geen energie en levert geen enkel bijproduct op;\n- tijdens stroomlevering komt alleen waterdamp in de atmosfeer;\n- de capsule kan na gebruik bij het gewone afval omdat de uitgewerkte\ncapsule geen schadelijke stoffen bevat.\nTwee leerlingen twijfelen over de duurzaamheid van deze oplader.\nZe merken dat de fabrikant positieve punten noemt, zoals de goede\natoomeconomie van de vorming van natriumsilicide. Om een goede\nafweging te kunnen maken of deze oplader duurzaam is in productie en\ngebruik, vullen ze de bovenstaande opsomming aan. Ze noteren enkele\ngegevens over productie en gebruik van de oplader, waaruit blijkt dat niet\nwordt voldaan aan enkele uitgangspunten in de groene chemie.",
@@ -569,9 +574,9 @@
       "subject": "Scheikunde",
       "topic": "Reactiesnelheid & Evenwicht",
       "subtopics": [
-        "katalysator",
-        "activeringsenergie",
-        "k"
+        "Verklaren & Uitleggen",
+        "Katalysator",
+        "Activeringsenergie"
       ],
       "group_title": "Batterijen opladen met NaSi",
       "intro_text": "Om de waterstofproductie per gram poeder te verhogen heeft de fabrikant\nnog een andere capsule ontwikkeld waarin behalve natriumsilicide ook\nnatriumboorhydride (NaBH4) aanwezig is.\nDe reactie tussen natriumsilicide-poeder en water verloopt snel en\nexotherm. Natriumboorhydride-poeder reageert maar heel langzaam met\nwater. Opmerkelijk is dat in het mengsel van natriumsilicide-poeder en\nnatriumboorhydride-poeder beide stoffen snel worden omgezet.",
@@ -602,7 +607,7 @@
       "subject": "Scheikunde",
       "topic": "Redox & Elektrochemie",
       "subtopics": [
-        "batterij"
+        "Batterij"
       ],
       "group_title": "Batterijen opladen met NaSi",
       "intro_text": "De fabrikant vermeldt niet in welke verhouding de twee stoffen gemengd\nzijn, maar wel dat 100 g van het mengsel na de reactie met water\nmaximaal 15,7 g waterstof kan leveren.\nUit de reactie van natriumboorhydride met water ontstaan waterstof,\nnatriumhydroxide en B(OH)3. Dit is reactie 2.",
@@ -638,7 +643,8 @@
       "subject": "Scheikunde",
       "topic": "Redox & Elektrochemie",
       "subtopics": [
-        "batterij"
+        "Berekenen",
+        "Evenwicht & Reactiesnelheid"
       ],
       "group_title": "Batterijen opladen met NaSi",
       "intro_text": null,
@@ -684,8 +690,9 @@
       "subject": "Scheikunde",
       "topic": "Zuren & Basen",
       "subtopics": [
-        "base",
-        "ph"
+        "Structuurformule tekenen",
+        "Tekenen & Construeren",
+        "Koolstofchemie & Polymeren"
       ],
       "group_title": "Zwetende gebouwen koelen af",
       "intro_text": "Het koelen van kantoorgebouwen kost veel energie. Een manier om de\nenergiekosten voor het koelen te verminderen is het dak van het gebouw\nmet sponsachtig materiaal te bedekken dat regenwater opneemt.\nWanneer later de zon schijnt, verdampt het water waardoor het gebouw\nminder opwarmt. Een groep wetenschappers heeft onderzocht of een\nhydrogel hiervoor een geschikt materiaal is. Een hydrogel is een\nhomogeen mengsel van een polymeer met water. De watermoleculen zijn\ningesloten tussen de polymeerketens. Interacties tussen de ketens zorgen\nervoor dat het mengsel niet vloeibaar is en niet ontmengt.\nWetenschappers onderzochten eerst of een hydrogel gebaseerd op het\npolymeer pHEMA geschikt was om gebouwen te koelen.\npHEMA is het additiepolymeer van HEMA.\nHO CH2 CH2 O C C CH2\nHEMA O CH3\npHEMA wordt bereid door aan een mengsel van HEMA met water een\nkleine hoeveelheid ammoniumpersulfaat, (NH4)2S2O8, toe te voegen. De\ninitiatiereactie van de polymerisatie is hieronder weergegeven.\nS2O8 2–  2 SO4 – (initiatie)\nHet deeltje SO4 – is het radicaal dat de polymerisatie op gang brengt.",
@@ -721,7 +728,8 @@
       "subject": "Scheikunde",
       "topic": "Zuren & Basen",
       "subtopics": [
-        "ph"
+        "Lijnen tekenen",
+        "Tekenen & Construeren"
       ],
       "group_title": "Zwetende gebouwen koelen af",
       "intro_text": "Het radicaal SO4 – reageert met HEMA, waardoor uiteindelijk pHEMA\nontstaat.",
@@ -762,8 +770,8 @@
       "subject": "Scheikunde",
       "topic": "Koolstofchemie",
       "subtopics": [
-        "polymeer",
-        "additie"
+        "Berekenen",
+        "Koolstofchemie & Polymeren"
       ],
       "group_title": "Zwetende gebouwen koelen af",
       "intro_text": "pHEMA kan veel water opnemen. Als pHEMA geheel met water wordt\nverzadigd, bedraagt het massapercentage water in de ontstane hydrogel\n72%.",
@@ -799,7 +807,9 @@
       "subject": "Scheikunde",
       "topic": "Koolstofchemie",
       "subtopics": [
-        "structuurformule"
+        "Structuurformule tekenen",
+        "Tekenen & Construeren",
+        "Koolstofchemie & Polymeren"
       ],
       "group_title": "Zwetende gebouwen koelen af",
       "intro_text": null,
@@ -835,7 +845,7 @@
       "subject": "Scheikunde",
       "topic": "Zuren & Basen",
       "subtopics": [
-        "kb"
+        "Uitwerkbijlage"
       ],
       "group_title": "Zwetende gebouwen koelen af",
       "intro_text": "Als pNIPAM-korrels worden samengevoegd met water bij een temperatuur\nonder 33 °C zwelt het materiaal op door opname van water. Ketendelen\nvan pNIPAM worden dan volledig omgeven door watermoleculen.\nOp de uitwerkbijlage is figuur 1 nogmaals weergegeven.",
@@ -871,7 +881,7 @@
       "subject": "Scheikunde",
       "topic": "Zuren & Basen",
       "subtopics": [
-        "ph"
+        "Verklaren & Uitleggen"
       ],
       "group_title": "Zwetende gebouwen koelen af",
       "intro_text": "Als een dak wordt bedekt met een laag pNIPAM-korrels, kan het materiaal\nwater opnemen tijdens regenbuien. Als dan later de zon schijnt neemt de\nnatte hydrogel energie op én verdampt het water. Hierdoor zal een\ngebouw minder opwarmen. Omdat het proces herhaalbaar is, kan het\nmateriaal langere tijd worden gebruikt.\nHet eerder onderzochte pHEMA is niet geschikt voor deze toepassing\nomdat bij het verdampen van water zich een harde korst van pHEMA\nvormt. Hierdoor wordt de opname van water belemmerd.\nDe onderzoekers veronderstellen dat dit wordt veroorzaakt doordat tijdens\nhet opdrogen de polymeerketens van pHEMA zich regelmatig\nrangschikken waardoor kristallijne gebieden worden gevormd. De\ninteracties tussen de ketens zijn dan zo sterk dat watermoleculen niet\nmeer tussen de ketens kunnen dringen.",
@@ -907,7 +917,7 @@
       "subject": "Scheikunde",
       "topic": "Reactiesnelheid & Evenwicht",
       "subtopics": [
-        "k"
+        "Berekenen"
       ],
       "group_title": "Zwetende gebouwen koelen af",
       "intro_text": null,
@@ -948,7 +958,8 @@
       "subject": "Scheikunde",
       "topic": "Koolstofchemie",
       "subtopics": [
-        "peptide"
+        "Binas / Gegevens opzoeken",
+        "Peptide"
       ],
       "group_title": "De bacteriële celwand",
       "intro_text": "Bacteriën hebben behalve een celmembraan ook een celwand om hun\ncellen. Het belangrijkste bestanddeel van deze celwand is mureïne.\nMureïne bestaat uit lange sacharide-ketens die door korte peptideketens\nmet elkaar zijn verbonden. In de sacharide-keten zijn afwisselend\neenheden NAG en NAM aanwezig. In figuur 1 is een deel van de keten\nvan mureïne weergegeven.\nfiguur 1\nCH2OH R1 H O\nO R1 = N C\nO CH3\nOH R2\nO CH3 O peptideketen\nO\nR1 CH2OH n R2 = O CH C 1 2 3\nNAG en NAM zijn beide afgeleid van één van de monosachariden die zijn\nweergegeven in Binas-tabel 67F.",
@@ -981,8 +992,8 @@
       "subject": "Scheikunde",
       "topic": "Koolstofchemie",
       "subtopics": [
-        "amine",
-        "peptide"
+        "Binas / Gegevens opzoeken",
+        "Koolstofchemie & Polymeren"
       ],
       "group_title": "De bacteriële celwand",
       "intro_text": "Aan iedere NAM-eenheid is in R2 een figuur 2\nkorte peptideketen gebonden. Zowel het ~NAG-NAM-NAG~\naantal aminozuren in de peptideketen O\nals de samenstelling van de aminozuren\nis hierbij afhankelijk van de CH CH3\nbacteriesoort. In figuur 2 is de C O\npeptideketen weergegeven die voorkomt HN\nin mureïne van de bacteriesoort E. coli. CH2 1\nAminozuur 2 in deze peptideketen is op O C\neen afwijkende manier in de keten O NH\nopgenomen. C CH 2\nHO CH2",
@@ -1018,8 +1029,11 @@
       "subject": "Scheikunde",
       "topic": "Koolstofchemie",
       "subtopics": [
-        "structuurformule",
-        "peptide"
+        "Structuurformule tekenen",
+        "Binas / Gegevens opzoeken",
+        "Tekenen & Construeren",
+        "Elektrische Schakeling",
+        "Koolstofchemie & Polymeren"
       ],
       "group_title": "De bacteriële celwand",
       "intro_text": null,
@@ -1055,8 +1069,8 @@
       "subject": "Scheikunde",
       "topic": "Zuren & Basen",
       "subtopics": [
-        "zuur",
-        "kb"
+        "Uitwerkbijlage",
+        "Koolstofchemie & Polymeren"
       ],
       "group_title": "De bacteriële celwand",
       "intro_text": "figuur 3\nNAM NAG NAM NAG NAM NAG\nNAM NAG NAM NAG NAM NAG\nNAM NAG NAM NAG NAM NAG\nIn E. coli komen crosslinks voor tussen het derde en het vierde aminozuur\nin de peptideketens.\nOp de uitwerkbijlage zijn de structuurformules van twee mureïne-ketens\nvan E. coli tweemaal weergegeven: eenmaal vóór de vorming van de\ncrosslink en eenmaal ná de vorming van de crosslink.\nIn de weergave ‘na vorming crosslink’ zijn van sommige aminozuren\nenkele O en H atomen weggelaten.",

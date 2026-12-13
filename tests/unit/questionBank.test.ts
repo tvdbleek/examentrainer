@@ -299,6 +299,31 @@ describe('generateExam', () => {
       })
     ).toThrow(InsufficientQuestionsError);
   });
+
+  it('supports tag filtering and Dutch synonym/typo-tolerant context+rubric search (e.g. "leinen")', () => {
+    const lineExam: Exam = {
+      ...SAMPLE_EXAMS[0],
+      id: 'vwo-na-lines',
+      questions: [
+        {
+          ...SAMPLE_EXAMS[0].questions[0],
+          id: 'na-line-1',
+          subtopics: ['Lijnen tekenen', 'Tekenen & Construeren', 'Uitwerkbijlage'],
+          question_text: 'Bepaal de versnelling op t = 4,0 s met behulp van een raaklijn.',
+          rubric: [{ criterion: 'Tekenen van de raaklijn op de uitwerkbijlage', points: 2 }],
+        },
+      ],
+    };
+
+    const byTypo = filterQuestions([lineExam], { searchQuery: 'leinen' });
+    expect(byTypo.map((q) => q.id)).toEqual(['na-line-1']);
+
+    const byMultiWord = filterQuestions([lineExam], { searchQuery: 'lijnen uitwerkbijlage' });
+    expect(byMultiWord.map((q) => q.id)).toEqual(['na-line-1']);
+
+    const byTag = filterQuestions([lineExam], { tag: 'Lijnen tekenen' });
+    expect(byTag.map((q) => q.id)).toEqual(['na-line-1']);
+  });
 });
 
 describe('progressStorage (localStorage)', () => {

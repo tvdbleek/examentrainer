@@ -18,8 +18,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Rondom een top",
       "intro_text": "Voor x  0 wordt de functie f gegeven door f x ( ) =- x 3 + 1 1 x.\n2\nHet punt A ( 1 2, 1 2) is de top van de grafiek van f.\n2 2\nDe lijn k met vergelijking y = x snijdt de grafiek van f in de oorsprong O\nen in A.\nDe lijn l is de verticale lijn door A.\nHet gebied V is de driehoek die wordt ingesloten door k, l en de positieve\nx-as.\nHet gebied W ligt rechts van l en wordt ingesloten door l, de grafiek van\nf en de positieve x-as.\nIn figuur 1 zijn beide gebieden grijs weergegeven.\nfiguur 1",
@@ -77,7 +77,8 @@
       "subject": "Wiskunde B",
       "topic": "Differentiaalrekening",
       "subtopics": [
-        "helling"
+        "Bewijzen & Afleiden",
+        "Helling"
       ],
       "group_title": "Rondom een top",
       "intro_text": "figuur 2\nEr geldt: in dit geval is de hoek die de knik maakt 90.",
@@ -125,8 +126,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Berekenen",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Perforaties",
       "intro_text": "De functie f wordt gegeven door:\n2sin( ) 1 x -\nf x  =\n4sin ( ) 1 2 x -\nVoor 0  x  heeft de grafiek van f twee perforaties.",
@@ -172,8 +174,7 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "sin",
-        "tan"
+        "Berekenen"
       ],
       "group_title": "Thermosflessen",
       "intro_text": "Een thermosfles heeft een dubbele wand. Hierdoor\nblijft een vloeistof die in een thermosfles wordt\nbewaard langere tijd warm of juist koud.\nDe vloeistoftemperatuur T in een volledig gevulde\nen afgesloten thermosfles kan worden berekend\nmet de formule:\nT t ( ) = A + ( T - A ) e ct × -\n0\nHierbij geldt:\n- t is de tijd in uren nadat de thermosfles werd afgesloten.\n- T t is de vloeistoftemperatuur in oC na t uur. ( )\n- T is de vloeistoftemperatuur in oC bij 0 t = 0.\n- A is de constante omgevingstemperatuur in oC.\n- c is een constante die afhangt van de kwaliteit van de thermosfles.\nOm 9.00 uur ’s ochtends wordt een volledig met vloeistof gevulde\nthermosfles afgesloten en in een ruimte geplaatst.\nDe vloeistoftemperatuur in de fles is op dat moment 87 oC.\nDe omgevingstemperatuur in de ruimte is constant.\nDe vloeistoftemperatuur in de fles is om 11.30 uur 67 oC en om 14.00 uur\n53 oC.\nMet bovenstaande gegevens kan een stelsel vergelijkingen worden\nopgesteld. Dit stelsel kan vervolgens worden herleid tot een vergelijking\nmet één variabele.",
@@ -231,7 +232,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "grafiek"
+        "Berekenen",
+        "Algebraïsch / Exact"
       ],
       "group_title": "Thermosflessen",
       "intro_text": "De formule voor de vloeistoftemperatuur in de thermosfles van het merk\nTherm is:\nT ( ) t = 20 + 75 e × - 0,15 t\nTh\nIn de figuur zijn de grafieken van IT en Th T weergegeven.\nfiguur\nDe leverancier beweert dat het maximale temperatuurverschil van de\nvloeistoffen in beide flessen vrijwel niet merkbaar is.",
@@ -289,8 +291,9 @@
       "subject": "Wiskunde B",
       "topic": "Vectoren",
       "subtopics": [
-        "vector",
-        "plaatsvector"
+        "Berekenen",
+        "Algebraïsch / Exact",
+        "Ruimtemeetkunde & Vectoren"
       ],
       "group_title": "Evenwijdige vectoren en zwaartepunt",
       "intro_text": "Gegeven zijn de punten A (5 - p,2 ) p, B (2, ) p p en C (5,5).\n \nIn figuur 1 zijn voor drie waarden van p de vectoren CA en CB\nweergegeven.\nfiguur 1\nLegenda:\npositie 1\npositie 2\npositie 3\n \nVoor positie 2 zijn CA en CB evenwijdig en hebben ze een tegengestelde\nrichting.\n \nEr is een vierde positie, waarvoor de vectoren CA en CB ook evenwijdig\nzijn. In dat geval hebben de vectoren gelijke richting.",
@@ -343,8 +346,8 @@
       "subject": "Wiskunde B",
       "topic": "Vectoren",
       "subtopics": [
-        "vector",
-        "plaatsvector"
+        "Berekenen",
+        "Ruimtemeetkunde & Vectoren"
       ],
       "group_title": "Evenwijdige vectoren en zwaartepunt",
       "intro_text": "figuur 2\nEr is een waarde van p waarvoor de x-coördinaat van het zwaartepunt\ngelijk is aan de y-coördinaat van het zwaartepunt.",
@@ -392,8 +395,7 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "sin",
-        "cos"
+        "Berekenen"
       ],
       "group_title": "Draaierig",
       "intro_text": "Punt P beweegt volgens de bewegingsvergelijkingen:\n x t ( ) = sin( ) t - cos(3 ) t\n voor 0  t 2π\n y t ( ) = cos( ) t + sin(3 ) t\nHierbij is t de tijd in seconden. De baan van P is weergegeven in figuur 1.\nfiguur 1\nOp zes tijdstippen bevindt P zich op de y-as.",
@@ -441,8 +443,7 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "sin",
-        "cos"
+        "Berekenen"
       ],
       "group_title": "Draaierig",
       "intro_text": "Op de tijdstippen t = 1 2 π en t = π gaat P door het punt (1, –1).\nIn (1, –1) snijdt de baan zichzelf onder een bepaalde hoek.",
@@ -493,9 +494,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "vermenigvuldiging"
+        "Berekenen",
+        "Algebraïsch / Exact"
       ],
       "group_title": "Minimale lengte en grenswaarde",
       "intro_text": "De functie f wordt gegeven door f x ( ) = x 2 × ln( 1 x ) en de functie g door\n2\ng x ( ) = x 2 × ln( ) x.\nIn de figuur zijn de grafieken van f en g weergegeven.\nfiguur\nPunt A ( 2, - 2 ) is de top van de grafiek van f. Punt B is de top van de\ne e\ngrafiek van g.\nDoor A en B worden vierkanten getekend waarvan de zijden evenwijdig\nzijn met de x-as en y-as. In de figuur zijn twee voorbeelden getekend van\nzo’n vierkant.\nDe lengtes van de zijde van alle mogelijke vierkanten zijn niet even groot.",
@@ -558,9 +558,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "wortelfunctie",
-        "gebroken"
+        "Berekenen",
+        "Functie",
+        "Wortelfunctie"
       ],
       "group_title": "Minimale lengte en grenswaarde",
       "intro_text": "g x ( )\nDe functie h is gegeven door h x ( ) =.\nf x ( )\nVoor toenemende waarden van x nadert ( ) h x tot een grenswaarde.",
@@ -601,9 +601,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "wortelfunctie"
+        "Grafiek aflezen",
+        "Berekenen",
+        "Raaklijn & Helling"
       ],
       "group_title": "Een gebroken wortelfunctie",
       "intro_text": "3\nDe functie f wordt gegeven door f x ( ) =.\nx\nOp de grafiek van f liggen de punten A (1, 3) en B (9,1).\nIn figuur 1 zijn de grafiek van f en het lijnstuk AB weergegeven.\nfiguur 1\nEr is een punt tussen A en B op de grafiek van f waarin de helling van de\ngrafiek van f gelijk is aan de helling van lijnstuk AB. De x-coördinaat van\ndat punt kan worden geschreven als q p, met p en q gehele getallen.",
@@ -651,9 +651,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "transformatie"
+        "Berekenen",
+        "Algebraïsch / Exact",
+        "Integraal & Oppervlakte"
       ],
       "group_title": "Een gebroken wortelfunctie",
       "intro_text": "V is het gebied dat wordt begrensd door de horizontale lijn door A, de\nverticale lijn door B en de grafiek van f. In figuur 2 is V grijs weergegeven.\nfiguur 2\nAls V wordt gewenteld om de x-as ontstaat een omwentelingslichaam.",
@@ -701,9 +701,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "transformatie",
-        "vermenigvuldiging"
+        "Functie",
+        "Transformatie",
+        "Vermenigvuldiging"
       ],
       "group_title": "Een gebroken wortelfunctie",
       "intro_text": "figuur 3",
@@ -746,9 +746,9 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "middelpunt",
-        "straal"
+        "Bewijzen & Afleiden",
+        "Cirkel",
+        "Middelpunt"
       ],
       "group_title": "Twee cirkels",
       "intro_text": "Gegeven is een cirkel 1c met straal 1r en middelpunt O.\nLijn k raakt 1c in een punt A met positieve coördinaten en snijdt de\npositieve x-as in punt M zo dat  AMO = 30 .\nM is het middelpunt van een cirkel 2c met straal 2r, waarbij 2 r  r.\n1\nLijn l gaat door O en raakt 2c in punt B met positieve y-coördinaat.\nZie figuur 1.\nfiguur 1\nLijn l snijdt 1c in punt C en lijn k snijdt 2c in punt D.\nPunt E is de loodrechte projectie van C op de x-as.\nPunt F is de loodrechte projectie van D op de x-as.\nDe driehoeken OBM en OEC zijn gelijkvormig.\nEr geldt: CE = DF = 1 r.\n2 2",
@@ -796,7 +796,8 @@
       "subject": "Wiskunde B",
       "topic": "Integraalrekening",
       "subtopics": [
-        "oppervlakte"
+        "Berekenen",
+        "Oppervlakte"
       ],
       "group_title": "Twee cirkels",
       "intro_text": "Omdat CE en DF even lang zijn, is EFDC een rechthoek. Zie figuur 2.\nfiguur 2\nDe oppervlakte van rechthoek EFDC hangt af van 2r. Voor één waarde\nvan 2r is deze oppervlakte maximaal.",

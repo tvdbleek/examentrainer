@@ -18,8 +18,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Berekenen",
+        "Raaklijn & Helling"
       ],
       "group_title": "Parabool en twee lijnen",
       "intro_text": "De functie f wordt gegeven door f x ( ) = x - x. 2\nHet punt T 1, 1  is de top van de grafiek van f.\n2 4\nDe lijn l is de raaklijn aan de grafiek van f in de oorsprong.\nDe lijn m staat loodrecht op lijn l en gaat door T.\nV is het vlakdeel dat wordt ingesloten door lijn m en de grafiek van f.\nZie de figuur.\nfiguur",
@@ -87,9 +87,8 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "sin",
-        "cos",
-        "goniometrisch"
+        "Berekenen",
+        "Goniometrie & Cirkels"
       ],
       "group_title": "Goniometrische functies",
       "intro_text": "De functies f en g worden voor 0  x  2 gegeven door:\nf x ( ) = 2sin( ) x - sin(2 ) x\ng x ( ) = sin(2 ) x\nDe grafieken van f en g hebben vijf gemeenschappelijke punten. Drie van\ndeze punten liggen op de x-as. De andere twee punten zijn P en Q.\nZie figuur 1.\nfiguur 1",
@@ -137,8 +136,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Berekenen",
+        "Goniometrie & Cirkels"
       ],
       "group_title": "Goniometrische functies",
       "intro_text": "De grafiek van g wordt 1 omhoog geschoven. Zo ontstaat de grafiek van\nde functie h. Zie figuur 2.\nV is het gebied dat wordt ingesloten door de grafieken van f en h. In\nfiguur 2 is dit gebied grijs gemaakt.\nfiguur 2\nDe grafieken van f en h snijden elkaar in twee punten. De x-coördinaten\nvan deze twee punten zijn afgerond 1,33 en 2,97.",
@@ -186,8 +185,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Bewijzen & Afleiden",
+        "Goniometrie & Cirkels"
       ],
       "group_title": "Goniometrische functies",
       "intro_text": "figuur 3\nDe grafiek van k raakt de grafiek van f in een punt met x-coördinaat 1 3 .",
@@ -235,7 +234,7 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "tan"
+        "Berekenen"
       ],
       "group_title": "Aardbevingen",
       "intro_text": "Een aardbeving ontstaat op een plek in de aarde. Het punt recht boven\ndie plek, op het aardoppervlak, heet het epicentrum van die aardbeving.\nWe bekijken in deze opgave een model over aardbevingen, waarbij we\nervan uitgaan dat de aardbeving in het epicentrum ontstaat.\nBij een aardbeving ontstaan verschillende typen golven in de aarde:\nprimaire golven en secundaire golven. Primaire golven zijn sneller dan\nsecundaire golven. We nemen in deze opgave aan dat een primaire golf\neen constante snelheid van 6 km/s heeft en een secundaire golf een\nconstante snelheid van 3,5 km/s.\nEen seismograaf is een meetinstrument waarmee je primaire en\nsecundaire golven van elkaar kunt onderscheiden. Bij een bepaalde\naardbeving registreert een seismograaf in een meetstation dat de eerste\nsecundaire golf 17 seconden na de eerste primaire golf bij het meetstation\naankomt. Met deze gegevens kun je de afstand d (in km) van de\nseismograaf tot het epicentrum van de aardbeving bepalen.",
@@ -283,9 +282,8 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "sin",
-        "cos",
-        "tan"
+        "Berekenen",
+        "Algebraïsch / Exact"
       ],
       "group_title": "Aardbevingen",
       "intro_text": "Om de plaats van het epicentrum te bepalen worden de meetgegevens\nvan verschillende meetstations gecombineerd. In een bepaald gebied\nstaan twee meetstations: S en T. Meetstation T ligt 192 km oostelijker en\n128 km noordelijker dan meetstation S.\nUit de metingen in meetstation S volgt dat het epicentrum van de\naardbeving op een afstand van 240 km van dit meetstation S ligt.\nUit de metingen in meetstation T volgt dat het epicentrum op 80 km van\ndit meetstation T ligt.\nOp grond van deze gegevens zijn er twee mogelijke plaatsen van het\nepicentrum aan te wijzen. Om deze plaatsen te bepalen worden de\nmeetstations in een assenstelsel geplaatst, waarbij meetstation S in de\noorsprong ligt. De coördinaten van meetstation T zijn dan (192, 128). Zie\nde figuur.\nfiguur",
@@ -341,7 +339,7 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "tan"
+        "Bewijzen & Afleiden"
       ],
       "group_title": "Aardbevingen",
       "intro_text": "De zwaarte van een aardbeving wordt uitgedrukt in een getal:\nde magnitude. Een zware aardbeving heeft een grote magnitude, een\nlichte aardbeving heeft een kleine magnitude. De United States\nGeological Survey heeft voor verschillende magnitudes onderzocht hoe\nvaak aardbevingen met die magnitude in een bepaald gebied\nvoorkwamen.\nZie de tabel.\ntabel\ngemiddeld aantal\nmagnitude aardbevingen\nper jaar\n6,0 – 6,4 210\n6,5 – 6,9 56\n7,0 – 7,4 15\n7,5 – 7,9 3,1\n8,0 – 8,4 1,1\n8,5 – 8,9 0,3\nDe onderzoekers Gutenberg en Richter hebben een model ontwikkeld om\nhet aantal aardbevingen per jaar in een gebied te voorspellen. Dit model\nis van de vorm:\nN = 10 - a bM\nHierin is M de magnitude en N het te verwachten aantal aardbevingen per\njaar met deze magnitude M of groter. De waarden a en b zijn constanten.\nUit de tabel kun je afleiden dat er gemiddeld 285,5 aardbevingen per jaar\nzijn met een magnitude van 6,0 of groter. Ook kun je afleiden dat er\ngemiddeld 4,5 aardbevingen per jaar zijn met een magnitude van\n7,5 of groter.\nMet behulp van deze twee gegevens is het mogelijk de waarden van\na en b uit te rekenen. Vervolgens kun je met dat model een voorspelling\ndoen van het aantal aardbevingen per jaar met een magnitude van 6,5 of\ngroter.",
@@ -399,8 +397,8 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "lijnstuk",
-        "hoek tussen"
+        "Bewijzen & Afleiden",
+        "Ruimtemeetkunde & Vectoren"
       ],
       "group_title": "Een vierkant en vier vectoren",
       "intro_text": "Gegeven is het vierkant OABC met hoekpunten O(0, 0), A(1, 0), B(1,1)\nen C(0,1). Verder zijn gegeven het punt P(, 0) p en het punt Q 1, 0 ,\np\nmet 0  p  1.\n  \nIn figuur 1 zijn de vectoren CP, CA en CQ voor een willekeurige waarde\nvan p weergegeven.\nfiguur 1\n",
@@ -458,9 +456,8 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "loodlijn",
-        "middelloodlijn",
-        "lijnstuk"
+        "Berekenen",
+        "Ruimtemeetkunde & Vectoren"
       ],
       "group_title": "Een vierkant en vier vectoren",
       "intro_text": "M is het midden van lijnstuk PB. Zie figuur 2, waarin ook lijnstuk PB en\n\nvector QM zijn getekend.\nfiguur 2\n\nIn figuur 2 is p zo gekozen dat vector QM loodrecht staat op lijnstuk PB.",
@@ -523,9 +520,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "gebroken",
-        "parameter"
+        "Berekenen",
+        "Functie",
+        "Gebroken"
       ],
       "group_title": "Limiet van een verhouding",
       "intro_text": "De beweging van een punt P wordt beschreven door de volgende\nbewegingsvergelijkingen:\n x t ( ) = t 2\n\n y t ( ) = t 2 - 2 t\nGegeven is de lijn met vergelijking x = a, waarbij a  0.\nDeze lijn snijdt de x-as in punt Q en de baan van P in de punten R en S,\nwaarbij de y-coördinaat van S groter is dan de y-coördinaat van R.\nZie de figuur.\nfiguur\nAls a onbegrensd toeneemt, nadert de verhouding QR tot een limiet.\nQS",
@@ -573,9 +570,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "asymptoot"
+        "Bewijzen & Afleiden",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Gebroken functie met een parameter",
       "intro_text": "Voor p  0 wordt de functie pf gegeven door:\nx 3 + 4 p\nf ( ) x =\np x 2\nIn de figuur is de grafiek van 1f weergegeven.\nfiguur\nDe grafiek van 1f heeft een scheve asymptoot.",
@@ -618,9 +615,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "logaritme"
+        "Bewijzen & Afleiden",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Gebroken functie met een parameter",
       "intro_text": "Voor elke waarde van p  0 heeft de grafiek van pf één top.",
@@ -671,9 +668,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "logaritme"
+        "Berekenen",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Absolute natuurlijke logaritme",
       "intro_text": "De functie f wordt gegeven door f x ( ) = ln( ) x.\nGegeven is verder de horizontale lijn met vergelijking y = q, met q  0.\nDeze lijn snijdt de y-as in het punt A en de grafiek van f in de\npunten B en C met x B  x. Zie de figuur. C\nfiguur\nEr is een waarde van q waarvoor de lengte van lijnstuk BC drie keer zo\ngroot is als de lengte van lijnstuk AB.",
@@ -732,9 +729,9 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "middelpunt",
-        "straal"
+        "Berekenen",
+        "Cirkel",
+        "Middelpunt"
       ],
       "group_title": "P en Pʹ",
       "intro_text": "De functie f wordt gegeven door f x ( ) = 6 x.\nHet punt P is een punt op de grafiek van f rechts van de y-as.\nZie de figuur.\nfiguur\nIn de figuur is het punt P zo gekozen dat er een punt P' bestaat met de\nvolgende eigenschappen:\n- P' ligt op de negatieve x-as;\n- Lijnstuk OP' heeft dezelfde lengte als lijnstuk OP;\n-  POP' = 120 .",

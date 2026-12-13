@@ -18,8 +18,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Berekenen",
+        "Raaklijn & Helling"
       ],
       "group_title": "Parabolen met gemeenschappelijke raaklijn",
       "intro_text": "Voor elke waarde van p is de functie pf gegeven door:\n( ) x = ( x - p ) 2 + 2 p\npf\nDe grafieken van deze functies zijn parabolen.\nTwee van deze parabolen gaan door de oorsprong.",
@@ -65,7 +65,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "grafiek"
+        "Bewijzen & Afleiden",
+        "Raaklijn & Helling"
       ],
       "group_title": "Parabolen met gemeenschappelijke raaklijn",
       "intro_text": "Verder is gegeven de lijn k met vergelijking y = 2 x -. 1\nVoor elke waarde van p raakt de lijn k aan de grafiek van pf in het punt\nmet coördinaten ( p + 1; 2 p + 1).",
@@ -111,8 +112,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Bewijzen & Afleiden",
+        "Raaklijn & Helling"
       ],
       "group_title": "Parabolen met gemeenschappelijke raaklijn",
       "intro_text": "We bekijken de functies 0f en pf (met p ≠ 0 ).\nDe lijn k raakt de grafiek van 0f in Q en de grafiek van pf in R. p\nDe grafieken van 0f en pf snijden elkaar in S. Zie figuur 1. p\nfiguur 1\ny f0 fp k\nRp\nSp\nQ\nO x\nEr geldt: de x-coördinaat van S is het gemiddelde van de x-coördinaten p\nvan Q en R. p",
@@ -165,8 +166,8 @@
       "subject": "Wiskunde B",
       "topic": "Integraalrekening",
       "subtopics": [
-        "primitieve",
-        "oppervlakte"
+        "Berekenen",
+        "Raaklijn & Helling"
       ],
       "group_title": "Parabolen met gemeenschappelijke raaklijn",
       "intro_text": "figuur 2\ny f0 f4 k\nS4 R4\nV\nQ\nO x",
@@ -224,9 +225,10 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "straal",
-        "afstand",
-        "loodlijn"
+        "Berekenen",
+        "Bewijzen & Afleiden",
+        "Goniometrie & Cirkels",
+        "Optica & Golven"
       ],
       "group_title": "Spots",
       "intro_text": "Veel industriële en medische processen worden figuur 1\ngestuurd door een digitale camera die gekoppeld is aan camera\neen computer. Hierbij is een gelijkmatige verlichting van\nhet werkoppervlak van groot belang. Voor de belichting spot spot\ngebruikt men vaak een of meer kleine spots.\nZie figuur 1.\nOm de belichting goed te kunnen instellen is de hoogte\nvan de spots boven het werkoppervlak variabel.\nWe bekijken eerst de situatie met één spot S. werkoppervlak\nZie figuur 2.\nDe waargenomen verlichtingssterkte figuur 2\nE (in lux) in een punt P van een horizontaal d\noppervlak kan berekend worden met de S\nformule:\nI spot\nE = 2 cos ⋅ α r x\n4 π r\nα\nHierin is:\n- I spot een constante: de door de spot\nP\nuitgezonden lichtstroom (in microlumen);\n- r de afstand (in mm) tot de spot;\n- α de hoek (in radialen) tussen de lichtstraal en de loodlijn in P op het\nwerkoppervlak.\nIn figuur 2 is d de horizontale afstand in mm van de spot tot P en x de\nverticale afstand in mm van de spot tot P. Er geldt:\nI spot x\nE = ⋅ 3\n4 π ( x 2 d 2 ) 2\n+",
@@ -275,7 +277,8 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "tan"
+        "Berekenen",
+        "Algebraïsch / Exact"
       ],
       "group_title": "Spots",
       "intro_text": "We kiezen d = 10. Er is een waarde van x waarvoor E maximaal is.",
@@ -331,8 +334,8 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "afstand"
+        "Cirkel",
+        "Afstand"
       ],
       "group_title": "Spots",
       "intro_text": "figuur 3\n40\nd 40 - d\nS S\n25\nP\nDe totale verlichtingssterkte E totaal in een punt op het werkoppervlak is de\nsom van de waargenomen verlichtingssterktes in dat punt van beide\nspots.\nHet deel van het werkoppervlak tussen de spots wordt voldoende\ngelijkmatig belicht als de laagste waarde van E totaal in dat deel minstens\n80% van de hoogste waarde van E totaal bedraagt.",
@@ -380,9 +383,8 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "middelpunt",
-        "straal"
+        "Uitwerkbijlage",
+        "Bewijzen & Afleiden"
       ],
       "group_title": "Buiten en binnen de cirkel",
       "intro_text": "Gegeven is een cirkel c met middelpunt M en straal 1.\nBuiten de cirkel liggen punten P en Q zo dat M niet op de lijn door P en Q\nligt. Op lijnstuk MP ligt binnen de cirkel het punt P' zo dat MP' MP ⋅ =. 1\nOp lijnstuk MQ ligt binnen de cirkel het punt Q' zo dat MQ' MQ ⋅ =. 1\nIn figuur 1 zijn de punten P en Q met de bijbehorende punten P' en Q'\ngetekend. Deze figuur staat ook op de uitwerkbijlage.\nfiguur 1\nP\nc\nP'\nM\nQ'\nQ\nDe driehoeken MP'Q' en MQP zijn gelijkvormig.",
@@ -425,8 +427,8 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "lijnstuk"
+        "Uitwerkbijlage",
+        "Bewijzen & Afleiden"
       ],
       "group_title": "Buiten en binnen de cirkel",
       "intro_text": "figuur 2\nB\nA\nA'\nM\nc l\nOp l ligt het punt A zo dat lijnstuk MA loodrecht op l staat.\nOp lijnstuk MA ligt het punt A' zo dat MA' MA ⋅ =. 1\nFiguur 2 staat ook op de uitwerkbijlage.\nIn figuur 2 is ook een punt B op l getekend.\nOp lijnstuk MB ligt het punt B' zo dat MB' MB ⋅ =. 1",
@@ -469,8 +471,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Bewijzen & Afleiden",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Getransformeerde grafiek",
       "intro_text": "De functies f en g worden gegeven door:\n e 2 \nf x ( ) = ln( x 2 + 1) en g x ( ) = ln  \n x 2 + 1 \n \nDe grafieken van f en g staan in figuur 1. Ze snijden elkaar in de punten\nS en T.\nfiguur 1\ny l\nf\nA\nS T\nP\nO x\nB\ng\nLijn l met vergelijking x = p snijdt de grafiek van f in punt A en de grafiek\nvan g in punt B. Het punt op lijn l met y-coördinaat 1 noemen we P. In\nfiguur 1 is de situatie weergegeven waarbij l rechts van T ligt.",
@@ -513,8 +516,8 @@
       "subject": "Wiskunde B",
       "topic": "Integraalrekening",
       "subtopics": [
-        "inhoud",
-        "omwentelingslichaam"
+        "Berekenen",
+        "Integraal & Oppervlakte"
       ],
       "group_title": "Getransformeerde grafiek",
       "intro_text": "In figuur 2 is het gebied rechts van de y-as dat wordt ingesloten door de\ngrafieken van f en g en de y-as, grijsgemaakt.\nfiguur 2\ny\nf\nS T\nO x\ng\nDit gebied wordt gewenteld om de y-as.",
@@ -562,9 +565,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "grafiek",
-        "snijpunt",
-        "verschuiving"
+        "Bewijzen & Afleiden",
+        "Raaklijn & Helling"
       ],
       "group_title": "Getransformeerde grafiek",
       "intro_text": "De grafiek van f wordt 2 naar rechts verschoven. In figuur 3 staan de\ngrafiek van f en de verschoven grafiek.\nfiguur 3\ny\nf\nO x\nHet lijkt of deze grafieken elkaar loodrecht snijden. Dit is zo als in het\nsnijpunt van de grafieken het product van de richtingscoëfficiënten van de\nraaklijnen aan deze grafieken gelijk is aan –1.",
@@ -627,8 +629,10 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "cos",
-        "periode"
+        "Grafiek tekenen",
+        "Grafiek aflezen",
+        "Berekenen",
+        "Tekenen & Construeren"
       ],
       "group_title": "Droogligtijd",
       "intro_text": "In de Waddenzee varieert de waterhoogte in de loop van de tijd. Eb en\nvloed wisselen elkaar voortdurend af in een getijdencyclus met een\nperiode van ongeveer 745 minuten. De waterhoogte in het oostelijke deel\nvan de Waddenzee kan worden benaderd met de formule:\nh = 125cos ( 2 π t )\n745\nHierbij is h de waterhoogte in cm ten opzichte van NAP (Normaal\nAmsterdams Peil) en is t de tijd in minuten. Tijdstip t = 0 komt overeen\nmet een moment waarop h = 125.\nIn het oostelijk deel van de Waddenzee liggen verschillende zandbanken\ndie gedurende een deel van een getijdencyclus droog komen te liggen.\nDe droogligtijd D is het aantal minuten per getijdencyclus dat een\nzandbank niet geheel onder water ligt. De droogligtijd hangt af van de\nhoogte van de zandbank: de hoogte van het hoogste punt van de\nzandbank ten opzichte van NAP.\nIn het oostelijk deel van de Waddenzee bevindt zich een zandbank met\neen hoogte van 40 cm boven NAP.\nIn figuur 1 is de grafiek van de waterhoogte h getekend. Tevens is de\nhoogte van deze zandbank weergegeven. Gedurende één periode zijn er\ntwee tijdstippen waarop de waterhoogte h gelijk is aan de hoogte van de\nzandbank. We noemen deze tijdstippen 1t en 2t. Het verschil tussen\n2t en 1t is de droogligtijd D.\nfiguur 1\nh\n125\n40 droogligtijd D\nO t1 745 ___ t2 745 t\n2\n-125",
@@ -676,7 +680,7 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "cos"
+        "Bewijzen & Afleiden"
       ],
       "group_title": "Droogligtijd",
       "intro_text": "Met z duiden we de hoogte in cm van de zandbank aan, ten opzichte\nvan NAP. Er geldt dan:\nz = 125cos ( π - π D )\n745",
@@ -722,7 +726,11 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "grafiek"
+        "Grafiek tekenen",
+        "Grafiek aflezen",
+        "Berekenen",
+        "Tekenen & Construeren",
+        "Raaklijn & Helling"
       ],
       "group_title": "Droogligtijd",
       "intro_text": "In figuur 2 is de grafiek van z getekend voor waarden van D\ntussen 0 en 745.\nOok kan een grafiek van het verband tussen D en z worden getekend\nwaarbij z op de horizontale as en D op de verticale as wordt gekozen. Zie\nfiguur 3.\nfiguur 2 figuur 3 figuur 4\nz D D\n125 745 745\nO 745 D\n-125\n372,5 372,5\n-125 O 125 z -125 O 125 z\nIn onderzoeksrapporten wordt, in plaats van de formule die bij figuur 3\nhoort, ook wel de volgende derdegraads formule gebruikt:\nD = 8 10 ⋅ - 5 z 3 + 1,7 z + 372,5\nDe bijbehorende grafiek staat in figuur 4.\nDe grafieken in figuren 3 en 4 lijken op elkaar. Zo verschillen de hellingen\nvan beide grafieken in het punt (0; 372,5) niet veel.\nDe helling in een punt op de grafiek van figuur 3 kan worden berekend\nmet behulp van de helling in het overeenkomstige punt in figuur 2: er geldt\ndat het product van deze twee hellingen gelijk is aan 1.",
@@ -776,8 +784,8 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "hoek tussen"
+        "Uitwerkbijlage",
+        "Bewijzen & Afleiden"
       ],
       "group_title": "Driehoek, cirkel en koordenvierhoek",
       "intro_text": "Gegeven is driehoek ABC. Verder is gegeven een cirkel, zo dat\n- de cirkel zijde AB in punt D raakt;\n- de cirkel zijde BC in twee punten E en F snijdt;\n- zijde DE evenwijdig aan zijde AC is.\nZie de figuur, die ook op de uitwerkbijlage staat.\nfiguur\nC\nF\nE\nA D B",

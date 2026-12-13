@@ -18,9 +18,9 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "middelpunt",
-        "coördinaten"
+        "Berekenen",
+        "Cirkel",
+        "Middelpunt"
       ],
       "group_title": "Een punt en een lijn",
       "intro_text": "Gegeven is het punt P(7, 24) en de lijn k met vergelijking 3 x - 4 y = 0.\nDe cirkel c heeft middelpunt O en gaat door punt P. Cirkel c snijdt lijn k\nrechts van de y-as in het punt S. In figuur 1 is deze situatie weergegeven.\nfiguur 1",
@@ -68,9 +68,8 @@
       "subject": "Wiskunde B",
       "topic": "Vectoren",
       "subtopics": [
-        "vector",
-        "richtingsvector",
-        "loodrecht"
+        "Berekenen",
+        "Algebraïsch / Exact"
       ],
       "group_title": "Een punt en een lijn",
       "intro_text": "Het punt A ligt op lijn k met vergelijking 3 x - 4 y = 0. Het punt B is de\nloodrechte projectie van punt A op de y-as. Punt A kan zo worden\ngekozen dat de bissectrice (deellijn) van hoek OAB door punt P(7, 24)\ngaat. In figuur 2 is deze bissectrice gestippeld weergegeven.\nfiguur 2",
@@ -123,9 +122,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "snijpunt"
+        "Berekenen",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Twee snijpunten",
       "intro_text": "De functie f wordt voor 0  x  2 gegeven door:\n3\nf x ( ) = 2ln( ) x + - 1\n2 x\nOp de grafiek van f ligt het punt P met x = 1. De lijn k raakt de grafiek\nP 2\nvan f in P. De lijn m staat loodrecht op lijn k en raakt de grafiek van f in\nhet punt Q. Zie de figuur.\nfiguur",
@@ -183,9 +182,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "snijpunt"
+        "Functie",
+        "Grafiek",
+        "Snijpunt"
       ],
       "group_title": "Twee snijpunten",
       "intro_text": "De functie g wordt gegeven door:\n3\ng x ( ) = 2ln(2 ) x + - 1\n4 x\nHet is mogelijk de grafiek van g te laten ontstaan uit de grafiek van f door\nmiddel van één transformatie.",
@@ -221,8 +220,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "grafiek",
-        "snijpunt"
+        "Berekenen",
+        "Grafiek",
+        "Snijpunt"
       ],
       "group_title": "Twee snijpunten",
       "intro_text": "De grafieken van f en g snijden elkaar in het punt S.",
@@ -268,8 +268,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Berekenen",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Perforatie en oppervlakte",
       "intro_text": "De functie pf wordt gegeven door:\nx - 2 + p\nf ( ) x =\np x - 1\nVoor één waarde van p heeft de grafiek van pf een perforatie.",
@@ -320,9 +321,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "snijpunt"
+        "Berekenen",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Perforatie en oppervlakte",
       "intro_text": "Het functievoorschrift van 0f kan voor x  worden geschreven als: 1\n1\nf 0 ( ) x = 1 -\nx - 1\nIn de figuur is de grafiek hiervan weergegeven.\nfiguur\nHet punt (2, 0) is het snijpunt van de grafiek van 0f met de x-as.\nV is het vlakdeel dat wordt ingesloten door de grafiek van 0f, de x-as en\nde lijn met vergelijking x = 5. Dit vlakdeel is in de figuur grijs gemaakt.",
@@ -365,9 +366,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "bereik"
+        "Berekenen",
+        "Algebraïsch / Exact"
       ],
       "group_title": "Stuiterbal",
       "intro_text": "In deze opgave bekijken we een vereenvoudigd model van de situatie\nwaarin iemand een stuiterbal recht omlaag laat vallen.\nDeze bal zal dan een aantal keer stuiteren. Het moment waarop de bal de\ngrond raakt noemen we stuit. Na elke stuit komt de stuiterbal minder\nhoog dan na de voorgaande stuit.\nDe hoogte van de stuiterbal tussen twee opeenvolgende keren stuiten\nwordt steeds beschreven door een kwadratische functie van de tijd t.\nVanaf het loslaten tot aan de eerste stuit heet de functie h, tussen de 0\neerste en de tweede stuit heet de functie 1h, vervolgens h enzovoorts. 2\nDe grafieken van deze functies zijn delen van parabolen.\nIn deze opgave bekijken we een stuiterbal die wordt losgelaten vanaf een\nhoogte van 1 meter op tijdstip t = 0. De eerste stuit is na 0,45 seconden.\nZie figuur 1.\nfiguur 1\nEr geldt (bij benadering) h t =- 4,9 t 2 +, met t in seconden en 1 h de\n0 ( ) 0\nhoogte in meters.",
@@ -405,7 +405,7 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie"
+        "Functie"
       ],
       "group_title": "Stuiterbal",
       "intro_text": "figuur 2\nIn de figuur hierboven is te zien dat de tijdsduur tussen twee\nopeenvolgende stuiten steeds korter wordt. Deze tijdsduur T is in n\nseconden. We geven deze tijdsduur in seconden aan met T. Zo is n\nT = 0,72 de tijdsduur tussen de eerste en de tweede stuit, T de tijdsduur\n1 2\ntussen de tweede en derde stuit enzovoorts. T loopt van tijdstip K tot 3\ntijdstip L.\nEen formule voor T is: n\nT = 0,9 0,8n × met n . 1\nn",
@@ -468,9 +468,9 @@
       "subject": "Wiskunde B",
       "topic": "Vectoren",
       "subtopics": [
-        "vector",
-        "baan",
-        "snelheidsvector"
+        "Berekenen",
+        "Vector",
+        "Baan"
       ],
       "group_title": "Stuiterbal",
       "intro_text": "Het punt P beweegt volgens de bewegingsvergelijkingen\n x t ( ) = t 2 (2 - t )\n met 0  t  2 en t in seconden.\n y t ( ) = 2 (2 t - t )\n  4 t - 3 t 2 \nDe snelheidsvector op tijdstip t is v = .\n 4 - 4 t \nDe baansnelheid van P is op één tijdstip t minimaal.",
@@ -511,7 +511,8 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "lijnstuk"
+        "Berekenen",
+        "Lijnstuk"
       ],
       "group_title": "Stuiterbal",
       "intro_text": "De baan die P doorloopt is in figuur 1 figuur 1\nweergegeven. De pijl geeft de richting aan waarin\nhet punt de baan doorloopt.\nHet punt Q doorloopt dezelfde baan als punt P.\nQ loopt steeds 1 seconde achter op punt P en\nbeweegt in dezelfde richting als P.\nEr is één tijdstip t waarop de punten P en Q op\ngelijke hoogte liggen. In figuur 1 is deze situatie\nweergegeven.",
@@ -559,9 +560,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "snijpunt",
-        "vermenigvuldiging",
-        "gebroken"
+        "Berekenen",
+        "Raaklijn & Helling"
       ],
       "group_title": "Stuiterbal",
       "intro_text": "De bewegingsvergelijkingen van een ander punt figuur 2\nzijn gegeven door:\n x t ( ) = t 2 (2 - t )\n\n y t ( ) = at (2 - t )\nHierin is a een constante, waarbij a  0.\nPunt A is het punt van de baan waarbij de\nx-coördinaat maximaal is; punt B is het punt van de\nbaan waarbij de y-coördinaat maximaal is.\nEr is een waarde van a waarvoor de\nrichtingscoëfficiënt van de lijn door A en B gelijk is\naan 1 -. In figuur 2 is deze situatie weergegeven.",
@@ -619,9 +619,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "gebroken"
+        "Functie",
+        "Grafiek",
+        "Gebroken"
       ],
       "group_title": "Gebroken gonio",
       "intro_text": "De functie f wordt gegeven door:\n1 + 2sin( ) x\nf x ( ) = voor 0  x  en  x  3\n1 + cos( ) x\nDe lijn met vergelijking y = snijdt de grafiek van f in de punten A, B en 1\nC, met x A  x B  x C. Zie de figuur. Hierin zijn de twee verticale\nasymptoten gestippeld weergegeven.\nfiguur",
@@ -664,8 +664,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "grafiek",
-        "gebroken"
+        "Bewijzen & Afleiden",
+        "Grafiek",
+        "Gebroken"
       ],
       "group_title": "Gebroken gonio",
       "intro_text": "De grafiek van f heeft een top T. Deze ligt onder de x-as. Zie de figuur.\nVoor de x-coördinaat van T geldt: 5cos ( ) 2 x + 8cos( ) x + 3 = 0",
@@ -721,7 +722,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "gebroken"
+        "Berekenen",
+        "Algebraïsch / Exact"
       ],
       "group_title": "Gebroken gonio",
       "intro_text": null,
@@ -772,8 +774,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Grafiek aflezen",
+        "Bewijzen & Afleiden",
+        "Integraal & Oppervlakte"
       ],
       "group_title": "Begrensde inhoud",
       "intro_text": "figuur 1\nDe functie f wordt gegeven door\nf x ( ) = e - x - e - 2 x.\nIn figuur 1 is de grafiek van f weergegeven.\nDe grafiek snijdt de x-as in de oorsprong.\nOok is voor een waarde van p  0 de lijn met\nvergelijking x = p weergegeven.\nWe bekijken het gebied dat wordt begrensd\ndoor de lijn met vergelijking x = p, de x-as en\nde grafiek van f.\nDit gebied is in figuur 1 met grijs weergegeven.\nHet grijze gebied wordt gewenteld om de x-as.\nZo ontstaat een omwentelingslichaam.\nZie figuur 2. figuur 2\nDe inhoud van het omwentelingslichaam\nis L. Hiervoor geldt: p\nL = 1  - - 2 p + 8e - 3 p - 3e - 4 p \np 12 π 1 6e",
@@ -832,7 +835,8 @@
       "subject": "Wiskunde B",
       "topic": "Integraalrekening",
       "subtopics": [
-        "inhoud"
+        "Berekenen",
+        "Inhoud"
       ],
       "group_title": "Begrensde inhoud",
       "intro_text": "Als p onbegrensd toeneemt, nadert L tot p\neen limietwaarde L. Er is een waarde van p\nwaarvoor L gelijk is aan de helft van de p\nlimietwaarde L.",

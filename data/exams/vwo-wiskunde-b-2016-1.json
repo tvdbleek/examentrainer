@@ -18,9 +18,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "domein"
+        "Grafiek aflezen",
+        "Berekenen"
       ],
       "group_title": "Kettinglijn",
       "intro_text": "De functie f is gegeven door figuur 1\n1 1 x - 1 x 1\nf x ( ) = e 2 + 2e 2 + 1. y\n2 2\nIn figuur 1 is de grafiek van f, een\nzogenaamde kettinglijn, op het\ndomein [0,6] getekend. f\nPunt T is het laagste punt van de\ngrafiek en punt A is het\ngemeenschappelijke punt van de\ngrafiek met de y-as. A\nT\nDe x-coördinaat van T is\nongeveer 1,4.\nO 6 x",
@@ -68,9 +67,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "domein"
+        "Functie",
+        "Grafiek",
+        "Domein"
       ],
       "group_title": "Kettinglijn",
       "intro_text": "Aan twee verticale palen met figuur 2\nbevestigingspunten A en B is een y B\nflexibele, niet elastische kabel\nopgehangen. Door het eigen\ngewicht hangt de kabel in de\nvorm van een kettinglijn.\nIn figuur 2 is deze situatie in een\nassenstelsel getekend. De x-as\nvalt samen met de grond.\nDe getekende kettinglijn is de A\ngrafiek van de functie f op het\ndomein [0,6].\nDe kabel schiet los bij punt A. O 6 x",
@@ -124,7 +123,8 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "parabool"
+        "Berekenen",
+        "Parabool"
       ],
       "group_title": "Kettinglijn",
       "intro_text": null,
@@ -180,9 +180,9 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "middelpunt",
-        "straal"
+        "Bewijzen & Afleiden",
+        "Goniometrie & Cirkels",
+        "Ruimtemeetkunde & Vectoren"
       ],
       "group_title": "Automotor",
       "intro_text": "In een automotor wordt de op- en figuur 1\nneergaande beweging van een cilinder cilinder\nzuiger via een drijfstang omgezet\nin een draaiende beweging. In B B\nfiguur 1 zijn twee standen\ngetekend. In de eerste stand D\nzuiger\nbeweegt de zuiger omlaag en in\nde tweede stand omhoog. D\nIn figuur 2 zijn vier standen\nschematisch getekend. A is een\nvast punt, D beweegt verticaal drijfstang\nover AB en C draait over een\ncirkel met straal 1 en middelpunt C\nA waarbij CD een vaste lengte 4\nheeft. A A\nDe grootte van hoek CAD (in C\nradialen) noemen we α. Punt E is\nde loodrechte projectie van C op\nlijn AD.\nfiguur 2\nB B B B D\nD D\nO D O O O\n4\nE C\nC α E E C\nA\n1 α A A\nA α\nC E\nPunt D beweegt op en neer tussen zijn hoogste punt B ( α = 0 en α = π ) 2\nen zijn laagste punt O (α = π).\nDe afstand van D tot B noemen we s.\ns hangt af van α. Er geldt: s = 5 - cos( α) - 16 - sin 2 (α), met 0 ≤α ≤π. 2",
@@ -234,8 +234,7 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "sin",
-        "cos"
+        "Berekenen"
       ],
       "group_title": "Automotor",
       "intro_text": "Om te onderzoeken of de formule z = - 1 cos( α) + 1 sin 2 (α) een goede\n8\nbenadering voor s geeft, wordt het maximale verschil tussen s en z\nberekend.",
@@ -276,7 +275,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "bereik"
+        "Berekenen",
+        "Raaklijn & Helling"
       ],
       "group_title": "Automotor",
       "intro_text": "Zowel in B als in O is de snelheid van de zuiger gelijk aan 0. Tijdens de\nbeweging wordt voor een waarde van α, met 0 < α < π, de maximale\nzuigersnelheid bereikt.",
@@ -317,9 +317,8 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "middelpunt",
-        "straal"
+        "Uitwerkbijlage",
+        "Bewijzen & Afleiden"
       ],
       "group_title": "Omgeschreven cirkel",
       "intro_text": "Punt M is het middelpunt van de figuur 1\nomgeschreven cirkel van de C\nscherphoekige driehoek ABC. Op\ndeze cirkel ligt punt D zo dat\nstraal MD zijde AB in punt E\nloodrecht snijdt. Zie figuur 1.\nDeze figuur staat ook op de M\nuitwerkbijlage.\nA E B",
@@ -367,8 +366,9 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "middelpunt"
+        "Uitwerkbijlage",
+        "Lijnen tekenen",
+        "Tekenen & Construeren"
       ],
       "group_title": "Omgeschreven cirkel",
       "intro_text": "D\nIn figuur 2 is de omgeschreven figuur 2\ncirkel getekend van een andere\ndriehoek ABC. Op deze cirkel met\nmiddelpunt M liggen de punten H,\nD en Z.\nVoor driehoek ABC geldt: M\n- D ligt zodanig op de cirkel dat\nMD loodrecht staat op AB;\n- H is het snijpunt van het\nverlengde van de hoogtelijn\nvanuit C met de cirkel; H\n- Z is het snijpunt van de lijn\ndoor C en het snijpunt E van D Z\nMD en AB met de cirkel.",
@@ -416,9 +416,8 @@
       "subject": "Wiskunde B",
       "topic": "Differentiaalrekening",
       "subtopics": [
-        "afgeleide",
-        "raaklijn",
-        "helling"
+        "Berekenen",
+        "Raaklijn & Helling"
       ],
       "group_title": "Raaklijnen aan twee parabolen",
       "intro_text": "Gegeven zijn de twee parabolen met vergelijkingen y = x 2 + 3 en\ny = - x 2 -. 1\nEr zijn twee lijnen die aan beide parabolen raken. Deze twee raaklijnen\nsnijden elkaar in het punt dat midden tussen de toppen van de beide\nparabolen ligt. Zie de figuur.\nfiguur\ny\nx",
@@ -471,9 +470,8 @@
       "subject": "Wiskunde B",
       "topic": "Integraalrekening",
       "subtopics": [
-        "integraal",
-        "primitieve",
-        "inhoud"
+        "Berekenen",
+        "Integraal & Oppervlakte"
       ],
       "group_title": "Vierkant bij een grafiek",
       "intro_text": "16\nDe functie f is gegeven door f x ( ) =. figuur 1\nx\nVan vierkant ABCD liggen de hoekpunten A en B y\nop de x-as en het hoekpunt D op de grafiek van f. D C\nZie figuur 1.\nDe x-coördinaten van A en B noemen we\nrespectievelijk a en b, met 0 < a < b. De\nf\n16\ncoördinaten van D zijn dan (, a ).\na O A B x\nVoor a = ontstaat het vierkant met zijde 16. 1\nV is het deel van dit vierkant dat zich boven de grafiek bevindt.\nVlakdeel V wordt gewenteld om de x-as.",
@@ -521,7 +519,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "grafiek"
+        "Berekenen",
+        "Grafiek"
       ],
       "group_title": "Vierkant bij een grafiek",
       "intro_text": "In figuur 2 zijn enkele mogelijke situaties voor vierkant ABCD getekend.\nfiguur 2\ny y y\nD C\nD C\nf f D C f\nO A B x O A B x O A B x\nb = 13,31 b = 12,53 b = 15,06\nBij de getekende situaties is de afstand van punt B tot de oorsprong\naangegeven. Deze afstand b hangt af van a, de x-coördinaat van A. Als a\nvanaf 0 toeneemt, neemt b eerst af en vervolgens weer toe. Er is dus een\nwaarde van a waarvoor b minimaal is.",
@@ -576,8 +575,7 @@
       "subject": "Wiskunde B",
       "topic": "Goniometrie",
       "subtopics": [
-        "sin",
-        "cos"
+        "Berekenen"
       ],
       "group_title": "Snelheid op een baan",
       "intro_text": "Voor 0 ≤≤ t π is de baan van het punt P gegeven door de volgende\nbewegingsvergelijkingen:\n x t ( ) = sin(2 ) t + sin( ) t\n\n y t ( ) = cos( ) t\nIn de figuur is de baan van P weergegeven.\nfiguur\ny\nA\n1\nO x\nB\nC -1\nOp t = 0 bevindt P zich in het hoogste punt A (0,1) van de baan.\nOp t = π bevindt P zich in het laagste punt C (0, - 1) van de baan.\nTussen t = 0 en t = π snijdt de baan de y -as één keer in het punt B.\n2 2\n d x   d y \nDe snelheid van P op tijdstip t is   +  .\n d t   d t ",
@@ -636,9 +634,8 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "middelpunt",
-        "lijnstuk"
+        "Uitwerkbijlage",
+        "Bewijzen & Afleiden"
       ],
       "group_title": "Driehoek met dubbele hoek",
       "intro_text": "Gegeven is een driehoek ABC, waarbij hoek B twee keer zo groot is als\nhoek C. Het middelpunt M van de omgeschreven cirkel van driehoek ABC\nligt binnen deze driehoek. Middellijn AE snijdt zijde BC in punt D.\nZie figuur 1.\nFiguur 1 staat ook op de uitwerkbijlage.\nfiguur 1\nC\nE\nγ\nD\nM\n2γ\nB\nA",
@@ -686,7 +683,8 @@
       "subject": "Wiskunde B",
       "topic": "Differentiaalrekening",
       "subtopics": [
-        "raaklijn"
+        "Uitwerkbijlage",
+        "Bewijzen & Afleiden"
       ],
       "group_title": "Driehoek met dubbele hoek",
       "intro_text": "figuur 2\nl\nC\nγ\nα\nF\nβ\n2γ\nB\nA",
@@ -739,8 +737,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Grafiek aflezen",
+        "Bewijzen & Afleiden"
       ],
       "group_title": "De kromme van Agnesi",
       "intro_text": "1\nDe functie f is gegeven door f x ( ) =.\nx 2 + 1\nDe grafiek van deze functie is onder andere bestudeerd door de Italiaanse\nwiskundige Maria Agnesi (1718-1799).\nIn figuur 1 is de grafiek van f weergegeven. De top van de grafiek is\n(0,1). Ook is voor een zekere waarde van p, met 0 < p < 1, de lijn met\n2\nvergelijking y = p weergegeven. Deze lijn snijdt de grafiek van f in twee\npunten A en B.\nfiguur 1\ny\nf\nA B y = p\nO x\nDe lengte van lijnstuk AB is 2 1 p -. 1",
@@ -783,9 +781,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "grafiek",
-        "transformatie",
-        "vermenigvuldiging"
+        "Bewijzen & Afleiden",
+        "Grafiek",
+        "Transformatie"
       ],
       "group_title": "De kromme van Agnesi",
       "intro_text": "In figuur 2 zijn opnieuw de grafiek van f en de lijn met vergelijking y = p,\nmet 0 < p < 1, weergegeven. Ook is de lijn met vergelijking y = - 1 p\n2\nweergegeven. Deze lijn snijdt de grafiek van f in twee punten C en D.\nfiguur 2\ny\nC D y = 1 – p\nf\nA B y = p\nO x\nEr geldt: AB CD ⋅ = 4",
@@ -828,8 +826,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "bereik"
+        "Functie",
+        "Bereik"
       ],
       "group_title": "De kromme van Agnesi",
       "intro_text": null,

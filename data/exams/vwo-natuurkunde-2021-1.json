@@ -18,7 +18,7 @@
       "subject": "Natuurkunde",
       "topic": "Straling & Materie",
       "subtopics": [
-        "straling"
+        "Straling"
       ],
       "group_title": "ESA. De kosmische achtergrondstraling",
       "intro_text": "wordt nu waargenomen als microgolfstraling.\nDe opnamen voor de kaart van figuur 1 kunnen vanwege de\naardatmosfeer niet vanaf het aardoppervlak gemaakt zijn.",
@@ -52,9 +52,8 @@
       "subject": "Natuurkunde",
       "topic": "Astrofysica",
       "subtopics": [
-        "zon",
-        "planck",
-        "omlooptijd"
+        "Berekenen",
+        "Astrofysica & Quantum"
       ],
       "group_title": "ESA. De kosmische achtergrondstraling",
       "intro_text": "De Planck-satelliet draait rondjes om de zon. Hij heeft zijn metingen\nverricht vanuit een speciaal punt in de ruimte: het Lagrangepunt L2. Het\nLagrangepunt L2 ligt in het verlengde van de verbindingslijn van de zon\nnaar de aarde en in dit punt is de omlooptijd van de satelliet gelijk aan die\nvan de aarde. Zie figuur 2.\nfiguur 2\nVW-1023-a-o\nThijs voert een modelstudie uit om te bepalen op welke afstand van de\naarde het Lagrangepunt L2 zich bevindt. In zijn model is de x-as de\nverbindingslijn van de zon naar de aarde. Thijs beperkt zich in zijn\nonderzoek tot het gebied op de x-as waarvoor geldt dat de afstand x tot\nhet middelpunt van de aarde kleiner is dan 2,0 10 m × 9\nen groter dan of\ngelijk aan de straal van de aarde. Zie figuur 3. Deze figuur is niet op\nschaal. In zijn model definieert Thijs de richting naar rechts in de figuur\nals positief. Hoewel het Lagrangepunt L2 rechts van de aarde ligt, bekijkt\nThijs dus ook wat er gebeurt bij negatieve waarden van x.\nfiguur 3\nThijs berekent met zijn model hoe de gravitatieversnelling ten gevolge van\nde zon, a g, zon, en die ten gevolge van de aarde, a g, aarde, afhangen van x\n(zie figuur 4).\nfiguur 4\nThijs heeft ervoor gezorgd dat zijn model zo goed mogelijk aan de\nwerkelijkheid voldoet.",
@@ -93,7 +92,8 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "versnelling"
+        "Verklaren & Uitleggen",
+        "Versnelling"
       ],
       "group_title": "ESA. De kosmische achtergrondstraling",
       "intro_text": null,
@@ -137,9 +137,9 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "snelheid",
-        "versnelling",
-        "baan"
+        "Snelheid",
+        "Versnelling",
+        "Baan"
       ],
       "group_title": "ESA. De kosmische achtergrondstraling",
       "intro_text": "figuur 5\nVW-1023-a-o\nAls een voorwerp een cirkelbeweging om een hemellichaam beschrijft,\ngeldt de volgende formule:\nT =r 2 (1)\na\nHierin is:\n- T de omlooptijd om het hemellichaam in s\n- r de baanstraal in m\n- a de grootte van de gravitatieversnelling ten gevolge van het\nhemellichaam in m s- 2",
@@ -185,9 +185,9 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "kracht",
-        "versnelling",
-        "baan"
+        "Astrofysica & Quantum",
+        "Kracht",
+        "Versnelling"
       ],
       "group_title": "ESA. De kosmische achtergrondstraling",
       "intro_text": "De Planck-satelliet in het Lagrangepunt L2 ondervindt zowel een\ngravitatiekracht van de zon als een gravitatiekracht van de aarde. Als\ngevolg daarvan luidt de formule voor de omlooptijd van de satelliet als\nvolgt:\nr\nT = 2 (2)\na g, res\nHierin is:\n- T de omlooptijd om de zon in s\n- r de baanstraal in m\n- a g, res de grootte van de gravitatieversnelling ten gevolge van de\nresulterende gravitatiekracht in m s- 2\nDe baanstraal van de Planck-satelliet in het Lagrangepunt L2 is groter dan\nde baanstraal van de aarde. Toch is de omlooptijd T van de Planck-\nsatelliet gelijk aan die van de aarde.",
@@ -223,8 +223,8 @@
       "subject": "Natuurkunde",
       "topic": "Astrofysica",
       "subtopics": [
-        "zon",
-        "omlooptijd"
+        "Uitwerkbijlage",
+        "Berekenen"
       ],
       "group_title": "ESA. De kosmische achtergrondstraling",
       "intro_text": "Om te bepalen op welke afstand van de aarde het Lagrangepunt L2 zich\nbevindt, berekent Thijs met zijn model bij verschillende waarden van x de\nomlooptijd T om de zon van een voorwerp dat zich bevindt op de\nverbindingslijn van de zon naar de aarde. Hij beperkt zich tot alleen de\npositieve waarden van x. Zijn resultaten zijn weergegeven in figuur 6.\nFiguur 6 staat ook op de uitwerkbijlage.\nVW-1023-a-o\nfiguur 6\nT zon is de berekende omlooptijd als alleen de zon aanwezig zou zijn.\nT zon + aarde is de berekende omlooptijd als er rekening wordt gehouden met\nde aanwezigheid van zowel de zon als de aarde.",
@@ -267,9 +267,9 @@
       "subject": "Natuurkunde",
       "topic": "Astrofysica",
       "subtopics": [
-        "planck",
-        "wien",
-        "temperatuur"
+        "Astrofysica & Quantum",
+        "Planck",
+        "Wien"
       ],
       "group_title": "ESA. De kosmische achtergrondstraling",
       "intro_text": "De Planck-satelliet verrichtte metingen vanuit het Lagrangepunt L2. In\nfiguur 7 staat de stralingskromme van de kosmische achtergrondstraling\ndie de satelliet heeft gemeten.\nfiguur 7\nDe temperatuur van de kosmische achtergrondstraling is gedefinieerd als\nde temperatuur van een voorwerp met de stralingskromme van figuur 7.",
@@ -312,9 +312,9 @@
       "subject": "Natuurkunde",
       "topic": "Trillingen & Golven",
       "subtopics": [
-        "trilling",
-        "frequentie",
-        "golflengte"
+        "Verklaren & Uitleggen",
+        "Argumentatie & Redeneren",
+        "Optica & Golven"
       ],
       "group_title": "Cirkelgolf",
       "intro_text": "Roland en Arno bouwen de opstelling zoals figuur 1\nschematisch weergegeven in figuur 1. In deze\nopstelling is een toongenerator verbonden met een\ntrillingsapparaat. Aan het trillingsapparaat is een\ncirkelvormige metalen lus gekoppeld. Deze lus\nheeft een diameter van 24,5 cm.\nBij bepaalde ingestelde frequenties op de\ntoongenerator ontstaat er een staande golf in de\ncirkelvormige lus. In figuur 2 is een voorbeeld van\nzo’n staande golf te zien.\nfiguur 2\nDe plek waar de lus aan het trillingsapparaat bevestigd is, mag\nbeschouwd worden als een knoop.\nRoland en Arno trekken op basis van figuur 2 de conclusie dat de\ngolfsnelheid in de lus niet overal gelijk kan zijn.",
@@ -353,9 +353,9 @@
       "subject": "Natuurkunde",
       "topic": "Trillingen & Golven",
       "subtopics": [
-        "frequentie",
-        "golflengte",
-        "staand"
+        "Optica & Golven",
+        "Frequentie",
+        "Golflengte"
       ],
       "group_title": "Cirkelgolf",
       "intro_text": "Op het moment dat de foto van figuur 2 gemaakt werd, stond de\ntoongenerator ingesteld op 69 Hz.",
@@ -401,9 +401,8 @@
       "subject": "Natuurkunde",
       "topic": "Trillingen & Golven",
       "subtopics": [
-        "trilling",
-        "staand",
-        "interferentie"
+        "Verklaren & Uitleggen",
+        "Optica & Golven"
       ],
       "group_title": "Cirkelgolf",
       "intro_text": "figuur 3 figuur 4\naantal buiken f (Hz)\n3 19\n5 69\n1,6 10 × 2\n7\n2,6 10 × 2\n9\n3,8 10 × 2\n11\nHet valt Roland en Arno op dat er alleen staande golven met een oneven\naantal buiken in de lus ontstaan. In het bovenste punt van de lus ontstaat\ndus altijd een buik.\nIn de lus beweegt een golf in de richting van de wijzers van de klok en\neen golf in de tegengestelde richting. Dit is schematisch weergegeven in\nfiguur 4.\nDeze twee lopende golven interfereren met elkaar. Op plaatsen met\nconstructieve interferentie ontstaan buiken en op plaatsen met\ndestructieve interferentie ontstaan knopen.",
@@ -447,8 +446,10 @@
       "subject": "Natuurkunde",
       "topic": "Trillingen & Golven",
       "subtopics": [
-        "trilling",
-        "frequentie"
+        "Berekenen",
+        "Bewijzen & Afleiden",
+        "Argumentatie & Redeneren",
+        "Optica & Golven"
       ],
       "group_title": "Cirkelgolf",
       "intro_text": "Roland en Arno gaan op zoek naar het verband tussen de frequentie van\nhet trillingsapparaat en het aantal buiken dat in de lus ontstaat. Uit de\nmeetresultaten in figuur 3 trekken ze de conclusie dat er onmogelijk\nsprake kan zijn van een recht evenredig verband.",
@@ -489,7 +490,8 @@
       "subject": "Natuurkunde",
       "topic": "Straling & Materie",
       "subtopics": [
-        "drachten"
+        "Optica & Golven",
+        "Drachten"
       ],
       "group_title": "Cirkelgolf",
       "intro_text": "Via een trial-and-errormethode komen Roland en Arno tot het volgende\nverband tussen de frequentie en het aantal buiken in de lus:\nf = cn 2 (1)\nHierin is:\n- f de frequentie in Hz\n- c een constante\n- n het aantal buiken in de lus\nVW-1023-a-o\nIn de grafiek van figuur 5 staan de meetresultaten uit figuur 3 grafisch\nweergegeven na een coördinatentransformatie. Het bijschrift bij beide\nassen is nog niet gegeven.\nfiguur 5",
@@ -542,8 +544,9 @@
       "subject": "Natuurkunde",
       "topic": "Straling & Materie",
       "subtopics": [
-        "alfa",
-        "drachten"
+        "Verklaren & Uitleggen",
+        "Alfa",
+        "Drachten"
       ],
       "group_title": "Cirkelgolf",
       "intro_text": "Roland en Arno vragen zich af of de constante c wel in drie significante\ncijfers mag worden opgegeven. Roland denkt dat de waarde moet worden\nopgegeven in één significant cijfer omdat het aantal buiken ook in één\nsignificant cijfer is opgegeven. Arno denkt dat met de gebruikte methode\nde waarde in drie significante cijfers kan worden opgegeven, hoewel de\nfrequenties in twee significante cijfers zijn bepaald.",
@@ -584,9 +587,8 @@
       "subject": "Natuurkunde",
       "topic": "Straling & Materie",
       "subtopics": [
-        "straling",
-        "kern",
-        "alfa"
+        "Bewijzen & Afleiden",
+        "Krachten & Beweging"
       ],
       "group_title": "Alfanuclidetherapie",
       "intro_text": "In de nuclidetherapie worden tumoren figuur 1\nvan binnen in het lichaam bestraald met\nbehulp van instabiele atoomkernen. Deze\natoomkernen kunnen alfa- of bètastralers\nzijn.\nDoor de instabiele atoomkernen te\nkoppelen aan een zogenaamde dragerstof,\neen stof die zich specifiek aan de tumor\nkan hechten, kan een heel gerichte\nbestraling worden bereikt. Zie figuur 1.\nBij het afremmen van de alfa- of\nbètadeeltjes tijdens hun weg door het\ntumorweefsel, komt energie vrij. Wanneer\ndeze energie plaatselijk groot genoeg is,\nzal dat leiden tot het afsterven van\ntumorcellen.\nDe hoeveelheid energie die een ioniserend deeltje per eenheid van\nweglengte afgeeft aan de omringende materie wordt de LET-waarde\ngenoemd. LET staat voor ‘lineaire energie-overdracht’ en is gedefinieerd\nvolgens:\n=- E d\nLET -waarde (1)\nd x\nHierin is:\n- E de energie in keV\n- x de weglengte in μm\nDe LET-waarde kan ook geïnterpreteerd worden als de ‘stopkracht’ die\nwerkt op het deeltje. De eenheid van LET-waarde is keV μm-1.",
@@ -624,8 +626,8 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "snelheid",
-        "energie"
+        "Snelheid",
+        "Energie"
       ],
       "group_title": "Alfanuclidetherapie",
       "intro_text": "figuur 2\nIn figuur 2 is te zien dat de LET-waarde een maximum heeft. Voordat dit\nmaximum bereikt wordt, geldt voor een alfadeeltje: hoe lager de snelheid,\nhoe hoger de LET-waarde.",
@@ -663,9 +665,8 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "snelheid",
-        "energie",
-        "kinetisch"
+        "Verklaren & Uitleggen",
+        "Krachten & Beweging"
       ],
       "group_title": "Alfanuclidetherapie",
       "intro_text": "De alfadeeltjes van alfastraler I hebben bij binnenkomst een hogere LET-\nwaarde dan de alfadeeltjes van alfastraler II. Alfadeeltjes van alfastraler I\nkomen dus met een lagere kinetische energie het water in dan\nalfadeeltjes van alfastraler II.",
@@ -711,9 +712,9 @@
       "subject": "Natuurkunde",
       "topic": "Straling & Materie",
       "subtopics": [
-        "straling",
-        "kern",
-        "alfa"
+        "Verklaren & Uitleggen",
+        "Straling",
+        "Kern"
       ],
       "group_title": "Alfanuclidetherapie",
       "intro_text": "figuur 3",
@@ -751,9 +752,9 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "energie",
-        "kinetisch",
-        "impuls"
+        "Bewijzen & Afleiden",
+        "Krachten & Beweging",
+        "Zenuwstelsel & Hormonen"
       ],
       "group_title": "Alfanuclidetherapie",
       "intro_text": "De grootte van de terugslag is recht evenredig met de grootte van de\nimpuls van het uitgezonden deeltje.\nVoor de impuls van een deeltje geldt:\np = 2 E m (2)\nk\nHierin is:\n- p de impuls in kg m s -1\n- Ek de kinetische energie in J\n- m de massa in kg",
@@ -804,9 +805,8 @@
       "subject": "Natuurkunde",
       "topic": "Straling & Materie",
       "subtopics": [
-        "verval",
-        "activiteit",
-        "alfa"
+        "Berekenen",
+        "Straling & Kernfysica"
       ],
       "group_title": "Alfanuclidetherapie",
       "intro_text": "figuur 4\nEr zijn tests uitgevoerd met polymeersomen die bij inbreng in het lichaam\nelk een hoeveelheid Actinium-225 bevatten met een activiteit van\n0,10 kBq.",
@@ -854,9 +854,9 @@
       "subject": "Natuurkunde",
       "topic": "Straling & Materie",
       "subtopics": [
-        "verval",
-        "kern",
-        "alfa"
+        "Berekenen",
+        "Verval",
+        "Kern"
       ],
       "group_title": "Alfanuclidetherapie",
       "intro_text": "figuur 5\nHet dosisequivalent dat de tumor ontvangt, wordt groter doordat de\ndochterkernen van Actinium-225 gevangen blijven in het polymeersoom.",
@@ -904,9 +904,9 @@
       "subject": "Natuurkunde",
       "topic": "Elektriciteit & Magnetisme",
       "subtopics": [
-        "spanning",
-        "stroomsterkte",
-        "weerstand"
+        "Uitwerkbijlage",
+        "Berekenen",
+        "Elektrische Schakeling"
       ],
       "group_title": "Zonnepanelen",
       "intro_text": "Een zonnepaneel bestaat uit figuur 1\neen aantal zonnecellen die in serie\ngeschakeld zijn. Zonnepanelen kunnen\nweer in een grotere schakeling\nopgenomen worden en bijvoorbeeld op\neen dak geplaatst worden. Zie figuur 1.\nFemke en Lotta onderzoeken hoe het\nvermogen dat een zonnecel levert,\nafhangt van de grootte van de\nweerstand die erop is aangesloten. Ze\nleggen één zonnecel in de zon. Op de\nzonnecel schijnt de zon met een\nconstante intensiteit. Ze sluiten een\nvariabele weerstand op de zonnecel\naan en meten dan de stroom door en de\nspanning over de zonnecel. Zie figuur 2.\nZe berekenen het vermogen dat de\nzonnecel levert en zetten hun resultaten\nin een grafiek, zie figuur 3.\nfiguur 2 figuur 3\nBij een spanning van 0,50 V is het vermogen dat de zonnecel levert\nmaximaal. De stroomsterkte is dan 2,7 A.",
@@ -951,9 +951,11 @@
       "subject": "Natuurkunde",
       "topic": "Elektriciteit & Magnetisme",
       "subtopics": [
-        "spanning",
-        "stroomsterkte",
-        "schakeling"
+        "Uitwerkbijlage",
+        "Tekenen & Construeren",
+        "Berekenen",
+        "Bewijzen & Afleiden",
+        "Elektrische Schakeling"
       ],
       "group_title": "Zonnepanelen",
       "intro_text": null,
@@ -984,8 +986,8 @@
       "subject": "Natuurkunde",
       "topic": "Astrofysica",
       "subtopics": [
-        "ster",
-        "zon"
+        "Straling & Kernfysica",
+        "Ster"
       ],
       "group_title": "Zonnepanelen",
       "intro_text": "Een zonnecel is gemaakt van een zogenaamd halfgeleidermateriaal. In\neen halfgeleider kan een elektron slechts in banden van zeer dicht bij\nelkaar gelegen energieniveaus bestaan. Twee van zulke banden zijn de\nvalentieband en de geleidingsband. Daartussen zit bij een halfgeleider\neen energiesprong, de zogeheten bandgap (zie figuur 4). In de\ngrondtoestand is de valentieband volledig bezet met elektronen. De\ngeleidingsband is dan nog niet met elektronen bezet.\nfiguur 4\nEen foton kan één elektron vrijmaken uit het atoomrooster. Dit gebeurt\nalleen als de energie van dat foton groot genoeg is (groter dan de\nbandgap). Het elektron gaat dan van een energieniveau in de\nvalentieband naar een energieniveau in de geleidingsband. Als er\nelektronen in de geleidingsband zitten, wordt het materiaal geleidend en\nkan er een stroom gaan lopen.\nFemke merkt op dat het bovenstaande proces lijkt op het foto-elektrisch\neffect.",
@@ -1024,7 +1026,8 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "energie"
+        "Optica & Golven",
+        "Straling & Kernfysica"
       ],
       "group_title": "Zonnepanelen",
       "intro_text": "materiaal bandgap in eV\nCdTe 1,58\nGe 0,72\nInSb 0,23\nPbSe 0,27\nSi 1,10\nZnS 3,60\nZnSe 2,70\nIn figuur 5 staat voor verschillende materialen de bandgap weergegeven.\nFemke en Lotta gebruiken een zonnecel gemaakt van silicium. Een\nbepaald foton brengt een elektron in de geleidingsband van deze\nzonnecel.",
@@ -1065,9 +1068,9 @@
       "subject": "Natuurkunde",
       "topic": "Astrofysica",
       "subtopics": [
-        "zon",
-        "planck",
-        "omlooptijd"
+        "Uitwerkbijlage",
+        "Straling & Kernfysica",
+        "Evenwicht & Reactiesnelheid"
       ],
       "group_title": "Zonnepanelen",
       "intro_text": "Zonlicht bestaat uit fotonen van verschillende energieën. Fotonen met\nmeer energie dan nodig is om de bandgap te overbruggen, geven het\noverschot van hun energie af in de vorm van warmte. Hiermee daalt het\nrendement van een zonnecel. Om het rendement te verhogen worden\ndunne laagjes van andere halfgeleiders op het silicium aangebracht. Deze\nlaagjes zijn zo dun dat fotonen erdoorheen kunnen gaan.\nOp de uitwerkbijlage staat schematisch een dwarsdoorsnede van een\nzonnecel getekend, met drie dunne laagjes op het silicium. Ieder laagje is\ngemaakt van een ander materiaal uit figuur 5.",

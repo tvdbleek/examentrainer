@@ -18,9 +18,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "snijpunt"
+        "Berekenen",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Twee functies",
       "intro_text": "De functies f en g worden gegeven door f x ( ) = 72 - x 3 en ( ) g x = x x.\nHet snijpunt van de grafieken van f en g is het punt S. Zie figuur 1.\nfiguur 1",
@@ -69,8 +69,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Berekenen",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Twee functies",
       "intro_text": "De lijn k heeft vergelijking y =- 12 x + 88.\nLijn k raakt aan de grafiek van f in het punt P rechts van de y-as.\nHet vlakdeel V wordt ingesloten door de grafiek van f, lijn k en de y-as.\nIn figuur 2 is dit vlakdeel grijs weergegeven.\nfiguur 2",
@@ -123,7 +124,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie"
+        "Bewijzen & Afleiden",
+        "Krachten & Beweging"
       ],
       "group_title": "Cobb-Douglas-productiefunctie",
       "intro_text": "De Cobb-Douglas-productiefunctie is een wiskundig model dat economen\ngebruiken om de productie Y te voorspellen. In dit model hangt de\nproductie af van twee factoren: arbeid en kapitaal.\nMet arbeid L wordt het aantal voltijdbanen van werknemers bedoeld.\nMet kapitaal K wordt in deze opgave het aantal machines bedoeld dat\nbeschikbaar is voor de productie.\nDe formule bij dit model luidt:\nY = A L ×  × K \nHierbij zijn A,  en  constanten die afhangen van het soort bedrijf.\nIemand wil € 1 000 000 per jaar investeren in een nieuw bedrijf.\nVoor een bedrijf in deze sector geldt A = 40, = 0,7 en = 0,3.\nDe kosten per voltijdbaan per jaar bedragen € 50 000 en de kosten per\nmachine per jaar bedragen € 20 000.\nEr geldt dus: 50 000 L + 20 000 K = 1 000 000\nUit deze gegevens is af te leiden dat: Y = 40 × L 0,7 × (50 - 2,5 ) L 0,3",
@@ -159,8 +161,9 @@
       "subject": "Wiskunde B",
       "topic": "Differentiaalrekening",
       "subtopics": [
-        "kettingregel",
-        "productregel"
+        "Berekenen",
+        "Algebraïsch / Exact",
+        "Krachten & Beweging"
       ],
       "group_title": "Cobb-Douglas-productiefunctie",
       "intro_text": "De investeerder wil het volledige bedrag van € 1 000 000 investeren in\narbeid en kapitaal, en wel in zo’n verhouding dat de productie Y maximaal\nis.",
@@ -206,9 +209,8 @@
       "subject": "Wiskunde B",
       "topic": "Vectoren",
       "subtopics": [
-        "vector",
-        "snelheidsvector",
-        "loodrecht"
+        "Bewijzen & Afleiden",
+        "Krachten & Beweging"
       ],
       "group_title": "Cobb-Douglas-productiefunctie",
       "intro_text": "Als  =- 1  dan spreken economen van een constant schaalvoordeel.\nDat wil zeggen dat de inzet van arbeid en kapitaal evenredig is met de\nproductie. Ofwel: als zowel L als K met dezelfde factor g groeit, dan groeit\nook de productie Y = A L ×  × K  met diezelfde factor g.",
@@ -254,9 +256,9 @@
       "subject": "Wiskunde B",
       "topic": "Vectoren",
       "subtopics": [
-        "vector",
-        "baan",
-        "snelheidsvector"
+        "Berekenen",
+        "Vector",
+        "Baan"
       ],
       "group_title": "Loodrecht op de snelheidsvector",
       "intro_text": "De beweging van een punt P wordt gegeven door de volgende\nbewegingsvergelijkingen:\nx t ( ) = sin( ) t\n met 0  t 2π\ny t ( ) = cos( t - 1  )\n 4\nIn figuur 1 is de baan van P weergegeven. figuur 1\nPunt A (0, 1 2) is het snijpunt van de baan\n2\nvan P met de positieve y-as. Er is een positie\nvan punt P waarvoor de afstand tussen de\npunten A en P maximaal is.",
@@ -299,9 +301,8 @@
       "subject": "Wiskunde B",
       "topic": "Vectoren",
       "subtopics": [
-        "vector",
-        "snelheidsvector",
-        "loodrecht"
+        "Bewijzen & Afleiden",
+        "Ruimtemeetkunde & Vectoren"
       ],
       "group_title": "Loodrecht op de snelheidsvector",
       "intro_text": "In figuur 2 is een situatie weergegeven figuur 2\nwaarbij de vector loodrecht staat op de\nsnelheidsvector in punt P.\nHieruit volgt: sin 2  t  = sin 2  t - 1 π \n2\n",
@@ -349,9 +350,9 @@
       "subject": "Wiskunde B",
       "topic": "Vectoren",
       "subtopics": [
-        "vector",
-        "snelheidsvector",
-        "loodrecht"
+        "Berekenen",
+        "Vector",
+        "Snelheidsvector"
       ],
       "group_title": "Loodrecht op de snelheidsvector",
       "intro_text": "Er zijn vier posities van P waarbij een situatie\nzoals in figuur 2 voorkomt.",
@@ -394,8 +395,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Berekenen",
+        "Raaklijn & Helling"
       ],
       "group_title": "Passende parabool",
       "intro_text": "De kwadratische functie f figuur\nwordt gegeven door\nf x ( ) = ax 2 + bx + c.\nDe grafiek van f snijdt de\ny-as in het punt S(0, 2).\nDe raaklijn aan de grafiek van\nf in punt S snijdt de x-as in het\npunt  2 3, 0. \n3\nVerder is gegeven dat de grafiek\nvan f een dalparabool is die de\npositieve x-as raakt.\nZie de figuur.",
@@ -453,9 +454,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "snijpunt"
+        "Bewijzen & Afleiden",
+        "Raaklijn & Helling"
       ],
       "group_title": "Lijnenparen",
       "intro_text": "De lijn k heeft vergelijking y = ax met a  0.\nDe lijn m heeft richtingscoëfficiënt –a en gaat door het punt P(10, 4).\nHet punt S is het snijpunt van de lijnen k en m. Punt S ligt op de grafiek\n2 x\nvan de functie f die wordt gegeven door y = waarbij geldt: x  5\nx - 5\nIn figuur 1 is voor drie waarden van a de situatie weergegeven. De grafiek\nvan f is gestippeld weergegeven.\nfiguur 1\na = 3,7 a = 1,55 a = 0,2",
@@ -503,7 +503,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "grafiek"
+        "Bewijzen & Afleiden",
+        "Grafiek"
       ],
       "group_title": "Lijnenparen",
       "intro_text": null,
@@ -544,9 +545,9 @@
       "subject": "Wiskunde B",
       "topic": "Meetkunde met Coördinaten",
       "subtopics": [
-        "cirkel",
-        "middelpunt",
-        "loodlijn"
+        "Berekenen",
+        "Cirkel",
+        "Middelpunt"
       ],
       "group_title": "Lijnenparen",
       "intro_text": "figuur 2\nHet is voor iedere waarde van a mogelijk\nom een cirkel c door de punten O, S en P\nte tekenen. Hierbij wordt de situatie dat S\nen P samenvallen buiten beschouwing\ngelaten.\n 2 x \nDe coördinaten van S zijn  x x, .\n - 5 \nEr is één waarde van a waarvoor deze\ncirkel raakt aan de y-as. Het middelpunt\nM(, 0) r van deze cirkel ligt op de x-as.\nDeze situatie is in figuur 2 weergegeven.",
@@ -604,9 +605,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "logaritme"
+        "Berekenen",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Absolute logaritme",
       "intro_text": "De functie f wordt gegeven door f x = 2 log( x 2 - 18 x + 69).\n18 18( )\nDe grafiek van f 18 snijdt de lijn met vergelijking y = 2 in vier punten.",
@@ -654,9 +655,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "logaritme"
+        "Berekenen",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Absolute logaritme",
       "intro_text": "De functie af wordt gegeven door ( ) x = 2 log( x 2 - ax + 69) met a  0.\naf\nVoor een bepaalde waarde van a heeft de grafiek van af twee verticale\nasymptoten met een onderlinge afstand van 20.",
@@ -704,8 +705,8 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek"
+        "Bewijzen & Afleiden",
+        "Raaklijn & Helling"
       ],
       "group_title": "Lijnstukken bij een exponentiële functie",
       "intro_text": "De functie af wordt gegeven door figuur 1\naf ( ) x = eax met a  0.\nDe lijn k met vergelijking y = e snijdt de\ngrafiek van af in S.\nIn figuur 1 zijn voor een waarde van a de\ngrafiek van af en lijn k weergegeven.\nOok is de raaklijn aan de grafiek van af\ndoor S weergegeven.",
@@ -758,9 +759,9 @@
       "subject": "Wiskunde B",
       "topic": "Functies & Grafieken",
       "subtopics": [
-        "functie",
-        "grafiek",
-        "inverse"
+        "Berekenen",
+        "Functie",
+        "Grafiek"
       ],
       "group_title": "Lijnstukken bij een exponentiële functie",
       "intro_text": "In figuur 2 is opnieuw voor een waarde figuur 2\nvan a de grafiek van af weergegeven.\nOp deze grafiek liggen de punten A(0,1),\nB(1, e ) a en C (2, e 2 a. )\nOok is de grafiek van de inverse van af\n(gestippeld) weergegeven.\nDe punten D, E en F zijn de beeldpunten\nvan respectievelijk A, B en C bij\nspiegeling in de lijn y = x.\nEr is een waarde van a waarvoor geldt:\nAD + BE = CF",
@@ -823,9 +824,9 @@
       "subject": "Wiskunde B",
       "topic": "Vectoren",
       "subtopics": [
-        "vector",
-        "richtingsvector",
-        "loodrecht"
+        "Berekenen",
+        "Algebraïsch / Exact",
+        "Ruimtemeetkunde & Vectoren"
       ],
       "group_title": "Een hoek van 45 graden",
       "intro_text": "Gegeven zijn het punt P met coördinaten (9, 27) en de vector.\n\nOok zijn gegeven het punt Q(, ) a b en de vector OQ.\nVoor geldt:.\nEr zijn twee mogelijke posities van Q, zodat geldt:.",

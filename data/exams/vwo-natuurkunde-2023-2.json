@@ -18,9 +18,8 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "kracht",
-        "snelheid",
-        "versnelling"
+        "Berekenen",
+        "Krachten & Beweging"
       ],
       "group_title": "Fietshelm",
       "intro_text": "Een fietshelm is ontworpen om het hoofd te beschermen tijdens een\nbotsing of val. Tijdens zo’n botsing, ook wel impact genoemd, kan het\nhoofd blootgesteld worden aan enorm grote versnellingen. Deze kunnen\nleiden tot ernstig hoofdletsel. Een fietshelm is ontworpen om de grootte\nvan deze versnellingen tijdens een impact zo klein mogelijk te houden.\nDe fietshelm is opgebouwd uit verschillende lagen. Zie figuur 1. Onder de\nharde schaal aan de buitenkant bevindt zich de zogenaamde\nabsorptielaag. Deze laag bestaat meestal uit piepschuim. Dit piepschuim\nwordt tijdens een impact ingedrukt.\nfiguur 1\nfiguur 2\nFietshelmen moeten voldoen aan\neen Europese norm, de EN-1078.\nDaarin staan tests beschreven\ndie de fietshelm met goed succes\nmoet doorlopen. In één van deze\ntests valt een dummyhoofd met\nhelm op een harde grondplaat\nmet een voorgeschreven\nimpactsnelheid van 5,42 m s-1.\nZie figuur 2.\nOm de voorgeschreven snelheid te bereiken is een bepaalde valhoogte\nnodig.",
@@ -64,9 +63,9 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "kracht",
-        "versnelling",
-        "arbeid"
+        "Kracht",
+        "Versnelling",
+        "Arbeid"
       ],
       "group_title": "Fietshelm",
       "intro_text": null,
@@ -112,9 +111,8 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "snelheid",
-        "versnelling",
-        "beweging"
+        "Verklaren & Uitleggen",
+        "Krachten & Beweging"
       ],
       "group_title": "Fietshelm",
       "intro_text": "In de praktijk is de beweging van het dummyhoofd tijdens de impact niet\neenparig vertraagd. Er zijn dus momenten waarop de versnelling groter is\ndan de gemiddelde waarde. De maximale versnelling op deze momenten\nmag niet groter worden dan de normwaarde van 250 g.\nIn figuur 3 zijn de meetresultaten weergegeven van een impact van een\ndummyhoofd met en zonder helm.\nfiguur 3\nDe snelheid waarmee het dummyhoofd de plaat raakt is in beide\nexperimenten gelijk.",
@@ -152,9 +150,9 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "kracht",
-        "versnelling",
-        "massa"
+        "Kracht",
+        "Versnelling",
+        "Massa"
       ],
       "group_title": "Fietshelm",
       "intro_text": "figuur 4\nIn deze opstelling valt een metalen plaat\nmet een massa van 1,0 kg op een schijfje\npiepschuim, waardoor het piepschuim\ningedrukt wordt. Tijdens deze impact\nworden zowel de indrukking van het\npiepschuim als de kracht op de grondplaat\ngemeten.\nHet indrukgedrag van piepschuim is afhankelijk van de dichtheid van het\npiepschuim. Van piepschuim met drie verschillende dichtheden is het\nindrukgedrag gemeten. In figuur 5 is voor elk van de drie dichtheden het\nverband tussen kracht en indrukking weergegeven.\nfiguur 5\nHoewel de maximale remweg in een fietshelm 20 mm bedraagt is het\nbelangrijk om te voorkomen dat deze hele afstand gebruikt wordt tijdens\neen impact.",
@@ -193,7 +191,8 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "kracht"
+        "Berekenen",
+        "Kracht"
       ],
       "group_title": "Fietshelm",
       "intro_text": "figuur 6\nModelformules startwaarden\n1 Als x  0,001 Dan x = 0 (m)\n2 F = C x v = 5,42 (ms - 1 )\np\n3 Anders m = 1,0 (kg)\n19,8 - 2\n4 F = g = 9,81(ms )\np (0,020 - x ) 0,9\n5 EindAls t = 0 (s)\n6 F = mg d t = 10 - 5 (s)\nz\n7 F =... C =... (N m-1)\nres\nF res\n8 a =\nm\n9 v = v + a d t\n10 x = x + v d t\n11 Als v  0 Dan\n12 stop\n13 EindAls\n14 t =+ t d t\nIn de regels 2 en 4 van het model staan de formules die de grafieken van\nfiguur 5 beschrijven. Voor indrukkingen kleiner dan 1 mm geldt dat de\nkracht evenredig is met de indrukking (regel 2). Voor grotere waarden van\nx geldt een ingewikkeldere formule (regel 4). De formules in het model\nvan figuur 6 gelden voor piepschuim met een dichtheid van 31 kg m-3.",
@@ -263,9 +262,9 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "snelheid",
-        "versnelling",
-        "beweging"
+        "Berekenen",
+        "Verklaren & Uitleggen",
+        "Krachten & Beweging"
       ],
       "group_title": "Fietshelm",
       "intro_text": "Het numerieke model wordt gebruikt om te onderzoeken wat het effect is\nvan de dichtheid van piepschuim op de beweging van de vallende plaat.\nDe impact is drie keer doorgerekend, waarbij de formules voor het\nindrukgedrag zijn aangepast voor de drie verschillende dichtheden. In\nfiguur 7 is voor elk van deze dichtheden de berekende snelheid uitgezet\ntegen de tijd.\nfiguur 7",
@@ -303,9 +302,10 @@
       "subject": "Natuurkunde",
       "topic": "Straling & Materie",
       "subtopics": [
-        "isotoop",
-        "kern",
-        "kernfusie"
+        "Reactievergelijking",
+        "Straling & Kernfysica",
+        "Astrofysica & Quantum",
+        "Zuur-base & pH"
       ],
       "group_title": "Deuterium",
       "intro_text": "Een klein deel van alle waterstof in het heelal heeft naast een proton ook\nnog een neutron in de kern. Dit isotoop 2 1H wordt deuterium genoemd,\nvaak kortweg aangeduid als D. Sterrenkundigen denken dat al het\ndeuterium in het heelal vlak na de oerknal is gevormd. Sindsdien is de\nhoeveelheid deuterium in het heelal afgenomen door kernfusie in sterren.\nBij deze reactie fuseert een deuteriumkern met een proton tot een nieuw,\nzwaarder deeltje.",
@@ -346,8 +346,8 @@
       "subject": "Natuurkunde",
       "topic": "Trillingen & Golven",
       "subtopics": [
-        "golflengte",
-        "spectrum"
+        "Bewijzen & Afleiden",
+        "Optica & Golven"
       ],
       "group_title": "Deuterium",
       "intro_text": "Sterrenkundigen willen graag weten hoe snel de hoeveelheid deuterium in\nhet heelal afneemt. In gaswolken waar nog nooit een ster is ontstaan is de\nverhouding tussen de hoeveelheden D en H sinds de oerknal niet\nveranderd. Sterrenkundigen willen daarom de verhouding D/H in zulke\ngaswolken vergelijken met de verhouding D/H op andere plaatsen in het\nheelal.\nEen veelgebruikte manier om de verhouding van het aantal atomen\ndeuterium en waterstof in een gaswolk te bepalen is door te kijken naar\nhet emissiespectrum van zo’n wolk. Wanneer een waterstof- of\ndeuteriumatoom terugvalt van de 2e naar de 1e aangeslagen toestand,\nzendt het zichtbaar licht uit. Deze spectraallijn wordt bij waterstof\naangeduid met Hα en bij deuterium met Dα. De verhouding tussen de\nintensiteiten van Dα en Hα is dus een maat voor de verhouding D/H in de\nwolk.\nDe energieniveaus van waterstof en deuterium zijn gegeven door:\nk\nE n =-\nn 2\nHierin is\n- E het energieniveau van de toestand n in eV n\n- k een constante, die voor waterstof gelijk is aan 13,606 eV en voor\ndeuterium gelijk is aan 13,609 eV\n- n de toestand",
@@ -395,8 +395,9 @@
       "subject": "Natuurkunde",
       "topic": "Trillingen & Golven",
       "subtopics": [
-        "golflengte",
-        "doppler"
+        "Berekenen",
+        "Verklaren & Uitleggen",
+        "Optica & Golven"
       ],
       "group_title": "Deuterium",
       "intro_text": "De waargenomen golflengte van Dα in de Orionnevel is 656,14 nm.",
@@ -450,8 +451,9 @@
       "subject": "Natuurkunde",
       "topic": "Trillingen & Golven",
       "subtopics": [
-        "golflengte",
-        "spectrum"
+        "Uitwerkbijlage",
+        "Grafiek aflezen",
+        "Optica & Golven"
       ],
       "group_title": "Deuterium",
       "intro_text": "In figuur 2 staat een deel van het waargenomen spectrum van de\nOrionevel afgebeeld. De golflengte van Dα is iets kleiner dan de golflengte\nvan Hα. De totale intensiteit van Hα is vele malen groter dan de totale\nintensiteit van Dα, waardoor Dα niet zichtbaar is in deze figuur. In figuur 3\nstaat het spectrum nogmaals afgebeeld, maar is op de verticale as alleen\nhet onderste deel van het diagram weergegeven. Hierop is Dα wel\nzichtbaar.\nfiguur 2 figuur 3\nUit de figuren 2 en 3 kunnen de wetenschappers de totale intensiteit\nbepalen voor Hα en Dα. De intensiteit in een bepaald golflengte-interval is\ngelijk aan de oppervlakte onder de grafiek tussen de grenzen van dit\ninterval.\nFiguur 3 staat vergroot op de uitwerkbijlage.",
@@ -482,7 +484,10 @@
       "subject": "Natuurkunde",
       "topic": "Straling & Materie",
       "subtopics": [
-        "halveringstijd"
+        "Berekenen",
+        "Straling & Kernfysica",
+        "Astrofysica & Quantum",
+        "Kansrekening & Statistiek"
       ],
       "group_title": "Deuterium",
       "intro_text": "Uit de figuren 2 en 3 kan de verhouding tussen het aantal atomen\ndeuterium en het aantal atomen waterstof in de Orionnevel bepaald\nworden. Om de hypothese te toetsen dat deuterium verloren gaat bij het\nontstaan van sterren hebben wetenschappers vergelijkbare metingen\nuitgevoerd aan grote gaswolken met een lage dichtheid. Door deze lage\ndichtheid weten wetenschappers dat hier nog nooit sterren gevormd zijn.\nMet behulp van deze metingen hebben de wetenschappers een model\nopgesteld waarmee het verloop van de hoeveelheid deuterium in het\nheelal beschreven kan worden. Volgens dit model neemt elke 15 miljard\njaar de hoeveelheid deuterium af met een factor tussen 2 en 3. Dit model\ngaat dus uit van een exponentiële afname. De tijd waarin de helft van de\nhoeveelheid deuterium in het heelal verloren is gegaan noemen we de\nhalveringstijd.",
@@ -523,8 +528,9 @@
       "subject": "Natuurkunde",
       "topic": "Trillingen & Golven",
       "subtopics": [
-        "golflengte",
-        "slinger"
+        "Tekenen & Construeren",
+        "Verklaren & Uitleggen",
+        "Optica & Golven"
       ],
       "group_title": "Treinwielen",
       "intro_text": "Een trein blijft nooit precies in het midden van het spoor rijden. Er is\nruimte tussen de wielen en het spoor waardoor de trein enigszins heen en\nweer kan slingeren. Om te voorkomen dat treinen ontsporen zijn de wielen\nals volgt ontworpen:\n1 Beide wielen zitten vast aan dezelfde as. De wielen en de as vormen\neen star geheel.\n2 Beide wielen hebben een conische vorm: de diameter van het wiel is\naan de binnenkant groter dan aan de buitenkant. Zie figuur 1.\nfiguur 1\nEen as die zich niet precies in het midden van het spoor bevindt zal door\ndeze constructie van de wielen tijdens het rijden vanzelf terug naar het\nmidden bewegen.\nIn figuur 2 is een schematisch bovenaanzicht van de treinwielen\nweergegeven op verschillende tijdstippen (a t/m e). Op tijdstip a staat de\nas uit het midden. Even later is de as enigszins geroteerd en beweegt\nrichting het midden van het spoor. Zie tijdstip b. Vervolgens schiet de as\neen stukje door, zie tijdstip c, waarna aan de andere kant hetzelfde effect\noptreedt. De trein gaat dus een slingerende zijwaartse beweging\nuitvoeren. Hij “waggelt” een beetje over het spoor. Men noemt deze\ngolfbeweging de sinusloop.\nfiguur 2",
@@ -567,7 +573,9 @@
       "question_number": 14,
       "subject": "Natuurkunde",
       "topic": "Mechanica",
-      "subtopics": [],
+      "subtopics": [
+        "Bewijzen & Afleiden"
+      ],
       "group_title": "Treinwielen",
       "intro_text": "De wielbandconiciteit is een maat voor het verschil tussen binnen- en\nbuitendiameter van een wiel.",
       "question_text": "Toon aan dat de wielbandconiciteit geen eenheid heeft.",
@@ -602,8 +610,9 @@
       "subject": "Natuurkunde",
       "topic": "Trillingen & Golven",
       "subtopics": [
-        "golflengte",
-        "periode"
+        "Bewijzen & Afleiden",
+        "Golflengte",
+        "Periode"
       ],
       "group_title": "Treinwielen",
       "intro_text": "In Nederland gelden de volgende gegevens:\nTreinen rijden meestal met een snelheid van 140 km/h. De afstand tussen\ntwee spoorrails is 1435 mm. De waarde van de wielbandconiciteit is\n0,050. De gemiddelde diameter van een treinwiel is 95 cm.",
@@ -644,9 +653,8 @@
       "subject": "Natuurkunde",
       "topic": "Trillingen & Golven",
       "subtopics": [
-        "trilling",
-        "golflengte",
-        "resonantie"
+        "Uitwerkbijlage",
+        "Berekenen"
       ],
       "group_title": "Treinwielen",
       "intro_text": "figuur 3\nOm in de wagon geen last te hebben\nvan oneffenheden op het spoor zijn\ner veren geplaatst tussen de wagon\nen de wielen. We kunnen het geheel\nbenaderen als een massa-\nveersysteem. Zie figuur 3.\nBij een bepaalde snelheid gaat het massa-veersysteem resoneren met de\nsinusloop. Om comfortabel te rijden bij een snelheid van 140 km/h wordt\nde totale veerconstante van de veren zo gekozen dat het\nmassaveersysteem een eigentrilling heeft die sterk afwijkt van 0,42 s.\nVoor het massaveersysteem van de wagon met wielen geldt:\nm = 21,5 10 kg × 3\nwagon\nC = 1,0 10 Nm × 5 - 1\ntotaal",
@@ -689,7 +697,9 @@
       "question_number": 17,
       "subject": "Natuurkunde",
       "topic": "Mechanica",
-      "subtopics": [],
+      "subtopics": [
+        "Uitwerkbijlage"
+      ],
       "group_title": "Treinwielen",
       "intro_text": null,
       "question_text": "Geef in de figuur op de uitwerkbijlage de\nstroomrichting in punt K weer.",
@@ -721,9 +731,8 @@
       "subject": "Natuurkunde",
       "topic": "Elektriciteit & Magnetisme",
       "subtopics": [
-        "lorentzkracht",
-        "elektron",
-        "veld"
+        "Uitwerkbijlage",
+        "Krachten & Beweging"
       ],
       "group_title": "Treinwielen",
       "intro_text": "Door het draaien van de schijf, beweegt steeds een gedeelte van de schijf\nhet magneetveld in. De elektronen in de schijf ondervinden dan een\nlorentzkracht waardoor de elektronen in de schijf gaan bewegen. Op deze\nmanier ontstaan zogenaamde wervelstromen in de metalen schijf. Vier\nvoorbeelden van deze stromen zijn schematisch weergegeven in figuur 4.\nDe wervelstromen zorgen op hun beurt weer voor een lorentzkracht die de\nschijf, en daarmee ook het wiel, afremt.\nFiguur 4 staat nogmaals op de uitwerkbijlage met daarnaast een\nvooraanzicht van de schijf. Hierin is de lorentzkracht op het schijfdeel M\nweergegeven.",
@@ -754,9 +763,9 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "kracht",
-        "snelheid",
-        "beweging"
+        "Verklaren & Uitleggen",
+        "Kracht",
+        "Snelheid"
       ],
       "group_title": "Treinwielen",
       "intro_text": "De snelheid van de trein heeft invloed op de remkracht van de\nwervelstroomrem. Om bij elke snelheid toch dezelfde remkracht te krijgen\nkan de magneetveldsterkte worden aangepast.",
@@ -797,9 +806,9 @@
       "subject": "Natuurkunde",
       "topic": "Elektriciteit & Magnetisme",
       "subtopics": [
-        "spanning",
-        "weerstand",
-        "schakeling"
+        "Uitwerkbijlage",
+        "Tekenen & Construeren",
+        "Elektrische Schakeling"
       ],
       "group_title": "Geleidende klei",
       "intro_text": "Op internet zijn instructies te vinden om geleidende ‘klei’ te maken.\nDit is een deeg waaraan keukenzout is toegevoegd. Ameera en Noa\nonderzoeken diverse eigenschappen van deze geleidende klei. Daarvoor\nmaken ze een kleirol zoals te zien is in figuur 1.\nfiguur 1\nOm de soortelijke weerstand te bepalen bouwen Ameera en Noa een\nschakeling met de kleirol, een gelijkspanningsbron van 12,0 V, een\nstroommeter en een spanningsmeter. Deze componenten staan\nschematisch weergegeven op de uitwerkbijlage.",
@@ -837,9 +846,8 @@
       "subject": "Natuurkunde",
       "topic": "Elektriciteit & Magnetisme",
       "subtopics": [
-        "spanning",
-        "stroomsterkte",
-        "weerstand"
+        "Berekenen",
+        "Elektrische Schakeling"
       ],
       "group_title": "Geleidende klei",
       "intro_text": "Ameera en Noa doen de volgende metingen:\nlengte van de kleirol: 21 cm\ndiameter van de kleirol: 4 cm\nspanning over de kleirol: 12,0 V\nstroomsterkte door de kleirol: 0,186 A",
@@ -890,7 +898,9 @@
       "subject": "Natuurkunde",
       "topic": "Elektriciteit & Magnetisme",
       "subtopics": [
-        "weerstand"
+        "Berekenen",
+        "Verklaren & Uitleggen",
+        "Elektrische Schakeling"
       ],
       "group_title": "Geleidende klei",
       "intro_text": "Ameera en Noa rollen de kleirol uit totdat deze twee keer zo lang is\ngeworden.",
@@ -931,9 +941,8 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "kracht",
-        "snelheid",
-        "zwaartekracht"
+        "Uitwerkbijlage",
+        "Krachten & Beweging"
       ],
       "group_title": "Hawkingstraling",
       "intro_text": "Een zwart gat is een object figuur 1\nwaarvan de zwaartekracht zo\ngroot is dat zelfs licht er niet meer\naan kan ontsnappen: de\nontsnappingssnelheid is groter\ndan de lichtsnelheid.\nOnlangs is het wetenschappers\ngelukt om uit een enorme\nhoeveelheid afzonderlijke\nopnamen een beeld van een zwart\ngat te construeren.\nOp 10 april 2019 werd de eerste foto ooit van een zwart gat gepubliceerd.\nZie figuur 1.\nDe massa van een ster uit de hoofdreeks is af te leiden uit het\nstralingsvermogen met behulp van de volgende formule:\n3,8\nP  M \n=  (1)\nP zon  M zon \nhierin is:\n- P het stralingsvermogen van de ster\n- Pzon het stralingsvermogen van de zon\n- M de massa van de ster\n- Mzon de massa van de zon\nAls de massa van een ster groter is dan 12 keer de massa van de zon, zal\ndeze uiteindelijk een zwart gat worden. Op de uitwerkbijlage staat een\nHertzsprung-Russell diagram. Hierin is een ster gemarkeerd.",
@@ -976,9 +985,9 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "kracht",
-        "snelheid",
-        "energie"
+        "Berekenen",
+        "Kracht",
+        "Snelheid"
       ],
       "group_title": "Hawkingstraling",
       "intro_text": "Om te kunnen ontsnappen aan de gravitatiekracht van een zwaar\nhemellichaam moet de snelheid groter zijn dan de ontsnappingssnelheid\nvan dat hemellichaam. Deze is te berekenen met de volgende formule:\n2 GM\nv = (2)\nr\nhierin is:\n- v de ontsnappingssnelheid in m s-1\n- G de gravitatieconstante in N m2 kg-2\n- M de massa van het hemellichaam in kg\n- r de afstand tot aan het middelpunt in m",
@@ -1019,8 +1028,9 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "snelheid",
-        "massa"
+        "Berekenen",
+        "Snelheid",
+        "Massa"
       ],
       "group_title": "Hawkingstraling",
       "intro_text": "Bij een zwart gat geldt dat op een bepaalde afstand van het middelpunt\nde benodigde ontsnappingssnelheid gelijk is aan de lichtsnelheid. Deze\nafstand wordt de schwartzschildstraal rs genoemd. Alles wat dichterbij\nkomt dan rs zal nooit meer aan het zwarte gat kunnen ontsnappen.\nHoewel er bij snelheden in de buurt van de lichtsnelheid rekening moet\nworden gehouden met de relativiteitstheorie blijk je voor de berekening\nvan de schwartzschildstraal de klassieke formule (2) te kunnen gebruiken.",
@@ -1056,8 +1066,9 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "energie",
-        "massa"
+        "Verklaren & Uitleggen",
+        "Straling & Kernfysica",
+        "Astrofysica & Quantum"
       ],
       "group_title": "Hawkingstraling",
       "intro_text": "Onder andere Stephen Hawking voorspelde in 1974 dat zwarte gaten in\nstaat zijn om straling uit te zenden, ondanks het feit dat niets aan een\nzwart gat kan ontsnappen. Deze straling wordt hawkingstraling genoemd.\nAls gevolg hiervan verliest een zwart gat energie, wat ten koste gaat van\nde massa. Zwarte gaten ‘verdampen’ als het ware.\nHawkingstraling is tot nu toe nog niet experimenteel waargenomen. De\nreden daarvoor is dat de straling, als de voorspelling klopt, zeer moeilijk\nwaarneembaar is.\nOm het verdampen van een zwart gat te beschrijven beschouwde\nHawking dit als een zwarte straler met straal rs en temperatuur T. De\nhawkingstraling wordt in dit model dus beschreven met een planck-\nkromme. Voor de temperatuur geldt dan:\n1,227 10 × 23\nT = (3)\nM",
@@ -1093,8 +1104,9 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "massa",
-        "vermogen"
+        "Elektrische Schakeling",
+        "Massa",
+        "Vermogen"
       ],
       "group_title": "Hawkingstraling",
       "intro_text": "Voor het verband tussen het uitgestraalde vermogen door een zwart gat\nen de massa bestaat het volgende verband:\nP  M - 2 (4)\nhierin betekent het symbool ‘evenredig met’.",
@@ -1135,9 +1147,9 @@
       "subject": "Natuurkunde",
       "topic": "Mechanica",
       "subtopics": [
-        "energie",
-        "massa",
-        "vermogen"
+        "Grafiek tekenen",
+        "Verklaren & Uitleggen",
+        "Tekenen & Construeren"
       ],
       "group_title": "Hawkingstraling",
       "intro_text": "Let op: de laatste vraag van dit examen staat op de volgende pagina.\nDoor de hawkingstraling verliest een zwart gat voortdurend energie en\ndaarmee ook massa. Hierbij geldt dat het massaverlies evenredig is met\nde uitgestraalde energie van het zwarte gat.\nIn figuur 2 zijn twee (M,t)-grafieken getekend.\nfiguur 2",
