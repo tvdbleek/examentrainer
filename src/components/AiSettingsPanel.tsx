@@ -8,6 +8,7 @@ import {
   EyeOff,
   KeyRound,
   Plug,
+  RefreshCw,
   ShieldCheck,
   Trash2,
 } from 'lucide-react';
@@ -15,6 +16,7 @@ import React, { useEffect, useRef, useState } from 'react';
 
 import { useAiChatContext } from '@/components/AiContextProvider';
 import { useAuth } from '@/components/AuthProvider';
+import { fetchAvailableProviderModels } from '@/lib/aiProviders';
 import { maskApiKey } from '@/lib/aiStorage';
 import { cn } from '@/lib/utils';
 import {
@@ -46,6 +48,39 @@ export function AiSettingsPanel({ onBackToChat }: AiSettingsPanelProps) {
   });
   const [savedNoticeId, setSavedNoticeId] = useState<AiProviderId | null>(null);
   const [mcpCopied, setMcpCopied] = useState<boolean>(false);
+  const [liveModels, setLiveModels] = useState<Partial<Record<AiProviderId, string[]>>>({});
+  const [loadingModelsFor, setLoadingModelsFor] = useState<AiProviderId | null>(null);
+  const [modelsError, setModelsError] = useState<Partial<Record<AiProviderId, string>>>({});
+
+  const handleRefreshModels = async (provider: AiProviderId) => {
+    const key = (draftKeys[provider] || settings.keys[provider] || '').trim();
+    if (!key) {
+      setModelsError((prev) => ({
+        ...prev,
+        [provider]: 'Sla eerst een API-sleutel op om beschikbare modellen op te halen.',
+      }));
+      return;
+    }
+    setLoadingModelsFor(provider);
+    setModelsError((prev) => ({ ...prev, [provider]: undefined }));
+    try {
+      const fetched = await fetchAvailableProviderModels(provider, key);
+      if (fetched.length > 0) {
+        setLiveModels((prev) => ({ ...prev, [provider]: fetched }));
+        if (!fetched.includes(settings.models[provider])) {
+          setModel(provider, fetched[0]);
+        }
+      }
+    } catch (err) {
+      setModelsError((prev) => ({
+        ...prev,
+        [provider]:
+          err instanceof Error ? err.message : 'Kon modellen niet ophalen.',
+      }));
+    } finally {
+      setLoadingModelsFor(null);
+    }
+  };
 
   const mcpConfigSnippet = JSON.stringify(
     {
@@ -342,27 +377,67 @@ export function AiSettingsPanel({ onBackToChat }: AiSettingsPanelProps) {
                 </p>
               </div>
 
-              {/* Model Select */}
-              <div>
-                <label
-                  htmlFor={`ai-model-select-${provider.id}`}
-                  className="mb-1 block text-[11px] font-semibold text-[var(--text-secondary)]"
-                >
-                  Model
-                </label>
-                <select
-                  id={`ai-model-select-${provider.id}`}
-                  data-testid={`ai-model-select-${provider.id}`}
+              {/* Model Select + Live Refresh + Custom Model */}
+              <div className="space-y-1.5">
+                <div className="flex items-center justify-between gap-2">
+                  <label
+                    htmlFor={`ai-model-select-${provider.id}`}
+                    className="block text-[11px] font-semibold text-[var(--text-secondary)]"
+                  >
+                    Model
+                  </label>
+                  {(provider.id === 'gemini' || provider.id === 'openai') && (
+                    <button
+                      type="button"
+                      onClick={() => void handleRefreshModels(provider.id)}
+                      disabled={loadingModelsFor === provider.id}
+                      className="inline-flex items-center gap-1 text-[10px] font-semibold text-[var(--accent-primary)] hover:underline disabled:opacity-50"
+                    >
+                      <RefreshCw
+                        className={cn(
+                          'h-3 w-3',
+                          loadingModelsFor === provider.id && 'animate-spin'
+                        )}
+                      />
+                      Modellen ophalen
+                    </button>
+                  )}
+                </div>
+                {(() => {
+                  const baseList = liveModels[provider.id] ?? [...provider.availableModels];
+                  const currentModel = settings.models[provider.id];
+                  const options = baseList.includes(currentModel)
+                    ? baseList
+                    : [currentModel, ...baseList];
+                  return (
+                    <select
+                      id={`ai-model-select-${provider.id}`}
+                      data-testid={`ai-model-select-${provider.id}`}
+                      value={currentModel}
+                      onChange={(e) => setModel(provider.id, e.target.value)}
+                      className="w-full rounded-lg border border-[var(--border-color)] bg-[var(--bg-surface)] px-2.5 py-1.5 text-xs font-medium text-[var(--text-primary)]"
+                    >
+                      {options.map((modelId) => (
+                        <option key={modelId} value={modelId}>
+                          {modelId}
+                        </option>
+                      ))}
+                    </select>
+                  );
+                })()}
+                <input
+                  type="text"
+                  aria-label={`Aangepast model-ID voor ${provider.label}`}
                   value={settings.models[provider.id]}
                   onChange={(e) => setModel(provider.id, e.target.value)}
-                  className="w-full rounded-lg border border-[var(--border-color)] bg-[var(--bg-surface)] px-2.5 py-1.5 text-xs font-medium text-[var(--text-primary)]"
-                >
-                  {provider.availableModels.map((modelId) => (
-                    <option key={modelId} value={modelId}>
-                      {modelId}
-                    </option>
-                  ))}
-                </select>
+                  placeholder="Of typ handmatig een model-ID..."
+                  className="w-full rounded-lg border border-[var(--border-color)] bg-[var(--bg-surface)] px-2.5 py-1 text-[11px] font-mono text-[var(--text-secondary)] focus:text-[var(--text-primary)] focus:border-[var(--accent-primary)] focus:outline-none"
+                />
+                {modelsError[provider.id] && (
+                  <p className="text-[11px] text-red-600 dark:text-red-400">
+                    {modelsError[provider.id]}
+                  </p>
+                )}
               </div>
             </div>
           );

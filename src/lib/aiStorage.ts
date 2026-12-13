@@ -70,6 +70,22 @@ export function getDefaultAiSettings(): AiSettingsState {
   };
 }
 
+const RETIRED_MODEL_MIGRATIONS: Record<string, string> = {
+  'gemini-2.5-flash': 'gemini-4-hydrogen',
+  'gemini-2.0-flash': 'gemini-4-hydrogen',
+  'gemini-1.5-flash': 'gemini-4-hydrogen',
+  'gemini-2.5-pro': 'gemini-4-carbon',
+  'gemini-1.5-pro': 'gemini-4-carbon',
+};
+
+function resolveActiveModel(rawValue: unknown, fallback: string): string {
+  if (typeof rawValue !== 'string' || rawValue.trim() === '') {
+    return fallback;
+  }
+  const trimmed = rawValue.trim();
+  return RETIRED_MODEL_MIGRATIONS[trimmed] ?? trimmed;
+}
+
 export function sanitizeAiSettings(raw: unknown): AiSettingsState {
   const defaults = getDefaultAiSettings();
   if (!raw || typeof raw !== 'object') {
@@ -99,19 +115,12 @@ export function sanitizeAiSettings(raw: unknown): AiSettingsState {
         typeof rawKeys.anthropic === 'string' ? rawKeys.anthropic.trim() : '',
     },
     models: {
-      gemini:
-        typeof rawModels.gemini === 'string' && rawModels.gemini.trim() !== ''
-          ? rawModels.gemini.trim()
-          : defaults.models.gemini,
-      openai:
-        typeof rawModels.openai === 'string' && rawModels.openai.trim() !== ''
-          ? rawModels.openai.trim()
-          : defaults.models.openai,
-      anthropic:
-        typeof rawModels.anthropic === 'string' &&
-        rawModels.anthropic.trim() !== ''
-          ? rawModels.anthropic.trim()
-          : defaults.models.anthropic,
+      gemini: resolveActiveModel(rawModels.gemini, defaults.models.gemini),
+      openai: resolveActiveModel(rawModels.openai, defaults.models.openai),
+      anthropic: resolveActiveModel(
+        rawModels.anthropic,
+        defaults.models.anthropic
+      ),
     },
   };
 }

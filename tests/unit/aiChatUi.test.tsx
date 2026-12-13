@@ -164,7 +164,7 @@ describe('AI Chatbot UI & Context Integration (M3/M4)', () => {
     ).toBe('true');
 
     fireEvent.change(screen.getByTestId('ai-model-select-anthropic'), {
-      target: { value: 'claude-3-7-sonnet-latest' },
+      target: { value: 'claude-haiku-5-5' },
     });
 
     // Also switch active provider via top-bar select
@@ -187,9 +187,9 @@ describe('AI Chatbot UI & Context Integration (M3/M4)', () => {
         anthropic: 'sk-ant-AnthropicSecret9012',
       },
       models: {
-        gemini: 'gemini-2.5-flash',
-        openai: 'gpt-4o-mini',
-        anthropic: 'claude-3-7-sonnet-latest',
+        gemini: 'gemini-4-hydrogen',
+        openai: 'gpt-6-luna',
+        anthropic: 'claude-haiku-5-5',
       },
     });
   });

@@ -528,3 +528,64 @@ export async function sendChatMessage(
     usedContext,
   };
 }
+
+/**
+ * Fetches live available chat models directly from the provider API (Gemini / OpenAI)
+ * so users always see the exact models supported by their API key.
+ */
+export async function fetchAvailableProviderModels(
+  provider: AiProviderId,
+  apiKey: string,
+  fetchImpl: typeof fetch = globalThis.fetch
+): Promise<string[]> {
+  const trimmedKey = apiKey.trim();
+  if (!trimmedKey) {
+    throw new Error('Vul eerst een API-sleutel in om modellen op te halen.');
+  }
+
+  if (provider === 'gemini') {
+    const res = await fetchImpl(
+      `https://generativelanguage.googleapis.com/v1beta/models?key=${encodeURIComponent(trimmedKey)}`,
+      { method: 'GET' }
+    );
+    if (!res.ok) {
+      throw new Error(`Kon Gemini-modellen niet ophalen (HTTP ${res.status}).`);
+    }
+    const data = (await res.json()) as {
+      models?: Array<{
+        name?: string;
+        supportedGenerationMethods?: string[];
+      }>;
+    };
+    const models = (data.models ?? [])
+      .filter(
+        (m) =>
+          typeof m.name === 'string' &&
+          Array.isArray(m.supportedGenerationMethods) &&
+          m.supportedGenerationMethods.includes('generateContent')
+      )
+      .map((m) => (m.name ?? '').replace(/^models\//, ''))
+      .filter((name) => name.startsWith('gemini-'))
+      .sort((a, b) => b.localeCompare(a, undefined, { numeric: true }));
+
+    return Array.from(new Set(models));
+  }
+
+  if (provider === 'openai') {
+    const res = await fetchImpl('https://api.openai.com/v1/models', {
+      method: 'GET',
+      headers: { Authorization: `Bearer ${trimmedKey}` },
+    });
+    if (!res.ok) {
+      throw new Error(`Kon OpenAI-modellen niet ophalen (HTTP ${res.status}).`);
+    }
+    const data = (await res.json()) as { data?: Array<{ id?: string }> };
+    const models = (data.data ?? [])
+      .map((m) => m.id ?? '')
+      .filter((id) => /^(gpt-|o[1-9])/.test(id))
+      .sort((a, b) => b.localeCompare(a, undefined, { numeric: true }));
+    return Array.from(new Set(models));
+  }
+
+  return [...AI_PROVIDERS.anthropic.availableModels];
+}
