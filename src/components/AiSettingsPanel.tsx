@@ -3,9 +3,11 @@
 import {
   Check,
   Cloud,
+  Copy,
   Eye,
   EyeOff,
   KeyRound,
+  Plug,
   ShieldCheck,
   Trash2,
 } from 'lucide-react';
@@ -43,6 +45,30 @@ export function AiSettingsPanel({ onBackToChat }: AiSettingsPanelProps) {
     anthropic: false,
   });
   const [savedNoticeId, setSavedNoticeId] = useState<AiProviderId | null>(null);
+  const [mcpCopied, setMcpCopied] = useState<boolean>(false);
+
+  const mcpConfigSnippet = JSON.stringify(
+    {
+      mcpServers: {
+        'vwo-examentrainer': {
+          command: 'npx',
+          args: ['tsx', 'mcp/server.ts'],
+        },
+      },
+    },
+    null,
+    2
+  );
+
+  const handleCopyMcpConfig = async () => {
+    try {
+      await navigator.clipboard.writeText(mcpConfigSnippet);
+      setMcpCopied(true);
+      window.setTimeout(() => setMcpCopied(false), 2000);
+    } catch {
+      // Clipboard unavailable in restricted context
+    }
+  };
 
   useEffect(() => {
     const prev = prevPersistedKeysRef.current;
@@ -341,6 +367,56 @@ export function AiSettingsPanel({ onBackToChat }: AiSettingsPanelProps) {
             </div>
           );
         })}
+      </section>
+
+      {/* MCP Server Guide (No API Key Required) */}
+      <section
+        className="rounded-xl border border-[var(--border-color)] bg-[var(--bg-page)] p-3.5 space-y-2.5"
+        data-testid="ai-mcp-guide"
+      >
+        <div className="flex items-start justify-between gap-2">
+          <div className="flex items-start gap-2">
+            <Plug className="mt-0.5 h-4 w-4 shrink-0 text-[var(--accent-primary)]" />
+            <div>
+              <h3 className="text-xs font-bold text-[var(--text-primary)]">
+                Liever zonder API-sleutel? Gebruik MCP
+              </h3>
+              <p className="text-[11px] text-[var(--text-secondary)]">
+                Koppel Claude Desktop, Gemini CLI, Cursor of ChatGPT direct aan
+                alle 134 VWO-examens via{' '}
+                <code className="rounded bg-[var(--bg-surface)] px-1 py-0.5 font-mono text-[10px]">
+                  npm run mcp:start
+                </code>{' '}
+                (stdio) of{' '}
+                <code className="rounded bg-[var(--bg-surface)] px-1 py-0.5 font-mono text-[10px]">
+                  npm run mcp:http
+                </code>{' '}
+                (Streamable HTTP).
+              </p>
+            </div>
+          </div>
+          <button
+            type="button"
+            onClick={() => void handleCopyMcpConfig()}
+            className="inline-flex shrink-0 items-center gap-1 rounded-lg border border-[var(--border-color)] bg-[var(--bg-surface)] px-2 py-1 text-[11px] font-semibold text-[var(--text-primary)] hover:bg-[var(--bg-surface-muted)]"
+          >
+            {mcpCopied ? (
+              <>
+                <Check className="h-3 w-3 text-emerald-600" />
+                Gekopieerd
+              </>
+            ) : (
+              <>
+                <Copy className="h-3 w-3" />
+                Kopieer JSON
+              </>
+            )}
+          </button>
+        </div>
+
+        <pre className="overflow-x-auto rounded-lg border border-[var(--border-color)] bg-[var(--bg-surface)] p-2.5 font-mono text-[10px] leading-relaxed text-[var(--text-primary)]">
+          {mcpConfigSnippet}
+        </pre>
       </section>
 
       {onBackToChat && (

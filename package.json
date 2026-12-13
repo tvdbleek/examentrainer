@@ -9,10 +9,13 @@
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "mcp:start": "tsx mcp/server.ts",
+    "mcp:http": "tsx mcp/server.ts --http"
   },
   "dependencies": {
     "@google/genai": "^3.9.0",
+    "@modelcontextprotocol/sdk": "^1.32.2",
     "clsx": "^2.1.1",
     "firebase": "^13.5.0",
     "katex": "^0.16.21",
@@ -23,7 +26,8 @@
     "react-markdown": "^10.1.0",
     "rehype-katex": "^7.0.1",
     "remark-math": "^6.0.0",
-    "tailwind-merge": "^3.0.1"
+    "tailwind-merge": "^3.0.1",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@playwright/test": "^1.50.0",
@@ -40,6 +44,7 @@
     "playwright-core": "^1.50.0",
     "postcss": "^8.5.3",
     "tailwindcss": "^3.4.17",
+    "tsx": "^4.23.16",
     "typescript": "^5.7.3",
     "vitest": "^3.0.6"
   }
