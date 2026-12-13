@@ -86,7 +86,9 @@ test.describe('VWO Examenblad Oefenplatform — Full E2E & Dual A4 PDF Suite', (
       await page.setViewportSize({ width: vp.width, height: vp.height });
 
       for (const theme of themes) {
+        await page.getByTestId('settings-open-btn').click();
         await page.getByTestId(`theme-btn-${theme}`).click();
+        await page.getByTestId('settings-close-btn').click();
         await expect(page.locator('html')).toHaveAttribute('data-theme', theme);
 
         const metrics = await page.evaluate(() => ({
@@ -101,10 +103,14 @@ test.describe('VWO Examenblad Oefenplatform — Full E2E & Dual A4 PDF Suite', (
       }
     }
 
-    // Verify theme persists across reload
+    // Verify theme and design theme persist across reload
+    await page.getByTestId('settings-open-btn').click();
     await page.getByTestId('theme-btn-dyslexia').click();
+    await page.getByTestId('design-theme-btn-simpel').click();
+    await page.getByTestId('settings-close-btn').click();
     await page.reload();
     await expect(page.locator('html')).toHaveAttribute('data-theme', 'dyslexia');
+    await expect(page.locator('html')).toHaveAttribute('data-design', 'simpel');
   });
 
   test('3. Question Bank filtering, sorting, completion toggle, localStorage persistence & Voltooid tab', async ({

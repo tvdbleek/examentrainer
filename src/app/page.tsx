@@ -6,15 +6,13 @@ import {
   Bot,
   CheckCircle2,
   Clock,
-  Eye,
   FileSpreadsheet,
   FlaskConical,
   GraduationCap,
   Layers,
   Loader2,
-  Moon,
   RefreshCw,
-  Sun,
+  Settings,
   UserCircle2,
 } from 'lucide-react';
 import React, { useCallback, useEffect, useState } from 'react';
@@ -26,7 +24,7 @@ import { BsmGeneratorView } from '@/components/BsmGeneratorView';
 import { ExamGeneratorView } from '@/components/ExamGeneratorView';
 import { MockExamView } from '@/components/MockExamView';
 import { QuestionBankView } from '@/components/QuestionBankView';
-import { AppTheme, useTheme } from '@/components/ThemeProvider';
+import { useTheme } from '@/components/ThemeProvider';
 import { BinasSidebar } from '@/components/sidebars/BinasSidebar';
 import { FormulaCardSidebar } from '@/components/sidebars/FormulaCardSidebar';
 import { PROGRESS_SYNC_EVENT } from '@/lib/cloudSync';
@@ -55,18 +53,8 @@ const TABS: Array<{
   { id: 'bsm', label: 'BSM Studio', icon: Activity },
 ];
 
-const THEME_OPTIONS: Array<{
-  id: AppTheme;
-  label: string;
-  icon: React.ComponentType<{ className?: string }>;
-}> = [
-  { id: 'light', label: 'Licht', icon: Sun },
-  { id: 'dark', label: 'Donker', icon: Moon },
-  { id: 'dyslexia', label: 'Dyslexie', icon: Eye },
-];
-
 export default function HomePage() {
-  const { theme, setTheme } = useTheme();
+  const { openSettings } = useTheme();
   const {
     settings: aiSettings,
     isChatOpen,
@@ -239,34 +227,16 @@ export default function HomePage() {
                 </span>
               </button>
 
-              <div
-                role="group"
-                aria-label="Thema kiezen"
-                className="flex items-center rounded-lg border border-[var(--border-color)] bg-[var(--bg-surface-muted)] p-0.5"
+              <button
+                type="button"
+                data-testid="settings-open-btn"
+                aria-label="Instellingen"
+                title="Instellingen & Thema"
+                onClick={openSettings}
+                className="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-[var(--border-color)] bg-[var(--bg-page)] text-[var(--text-secondary)] transition hover:bg-[var(--bg-surface-muted)] hover:text-[var(--text-primary)]"
               >
-                {THEME_OPTIONS.map((opt) => {
-                  const Icon = opt.icon;
-                  const active = theme === opt.id;
-                  return (
-                    <button
-                      key={opt.id}
-                      type="button"
-                      onClick={() => setTheme(opt.id)}
-                      aria-pressed={active}
-                      data-testid={`theme-btn-${opt.id}`}
-                      className={cn(
-                        'inline-flex items-center gap-1 rounded-md px-2.5 py-1 text-xs font-semibold transition',
-                        active
-                          ? 'bg-[var(--accent-primary)] text-white shadow-sm'
-                          : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
-                      )}
-                    >
-                      <Icon className="h-3.5 w-3.5" />
-                      <span>{opt.label}</span>
-                    </button>
-                  );
-                })}
-              </div>
+                <Settings className="h-4 w-4" />
+              </button>
             </div>
           </div>
 
