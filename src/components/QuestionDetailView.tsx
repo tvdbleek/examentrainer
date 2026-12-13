@@ -21,6 +21,7 @@ import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useAiChatContext, usePublishExamContext } from '@/components/AiContextProvider';
 import { useAuth } from '@/components/AuthProvider';
 import { MathMarkdown } from '@/components/MathMarkdown';
+import { useTheme } from '@/components/ThemeProvider';
 import { WorksheetCanvas } from '@/components/WorksheetCanvas';
 import { BinasSidebar } from '@/components/sidebars/BinasSidebar';
 import { FormulaCardSidebar } from '@/components/sidebars/FormulaCardSidebar';
@@ -101,6 +102,7 @@ export function QuestionDetailView({
   const noteSaveTimerRef = useRef<number | null>(null);
   const { isChatOpen, closeChat } = useAiChatContext();
   const { notifyProgressChanged } = useAuth();
+  const { theme } = useTheme();
 
   const questionContextSnapshot = useMemo(() => {
     if (question.copyright_restricted || question.context?.copyright_restricted) {
@@ -146,7 +148,7 @@ export function QuestionDetailView({
     [question.id]
   );
 
-  // Re-apply DOM highlights cleanly whenever highlights or question change
+  // Re-apply DOM highlights cleanly whenever highlights, theme, or question change
   useEffect(() => {
     const container = highlightScopeRef.current;
     if (!container) return;
@@ -154,7 +156,7 @@ export function QuestionDetailView({
     return () => {
       unwrapDomHighlights(container);
     };
-  }, [highlights, question.id, showAnswer, handleRemoveHighlight]);
+  }, [highlights, question.id, showAnswer, theme, handleRemoveHighlight]);
 
   // Cleanup debounce timer on unmount
   useEffect(() => {
@@ -545,6 +547,7 @@ export function QuestionDetailView({
       <div
         className="rounded-xl border border-[var(--border-color)] bg-[var(--bg-surface)] p-4 sm:p-5 shadow-sm space-y-3"
         data-testid="question-notes-card"
+        data-no-highlight="true"
       >
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="flex items-center gap-2">
@@ -759,10 +762,11 @@ export function QuestionDetailView({
               {highlights.map((hl) => (
                 <span
                   key={hl.id}
-                  className={cn(
-                    'inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-medium max-w-[240px]',
-                    HIGHLIGHT_COLOR_STYLES[hl.color].bgClass
-                  )}
+                  style={{
+                    backgroundColor: HIGHLIGHT_COLOR_STYLES[hl.color].hexBg,
+                    color: HIGHLIGHT_COLOR_STYLES[hl.color].hexText,
+                  }}
+                  className="inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-medium max-w-[240px]"
                 >
                   <span className="truncate">&ldquo;{hl.text}&rdquo;</span>
                   <button
@@ -783,6 +787,7 @@ export function QuestionDetailView({
       {/* Main Content Layout: 2-pane split-screen for language texts or context-linked questions */}
       <div
         ref={highlightScopeRef}
+        data-highlighter-color={highlighterEnabled ? highlightColor : undefined}
         onMouseUp={handleSelectionHighlight}
         onTouchEnd={handleSelectionHighlight}
         className={cn(highlighterEnabled && 'cursor-text')}

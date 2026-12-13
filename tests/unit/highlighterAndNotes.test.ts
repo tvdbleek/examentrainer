@@ -89,4 +89,28 @@ describe('Digital Highlighter & Question Notes', () => {
       'Bereken de snelheid van de auto.'
     );
   });
+
+  it('highlights text spanning multiple HTML elements with inline marker color', () => {
+    const root = document.createElement('div');
+    root.innerHTML =
+      '<p>Bereken de <strong>maximale snelheid</strong> van de auto.</p>';
+
+    applyDomHighlights(root, [
+      {
+        id: 'hl-multi',
+        text: 'de maximale snelheid van',
+        color: 'yellow',
+        created_at: '2026-12-13T20:00:00.000Z',
+      },
+    ]);
+
+    const marks = Array.from(
+      root.querySelectorAll<HTMLElement>('mark[data-vwo-highlight-id="hl-multi"]')
+    );
+    expect(marks.length).toBe(3);
+    expect(marks.map((m) => m.textContent).join('')).toBe(
+      'de maximale snelheid van'
+    );
+    expect(marks[0].style.backgroundColor).toBeTruthy();
+  });
 });

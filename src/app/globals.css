@@ -172,6 +172,27 @@ body {
   color: #f8fafc;
 }
 
+/* Live Digital Highlighter Selection Colors */
+[data-highlighter-color='yellow'] ::selection {
+  background-color: #fef08a;
+  color: #0f172a;
+}
+
+[data-highlighter-color='green'] ::selection {
+  background-color: #bbf7d0;
+  color: #0f172a;
+}
+
+[data-highlighter-color='blue'] ::selection {
+  background-color: #bae6fd;
+  color: #0f172a;
+}
+
+[data-highlighter-color='pink'] ::selection {
+  background-color: #fbcfe8;
+  color: #0f172a;
+}
+
 /* CvTE A4 Print Rules */
 @page {
   size: A4 portrait;
