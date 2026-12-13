@@ -65,6 +65,15 @@ const DESIGN_THEMES: Array<{
     accentSwatch: '#ff4f00',
     fontLabel: 'JetBrains Mono',
   },
+  {
+    id: 'coder',
+    name: 'Coder (JS)',
+    badge: 'JavaScript',
+    tagline:
+      'VS Code / JavaScript-stijl met JS-geel, syntaxkleuren en monospace code-tekst.',
+    accentSwatch: '#f7df1e',
+    fontLabel: 'JetBrains Mono',
+  },
 ];
 
 export function SettingsModal() {
@@ -103,7 +112,7 @@ export function SettingsModal() {
         }
       }}
     >
-      <div className="w-full max-w-lg rounded-2xl border border-[var(--border-color)] bg-[var(--bg-surface)] shadow-2xl overflow-hidden">
+      <div className="w-full max-w-2xl rounded-2xl border border-[var(--border-color)] bg-[var(--bg-surface)] shadow-2xl overflow-hidden">
         {/* Header */}
         <div className="flex items-center justify-between border-b border-[var(--border-color)] px-5 py-4">
           <div className="flex items-center gap-2.5">
@@ -196,23 +205,33 @@ export function SettingsModal() {
                 Design-stijl
               </span>
               <div
-                className="grid grid-cols-1 sm:grid-cols-2 gap-3"
+                className="grid grid-cols-1 sm:grid-cols-3 gap-3"
                 role="group"
                 aria-label="Design-thema kiezen"
               >
                 {DESIGN_THEMES.map((dt) => {
                   const active = designTheme === dt.id;
                   const isSimpel = dt.id === 'simpel';
+                  const isCoder = dt.id === 'coder';
                   return (
                     <button
                       key={dt.id}
                       type="button"
-                      onClick={() => setDesignTheme(dt.id)}
+                      onClick={() => {
+                        setDesignTheme(dt.id);
+                        if (dt.id === 'coder' && theme === 'light') {
+                          setTheme('dark');
+                        }
+                      }}
                       aria-pressed={active}
                       data-testid={`design-theme-btn-${dt.id}`}
                       className={cn(
                         'group flex flex-col items-start gap-2.5 border p-3.5 text-left transition',
-                        isSimpel ? 'rounded-xs' : 'rounded-2xl',
+                        isSimpel
+                          ? 'rounded-xs'
+                          : isCoder
+                            ? 'rounded-md'
+                            : 'rounded-2xl',
                         active
                           ? 'border-[var(--accent-primary)] bg-[var(--accent-soft)] ring-1 ring-[var(--accent-primary)]'
                           : 'border-[var(--border-color)] bg-[var(--bg-page)] hover:bg-[var(--bg-surface-muted)]'
@@ -224,38 +243,61 @@ export function SettingsModal() {
                           'w-full border p-2.5 flex items-center justify-between',
                           isSimpel
                             ? 'rounded-xs border-zinc-800 bg-white text-zinc-950 dark:border-zinc-500 dark:bg-zinc-950 dark:text-zinc-50'
-                            : 'rounded-xl border-slate-200 bg-white/90 text-slate-900 shadow-xs dark:border-slate-700 dark:bg-slate-900/90 dark:text-slate-100'
+                            : isCoder
+                              ? 'rounded-md border-[#3c3c3c] bg-[#1e1e1e] text-[#d4d4d4]'
+                              : 'rounded-xl border-slate-200 bg-white/90 text-slate-900 shadow-xs dark:border-slate-700 dark:bg-slate-900/90 dark:text-slate-100'
                         )}
                       >
-                        <div className="space-y-1">
-                          <div
-                            className={cn(
-                              'text-xs font-bold',
-                              isSimpel && 'font-mono tracking-tight'
-                            )}
-                          >
-                            {isSimpel ? '01:45:00  5,5' : 'VWO Examens'}
-                          </div>
+                        <div className="space-y-1 min-w-0">
+                          {isCoder ? (
+                            <div className="font-mono text-[10px] leading-tight truncate">
+                              <span className="text-[#569cd6]">const</span>{' '}
+                              <span className="text-[#9cdcfe]">vwo</span>{' '}
+                              <span className="text-[#d4d4d4]">=</span>{' '}
+                              <span className="text-[#b5cea8]">8.5</span>;
+                            </div>
+                          ) : (
+                            <div
+                              className={cn(
+                                'text-xs font-bold truncate',
+                                isSimpel && 'font-mono tracking-tight'
+                              )}
+                            >
+                              {isSimpel ? '01:45:00  5,5' : 'VWO Examens'}
+                            </div>
+                          )}
                           <div className="flex items-center gap-1.5">
                             <span
                               className="inline-block h-2.5 w-6"
                               style={{
                                 backgroundColor: dt.accentSwatch,
-                                borderRadius: isSimpel ? '1px' : '9999px',
+                                borderRadius:
+                                  isSimpel || isCoder ? '2px' : '9999px',
                               }}
                             />
-                            <span className="text-[10px] opacity-70">
-                              {dt.fontLabel}
+                            <span
+                              className={cn(
+                                'text-[10px]',
+                                isCoder ? 'text-[#6a9955] font-mono' : 'opacity-70'
+                              )}
+                            >
+                              {isCoder ? '// JS' : dt.fontLabel}
                             </span>
                           </div>
                         </div>
-                        <span
-                          className="h-5 w-5 shrink-0 border border-black/10"
-                          style={{
-                            backgroundColor: dt.accentSwatch,
-                            borderRadius: isSimpel ? '2px' : '9999px',
-                          }}
-                        />
+                        {isCoder ? (
+                          <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-xs bg-[#f7df1e] font-mono text-[10px] font-black text-[#1e1e1e]">
+                            JS
+                          </span>
+                        ) : (
+                          <span
+                            className="h-5 w-5 shrink-0 border border-black/10"
+                            style={{
+                              backgroundColor: dt.accentSwatch,
+                              borderRadius: isSimpel ? '2px' : '9999px',
+                            }}
+                          />
+                        )}
                       </div>
 
                       <div className="w-full space-y-1">
@@ -264,7 +306,7 @@ export function SettingsModal() {
                             <span
                               className={cn(
                                 'text-sm font-bold text-[var(--text-primary)]',
-                                isSimpel && 'font-mono'
+                                (isSimpel || isCoder) && 'font-mono'
                               )}
                             >
                               {dt.name}

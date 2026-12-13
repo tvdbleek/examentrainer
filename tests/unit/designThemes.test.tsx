@@ -48,6 +48,10 @@ describe('Design Themes (Studio & Simpel) & SettingsModal', () => {
     expect(window.localStorage.getItem('vwo_app_theme_v1')).toBe('dark');
     expect(window.localStorage.getItem('vwo_design_theme_v1')).toBe('simpel');
 
+    fireEvent.click(screen.getByTestId('design-theme-btn-coder'));
+    expect(document.documentElement.dataset.design).toBe('coder');
+    expect(window.localStorage.getItem('vwo_design_theme_v1')).toBe('coder');
+
     fireEvent.click(screen.getByTestId('settings-close-btn'));
     expect(screen.queryByTestId('settings-modal')).toBeNull();
   });

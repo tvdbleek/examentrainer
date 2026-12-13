@@ -10,7 +10,7 @@ import React, {
 } from 'react';
 
 export type AppTheme = 'light' | 'dark' | 'dyslexia';
-export type DesignTheme = 'studio' | 'simpel';
+export type DesignTheme = 'studio' | 'simpel' | 'coder';
 
 const THEME_STORAGE_KEY = 'vwo_app_theme_v1';
 const DESIGN_THEME_STORAGE_KEY = 'vwo_design_theme_v1';
@@ -38,7 +38,8 @@ function applyThemeToDocument(theme: AppTheme, designTheme: DesignTheme): void {
     'dark',
     'theme-dyslexia',
     'design-studio',
-    'design-simpel'
+    'design-simpel',
+    'design-coder'
   );
   root.classList.add(`design-${designTheme}`);
   if (theme === 'dark') {
@@ -71,7 +72,11 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
         initialTheme = savedTheme;
       }
       const savedDesign = window.localStorage.getItem(DESIGN_THEME_STORAGE_KEY);
-      if (savedDesign === 'studio' || savedDesign === 'simpel') {
+      if (
+        savedDesign === 'studio' ||
+        savedDesign === 'simpel' ||
+        savedDesign === 'coder'
+      ) {
         initialDesign = savedDesign;
       }
     } catch {
