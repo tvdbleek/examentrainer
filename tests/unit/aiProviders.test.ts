@@ -208,11 +208,12 @@ describe('aiStorage: settings, key CRUD, masking & chat session', () => {
     const emptyDefaults = getAiSettings();
     expect(emptyDefaults).toEqual({
       activeProvider: 'gemini',
-      keys: { gemini: '', openai: '', anthropic: '' },
+      keys: { gemini: '', openai: '', anthropic: '', webllm: '' },
       models: {
         gemini: AI_PROVIDERS.gemini.defaultModel,
         openai: AI_PROVIDERS.openai.defaultModel,
         anthropic: AI_PROVIDERS.anthropic.defaultModel,
+        webllm: AI_PROVIDERS.webllm.defaultModel,
       },
     });
 
@@ -229,11 +230,12 @@ describe('aiStorage: settings, key CRUD, masking & chat session', () => {
     );
     expect(getAiSettings()).toEqual({
       activeProvider: 'gemini',
-      keys: { gemini: 'AIzaTest123', openai: '', anthropic: '' },
+      keys: { gemini: 'AIzaTest123', openai: '', anthropic: '', webllm: '' },
       models: {
         gemini: AI_PROVIDERS.gemini.defaultModel,
         openai: 'gpt-4o',
         anthropic: AI_PROVIDERS.anthropic.defaultModel,
+        webllm: AI_PROVIDERS.webllm.defaultModel,
       },
     });
   });
@@ -248,6 +250,7 @@ describe('aiStorage: settings, key CRUD, masking & chat session', () => {
       gemini: 'AIzaGeminiSecret1234',
       openai: 'sk-openai-secret-5678',
       anthropic: 'sk-ant-secret-9012',
+      webllm: '',
     });
 
     setActiveAiProvider('anthropic');
@@ -273,11 +276,13 @@ describe('aiStorage: settings, key CRUD, masking & chat session', () => {
         gemini: '  g-key  ',
         openai: '  o-key  ',
         anthropic: '',
+        webllm: '',
       },
       models: {
         gemini: 'gemini-2.5-pro',
         openai: 'gpt-4.1',
         anthropic: '',
+        webllm: AI_PROVIDERS.webllm.defaultModel,
       },
     });
     expect(saved.keys.gemini).toBe('g-key');

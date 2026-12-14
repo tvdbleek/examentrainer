@@ -18,6 +18,13 @@ import { useAiChatContext } from '@/components/AiContextProvider';
 import { useAuth } from '@/components/AuthProvider';
 import { fetchAvailableProviderModels } from '@/lib/aiProviders';
 import { maskApiKey } from '@/lib/aiStorage';
+import {
+  WebLlmProgressState,
+  ensureWebLlmEngine,
+  getWebLlmState,
+  isWebGpuSupported,
+  subscribeWebLlmProgress,
+} from '@/lib/webllmEngine';
 import { cn } from '@/lib/utils';
 import {
   AI_PROVIDER_LIST,
@@ -45,7 +52,15 @@ export function AiSettingsPanel({ onBackToChat }: AiSettingsPanelProps) {
     gemini: false,
     openai: false,
     anthropic: false,
+    webllm: false,
   });
+  const [webllmState, setWebllmState] = useState<WebLlmProgressState>(() =>
+    getWebLlmState()
+  );
+
+  useEffect(() => {
+    return subscribeWebLlmProgress(setWebllmState);
+  }, []);
   const [savedNoticeId, setSavedNoticeId] = useState<AiProviderId | null>(null);
   const [mcpCopied, setMcpCopied] = useState<boolean>(false);
   const [liveModels, setLiveModels] = useState<Partial<Record<AiProviderId, string[]>>>({});
@@ -216,10 +231,11 @@ export function AiSettingsPanel({ onBackToChat }: AiSettingsPanelProps) {
         <h4 className="text-xs font-bold uppercase tracking-wide text-[var(--text-secondary)]">
           Actieve AI-provider
         </h4>
-        <div className="grid grid-cols-1 gap-2 sm:grid-cols-3">
+        <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
           {AI_PROVIDER_LIST.map((provider) => {
             const isActive = settings.activeProvider === provider.id;
-            const hasKey = settings.keys[provider.id].trim().length > 0;
+            const requiresKey = provider.requiresApiKey !== false;
+            const hasKey = !requiresKey || settings.keys[provider.id].trim().length > 0;
             return (
               <button
                 key={provider.id}
@@ -247,7 +263,11 @@ export function AiSettingsPanel({ onBackToChat }: AiSettingsPanelProps) {
                         : 'text-[var(--text-secondary)]'
                   )}
                 >
-                  {hasKey ? 'Sleutel ingesteld' : 'Geen sleutel'}
+                  {!requiresKey
+                    ? 'Geen sleutel nodig (Gratis)'
+                    : hasKey
+                      ? 'Sleutel ingesteld'
+                      : 'Geen sleutel'}
                 </span>
               </button>
             );
@@ -262,6 +282,7 @@ export function AiSettingsPanel({ onBackToChat }: AiSettingsPanelProps) {
         </h4>
 
         {AI_PROVIDER_LIST.map((provider) => {
+          const requiresKey = provider.requiresApiKey !== false;
           const storedKey = settings.keys[provider.id];
           const hasStoredKey = storedKey.trim().length > 0;
           const masked = maskApiKey(storedKey);
@@ -287,7 +308,13 @@ export function AiSettingsPanel({ onBackToChat }: AiSettingsPanelProps) {
                   </span>
                 </div>
 
-                {hasStoredKey ? (
+                {!requiresKey ? (
+                  <span className="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300">
+                    {webllmState.status === 'ready'
+                      ? 'Geladen & gereed'
+                      : 'Geen sleutel nodig'}
+                  </span>
+                ) : hasStoredKey ? (
                   <span className="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300">
                     Ingesteld ({masked})
                   </span>
@@ -298,7 +325,61 @@ export function AiSettingsPanel({ onBackToChat }: AiSettingsPanelProps) {
                 )}
               </div>
 
-              {/* API Key Input + Toggle + Save/Delete */}
+              {!requiresKey ? (
+                <div className="space-y-2">
+                  <p className="text-[11px] text-[var(--text-secondary)]">
+                    {provider.docsHint}
+                  </p>
+                  {webllmState.status === 'loading' && (
+                    <div className="space-y-1">
+                      <div className="flex items-center justify-between text-[11px] font-semibold text-[var(--text-primary)]">
+                        <span>Model laden...</span>
+                        <span>{Math.round(webllmState.progress * 100)}%</span>
+                      </div>
+                      <div className="h-1.5 w-full overflow-hidden rounded-full bg-[var(--bg-surface)]">
+                        <div
+                          className="h-full rounded-full bg-[var(--accent-primary)] transition-all"
+                          style={{
+                            width: `${Math.max(4, Math.round(webllmState.progress * 100))}%`,
+                          }}
+                        />
+                      </div>
+                      <p className="truncate text-[10px] text-[var(--text-secondary)]">
+                        {webllmState.text}
+                      </p>
+                    </div>
+                  )}
+                  {webllmState.status === 'error' && (
+                    <p className="text-[11px] text-rose-600 dark:text-rose-400">
+                      {webllmState.text}
+                    </p>
+                  )}
+                  <div className="flex flex-wrap items-center gap-2">
+                    <button
+                      type="button"
+                      data-testid="webllm-preload-btn"
+                      disabled={webllmState.status === 'loading'}
+                      onClick={() => {
+                        setActiveProvider('webllm');
+                        void ensureWebLlmEngine(settings.models.webllm).catch(() => {});
+                      }}
+                      className="inline-flex items-center gap-1.5 rounded-lg bg-[var(--accent-primary)] px-3 py-1.5 text-xs font-semibold text-white hover:bg-[var(--accent-hover)] disabled:opacity-50 transition"
+                    >
+                      {webllmState.status === 'loading'
+                        ? 'Bezig met laden...'
+                        : webllmState.status === 'ready'
+                          ? 'Model is gereed ✓'
+                          : 'Activeer & laad model in browser'}
+                    </button>
+                    {!isWebGpuSupported() && (
+                      <span className="text-[11px] text-amber-700 dark:text-amber-300">
+                        WebGPU niet gedetecteerd in deze browser
+                      </span>
+                    )}
+                  </div>
+                </div>
+              ) : (
+              /* API Key Input + Toggle + Save/Delete */
               <div className="space-y-2">
                 <label
                   htmlFor={`ai-key-input-${provider.id}`}
@@ -380,6 +461,7 @@ export function AiSettingsPanel({ onBackToChat }: AiSettingsPanelProps) {
                   {provider.docsHint}
                 </p>
               </div>
+              )}
 
               {/* Model Select + Live Refresh + Custom Model */}
               <div className="space-y-1.5">

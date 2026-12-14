@@ -248,7 +248,8 @@ export function AiQuestionTools({
   const activeProvider = settings.activeProvider;
   const activeProviderMeta = AI_PROVIDERS[activeProvider];
   const apiKey = (settings.keys[activeProvider] ?? '').trim();
-  const hasApiKey = apiKey.length > 0;
+  const hasApiKey =
+    activeProviderMeta.requiresApiKey === false || apiKey.length > 0;
   const activeModel = settings.models[activeProvider];
 
   if (isCopyrightRestricted) {

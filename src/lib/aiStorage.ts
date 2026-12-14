@@ -14,6 +14,7 @@ const VALID_PROVIDER_IDS: readonly AiProviderId[] = [
   'gemini',
   'openai',
   'anthropic',
+  'webllm',
 ];
 
 function isBrowser(): boolean {
@@ -61,11 +62,13 @@ export function getDefaultAiSettings(): AiSettingsState {
       gemini: '',
       openai: '',
       anthropic: '',
+      webllm: '',
     },
     models: {
       gemini: AI_PROVIDERS.gemini.defaultModel,
       openai: AI_PROVIDERS.openai.defaultModel,
       anthropic: AI_PROVIDERS.anthropic.defaultModel,
+      webllm: AI_PROVIDERS.webllm.defaultModel,
     },
   };
 }
@@ -113,6 +116,7 @@ export function sanitizeAiSettings(raw: unknown): AiSettingsState {
       openai: typeof rawKeys.openai === 'string' ? rawKeys.openai.trim() : '',
       anthropic:
         typeof rawKeys.anthropic === 'string' ? rawKeys.anthropic.trim() : '',
+      webllm: '',
     },
     models: {
       gemini: resolveActiveModel(rawModels.gemini, defaults.models.gemini),
@@ -121,6 +125,7 @@ export function sanitizeAiSettings(raw: unknown): AiSettingsState {
         rawModels.anthropic,
         defaults.models.anthropic
       ),
+      webllm: resolveActiveModel(rawModels.webllm, defaults.models.webllm),
     },
   };
 }

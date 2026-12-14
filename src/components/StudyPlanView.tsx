@@ -128,7 +128,9 @@ export function StudyPlanView({ exams, onSelectTopic }: StudyPlanViewProps) {
 
   const activeProvider = aiSettings.activeProvider;
   const activeApiKey = aiSettings.keys[activeProvider]?.trim() ?? '';
-  const hasApiKey = activeApiKey.length > 0;
+  const hasApiKey =
+    AI_PROVIDERS[activeProvider].requiresApiKey === false ||
+    activeApiKey.length > 0;
 
   const toggleSubject = (subject: Subject) => {
     setSelectedSubjects((prev) =>

@@ -185,11 +185,13 @@ describe('AI Chatbot UI & Context Integration (M3/M4)', () => {
         gemini: '',
         openai: 'sk-OpenAIUpdated9999',
         anthropic: 'sk-ant-AnthropicSecret9012',
+        webllm: '',
       },
       models: {
         gemini: 'gemini-4-hydrogen',
         openai: 'gpt-6-luna',
         anthropic: 'claude-haiku-5-5',
+        webllm: 'Qwen2.5-1.5B-Instruct-q4f16_1-MLC',
       },
     });
   });

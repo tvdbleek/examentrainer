@@ -27,6 +27,7 @@ describe('cloudSync merge helpers', () => {
         gemini: 'local-gem-key',
         openai: 'local-openai-key',
         anthropic: '',
+        webllm: '',
       },
     };
     const cloud = {

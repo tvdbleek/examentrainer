@@ -1,11 +1,12 @@
 import { RubricCriterion, Subject } from '@/types/exam';
 
-export type AiProviderId = 'gemini' | 'openai' | 'anthropic';
+export type AiProviderId = 'gemini' | 'openai' | 'anthropic' | 'webllm';
 
 export interface AiProviderMeta {
   id: AiProviderId;
   label: string;
   shortLabel: string;
+  requiresApiKey?: boolean;
   defaultModel: string;
   availableModels: readonly string[];
   keyPlaceholder: string;
@@ -175,6 +176,7 @@ export const AI_PROVIDERS: Record<AiProviderId, AiProviderMeta> = {
     id: 'anthropic',
     label: 'Claude (Anthropic)',
     shortLabel: 'Claude',
+    requiresApiKey: true,
     defaultModel: 'claude-sonnet-5-5',
     availableModels: [
       'claude-sonnet-5-5',
@@ -186,9 +188,27 @@ export const AI_PROVIDERS: Record<AiProviderId, AiProviderMeta> = {
     keyPlaceholder: 'sk-ant-...',
     docsHint: 'Genereer een API-sleutel in de Anthropic Console.',
   },
+  webllm: {
+    id: 'webllm',
+    label: 'Browser AI (Gratis • WebLLM)',
+    shortLabel: 'Browser AI',
+    requiresApiKey: false,
+    defaultModel: 'Qwen2.5-1.5B-Instruct-q4f16_1-MLC',
+    availableModels: [
+      'Qwen2.5-1.5B-Instruct-q4f16_1-MLC',
+      'Qwen2.5-3B-Instruct-q4f16_1-MLC',
+      'Llama-3.2-3B-Instruct-q4f16_1-MLC',
+      'Llama-3.2-1B-Instruct-q4f16_1-MLC',
+      'Phi-3.5-mini-instruct-q4f16_1-MLC',
+    ],
+    keyPlaceholder: 'Geen API-sleutel nodig',
+    docsHint:
+      'Draait 100% gratis & onbeperkt lokaal in je browser (WebGPU). Eerste keer downloadt het model (~1 GB) in de browsercache.',
+  },
 };
 
 export const AI_PROVIDER_LIST: readonly AiProviderMeta[] = [
+  AI_PROVIDERS.webllm,
   AI_PROVIDERS.gemini,
   AI_PROVIDERS.openai,
   AI_PROVIDERS.anthropic,

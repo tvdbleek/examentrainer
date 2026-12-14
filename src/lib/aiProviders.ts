@@ -1,5 +1,6 @@
 import { buildSystemPrompt } from '@/lib/aiContextPrompt';
 import { recordStudyActivityDay } from '@/lib/progressStorage';
+import { runWebLlmChatCompletion } from '@/lib/webllmEngine';
 import {
   AI_PROVIDERS,
   AiChatErrorCode,
@@ -246,6 +247,12 @@ function buildProviderRequest(params: {
           temperature,
         },
       };
+    case 'webllm':
+      throw new AiChatError(
+        'BAD_REQUEST',
+        'webllm',
+        'Browser AI gebruikt de lokale WebLLM-engine en geen HTTP-request.'
+      );
   }
 }
 
@@ -395,6 +402,12 @@ function parseProviderResponse(
       return extractOpenAiText(data, providerLabel);
     case 'anthropic':
       return extractAnthropicText(data, providerLabel);
+    case 'webllm':
+      throw new AiChatError(
+        'BAD_REQUEST',
+        'webllm',
+        'Browser AI gebruikt de lokale WebLLM-engine.'
+      );
   }
 }
 
@@ -479,7 +492,9 @@ export async function sendChatMessage(
   const trimmedApiKey =
     typeof input.apiKey === 'string' ? input.apiKey.trim() : '';
 
-  if (trimmedApiKey === '') {
+  const requiresApiKey = meta.requiresApiKey !== false;
+
+  if (requiresApiKey && trimmedApiKey === '') {
     throw new AiChatError(
       'MISSING_API_KEY',
       input.provider,
@@ -525,6 +540,47 @@ export async function sendChatMessage(
       input.provider,
       'Het verzoek is geannuleerd.'
     );
+  }
+
+  // Browser-local WebLLM (WebGPU) — zero API key required
+  if (input.provider === 'webllm') {
+    if (attachments.length > 0) {
+      throw new AiChatError(
+        'BAD_REQUEST',
+        'webllm',
+        'Browser AI (WebLLM) ondersteunt alleen tekst (geen foto-upload). Typ je uitwerking of kies Gemini, ChatGPT of Claude voor foto-nakijkhulp.'
+      );
+    }
+    try {
+      const content = await runWebLlmChatCompletion({
+        model,
+        systemPrompt,
+        messages: normalizedMessages,
+        temperature,
+        signal: input.signal,
+      });
+      return {
+        provider: 'webllm',
+        model,
+        content,
+        usedContext,
+      };
+    } catch (err) {
+      if (isAbortError(err) || input.signal?.aborted) {
+        throw new AiChatError(
+          'ABORTED',
+          'webllm',
+          'Het verzoek is geannuleerd.'
+        );
+      }
+      throw new AiChatError(
+        'NETWORK_ERROR',
+        'webllm',
+        err instanceof Error
+          ? err.message
+          : 'Kon geen antwoord genereren met Browser AI (WebLLM).'
+      );
+    }
   }
 
   const fetchFn = input.fetchImpl ?? globalThis.fetch;
@@ -1072,6 +1128,10 @@ export async function fetchAvailableProviderModels(
   apiKey: string,
   fetchImpl: typeof fetch = globalThis.fetch
 ): Promise<string[]> {
+  if (provider === 'webllm') {
+    return [...AI_PROVIDERS.webllm.availableModels];
+  }
+
   const trimmedKey = apiKey.trim();
   if (!trimmedKey) {
     throw new Error('Vul eerst een API-sleutel in om modellen op te halen.');

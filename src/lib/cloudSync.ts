@@ -45,9 +45,17 @@ const VALID_HIGHLIGHT_COLORS: readonly HighlightColor[] = [
 ];
 
 interface CloudSettingsDoc {
-  activeProvider: AiSettingsState['activeProvider'];
-  keys: AiSettingsState['keys'];
-  models: AiSettingsState['models'];
+  activeProvider: 'gemini' | 'openai' | 'anthropic';
+  keys: {
+    gemini: string;
+    openai: string;
+    anthropic: string;
+  };
+  models: {
+    gemini: string;
+    openai: string;
+    anthropic: string;
+  };
   updatedAt: string;
 }
 
@@ -141,21 +149,26 @@ export function sanitizeProgressForCloud(
 
 export function mergeAiSettings(
   local: AiSettingsState,
-  cloud: Partial<AiSettingsState> | null
+  cloud: Partial<AiSettingsState> | Partial<CloudSettingsDoc> | null
 ): AiSettingsState {
   if (!cloud) return local;
   const sanitizedCloud = sanitizeAiSettings(cloud);
   return {
-    activeProvider: sanitizedCloud.activeProvider || local.activeProvider,
+    activeProvider:
+      local.activeProvider === 'webllm'
+        ? 'webllm'
+        : sanitizedCloud.activeProvider || local.activeProvider,
     keys: {
       gemini: sanitizedCloud.keys.gemini || local.keys.gemini,
       openai: sanitizedCloud.keys.openai || local.keys.openai,
       anthropic: sanitizedCloud.keys.anthropic || local.keys.anthropic,
+      webllm: '',
     },
     models: {
       gemini: sanitizedCloud.models.gemini || local.models.gemini,
       openai: sanitizedCloud.models.openai || local.models.openai,
       anthropic: sanitizedCloud.models.anthropic || local.models.anthropic,
+      webllm: local.models.webllm || sanitizedCloud.models.webllm,
     },
   };
 }
@@ -447,8 +460,10 @@ export async function pushAiSettingsToCloud(
   const db = getFirebaseDb();
   if (!db) return;
   const sanitized = sanitizeAiSettings(settings);
+  const cloudProvider: 'gemini' | 'openai' | 'anthropic' =
+    sanitized.activeProvider === 'webllm' ? 'gemini' : sanitized.activeProvider;
   const payload: CloudSettingsDoc = {
-    activeProvider: sanitized.activeProvider,
+    activeProvider: cloudProvider,
     keys: {
       gemini: sanitized.keys.gemini.slice(0, 512),
       openai: sanitized.keys.openai.slice(0, 512),

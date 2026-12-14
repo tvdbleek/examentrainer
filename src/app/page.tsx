@@ -273,7 +273,10 @@ export default function HomePage() {
                       aria-hidden="true"
                       className={cn(
                         'inline-block h-1.5 w-1.5 rounded-full',
-                        aiSettings.keys[aiSettings.activeProvider].trim().length > 0
+                      AI_PROVIDERS[aiSettings.activeProvider].requiresApiKey ===
+                        false ||
+                        aiSettings.keys[aiSettings.activeProvider].trim()
+                          .length > 0
                           ? 'bg-emerald-500'
                           : 'bg-amber-400'
                       )}

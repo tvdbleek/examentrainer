@@ -20,6 +20,11 @@ import { useAiChatContext } from '@/components/AiContextProvider';
 import { AiSettingsPanel } from '@/components/AiSettingsPanel';
 import { MathMarkdown } from '@/components/MathMarkdown';
 import { AiChatError } from '@/lib/aiProviders';
+import {
+  WebLlmProgressState,
+  getWebLlmState,
+  subscribeWebLlmProgress,
+} from '@/lib/webllmEngine';
 import { cn } from '@/lib/utils';
 import {
   AI_PROVIDERS,
@@ -58,8 +63,15 @@ export function AiChatSidebar() {
   } = useAiChatContext();
 
   const [inputValue, setInputValue] = useState('');
+  const [webllmState, setWebllmState] = useState<WebLlmProgressState>(() =>
+    getWebLlmState()
+  );
   const messagesEndRef = useRef<HTMLDivElement | null>(null);
   const isSubmittingRef = useRef(false);
+
+  useEffect(() => {
+    return subscribeWebLlmProgress(setWebllmState);
+  }, []);
 
   useEffect(() => {
     if (!isChatOpen || showSettings) return;
@@ -74,7 +86,9 @@ export function AiChatSidebar() {
   }
 
   const activeProviderMeta = AI_PROVIDERS[settings.activeProvider];
-  const hasActiveKey = settings.keys[settings.activeProvider].trim().length > 0;
+  const hasActiveKey =
+    activeProviderMeta.requiresApiKey === false ||
+    settings.keys[settings.activeProvider].trim().length > 0;
 
   const handleSubmit = async (e?: React.FormEvent) => {
     if (e) {
@@ -414,6 +428,30 @@ export function AiChatSidebar() {
                 </span>
               </div>
             )}
+
+            {settings.activeProvider === 'webllm' &&
+              webllmState.status === 'loading' && (
+                <div
+                  data-testid="webllm-loading-bar"
+                  className="rounded-xl border border-[var(--border-color)] bg-[var(--accent-soft)] p-3 text-xs space-y-1.5"
+                >
+                  <div className="flex items-center justify-between gap-2 font-semibold text-[var(--text-primary)]">
+                    <span>Browser AI wordt geladen (eenmalige cache)...</span>
+                    <span>{Math.round(webllmState.progress * 100)}%</span>
+                  </div>
+                  <div className="h-2 w-full overflow-hidden rounded-full bg-[var(--bg-surface)]">
+                    <div
+                      className="h-full rounded-full bg-[var(--accent-primary)] transition-all"
+                      style={{
+                        width: `${Math.max(4, Math.round(webllmState.progress * 100))}%`,
+                      }}
+                    />
+                  </div>
+                  <p className="truncate text-[11px] text-[var(--text-secondary)]">
+                    {webllmState.text}
+                  </p>
+                </div>
+              )}
 
             {errorMessage && (
               <div
