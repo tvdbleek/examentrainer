@@ -26,7 +26,20 @@ interface ThemeContextValue {
   closeSettings: () => void;
 }
 
-const ThemeContext = createContext<ThemeContextValue | null>(null);
+const NOOP = () => {};
+
+const FALLBACK_THEME_CONTEXT: ThemeContextValue = {
+  theme: 'light',
+  setTheme: NOOP,
+  cycleTheme: NOOP,
+  designTheme: 'studio',
+  setDesignTheme: NOOP,
+  isSettingsOpen: false,
+  openSettings: NOOP,
+  closeSettings: NOOP,
+};
+
+const ThemeContext = createContext<ThemeContextValue>(FALLBACK_THEME_CONTEXT);
 
 function applyThemeToDocument(theme: AppTheme, designTheme: DesignTheme): void {
   if (typeof document === 'undefined') return;
@@ -157,9 +170,5 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
 }
 
 export function useTheme(): ThemeContextValue {
-  const ctx = useContext(ThemeContext);
-  if (!ctx) {
-    throw new Error('useTheme must be used within a ThemeProvider');
-  }
-  return ctx;
+  return useContext(ThemeContext);
 }

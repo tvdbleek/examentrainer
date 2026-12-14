@@ -1,13 +1,19 @@
 import { buildSystemPrompt } from '@/lib/aiContextPrompt';
+import { recordStudyActivityDay } from '@/lib/progressStorage';
 import {
   AI_PROVIDERS,
   AiChatErrorCode,
+  AiGradeResult,
+  AiGradeRubricItem,
+  AiImageAttachment,
   AiProviderId,
   ChatMessage,
   ChatRole,
   SendChatMessageInput,
   SendChatMessageResult,
+  StepwiseHintResult,
 } from '@/types/aiChat';
+import { EnrichedQuestion, StudyPlan } from '@/types/exam';
 
 export class AiChatError extends Error {
   readonly code: AiChatErrorCode;
@@ -117,8 +123,29 @@ function buildProviderRequest(params: {
   model: string;
   systemPrompt: string;
   messages: Array<{ role: ChatRole; content: string }>;
+  attachments?: readonly AiImageAttachment[];
+  temperature?: number;
 }): ProviderRequestSpec {
-  const { provider, trimmedApiKey, model, systemPrompt, messages } = params;
+  const {
+    provider,
+    trimmedApiKey,
+    model,
+    systemPrompt,
+    messages,
+    attachments = [],
+    temperature = 0.4,
+  } = params;
+
+  const hasAttachments = attachments.length > 0;
+  let lastUserIdx = -1;
+  if (hasAttachments) {
+    for (let i = messages.length - 1; i >= 0; i -= 1) {
+      if (messages[i].role === 'user') {
+        lastUserIdx = i;
+        break;
+      }
+    }
+  }
 
   switch (provider) {
     case 'gemini':
@@ -134,12 +161,23 @@ function buildProviderRequest(params: {
           systemInstruction: {
             parts: [{ text: systemPrompt }],
           },
-          contents: messages.map((msg) => ({
+          contents: messages.map((msg, idx) => ({
             role: msg.role === 'assistant' ? 'model' : 'user',
-            parts: [{ text: msg.content }],
+            parts:
+              hasAttachments && idx === lastUserIdx
+                ? [
+                    { text: msg.content },
+                    ...attachments.map((a) => ({
+                      inlineData: {
+                        mimeType: a.mimeType,
+                        data: a.base64Data,
+                      },
+                    })),
+                  ]
+                : [{ text: msg.content }],
           })),
           generationConfig: {
-            temperature: 0.4,
+            temperature,
           },
         },
       };
@@ -155,12 +193,23 @@ function buildProviderRequest(params: {
           model,
           messages: [
             { role: 'system', content: systemPrompt },
-            ...messages.map((msg) => ({
+            ...messages.map((msg, idx) => ({
               role: msg.role,
-              content: msg.content,
+              content:
+                hasAttachments && idx === lastUserIdx
+                  ? [
+                      { type: 'text', text: msg.content },
+                      ...attachments.map((a) => ({
+                        type: 'image_url',
+                        image_url: {
+                          url: `data:${a.mimeType};base64,${a.base64Data}`,
+                        },
+                      })),
+                    ]
+                  : msg.content,
             })),
           ],
-          temperature: 0.4,
+          temperature,
         },
       };
 
@@ -177,11 +226,24 @@ function buildProviderRequest(params: {
           model,
           max_tokens: 2048,
           system: systemPrompt,
-          messages: messages.map((msg) => ({
+          messages: messages.map((msg, idx) => ({
             role: msg.role,
-            content: msg.content,
+            content:
+              hasAttachments && idx === lastUserIdx
+                ? [
+                    { type: 'text', text: msg.content },
+                    ...attachments.map((a) => ({
+                      type: 'image',
+                      source: {
+                        type: 'base64',
+                        media_type: a.mimeType,
+                        data: a.base64Data,
+                      },
+                    })),
+                  ]
+                : msg.content,
           })),
-          temperature: 0.4,
+          temperature,
         },
       };
   }
@@ -434,10 +496,28 @@ export async function sendChatMessage(
     input.messages
   );
 
-  const { systemPrompt, usedContext } = buildSystemPrompt(
+  const builtPrompt = buildSystemPrompt(
     input.activeContext,
     input.includeContext
   );
+  const hasOverride =
+    typeof input.systemPromptOverride === 'string' &&
+    input.systemPromptOverride.trim().length > 0;
+  const systemPrompt = hasOverride
+    ? input.systemPromptOverride!.trim()
+    : builtPrompt.systemPrompt;
+  const usedContext = hasOverride ? false : builtPrompt.usedContext;
+
+  const attachments = Array.isArray(input.attachments)
+    ? input.attachments.filter(
+        (a) => a && typeof a.base64Data === 'string' && a.base64Data.trim().length > 0
+      )
+    : [];
+
+  const temperature =
+    typeof input.temperature === 'number' && Number.isFinite(input.temperature)
+      ? input.temperature
+      : 0.4;
 
   if (input.signal?.aborted) {
     throw new AiChatError(
@@ -462,6 +542,8 @@ export async function sendChatMessage(
     model,
     systemPrompt,
     messages: normalizedMessages,
+    attachments,
+    temperature,
   });
 
   let response: Response;
@@ -526,6 +608,458 @@ export async function sendChatMessage(
     model,
     content,
     usedContext,
+  };
+}
+
+function assertQuestionNotCopyrightRestricted(
+  question: EnrichedQuestion,
+  provider: AiProviderId
+): void {
+  if (question.copyright_restricted || question.context?.copyright_restricted) {
+    throw new AiChatError(
+      'BAD_REQUEST',
+      provider,
+      'Deze opgave is auteursrechtelijk beschermd en mag niet naar een AI-provider worden gestuurd.'
+    );
+  }
+}
+
+function clampScore(score: number, maxPoints: number): number {
+  if (!Number.isFinite(score)) return 0;
+  const clamped = Math.min(maxPoints, Math.max(0, score));
+  return Math.round(clamped * 10) / 10;
+}
+
+function isGradingJsonObject(obj: Record<string, unknown>): boolean {
+  return (
+    'suggestedScore' in obj ||
+    'rubricBreakdown' in obj ||
+    'overallFeedback' in obj
+  );
+}
+
+function scanBalancedJsonCandidates(text: string): string[] {
+  const results: string[] = [];
+  let depth = 0;
+  let start = -1;
+  let inString = false;
+  let escaped = false;
+
+  for (let i = 0; i < text.length; i += 1) {
+    const ch = text[i];
+
+    if (inString) {
+      if (escaped) {
+        escaped = false;
+      } else if (ch === '\\') {
+        escaped = true;
+      } else if (ch === '"') {
+        inString = false;
+      }
+      continue;
+    }
+
+    if (ch === '"') {
+      if (depth > 0) {
+        inString = true;
+      }
+      continue;
+    }
+
+    if (ch === '{') {
+      if (depth === 0) {
+        start = i;
+      }
+      depth += 1;
+    } else if (ch === '}') {
+      if (depth > 0) {
+        depth -= 1;
+        if (depth === 0 && start !== -1) {
+          results.push(text.slice(start, i + 1));
+          start = -1;
+        }
+      }
+    }
+  }
+
+  return results;
+}
+
+function extractJsonCandidate(rawText: string): unknown | null {
+  const trimmed = rawText.trim();
+  const fenceMatch = /```(?:json)?\s*([\s\S]*?)```/i.exec(trimmed);
+  const candidates: string[] = [];
+  if (fenceMatch?.[1]) {
+    candidates.push(fenceMatch[1].trim());
+  }
+  candidates.push(trimmed);
+  for (const balanced of scanBalancedJsonCandidates(trimmed)) {
+    candidates.push(balanced);
+  }
+
+  let firstRecord: Record<string, unknown> | null = null;
+  for (const candidate of candidates) {
+    try {
+      const parsed: unknown = JSON.parse(candidate);
+      if (isRecord(parsed)) {
+        if (isGradingJsonObject(parsed)) {
+          return parsed;
+        }
+        if (!firstRecord) {
+          firstRecord = parsed;
+        }
+      }
+    } catch {
+      // Try next candidate
+    }
+  }
+  return firstRecord;
+}
+
+function parseGradeResponse(
+  rawText: string,
+  question: EnrichedQuestion
+): {
+  suggestedScore: number;
+  overallFeedback: string;
+  rubricBreakdown: AiGradeRubricItem[];
+} {
+  const parsed = extractJsonCandidate(rawText);
+
+  if (isRecord(parsed)) {
+    const rawItems = Array.isArray(parsed.rubricBreakdown)
+      ? parsed.rubricBreakdown
+      : [];
+
+    const rubricBreakdown: AiGradeRubricItem[] = rawItems
+      .filter((item): item is Record<string, unknown> => isRecord(item))
+      .map((item, idx) => {
+        const fallbackCriterion = question.rubric[idx];
+        const maxPoints =
+          typeof item.maxPoints === 'number' && Number.isFinite(item.maxPoints)
+            ? Math.max(0, item.maxPoints)
+            : (fallbackCriterion?.points ?? 1);
+        const rawAwarded =
+          typeof item.awardedPoints === 'number' &&
+          Number.isFinite(item.awardedPoints)
+            ? item.awardedPoints
+            : item.met === true
+              ? maxPoints
+              : 0;
+        const awardedPoints = clampScore(rawAwarded, maxPoints);
+        const met =
+          typeof item.met === 'boolean'
+            ? item.met
+            : awardedPoints >= maxPoints && maxPoints > 0;
+        return {
+          criterion:
+            typeof item.criterion === 'string' && item.criterion.trim()
+              ? item.criterion.trim()
+              : (fallbackCriterion?.criterion ?? `Criterium ${idx + 1}`),
+          maxPoints,
+          awardedPoints,
+          met,
+          feedback:
+            typeof item.feedback === 'string' ? item.feedback.trim() : '',
+        };
+      });
+
+    if (rubricBreakdown.length === 0 && question.rubric.length > 0) {
+      for (const crit of question.rubric) {
+        rubricBreakdown.push({
+          criterion: crit.criterion,
+          maxPoints: crit.points,
+          awardedPoints: 0,
+          met: false,
+          feedback: '',
+        });
+      }
+    }
+
+    const breakdownSum = rubricBreakdown.reduce(
+      (sum, item) => sum + item.awardedPoints,
+      0
+    );
+    const rawSuggested =
+      typeof parsed.suggestedScore === 'number' &&
+      Number.isFinite(parsed.suggestedScore)
+        ? parsed.suggestedScore
+        : breakdownSum;
+
+    const suggestedScore = clampScore(rawSuggested, question.max_points);
+    const overallFeedback =
+      typeof parsed.overallFeedback === 'string' &&
+      parsed.overallFeedback.trim().length > 0
+        ? parsed.overallFeedback.trim()
+        : rawText.trim();
+
+    return {
+      suggestedScore,
+      overallFeedback,
+      rubricBreakdown,
+    };
+  }
+
+  // Prose fallback parser
+  const ratioMatch = /(\d+(?:[.,]\d+)?)\s*(?:\/|van de|uit)\s*(\d+(?:[.,]\d+)?)/i.exec(
+    rawText
+  );
+  const scoreMatch = /(?:score|punten)\s*[:=]\s*(\d+(?:[.,]\d+)?)/i.exec(
+    rawText
+  );
+  let parsedNumericScore = 0;
+  if (ratioMatch?.[1]) {
+    parsedNumericScore = Number(ratioMatch[1].replace(',', '.'));
+  } else if (scoreMatch?.[1]) {
+    parsedNumericScore = Number(scoreMatch[1].replace(',', '.'));
+  }
+
+  const suggestedScore = clampScore(parsedNumericScore, question.max_points);
+  const rubricBreakdown: AiGradeRubricItem[] = question.rubric.map((crit) => ({
+    criterion: crit.criterion,
+    maxPoints: crit.points,
+    awardedPoints: 0,
+    met: false,
+    feedback: 'Zie algemene toelichting hierboven.',
+  }));
+
+  return {
+    suggestedScore,
+    overallFeedback: rawText.trim(),
+    rubricBreakdown,
+  };
+}
+
+export interface GradeStudentAnswerInput {
+  provider: AiProviderId;
+  apiKey: string;
+  model?: string;
+  question: EnrichedQuestion;
+  studentAnswerText: string;
+  imageAttachment?: AiImageAttachment | null;
+  signal?: AbortSignal;
+  fetchImpl?: typeof fetch;
+}
+
+export async function gradeStudentAnswer(
+  input: GradeStudentAnswerInput
+): Promise<AiGradeResult> {
+  assertQuestionNotCopyrightRestricted(input.question, input.provider);
+
+  const trimmedAnswer = (input.studentAnswerText ?? '').trim();
+  const attachment =
+    input.imageAttachment && input.imageAttachment.base64Data.trim().length > 0
+      ? input.imageAttachment
+      : null;
+
+  if (!trimmedAnswer && !attachment) {
+    throw new AiChatError(
+      'BAD_REQUEST',
+      input.provider,
+      'Vul eerst je antwoord in of voeg een foto van je uitwerking toe.'
+    );
+  }
+
+  const q = input.question;
+  const rubricLines =
+    q.rubric.length > 0
+      ? q.rubric
+          .map(
+            (r, idx) =>
+              `${idx + 1}. [${r.points} pt] ${r.criterion}${r.notes ? ` (${r.notes})` : ''}`
+          )
+          .join('\n')
+      : `Geen losse deelcriteria; totaal ${q.max_points} pt.`;
+
+  const sourceBlock =
+    q.context && !q.context.copyright_restricted
+      ? `\nBrontekst (${q.context.title}):\n${q.context.content.slice(0, 4000)}`
+      : '';
+
+  const systemPrompt = [
+    'Je bent een strenge maar eerlijke VWO-corrector die leerlingantwoorden nakijkt volgens het officiële CvTE-correctievoorschrift.',
+    `Vak: ${q.subject} | Onderwerp: ${q.topic} | Maximaal te behalen punten: ${q.max_points}`,
+    q.intro_text ? `Inleiding:\n${q.intro_text}` : '',
+    sourceBlock,
+    `Vraagstelling:\n${q.question_text}`,
+    q.model_answer ? `Modelantwoord:\n${q.model_answer}` : '',
+    `CvTE-scorebolletjes (rubric):\n${rubricLines}`,
+    'Beoordeel het antwoord van de leerling punt voor punt langs de CvTE-scorebolletjes.',
+    'Antwoord UITSLUITEND met geldig JSON (zonder extra tekst buiten het JSON-object) met exact deze structuur:',
+    '{"suggestedScore": number, "overallFeedback": "string in helder Nederlands", "rubricBreakdown": [{"criterion": "string", "maxPoints": number, "awardedPoints": number, "met": boolean, "feedback": "string"}]}',
+  ]
+    .filter(Boolean)
+    .join('\n\n');
+
+  const userContent = trimmedAnswer
+    ? attachment
+      ? `Hier is mijn uitwerking (zie ook de bijgevoegde foto):\n\n${trimmedAnswer}`
+      : `Hier is mijn uitwerking:\n\n${trimmedAnswer}`
+    : 'Beoordeel mijn handgeschreven uitwerking op de bijgevoegde foto langs de CvTE-scorebolletjes.';
+
+  const res = await sendChatMessage({
+    provider: input.provider,
+    apiKey: input.apiKey,
+    model: input.model,
+    messages: [
+      {
+        id: `grade-${Date.now()}`,
+        role: 'user',
+        content: userContent,
+        createdAt: new Date().toISOString(),
+      },
+    ],
+    activeContext: null,
+    includeContext: false,
+    attachments: attachment ? [attachment] : undefined,
+    systemPromptOverride: systemPrompt,
+    temperature: 0.2,
+    signal: input.signal,
+    fetchImpl: input.fetchImpl,
+  });
+
+  const parsed = parseGradeResponse(res.content, q);
+  recordStudyActivityDay();
+
+  return {
+    suggestedScore: parsed.suggestedScore,
+    maxPoints: q.max_points,
+    overallFeedback: parsed.overallFeedback,
+    rubricBreakdown: parsed.rubricBreakdown,
+    rawResponse: res.content,
+    provider: res.provider,
+    model: res.model,
+  };
+}
+
+export interface RequestStepwiseHintInput {
+  provider: AiProviderId;
+  apiKey: string;
+  model?: string;
+  question: EnrichedQuestion;
+  hintLevel: 1 | 2 | 3;
+  previousHints?: readonly string[];
+  signal?: AbortSignal;
+  fetchImpl?: typeof fetch;
+}
+
+const HINT_LEVEL_INSTRUCTIONS: Record<1 | 2 | 3, string> = {
+  1: 'Geef HINT 1: alleen de allereerste denkstap, begripsverheldering of relevante Binas-tabel / formulekaart-regel. Geef GEEN tussenberekeningen of uitkomsten.',
+  2: 'Geef HINT 2: de volgende tussenstap of hoe je de gegevens uit de opgave en eerdere denkstap met elkaar combineert. Geef GEEN eindantwoord.',
+  3: 'Geef HINT 3: een concrete oplossingsrichting op hoofdlijnen waarmee de leerling de opgave zelf kan afmaken. Geef NOOIT het volledige modelantwoord, het volledige correctievoorschrift of het numerieke eindgetal.',
+};
+
+export async function requestStepwiseHint(
+  input: RequestStepwiseHintInput
+): Promise<StepwiseHintResult> {
+  assertQuestionNotCopyrightRestricted(input.question, input.provider);
+
+  const q = input.question;
+  const previousHints = (input.previousHints ?? [])
+    .map((h) => h.trim())
+    .filter((h) => h.length > 0);
+
+  const sourceBlock =
+    q.context && !q.context.copyright_restricted
+      ? `Brontekst (${q.context.title}):\n${q.context.content.slice(0, 4000)}`
+      : '';
+
+  const systemPrompt = [
+    'Je bent een VWO-docent die stapsgewijze hints geeft in helder Nederlands met KaTeX ($...$ / \\ce{...}).',
+    'KRITIEKE REGEL: Geef NOOIT het volledige modelantwoord, het volledige correctievoorschrift of het definitieve eindantwoord/eindgetal prijs.',
+    HINT_LEVEL_INSTRUCTIONS[input.hintLevel],
+    `Vak: ${q.subject} | Onderwerp: ${q.topic} | ${q.max_points} pt`,
+    q.intro_text ? `Inleiding:\n${q.intro_text}` : '',
+    sourceBlock,
+    `Vraagstelling:\n${q.question_text}`,
+    q.model_answer
+      ? `(Alleen ter oriëntatie voor jou om niet te verklappen — NOOIT letterlijk noemen: ${q.model_answer})`
+      : '',
+  ]
+    .filter(Boolean)
+    .join('\n\n');
+
+  const prevBlock =
+    previousHints.length > 0
+      ? `Eerder gegeven hints:\n${previousHints.map((h, i) => `- Hint ${i + 1}: ${h}`).join('\n')}\n\n`
+      : '';
+
+  const res = await sendChatMessage({
+    provider: input.provider,
+    apiKey: input.apiKey,
+    model: input.model,
+    messages: [
+      {
+        id: `hint-${input.hintLevel}-${Date.now()}`,
+        role: 'user',
+        content: `${prevBlock}Geef nu hint ${input.hintLevel} voor deze opgave zonder het antwoord te verklappen.`,
+        createdAt: new Date().toISOString(),
+      },
+    ],
+    activeContext: null,
+    includeContext: false,
+    systemPromptOverride: systemPrompt,
+    temperature: 0.3,
+    signal: input.signal,
+    fetchImpl: input.fetchImpl,
+  });
+
+  return {
+    level: input.hintLevel,
+    content: res.content,
+    provider: res.provider,
+    model: res.model,
+  };
+}
+
+export interface GenerateAiStudyPlanInput {
+  provider: AiProviderId;
+  apiKey: string;
+  model?: string;
+  plan: StudyPlan;
+  signal?: AbortSignal;
+  fetchImpl?: typeof fetch;
+}
+
+export async function generateAiStudyPlan(
+  input: GenerateAiStudyPlanInput
+): Promise<StudyPlan> {
+  const { plan } = input;
+  const blockSummary = plan.blocks
+    .map(
+      (b) =>
+        `- ${b.dayLabel}: ${b.subject} — ${b.topic} (${b.durationMinutes} min, focus: ${b.focusReason})`
+    )
+    .join('\n');
+
+  const systemPrompt = [
+    'Je bent een VWO-studiecoach. Geef een beknopt, concreet en motiverend Nederlands studieadvies (max 4 korte aandachtspunten) op basis van het weekschema.',
+    'Geef praktische examenvoorbereidingstips (bijv. hoe je foutenboek-opgaven aanpakt en wanneer je Binas/formulekaart gebruikt).',
+  ].join('\n');
+
+  const res = await sendChatMessage({
+    provider: input.provider,
+    apiKey: input.apiKey,
+    model: input.model,
+    messages: [
+      {
+        id: `studyplan-${Date.now()}`,
+        role: 'user',
+        content: `Vakken: ${plan.config.subjects.join(', ')} (${plan.config.weeklyHours} uur/week).\nWeekplanning:\n${blockSummary}`,
+        createdAt: new Date().toISOString(),
+      },
+    ],
+    activeContext: null,
+    includeContext: false,
+    systemPromptOverride: systemPrompt,
+    temperature: 0.4,
+    signal: input.signal,
+    fetchImpl: input.fetchImpl,
+  });
+
+  return {
+    ...plan,
+    aiSummary: res.content,
   };
 }
 

@@ -26,6 +26,14 @@ rules_version = '2';
 //   - mockAttempts: list (required, size <= 100)
 //   - updatedAt: string (required, ISO-8601 timestamp string, length <= 64)
 //
+// Document: users/{uid}/private/annotations
+// Purpose: Stores the authenticated user's text highlights and bookmarked questions.
+// Access: Strictly owner-only (get, create, update, delete; no list).
+// Fields (all required, no extraneous fields allowed):
+//   - highlights: map (required, question_id -> list of highlights, size <= 2000)
+//   - bookmarks: map (required, question_id -> bookmark entry, size <= 2000)
+//   - updatedAt: string (required, ISO-8601 timestamp string, length <= 64)
+//
 // All other collections and documents are denied by default.
 // ===============================================================
 
@@ -99,6 +107,17 @@ service cloud.firestore {
         && isValidDateString(data.updatedAt);
     }
 
+    function isValidAnnotations(data) {
+      let allowedFields = ['highlights', 'bookmarks', 'updatedAt'];
+      return hasOnlyAllowedFields(data, allowedFields)
+        && hasRequiredFields(data, allowedFields)
+        && data.highlights is map
+        && data.highlights.size() <= 2000
+        && data.bookmarks is map
+        && data.bookmarks.size() <= 2000
+        && isValidDateString(data.updatedAt);
+    }
+
     // ===============================================================
     // Collection / Document Rules
     // ===============================================================
@@ -114,6 +133,13 @@ service cloud.firestore {
       allow get: if isOwner(uid);
       allow create: if isOwner(uid) && isValidProgress(request.resource.data);
       allow update: if isOwner(uid) && isValidProgress(request.resource.data);
+      allow delete: if isOwner(uid);
+    }
+
+    match /users/{uid}/private/annotations {
+      allow get: if isOwner(uid);
+      allow create: if isOwner(uid) && isValidAnnotations(request.resource.data);
+      allow update: if isOwner(uid) && isValidAnnotations(request.resource.data);
       allow delete: if isOwner(uid);
     }
 

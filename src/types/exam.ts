@@ -173,6 +173,16 @@ export interface EnrichedQuestion extends Question {
   context: ExamContext | null;
 }
 
+export type SpacedRepetitionIntervalDays = 1 | 3 | 7;
+
+export interface SpacedRepetitionState {
+  interval_days: SpacedRepetitionIntervalDays;
+  repetitions: number;
+  next_review_at: string; // ISO-8601 UTC timestamp
+  last_reviewed_at: string | null;
+  last_reason: 'low_score' | 'difficult_flag';
+}
+
 export interface QuestionProgress {
   question_id: string;
   completed: boolean;
@@ -180,6 +190,44 @@ export interface QuestionProgress {
   completed_at: string | null;
   notes?: string | null;
   canvas_annotation_data_url?: string | null;
+  difficult?: boolean;
+  spaced_repetition?: SpacedRepetitionState | null;
+}
+
+export interface BookmarkEntry {
+  question_id: string;
+  created_at: string; // ISO-8601
+}
+
+export interface StudyPlanConfig {
+  subjects: Subject[];
+  weeklyHours: number;
+  examTargetDate?: string | null; // YYYY-MM-DD
+}
+
+export interface StudyPlanBlock {
+  id: string;
+  dayIndex: number; // 0 = Maandag .. 6 = Zondag
+  dayLabel: string;
+  subject: Subject;
+  topic: string;
+  durationMinutes: number;
+  focusReason: 'zwak_onderwerp' | 'foutenboek' | 'oefening';
+  recommendedQuestionCount: number;
+  notes?: string;
+}
+
+export interface StudyPlan {
+  id: string;
+  created_at: string;
+  config: StudyPlanConfig;
+  blocks: StudyPlanBlock[];
+  aiSummary?: string | null;
+}
+
+export interface PomodoroSettings {
+  workMinutes: number;
+  breakMinutes: number;
 }
 
 export type QuestionSortOrder =

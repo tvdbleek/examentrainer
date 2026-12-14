@@ -23,11 +23,17 @@ import { getAiSettings, getDefaultAiSettings, saveAiSettings } from '@/lib/aiSto
 import {
   AI_SETTINGS_SYNC_EVENT,
   pushAiSettingsToCloud,
+  pushAnnotationsToCloud,
   pushProgressToCloud,
   syncAccountOnSignIn,
 } from '@/lib/cloudSync';
 import { getFirebaseAuth } from '@/lib/firebase';
-import { getAllProgress, getMockExamAttempts } from '@/lib/progressStorage';
+import {
+  getAllHighlightsMap,
+  getAllProgress,
+  getBookmarksMap,
+  getMockExamAttempts,
+} from '@/lib/progressStorage';
 import { AiSettingsState } from '@/types/aiChat';
 
 export type SyncStatus = 'idle' | 'syncing' | 'synced' | 'error';
@@ -48,6 +54,7 @@ export interface AuthContextValue {
   syncNow: () => Promise<void>;
   notifySettingsChanged: (nextSettings: AiSettingsState) => void;
   notifyProgressChanged: () => void;
+  notifyAnnotationsChanged: () => void;
 }
 
 const NOOP = () => {};
@@ -69,6 +76,7 @@ const FALLBACK_AUTH_CONTEXT: AuthContextValue = {
   syncNow: ASYNC_NOOP,
   notifySettingsChanged: NOOP,
   notifyProgressChanged: NOOP,
+  notifyAnnotationsChanged: NOOP,
 };
 
 const AuthContext = createContext<AuthContextValue>(FALLBACK_AUTH_CONTEXT);
@@ -117,6 +125,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
 
   const userRef = useRef<User | null>(null);
   const progressSyncTimerRef = useRef<number | null>(null);
+  const annotationsSyncTimerRef = useRef<number | null>(null);
 
   const runInitialSync = useCallback(async (uid: string) => {
     setSyncStatus('syncing');
@@ -158,6 +167,9 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
       unsubscribe();
       if (progressSyncTimerRef.current !== null) {
         window.clearTimeout(progressSyncTimerRef.current);
+      }
+      if (annotationsSyncTimerRef.current !== null) {
+        window.clearTimeout(annotationsSyncTimerRef.current);
       }
     };
   }, [runInitialSync]);
@@ -209,6 +221,11 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
           current.uid,
           getAllProgress(),
           getMockExamAttempts()
+        ),
+        pushAnnotationsToCloud(
+          current.uid,
+          getAllHighlightsMap(),
+          getBookmarksMap()
         ),
       ]);
       setSyncStatus('synced');
@@ -272,6 +289,37 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     }, 800);
   }, []);
 
+  const notifyAnnotationsChanged = useCallback(() => {
+    const current = userRef.current;
+    if (!current) return;
+    if (annotationsSyncTimerRef.current !== null) {
+      window.clearTimeout(annotationsSyncTimerRef.current);
+    }
+    annotationsSyncTimerRef.current = window.setTimeout(() => {
+      const activeUser = userRef.current;
+      if (!activeUser) return;
+      setSyncStatus('syncing');
+      void pushAnnotationsToCloud(
+        activeUser.uid,
+        getAllHighlightsMap(),
+        getBookmarksMap()
+      )
+        .then(() => {
+          setSyncStatus('synced');
+          setSyncError(null);
+          setLastSyncedAt(new Date().toISOString());
+        })
+        .catch((err) => {
+          setSyncStatus('error');
+          setSyncError(
+            err instanceof Error
+              ? `Kon markeringen niet synchroniseren: ${err.message}`
+              : 'Kon markeringen niet synchroniseren.'
+          );
+        });
+    }, 800);
+  }, []);
+
   const value = useMemo<AuthContextValue>(
     () => ({
       user,
@@ -289,6 +337,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
       syncNow,
       notifySettingsChanged,
       notifyProgressChanged,
+      notifyAnnotationsChanged,
     }),
     [
       user,
@@ -304,6 +353,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
       syncNow,
       notifySettingsChanged,
       notifyProgressChanged,
+      notifyAnnotationsChanged,
     ]
   );
 

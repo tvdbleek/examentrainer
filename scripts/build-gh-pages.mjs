@@ -102,10 +102,34 @@ function restoreDynamicRoutes(moved) {
   }
 }
 
+function rewriteOutManifest(outDir) {
+  const manifestPath = path.join(outDir, 'manifest.json');
+  if (!fs.existsSync(manifestPath)) {
+    throw new Error(`Expected static export manifest at ${manifestPath}`);
+  }
+  const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
+  manifest.start_url = `${BASE_PATH}/`;
+  manifest.scope = `${BASE_PATH}/`;
+  if (Array.isArray(manifest.icons)) {
+    manifest.icons = manifest.icons.map((icon) => {
+      if (
+        icon &&
+        typeof icon.src === 'string' &&
+        icon.src.startsWith('/') &&
+        !icon.src.startsWith(`${BASE_PATH}/`)
+      ) {
+        return { ...icon, src: `${BASE_PATH}${icon.src}` };
+      }
+      return icon;
+    });
+  }
+  fs.writeFileSync(manifestPath, `${JSON.stringify(manifest, null, 2)}\n`, 'utf8');
+  console.log(`Updated out/manifest.json for ${BASE_PATH}/`);
+}
+
 function main() {
   generateExamsBundle();
 
-  // Also update manifest.json icons/start_url temporarily? No, manifest.json uses relative paths or we keep it valid.
   const moved = stashDynamicRoutes();
   let exitCode = 0;
 
@@ -128,6 +152,7 @@ function main() {
 
     if (exitCode === 0) {
       const outDir = path.join(ROOT, 'out');
+      rewriteOutManifest(outDir);
       fs.writeFileSync(path.join(outDir, '.nojekyll'), '', 'utf8');
       console.log('Static GitHub Pages export created in out/ (with .nojekyll)');
     }

@@ -10,32 +10,46 @@ import {
   FlaskConical,
   GraduationCap,
   Layers,
+  LayoutDashboard,
   Loader2,
   RefreshCw,
+  RotateCcw,
   Settings,
   UserCircle2,
 } from 'lucide-react';
-import React, { useCallback, useEffect, useState } from 'react';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
 
 import { AiChatSidebar } from '@/components/AiChatSidebar';
 import { useAiChatContext } from '@/components/AiContextProvider';
 import { useAuth } from '@/components/AuthProvider';
 import { BsmGeneratorView } from '@/components/BsmGeneratorView';
+import { DashboardView } from '@/components/DashboardView';
 import { ExamGeneratorView } from '@/components/ExamGeneratorView';
+import { FocusPomodoroBar } from '@/components/FocusPomodoroBar';
 import { MockExamView } from '@/components/MockExamView';
-import { QuestionBankView } from '@/components/QuestionBankView';
+import {
+  QuestionBankView,
+  QuestionNavigationRequest,
+} from '@/components/QuestionBankView';
+import { ReviewQueueView } from '@/components/ReviewQueueView';
 import { useTheme } from '@/components/ThemeProvider';
 import { BinasSidebar } from '@/components/sidebars/BinasSidebar';
 import { FormulaCardSidebar } from '@/components/sidebars/FormulaCardSidebar';
 import { PROGRESS_SYNC_EVENT } from '@/lib/cloudSync';
-import { getCompletedQuestionIds } from '@/lib/progressStorage';
+import {
+  getAllProgress,
+  getCompletedQuestionIds,
+} from '@/lib/progressStorage';
+import { getReviewQueueItems } from '@/lib/spacedRepetition';
 import { IS_STATIC_EXPORT, withBasePath } from '@/lib/staticConfig';
 import { cn } from '@/lib/utils';
 import { AI_PROVIDERS } from '@/types/aiChat';
-import { Exam } from '@/types/exam';
+import { EnrichedQuestion, Exam, Subject } from '@/types/exam';
 
 type WorkspaceTab =
   | 'vragenbank'
+  | 'herhalen'
+  | 'dashboard'
   | 'voltooid'
   | 'toetsgenerator'
   | 'oefenexamens'
@@ -47,6 +61,8 @@ const TABS: Array<{
   icon: React.ComponentType<{ className?: string }>;
 }> = [
   { id: 'vragenbank', label: 'Vragenbank', icon: Layers },
+  { id: 'herhalen', label: 'Herhalen', icon: RotateCcw },
+  { id: 'dashboard', label: 'Dashboard', icon: LayoutDashboard },
   { id: 'voltooid', label: 'Voltooid', icon: CheckCircle2 },
   { id: 'toetsgenerator', label: 'Toetsgenerator', icon: FileSpreadsheet },
   { id: 'oefenexamens', label: 'Oefenexamens', icon: Clock },
@@ -67,13 +83,62 @@ export default function HomePage() {
   const [loading, setLoading] = useState<boolean>(true);
   const [loadError, setLoadError] = useState<string | null>(null);
   const [completedCount, setCompletedCount] = useState<number>(0);
+  const [dueCount, setDueCount] = useState<number>(0);
+  const [isFocusMode, setIsFocusMode] = useState<boolean>(false);
+  const [navigationRequest, setNavigationRequest] =
+    useState<QuestionNavigationRequest | null>(null);
+  const navNonceRef = useRef<number>(0);
+  const examsRef = useRef<Exam[]>([]);
+  examsRef.current = exams;
   const [showFormulaSidebar, setShowFormulaSidebar] = useState<boolean>(false);
   const [showBinasSidebar, setShowBinasSidebar] = useState<boolean>(false);
 
-  const refreshCompletedCount = useCallback(() => {
+  const syncLocalProgressMetrics = useCallback((examList?: Exam[]) => {
+    const list = examList ?? examsRef.current;
     setCompletedCount(getCompletedQuestionIds().size);
+    const due = getReviewQueueItems(list, getAllProgress()).filter(
+      (item) => item.isDue
+    ).length;
+    setDueCount(due);
+  }, []);
+
+  const refreshCompletedCount = useCallback(() => {
+    syncLocalProgressMetrics();
     notifyProgressChanged();
-  }, [notifyProgressChanged]);
+  }, [syncLocalProgressMetrics, notifyProgressChanged]);
+
+  const handleToggleFocusMode = useCallback(() => {
+    setIsFocusMode((prev) => !prev);
+  }, []);
+
+  const handleOpenTopic = useCallback((subject: Subject, topic: string) => {
+    navNonceRef.current += 1;
+    setNavigationRequest({
+      subject,
+      topic,
+      nonce: navNonceRef.current,
+    });
+    setActiveTab('vragenbank');
+  }, []);
+
+  const handleOpenQuestion = useCallback((q: EnrichedQuestion) => {
+    navNonceRef.current += 1;
+    setNavigationRequest({
+      subject: q.subject,
+      questionId: q.id,
+      nonce: navNonceRef.current,
+    });
+    setActiveTab('vragenbank');
+  }, []);
+
+  const handleOpenReviewQueue = useCallback(() => {
+    setNavigationRequest(null);
+    setActiveTab('herhalen');
+  }, []);
+
+  const handleNavigationHandled = useCallback((nonce: number) => {
+    setNavigationRequest((prev) => (prev?.nonce === nonce ? null : prev));
+  }, []);
 
   const fetchExams = useCallback(async () => {
     setLoading(true);
@@ -87,7 +152,9 @@ export default function HomePage() {
         throw new Error(`HTTP ${response.status}`);
       }
       const data = await response.json();
-      setExams(Array.isArray(data.exams) ? data.exams : []);
+      const loadedExams: Exam[] = Array.isArray(data.exams) ? data.exams : [];
+      setExams(loadedExams);
+      syncLocalProgressMetrics(loadedExams);
     } catch (err) {
       setLoadError(
         err instanceof Error
@@ -97,190 +164,229 @@ export default function HomePage() {
     } finally {
       setLoading(false);
     }
-  }, []);
+  }, [syncLocalProgressMetrics]);
 
   useEffect(() => {
     fetchExams();
-    setCompletedCount(getCompletedQuestionIds().size);
+  }, [fetchExams]);
+
+  useEffect(() => {
+    syncLocalProgressMetrics();
 
     const handleProgressSync = () => {
-      setCompletedCount(getCompletedQuestionIds().size);
+      syncLocalProgressMetrics();
     };
     window.addEventListener(PROGRESS_SYNC_EVENT, handleProgressSync);
     return () => {
       window.removeEventListener(PROGRESS_SYNC_EVENT, handleProgressSync);
     };
-  }, [fetchExams]);
+  }, [syncLocalProgressMetrics]);
+
+  const showFocusPomodoroBar =
+    isFocusMode ||
+    activeTab === 'vragenbank' ||
+    activeTab === 'voltooid' ||
+    activeTab === 'herhalen';
 
   return (
     <div className="min-h-screen flex flex-col bg-[var(--bg-page)] text-[var(--text-primary)]">
-      {/* Sticky App Header */}
-      <header className="sticky top-0 z-30 border-b border-[var(--border-color)] bg-[var(--bg-surface)]/95 backdrop-blur">
-        <div className="mx-auto max-w-7xl px-3 sm:px-6 py-3">
-          <div className="flex flex-wrap items-center justify-between gap-3">
-            {/* Brand */}
-            <div className="flex items-center gap-2.5">
-              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[var(--accent-primary)] text-white shadow-sm">
-                <GraduationCap className="h-6 w-6" />
+      {/* Sticky App Header (hidden in Focus Mode) */}
+      {!isFocusMode && (
+        <header className="sticky top-0 z-30 border-b border-[var(--border-color)] bg-[var(--bg-surface)]/95 backdrop-blur">
+          <div className="mx-auto max-w-7xl px-3 sm:px-6 py-3">
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              {/* Brand */}
+              <div className="flex items-center gap-2.5">
+                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[var(--accent-primary)] text-white shadow-sm">
+                  <GraduationCap className="h-6 w-6" />
+                </div>
+                <div>
+                  <h1 className="text-base sm:text-lg font-extrabold tracking-tight text-[var(--text-primary)]">
+                    VWO Examenblad Oefenplatform
+                  </h1>
+                  <p className="text-xs text-[var(--text-secondary)]">
+                    8 VWO-vakken &bull; CvTE Toetsgenerator &bull; Oefenexamens &amp; BSM Studio
+                  </p>
+                </div>
               </div>
-              <div>
-                <h1 className="text-base sm:text-lg font-extrabold tracking-tight text-[var(--text-primary)]">
-                  VWO Examenblad Oefenplatform
-                </h1>
-                <p className="text-xs text-[var(--text-secondary)]">
-                  8 VWO-vakken &bull; CvTE Toetsgenerator &bull; Oefenexamens &amp; BSM Studio
-                </p>
-              </div>
-            </div>
 
-            {/* Reference Tools + AI Chatbot + Theme Switcher */}
-            <div className="flex flex-wrap items-center gap-2">
-              <button
-                type="button"
-                onClick={() => {
-                  closeChat();
-                  setShowBinasSidebar(false);
-                  setShowFormulaSidebar((prev) => !prev);
-                }}
-                className="inline-flex items-center gap-1.5 rounded-lg border border-[var(--border-color)] bg-[var(--bg-page)] px-2.5 py-1.5 text-xs font-semibold text-[var(--text-primary)] hover:bg-[var(--bg-surface-muted)]"
-              >
-                <BookOpen className="h-3.5 w-3.5 text-[var(--accent-primary)]" />
-                <span className="hidden sm:inline">Formulekaart</span>
-              </button>
-
-              <button
-                type="button"
-                onClick={() => {
-                  closeChat();
-                  setShowFormulaSidebar(false);
-                  setShowBinasSidebar((prev) => !prev);
-                }}
-                className="inline-flex items-center gap-1.5 rounded-lg border border-[var(--border-color)] bg-[var(--bg-page)] px-2.5 py-1.5 text-xs font-semibold text-[var(--text-primary)] hover:bg-[var(--bg-surface-muted)]"
-              >
-                <FlaskConical className="h-3.5 w-3.5 text-[var(--accent-primary)]" />
-                <span className="hidden sm:inline">Binas</span>
-              </button>
-
-              <button
-                type="button"
-                data-testid="ai-chat-open-btn"
-                aria-pressed={isChatOpen}
-                onClick={() => {
-                  setShowFormulaSidebar(false);
-                  setShowBinasSidebar(false);
-                  toggleChat();
-                }}
-                className={cn(
-                  'inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition',
-                  isChatOpen
-                    ? 'border-[var(--accent-primary)] bg-[var(--accent-primary)] text-white shadow-sm'
-                    : 'border-[var(--border-color)] bg-[var(--bg-page)] text-[var(--text-primary)] hover:bg-[var(--bg-surface-muted)]'
-                )}
-              >
-                <Bot
-                  className={cn(
-                    'h-3.5 w-3.5',
-                    isChatOpen ? 'text-white' : 'text-[var(--accent-primary)]'
-                  )}
-                />
-                <span>AI Tutor</span>
-                <span
-                  className={cn(
-                    'hidden md:inline-flex items-center gap-1 rounded px-1.5 py-0.5 text-[10px] font-bold',
-                    isChatOpen
-                      ? 'bg-white/20 text-white'
-                      : 'bg-[var(--accent-soft)] text-[var(--accent-primary)]'
-                  )}
-                >
-                  <span
-                    aria-hidden="true"
-                    className={cn(
-                      'inline-block h-1.5 w-1.5 rounded-full',
-                      aiSettings.keys[aiSettings.activeProvider].trim().length > 0
-                        ? 'bg-emerald-500'
-                        : 'bg-amber-400'
-                    )}
-                  />
-                  {AI_PROVIDERS[aiSettings.activeProvider].shortLabel}
-                </span>
-              </button>
-
-              <button
-                type="button"
-                data-testid="account-open-btn"
-                onClick={openAccountModal}
-                className={cn(
-                  'inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition',
-                  user
-                    ? 'border-emerald-500/50 bg-emerald-500/10 text-[var(--text-primary)] hover:bg-emerald-500/20'
-                    : 'border-[var(--border-color)] bg-[var(--bg-page)] text-[var(--text-primary)] hover:bg-[var(--bg-surface-muted)]'
-                )}
-              >
-                <UserCircle2
-                  className={cn(
-                    'h-3.5 w-3.5',
-                    user ? 'text-emerald-600' : 'text-[var(--accent-primary)]'
-                  )}
-                />
-                <span className="hidden sm:inline max-w-[120px] truncate">
-                  {user ? (user.email?.split('@')[0] ?? 'Account') : 'Inloggen'}
-                </span>
-              </button>
-
-              <button
-                type="button"
-                data-testid="settings-open-btn"
-                aria-label="Instellingen"
-                title="Instellingen & Thema"
-                onClick={openSettings}
-                className="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-[var(--border-color)] bg-[var(--bg-page)] text-[var(--text-secondary)] transition hover:bg-[var(--bg-surface-muted)] hover:text-[var(--text-primary)]"
-              >
-                <Settings className="h-4 w-4" />
-              </button>
-            </div>
-          </div>
-
-          {/* Navigation Tabs */}
-          <nav
-            aria-label="Hoofdnavigatie"
-            className="mt-3 flex items-center gap-1.5 overflow-x-auto pb-0.5"
-          >
-            {TABS.map((tab) => {
-              const Icon = tab.icon;
-              const isActive = activeTab === tab.id;
-              return (
+              {/* Reference Tools + AI Chatbot + Theme Switcher */}
+              <div className="flex flex-wrap items-center gap-2">
                 <button
-                  key={tab.id}
                   type="button"
-                  onClick={() => setActiveTab(tab.id)}
-                  data-testid={`nav-tab-${tab.id}`}
+                  onClick={() => {
+                    closeChat();
+                    setShowBinasSidebar(false);
+                    setShowFormulaSidebar((prev) => !prev);
+                  }}
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-[var(--border-color)] bg-[var(--bg-page)] px-2.5 py-1.5 text-xs font-semibold text-[var(--text-primary)] hover:bg-[var(--bg-surface-muted)]"
+                >
+                  <BookOpen className="h-3.5 w-3.5 text-[var(--accent-primary)]" />
+                  <span className="hidden sm:inline">Formulekaart</span>
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() => {
+                    closeChat();
+                    setShowFormulaSidebar(false);
+                    setShowBinasSidebar((prev) => !prev);
+                  }}
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-[var(--border-color)] bg-[var(--bg-page)] px-2.5 py-1.5 text-xs font-semibold text-[var(--text-primary)] hover:bg-[var(--bg-surface-muted)]"
+                >
+                  <FlaskConical className="h-3.5 w-3.5 text-[var(--accent-primary)]" />
+                  <span className="hidden sm:inline">Binas</span>
+                </button>
+
+                <button
+                  type="button"
+                  data-testid="ai-chat-open-btn"
+                  aria-pressed={isChatOpen}
+                  onClick={() => {
+                    setShowFormulaSidebar(false);
+                    setShowBinasSidebar(false);
+                    toggleChat();
+                  }}
                   className={cn(
-                    'inline-flex shrink-0 items-center gap-1.5 rounded-lg border px-3.5 py-2 text-xs sm:text-sm font-semibold transition',
-                    isActive
+                    'inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition',
+                    isChatOpen
                       ? 'border-[var(--accent-primary)] bg-[var(--accent-primary)] text-white shadow-sm'
                       : 'border-[var(--border-color)] bg-[var(--bg-page)] text-[var(--text-primary)] hover:bg-[var(--bg-surface-muted)]'
                   )}
                 >
-                  <Icon className="h-4 w-4" />
-                  <span>{tab.label}</span>
-                  {tab.id === 'voltooid' && (
+                  <Bot
+                    className={cn(
+                      'h-3.5 w-3.5',
+                      isChatOpen ? 'text-white' : 'text-[var(--accent-primary)]'
+                    )}
+                  />
+                  <span>AI Tutor</span>
+                  <span
+                    className={cn(
+                      'hidden md:inline-flex items-center gap-1 rounded px-1.5 py-0.5 text-[10px] font-bold',
+                      isChatOpen
+                        ? 'bg-white/20 text-white'
+                        : 'bg-[var(--accent-soft)] text-[var(--accent-primary)]'
+                    )}
+                  >
                     <span
+                      aria-hidden="true"
                       className={cn(
-                        'ml-0.5 rounded-full px-1.5 py-0.5 text-[10px] font-bold',
-                        isActive
-                          ? 'bg-white/20 text-white'
-                          : 'bg-[var(--accent-soft)] text-[var(--accent-primary)]'
+                        'inline-block h-1.5 w-1.5 rounded-full',
+                        aiSettings.keys[aiSettings.activeProvider].trim().length > 0
+                          ? 'bg-emerald-500'
+                          : 'bg-amber-400'
                       )}
-                    >
-                      {completedCount}
-                    </span>
-                  )}
+                    />
+                    {AI_PROVIDERS[aiSettings.activeProvider].shortLabel}
+                  </span>
                 </button>
-              );
-            })}
-          </nav>
-        </div>
-      </header>
+
+                <button
+                  type="button"
+                  data-testid="account-open-btn"
+                  onClick={openAccountModal}
+                  className={cn(
+                    'inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition',
+                    user
+                      ? 'border-emerald-500/50 bg-emerald-500/10 text-[var(--text-primary)] hover:bg-emerald-500/20'
+                      : 'border-[var(--border-color)] bg-[var(--bg-page)] text-[var(--text-primary)] hover:bg-[var(--bg-surface-muted)]'
+                  )}
+                >
+                  <UserCircle2
+                    className={cn(
+                      'h-3.5 w-3.5',
+                      user ? 'text-emerald-600' : 'text-[var(--accent-primary)]'
+                    )}
+                  />
+                  <span className="hidden sm:inline max-w-[120px] truncate">
+                    {user ? (user.email?.split('@')[0] ?? 'Account') : 'Inloggen'}
+                  </span>
+                </button>
+
+                <button
+                  type="button"
+                  data-testid="settings-open-btn"
+                  aria-label="Instellingen"
+                  title="Instellingen & Thema"
+                  onClick={openSettings}
+                  className="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-[var(--border-color)] bg-[var(--bg-page)] text-[var(--text-secondary)] transition hover:bg-[var(--bg-surface-muted)] hover:text-[var(--text-primary)]"
+                >
+                  <Settings className="h-4 w-4" />
+                </button>
+              </div>
+            </div>
+
+            {/* Navigation Tabs */}
+            <nav
+              aria-label="Hoofdnavigatie"
+              className="mt-3 flex items-center gap-1.5 overflow-x-auto pb-0.5"
+            >
+              {TABS.map((tab) => {
+                const Icon = tab.icon;
+                const isActive = activeTab === tab.id;
+                return (
+                  <button
+                    key={tab.id}
+                    type="button"
+                    onClick={() => {
+                      if (tab.id !== 'vragenbank') {
+                        setNavigationRequest(null);
+                      }
+                      setActiveTab(tab.id);
+                    }}
+                    data-testid={`nav-tab-${tab.id}`}
+                    className={cn(
+                      'inline-flex shrink-0 items-center gap-1.5 rounded-lg border px-3.5 py-2 text-xs sm:text-sm font-semibold transition',
+                      isActive
+                        ? 'border-[var(--accent-primary)] bg-[var(--accent-primary)] text-white shadow-sm'
+                        : 'border-[var(--border-color)] bg-[var(--bg-page)] text-[var(--text-primary)] hover:bg-[var(--bg-surface-muted)]'
+                    )}
+                  >
+                    <Icon className="h-4 w-4" />
+                    <span>{tab.label}</span>
+                    {tab.id === 'herhalen' && (
+                      <span
+                        data-testid="nav-tab-herhalen-badge"
+                        className={cn(
+                          'ml-0.5 rounded-full px-1.5 py-0.5 text-[10px] font-bold',
+                          isActive
+                            ? 'bg-white/20 text-white'
+                            : dueCount > 0
+                              ? 'bg-amber-100 text-amber-800 dark:bg-amber-950/60 dark:text-amber-300'
+                              : 'bg-[var(--accent-soft)] text-[var(--accent-primary)]'
+                        )}
+                      >
+                        {dueCount}
+                      </span>
+                    )}
+                    {tab.id === 'voltooid' && (
+                      <span
+                        className={cn(
+                          'ml-0.5 rounded-full px-1.5 py-0.5 text-[10px] font-bold',
+                          isActive
+                            ? 'bg-white/20 text-white'
+                            : 'bg-[var(--accent-soft)] text-[var(--accent-primary)]'
+                        )}
+                      >
+                        {completedCount}
+                      </span>
+                    )}
+                  </button>
+                );
+              })}
+            </nav>
+          </div>
+        </header>
+      )}
+
+      {/* Focus / Pomodoro Bar (always rendered outside hidden header chrome so user can exit Focus Mode) */}
+      {showFocusPomodoroBar && (
+        <FocusPomodoroBar
+          isFocusMode={isFocusMode}
+          onToggleFocusMode={handleToggleFocusMode}
+        />
+      )}
 
       {/* Main Content */}
       <main className="mx-auto w-full max-w-7xl flex-1 px-3 sm:px-6 py-5">
@@ -312,6 +418,24 @@ export default function HomePage() {
                 exams={exams}
                 onlyCompleted={false}
                 onProgressUpdated={refreshCompletedCount}
+                isFocusMode={isFocusMode}
+                onToggleFocusMode={handleToggleFocusMode}
+                navigationRequest={navigationRequest}
+                onNavigationHandled={handleNavigationHandled}
+              />
+            )}
+            {activeTab === 'herhalen' && (
+              <ReviewQueueView
+                exams={exams}
+                onOpenQuestion={handleOpenQuestion}
+                onProgressUpdated={refreshCompletedCount}
+              />
+            )}
+            {activeTab === 'dashboard' && (
+              <DashboardView
+                exams={exams}
+                onOpenTopic={handleOpenTopic}
+                onOpenReviewQueue={handleOpenReviewQueue}
               />
             )}
             {activeTab === 'voltooid' && (
@@ -319,12 +443,19 @@ export default function HomePage() {
                 exams={exams}
                 onlyCompleted={true}
                 onProgressUpdated={refreshCompletedCount}
+                isFocusMode={isFocusMode}
+                onToggleFocusMode={handleToggleFocusMode}
               />
             )}
             {activeTab === 'toetsgenerator' && (
               <ExamGeneratorView exams={exams} />
             )}
-            {activeTab === 'oefenexamens' && <MockExamView exams={exams} />}
+            {activeTab === 'oefenexamens' && (
+              <MockExamView
+                exams={exams}
+                onProgressUpdated={refreshCompletedCount}
+              />
+            )}
             {activeTab === 'bsm' && (
               <BsmGeneratorView onProgressUpdated={refreshCompletedCount} />
             )}

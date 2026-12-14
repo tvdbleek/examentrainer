@@ -87,6 +87,11 @@ export type AiChatErrorCode =
   | 'INVALID_RESPONSE'
   | 'ABORTED';
 
+export interface AiImageAttachment {
+  mimeType: 'image/jpeg' | 'image/png' | 'image/webp';
+  base64Data: string; // raw base64 without data: prefix
+}
+
 export interface SendChatMessageInput {
   provider: AiProviderId;
   apiKey: string;
@@ -94,6 +99,9 @@ export interface SendChatMessageInput {
   messages: readonly ChatMessage[];
   activeContext: ActiveExamContextData | null;
   includeContext: boolean;
+  attachments?: readonly AiImageAttachment[];
+  systemPromptOverride?: string;
+  temperature?: number;
   signal?: AbortSignal;
   fetchImpl?: typeof fetch;
 }
@@ -103,6 +111,31 @@ export interface SendChatMessageResult {
   model: string;
   content: string;
   usedContext: boolean;
+}
+
+export interface AiGradeRubricItem {
+  criterion: string;
+  maxPoints: number;
+  awardedPoints: number;
+  met: boolean;
+  feedback: string;
+}
+
+export interface AiGradeResult {
+  suggestedScore: number;
+  maxPoints: number;
+  overallFeedback: string;
+  rubricBreakdown: AiGradeRubricItem[];
+  rawResponse: string;
+  provider: AiProviderId;
+  model: string;
+}
+
+export interface StepwiseHintResult {
+  level: 1 | 2 | 3;
+  content: string;
+  provider: AiProviderId;
+  model: string;
 }
 
 export const AI_PROVIDERS: Record<AiProviderId, AiProviderMeta> = {

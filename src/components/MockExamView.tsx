@@ -17,6 +17,7 @@ import {
 import React, { useEffect, useMemo, useState } from 'react';
 
 import { useAiChatContext, usePublishExamContext } from '@/components/AiContextProvider';
+import { useAuth } from '@/components/AuthProvider';
 import { MathMarkdown } from '@/components/MathMarkdown';
 import { WorksheetCanvas } from '@/components/WorksheetCanvas';
 import { BinasSidebar } from '@/components/sidebars/BinasSidebar';
@@ -39,6 +40,7 @@ import { Exam, Question, Subject } from '@/types/exam';
 
 export interface MockExamViewProps {
   exams: Exam[];
+  onProgressUpdated?: () => void;
 }
 
 const FORMULA_SUBJECTS: readonly Subject[] = ['Wiskunde B', 'Wiskunde D'];
@@ -53,7 +55,7 @@ function formatCountdown(totalSeconds: number): string {
   return `${pad(hours)}:${pad(minutes)}:${pad(seconds)}`;
 }
 
-export function MockExamView({ exams }: MockExamViewProps) {
+export function MockExamView({ exams, onProgressUpdated }: MockExamViewProps) {
   const playableExams = useMemo(() => {
     return exams
       .filter((ex) => ex.questions.some((q) => !isQuestionExcluded(q, ex)))
@@ -76,6 +78,7 @@ export function MockExamView({ exams }: MockExamViewProps) {
   const [showFormulaSidebar, setShowFormulaSidebar] = useState(false);
   const [showBinasSidebar, setShowBinasSidebar] = useState(false);
   const { isChatOpen, closeChat } = useAiChatContext();
+  const { notifyProgressChanged } = useAuth();
 
   useEffect(() => {
     setAttempts(getMockExamAttempts());
@@ -220,6 +223,8 @@ export function MockExamView({ exams }: MockExamViewProps) {
     };
     const next = saveMockExamAttempt(attempt);
     setAttempts(next);
+    notifyProgressChanged();
+    onProgressUpdated?.();
     setSavedNotice(true);
     window.setTimeout(() => setSavedNotice(false), 2500);
   };

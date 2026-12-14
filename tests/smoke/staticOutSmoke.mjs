@@ -78,6 +78,27 @@ function verifyStaticBundleAndAssets() {
     `Missing bundle file: ${BUNDLE_PATH}`
   );
 
+  const swPath = path.join(OUT_DIR, 'sw.js');
+  assert.ok(fs.existsSync(swPath), `Missing Service Worker file: ${swPath}`);
+  assert.ok(fs.statSync(swPath).size > 0, `Empty Service Worker file: ${swPath}`);
+
+  const outManifestPath = path.join(OUT_DIR, 'manifest.json');
+  assert.ok(fs.existsSync(outManifestPath), `Missing static manifest: ${outManifestPath}`);
+  const outManifest = JSON.parse(fs.readFileSync(outManifestPath, 'utf-8'));
+  assert.equal(outManifest.start_url, `${BASE_PATH}/`, 'out/manifest.json start_url must use /examentrainer/');
+  assert.equal(outManifest.scope, `${BASE_PATH}/`, 'out/manifest.json scope must use /examentrainer/');
+  assert.ok(Array.isArray(outManifest.icons) && outManifest.icons.length >= 3, 'out/manifest.json must contain icons');
+  for (const icon of outManifest.icons) {
+    assert.ok(
+      typeof icon.src === 'string' && icon.src.startsWith(`${BASE_PATH}/icons/`),
+      `out/manifest.json icon src must be prefixed with ${BASE_PATH}/icons/: ${icon?.src}`
+    );
+  }
+
+  const publicManifestPath = path.join(ROOT, 'public', 'manifest.json');
+  const publicManifest = JSON.parse(fs.readFileSync(publicManifestPath, 'utf-8'));
+  assert.equal(publicManifest.start_url, '/', 'public/manifest.json must remain untouched with start_url "/"');
+
   const raw = fs.readFileSync(BUNDLE_PATH, 'utf-8');
   const parsed = JSON.parse(raw);
   assert.ok(Array.isArray(parsed.exams), 'exams-bundle.json must contain an exams array');
@@ -283,7 +304,22 @@ async function runBrowserSmoke(exams, baseUrl) {
     });
     page.on('console', (msg) => {
       if (msg.type() === 'error') {
-        consoleErrors.push(msg.text());
+        const locUrl = msg.location()?.url ?? '';
+        const text = msg.text();
+        const isExternalFontDns =
+          text.includes('ERR_NAME_NOT_RESOLVED') &&
+          (locUrl.includes('fonts.googleapis.com') ||
+            locUrl.includes('fonts.gstatic.com') ||
+            locUrl === '');
+        if (!isExternalFontDns) {
+          consoleErrors.push(`${text}${locUrl ? ` (${locUrl})` : ''}`);
+        }
+      }
+    });
+    page.on('requestfailed', (req) => {
+      const url = req.url();
+      if (url.startsWith('http://127.0.0.1:')) {
+        failedResponses.push(`FAILED ${url}: ${req.failure()?.errorText ?? 'unknown'}`);
       }
     });
     page.on('response', (res) => {
@@ -400,6 +436,70 @@ async function runBrowserSmoke(exams, baseUrl) {
       failedResponses,
       [],
       `Unexpected HTTP >= 400 response(s): ${failedResponses.join(' | ')}`
+    );
+
+    // 4. Verify Service Worker registration, Cache warming, and Offline practice readiness
+    const swScriptUrl = await page.evaluate(async () => {
+      const reg = await navigator.serviceWorker.ready;
+      return reg.active?.scriptURL ?? null;
+    });
+    assert.ok(
+      swScriptUrl && swScriptUrl.endsWith(`${BASE_PATH}/sw.js`),
+      `Service Worker must register at ${BASE_PATH}/sw.js, got ${swScriptUrl}`
+    );
+
+    await page.waitForFunction(
+      async (bundleSuffix) => {
+        const names = await caches.keys();
+        for (const name of names) {
+          const cache = await caches.open(name);
+          const keys = await cache.keys();
+          if (keys.some((req) => req.url.endsWith(bundleSuffix))) {
+            return true;
+          }
+        }
+        return false;
+      },
+      `${BASE_PATH}/exams-bundle.json`,
+      { timeout: 15000 }
+    );
+
+    // Reload once online so SW controls the client, then go offline and verify cached load
+    await page.reload({ waitUntil: 'networkidle' });
+    await context.setOffline(true);
+
+    await page
+      .getByTestId('offline-status-badge')
+      .waitFor({ state: 'visible', timeout: 10000 });
+
+    const offlineBundleCount = await page.evaluate(async (bundlePath) => {
+      const res = await fetch(bundlePath, { cache: 'no-store' });
+      if (!res.ok) return -1;
+      const data = await res.json();
+      return Array.isArray(data.exams) ? data.exams.length : -1;
+    }, `${BASE_PATH}/exams-bundle.json`);
+    assert.equal(
+      offlineBundleCount,
+      exams.length,
+      `Expected offline fetch of ${BASE_PATH}/exams-bundle.json to return ${exams.length} exams, got ${offlineBundleCount}`
+    );
+
+    await page.reload({ waitUntil: 'domcontentloaded' });
+    await page
+      .getByText('Vragenbank (VWO Examenblad)')
+      .waitFor({ state: 'visible', timeout: 15000 });
+    await page
+      .getByTestId('offline-status-badge')
+      .waitFor({ state: 'visible', timeout: 10000 });
+
+    await context.setOffline(false);
+    assert.deepEqual(
+      pageErrors,
+      [],
+      `Unexpected pageerror(s) during offline check: ${pageErrors.join(' | ')}`
+    );
+    console.log(
+      `[smoke] Verified Service Worker (${swScriptUrl}) and offline reload with ${offlineBundleCount} cached exams.`
     );
   } finally {
     await browser.close();

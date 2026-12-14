@@ -2,6 +2,7 @@
 
 import {
   BookOpen,
+  Calculator,
   Check,
   CheckCircle2,
   ChevronLeft,
@@ -10,28 +11,38 @@ import {
   EyeOff,
   FileText,
   Filter,
+  Flag,
   FlaskConical,
   Layers,
   PenTool,
   RotateCcw,
   Search,
   SlidersHorizontal,
+  Star,
   StickyNote,
   Tag,
 } from 'lucide-react';
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 
 import { useAiChatContext, usePublishExamContext } from '@/components/AiContextProvider';
+import { useAuth } from '@/components/AuthProvider';
+import {
+  BETA_SUBJECTS,
+  CalculatorScratchpadOverlay,
+} from '@/components/CalculatorScratchpadOverlay';
 import { MathMarkdown } from '@/components/MathMarkdown';
 import { QuestionDetailView } from '@/components/QuestionDetailView';
 import { WorksheetCanvas } from '@/components/WorksheetCanvas';
 import { BinasSidebar } from '@/components/sidebars/BinasSidebar';
 import { FormulaCardSidebar } from '@/components/sidebars/FormulaCardSidebar';
 import { buildPracticeSetContextSnapshot } from '@/lib/aiContextPrompt';
+import { ANNOTATIONS_SYNC_EVENT, PROGRESS_SYNC_EVENT } from '@/lib/cloudSync';
 import {
   getAllProgress,
+  getBookmarkedQuestionIds,
   getCompletedQuestionIds,
   saveQuestionProgress,
+  toggleQuestionBookmark,
   toggleQuestionCompleted,
 } from '@/lib/progressStorage';
 import {
@@ -42,10 +53,15 @@ import {
   getTagCounts,
   getTopicStatsForSubject,
 } from '@/lib/questionBank';
+import {
+  isQuestionInErrorBook,
+  reconcileSpacedRepetitionForProgress,
+} from '@/lib/spacedRepetition';
 import { cn } from '@/lib/utils';
 import {
   EnrichedQuestion,
   Exam,
+  QuestionProgress,
   SUBJECTS,
   SUBJECT_TOPICS,
   Subject,
@@ -54,10 +70,21 @@ import {
 const FORMULA_SUBJECTS: readonly Subject[] = ['Wiskunde B', 'Wiskunde D'];
 const BINAS_SUBJECTS: readonly Subject[] = ['Natuurkunde', 'Scheikunde', 'Biologie'];
 
+export interface QuestionNavigationRequest {
+  subject?: Subject;
+  topic?: string;
+  questionId?: string;
+  nonce: number;
+}
+
 export interface QuestionBankViewProps {
   exams: Exam[];
   onlyCompleted?: boolean;
   onProgressUpdated?: () => void;
+  isFocusMode?: boolean;
+  onToggleFocusMode?: () => void;
+  navigationRequest?: QuestionNavigationRequest | null;
+  onNavigationHandled?: (nonce: number) => void;
 }
 
 function difficultyBadgeStyle(category: EnrichedQuestion['difficulty_category']): string {
@@ -75,16 +102,23 @@ export function QuestionBankView({
   exams,
   onlyCompleted = false,
   onProgressUpdated,
+  isFocusMode = false,
+  onToggleFocusMode,
+  navigationRequest = null,
+  onNavigationHandled,
 }: QuestionBankViewProps) {
   const [selectedSubject, setSelectedSubject] = useState<Subject | 'ALL'>('ALL');
   const [selectedTopic, setSelectedTopic] = useState<string>('ALL');
   const [selectedTag, setSelectedTag] = useState<string>('ALL');
   const [onlyWithNotes, setOnlyWithNotes] = useState<boolean>(false);
+  const [onlyBookmarks, setOnlyBookmarks] = useState<boolean>(false);
   const [minDifficulty, setMinDifficulty] = useState<number>(1);
   const [maxDifficulty, setMaxDifficulty] = useState<number>(10);
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [sortBy, setSortBy] = useState<QuestionSortOrder>('year_desc');
   const [completedIds, setCompletedIds] = useState<Set<string>>(new Set());
+  const [bookmarkedIds, setBookmarkedIds] = useState<Set<string>>(new Set());
+  const [progressByQuestion, setProgressByQuestion] = useState<Record<string, QuestionProgress>>({});
   const [notesByQuestion, setNotesByQuestion] = useState<Record<string, string>>({});
   const [activeQuestionId, setActiveQuestionId] = useState<string | null>(null);
   const [topicPracticeMode, setTopicPracticeMode] = useState<boolean>(false);
@@ -96,11 +130,16 @@ export function QuestionBankView({
   const [selfScoresByQuestion, setSelfScoresByQuestion] = useState<Record<string, number | null>>({});
   const [showFormulaSidebar, setShowFormulaSidebar] = useState(false);
   const [showBinasSidebar, setShowBinasSidebar] = useState(false);
+  const [showCalcOverlay, setShowCalcOverlay] = useState(false);
+  const lastHandledNavNonceRef = useRef<number | null>(null);
   const { isChatOpen, closeChat } = useAiChatContext();
+  const { notifyProgressChanged, notifyAnnotationsChanged } = useAuth();
 
-  useEffect(() => {
+  const refreshLocalState = useCallback(() => {
     setCompletedIds(getCompletedQuestionIds());
+    setBookmarkedIds(getBookmarkedQuestionIds());
     const allProgress = getAllProgress();
+    setProgressByQuestion(allProgress);
     const initialScores: Record<string, number | null> = {};
     const initialNotes: Record<string, string> = {};
     for (const [qId, entry] of Object.entries(allProgress)) {
@@ -111,13 +150,44 @@ export function QuestionBankView({
     }
     setSelfScoresByQuestion(initialScores);
     setNotesByQuestion(initialNotes);
-  }, [onlyCompleted, activeQuestionId]);
+  }, []);
 
-  // Reset topic and inline practice mode when subject changes
   useEffect(() => {
+    refreshLocalState();
+  }, [onlyCompleted, activeQuestionId, refreshLocalState]);
+
+  useEffect(() => {
+    window.addEventListener(PROGRESS_SYNC_EVENT, refreshLocalState);
+    window.addEventListener(ANNOTATIONS_SYNC_EVENT, refreshLocalState);
+    return () => {
+      window.removeEventListener(PROGRESS_SYNC_EVENT, refreshLocalState);
+      window.removeEventListener(ANNOTATIONS_SYNC_EVENT, refreshLocalState);
+    };
+  }, [refreshLocalState]);
+
+  useEffect(() => {
+    if (!navigationRequest) return;
+    if (lastHandledNavNonceRef.current === navigationRequest.nonce) return;
+    lastHandledNavNonceRef.current = navigationRequest.nonce;
+
+    setSelectedTag('ALL');
+    setOnlyWithNotes(false);
+    setOnlyBookmarks(false);
+    setMinDifficulty(1);
+    setMaxDifficulty(10);
+    setSearchQuery('');
+    setTopicPracticeMode(false);
+    setSelectedSubject(navigationRequest.subject ?? 'ALL');
+    setSelectedTopic(navigationRequest.topic ?? 'ALL');
+    setActiveQuestionId(navigationRequest.questionId ?? null);
+    onNavigationHandled?.(navigationRequest.nonce);
+  }, [navigationRequest, onNavigationHandled]);
+
+  const handleSelectSubject = (nextSubject: Subject | 'ALL') => {
+    setSelectedSubject(nextSubject);
     setSelectedTopic('ALL');
     setTopicPracticeMode(false);
-  }, [selectedSubject]);
+  };
 
   useEffect(() => {
     if (selectedSubject === 'ALL' || selectedTopic === 'ALL') {
@@ -151,15 +221,21 @@ export function QuestionBankView({
       onlyCompleted,
       completedIds,
     });
-    if (!onlyWithNotes) return base;
-    return base.filter((q) => Boolean(notesByQuestion[q.id]));
+    if (!onlyWithNotes && !onlyBookmarks) return base;
+    return base.filter((q) => {
+      if (onlyWithNotes && !notesByQuestion[q.id]) return false;
+      if (onlyBookmarks && !bookmarkedIds.has(q.id)) return false;
+      return true;
+    });
   }, [
     exams,
     selectedSubject,
     selectedTopic,
     selectedTag,
     onlyWithNotes,
+    onlyBookmarks,
     notesByQuestion,
+    bookmarkedIds,
     minDifficulty,
     maxDifficulty,
     searchQuery,
@@ -237,12 +313,25 @@ export function QuestionBankView({
   const handleToggleComplete = (
     e: React.MouseEvent,
     questionId: string,
-    selfScore?: number | null
+    selfScore?: number | null,
+    maxPoints?: number
   ) => {
     e.stopPropagation();
-    toggleQuestionCompleted(questionId, undefined, selfScore);
+    toggleQuestionCompleted(questionId, undefined, selfScore, maxPoints);
     setCompletedIds(getCompletedQuestionIds());
+    setProgressByQuestion(getAllProgress());
+    notifyProgressChanged();
     onProgressUpdated?.();
+  };
+
+  const handleToggleBookmarkCard = (
+    e: React.MouseEvent,
+    questionId: string
+  ) => {
+    e.stopPropagation();
+    toggleQuestionBookmark(questionId);
+    setBookmarkedIds(getBookmarkedQuestionIds());
+    notifyAnnotationsChanged();
   };
 
   const handleTogglePracticeCriterion = (q: EnrichedQuestion, idx: number) => {
@@ -259,14 +348,29 @@ export function QuestionBankView({
 
     const allProgress = getAllProgress();
     const existing = allProgress[q.id];
+    const nextCompleted = existing?.completed ?? completedIds.has(q.id);
+    const nextDifficult = Boolean(existing?.difficult);
+    const nextSr = reconcileSpacedRepetitionForProgress(
+      existing?.spaced_repetition,
+      newScore,
+      q.max_points,
+      nextDifficult,
+      nextCompleted
+    );
+
     saveQuestionProgress({
       question_id: q.id,
-      completed: existing?.completed ?? completedIds.has(q.id),
+      completed: nextCompleted,
       self_score: newScore,
       completed_at: existing?.completed_at ?? null,
       notes: existing?.notes ?? null,
       canvas_annotation_data_url: existing?.canvas_annotation_data_url ?? null,
+      difficult: nextDifficult,
+      spaced_repetition: nextSr,
     });
+    setProgressByQuestion(getAllProgress());
+    notifyProgressChanged();
+    onProgressUpdated?.();
   };
 
   const resetFilters = () => {
@@ -274,6 +378,7 @@ export function QuestionBankView({
     setSelectedTopic('ALL');
     setSelectedTag('ALL');
     setOnlyWithNotes(false);
+    setOnlyBookmarks(false);
     setMinDifficulty(1);
     setMaxDifficulty(10);
     setSearchQuery('');
@@ -373,6 +478,24 @@ export function QuestionBankView({
                 Binas
               </button>
             )}
+
+            <button
+              type="button"
+              data-testid="calc-scratchpad-toggle-btn"
+              aria-pressed={showCalcOverlay}
+              onClick={() => setShowCalcOverlay((prev) => !prev)}
+              className={cn(
+                'inline-flex items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-semibold transition',
+                showCalcOverlay
+                  ? 'border-[var(--accent-primary)] bg-[var(--accent-primary)] text-white'
+                  : BETA_SUBJECTS.includes(selectedSubject)
+                    ? 'border-[var(--accent-primary)]/40 bg-[var(--accent-soft)] text-[var(--accent-primary)] hover:opacity-90'
+                    : 'border-[var(--border-color)] bg-[var(--bg-page)] text-[var(--text-primary)] hover:bg-[var(--bg-surface-muted)]'
+              )}
+            >
+              <Calculator className="h-4 w-4" />
+              <span>Rekenmachine &amp; Klad</span>
+            </button>
           </div>
         </div>
 
@@ -388,7 +511,11 @@ export function QuestionBankView({
               (sum, crit, i) => sum + (checkedCriteria[i] ? crit.points : 0),
               0
             );
-            const currentSelfScore = selfScoresByQuestion[q.id] ?? rubricAwardedTotal;
+            const hasChecked = checkedCriteria.some(Boolean);
+            const storedScore = selfScoresByQuestion[q.id] ?? null;
+            const currentSelfScore = storedScore ?? rubricAwardedTotal;
+            const scoreToSave =
+              storedScore !== null ? storedScore : hasChecked ? rubricAwardedTotal : null;
             const selectedOption = selectedMcOptions[q.id] ?? null;
 
             return (
@@ -427,7 +554,7 @@ export function QuestionBankView({
 
                   <button
                     type="button"
-                    onClick={(e) => handleToggleComplete(e, q.id, currentSelfScore)}
+                    onClick={(e) => handleToggleComplete(e, q.id, scoreToSave, q.max_points)}
                     className={cn(
                       'inline-flex items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-semibold transition',
                       isDone
@@ -665,6 +792,11 @@ export function QuestionBankView({
           onClose={() => setShowBinasSidebar(false)}
           subject={selectedSubject}
         />
+        <CalculatorScratchpadOverlay
+          isOpen={showCalcOverlay}
+          onClose={() => setShowCalcOverlay(false)}
+          subject={selectedSubject}
+        />
       </div>
     );
   }
@@ -687,9 +819,11 @@ export function QuestionBankView({
           }
         }}
         onProgressChange={() => {
-          setCompletedIds(getCompletedQuestionIds());
+          refreshLocalState();
           onProgressUpdated?.();
         }}
+        isFocusMode={isFocusMode}
+        onToggleFocusMode={onToggleFocusMode}
       />
     );
   }
@@ -727,7 +861,7 @@ export function QuestionBankView({
         <div className="flex flex-wrap gap-1.5" role="group" aria-label="Vakkeuze">
           <button
             type="button"
-            onClick={() => setSelectedSubject('ALL')}
+            onClick={() => handleSelectSubject('ALL')}
             className={cn(
               'rounded-lg border px-3 py-1.5 text-xs font-semibold transition',
               selectedSubject === 'ALL'
@@ -741,7 +875,7 @@ export function QuestionBankView({
             <button
               key={subj}
               type="button"
-              onClick={() => setSelectedSubject(subj)}
+              onClick={() => handleSelectSubject(subj)}
               className={cn(
                 'rounded-lg border px-3 py-1.5 text-xs font-semibold transition',
                 selectedSubject === subj
@@ -917,6 +1051,21 @@ export function QuestionBankView({
               <StickyNote className="h-3 w-3" />
               Met mijn notities ({Object.keys(notesByQuestion).length})
             </button>
+            <button
+              type="button"
+              data-testid="filter-bookmarks-btn"
+              aria-pressed={onlyBookmarks}
+              onClick={() => setOnlyBookmarks((prev) => !prev)}
+              className={cn(
+                'inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-[11px] font-semibold transition',
+                onlyBookmarks
+                  ? 'border-amber-500 bg-amber-500 text-white'
+                  : 'border-[var(--border-color)] bg-[var(--bg-page)] text-[var(--text-primary)] hover:bg-[var(--bg-surface-muted)]'
+              )}
+            >
+              <Star className={cn('h-3 w-3', onlyBookmarks && 'fill-white')} />
+              Bladwijzers ({bookmarkedIds.size})
+            </button>
           </div>
         </div>
 
@@ -959,6 +1108,9 @@ export function QuestionBankView({
         <div className="grid grid-cols-1 gap-3">
           {filteredQuestions.map((q) => {
             const isDone = completedIds.has(q.id);
+            const isBookmarked = bookmarkedIds.has(q.id);
+            const qProgress = progressByQuestion[q.id];
+            const isInErrorBook = isQuestionInErrorBook(qProgress, q);
             return (
               <article
                 key={q.id}
@@ -997,6 +1149,16 @@ export function QuestionBankView({
                   </div>
 
                   <div className="flex items-center gap-2">
+                    {isInErrorBook && (
+                      <span
+                        data-testid={`difficult-badge-${q.id}`}
+                        className="inline-flex items-center gap-1 rounded-md border border-rose-300 bg-rose-100 px-2 py-0.5 text-xs font-bold text-rose-800 dark:border-rose-800 dark:bg-rose-950/60 dark:text-rose-200"
+                      >
+                        <Flag className="h-3 w-3" />
+                        Lastig
+                      </span>
+                    )}
+
                     <span
                       className={cn(
                         'rounded-md border px-2 py-0.5 text-xs font-semibold',
@@ -1011,7 +1173,34 @@ export function QuestionBankView({
 
                     <button
                       type="button"
-                      onClick={(e) => handleToggleComplete(e, q.id)}
+                      data-testid="bookmark-toggle-btn"
+                      aria-pressed={isBookmarked}
+                      aria-label={
+                        isBookmarked
+                          ? `Verwijder bladwijzer voor vraag ${q.question_number}`
+                          : `Voeg bladwijzer toe voor vraag ${q.question_number}`
+                      }
+                      onClick={(e) => handleToggleBookmarkCard(e, q.id)}
+                      className={cn(
+                        'inline-flex items-center justify-center rounded-lg border p-1.5 transition',
+                        isBookmarked
+                          ? 'border-amber-400 bg-amber-100 text-amber-700 dark:border-amber-700 dark:bg-amber-950/60 dark:text-amber-300'
+                          : 'border-[var(--border-color)] bg-[var(--bg-page)] text-[var(--text-secondary)] hover:text-amber-600'
+                      )}
+                    >
+                      <Star
+                        className={cn(
+                          'h-3.5 w-3.5',
+                          isBookmarked && 'fill-amber-500 text-amber-500'
+                        )}
+                      />
+                    </button>
+
+                    <button
+                      type="button"
+                      onClick={(e) =>
+                        handleToggleComplete(e, q.id, undefined, q.max_points)
+                      }
                       aria-label={
                         isDone
                           ? `Markeer vraag ${q.question_number} als niet voltooid`

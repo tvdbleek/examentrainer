@@ -4,6 +4,7 @@ import 'katex/dist/katex.min.css';
 import { AccountModal } from '@/components/AccountModal';
 import { AiContextProvider } from '@/components/AiContextProvider';
 import { AuthProvider } from '@/components/AuthProvider';
+import { ServiceWorkerRegistrar } from '@/components/ServiceWorkerRegistrar';
 import { SettingsModal } from '@/components/SettingsModal';
 import { ThemeProvider } from '@/components/ThemeProvider';
 import { withBasePath } from '@/lib/staticConfig';
@@ -52,18 +53,6 @@ export default function RootLayout({
       data-design="studio"
       suppressHydrationWarning
     >
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link
-          rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossOrigin="anonymous"
-        />
-        <link
-          rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
-        />
-      </head>
       <body className="min-h-screen antialiased bg-[var(--bg-page)] text-[var(--text-primary)]">
         <ThemeProvider>
           <AuthProvider>
@@ -71,6 +60,7 @@ export default function RootLayout({
               {children}
               <AccountModal />
               <SettingsModal />
+              <ServiceWorkerRegistrar />
             </AiContextProvider>
           </AuthProvider>
         </ThemeProvider>
