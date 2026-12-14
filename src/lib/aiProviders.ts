@@ -149,7 +149,31 @@ function buildProviderRequest(params: {
   }
 
   switch (provider) {
-    case 'gemini':
+    case 'gemini': {
+      const isGemmaModel = model.toLowerCase().startsWith('gemma-');
+      const firstUserIdx = messages.findIndex((msg) => msg.role === 'user');
+      const contents = messages.map((msg, idx) => {
+        const text =
+          isGemmaModel && idx === firstUserIdx && systemPrompt
+            ? `${systemPrompt}\n\n${msg.content}`
+            : msg.content;
+        return {
+          role: msg.role === 'assistant' ? 'model' : 'user',
+          parts:
+            hasAttachments && idx === lastUserIdx
+              ? [
+                  { text },
+                  ...attachments.map((a) => ({
+                    inlineData: {
+                      mimeType: a.mimeType,
+                      data: a.base64Data,
+                    },
+                  })),
+                ]
+              : [{ text }],
+        };
+      });
+
       return {
         url: `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(
           model
@@ -159,29 +183,20 @@ function buildProviderRequest(params: {
           'x-goog-api-key': trimmedApiKey,
         },
         payload: {
-          systemInstruction: {
-            parts: [{ text: systemPrompt }],
-          },
-          contents: messages.map((msg, idx) => ({
-            role: msg.role === 'assistant' ? 'model' : 'user',
-            parts:
-              hasAttachments && idx === lastUserIdx
-                ? [
-                    { text: msg.content },
-                    ...attachments.map((a) => ({
-                      inlineData: {
-                        mimeType: a.mimeType,
-                        data: a.base64Data,
-                      },
-                    })),
-                  ]
-                : [{ text: msg.content }],
-          })),
+          ...(isGemmaModel
+            ? {}
+            : {
+                systemInstruction: {
+                  parts: [{ text: systemPrompt }],
+                },
+              }),
+          contents,
           generationConfig: {
             temperature,
           },
         },
       };
+    }
 
     case 'openai':
       return {
@@ -1159,7 +1174,9 @@ export async function fetchAvailableProviderModels(
           m.supportedGenerationMethods.includes('generateContent')
       )
       .map((m) => (m.name ?? '').replace(/^models\//, ''))
-      .filter((name) => name.startsWith('gemini-'))
+      .filter(
+        (name) => name.startsWith('gemini-') || name.startsWith('gemma-')
+      )
       .sort((a, b) => b.localeCompare(a, undefined, { numeric: true }));
 
     return Array.from(new Set(models));

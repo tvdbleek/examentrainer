@@ -13,6 +13,7 @@ import {
 } from '@/lib/aiContextPrompt';
 import {
   AiChatError,
+  fetchAvailableProviderModels,
   normalizeProviderMessages,
   sendChatMessage,
 } from '@/lib/aiProviders';
@@ -1254,4 +1255,60 @@ describe('aiProviders: comprehensive error handling across all 3 providers', () 
       });
     }
   );
+
+  it('supports Gemma 4 in Gemini API (folds systemPrompt into first user turn & keeps gemma-* in model list) and WebLLM', async () => {
+    expect(AI_PROVIDERS.webllm.defaultModel).toBe('gemma-4-E2B-it-q4f16_1-MLC');
+    expect(AI_PROVIDERS.webllm.availableModels).toContain(
+      'gemma-4-E2B-it-q4f16_1-MLC'
+    );
+    expect(AI_PROVIDERS.webllm.availableModels).toContain(
+      'gemma-4-E2B-it-q4f32_1-MLC'
+    );
+    expect(AI_PROVIDERS.gemini.availableModels).toContain('gemma-4-31b-it');
+    expect(AI_PROVIDERS.gemini.availableModels).toContain('gemma-4-26b-a4b-it');
+
+    const gemmaFetch = vi.fn<typeof fetch>(async () =>
+      makeJsonResponse({
+        candidates: [{ content: { parts: [{ text: 'Antwoord van Gemma 4' }] } }],
+      })
+    );
+
+    const res = await sendChatMessage({
+      provider: 'gemini',
+      apiKey: 'AIza-gemma-test',
+      model: 'gemma-4-31b-it',
+      messages: [makeChatMessage({ id: 'g1', role: 'user', content: 'Leg kettingregel uit.' })],
+      activeContext: null,
+      includeContext: false,
+      fetchImpl: gemmaFetch,
+    });
+
+    expect(res.content).toBe('Antwoord van Gemma 4');
+    const [, init] = gemmaFetch.mock.calls[0];
+    const parsedBody = JSON.parse(String(init?.body));
+    expect(parsedBody.systemInstruction).toBeUndefined();
+    expect(parsedBody.contents[0].parts[0].text).toContain(BASE_SYSTEM_PROMPT);
+    expect(parsedBody.contents[0].parts[0].text).toContain('Leg kettingregel uit.');
+
+    const listModelsFetch = vi.fn<typeof fetch>(async () =>
+      makeJsonResponse({
+        models: [
+          { name: 'models/gemini-4-hydrogen', supportedGenerationMethods: ['generateContent'] },
+          { name: 'models/gemma-4-31b-it', supportedGenerationMethods: ['generateContent'] },
+          { name: 'models/gemma-4-26b-a4b-it', supportedGenerationMethods: ['generateContent'] },
+          { name: 'models/embedding-001', supportedGenerationMethods: ['embedContent'] },
+        ],
+      })
+    );
+
+    const fetched = await fetchAvailableProviderModels(
+      'gemini',
+      'AIza-gemma-test',
+      listModelsFetch
+    );
+    expect(fetched).toContain('gemma-4-31b-it');
+    expect(fetched).toContain('gemma-4-26b-a4b-it');
+    expect(fetched).toContain('gemini-4-hydrogen');
+    expect(fetched).not.toContain('embedding-001');
+  });
 });
