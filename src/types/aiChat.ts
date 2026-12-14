@@ -1,6 +1,14 @@
 import { RubricCriterion, Subject } from '@/types/exam';
 
-export type AiProviderId = 'gemini' | 'openai' | 'anthropic' | 'webllm';
+export type AiProviderId =
+  | 'gemma_cloud'
+  | 'gemini'
+  | 'openai'
+  | 'anthropic'
+  | 'webllm';
+
+export const DEFAULT_GEMMA_CLOUD_PROXY_URL =
+  'https://gemma4-proxy.vwo-examentrainer.workers.dev';
 
 export interface AiProviderMeta {
   id: AiProviderId;
@@ -140,6 +148,17 @@ export interface StepwiseHintResult {
 }
 
 export const AI_PROVIDERS: Record<AiProviderId, AiProviderMeta> = {
+  gemma_cloud: {
+    id: 'gemma_cloud',
+    label: 'Gemma 4 (Gratis • Cloud)',
+    shortLabel: 'Gemma 4 Cloud',
+    requiresApiKey: false,
+    defaultModel: 'gemma-4-31b-it',
+    availableModels: ['gemma-4-31b-it', 'gemma-4-26b-a4b-it'],
+    keyPlaceholder: 'Geen API-sleutel nodig',
+    docsHint:
+      'Draait gratis via onze beveiligde Cloudflare Worker met Google Gemma 4 — geen eigen API-sleutel nodig en direct klaar voor gebruik.',
+  },
   gemini: {
     id: 'gemini',
     label: 'Gemini (Google)',
@@ -212,6 +231,7 @@ export const AI_PROVIDERS: Record<AiProviderId, AiProviderMeta> = {
 };
 
 export const AI_PROVIDER_LIST: readonly AiProviderMeta[] = [
+  AI_PROVIDERS.gemma_cloud,
   AI_PROVIDERS.webllm,
   AI_PROVIDERS.gemini,
   AI_PROVIDERS.openai,

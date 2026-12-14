@@ -1,0 +1,22 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "gemma4-proxy",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-14",
+  "workers_dev": true,
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1,
+    "traces": {
+      "enabled": true,
+      "head_sampling_rate": 1
+    }
+  },
+  "vars": {
+    "ALLOWED_ORIGINS": "https://tvdbleek.github.io,http://localhost:3000,http://127.0.0.1:3000",
+    "RATE_LIMIT_PER_MINUTE": "20"
+  }
+  // Secret (NOOIT in dit bestand zetten!):
+  // Stel in via Cloudflare Dashboard -> Workers & Pages -> gemma4-proxy -> Settings -> Variables and Secrets
+  // of via CLI: npx wrangler secret put GEMINI_API_KEY
+}

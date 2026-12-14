@@ -155,16 +155,18 @@ export function mergeAiSettings(
   const sanitizedCloud = sanitizeAiSettings(cloud);
   return {
     activeProvider:
-      local.activeProvider === 'webllm'
-        ? 'webllm'
+      local.activeProvider === 'webllm' || local.activeProvider === 'gemma_cloud'
+        ? local.activeProvider
         : sanitizedCloud.activeProvider || local.activeProvider,
     keys: {
+      gemma_cloud: '',
       gemini: sanitizedCloud.keys.gemini || local.keys.gemini,
       openai: sanitizedCloud.keys.openai || local.keys.openai,
       anthropic: sanitizedCloud.keys.anthropic || local.keys.anthropic,
       webllm: '',
     },
     models: {
+      gemma_cloud: local.models.gemma_cloud || sanitizedCloud.models.gemma_cloud,
       gemini: sanitizedCloud.models.gemini || local.models.gemini,
       openai: sanitizedCloud.models.openai || local.models.openai,
       anthropic: sanitizedCloud.models.anthropic || local.models.anthropic,
@@ -461,7 +463,10 @@ export async function pushAiSettingsToCloud(
   if (!db) return;
   const sanitized = sanitizeAiSettings(settings);
   const cloudProvider: 'gemini' | 'openai' | 'anthropic' =
-    sanitized.activeProvider === 'webllm' ? 'gemini' : sanitized.activeProvider;
+    sanitized.activeProvider === 'webllm' ||
+    sanitized.activeProvider === 'gemma_cloud'
+      ? 'gemini'
+      : sanitized.activeProvider;
   const payload: CloudSettingsDoc = {
     activeProvider: cloudProvider,
     keys: {

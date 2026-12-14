@@ -597,6 +597,10 @@ describe('Milestone 2: AiQuestionTools (AI grading with text/photo & progressive
   });
 
   it('prompts to open AI settings when no API key is set, and blocks copyright-restricted questions', async () => {
+    window.localStorage.setItem(
+      AI_SETTINGS_STORAGE_KEY,
+      JSON.stringify({ activeProvider: 'gemini', keys: { gemini: '' } })
+    );
     const q = makeEnrichedQuestion();
     let openSettingsClicked = false;
 

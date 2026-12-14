@@ -208,9 +208,16 @@ describe('aiStorage: settings, key CRUD, masking & chat session', () => {
   it('returns default settings when storage is empty or contains corrupt/invalid data', () => {
     const emptyDefaults = getAiSettings();
     expect(emptyDefaults).toEqual({
-      activeProvider: 'gemini',
-      keys: { gemini: '', openai: '', anthropic: '', webllm: '' },
+      activeProvider: 'gemma_cloud',
+      keys: {
+        gemma_cloud: '',
+        gemini: '',
+        openai: '',
+        anthropic: '',
+        webllm: '',
+      },
       models: {
+        gemma_cloud: AI_PROVIDERS.gemma_cloud.defaultModel,
         gemini: AI_PROVIDERS.gemini.defaultModel,
         openai: AI_PROVIDERS.openai.defaultModel,
         anthropic: AI_PROVIDERS.anthropic.defaultModel,
@@ -230,9 +237,16 @@ describe('aiStorage: settings, key CRUD, masking & chat session', () => {
       })
     );
     expect(getAiSettings()).toEqual({
-      activeProvider: 'gemini',
-      keys: { gemini: 'AIzaTest123', openai: '', anthropic: '', webllm: '' },
+      activeProvider: 'gemma_cloud',
+      keys: {
+        gemma_cloud: '',
+        gemini: 'AIzaTest123',
+        openai: '',
+        anthropic: '',
+        webllm: '',
+      },
       models: {
+        gemma_cloud: AI_PROVIDERS.gemma_cloud.defaultModel,
         gemini: AI_PROVIDERS.gemini.defaultModel,
         openai: 'gpt-4o',
         anthropic: AI_PROVIDERS.anthropic.defaultModel,
@@ -248,6 +262,7 @@ describe('aiStorage: settings, key CRUD, masking & chat session', () => {
 
     let settings = getAiSettings();
     expect(settings.keys).toEqual({
+      gemma_cloud: '',
       gemini: 'AIzaGeminiSecret1234',
       openai: 'sk-openai-secret-5678',
       anthropic: 'sk-ant-secret-9012',
@@ -274,12 +289,14 @@ describe('aiStorage: settings, key CRUD, masking & chat session', () => {
     const saved = saveAiSettings({
       activeProvider: 'openai',
       keys: {
+        gemma_cloud: '',
         gemini: '  g-key  ',
         openai: '  o-key  ',
         anthropic: '',
         webllm: '',
       },
       models: {
+        gemma_cloud: AI_PROVIDERS.gemma_cloud.defaultModel,
         gemini: 'gemini-2.5-pro',
         openai: 'gpt-4.1',
         anthropic: '',
@@ -1310,5 +1327,33 @@ describe('aiProviders: comprehensive error handling across all 3 providers', () 
     expect(fetched).toContain('gemma-4-26b-a4b-it');
     expect(fetched).toContain('gemini-4-hydrogen');
     expect(fetched).not.toContain('embedding-001');
+  });
+
+  it('routes gemma_cloud through the Cloudflare Worker proxy without requiring or sending an API key', async () => {
+    const proxyFetch = vi.fn<typeof fetch>(async () =>
+      makeJsonResponse({
+        candidates: [{ content: { parts: [{ text: 'Gratis Gemma 4 Cloud antwoord!' }] } }],
+      })
+    );
+
+    const res = await sendChatMessage({
+      provider: 'gemma_cloud',
+      apiKey: '',
+      model: 'gemma-4-31b-it',
+      messages: [makeChatMessage({ id: 'gc1', role: 'user', content: 'Leg integreren uit.' })],
+      activeContext: null,
+      includeContext: false,
+      fetchImpl: proxyFetch,
+    });
+
+    expect(res.provider).toBe('gemma_cloud');
+    expect(res.model).toBe('gemma-4-31b-it');
+    expect(res.content).toBe('Gratis Gemma 4 Cloud antwoord!');
+    const [url, init] = proxyFetch.mock.calls[0];
+    expect(String(url)).toContain('/chat');
+    expect(init?.headers).toEqual({ 'Content-Type': 'application/json' });
+    const parsedBody = JSON.parse(String(init?.body));
+    expect(parsedBody.model).toBe('gemma-4-31b-it');
+    expect(parsedBody.contents[0].parts[0].text).toContain('Leg integreren uit.');
   });
 });

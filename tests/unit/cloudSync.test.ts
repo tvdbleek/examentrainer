@@ -24,6 +24,7 @@ describe('cloudSync merge helpers', () => {
       ...getDefaultAiSettings(),
       activeProvider: 'openai' as const,
       keys: {
+        gemma_cloud: '',
         gemini: 'local-gem-key',
         openai: 'local-openai-key',
         anthropic: '',

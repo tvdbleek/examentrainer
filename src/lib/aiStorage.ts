@@ -11,6 +11,7 @@ export const AI_CHAT_SESSION_STORAGE_KEY = 'vwo_ai_chat_session_v1';
 export const MAX_CHAT_MESSAGES = 50;
 
 const VALID_PROVIDER_IDS: readonly AiProviderId[] = [
+  'gemma_cloud',
   'gemini',
   'openai',
   'anthropic',
@@ -57,14 +58,16 @@ function isValidProviderId(value: unknown): value is AiProviderId {
 
 export function getDefaultAiSettings(): AiSettingsState {
   return {
-    activeProvider: 'gemini',
+    activeProvider: 'gemma_cloud',
     keys: {
+      gemma_cloud: '',
       gemini: '',
       openai: '',
       anthropic: '',
       webllm: '',
     },
     models: {
+      gemma_cloud: AI_PROVIDERS.gemma_cloud.defaultModel,
       gemini: AI_PROVIDERS.gemini.defaultModel,
       openai: AI_PROVIDERS.openai.defaultModel,
       anthropic: AI_PROVIDERS.anthropic.defaultModel,
@@ -112,6 +115,7 @@ export function sanitizeAiSettings(raw: unknown): AiSettingsState {
   return {
     activeProvider,
     keys: {
+      gemma_cloud: '',
       gemini: typeof rawKeys.gemini === 'string' ? rawKeys.gemini.trim() : '',
       openai: typeof rawKeys.openai === 'string' ? rawKeys.openai.trim() : '',
       anthropic:
@@ -119,6 +123,10 @@ export function sanitizeAiSettings(raw: unknown): AiSettingsState {
       webllm: '',
     },
     models: {
+      gemma_cloud: resolveActiveModel(
+        rawModels.gemma_cloud,
+        defaults.models.gemma_cloud
+      ),
       gemini: resolveActiveModel(rawModels.gemini, defaults.models.gemini),
       openai: resolveActiveModel(rawModels.openai, defaults.models.openai),
       anthropic: resolveActiveModel(

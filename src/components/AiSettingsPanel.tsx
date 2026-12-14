@@ -49,6 +49,7 @@ export function AiSettingsPanel({ onBackToChat }: AiSettingsPanelProps) {
   const [draftKeys, setDraftKeys] = useState<AiProviderKeysMap>(settings.keys);
   const prevPersistedKeysRef = useRef<AiProviderKeysMap>(settings.keys);
   const [visibleKeys, setVisibleKeys] = useState<Record<AiProviderId, boolean>>({
+    gemma_cloud: false,
     gemini: false,
     openai: false,
     anthropic: false,
@@ -310,9 +311,11 @@ export function AiSettingsPanel({ onBackToChat }: AiSettingsPanelProps) {
 
                 {!requiresKey ? (
                   <span className="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300">
-                    {webllmState.status === 'ready'
+                    {provider.id === 'webllm' && webllmState.status === 'ready'
                       ? 'Geladen & gereed'
-                      : 'Geen sleutel nodig'}
+                      : provider.id === 'gemma_cloud'
+                        ? 'Direct klaar • Gratis'
+                        : 'Geen sleutel nodig'}
                   </span>
                 ) : hasStoredKey ? (
                   <span className="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300">
@@ -325,7 +328,23 @@ export function AiSettingsPanel({ onBackToChat }: AiSettingsPanelProps) {
                 )}
               </div>
 
-              {!requiresKey ? (
+              {!requiresKey && provider.id === 'gemma_cloud' ? (
+                <div className="space-y-2">
+                  <p className="text-[11px] text-[var(--text-secondary)]">
+                    {provider.docsHint}
+                  </p>
+                  <button
+                    type="button"
+                    data-testid="gemma-cloud-activate-btn"
+                    onClick={() => setActiveProvider('gemma_cloud')}
+                    className="inline-flex items-center gap-1.5 rounded-lg bg-[var(--accent-primary)] px-3 py-1.5 text-xs font-semibold text-white hover:bg-[var(--accent-hover)] transition"
+                  >
+                    {isActive
+                      ? 'Actief als standaard AI ✓'
+                      : 'Gebruik Gemma 4 (Gratis • Cloud)'}
+                  </button>
+                </div>
+              ) : !requiresKey ? (
                 <div className="space-y-2">
                   <p className="text-[11px] text-[var(--text-secondary)]">
                     {provider.docsHint}

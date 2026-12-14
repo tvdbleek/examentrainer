@@ -182,12 +182,14 @@ describe('AI Chatbot UI & Context Integration (M3/M4)', () => {
     expect(persisted).toEqual({
       activeProvider: 'openai',
       keys: {
+        gemma_cloud: '',
         gemini: '',
         openai: 'sk-OpenAIUpdated9999',
         anthropic: 'sk-ant-AnthropicSecret9012',
         webllm: '',
       },
       models: {
+        gemma_cloud: 'gemma-4-31b-it',
         gemini: 'gemini-4-hydrogen',
         openai: 'gpt-6-luna',
         anthropic: 'claude-haiku-5-5',
@@ -291,6 +293,11 @@ describe('AI Chatbot UI & Context Integration (M3/M4)', () => {
   it('shows clear error alerts for missing key, HTTP 401/429/500, and network error, and retries without duplicating user turns', async () => {
     const fetchMock = vi.fn<typeof fetch>();
     globalThis.fetch = fetchMock;
+
+    window.localStorage.setItem(
+      AI_SETTINGS_STORAGE_KEY,
+      JSON.stringify({ activeProvider: 'gemini', keys: { gemini: '' } })
+    );
 
     render(
       <AiContextProvider>

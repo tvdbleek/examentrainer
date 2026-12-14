@@ -10,6 +10,7 @@ import {
   AiProviderId,
   ChatMessage,
   ChatRole,
+  DEFAULT_GEMMA_CLOUD_PROXY_URL,
   SendChatMessageInput,
   SendChatMessageResult,
   StepwiseHintResult,
@@ -58,7 +59,11 @@ export function normalizeProviderMessages(
 
   let normalized: Array<{ role: ChatRole; content: string }>;
 
-  if (provider === 'gemini' || provider === 'anthropic') {
+  if (
+    provider === 'gemini' ||
+    provider === 'gemma_cloud' ||
+    provider === 'anthropic'
+  ) {
     let firstUserIndex = 0;
     while (
       firstUserIndex < cleaned.length &&
@@ -149,6 +154,49 @@ function buildProviderRequest(params: {
   }
 
   switch (provider) {
+    case 'gemma_cloud': {
+      const proxyBase = (
+        process.env.NEXT_PUBLIC_GEMMA_PROXY_URL?.trim() ||
+        DEFAULT_GEMMA_CLOUD_PROXY_URL
+      ).replace(/\/+$/, '');
+      const firstUserIdx = messages.findIndex((msg) => msg.role === 'user');
+      const contents = messages.map((msg, idx) => {
+        const text =
+          idx === firstUserIdx && systemPrompt
+            ? `${systemPrompt}\n\n${msg.content}`
+            : msg.content;
+        return {
+          role: msg.role === 'assistant' ? 'model' : 'user',
+          parts:
+            hasAttachments && idx === lastUserIdx
+              ? [
+                  { text },
+                  ...attachments.map((a) => ({
+                    inlineData: {
+                      mimeType: a.mimeType,
+                      data: a.base64Data,
+                    },
+                  })),
+                ]
+              : [{ text }],
+        };
+      });
+
+      return {
+        url: `${proxyBase}/chat`,
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        payload: {
+          model,
+          contents,
+          generationConfig: {
+            temperature,
+          },
+        },
+      };
+    }
+
     case 'gemini': {
       const isGemmaModel = model.toLowerCase().startsWith('gemma-');
       const firstUserIdx = messages.findIndex((msg) => msg.role === 'user');
@@ -271,11 +319,15 @@ function buildProviderRequest(params: {
   }
 }
 
-function extractGeminiText(data: unknown, providerLabel: string): string {
+function extractGeminiText(
+  data: unknown,
+  providerLabel: string,
+  errorProvider: AiProviderId = 'gemini'
+): string {
   if (!isRecord(data)) {
     throw new AiChatError(
       'INVALID_RESPONSE',
-      'gemini',
+      errorProvider,
       `Onverwacht of leeg antwoord ontvangen van ${providerLabel}.`
     );
   }
@@ -287,7 +339,7 @@ function extractGeminiText(data: unknown, providerLabel: string): string {
   ) {
     throw new AiChatError(
       'INVALID_RESPONSE',
-      'gemini',
+      errorProvider,
       `Onverwacht of leeg antwoord ontvangen van ${providerLabel}.`
     );
   }
@@ -300,7 +352,7 @@ function extractGeminiText(data: unknown, providerLabel: string): string {
   if (!Array.isArray(parts)) {
     throw new AiChatError(
       'INVALID_RESPONSE',
-      'gemini',
+      errorProvider,
       `Onverwacht of leeg antwoord ontvangen van ${providerLabel}.`
     );
   }
@@ -317,7 +369,7 @@ function extractGeminiText(data: unknown, providerLabel: string): string {
   if (!text) {
     throw new AiChatError(
       'INVALID_RESPONSE',
-      'gemini',
+      errorProvider,
       `Onverwacht of leeg antwoord ontvangen van ${providerLabel}.`
     );
   }
@@ -411,8 +463,10 @@ function parseProviderResponse(
   providerLabel: string
 ): string {
   switch (provider) {
+    case 'gemma_cloud':
+      return extractGeminiText(data, providerLabel, 'gemma_cloud');
     case 'gemini':
-      return extractGeminiText(data, providerLabel);
+      return extractGeminiText(data, providerLabel, 'gemini');
     case 'openai':
       return extractOpenAiText(data, providerLabel);
     case 'anthropic':
@@ -1145,6 +1199,9 @@ export async function fetchAvailableProviderModels(
 ): Promise<string[]> {
   if (provider === 'webllm') {
     return [...AI_PROVIDERS.webllm.availableModels];
+  }
+  if (provider === 'gemma_cloud') {
+    return [...AI_PROVIDERS.gemma_cloud.availableModels];
   }
 
   const trimmedKey = apiKey.trim();
