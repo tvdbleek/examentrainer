@@ -158,7 +158,11 @@ export function AiChatSidebar() {
             </h3>
             <p className="truncate text-[11px] text-[var(--text-secondary)]">
               {activeProviderMeta.shortLabel} &bull;{' '}
-              {hasActiveKey ? 'Sleutel actief' : 'Geen sleutel'}
+              {activeProviderMeta.requiresApiKey === false
+                ? 'Gratis actief'
+                : hasActiveKey
+                  ? 'Sleutel actief'
+                  : 'Geen sleutel'}
             </p>
           </div>
         </div>
@@ -210,11 +214,12 @@ export function AiChatSidebar() {
               resetChat();
               setShowSettings(false);
             }}
-            aria-label="Nieuw gesprek starten"
-            title="Nieuw gesprek"
-            className="rounded-lg border border-[var(--border-color)] bg-[var(--bg-surface)] p-1.5 text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
+            aria-label="Nieuwe chat starten"
+            title="Nieuwe chat"
+            className="inline-flex items-center gap-1 rounded-lg border border-[var(--border-color)] bg-[var(--bg-surface)] px-2 py-1.5 text-xs font-semibold text-[var(--text-primary)] hover:border-[var(--accent-primary)] hover:text-[var(--accent-primary)] transition"
           >
-            <RotateCcw className="h-4 w-4" />
+            <MessageSquarePlus className="h-3.5 w-3.5" />
+            <span>Nieuwe chat</span>
           </button>
 
           <button
@@ -525,9 +530,20 @@ export function AiChatSidebar() {
                 <span className="hidden sm:inline">Stuur</span>
               </button>
             </div>
-            <p className="mt-1.5 text-[10px] text-[var(--text-secondary)]">
-              Enter om te versturen &bull; Shift+Enter voor nieuwe regel
-            </p>
+            <div className="mt-1.5 flex items-center justify-between gap-2 text-[10px] text-[var(--text-secondary)]">
+              <span>Enter om te versturen &bull; Shift+Enter voor nieuwe regel</span>
+              {chatSession.messages.length > 0 && (
+                <button
+                  type="button"
+                  data-testid="ai-chat-new-chat-inline-btn"
+                  onClick={() => resetChat()}
+                  className="inline-flex shrink-0 items-center gap-1 font-semibold text-[var(--accent-primary)] hover:underline"
+                >
+                  <MessageSquarePlus className="h-3 w-3" />
+                  Nieuwe chat
+                </button>
+              )}
+            </div>
           </form>
         </>
       )}
