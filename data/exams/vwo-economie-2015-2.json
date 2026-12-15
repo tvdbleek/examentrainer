@@ -1,0 +1,948 @@
+{
+  "id": "vwo-economie-2015-2",
+  "subject": "Economie",
+  "year": 2015,
+  "period": 2,
+  "title": "VWO Economie 2015 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 1.3,
+  "max_points": 49,
+  "source_url": "https://archief28.sitearchief.nl/archives/sitearchief/20230828000000/https://www.examenblad.nl/examen/economie-vwo-2/2015/vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-economie-2015-2-q01",
+      "exam_id": "vwo-economie-2015-2",
+      "question_number": 1,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Subsidie"
+      ],
+      "group_title": "Opgave 1",
+      "intro_text": "Theater van hoeden en petten\nTheater De Tent programmeert een uitvoering van de toneelvoorstelling\n‘hoeden en petten’. De wethouder van cultuur van de gemeente heeft als\ndoelstelling om zoveel mogelijk burgers in staat te stellen culturele\nactiviteiten te bezoeken. Om mogelijke verliezen op te vangen is de\ngemeente ook bereid om aan het theater een subsidiebedrag te\nverstrekken voor de voorstelling. De directeur van De Tent overlegt met\nde wethouders van cultuur en financiën over de entreeprijs van de\nvoorstelling. Bij het overleg wordt uitgegaan van figuur 1.\nEr liggen twee voorstellen op tafel:\na De entreeprijs waarbij maximale omzet wordt behaald.\nb De entreeprijs waarbij kosten en opbrengsten aan elkaar gelijk zijn.\nDe wethouder van cultuur is voorstander van voorstel a.\nDe wethouder van financiën is voorstander van voorstel b.",
+      "question_text": "Bereken aan de hand van figuur 1 hoeveel bezoekers er meer zullen\nkomen als wordt gekozen voor voorstel a in plaats van voorstel b.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "600 bezoekers (2.800 − 2.200)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "600 bezoekers (2.800 − 2.200)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-2-q02",
+      "exam_id": "vwo-economie-2015-2",
+      "question_number": 2,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Subsidie"
+      ],
+      "group_title": "Opgave 1",
+      "intro_text": null,
+      "question_text": "Bereken het totale subsidiebedrag dat de gemeente beschikbaar moet\nstellen als wordt gekozen voor voorstel a. Lees daartoe de benodigde\nwaarden af uit figuur 1.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Q = 2,8: aantal bezoekers is 2.800 GO = 24 GTK = 26",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De vereiste subsidie bedraagt (26 − 24) × 2.800 = 5.600 euro",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-2-q03",
+      "exam_id": "vwo-economie-2015-2",
+      "question_number": 3,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Marginale"
+      ],
+      "group_title": "prijscombinatie 2 35 euro 25 euro",
+      "intro_text": "De situatie van twee deelmarkten wordt weergegeven in figuur 2.\nDe directeur concludeert uit deze figuur dat van de beide voorgestelde\nprijscombinaties, combinatie 2 de hoogste omzet zal opleveren. De\nwethouder van cultuur is verbaasd hoe hij dat zo zeker weet. De directeur\nlegt het hem uit: “Bij prijscombinatie 2 zijn de marginale opbrengsten op\nbeide deelmarkten gelijk! Kijk maar wat er gebeurt als je op deelmarkt II\nmeer bezoekers aantrekt ten laste van deelmarkt I. Je hoeft helemaal niet\nte rekenen, als je kijkt naar de waarden van de marginale opbrengst.”",
+      "question_text": "Verklaar de uitleg van de directeur.\nDe wethouder van financiën ondersteunt voorstel c met prijscombinatie 2:\n“Bij deze combinatie zal De Tent nu zelfs een kleine winst maken op de\nuitvoering van de voorstelling.”",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2015-2/fig-p02-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Bij prijscombinatie 1 (33, 28) is de MO op deelmarkt I (6) lager dan op deelmarkt II (16)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dat betekent dat De Tent de totale omzet kan verhogen door op deelmarkt II meer bezoekers te trekken (door de prijs daar te verlagen) ten laste van deelmarkt I (waar de prijs wordt verhoogd). De omzetverhoging die dat geeft op deelmarkt II is dan groter dan de omzetverlaging op deelmarkt I",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste verklaring is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-2-q04",
+      "exam_id": "vwo-economie-2015-2",
+      "question_number": 4,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Vraag"
+      ],
+      "group_title": "prijscombinatie 2 35 euro 25 euro",
+      "intro_text": null,
+      "question_text": "Heeft de wethouder van financiën gelijk? Ondersteun je antwoord met een\nberekening aan de hand van figuur 1 en 2.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2015-2/fig-p03-01.png",
+        "/exam-assets/vwo-economie-2015-2/fig-p03-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Ja, de wethouder heeft gelijk.",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Ja, de wethouder heeft gelijk.\nEen voorbeeld van een juiste berekening is:\ndeelmarkt I: 35 × 1.200 42.000 euro\ndeelmarkt II: 25 × 1.000 25.000 euro +\ntotale omzet bij 2.200 bezoekers 67.000 euro\ntotale kosten 30 × 2.200 bezoekers (zie figuur 1) 66.000 euro −\ntotale winst 1.000 euro\nVraag Antwoord Scores\nOpgave 2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-2-q05",
+      "exam_id": "vwo-economie-2015-2",
+      "question_number": 5,
+      "subject": "Economie",
+      "topic": "Speltheorie & Onderhandelen",
+      "subtopics": [
+        "Pay-off"
+      ],
+      "group_title": "Opgave 2",
+      "intro_text": "Digitaal beleggen\nOp de markt van bemiddeling in aandelen zijn slechts twee bedrijven\nactief: Marrill en Stokes. Deze bedrijven worden internetbrokers genoemd,\nomdat ze via internet voor hun klanten koop- of verkooporders van\naandelen uitvoeren. Beleggers kiezen voor een broker op basis van onder\nmeer de hoogte van de provisie die ze aan de broker moeten betalen voor\ngebruik van hun diensten, en van het gebruiksgemak van de website.\nIn de uitgangssituatie maken beide bedrijven winst. Marrill heeft een winst\nvan € 45 miljoen en Stokes heeft een winst van € 20 miljoen. Marrill\noverweegt een verlaging van de provisie om zo klanten te winnen.\nEen econoom van Marrill heeft deze markt bestudeerd en komt tot de\nvolgende conclusies:\n- Als beide internetbrokers hun provisie verlagen, stijgt voor elk de winst\nmet € 5 miljoen.\n- Als uitsluitend Marrill de provisie verlaagt, stijgt de winst van dit bedrijf\nmet € 15 miljoen.\n- Als uitsluitend Stokes de provisie verlaagt, stijgt de winst van dit\nbedrijf met € 13 miljoen.\n- In het geval dat slechts één van beide bedrijven de provisie verlaagt,\nstijgt de optelsom van de winsten van beide bedrijven met € 8 miljoen.",
+      "question_text": "Neem onderstaande pay-offmatrix over op het antwoordblad en vul\nhierin de totale winstbedragen in.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2015-2/fig-p04-01.png",
+        "/exam-assets/vwo-economie-2015-2/fig-p04-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Stokes",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Stokes\nprovisieverlaging provisie constant\nMarrill provisieverlaging 50 ; 25 60 ; 13\nprovisie ongewijzigd 40 ; 33 45 ; 20",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-2-q06",
+      "exam_id": "vwo-economie-2015-2",
+      "question_number": 6,
+      "subject": "Economie",
+      "topic": "Speltheorie & Onderhandelen",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Complexe Getallen & Matrices"
+      ],
+      "group_title": "Opgave 2",
+      "intro_text": "matrix 1 de visie van de econoom van Marrill\nwinsten in miljoenen euro’s Stokes\nprovisieverlaging provisie ongewijzigd\nMarrill provisieverlaging\nprovisie ongewijzigd\nEen onderzoeker die deze markt ook heeft bestudeerd, komt tot een\nandere pay-offmatrix (matrix 2). Hij geeft aan dat hier sprake is van een\ngevangenendilemma.\nmatrix 2 de visie van de onderzoeker\nwinsten in miljoenen euro’s Stokes\nprovisieverlaging provisie ongewijzigd\nMarrill provisieverlaging 40 ; 15 50 ; 10\nprovisie ongewijzigd 10 ; 50 45 ; 20",
+      "question_text": "Leg uit dat in matrix 2 sprake is van een gevangenendilemma.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Zowel voor Marrill als voor Stokes is provisieverlaging steeds de beste optie, gegeven de keuze van de andere partij (dominante strategie)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De situatie die hieruit resulteert (Nash evenwicht) is voor beide suboptimaal (en daarmee is sprake van een gevangenendilemma)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-2-q07",
+      "exam_id": "vwo-economie-2015-2",
+      "question_number": 7,
+      "subject": "Economie",
+      "topic": "Geld, Banken & Inflatie",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Complexe Getallen & Matrices"
+      ],
+      "group_title": "Opgave 2",
+      "intro_text": "De directeur van Marrill ziet de marktsituatie anders dan de onderzoeker.\nHij verwacht dat beide bedrijven lange tijd elkaars naaste concurrenten\nzullen blijven, en dat er dus geen sprake is van een eenmalig spel maar\nvan een herhaald spel. In dit licht verwacht hij dat de speluitkomst zal\nafwijken van de gesuggereerde uitkomst van matrix 2.",
+      "question_text": "Verklaar dat de directeur daarom niet tot provisieverlaging zal besluiten.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste verklaring is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste verklaring is:\nIn deze visie zal de directeur van Marrill verwachten dat een\nprovisieverlaging van zijn kant aanleiding zal zijn voor Stokes om hetzelfde\nte doen. (Deze situatie is dan niet zo makkelijk meer terug te draaien.) Hij\nzal daarom eerder kiezen om zijn provisie constant houden, in het\nvertrouwen dat Stokes dat dan ook zal doen. Voor de directeur van Stokes\ngeldt mutatis mutandis hetzelfde. In dat geval zal de speluitkomst zijn dat\nbeide bedrijven hun provisie constant houden. (Beide bereiken dan de\nmaximale winst.)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-2-q08",
+      "exam_id": "vwo-economie-2015-2",
+      "question_number": 8,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Complexe Getallen & Matrices"
+      ],
+      "group_title": "Opgave 2",
+      "intro_text": "Marrill overweegt nu een andere manier om een groter marktaandeel te\nveroveren dan provisieverlaging en besluit een softwareproducent\nopdracht te geven een geautomatiseerd systeem van verwerking van\nkoop- en verkooporders te ontwikkelen, met de naam Mars. Omdat er\ndagelijks vele orders verwerkt moeten worden, moet het systeem snel en\nbetrouwbaar zijn.\nDe directie van Marrill stelt aan de directie van Stokes voor om systeem\nMars samen te ontwikkelen. Stokes heeft echter plannen voor een eigen\nnieuw systeem voor de verwerking van orders, onder de naam Orion, en\ndoet het tegenvoorstel om dit systeem samen te ontwikkelen.\nIn matrix 3 staan de voorspelde stijgingen van de winst, die het gevolg\nzijn van invoering van systeem Mars en/of Orion.\nmatrix 3 keuzevraagstuk tussen invoering van Mars of Orion\nstijging van de winst in Stokes\nmiljoenen euro’s\nsysteem Mars systeem Orion\nMarrill systeem Mars 5 ; 3 1 ; 1\nsysteem Orion 1 ; 1 3 ; 4",
+      "question_text": "Beredeneer aan de hand van matrix 3 waarom niet te voorspellen valt wat\nde uiteindelijke uitkomst zal zijn.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2015-2/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er zijn twee (Nash-)evenwichten",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beide spelers weten bij voorbaat niet wat de ander zal doen (en daarom hebben zij zelf ook geen eenduidige strategie)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:\nVraag Antwoord Scores\nOpgave 3",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-2-q09",
+      "exam_id": "vwo-economie-2015-2",
+      "question_number": 9,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Berekenen",
+        "Binas / Gegevens opzoeken"
+      ],
+      "group_title": "Opgave 3",
+      "intro_text": "Omkeerregeling op de schop\nIn een land bestaat al jarenlang een systeem voor de belasting van\npensioenen onder de naam ‘omkeerregeling’. Hierbij mogen burgers voor\nde inkomstenbelasting de betaalde pensioenpremie aftrekken van het\nbruto inkomen, terwijl later over de ontvangen pensioenuitkering\ninkomstenbelasting wordt geheven. De omkeerregeling levert veel burgers\neen fiscaal voordeel op.\ntabel 1\nbelastbaar inkomen op inkomstenheffing in het jaar 2013\nschijf jaarbasis jonger dan 65 jaar 65 jaar en ouder\n1 € 0 t/m € 19.645 37,00% 19,10%\n2 € 19.646 t/m € 33.363 42,00% 24,10%\n3 € 33.364 t/m € 55.991 42,00% 42,00%\n4 € 55.992 of meer 52,00% 52,00%\nHans van Dooren, 56 jaar, heeft in 2013 een belastbaar jaarinkomen van\n€ 50.000. Hij rekent erop dat hij na zijn 65ste een bedrijfspensioen van\njaarlijks € 20.000 zal ontvangen bovenop de jaarlijkse AOW van € 12.000.\nHij heeft geen andere inkomstenbronnen. Hans gaat uit van ongewijzigde\ntarieven voor de inkomstenbelasting in de toekomst.",
+      "question_text": "Bereken het fiscale voordeel van Hans van Dooren van een betaling van\neen pensioenpremie van € 1.000 tegenover een pensioenuitkering als\n65-jarige van € 1.000.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2015-2/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste berekening is:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\nHij bespaart (0,42 − 0,241) × € 1.000 = € 179 inkomstenbelasting.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-2-q10",
+      "exam_id": "vwo-economie-2015-2",
+      "question_number": 10,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Binas / Gegevens opzoeken"
+      ],
+      "group_title": "Opgave 3",
+      "intro_text": "De overheid zoekt naar manieren om op korte termijn extra belastingen te\nkunnen heffen. Een econoom stelt voor om vanaf 1 januari 2014 de\npensioenpremie als aftrekpost te schrappen. De pensioenfondsen\nontvangen vanaf die datum dan slechts de netto premies (= bruto\npensioenpremie minus belasting) van hun deelnemers. Over de\npensioenuitkeringen zal geen belasting meer worden geheven.",
+      "question_text": "Heeft afschaffing van de omkeerregeling een nivellerend of denivellerend\neffect op de netto inkomensverdeling in het jaar 2014? Verklaar je keuze\nmet gebruik van tabel 1.\nEen journalist betwijfelt of het voorstel van de econoom een goed idee is.\nHij baseert zich op een studie naar de financiële positie van de\npensioenfondsen en de overheid in het jaar 2014:",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2015-2/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "een nivellerend effect",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "een nivellerend effect\nEen voorbeeld van een juiste verklaring is:\nOpheffing van de aftrekbaarheid van pensioenpremies leidt in 2014 tot\nhogere belastbare inkomens. Voor inkomenstrekkers die in hogere\nbelastingschijven vallen, leidt dat tot een grotere stijging van de te betalen\ninkomstenbelasting dan voor inkomenstrekkers in lagere schijven.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-2-q11",
+      "exam_id": "vwo-economie-2015-2",
+      "question_number": 11,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Berekenen",
+        "Bewijzen & Afleiden",
+        "Evenwicht & Reactiesnelheid"
+      ],
+      "group_title": "Opgave 3",
+      "intro_text": "financiële positie van pensioenfondsen en overheid in het jaar 2014:\n- De afschaffing van de omkeerregeling zal de overheid 12 miljard euro\naan extra belastingopbrengsten opleveren.\n- Werknemers die in 2014 de pensioengerechtigde leeftijd behalen,\nmoeten nog volgens de omkeerregeling belasting blijven betalen.\n- De pensioenfondsen zullen naar verwachting een rendement van 7%\nbehalen uit beleggingen van de ontvangen pensioenpremies.\n- De overheid financiert begrotingstekorten door uitgifte van\nstaatsobligaties. De gemiddelde rentevergoeding bedraagt 2,5%.\nDe journalist voert drie punten van kritiek aan:\n1 Afschaffing van de omkeerregeling zou de samenleving in dit land in\n2014 per saldo vermogensinkomsten kosten.\n2 Gelet op de vergrijzing en de kosten die daarmee samenhangen, zal\nafschaffing van de omkeerregeling de belastingdruk in de toekomst\nnog verder vergroten.\n3 Door in de toekomst de tarieven voor de inkomstenbelasting van\n65-plussers te veranderen, kan de overheid de inkomensverdeling\ntussen generaties beïnvloeden. Door de afschaffing van de\nomkeerregeling verliest de overheid dit instrument.",
+      "question_text": "Laat met een berekening zien dat afschaffing van de omkeerregeling voor\nde samenleving in dit land in 2014 een verlies aan vermogensinkomsten\nvan 0,54 miljard euro zou betekenen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste berekening is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\nDe pensioenfondsen lopen 0,07 × 12 miljard euro = 0,84 miljard euro\ninkomsten mis uit beleggingen.\nDaar tegenover staat een rentebesparing van 0,025 × 12 miljard euro voor\nde overheid = 0,3 miljard euro.\nPer saldo een derving van vermogensinkomsten voor de samenleving in dit\nland van 0,84 miljard − 0,3 miljard = 0,54 miljard euro.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-2-q12",
+      "exam_id": "vwo-economie-2015-2",
+      "question_number": 12,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Vraag"
+      ],
+      "group_title": "Opgave 3",
+      "intro_text": null,
+      "question_text": "Geef een toelichting op punt 2 of punt 3 van de kritiek van de journalist.\nGeef duidelijk aan op welk gekozen punt de toelichting betrekking heeft.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste toelichting is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste toelichting is:\n− bij punt 2\nAls in de toekomst 65-plussers minder belasting over hun\npensioenuitkering hoeven te betalen, drukken de hogere collectieve\nlasten (als gevolg van de vergrijzing) op een kleinere groep\nbelastingbetalers\n− bij punt 3\nIn de omkeerregeling (wordt de jongere generatie minder belast en)\nwordt belastingdruk verschoven naar de toekomst. Later kan de\noverheid alsnog besluiten de inkomstenbelastingtarieven voor\n65-plussers te verhogen om daarmee de inkomstenbelastingdruk voor\nde jongere generatie (verder) te verlichten.\nNa afschaffing van de omkeerregeling bestaat deze mogelijkheid niet\nmeer.\nVraag Antwoord Scores\nOpgave 4",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-2-q13",
+      "exam_id": "vwo-economie-2015-2",
+      "question_number": 13,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Pensioen"
+      ],
+      "group_title": "Opgave 4",
+      "intro_text": "Sparen of lenen\nSander van Herk is 60 jaar en stopt met werken. Hij overweegt of hij in de\njaren tot hij 66 wordt zal gaan sparen om daarna meer te kunnen\nconsumeren of dat hij juist geld zal lenen om extra consumptieve uitgaven\nvóór zijn 66e jaar mogelijk te maken.\nHij heeft tot zijn 66e jaar een beschikbaar budget van 300.000 euro.\nVanaf zijn 66e verjaardag krijgt Sander een gegarandeerde\npensioenuitkering van 550.000 euro. Dat is voor hem in de daarop\nvolgende jaren ook zijn beschikbare budget. Eventuele uitkeringen zoals\nAOW laat Sander gemakshalve buiten beschouwing.\nSander praat hierover met een econome, Nina de Visser. Nina schetst\neen simpel model met twee perioden: een prepensioenperiode met een\nbeschikbaar budget van 300.000 euro en een pensioenperiode met een\nbeschikbaar budget van 550.000 euro. Elk van beide periodes wordt als\néén geheel gezien, waarbinnen geen sprake is van tijdvoorkeur. Nina\nhoudt ook geen rekening met overige inkomstenbronnen. Nina stelt dat\nSander bij zijn afweging moet kijken naar het totale budget dat hij\nbeschikbaar heeft over de twee periodes samen. Ze omschrijft de\nafweging waar hij voor staat als volgt:\n1 Extra consumptie in de prepensioenperiode waarvoor hij leent en\nrente en aflossing betaalt in de pensioenperiode, wat ten koste zal\ngaan van consumptie in de pensioenperiode.\n2 Extra consumptie in de pensioenperiode waarvoor hij spaart in de\nprepensioenperiode, wat ten koste zal gaan van consumptie in de\nprepensioenperiode.\nZij tekent een intertemporele budgetlijn (zie figuur 1) om inzicht te geven\nin de afweging waar Sander voor staat. Nina veronderstelt gemakshalve\ndat de rente die Sander op spaargeld kan krijgen gelijk is aan de rente die\nhij zou moeten betalen op een lening.",
+      "question_text": "Geef voor zowel punt a als punt b op de lijn aan of Sander in deze\ngevallen zal lenen of sparen. Vermeld de bedragen voor zover van\ntoepassing.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "punt a: Sander zal 100.000 euro sparen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "punt b: Sander zal niet lenen of sparen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-2-q14",
+      "exam_id": "vwo-economie-2015-2",
+      "question_number": 14,
+      "subject": "Economie",
+      "topic": "Geld, Banken & Inflatie",
+      "subtopics": [
+        "Berekenen",
+        "Rente"
+      ],
+      "group_title": "Opgave 4",
+      "intro_text": null,
+      "question_text": "Bereken het rentepercentage waar Nina van uitgaat in haar model.\nfiguur 1 intertemporele budgetlijn Sander",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2015-2/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Nina gaat uit van een rente van 10%.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Nina gaat uit van een rente van 10%.\nVoorbeelden van een juiste berekening zijn:\n880\n800 × 100% = 110%\nof\n880.000 − 550.000\n× 100% = 110 %\n300.000",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-2-q15",
+      "exam_id": "vwo-economie-2015-2",
+      "question_number": 15,
+      "subject": "Economie",
+      "topic": "Geld, Banken & Inflatie",
+      "subtopics": [
+        "Berekenen",
+        "Rente",
+        "Krediet"
+      ],
+      "group_title": "Opgave 4",
+      "intro_text": "consumptie in 1.000\npensioenperiode (t+1)\nx 1.000 euro 900\n800\n700 a\n600\nb\n500\n400\n300\n200\n100\n0\n0 100 200 300 400 500 600 700 800 900\nconsumptie in prepensioenperiode (t) x 1.000 euro\nSander vindt de gehanteerde rente aan de hoge kant. Nina maakt voor\nhem daarop een berekening van het maximale consumptieniveau dat in\nde prepensioenfase mogelijk is op basis van een krediet met 5% rente.",
+      "question_text": "Maak zelf deze berekening.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "= 523.809,52",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "523.809,52 + 300.000 = 823.809,52",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\n550.000\n1,05",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-2-q16",
+      "exam_id": "vwo-economie-2015-2",
+      "question_number": 16,
+      "subject": "Economie",
+      "topic": "Geld, Banken & Inflatie",
+      "subtopics": [
+        "Rente"
+      ],
+      "group_title": "Opgave 4",
+      "intro_text": "“Ik kan helaas niet voor u beslissen” sluit Nina af. “Een lagere rente kan\naanleiding zijn om minder te gaan sparen, maar in uw positie is het ook\ngoed voorstelbaar dat u daardoor juist meer zou willen sparen.”",
+      "question_text": "Beargumenteer de beide mogelijkheden die Nina suggereert.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een lagere rente betekent dat sparen minder aantrekkelijk wordt ten opzichte van lenen, waardoor mensen geneigd zijn om minder te gaan sparen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Aan de andere kant betekent een lagere rente dat mensen een minder hoog consumptieniveau kunnen bereiken in de pensioenperiode, zodat ze juist geneigd kunnen zijn om meer te gaan sparen om toch het gewenste consumptieniveau te kunnen blijven halen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-2-q17",
+      "exam_id": "vwo-economie-2015-2",
+      "question_number": 17,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Belasting"
+      ],
+      "group_title": "Opgave 4",
+      "intro_text": "Nina hoort op het nieuws dat de overheid extra overheidsinvesteringen\ngaat doen om de economie van het land te stimuleren. Zij denkt dat dit\nweinig succes zal hebben, en adviseert Sander met het oog op de\ntoekomst om meer te gaan sparen. Sander heeft daarentegen wel\nvertrouwen in dit beleid van de overheid. Het nieuws is voor hem juist\naanleiding om meer consumptieve uitgaven te gaan doen.",
+      "question_text": "Beargumenteer het advies van Nina. Richt je in je antwoord op ‘ruilen\nover de tijd’.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juist argument is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist argument is:\nNina gaat ervan uit dat de consumenten vooraf al rekening houden met\nhogere belastingen in de toekomst, ter financiering van rente en aflossing\nvan de overheidsschuld. Daarom raadt zij Sander aan om extra te sparen\nom die extra belastingbetalingen later op te kunnen vangen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-2-q18",
+      "exam_id": "vwo-economie-2015-2",
+      "question_number": 18,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Overheidsbegroting",
+        "Belasting"
+      ],
+      "group_title": "Opgave 4",
+      "intro_text": null,
+      "question_text": "Beargumenteer de mening van Sander. Richt ook hier je antwoord op\n‘ruilen over de tijd’.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juist argument is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist argument is:\nSander verwacht dat extra overheidsinvesteringen een zichzelf versterkend\neffect zullen hebben en daarmee tot meer groei van het bbp zullen leiden.\nHierdoor zal naar zijn idee de overheidsbegroting in de toekomst meer\nruimte krijgen, waardoor belastingverhogingen achterwege kunnen blijven.\n(Dit is voor hem aanleiding om nu extra consumptieve uitgaven te doen.)\nVraag Antwoord Scores\nOpgave 5",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-2-q19",
+      "exam_id": "vwo-economie-2015-2",
+      "question_number": 19,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "bron 2 alternatieven bij gedwongen huisverkoop",
+      "intro_text": "Het relatieve prijsverschil ten opzichte van vrijwillige verkoop\nvia een makelaar in een bepaald jaar:\n2011 2012 2013 2014\nbij gedwongen verkoop via een - 32% - 35% - 40% - 42%\nexecutieveiling\nbij gedwongen verkoop via een - 14% - 15% - 17% - 18%\nmakelaar",
+      "question_text": "Geef een verklaring voor het relatieve prijsverschil bij gedwongen verkoop\nvia een makelaar ten opzichte van vrijwillige verkoop via een makelaar in\nbron 2.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juist antwoord zijn:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n− Bij gedwongen verkoop via een makelaar is de onderhandelingspositie\nvan de verkoper van het huis veel slechter dan bij vrijwillige verkoop,\nwant de bank wil op korte termijn (binnen 6 maanden) ten minste een\ndeel van de vordering op de verkoper / debiteur terugzien.\n− Bij vrijwillige verkoop wordt een deel van de huizen niet verkocht\nwanneer de verkoper de geboden prijs te laag vindt.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-2-q20",
+      "exam_id": "vwo-economie-2015-2",
+      "question_number": 20,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [],
+      "group_title": "bron 2 alternatieven bij gedwongen huisverkoop",
+      "intro_text": "Uit bron 2 blijkt dat bij gedwongen verkoop via een executieveiling in nog\nveel sterkere mate sprake is van een negatief prijsverschil ten opzichte\nvan vrijwillige verkoop.",
+      "question_text": "Geef hiervan een verklaring met gebruik van zowel kenmerk 1 als\nkenmerk 2 uit bron 1.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste verklaring ten aanzien van kenmerk 1 is: Bij een executieveiling is de concurrentie tussen de mogelijke vragers beperkt / kennen de potentiële kopers (onroerendgoedhandelaren) elkaar vaak, waardoor ze (informeel) tot prijsafspraken kunnen komen. Hierdoor zal de gemiddelde opbrengst per geveild huis kunnen tegenvallen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een voorbeeld van een juiste verklaring ten aanzien van kenmerk 2 is: Bij een executieveiling is sprake van (sterke) informatie-asymmetrie / heeft de mogelijke koper heel weinig informatie over de aangeboden woning. Hierdoor zal men geneigd zijn om lager te bieden",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-2-q21",
+      "exam_id": "vwo-economie-2015-2",
+      "question_number": 21,
+      "subject": "Economie",
+      "topic": "Geld, Banken & Inflatie",
+      "subtopics": [
+        "Berekenen",
+        "Rente"
+      ],
+      "group_title": "bron 2 alternatieven bij gedwongen huisverkoop",
+      "intro_text": "In dit land heeft Janet Modell in 2007 een huis gekocht voor 250.000 euro.\nHet huis werd voor 80% gefinancierd met een aflossingsvrije hypothecaire\nlening met een jaarlijkse rente van 4,5% en een looptijd van 20 jaar. In de\nloop van het jaar 2013 stopt Janet met het betalen van rente aan de bank.\nZij negeert alle aanmaningen en haar betalingsachterstand loopt op tot elf\nmaanden. De bank gaat over tot gedwongen verkoop via een makelaar,\ndie het huis in 2014 ‘goed’ weet te verkopen: de opbrengst ligt exact\n5 procentpunten boven het van toepassing zijnde percentage in bron 2.\nIn 2014 zou de opbrengst bij een vrijwillige verkoop van het huis\n220.000 euro zijn geweest. Bij het bepalen van de restschuld brengt de\nbank aan Janet geen extra rente in rekening over de ontstane schuld in\nde vorm van achterstallige rente.",
+      "question_text": "Bereken de restschuld voor Janet Modell na verkoop van het huis.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er is sprake van een rente-achterstand van 11 maanden: verschuldigd 200.000 + 11",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De makelaar realiseert bij de (gedwongen) verkoop een opbrengst van (100% − 18% + 5% =) 87% van 220.000 = € 191.400. De restschuld bedraagt € 208.250 − € 191.400 = € 16.850",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\n12 × 200.000 × 4,5% = € 208.250",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-2-q22",
+      "exam_id": "vwo-economie-2015-2",
+      "question_number": 22,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Vraag"
+      ],
+      "group_title": "bron 2 alternatieven bij gedwongen huisverkoop",
+      "intro_text": "De onderzoekers van de VvB denken het probleem van de restschulden\nop de verstrekte hypothecaire leningen te kunnen beperken door de\nexecutieveilingen, online te laten plaatsvinden. “Door de anonimiteit van\nhet online bieden, verwachten wij dat er een verandering gaat optreden\nwat betreft kenmerk 1 van de executieveilingen.”",
+      "question_text": "Geef voor kenmerk 1 uit bron 1 aan in hoeverre online-biedingen het\nprobleem van de omvang van de restschulden zouden kunnen\nverminderen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste verklaring is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste verklaring is:\nDoor de anonimiteit zijn mogelijke prijsafspraken minder bestendig / is het\nmakkelijker voor handelaren om zich aan prijsafspraken te onttrekken.\nHierdoor zullen naar verwachting gemiddeld hogere verkoopprijzen worden\ngerealiseerd (en zullen mogelijke restschulden lager uitvallen.)\nVraag Antwoord Scores\nOpgave 6",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-2-q23",
+      "exam_id": "vwo-economie-2015-2",
+      "question_number": 23,
+      "subject": "Economie",
+      "topic": "Geld, Banken & Inflatie",
+      "subtopics": [
+        "Berekenen",
+        "Verklaren & Uitleggen",
+        "Elektrische Schakeling"
+      ],
+      "group_title": "Opgave 6",
+      "intro_text": "Het Wisselfonds\nInvesteringen door lokale bedrijven in ontwikkelingslanden worden vaak\nbemoeilijkt door de grote onzekerheid over de wisselkoers. Buitenlandse\nbanken willen geen leningen in de lokale valuta (LV) van deze landen\nverstrekken, of alleen tegen een zeer hoge rente. Leningen die zijn\nverstrekt in US dollars vormen voor de ontvangende bedrijven een groot\nrisico. Dit is te zien in het voorbeeld van het bedrijf Megalo in een\nontwikkelingsland.\nBalans per 1-1-2011 van Megalo\n(alle bedragen in miljoenen LV)\nactiva passiva\nUS dollarbezittingen* 10 eigen vermogen 20\noverige bezittingen 90 US dollarschulden* 50\noverige schulden 30\ntotaal 100 totaal 100\n* Bezittingen/schulden waarvan de waarde in US dollars vaststaat. Op\nde balans staat de waarde in LV, omgerekend tegen de actuele\nwisselkoers.\nBij bepaalde veranderingen in de wisselkoers van de US dollar kan\nMegalo de omvang van het eigen vermogen in LV sterk zien dalen.",
+      "question_text": "Zal deze daling van het eigen vermogen optreden bij stijging of bij daling\nvan de wisselkoers van de US dollar ten opzicht van de LV? Verklaar het\nantwoord op basis van bovenstaande balansgegevens, zonder een\nberekening te maken.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2015-2/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "bij stijging van de wisselkoers van de US dollar in LV",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "bij stijging van de wisselkoers van de US dollar in LV\nEen voorbeeld van een juiste verklaring is:\nDe schulden die het bedrijf heeft uitstaan in US dollars zijn veel groter dan\nde US dollarbezittingen. Bij stijging van de wisselkoers van de US dollar\nzal de toename van de US dollarschulden, omgerekend in LV, dus veel\ngroter zijn dan die van de US dollarbezittingen. (Het eigen vermogen zal\nper saldo afnemen.)\nOpmerking\nAls in het antwoord de stijging van de wisselkoers niet is meegenomen,\ngeen scorepunten toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-2-q24",
+      "exam_id": "vwo-economie-2015-2",
+      "question_number": 24,
+      "subject": "Economie",
+      "topic": "Internationale Handel & Wisselkoersen",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Elektrische Schakeling"
+      ],
+      "group_title": "Opgave 6",
+      "intro_text": "Om bedrijven in ontwikkelingslanden meer toegang te bieden tot leningen,\nheeft een groep ontwikkelingsorganisaties een fonds opgericht om\nwisselkoersrisico’s af te dekken, het Wisselfonds. Dit fonds stelt zich op\ntussen bedrijven in ontwikkelingslanden en internationale banken. De\nprocedure verloop als volgt. Een bank verstrekt aan een bedrijf in een\nontwikkelingsland een US dollarlening, die wordt omgewisseld in LV. Het\nbedrijf betaalt later rente en aflossing in LV aan het Wisselfonds. Dit fonds\ngarandeert aan de bank in geval van een sterke wisselkoersdaling van de\nLV toch een vaste rente in US dollars. Zo heeft noch de bank, noch het\nbedrijf een wisselkoersrisico. Het Wisselfonds moet kostendekkend\nopereren en rekent het bedrijf als vergoeding een verhoogde rente. Het\nWisselfonds heeft van de ontwikkelingsorganisaties de beschikking\ngekregen over een aanzienlijk vermogen met een zeer lange looptijd en\nverricht daarmee transacties in tientallen landen en valuta’s.\nHet Wisselfonds stelt op zijn site: “Een grotere beschikbaarheid van\nleningen in dollars kan voor bedrijven in ontwikkelingslanden via de\ninternationale concurrentiepositie leiden tot een versterking van de\nwisselkoers van de LV ten opzichte van de US dollar.”",
+      "question_text": "Leg deze stelling uit.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De grotere beschikbaarheid van leningen kan leiden tot meer investeringen in ontwikkelingslanden, waardoor efficiënter en zodoende goedkoper kan worden geproduceerd (en de internationale concurrentiepositie kan verbeteren)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "waardoor de export kan toenemen, met extra vraag naar de lokale valuta en versterking van de wisselkoers ten opzichte van de dollar",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-2-q25",
+      "exam_id": "vwo-economie-2015-2",
+      "question_number": 25,
+      "subject": "Economie",
+      "topic": "Geld, Banken & Inflatie",
+      "subtopics": [
+        "Argumentatie & Redeneren",
+        "Rente"
+      ],
+      "group_title": "Opgave 6",
+      "intro_text": null,
+      "question_text": "Geef op basis van de tekst twee argumenten die duidelijk maken dat het\nWisselfonds grotere koersrisico’s kan accepteren dan bedrijven in\nontwikkelingslanden.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van juiste argumenten zijn:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van juiste argumenten zijn:\n− Het gegeven dat het Wisselfonds een verhoogde rente in rekening\nbrengt aan bedrijven (wat gezien kan worden als een risico-opslag).\n− Het gegeven dat het Wisselfonds over langdurig vermogen beschikt,\nbetekent dat tijdelijke verliezen kunnen worden opgevangen (waardoor\nhet fonds grotere risico’s kan accepteren).\n− Het gegeven dat het Wisselfonds in veel verschillende valuta’s belegt,\nbetekent dat het risico gespreid is.\nper juist genoemd argument 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-2-q26",
+      "exam_id": "vwo-economie-2015-2",
+      "question_number": 26,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Vraag"
+      ],
+      "group_title": "Opgave 6",
+      "intro_text": "Agriplano, een ander bedrijf in een ontwikkelingsland, sluit een lening af\nbij een bank in de Verenigde Staten. De hoofdsom bedraagt 3 miljoen\nUS dollar. De looptijd van de lening bedraagt één jaar. Het\nWisselfonds sluit een overeenkomst met de bank en met Agriplano,\nwaarin wordt vastgelegd dat het Wisselfonds de bank na één jaar de\nhoofdsom en 4% rente betaalt, beide in US dollars. Het Wisselfonds\nrekent aan Agriplano een jaarrente van 14%. Het Wisselfonds int de rente\nte samen met de hoofdsom in lokale valuta bij Agriplano en wisselt deze\nbedragen om in US dollars. Het onderstaande schema toont de betrokken\ntransacties.\nschema van betalingen via het Wisselfonds bij Agriplano\nuitbetaling van de lening betaling van rente en terugbetaling van hoofdsom\nbank in de VS\nhoofdsom in US$ 4% rente en hoofdsom in US$\nvalutamarkt Wisselfonds 14% rente en hoofdsom\nomgewisseld in US$\nhoofdsom in LV 14% rente en hoofdsom in LV\nAgriplano in ontwikkelingsland\nHet Wisselfonds verwacht dat de koers van de LV uitgedrukt in US dollars\nin het betreffende jaar met 8% zal dalen.",
+      "question_text": "Bereken in dit voorbeeld de omvang van de verwachte winst in US dollars\nvoor het Wisselfonds.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2015-2/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste berekening is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\nStel aanvankelijk de wisselkoers $\nLV op 1.\nDan is de hoofdsom + rente in LV: LV 3 miljoen × 1,14 = LV 3,42 miljoen.\nDat is dan in dollars 3,42 miljoen × (1 − 0,08) = $ 3,1464 miljoen.\nHet Wisselfonds heeft dan een winst van\n$ 3,1464 miljoen − $ 3 miljoen × 1,04 = $ 26.400.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-2-q27",
+      "exam_id": "vwo-economie-2015-2",
+      "question_number": 27,
+      "subject": "Economie",
+      "topic": "Internationale Handel & Wisselkoersen",
+      "subtopics": [
+        "Berekenen",
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "Opgave 6",
+      "intro_text": "In het land waar Agriplano gevestigd is, valt de werkelijke inflatie hoger uit\ndan de verwachte inflatie. Dit kan via de wisselkoers leiden tot een lagere\nwinst of zelfs verlies voor het Wisselfonds.",
+      "question_text": "Leg uit waarom de bij vraag 26 berekende winst lager kan uitvallen\nwanneer de inflatie hoger uitvalt dan verwacht. Betrek in de uitleg de\nvraag naar LV op de valutamarkt.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Door inflatie kan (de concurrentiepositie van dit ontwikkelingsland verslechteren. Hierdoor kan) de export afnemen en de vraag naar de LV dalen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hierdoor bestaat het gevaar dat de wisselkoers van de LV (nog verder) zal dalen en het Wisselfonds, omgerekend in dollars, minder zal ontvangen dan verwacht",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste uitleg zijn:\nof\n- Bij inflatie kunnen beleggers anticiperen op afname van de export en\ndaling van de wisselkoers van de LV en zal daarom de vraag naar LV\nvan de kant van beleggers minder worden 1\n- Hierdoor bestaat het gevaar dat de wisselkoers van de LV (nog\nsterker) zal dalen en het Wisselfonds, omgerekend in dollars, (nog)\nminder zal ontvangen 1\n5 Inzenden scores\nVerwerk de scores van alle kandidaten per examinator in het programma\nWOLF.\nZend de gegevens uiterlijk op 23 juni naar Cito.\neinde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": null
+}

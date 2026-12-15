@@ -1,0 +1,972 @@
+{
+  "id": "vwo-wiskunde-c-2017-2",
+  "subject": "Wiskunde C",
+  "year": 2017,
+  "period": 2,
+  "title": "VWO Wiskunde C 2017 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 0.7,
+  "max_points": 80,
+  "source_url": "https://archief28.sitearchief.nl/archives/sitearchief/20230828000000/https://www.examenblad.nl/examen/wiskunde-c-vwo/2017/vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-c-2017-2-q01",
+      "exam_id": "vwo-wiskunde-c-2017-2",
+      "question_number": 1,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Berekenen",
+        "Koolstofchemie & Polymeren"
+      ],
+      "group_title": "Eiwit en vet in melk",
+      "intro_text": "Nederlandse koeien zijn de afgelopen tientallen jaren spectaculair meer\nmelk gaan produceren. In figuur 1 zie je het verloop van de gemiddelde\nmelkproductie per koe. In deze figuur staat boven elk jaartal de waarde\nzoals deze op 31 december van dat jaar was. Figuur 1 staat vergroot op\nde uitwerkbijlage.\nfiguur 1\n10000\nmelkproductie 9000\nper koe\n8000\n(kg/jaar)\n7000\n6000\n5000\n4000\n3000\n2000\n1000\n0\n1945 1955 1965 1975 1985 1995 2005\njaar\nAls we aannemen dat de gemiddelde melkproductie per koe vanaf 1985\nlineair toeneemt, kunnen we met behulp van figuur 1 een schatting geven\nvan het jaar waarin de gemiddelde melkproductie per koe 12 000 kg per\njaar is.",
+      "question_text": "Bereken vanaf welk jaar de gemiddelde melkproductie per koe voor het\neerst meer dan 12 000 kg per jaar zal zijn.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2017-2/fig-p04-01.png",
+        "/exam-assets/vwo-wiskunde-c-2017-2/fig-p04-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2017-2/worksheet-q01.png",
+      "rubric": [
+        {
+          "criterion": "De punten ( 1985, 5500 en ( ) 2005, 8500 aflezen )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De toename per jaar is 150",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De vergelijking 8500 150 + t = 12 000 oplossen (met t = 0 op 31 december 2005)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft t = 23,3 (of nauwkeuriger), dus het antwoord: (vanaf) 2029",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeeld van een juiste berekening:\nOpmerking\nBij het aflezen uit figuur 1 mag een marge van 100 (kg/jaar) gehanteerd\nworden.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2017-2-q02",
+      "exam_id": "vwo-wiskunde-c-2017-2",
+      "question_number": 2,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Optica & Golven",
+        "Koolstofchemie & Polymeren",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Eiwit en vet in melk",
+      "intro_text": "In 2004 ging het Milk Genomics Initiative (MGI) van start. Het MGI is een\nonderzoek naar de mogelijkheid om door fokkerijmaatregelen de\nsamenstelling van melk te beïnvloeden. Door selectie van de meest\ngeschikte dieren is de samenstelling van het vet en het eiwit aan te\npassen aan specifieke wensen.\nIn figuur 2 zie je dat de verdeling van het vetpercentage in de melk van\nNederlandse koeien in 2005 bij benadering normaal verdeeld is. Het\ngemiddelde vetpercentage is 4,4% en de standaardafwijking is 0,7%.\nfiguur 2\n400\nfrequentie\n350\n300\n250\n200\n150\n100\n50\n0\n2,0 2,4 2,8 3,2 3,6 4,0 4,4 4,8 5,2 5,6 6,0 6,4 6,8\nvetpercentage\nVolle melk moet volgens de wet minimaal 3,5% vet bevatten. Niet alle\ngeproduceerde melk kan dus verwerkt worden tot volle melk.",
+      "question_text": "Bereken, uitgaande van bovengenoemde normale verdeling, hoeveel\nprocent van de geproduceerde melk verwerkt kan worden tot volle melk.\nRond je antwoord af op een geheel percentage.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "P( X ≥ 3,5| µ = 4,4 en σ = 0,7)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze kans berekend kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 90(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls in plaats van een percentage in deze en in de twee volgende vragen een\nkans is gegeven, hiervoor eenmaal 1 scorepunt in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2017-2-q03",
+      "exam_id": "vwo-wiskunde-c-2017-2",
+      "question_number": 3,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Koolstofchemie & Polymeren",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Eiwit en vet in melk",
+      "intro_text": "Ook bij het eiwitpercentage gaan we uit van een normale verdeling. Het\ngemiddelde eiwitpercentage is 3,5% en de standaardafwijking is 0,4%.\nNeem aan dat het eiwitpercentage (E) en het vetpercentage (V)\nonafhankelijk van elkaar zijn.\nVan de melk van een koe moet het eiwitpercentage ten minste 3,0% zijn\nen het vetpercentage ten minste 3,8%. Als één van deze percentages of\nbeide percentages te laag zijn, wordt de koe extra in de gaten gehouden.",
+      "question_text": "Bereken hoeveel procent van de koeien extra in de gaten moet worden\ngehouden.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een koe wordt niet in de gaten gehouden als V ≥ 3,8 én E ≥ 3,0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe P( V ≥ 3,8 ) en P( E ≥ 3,0 ) berekend kunnen worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "P( V ≥ 3,8 én E ≥ 3,0 ) ( = 0,804 0,894 ⋅ ) = 0,719 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De kans dat een koe in de gaten wordt gehouden, is 1 – 0,719 (= 0,281)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 28(%) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Beschrijven hoe P(V < 3,8) en P(E < 3,0) berekend kunnen worden (1p)\n- De som van deze kansen is 0,196 + 0,106 = 0,302 (of nauwkeuriger) (1p)\n- Maar nu is P(V < 3,8 én E < 3,0) dubbel geteld (1p)\n- Deze kans is ( 0,196 0,106 ⋅ =) 0,021 (of nauwkeuriger) (1p)\n- De kans dat een koe in de gaten wordt gehouden, is\n0,302 – 0,021 = 0,281, het antwoord is dus 28(%) (of nauwkeuriger) 1\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2017-2-q04",
+      "exam_id": "vwo-wiskunde-c-2017-2",
+      "question_number": 4,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Koolstofchemie & Polymeren"
+      ],
+      "group_title": "Eiwit en vet in melk",
+      "intro_text": "Als het vetpercentage van de melk lager is dan het eiwitpercentage\nbestaat het risico dat de koe last krijgt van pensverzuring. Noem het\nvetpercentage V en het eiwitpercentage E. Dan loopt een koe dus het\nrisico op pensverzuring als V  E , ofwel als V - E  0 .\nWe nemen dus aan dat de toevalsvariabelen V en E beide normaal\nverdeeld zijn en ook dat V en E onafhankelijk zijn. Hierdoor is de\ntoevalsvariabele V - E ook normaal verdeeld.",
+      "question_text": "Bereken met behulp van V - E bij hoeveel procent van de koeien het\nrisico op pensverzuring bestaat.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het gemiddelde van V – E is μ = 4,4 − 3,5 = 0,9",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De standaardafwijking van V – E is σ = 0,7 2 + 0,4 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe P( V − E < 0) berekend kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 13(%) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Gewicht van dieren\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 4 moeten altijd 4 scorepunten worden toegekend, ongeacht of er wel of geen antwoord gegeven is, en ongeacht het gegeven antwoord. Toelichting: De vraag wordt niet volledig gedekt door de syllabus.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2017-2-q05",
+      "exam_id": "vwo-wiskunde-c-2017-2",
+      "question_number": 5,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Gewicht van dieren",
+      "intro_text": "Bij dieren is het energieverbruik afhankelijk van het gewicht. Het volgende\nverband beschrijft dit:\nE = 3,27 × G 0,73\nHierin is E het energieverbruik in watt en G het gewicht in kg.",
+      "question_text": "Bereken hoe zwaar een dier volgens deze formule is als het een\nenergieverbruik heeft van 100 watt. Geef je antwoord in hele kg.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vergelijking 3,27 ⋅ G 0,73 = 100 moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking opgelost kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 108 (kg)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2017-2-q06",
+      "exam_id": "vwo-wiskunde-c-2017-2",
+      "question_number": 6,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Berekenen"
+      ],
+      "group_title": "Gewicht van dieren",
+      "intro_text": "In de figuur staat voor een aantal diersoorten het verband tussen E en G.\nDe lijn in deze figuur is de grafiek die bij de formule hoort. Beide assen\nhebben een logaritmische schaalverdeling. Deze figuur staat ook op de\nuitwerkbijlage.\nfiguur\n104\nE (watt)\n103\npaard paard paard\nkoe koe koe\n102 schaap schaap schaap\nhond hond hond\ngans gans gans\n101\nkat kat kat\nrat rat rat\n100 kleine kleine kleine\nvogels vogels vogels\nmuis muis muis\n10−1\n10−2 10−1 100 101 102 103 104\nG (kg)\nOok voor veel vogels geldt het verband volgens de formule. Voor kleine\nvogels echter niet. De stip in de figuur voor kleine vogels is voor vogels\nvan ongeveer 22 gram.",
+      "question_text": "Bereken hoeveel procent groter het energieverbruik van een kleine vogel\nis dan je op grond van de formule zou verwachten. Geef je antwoord in\ntientallen procenten nauwkeurig.\nEr zijn ook zoogdieren waarvoor de formule niet precies klopt.\nBijvoorbeeld voor een olifant van 4000 kg geldt dat E ongeveer 2000 watt\nis en voor een marmot van 3 kg geldt dat E ongeveer 3 watt is.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2017-2/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "E = ( 3,27 0,022 ⋅ 0,73 = ) 0,2 (watt) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Aflezen uit de figuur: E van een kleine vogel is ongeveer 0,3 (watt)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "⋅ = ) 50 (%) (meer)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Dat is ( 0,3 − 0,2 100\n0,2\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2017-2-q07",
+      "exam_id": "vwo-wiskunde-c-2017-2",
+      "question_number": 7,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Uitwerkbijlage"
+      ],
+      "group_title": "Gewicht van dieren",
+      "intro_text": null,
+      "question_text": "Geef in de figuur op de uitwerkbijlage de positie aan van de olifant en de\nmarmot.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het tekenen van het punt voor de marmot op de juiste plaats",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Het tekenen van het punt voor de olifant op de juiste plaats",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nVoor elke juist getekende coördinaat 1 scorepunt toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2017-2-q08",
+      "exam_id": "vwo-wiskunde-c-2017-2",
+      "question_number": 8,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Formule"
+      ],
+      "group_title": "Gewicht van dieren",
+      "intro_text": "De rechte lijn in de figuur doet vermoeden dat een dier dat twee keer zo\nzwaar is als een ander dier ook twee keer zo veel energie verbruikt.",
+      "question_text": "Onderzoek met behulp van de formule of dit vermoeden juist is.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Bij G = 100 geldt E ≈ 94",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Bij G = 200 geldt E ≈ 156",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De conclusie: (156 ≠ 2 94 ⋅ , dus) het vermoeden is niet juist",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\nVraag Antwoord Scores\nSint-Petersburg",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2017-2-q09",
+      "exam_id": "vwo-wiskunde-c-2017-2",
+      "question_number": 9,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Kansrekening & Statistiek",
+        "Kans"
+      ],
+      "group_title": "Sint-Petersburg",
+      "intro_text": "Aan het eind van de achttiende eeuw kon je in het casino van de\nRussische stad Sint-Petersburg een bijzonder spel spelen. Hiervoor\nmoest de speler eerst een vast aantal roebels1) inzetten. Deze inzet laten\nwe in deze opgave buiten beschouwing. Het spel ging als volgt:\nHet casino legt 1 roebel in de pot. Vervolgens mag de speler net zo lang\ngooien met een zuiver muntstuk, tot hij munt gooit. Dan is het spel ten\neinde en ontvangt de speler de inhoud van de pot. Elk keer als de speler\nkop gooit, verdubbelt de bank de inhoud van de pot en mag de speler\nopnieuw het muntstuk gooien.\nDe speler ontvangt dus 1 roebel als hij met de eerste worp al munt gooit.\nAls hij bijvoorbeeld eerst drie maal kop (k) gooit en dan munt (m),\n1 1 1 1 1 4 1\nontvangt hij 8 roebel. De kans hierop is P(kkkm) =  ××  × =  = .\n2 2 2 2 2 16\nDe kans dat de speler in een spel 8 roebel of meer ontvangt is 1 8 .",
+      "question_text": "Toon dit aan.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De kans is 1 – P(m) – P(km) – P(kkm)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Deze kans is 1 − 1 − 1 − 1 ( = 1 )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 4 8 8\nof\n- De kans op 8 roebel of meer is P(kkkm) + P(kkkk) (1p)\n- Deze kans is 1 + 1 ( = 1 ) (1p)\n16 16 8",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2017-2-q10",
+      "exam_id": "vwo-wiskunde-c-2017-2",
+      "question_number": 10,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Sint-Petersburg",
+      "intro_text": "Een speler speelt het spel vier keer.",
+      "question_text": "Bereken de kans dat hij minstens één keer 8 roebel of meer ontvangt.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het aantal keer 8 roebel of meer X is binomiaal verdeeld met n = 4 en p = 1 8",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "P(X ≥ 1) = 1 – P(X = 0)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze kans berekend kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 0,41 (of 41%) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- De kans op minstens één keer ‘8 roebel of meer’ is\n1 – P(vier keer ‘niet 8 roebel of meer’) 1\n- De kans op ‘niet 8 roebel of meer’ = 7 8 (1p)\n( ) 7 4\n- De kans op minstens één keer ‘8 roebel of meer’ = 1− 8 (1p)\n- Het antwoord: 0,41 (of 41%) (of nauwkeuriger) (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2017-2-q11",
+      "exam_id": "vwo-wiskunde-c-2017-2",
+      "question_number": 11,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Sint-Petersburg",
+      "intro_text": "Na vier keer spelen van het spel heeft een speler twee keer 1 roebel, één\nkeer 2 roebel en één keer 8 roebel ontvangen.",
+      "question_text": "Bereken de kans dat dit zich voordoet.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De kans op 1 roebel is P(m) = 1 2 en de kans op 2 roebel is P(km) = 1 4",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De kans op ‘1 roebel, 1 roebel, 2 roebel, 8 roebel’ is 1 ⋅⋅⋅ 1 1 1 = 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "‘2 roebel’ kan op 4 plaatsen staan en ‘8 roebel’ kan op 3 plaatsen staan",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er zijn 4 ∙ 3 = 12 mogelijke volgordes",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde kans is 12⋅ 1 = 12 (of 0,05) (of 5%) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 2 4 16 256\n256 256\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2017-2-q12",
+      "exam_id": "vwo-wiskunde-c-2017-2",
+      "question_number": 12,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Sint-Petersburg",
+      "intro_text": "Het bedrag dat een speler kan ontvangen, loopt snel op. Maar de kans om\nzo’n hoog bedrag te ontvangen, wordt ook snel heel klein.",
+      "question_text": "Bereken de kans dat een speler in één spel meer dan 5000 roebel\nontvangt.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Na 1 keer kop zit er 2 roebel in de pot, na 2 keer kop 4 roebel, na 3 keer kop 8 roebel",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Na 12 keer kop zit er 212 = 4096 roebel in de pot",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Na 13 keer kop zit er 213 = 8192 roebel in de pot, dit is meer dan 5000 roebel",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde kans is 2( ) 1 13 = 0,0001 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2017-2-q13",
+      "exam_id": "vwo-wiskunde-c-2017-2",
+      "question_number": 13,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Sint-Petersburg",
+      "intro_text": "In dit spel is het mogelijk dat de speler een heel groot bedrag ontvangt.\nDe kans hierop is echter heel klein.\nHet casino wil niet te veel risico lopen en daarom wordt een extra regel\ningevoerd. De speler mag in een spel maximaal vijf keer met het muntstuk\ngooien. Als hij dan nog geen munt heeft gegooid, krijgt hij dus niets\nuitbetaald.",
+      "question_text": "Bereken de verwachte uitbetaling aan deze speler. Je mag hierbij de tabel\nop de uitwerkbijlage gebruiken.\nnoot 1 Roebel is de munteenheid van Rusland.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2017-2/worksheet-q13.png",
+      "rubric": [
+        {
+          "criterion": "De mogelijke uitkomsten van het spel zijn: m, km, kkm, kkkm, kkkkm en kkkkk",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De bijbehorende uitbetalingen: 1, 2, 4, 8, 16 en 0 (roebel)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De bijbehorende kansen: 1 2 , 1 4 , 1 8 , 1 16 , 1 32 en 1 32",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De verwachtingswaarde van de uitbetaling is 1 + 1 + 1 + 1 + 1 + 0 = 2 1 (roebel)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "uitkomst m km kkm kkkm kkkkm kkkkk\nuitbetaling 1 2 4 8 16 0\nkans 1 2 1 4 1 8 16 1 32 1 32 1\nuitbetaling × kans 1 2 1 2 1 2 1 2 1 2 0\n2 2 2 2 2 2\nOpmerking\nAls de uitkomst kkkkk niet is vermeld, hiervoor geen scorepunten in\nmindering brengen.\nDamherten",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2017-2-q14",
+      "exam_id": "vwo-wiskunde-c-2017-2",
+      "question_number": 14,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Binas / Gegevens opzoeken"
+      ],
+      "group_title": "Damherten",
+      "intro_text": "De Amsterdamse Waterleidingduinen (de AWD) is een duingebied bij\nZandvoort. In het gebied komen damherten voor. Deze damherten worden\njaarlijks geteld. Hiervoor wordt het gebied verdeeld in zogenoemde\ntelgebieden.\nAan het einde van de winter worden in elk telgebied drie tellingen\nuitgevoerd, de eerste 's avonds rond zonsondergang, de tweede de\nvolgende ochtend rond zonsopkomst, waarna op dezelfde dag rond\nzonsondergang de derde telling plaatsvindt.\nDe tellers zijn ervaren personen. Zij kunnen de verschillende geslachten\nen leeftijden van de damherten goed onderscheiden. Er worden geen\ndamherten dubbel geteld. In tabel 1 zie je het resultaat van de telling van\n2012 in één van de telgebieden.\ntabel 1\nbok hinde jonge jonge totaal\n(mannetje) (vrouwtje) bok hinde\ntelronde 1 80 90 40 50 260\ntelronde 2 75 105 35 40 250\ntelronde 3 70 95 30 45 240\nMen gaat ervan uit dat de damherten tussen twee telrondes niet naar een\nander telgebied zijn gegaan. Met deze resultaten kun je vaststellen\nhoeveel damherten er minimaal aanwezig zijn in dit telgebied.",
+      "question_text": "Bereken het minimaal aanwezige aantal damherten in dit telgebied.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2017-2/fig-p10-01.png",
+        "/exam-assets/vwo-wiskunde-c-2017-2/fig-p10-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "In de verschillende categorieën zijn minimaal 80 respectievelijk 105, 40 en 50 dieren",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (80 105 + + 40 + 50 = ) 275",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2017-2-q15",
+      "exam_id": "vwo-wiskunde-c-2017-2",
+      "question_number": 15,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Bewijzen & Afleiden",
+        "Binas / Gegevens opzoeken"
+      ],
+      "group_title": "Damherten",
+      "intro_text": "Voor de minimumschatting van het tabel 2\naantal damherten in het totale\nAWD AWD\nduingebied van de AWD worden de\njaar minimum- totaal-\nminimaal aanwezige damherten van\nschatting schatting\nalle telgebieden bij elkaar opgeteld.\n2005 512 1401\nIn werkelijkheid is het aantal 2006 654 1742\ndamherten in de AWD groter. Men 2007 660 1802\nmaakt hierbij een schatting van het\n2008 726 niet bekend\naantal damherten dat niet door de\ntellers is gezien. 2009 1084 niet bekend\n2010 1178 niet bekend\nIn tabel 2 staan voor een aantal\njaren de minimumschatting en de totaalschatting.\nVanaf 2008 werden er geen totaalschattingen meer gepubliceerd. Er is\ngebleken dat de verhouding tussen de minimumschatting en de\ntotaalschatting in de jaren 2005, 2006 en 2007 telkens ongeveer gelijk\nwas. Neem aan dat deze verhouding vanaf 2008 hetzelfde blijft, dan\nkunnen de totaalschattingen wel gemaakt worden.",
+      "question_text": "Toon aan dat deze verhoudingen telkens ongeveer gelijk waren en maak\nhiermee totaalschattingen voor de jaren 2008, 2009 en 2010. Geef je\nantwoorden in honderdtallen nauwkeurig.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De verhoudingen zijn 1401 2,74 respectievelijk 2,66 en 2,73",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Dat is telkens ongeveer 2,7 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De totaalschattingen worden 2000, 2900 en 3200",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "512 ≈\nOpmerking\nBij het eerste antwoordelement voor elke foute of ontbrekende verhouding\n1 scorepunt in mindering brengen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2017-2-q16",
+      "exam_id": "vwo-wiskunde-c-2017-2",
+      "question_number": 16,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Grafiek aflezen",
+        "Bewijzen & Afleiden",
+        "Ecologie & Kringlopen"
+      ],
+      "group_title": "Damherten",
+      "intro_text": "Al sinds 2007 wordt onderzocht of de populatie damherten in de AWD\ndoor middel van jacht beheerd moet worden. De populatie groeit elk jaar,\nmaar er zijn grote verschillen. In de figuur zie je de procentuele toename\nvan de populatie in de jaren 1997 tot en met 2010.\nfiguur jaarlijkse procentuele groei van de populatie\ndamherten in de AWD\n80\npercentage\n70\n60\n50\n40\n30\n20\n10\n0\n1997 1998 1999 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010\njaar\nJe kunt in de figuur bijvoorbeeld aflezen dat de populatie in 1998 met\nongeveer 39% is gestegen ten opzichte van 1997.\nAls je het gemiddelde van alle groeipercentages in de figuur uitrekent,\nkom je uit op iets meer dan 29%. Dat betekent echter niet dat voor de\ngehele periode de gemiddelde jaarlijkse groei dan ook ruim 29% is.",
+      "question_text": "Geef zelf een voorbeeld waarin je laat zien dat als het gemiddelde van de\ngroeipercentages van twee achtereenvolgende jaren 29% is, dat niet hoeft\nte betekenen dat de gemiddelde jaarlijkse groei over die periode van twee\njaar ook 29% is.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2017-2/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een keuze van twee percentages, samen 58%, ongelijk aan elkaar, bijvoorbeeld 5% en 53%",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "De groeifactor per 2 jaar is 1,05 1,53 ⋅ = 1,6065",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dat is per jaar 1,6065 0,5 = 1,27 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus de groei per jaar is 27(%) (en dat is geen 29(%))",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nVoor het eerste antwoordelement uitsluitend 0 of 2 scorepunten toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2017-2-q17",
+      "exam_id": "vwo-wiskunde-c-2017-2",
+      "question_number": 17,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Ecologie & Kringlopen"
+      ],
+      "group_title": "Damherten",
+      "intro_text": "Door allerlei oorzaken is de gemiddelde jaarlijkse groei van de populatie\ndamherten in de AWD vanaf 2007 gelijk aan 15%. Op het landgoed San\nRossore, een duingebied ter hoogte van de stad Pisa in Italië, is gebleken\ndat een grote hoeveelheid damherten niet tot problemen hoeft te leiden.\nHier bereikte de populatie damherten in een omrasterde situatie een\ndichtheid van 200 damherten per km2.\nDe oppervlakte van de AWD is 34 km2.",
+      "question_text": "Bereken, uitgaande van een groei van 15% per jaar vanaf 2007, in welk\njaar die dichtheid in de AWD voor het eerst bereikt zal worden. Ga hierbij\nuit van de totaalschatting in 2007.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er is dus ruimte voor (34 200 ⋅ =) 6800 damherten",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De vergelijking 1802 1,15 ⋅ t = 6800 moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oplossing is t = 9,5 (of nauwkeuriger), dus in 2017",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Er is dus ruimte voor (34 200 ⋅ =) 6800 damherten (1p)\n- De populatie groeit van 1802 naar ( 1802 1,15 ⋅ 9 = ) 6339 in 2016 (1p)\n- In 2017 is het aantal ( 6339 1,15 ⋅ =) 7290 (1p)\n- Het antwoord: in 2017 (1p)\nGitaar",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2017-2-q18",
+      "exam_id": "vwo-wiskunde-c-2017-2",
+      "question_number": 18,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Exponentieel"
+      ],
+      "group_title": "Gitaar",
+      "intro_text": "In figuur 1 zie je een gitaar. De snaren zijn gespannen tussen de brug en\nde kam. Op de hals zijn zogenoemde frets (smalle metalen strips) te\nzien.\nfiguur 1\nAls je een snaar aanslaat zonder op een fret te drukken, gaat de hele\nsnaar tussen de brug en de kam trillen. Door een snaar tegen een fret aan\nte drukken, wordt de gebruikte snaarlengte korter. Je krijgt dan een\nandere toon. Om de goede tonen te krijgen, moet bij het bouwen van een\ngitaar de juiste plaats van de frets berekend worden.\nFiguur 2 geeft een schematisch zijaanzicht van de hals. De eerste 12 frets\nzijn daarin vanaf de brug genummerd.\nfiguur 2\nkam snaar brug\n12 11 10 9 8 7 6 5 4 3 2 1 0\nA4 d4\nL\nDe lengte van een snaar in cm tussen de brug en de kam noemen we L .\nA is de afstand in cm tussen de fret met nummer n en de kam, en d is\nn n\nde afstand in cm tussen de fret met nummer n en de brug.\nIn figuur 2 zijn A en d aangegeven. Voor A geldt de volgende formule:\n4 4 n\nA = L × 0,9439n\nn\nVan een bepaalde gitaar is de afstand tussen fret nummer 6 en de brug\ngelijk aan 20 cm.",
+      "question_text": "Bereken de lengte L van een snaar van deze gitaar. Rond je antwoord af\nop hele cm.\nDe groeifactor in de formule is berekend op basis van de volgende\nuitgangspunten:\n- er is een exponentieel verband tussen A en n;\nn\n- de 12e fret ligt precies midden tussen de brug en de kam.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2017-2/fig-p12-01.png",
+        "/exam-assets/vwo-wiskunde-c-2017-2/fig-p12-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "A 6 = L − 20",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "L − 20 = L ⋅ 0,9439 6",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking opgelost kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 68 (cm)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2017-2-q19",
+      "exam_id": "vwo-wiskunde-c-2017-2",
+      "question_number": 19,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Groeifactor"
+      ],
+      "group_title": "Gitaar",
+      "intro_text": null,
+      "question_text": "Bereken met behulp van deze twee uitgangspunten de groeifactor in vijf\ndecimalen nauwkeurig.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "A moet precies de helft van L zijn 12",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "g 12 = 0,5 (hierin is g de groeifactor per fretnummer)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking opgelost kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: g = 0,94387",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2017-2-q20",
+      "exam_id": "vwo-wiskunde-c-2017-2",
+      "question_number": 20,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Groeifactor"
+      ],
+      "group_title": "Gitaar",
+      "intro_text": "In het dagblad Trouw van 6 november 2010 stond een artikel over de\ngitaarbouwer Yuri Landman. Hij gebruikt voor de plaats van een aantal\nfrets de vuistregels in de onderstaande tabel.\ntabel\nfret 3e 5e 7e 12e\nfret fret fret fret\nafstand tussen brug en fret\nten opzichte van de afstand 1 6 1 4 1 3 1 2\ntussen brug en kam\nGa uit van een afstand tussen brug en kam van 65 cm.",
+      "question_text": "Onderzoek bij welke van bovenstaande frets de afstanden tussen brug en\nfret die met deze vuistregels berekend worden, meer dan 1 mm\nverschillen met de afstanden volgens de formule.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2017-2/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Berekenen dat volgens de vuistregels geldt: d = 3 10,83 ; d = 5 16,25 ; d = 7 21,67 en d 12 = 32,5 (cm) (of nauwkeuriger waarden)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Met de formule berekenen: d = 3 10,34 ; d = 5 16,30 ; d = 7 21,61 en d 12 = 32,49 (cm) (of nauwkeuriger waarden)",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Alleen bij de derde fret is het verschil groter dan 1 mm",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerkingen\n1\n− Als in de formule de groeifactor 0,94387 of 0,5 12 gebruikt wordt,\nhiervoor geen scorepunten in mindering brengen.\n− Bij het tweede antwoordelement voor elke ontbrekende of foutieve\nwaarde 1 scorepunt in mindering brengen tot een maximum van 2.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2017-2-q21",
+      "exam_id": "vwo-wiskunde-c-2017-2",
+      "question_number": 21,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Tabel"
+      ],
+      "group_title": "Gitaar",
+      "intro_text": "Het is mogelijk om de tabel met vuistregels uit te breiden. We willen een\nnieuwe vuistregel toevoegen waarbij de afstand tussen brug en fret 2 3 is\nten opzichte van de afstand tussen brug en kam. Hierbij willen we dat het\nverschil in berekende afstand volgens deze nieuwe vuistregel en de\nformule zo klein mogelijk is.",
+      "question_text": "Onderzoek welke fret dan hoort bij deze nieuwe vuistregel.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "1 0,9439n − = 2",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking opgelost kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: de 19e fret",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "3\nof\n- De afstand volgens de vuistregels is 2 3 65 ⋅ = 43,33 (cm) (of\nnauwkeuriger) 1\n- Voor n = 19 geeft de formule 65 1 0,9439 ⋅ ( − 19 ) = 43,30 (cm) (of\nnauwkeuriger) 1\n- Voor n = 18 geeft de formule 65 1 0,9439 ⋅ ( − 18 ) = 42,01 (cm) (of\nnauwkeuriger) en voor n = 20 geeft de formule\n65 1 0,9439 ⋅ ( − 20 ) = 44,52 (cm) (of nauwkeuriger) 1\n- Het antwoord: de 19e fret (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q4: bij vraag 4 moeten altijd 4 scorepunten worden toegekend, ongeacht of er wel of geen antwoord gegeven is, en ongeacht het gegeven antwoord. "
+  ]
+}

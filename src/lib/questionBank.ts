@@ -226,11 +226,21 @@ export interface QuestionBankRepository {
 const SUBJECT_CODE_MAP: Record<Subject, string> = {
   Natuurkunde: 'NA',
   Scheikunde: 'SK',
+  'Wiskunde A': 'WA',
   'Wiskunde B': 'WB',
+  'Wiskunde C': 'WC',
   'Wiskunde D': 'WD',
   Biologie: 'BI',
+  Economie: 'EC',
+  Bedrijfseconomie: 'BE',
+  Geschiedenis: 'GS',
+  Aardrijkskunde: 'AK',
+  Maatschappijwetenschappen: 'MW',
+  Filosofie: 'FI',
   Nederlands: 'NL',
   Engels: 'EN',
+  Duits: 'DU',
+  Frans: 'FA',
   BSM: 'BS',
 };
 

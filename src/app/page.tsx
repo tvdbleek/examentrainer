@@ -44,7 +44,15 @@ import { getReviewQueueItems } from '@/lib/spacedRepetition';
 import { IS_STATIC_EXPORT, withBasePath } from '@/lib/staticConfig';
 import { cn } from '@/lib/utils';
 import { AI_PROVIDERS } from '@/types/aiChat';
-import { EnrichedQuestion, Exam, Subject } from '@/types/exam';
+import { EnrichedQuestion, Exam, SUBJECTS, Subject, subjectToSlug } from '@/types/exam';
+
+interface SubjectBundleEntry {
+  subject: Subject;
+  slug: string;
+  examCount: number;
+  questionCount: number;
+  path: string;
+}
 
 type WorkspaceTab =
   | 'vragenbank'
@@ -81,7 +89,11 @@ export default function HomePage() {
   const [activeTab, setActiveTab] = useState<WorkspaceTab>('vragenbank');
   const [exams, setExams] = useState<Exam[]>([]);
   const [loading, setLoading] = useState<boolean>(true);
+  const [backgroundLoadingCount, setBackgroundLoadingCount] = useState<number>(0);
   const [loadError, setLoadError] = useState<string | null>(null);
+  const loadedSubjectsRef = useRef<Set<string>>(new Set());
+  const inFlightSubjectsRef = useRef<Map<string, Promise<void>>>(new Map());
+  const manifestRef = useRef<SubjectBundleEntry[]>([]);
   const [completedCount, setCompletedCount] = useState<number>(0);
   const [dueCount, setDueCount] = useState<number>(0);
   const [isFocusMode, setIsFocusMode] = useState<boolean>(false);
@@ -140,21 +152,129 @@ export default function HomePage() {
     setNavigationRequest((prev) => (prev?.nonce === nonce ? null : prev));
   }, []);
 
+  const mergeLoadedSubjectExams = useCallback(
+    (incoming: Exam[]) => {
+      if (incoming.length === 0) return;
+      setExams((prev) => {
+        const byId = new Map<string, Exam>();
+        for (const ex of prev) byId.set(ex.id, ex);
+        for (const ex of incoming) byId.set(ex.id, ex);
+        const merged = Array.from(byId.values()).sort(
+          (a, b) =>
+            b.year - a.year ||
+            a.period - b.period ||
+            a.subject.localeCompare(b.subject, 'nl')
+        );
+        syncLocalProgressMetrics(merged);
+        return merged;
+      });
+    },
+    [syncLocalProgressMetrics]
+  );
+
+  const loadSubjectBundle = useCallback(
+    async (slug: string, bundlePath?: string): Promise<void> => {
+      if (loadedSubjectsRef.current.has(slug)) return;
+      const existingPromise = inFlightSubjectsRef.current.get(slug);
+      if (existingPromise) return existingPromise;
+
+      const url = withBasePath(bundlePath ?? `/exam-bundles/${slug}.json`);
+      const promise = (async () => {
+        try {
+          const res = await fetch(url);
+          if (!res.ok) return;
+          const payload = (await res.json()) as { exams?: Exam[] };
+          const list = Array.isArray(payload.exams) ? payload.exams : [];
+          loadedSubjectsRef.current.add(slug);
+          mergeLoadedSubjectExams(list);
+        } catch {
+          // Ignore transient per-subject fetch failures; user can retry
+        } finally {
+          inFlightSubjectsRef.current.delete(slug);
+        }
+      })();
+
+      inFlightSubjectsRef.current.set(slug, promise);
+      return promise;
+    },
+    [mergeLoadedSubjectExams]
+  );
+
+  const ensureSubjectLoaded = useCallback(
+    (subject: Subject | 'ALL') => {
+      if (!IS_STATIC_EXPORT) return;
+      if (subject === 'ALL') {
+        const remaining = manifestRef.current.filter(
+          (entry) => !loadedSubjectsRef.current.has(entry.slug)
+        );
+        for (const entry of remaining) {
+          void loadSubjectBundle(entry.slug, entry.path);
+        }
+        return;
+      }
+      const slug = subjectToSlug(subject);
+      const entry = manifestRef.current.find((m) => m.slug === slug);
+      void loadSubjectBundle(slug, entry?.path);
+    },
+    [loadSubjectBundle]
+  );
+
   const fetchExams = useCallback(async () => {
     setLoading(true);
     setLoadError(null);
+    loadedSubjectsRef.current.clear();
+    inFlightSubjectsRef.current.clear();
+
     try {
-      const endpoint = IS_STATIC_EXPORT
-        ? withBasePath('/exams-bundle.json')
-        : '/api/exams';
-      const response = await fetch(endpoint, { cache: 'no-store' });
-      if (!response.ok) {
-        throw new Error(`HTTP ${response.status}`);
+      if (!IS_STATIC_EXPORT) {
+        const response = await fetch('/api/exams', { cache: 'no-store' });
+        if (!response.ok) {
+          throw new Error(`HTTP ${response.status}`);
+        }
+        const data = await response.json();
+        const loadedExams: Exam[] = Array.isArray(data.exams) ? data.exams : [];
+        setExams(loadedExams);
+        syncLocalProgressMetrics(loadedExams);
+        return;
       }
-      const data = await response.json();
-      const loadedExams: Exam[] = Array.isArray(data.exams) ? data.exams : [];
-      setExams(loadedExams);
-      syncLocalProgressMetrics(loadedExams);
+
+      // Static GitHub Pages mode: load tiny index.json first, then initial subject immediately,
+      // and hydrate remaining subjects progressively in background batches of 3.
+      const indexRes = await fetch(withBasePath('/exam-bundles/index.json'), {
+        cache: 'no-store',
+      });
+      if (!indexRes.ok) {
+        throw new Error(`HTTP ${indexRes.status}`);
+      }
+      const indexData = (await indexRes.json()) as {
+        subjects?: SubjectBundleEntry[];
+      };
+      const subjectsList = Array.isArray(indexData.subjects)
+        ? indexData.subjects
+        : [];
+      manifestRef.current = subjectsList;
+
+      if (subjectsList.length === 0) {
+        setExams([]);
+        return;
+      }
+
+      // Load initial subject immediately for instant First Interactive paint
+      const initialEntry =
+        subjectsList.find((s) => s.slug === 'natuurkunde') ?? subjectsList[0];
+      await loadSubjectBundle(initialEntry.slug, initialEntry.path);
+      setLoading(false);
+
+      // Hydrate remaining subjects in gentle parallel batches of 3 in background
+      const rest = subjectsList.filter((s) => s.slug !== initialEntry.slug);
+      setBackgroundLoadingCount(rest.length);
+      for (let i = 0; i < rest.length; i += 3) {
+        const batch = rest.slice(i, i + 3);
+        await Promise.all(
+          batch.map((entry) => loadSubjectBundle(entry.slug, entry.path))
+        );
+        setBackgroundLoadingCount(Math.max(0, rest.length - (i + batch.length)));
+      }
     } catch (err) {
       setLoadError(
         err instanceof Error
@@ -163,8 +283,9 @@ export default function HomePage() {
       );
     } finally {
       setLoading(false);
+      setBackgroundLoadingCount(0);
     }
-  }, [syncLocalProgressMetrics]);
+  }, [loadSubjectBundle, syncLocalProgressMetrics]);
 
   useEffect(() => {
     fetchExams();
@@ -205,7 +326,13 @@ export default function HomePage() {
                     VWO Examenblad Oefenplatform
                   </h1>
                   <p className="text-xs text-[var(--text-secondary)]">
-                    8 VWO-vakken &bull; CvTE Toetsgenerator &bull; Oefenexamens &amp; BSM Studio
+                    {SUBJECTS.length} VWO-vakken &bull; CvTE Toetsgenerator &bull; Oefenexamens &amp; BSM Studio
+                    {backgroundLoadingCount > 0 && (
+                      <span className="ml-2 inline-flex items-center gap-1 rounded-full bg-[var(--accent-soft)] px-2 py-0.5 text-[10px] font-semibold text-[var(--accent-primary)]">
+                        <Loader2 className="h-2.5 w-2.5 animate-spin" />
+                        +{backgroundLoadingCount} vakken laden...
+                      </span>
+                    )}
                   </p>
                 </div>
               </div>
@@ -425,6 +552,7 @@ export default function HomePage() {
                 onToggleFocusMode={handleToggleFocusMode}
                 navigationRequest={navigationRequest}
                 onNavigationHandled={handleNavigationHandled}
+                onSubjectChange={ensureSubjectLoaded}
               />
             )}
             {activeTab === 'herhalen' && (

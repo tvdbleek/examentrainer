@@ -1,0 +1,1107 @@
+{
+  "id": "vwo-economie-2025-1",
+  "subject": "Economie",
+  "year": 2025,
+  "period": 1,
+  "title": "VWO Economie 2025 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 1.7,
+  "max_points": 59,
+  "source_url": "https://www.examenblad.nl/2025/vwo/vakken/maatschappijvakken/economie-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-economie-2025-1-q01",
+      "exam_id": "vwo-economie-2025-1",
+      "question_number": 1,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Verzekering"
+      ],
+      "group_title": "Opgave 1  Zorgverzekering",
+      "intro_text": "In een land gaan inwoners voor zorgbehandelingen naar zorgaanbieders\nzoals huisartsen, fysiotherapeuten of ziekenhuizen. De overheid van het\nland bewaakt en controleert de kwaliteit van de geleverde zorg.",
+      "question_text": "Is een zorgbehandeling een collectief goed? Motiveer je antwoord.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juist antwoord zijn:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- Nee, er is geen sprake van een collectief goed want een\nzorgbehandeling is rivaliserend: als iemand een zorgbehandeling krijgt,\nkan iemand anders deze niet krijgen.\n- Nee, er is geen sprake van een collectief goed want zorgaanbieders\nkunnen mensen uitsluiten als de zorgvragers niet (kunnen) betalen\nvoor de zorgbehandeling.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2025-1-q02",
+      "exam_id": "vwo-economie-2025-1",
+      "question_number": 2,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Verzekering",
+        "Premie"
+      ],
+      "group_title": "Opgave 1  Zorgverzekering",
+      "intro_text": "De overheid vindt dat iedereen in het land recht heeft op\ngezondheidszorg. Om de kosten te kunnen dekken, komt er een verplichte\nzorgverzekering. Zorgverzekeraars kunnen verzekerden niet weigeren.\nVerzekerden betalen maandelijks premie aan een zorgverzekeraar. De\nzorgverzekeraars zijn niet in staat om vooraf te bepalen of de verzekerden\ngoede of slechte risico’s zijn.",
+      "question_text": "Leg uit of averechtse selectie kan optreden binnen de zorgverzekeringen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er is geen sprake van averechtse selectie omdat binnen de markt van zorgverzekeringen sprake is van een verplichte verzekering.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hierdoor moeten de goede risico’s zich ook verzekeren / hierdoor worden de goede risico’s niet uit de markt gedreven.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2025-1-q03",
+      "exam_id": "vwo-economie-2025-1",
+      "question_number": 3,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Berekenen",
+        "Binas / Gegevens opzoeken"
+      ],
+      "group_title": "Opgave 1  Zorgverzekering",
+      "intro_text": "Een econoom onderzoekt de zorgverzekeringsmarkt en bekijkt de\nZoohee! zorgverzekering voor jongeren. Bij deze verzekering geldt een\neigen risico.\nTabel 1 Zoohee! zorgverzekering\nmet wettelijk eigen risico met verhoogd eigen risico\neigen risico: € 385 per jaar eigen risico: € 885 per jaar\npremie: € 108,25 per maand premie: € 86,25 per maand\nJongeren hebben over het algemeen weinig zorgkosten. Het kan voordelig\nzijn om een verhoogd eigen risico te nemen. De totale zorgkosten voor\neen jongere bestaan uit de premie en de zorgkosten die binnen het eigen\nrisico worden gemaakt.",
+      "question_text": "Bereken tot welk bedrag aan zorgkosten per jaar het voor een jongere\nvoordeliger is om een verhoogd eigen risico te nemen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2025-1/fig-p02-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Bij een wettelijk eigen risico zijn de maximale zorgkosten per jaar: 12 x 108,25 + 385  = € 1.684.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Bij een verhoogd eigen risico geldt een jaarlijkse premie van: 12 x 86,25 = € 1.035. De totale zorgkosten zijn gelijk als de zorgkosten 1.684 – 1.035 = € 649 per jaar bedragen. Dus tot € 649 aan zorgkosten is een verhoogd eigen risico voordelig.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\nof\n- De hogere maandelijkse zorgkosten zijn (108,25 – 86,25) = € 22. Dit is\n22 x 12 = € 264 per jaar. 1\n- De totale zorgkosten zijn gelijk als de zorgkosten 264 + 385 = € 649\nper jaar bedragen. Dus tot € 649 aan zorgkosten is een verhoogd\neigen risico voordelig. 1\nof\n- Het verschil in maximale zorgkosten bij een verhoogd eigen risico is\n((86,25 x 12) + 885) – ((108,25 x 12) + 385) = € 236. 1\n- De totale zorgkosten zijn gelijk als de zorgkosten 885 – 236 =\n€ 649 per jaar bedragen. Dus tot € 649 aan zorgkosten is een\nverhoogd eigen risico voordelig. 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2025-1-q04",
+      "exam_id": "vwo-economie-2025-1",
+      "question_number": 4,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Verzekering",
+        "Premie"
+      ],
+      "group_title": "Opgave 1  Zorgverzekering",
+      "intro_text": "De totale zorgkosten in het land nemen toe. De overheid besluit daarom\ndat het eigen risico niet meer geldt voor huisartsbezoeken. Uit onderzoek\nblijkt dat daardoor de totale zorgkosten kunnen afnemen.",
+      "question_text": "Leg uit dat de totale zorgkosten kunnen afnemen door het besluit van de\noverheid.\nZorgverzekeraars zijn actief op een heterogene oligopolistische markt,\nwaarbij hun zorgverzekeringen verschillen in voorwaarden en premies.\nVergelijkingssites vergelijken deze voorwaarden en premies van de\nverschillende zorgverzekeringen. Consumenten kunnen via zo’n\nvergelijkingssite een zorgverzekering afsluiten.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Als er geen eigen risico is voor huisartsenbezoek, gaan mensen eerder naar de huisarts.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dat kan uiteindelijk leiden tot lagere totale zorgkosten, omdat zieken eerder worden behandeld / duurdere specialistische zorg wordt vermeden.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2025-1-q05",
+      "exam_id": "vwo-economie-2025-1",
+      "question_number": 5,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Vraag",
+        "Consumentensurplus"
+      ],
+      "group_title": "Opgave 1  Zorgverzekering",
+      "intro_text": null,
+      "question_text": "Leg uit dat de opkomst van vergelijkingssites de doelmatigheid van de\nzorgverzekeringsmarkt kan vergroten.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een uitleg van het verband tussen de vergelijkingssites en de hoogte van de premies.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een uitleg van het verband tussen de premies en het totale surplus / consumentensurplus.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord bevat:\nEen voorbeeld van een juist antwoord is:\nof\nVraag Antwoord Scores\n- Door de vergelijkingssites hebben consumenten toegang tot betere /\nmeer informatie. Dit leidt tot meer concurrentie en dus lagere premies. 1\n- Dit zorgt voor een hoger consumentensurplus, aangezien consumenten\nproducten en diensten krijgen die beter aansluiten bij hun behoeften, en\ndat tegen lagere prijzen (en dus neemt de doelmatigheid toe). 1\nof\n- Door de vergelijkingssites hebben consumenten toegang tot betere /\nmeer informatie. Hierdoor dalen hun zoekkosten waardoor de\nbetalingsbereidheid van consumenten kan toenemen. 1\n- Dit zorgt voor een hoger consumentensurplus, aangezien consumenten\nproducten en diensten krijgen die beter aansluiten bij hun behoeften\n(en dus neemt de doelmatigheid toe). 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2025-1-q06",
+      "exam_id": "vwo-economie-2025-1",
+      "question_number": 6,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Verzekering"
+      ],
+      "group_title": "Opgave 1  Zorgverzekering",
+      "intro_text": "Per afgesloten verzekering betalen zorgverzekeraars een vaste\nvergoeding aan een vergelijkingssite. De econoom: “Uit mijn onderzoek\nblijkt dat vergelijkingssites onderhandelen met de verzekeraars over de\nhoogte van de (vaste) vergoeding per afgesloten verzekering. Hierdoor\nontstaat een principaal-agentprobleem tussen de consument (de\nprincipaal) en de vergelijkingssite (de agent).”",
+      "question_text": "Leg uit dat er sprake kan zijn van een principaal-agentprobleem.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er is sprake van tegengestelde belangen: de consument / verzekeringsnemer (principaal) wil de goedkoopste / beste verzekering, de vergelijkingssite (agent) kan verzekeringen adviseren waar de vergelijkingssite zelf belang bij heeft / waar ze zelf de hoogste bijdrage voor ontvangt.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er is sprake van asymmetrische informatie: de verzekeringsnemer / consument weet niet of de vergelijkingssite in het belang van de verzekeringsnemer adviseert.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nOpgave 2 Concurreren met zekerheid",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2025-1-q07",
+      "exam_id": "vwo-economie-2025-1",
+      "question_number": 7,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Premie",
+        "Pensioen",
+        "Omslagstelsel"
+      ],
+      "group_title": "Opgave 2  Concurreren met zekerheid",
+      "intro_text": "Het land Mañan heeft een waardevast staatspensioen dat via het\nomslagstelsel wordt gefinancierd. Het aanvullend pensioen belooft dit\nstaatspensioen aan te vullen tot een vast, totaalbedrag van 70% van het\nlaatstverdiende (nominale) brutoloon. Het totale pensioen is daarmee niet\nwaardevast. Werknemers moeten een aanvullend pensioen opbouwen bij\néén van de commerciële pensioenfondsen die het kapitaaldekkingsstelsel\ngebruiken. De nominale brutolonen veranderen niet.",
+      "question_text": "Is er bij het staatspensioen of bij het aanvullend pensioen sprake van\nintergenerationele ruil? Leg je antwoord uit.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juist antwoord zijn:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- Bij het staatspensioen worden de pensioenuitkeringen van de huidige\ngepensioneerden gefinancierd door de premies die de huidige\nwerkenden betalen. Er is dus sprake van intergenerationele ruil.\n- Bij het aanvullend pensioen is er sprake van private besparingen. De\npensioenuitkering is direct gekoppeld aan de zelf ingelegde premies.\nBij het aanvullend pensioen is dus geen sprake van intergenerationele\nruil (en bij het staatspensioen wel).\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2025-1-q08",
+      "exam_id": "vwo-economie-2025-1",
+      "question_number": 8,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Premie",
+        "Pensioen"
+      ],
+      "group_title": "Opgave 2  Concurreren met zekerheid",
+      "intro_text": null,
+      "question_text": "Leg uit dat de premie voor het aanvullend pensioen kan dalen als de\ninflatie stijgt.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2025-1/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een uitleg van het effect van inflatie op het staatspensioen.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een uitleg van het effect van stijgende staatspensioenen op het aanvullend pensioen en de pensioenpremie.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord bevat in relatie tot de context:\nEen voorbeeld van een juist antwoord is:\nOpmerking\nAls een kandidaat redeneert via het effect van inflatie op de rente en de\npremie kunnen maximale scorepunten worden behaald.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2025-1-q09",
+      "exam_id": "vwo-economie-2025-1",
+      "question_number": 9,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Elektrische Schakeling",
+        "Premie",
+        "Pensioen"
+      ],
+      "group_title": "Opgave 2  Concurreren met zekerheid",
+      "intro_text": "De pensioenfondsen beleggen hun vermogen in aandelen en obligaties.\nPensioenfondsen concurreren met elkaar (= marktwerking) op basis van\nde ingelegde pensioenpremie. Werknemers ontvangen alleen informatie\nover de verhouding tussen obligaties en aandelen waarin een\npensioenfonds belegt en de maandelijkse premie die ze moeten betalen.\nIn Mañan kunnen werknemers wisselen van pensioenaanbieder.\nFiguur 1 toont de relevante factoren binnen de markt voor aanvullende\npensioenen.\nFiguur 1 Factoren die de hoogte van de aanvullende pensioenen\nbeïnvloeden\nhuidig vermogen pensioenfonds\ndekkingsgraad = x 100%\nhuidige waarde toekomstige pensioenuitkeringen\nStel dat de inflatie hoger wordt dan de gewenste inflatie van de centrale\nbank.",
+      "question_text": "Leg met behulp van figuur 1 uit dat deze hogere inflatie zorgt voor een\nstijgende dekkingsgraad.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een uitleg van het effect van inflatie op de rentestand.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een uitleg van het effect van de rente via huidige waarde van de toekomstige pensioenuitkeringen (de noemer).",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord bevat in relatie tot de context:\nEen voorbeeld van een juist antwoord is:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2025-1-q10",
+      "exam_id": "vwo-economie-2025-1",
+      "question_number": 10,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Premie",
+        "Pensioen"
+      ],
+      "group_title": "Opgave 2  Concurreren met zekerheid",
+      "intro_text": null,
+      "question_text": "Leg met behulp van figuur 1 uit dat marktwerking tot een lagere premie\nkan leiden.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een uitleg van het effect van marktwerking op de bedrijfskosten.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een uitleg van het effect van bedrijfskosten op de premies.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord bevat in relatie tot de context:\nEen voorbeeld van een juist antwoord is:\nof\n- Marktwerking kan pensioenfondsen stimuleren om innovatieve\nbeleggingsstrategieën en -producten te ontwikkelen die betere\nrendementen kunnen opleveren of lagere risico's hebben. Deze betere\nproducten / strategieën kunnen de kosten van het pensioenfonds\nverlagen. 1\n- Als ze dit doorberekenen zal ook de premie dalen. (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2025-1-q11",
+      "exam_id": "vwo-economie-2025-1",
+      "question_number": 11,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "Opgave 2  Concurreren met zekerheid",
+      "intro_text": "Naar verwachting hebben de pensioenfondsen over 25 jaar een bedrag\nnodig van € 450 miljard. Momenteel is de gemiddelde dekkingsgraad van\nalle pensioenfondsen samen gelijk aan 92%, waarbij wordt uitgegaan van\neen rente van 1%. Men verwacht dat de rente stijgt naar 2%. Dit leidt tot\neen nieuwe dekkingsgraad.",
+      "question_text": "Analyseer het effect van de stijgende rente op de betaalbaarheid van de\npensioenen. Doe het als volgt:\n- Bereken de nieuwe dekkingsgraad.\n- Leg uit of de betaalbaarheid van de pensioenen verbetert.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een berekening van het huidige vermogen.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een berekening van de dekkingsgraad.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een correcte gevolgtrekking uit de berekening van de dekkingsgraad over de betaalbaarheid van de toekomstige pensioenen.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord bevat in relatie tot de context:\nEen voorbeeld van een juist antwoord is:\nVraag Antwoord Scores\nOpgave 3 IJssalon\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 11 moet Een juist antwoord bevat in relatie tot de context: • Een berekening van het huidige vermogen. 1 • Een berekening van de dekkingsgraad. 1 • Een correcte gevolgtrekking uit de berekening van de dekkingsgraad over de betaalbaarheid van de toekomstige pensioenen. 1 vervangen worden door: Een juist antwoord bevat in relatie tot de context: • Een berekening van het huidige vermogen. 1 • Een berekening van de dekkingsgraad. 1 • Een correcte gevolgtrekking uit de berekening van de dekkingsgraad / een correcte uitleg over de betaalbaarheid van de toekomstige pensioenen. 1 en VW-1022-",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2025-1-q12",
+      "exam_id": "vwo-economie-2025-1",
+      "question_number": 12,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Binas / Gegevens opzoeken"
+      ],
+      "group_title": "Opgave 3  IJssalon",
+      "intro_text": "Een onderneemster opent in 2023 ijssalon Guarda. Guarda is de eerste\nijssalon binnen een groot gebied, waardoor ze een monopoliepositie\nheeft. Op basis van een marktonderzoek heeft Guarda de vraag naar\nijsjes bepaald (zie tabel 1 en figuur 1).\nTabel 1 Gegevens marktonderzoek Guarda\nQv = –50P + 210 Qv = vraag naar ijsjes in duizenden\nP = prijs per ijsje in euro’s\nTK = 0,005Q² + 1,2Q + 30 TK = totale kosten in duizenden\neuro’s\nQ = het aantal ijsjes in duizenden\nFiguur 1 Opbrengsten en kostenfuncties van Guarda\nGuarda behaalt maximale winst bij een prijs van € 3 per ijsje.",
+      "question_text": "Bereken de winst per ijsje.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2025-1/fig-p06-01.png",
+        "/exam-assets/vwo-economie-2025-1/fig-p06-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Bij een prijs van € 3 bij de GTK-functie geldt dat GTK = 2.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "GW = GO – GTK = 3 – 2 = € 1",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\n- Qv = (–50 x 3) + 210 = 60 (x 1.000)\n- TK = 0,005 x 60² + 1,2 x 60 + 30 = 120 (x 1.000)\nGTK = 120.000 / 60.000 = 2\n- GW = GO – GTK = 3 – 2 = € 1\nindien drie elementen juist 2\nindien twee elementen juist 1\nindien een of geen elementen juist 0\nof via aflezen:\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 12 moet Een voorbeeld van een juiste berekening is: − Qv = (–50 x 3) + 210 = 60 (x 1.000) − TK = 0,005 x 60² + 1,2 x 60 + 30 = 120 (x 1.000) GTK = 120.000 / 60.000 = 2 − GW = GO – GTK = 3 – 2 = € 1 indien drie elementen juist 2 indien twee elementen juist 1 indien een of geen elementen juist 0 of via aflezen: • Bij een prijs van € 3 bij de GTK-functie geldt dat GTK = 2. 1 • GW = GO – GTK = 3 – 2 = € 1 1 vervangen worden door: Uit het antwoord moet blijken (via berekening of aflezen): GW = GO – GTK = 3 – 2 = € 1 2 en Op pagina 12,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2025-1-q13",
+      "exam_id": "vwo-economie-2025-1",
+      "question_number": 13,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Tekenen & Construeren"
+      ],
+      "group_title": "Opgave 3  IJssalon",
+      "intro_text": null,
+      "question_text": "Arceer in de uitwerkbijlage de totale vaste (constante) kosten bij een\nverkoopprijs van € 3 per ijsje.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Vraag Antwoord Scores",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2025-1-q14",
+      "exam_id": "vwo-economie-2025-1",
+      "question_number": 14,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Monopolie"
+      ],
+      "group_title": "Opgave 3  IJssalon",
+      "intro_text": "In 2024 stijgen voor Guarda de variabele kosten ten opzichte van 2023\nmet € 0,25 per ijsje. De overige gegevens blijven hetzelfde.",
+      "question_text": "Bereken hoeveel procent van de gestegen variabele kosten wordt\ndoorberekend in de verkoopprijs.\nBegin 2025 raakt Guarda de monopoliepositie kwijt door de opening van\nijssalon Orso Bianco. Deze ijssalon heeft dezelfde productiekosten als\nGuarda. Orso Bianco treedt toe met een lagere prijs.\nConsumenten zien de ijsjes van Orso Bianco als perfect substituut voor\nde ijsjes van Guarda, waardoor beide salons via een prijzenoorlog in een\ngevangenendilemma kunnen belanden.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een berekening van de nieuwe MK-functie.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een berekening van de MO-functie.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een berekening van de nieuwe afzet en verkoopprijs.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een berekening van de gestegen verkoopprijs als percentage van de gestegen variabele kosten.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord bevat:\nEen voorbeeld van een juiste berekening is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2025-1-q15",
+      "exam_id": "vwo-economie-2025-1",
+      "question_number": 15,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Vraag"
+      ],
+      "group_title": "Opgave 3  IJssalon",
+      "intro_text": null,
+      "question_text": "Leg uit dat Guarda en Orso Bianco in een gevangenendilemma kunnen\nbelanden als consumenten de ijsjes als perfecte substituten zien.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een uitleg dat beide ijssalons een dominante strategie hebben om de prijs te verlagen.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een uitleg dat voor beide de omzet / winst zal dalen en er hierdoor een gevangenendilemma ontstaat.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord bevat in relatie tot de context:\nEen voorbeeld van een juist antwoord is:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2025-1-q16",
+      "exam_id": "vwo-economie-2025-1",
+      "question_number": 16,
+      "subject": "Economie",
+      "topic": "Speltheorie & Onderhandelen",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Zelfbinding"
+      ],
+      "group_title": "Opgave 3  IJssalon",
+      "intro_text": "Guarda wil een prijzenoorlog vermijden. Guarda past zelfbinding toe door\nadvertenties op sociale media te plaatsen. In deze advertenties staat een\nvaste verkoopprijs voor 2025, in combinatie met een laagsteprijsgarantie.\nDit houdt het volgende in: als consumenten een ijsje voor een lagere prijs\nkunnen krijgen bij concurrent Orso Bianco, dan geeft Guarda een korting\nvan 25% op die lagere prijs.",
+      "question_text": "Leg uit dat door deze manier van zelfbinding het risico op een\nprijzenoorlog wordt beperkt.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een uitleg dat Guarda (als tweede speler) de (prijs)strategie van Orso Bianco zal volgen.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een uitleg dat het verlagen van de prijs door Orso Bianco leidt tot een omzetdaling van Orso Bianco en dat een prijzenoorlog wordt beperkt.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord bevat in relatie tot de context:\nEen voorbeeld van een juist antwoord is:\nOpgave 4 Eilanden verbonden",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2025-1-q17",
+      "exam_id": "vwo-economie-2025-1",
+      "question_number": 17,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Vraag"
+      ],
+      "group_title": "Opgave 4  Eilanden verbonden",
+      "intro_text": "De ministers van Economische Ontwikkeling van de Caribische eilanden\nwillen meer met elkaar handelen. Om deze wens te onderzoeken stelt een\neconoom een korte-termijnmodel op voor Curaçao (zie figuur 1). Voor de\neenvoud is Aruba de enige handelspartner van Curaçao. In het model is\nde munteenheid van Curaçao de Caribische gulden (XCG) en de\nmunteenheid van Aruba de Arubaanse florin (AWG).\nIn het model is het arbeidsinkomen de inkomstenbron van de gezinnen op\nCuraçao.",
+      "question_text": "Bereken de arbeidsinkomensquote (AIQ) van Curaçao.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het totale arbeidsinkomen = 120 x 1.000 x 26.000 = 3,12 miljard (XCG)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "AIQ = (3,12 mld / 5,45 mld) = 0,572 (of 57,2%).",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 17 moet worden toegevoegd: Opmerking Een antwoord waarbij geldt dat AIQ = 100% kan juist zijn. Toelichting: Uit de zin boven vraag 17 zou kunnen worden opgemaakt dat gezinnen op Curaçao geen andere inkomstenbronnen hebben dan inkomen uit arbeid. NB a. Als het werk al naar de tweede corrector is gezonden, past de tweede corrector deze aanvulling op het correctievoorschrift toe in zowel de eigen toegekende scores als in de door de eerste corrector toegekende scores en meldt deze wijziging aan de eerste corrector. De tweede corrector vermeldt daarbij dat deze late wijziging een gevolg i",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2025-1-q18",
+      "exam_id": "vwo-economie-2025-1",
+      "question_number": 18,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Vraag"
+      ],
+      "group_title": "Opgave 4  Eilanden verbonden",
+      "intro_text": "De Curaçaose overheid is niet getoond in het model, maar het\noverheidssaldo kan wel worden berekend.",
+      "question_text": "Bereken het overheidssaldo van Curaçao en geef aan of er sprake is van\neen tekort of een overschot.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(S – I) + (B – O) = (E – M)  (664 – 1.200) + (B – O) = (250 – 860)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "B – O = –74 Dus er is sprake van een tekort (van 74 miljoen XCG).",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\nof\n- Y = C + I + O + E – M  5.450 = 3.960 + 1.200 + O + 250 – 860\nO = 900\nY ≡ C + B + S  5.450 = 3.960 + B + 664\nB = 826 1\n- B – O = –74\nDus er is sprake van een tekort (van 74 miljoen XCG). 1\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2025-1-q19",
+      "exam_id": "vwo-economie-2025-1",
+      "question_number": 19,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Krachten & Beweging",
+        "Evenwicht & Reactiesnelheid"
+      ],
+      "group_title": "Opgave 4  Eilanden verbonden",
+      "intro_text": "In Curaçao stijgt de vraag naar arbeid, waardoor de loonkosten stijgen.\nDe econoom wil uitzoeken wat de gevolgen zijn voor het inflatieniveau op\nAruba.",
+      "question_text": "Teken deze oorzaak en gevolgen in de uitwerkbijlage. Doe het als volgt:\n- Teken de nieuwe vraag en/of aanbodlijnen op:\n- de Curaçaose arbeidsmarkt,\n- de Curaçaose goederen- en dienstenmarkt,\n- de Arubaanse goederen- en dienstenmarkt.\n(Verschuif de nieuwe vraag en/of aanbodlijnen ongeveer 1 cm)\n- Vul in de uitwerkbijlage in of de evenwichtsprijzen op de verschillende\nmarkten stijgen of dalen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een juist antwoord bevat:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord bevat:\n- Het correct tekenen van de vraaglijn naar rechts op de arbeidsmarkt en\nde conclusie dat het loonniveau stijgt.\n- Het correct tekenen van de vraaglijn naar rechts op de Curaçaose\ngoederen- en dienstenmarkt en de conclusie dat de inflatie op Curaçao\nstijgt.\n- Het correct tekenen van de vraaglijn naar rechts op de Arubaanse\ngoederen- en dienstenmarkt en de conclusie dat de inflatie op Aruba\nstijgt.\nindien drie elementen juist 2\nindien twee elementen juist 1\nindien een of geen elementen juist 0\nOpmerking\nVoor het tweede en derde antwoordelement: als de geaggregeerde\naanbodlijnen op Curaçao en Aruba correct zijn verschoven in plaats\nvan / in combinatie met de geaggregeerde vraaglijnen, kunnen de\nmaximale scorepunten worden behaald.\nVraag Antwoord Scores\nEen voorbeeld van een juiste tekening is:\nEen voorbeeld van een juiste conclusie op basis van de tekening:\nloonniveau Curaçao stijgt\ninflatie Curaçao stijgt\ninflatie Aruba stijgt\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2025-1-q20",
+      "exam_id": "vwo-economie-2025-1",
+      "question_number": 20,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Conjunctuur"
+      ],
+      "group_title": "Opgave 4  Eilanden verbonden",
+      "intro_text": "De centrale bank van Curaçao besluit een ruimer monetair beleid te\nvoeren.",
+      "question_text": "Leg uit welk effect het monetair beleid van de Curaçaose centrale bank,\nvia de valutamarkt, heeft op de conjunctuur van Aruba.\nFiguur 1 Factoren beïnvloeding Curaçaose en Arubaanse economie",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2025-1/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een uitleg over het verband tussen rente en de wisselkoers.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een uitleg over het verband tussen de wisselkoers en de conjuncturele situatie op Aruba.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord bevat in relatie tot de context:\nEen voorbeeld van een juist antwoord is:\nOpgave 5 Groen ontgroeien",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2025-1-q21",
+      "exam_id": "vwo-economie-2025-1",
+      "question_number": 21,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Raaklijn & Helling",
+        "Vraag"
+      ],
+      "group_title": "Opgave 5  Groen ontgroeien",
+      "intro_text": "In een land is de huidige consumptie niet duurzaam ten opzichte van wat\nde aarde aankan. Huishoudens besluiten hun verantwoordelijkheid te\nnemen en minder te consumeren. Een econoom analyseert de effecten\nvan deze gedragsverandering met behulp van het Keynesiaanse kruis\n(zie figuur 1).\nFiguur 1 Keynesiaans kruis\nEV0 = oude effectieve vraag (voor de gedragsverandering) = 400 + 0,5Y\nEV1 = nieuwe effectieve vraag (na de gedragsverandering) = 360 + 0,4Y\nDe econoom stelt: “Door de gedragsverandering van consumenten is\nzowel de ligging als de helling van de EV1-curve veranderd ten opzichte\nvan de EV0-curve.”",
+      "question_text": "Leg beide veranderingen van de EV1-curve ten opzichte van de EV0-curve\nuit.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2025-1/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een uitleg over de ligging van de effectieve vraagcurve.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een uitleg over de helling van de effectieve vraagcurve.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord bevat in relatie tot de context:\nEen voorbeeld van een juist antwoord is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2025-1-q22",
+      "exam_id": "vwo-economie-2025-1",
+      "question_number": 22,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Bestedingen"
+      ],
+      "group_title": "Opgave 5  Groen ontgroeien",
+      "intro_text": "Door de gedragsverandering ontstaat een negatieve output gap. De\neconoom analyseert twee maatregelen: het voeren van begrotingsbeleid\nof monetair beleid.\nDe overheid kan de overheidsbestedingen verhogen. Dit heeft twee\ngevolgen voor het groen bbp.",
+      "question_text": "Leg uit dat door de hogere overheidsbestedingen het groen bbp zowel\nkan dalen als kan stijgen.\nDe econoom wil ook analyseren of het monetaire beleid invloed heeft na\nde gedragsverandering. De econoom schetst daarom een nieuw model\n(zie figuur 2).",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Hogere overheidsbestedingen leiden tot een hoger bbp. Als het saldo van de monetaire waarde (verbetering - schade) van het milieu positief",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Overige deelstappen / completeren van de uitwerking",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nof 0 is, stijgt het groen bbp.\nof\nHogere overheidsbestedingen leiden tot een hoger bbp. Als het saldo\nvan de monetaire waarde (verbetering - schade) van het milieu\nnegatief is, en kleiner dan de bbp stijging dan stijgt het groen bbp. 1\n- Hogere overheidsbestedingen leiden tot een hoger bbp. Als het saldo\nvan de monetaire waarde (verbetering - schade) van het milieu\nnegatief is en groter dan de bbp stijging, dan daalt het groen bbp. 1\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2025-1-q23",
+      "exam_id": "vwo-economie-2025-1",
+      "question_number": 23,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Raaklijn & Helling"
+      ],
+      "group_title": "Opgave 5  Groen ontgroeien",
+      "intro_text": "Figuur 2 IS-MB-model\nIS0 = IS-curve voor de gedragsverandering\nIS1 = IS-curve na de gedragsverandering\nDoor de gedragsverandering is de helling van de IS-curve veranderd. Dit\nheeft effect op de effectiviteit van monetair beleid.",
+      "question_text": "Leg uit of monetair beleid effectiever of minder effectief is geworden door\nde gedragsverandering.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2025-1/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Als de centrale bank de rente verlaagt, zullen mensen minder sterk reageren op deze prikkel om minder te sparen / om meer te consumeren (door de steilere IS-curve).",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hierdoor zal de output gap minder afnemen en de inflatie langzamer op het gewenste / stabiele niveau (van de centrale bank) komen. Monetair beleid wordt dus minder effectief.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2025-1-q24",
+      "exam_id": "vwo-economie-2025-1",
+      "question_number": 24,
+      "subject": "Economie",
+      "topic": "Geld, Banken & Inflatie",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Evenwicht & Reactiesnelheid"
+      ],
+      "group_title": "Opgave 5  Groen ontgroeien",
+      "intro_text": "De econoom concludeert: “In dit model zal monetair beleid ervoor zorgen\ndat de economie weer terugkeert in het oude evenwicht van voor de\ngedragsverandering.”",
+      "question_text": "Leg uit welk monetair beleid de centrale bank zal voeren waardoor het\noude evenwicht wordt bereikt. Noem de nieuwe reële evenwichtsrente.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een uitleg over de relatie tussen de rente, de bestedingen en het inkomen.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het noemen van de nieuwe reële evenwichtsrente.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord bevat in relatie tot de context:\nEen voorbeeld van een juist antwoord is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2025-1-q25",
+      "exam_id": "vwo-economie-2025-1",
+      "question_number": 25,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Vraag"
+      ],
+      "group_title": "Opgave 5  Groen ontgroeien",
+      "intro_text": "Consumenten hebben een sociale norm uitgesproken: zij gaan minder\nconsumeren en dus is een lager inkomen voor hen voldoende. De\noverheid kan via deze sociale norm beleid voeren om het potentiële\ninkomen naar Y* = 600 miljard te brengen. De econoom stelt: “Als\nconsumenten minder uren gaan werken, verdwijnt de output gap.”",
+      "question_text": "Leg de stelling van de econoom uit.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een uitleg over de relatie tussen het aantal gewerkte uren en de productiecapaciteit.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een uitleg hoe de output gap zal verdwijnen.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord bevat in relatie tot de context:\nEen voorbeeld van een juist antwoord is:\nVraag Antwoord Scores\nOpgave 6 Groenten",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2025-1-q26",
+      "exam_id": "vwo-economie-2025-1",
+      "question_number": 26,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "Opgave 6  Groenten",
+      "intro_text": "Een econoom onderzoekt de mogelijkheid voor boeren om over te\nstappen van traditioneel geteelde groente (met milieuschade) naar\nbiologisch geteelde groente (zonder milieuschade). Dit betekent een forse\ninvestering omdat biologische telers meer grond nodig hebben om\ndezelfde hoeveelheid groenten te produceren. Voor de biologische teelt is\ndit nodig, omdat stukken grond langere tijd niet worden gebruikt, waardoor\nde grond langer vruchtbaar blijft.",
+      "question_text": "Leg uit of er bij een investering voor biologische teelt sprake is van\nverzonken kosten.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2025-1/fig-p12-01.png",
+        "/exam-assets/vwo-economie-2025-1/fig-p12-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juist antwoord is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nBij biologische teelt wordt extra land aangeschaft, dat eventueel (als de\nbiologische teelt niet doorgaat) alternatief kan worden aangewend (voor\nandere teelt / verhuur / verkoop / woningbouw). Er is dus geen sprake van\nverzonken kosten.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2025-1-q27",
+      "exam_id": "vwo-economie-2025-1",
+      "question_number": 27,
+      "subject": "Economie",
+      "topic": "Speltheorie & Onderhandelen",
+      "subtopics": [
+        "Berekenen",
+        "Binas / Gegevens opzoeken",
+        "Complexe Getallen & Matrices"
+      ],
+      "group_title": "Opgave 6  Groenten",
+      "intro_text": "De econoom stelt een model op voor twee boeren om de keuze voor\ntraditionele of biologische teelt te onderzoeken (zie tabellen 1 en 2).\nTabel 1 verkoopprijs en variabele kosten per kg\ntraditionele teelt biologische teelt\nverkoopprijs per kg € 2,20 € 3,00\nvariabele kosten per kg € 0,75 € 1,00\nTabel 2 pay-off matrix van behaalde winsten (in €) en afzetten (in kg)\nboer B\ntraditionele teelt biologische teelt\ntraditionele € 80.000 ; € 80.000 € 87.250 ; € 75.000\nteelt\nboer A 65.000 kg ; 65.000 kg 70.000 kg ; 46.050 kg\nbiologische € 75.000 ; € 87.250 € 92.900 ; € 92.900\nteelt\n46.050 kg ; 70.000 kg 55.000 kg ; 55.000 kg\nStel dat boer B investeert in biologische teelt, terwijl boer A voorlopig\ntraditioneel blijft telen. De vaste (constante) kosten voor de investering\nzijn € 14.250.\nGebruik tabellen 1 en 2.",
+      "question_text": "Bereken de procentuele stijging van de totale vaste (constante) kosten bij\nboer B als gevolg van de investering in biologische teelt.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een berekening van de nieuwe vaste (constante) kosten.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een berekening van de procentuele stijging van de constante kosten.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juiste berekening bevat:\nEen voorbeeld van een juiste berekening is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2025-1-q28",
+      "exam_id": "vwo-economie-2025-1",
+      "question_number": 28,
+      "subject": "Economie",
+      "topic": "Speltheorie & Onderhandelen",
+      "subtopics": [
+        "Binas / Gegevens opzoeken",
+        "Evenwicht & Reactiesnelheid"
+      ],
+      "group_title": "Opgave 6  Groenten",
+      "intro_text": null,
+      "question_text": "Noem de Nash-evenwichten uit tabel 2 bij winstmaximalisatie.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "traditioneel ; traditioneel / (€ 80.000 ; € 80.000).",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "biologisch ; biologisch / (€ 92.900 ; € 92.900).",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2025-1-q29",
+      "exam_id": "vwo-economie-2025-1",
+      "question_number": 29,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Binas / Gegevens opzoeken",
+        "Externe effecten"
+      ],
+      "group_title": "Opgave 6  Groenten",
+      "intro_text": "Gebruik tabel 2.",
+      "question_text": "Leg met behulp van getallen uit of de negatieve externe effecten dalen als\nde boeren kiezen voor afzetmaximalisatie.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2025-1/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Als de boeren voor afzetmaximalisatie kiezen, hebben zij beiden een dominante strategie van traditionele teelt, want 65.000 > 46.050 en 70.000 > 55.000.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Daardoor zullen de negatieve gevolgen van groenteteelt op het milieu niet afnemen, waardoor de negatieve externe effecten niet dalen.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\n5 Aanleveren scores\nVerwerk de scores van de alfabetisch eerste vijf kandidaten per examinator in de\napplicatie Wolf. Cito gebruikt deze gegevens voor de analyse van de examens.\nOm de gegevens voor dit doel met Cito uit te wisselen dient u ze uiterlijk op 23 mei te\naccorderen.\nOok na 23 mei kunt u nog tot en met 11 juni gegevens voor Cito accorderen. Deze\ngegevens worden niet meer meegenomen in de hierboven genoemde analyses, maar\nworden wel meegenomen bij het genereren van de groepsrapportage.\nNa accordering voor Cito kunt u in Wolf de gegevens nog wijzigen om ze vervolgens vrij\nte geven voor het overleg met de externe corrector. Deze optie is relevant als u Wolf\nook gebruikt voor uitwisseling van de gegevens met de externe corrector.\ntweede tijdvak\nOok in het tweede tijdvak wordt de normering mede gebaseerd op door kandidaten\nbehaalde scores. Wissel te zijner tijd ook voor al uw tweede-tijdvak-kandidaten de\nscores uit met Cito via Wolf. Dit geldt niet voor de aangewezen vakken.\n6 Bronvermeldingen\nAlle tabellen, grafieken en teksten: Stichting Cito Instituut voor Toetsontwikkeling, 2025\neinde  einde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling erratum.pdf: parsed (712 chars)",
+    "aanvulling aanvulling.pdf q11: bij vraag 11 moet Een juist antwoord bevat in relatie tot de context: • Een berekening van het huidige vermogen. 1 • Een berekening van de d",
+    "aanvulling aanvulling.pdf q12: bij vraag 12 moet Een voorbeeld van een juiste berekening is: − Qv = (–50 x 3) + 210 = 60 (x 1.000) − TK = 0,005 x 60² + 1,2 x 60 + 30 = 120",
+    "aanvulling aanvulling.pdf q17: bij vraag 17 moet worden toegevoegd: Opmerking Een antwoord waarbij geldt dat AIQ = 100% kan juist zijn. Toelichting: Uit de zin boven vraag"
+  ]
+}

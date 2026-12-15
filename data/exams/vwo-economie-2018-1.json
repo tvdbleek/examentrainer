@@ -1,0 +1,1113 @@
+{
+  "id": "vwo-economie-2018-1",
+  "subject": "Economie",
+  "year": 2018,
+  "period": 1,
+  "title": "VWO Economie 2018 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 0.9,
+  "max_points": 55,
+  "source_url": "https://www.examenblad.nl/2018/vwo/vakken/maatschappijvakken/economie-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-economie-2018-1-q01",
+      "exam_id": "vwo-economie-2018-1",
+      "question_number": 1,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Vraag",
+        "Aanbod"
+      ],
+      "group_title": "Opgave 1 Zakelijk boeren",
+      "intro_text": "Een land importeert een groot deel van het benodigde voedsel. Een\neconome meent dat in dit land de productiekosten van voedsel relatief\nhoog zijn doordat de voedselproductie minder kapitaalintensief is dan in\nandere landen. Dit kan volgens haar veranderen als voor de voornaamste\nlandbouwproducten tijdelijk een importverbod wordt ingesteld. Dat gaat\nweliswaar tijdelijk ten koste van de welvaart van de consumenten, maar\ngeeft binnenlandse producenten de gelegenheid om in de periode waarin\nhet importverbod van kracht is, hun productie efficiënter te maken. De\neconome hanteert het onderstaande model voor de binnenlandse vraag\nen het binnenlands aanbod op de markt voor één van de betreffende\nlandbouwproducten. De valuta van het land is de UR.\nQv = - 2P + 100\nQa = 4P - 80\nQa = Qv\nP = prijs per ton in UR\nQv = binnenlandse vraag in duizenden tonnen\nQa = binnenlands aanbod in duizenden tonnen\nDe situatie op de betreffende markt met import bij een prijs op de\nwereldmarkt van 25 UR per ton is in figuur 1 weergegeven.\nFiguur 1 marktsituatie voor het geselecteerde landbouwproduct\nprijs\nA B binnenlands\naanbod\nC\nD E F G\n25 UR wereldmarkt-\nH prijs\nbinnenlandse\nvraag\nhoeveelheid",
+      "question_text": "Noem de letters van de vlakken in figuur 1 waarmee het totale\ngerealiseerde surplus wordt weergegeven, voordat het importverbod\nwordt ingesteld.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2018-1/fig-p02-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "A, B, D, E, F, H",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "A, B, D, E, F, H\nOpmerking\nHet scorepunt alleen toekennen als enkel de zes juiste letters zijn genoemd.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-1-q02",
+      "exam_id": "vwo-economie-2018-1",
+      "question_number": 2,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Welvaart"
+      ],
+      "group_title": "Opgave 1 Zakelijk boeren",
+      "intro_text": null,
+      "question_text": "Noem de letter(s) van het vlak / de vlakken waarmee het welvaartsverlies\nin dit land wordt weergegeven dat ontstaat door de instelling van het\nimportverbod.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "F",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "F\nOpmerking\nHet scorepunt alleen toekennen als enkel de juiste letter is genoemd.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-1-q03",
+      "exam_id": "vwo-economie-2018-1",
+      "question_number": 3,
+      "subject": "Economie",
+      "topic": "Internationale Handel & Wisselkoersen",
+      "subtopics": [
+        "Berekenen",
+        "Import"
+      ],
+      "group_title": "Opgave 1 Zakelijk boeren",
+      "intro_text": "Een compleet importverbod op de voornaamste landbouwproducten zou\nvolgens een woordvoerster van de Consumentenbond de voedselprijzen\nteveel doen stijgen. De Consumentenbond adviseert de regering om de\nimport van dit specifieke product gedeeltelijk te beperken tot een\nmaximaal toegestane hoeveelheid waarbij de prijsstijging slechts 10%\nbedraagt.",
+      "question_text": "Bereken bij welke hoogte van de toegestane hoeveelheid import de\nprijsstijging 10% bedraagt.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste berekening is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\nDe prijs wordt 1,1 × 25 = 27,50.\nDaarbij geldt:\nQa = 4 × 27,50 − 80 = 30\nQv = −2 × 27,50 + 100 = 45\nIn deze situatie bedraagt de import 45 − 30 = 15 (duizend ton).",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-1-q04",
+      "exam_id": "vwo-economie-2018-1",
+      "question_number": 4,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Vraag",
+        "Aanbod"
+      ],
+      "group_title": "Opgave 1 Zakelijk boeren",
+      "intro_text": "De econome meent dat voor de binnenlandse voedselproducenten de\ngemiddelde variabele kosten kunnen dalen dankzij een importverbod.",
+      "question_text": "Bereken met welk bedrag de variabele kosten per ton moeten dalen om\nervoor te zorgen dat er geen import meer plaatsvindt als het importverbod\nlater wordt afgeschaft.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste berekening is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\nBij de wereldmarktprijs van 25 UR geldt Qv = −2 ×25 + 100 = 50.\nDe aanbodfunctie moet zodanig veranderen dat kan gelden Qa = Qv = 50.\nDit aanbod wordt bij de oude aanbodfunctie geleverd als 4P − 80 = 50.\nHiervan is sprake bij een prijs van 32,50 UR.\nDe variabele kosten per ton moeten dalen met 32,50 − 25 = 7,50 UR.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-1-q05",
+      "exam_id": "vwo-economie-2018-1",
+      "question_number": 5,
+      "subject": "Economie",
+      "topic": "Internationale Handel & Wisselkoersen",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Import"
+      ],
+      "group_title": "Opgave 1 Zakelijk boeren",
+      "intro_text": null,
+      "question_text": "Verklaar dat ook de gemiddelde vaste kosten kunnen dalen als gevolg\nvan het importverbod.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste verklaring is:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste verklaring is:\nDankzij het importverbod kunnen binnenlandse voedselproducenten op\ngrotere schaal produceren, waardoor schaalvoordelen kunnen worden\ngerealiseerd / de gemiddelde vaste kosten kunnen dalen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-1-q06",
+      "exam_id": "vwo-economie-2018-1",
+      "question_number": 6,
+      "subject": "Economie",
+      "topic": "Speltheorie & Onderhandelen",
+      "subtopics": [
+        "Geloofwaardig"
+      ],
+      "group_title": "Opgave 1 Zakelijk boeren",
+      "intro_text": "Voor het slagen van dit protectionistische beleid moet het voor de\nmarktpartijen voldoende geloofwaardig zijn dat de overheid na een\nbepaalde periode een einde zal maken aan het importverbod.",
+      "question_text": "Leg dit uit.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste uitleg is:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:\nAlleen als de voedselproducenten ervan uitgaan dat het importverbod zal\nworden afgeschaft, zullen zij mogelijk doordrongen zijn van de noodzaak\nvan het verrichten van de nodige investeringen, om de kosten te verlagen /\nte kunnen concurreren nadat de import weer wordt vrijgegeven.\nOpgave 2 Monetair beleid goed geregeld",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-1-q07",
+      "exam_id": "vwo-economie-2018-1",
+      "question_number": 7,
+      "subject": "Economie",
+      "topic": "Geld, Banken & Inflatie",
+      "subtopics": [
+        "Berekenen",
+        "Inflatie",
+        "Deflatie"
+      ],
+      "group_title": "Opgave 2  Monetair beleid goed geregeld",
+      "intro_text": "De centrale bank (CB) van een land streeft er naar om door beïnvloeding\nvan de rente de stijging van het algemene prijspeil op jaarbasis op 2% te\nhouden. Elke maand stelt de CB de rente vast, waarbij zij uitgaat van de\nmeest recente inflatiecijfers. De beleidsrente bepaalt zij op basis van het\nverschil tussen de actuele inflatie en de inflatiedoelstelling:\nRb = Ia + 2 + 0,5(Ia - Id)\nDe symbolen hebben de volgende betekenis (in procenten):\nRb = de nominale beleidsrente\nIa = actuele inflatie\nId = inflatiedoelstelling\nMet het hanteren van deze regel zal volgens de CB bij een lichte deflatie\nweliswaar gekozen worden voor een negatieve nominale rente, maar zal\nde reële rente positief kunnen blijven.",
+      "question_text": "Bereken bij welke actuele deflatie de reële rente gezakt zou zijn tot een\nwaarde van nul, uitgaande van de inflatiedoelstelling.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Als de inflatiedoelstelling Id = 2, wordt de beleidsregel: Rb = Ia + 2 + 0,5(Ia − 2) → Rb = 1,5 Ia + 1 De reële rente is nul als Rb = Ia",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "1,5 Ia + 1 = Ia  → 0,5 Ia = −1 Ia = −2 (De reële rente is nul bij een actuele deflatie van 2%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-1-q08",
+      "exam_id": "vwo-economie-2018-1",
+      "question_number": 8,
+      "subject": "Economie",
+      "topic": "Geld, Banken & Inflatie",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Rente",
+        "Krediet"
+      ],
+      "group_title": "Opgave 2  Monetair beleid goed geregeld",
+      "intro_text": null,
+      "question_text": "Verklaar waarom banken in problemen kunnen komen als de nominale\nrente negatief zou worden.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste verklaring is:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste verklaring is:\nAls de nominale rente negatief zou worden, zal het publiek (op grote\nschaal) kunnen kiezen voor het aanhouden van contant geld in plaats van\ntegoeden bij banken. Banken zullen hierdoor veel minder liquiditeiten\nhebben ter dekking van door hen te verlenen kredieten.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-1-q09",
+      "exam_id": "vwo-economie-2018-1",
+      "question_number": 9,
+      "subject": "Economie",
+      "topic": "Geld, Banken & Inflatie",
+      "subtopics": [
+        "Berekenen",
+        "Inflatie",
+        "Rente"
+      ],
+      "group_title": "Opgave 2  Monetair beleid goed geregeld",
+      "intro_text": "De toepassing van de beleidsregel heeft volgens de CB in de afgelopen\nperiode geleid tot een redelijk stabiel prijspeil. De laatste tijd is er echter\nsprake van een forse vraaguitval doordat de export afneemt. De CB wil\nvasthouden aan de bovenstaande beleidsregel. Stel dat door de\nvraaguitval de actuele inflatie op jaarbasis daalt van 2% naar 1%.",
+      "question_text": "Leg zonder berekening uit dat de toepassing van de beleidsregel ertoe\nkan leiden dat de inflatie dan weer toeneemt.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste uitleg is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:\nDe beleidsrente zal lager vastgesteld worden. Daardoor wordt lenen\ngoedkoper / sparen minder aantrekkelijk en nemen de bestedingen /\nconsumptieve bestedingen / investeringen toe waardoor de prijzen weer\nzullen stijgen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-1-q10",
+      "exam_id": "vwo-economie-2018-1",
+      "question_number": 10,
+      "subject": "Economie",
+      "topic": "Geld, Banken & Inflatie",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Inflatie",
+        "Rente"
+      ],
+      "group_title": "Opgave 2  Monetair beleid goed geregeld",
+      "intro_text": "Een econoom meent dat naast de inflatie ook de omvang van de\nwerkloosheid dient te worden meegewogen bij de bepaling van de\nbeleidsrente. Als de actuele werkloosheid wordt gerelateerd aan de\nwerkloosheid die op lange termijn als inflatieneutraal geldt, levert dit de\nvolgende uitgebreide beleidsregel:\nRb = Ia + 2 + 0,5(Ia - Id) + ß(Ua - Un)\nUa = het actuele werkloosheidspercentage\nUn = Non Accelerating Inflation Rate of Unemployment (NAIRU)",
+      "question_text": "Leg uit dat aan de coëfficiënt ß een negatieve waarde moet worden\ntoegekend.\nDe NAIRU wordt geschat op 4% van de beroepsbevolking. De president\nvan de CB vindt de nieuwe beleidsregel een goede suggestie, maar als\nzekerheid voor het behoud van de stabiliteit van het bankwezen wil hij de\nnominale rente niet onder nul laten dalen. Volgens hem kan zich een\nsituatie voordoen met lage inflatie en hoge werkloosheid waarbij de CB de\nnieuwe regel dan niet meer kan hanteren. Hij gaat uit van een actuele\ninflatie van 1% en een ß van - 0,3.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste uitleg zijn:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste uitleg zijn:\n− Een werkloosheid hoger dan de NAIRU zal een neerwaarts effect\nhebben op de lonen (en zal leiden tot een lagere inflatieverwachting).\nHierdoor zal de inflatie op een bepaald niveau gehouden kunnen\nworden bij een lagere rentestand.\n− Bij een werkloosheid lager dan de NAIRU zal een opwaartse druk\nontstaan op de lonen (en dit zal leiden tot een hogere\ninflatieverwachting). Hierdoor zal een hogere rente nodig zijn om de\ninflatie op een bepaald niveau te houden.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-1-q11",
+      "exam_id": "vwo-economie-2018-1",
+      "question_number": 11,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Berekenen",
+        "Werkloosheid"
+      ],
+      "group_title": "Opgave 2  Monetair beleid goed geregeld",
+      "intro_text": null,
+      "question_text": "Bereken bij welke omvang van de actuele werkloosheid de CB te maken\nkrijgt met de nulondergrens (zero lower bound) van de nominale rente.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste berekening is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\n0 = 1 + 2 + 0,5(1−2) − 0,3(Ua − 4) → 0 = 2,5 − 0,3Ua +1,2\n0,3Ua = 3,7 → Ua = 12,3 (bij een werkloosheid van 12,3%)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-1-q12",
+      "exam_id": "vwo-economie-2018-1",
+      "question_number": 12,
+      "subject": "Economie",
+      "topic": "Geld, Banken & Inflatie",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Inflatie",
+        "Rente"
+      ],
+      "group_title": "Opgave 2  Monetair beleid goed geregeld",
+      "intro_text": "De president van de CB waarschuwt voor de gevolgen als de CB na\ninvoering van de beleidsregel deze noodgedwongen toch moet loslaten.\nDit zou ertoe kunnen leiden dat in de toekomst de inflatie minder stabiel\nzal zijn.",
+      "question_text": "Leg uit dat het consequent hanteren van de regel voor het rentebeleid\nessentieel is voor het behoud van een stabiel prijspeil. Gebruik de\nvolgende aspecten:\n- de geloofwaardigheid van het monetaire beleid bij het publiek\n- de inflatieverwachtingen van het publiek wanneer de beleidsregel\nwordt toegepast en de effecten daarvan op de uitkomst van de\nloononderhandelingen",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Als de CB langere tijd de beleidsregel hanteert wordt het naleven van de inflatiedoelstelling geloofwaardig / zal het publiek geloven dat de CB een afwijking van de inflatiedoelstelling altijd effectief zal bestrijden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Werknemers en bedrijven zullen er van uit gaan dat de inflatie steeds in de buurt van het door de CB nagestreefde percentage zal blijven. Bij loononderhandelingen zullen zij zich naar dat inflatiepercentage richten (waardoor het prijspeil ook stabiel blijft)",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:\nOpgave 3 Hun probleem ons probleem?",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-1-q13",
+      "exam_id": "vwo-economie-2018-1",
+      "question_number": 13,
+      "subject": "Economie",
+      "topic": "Geld, Banken & Inflatie",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Rente",
+        "Reëel"
+      ],
+      "group_title": "Opgave 3  Hun probleem ons probleem?",
+      "intro_text": "Met een voorzichtig economisch herstel in de eurozone veerde ook de\nNederlandse economie eind 2014 weer op: het reëel bruto binnenlands\nproduct (bbp) groeide, het overheidstekort daalde en het positieve\nuitvoersaldo met de rest van de eurozone werd groter. Enkele eurolanden\nwaar de groei achterbleef, vonden dat Nederland en andere Noord-\nEuropese landen ruimte hadden om hun bestedingen te stimuleren, zodat\nin de Zuid-Europese landen het handelstekort kon verminderen.\nDe Nederlandse overheid wilde het eigen tekort en daarmee de\noverheidsschuld echter niet laten stijgen, vooral met het oog op het\nrentetarief op staatsobligaties. Het Nederlandse uitvoersaldo (uitvoer\nminus invoer) als percentage van het bbp was inmiddels hoger geworden\ndan het door de Europese Commissie aangegeven maximum van 6%.",
+      "question_text": "Verklaar dat de Nederlandse overheid door het dalende overheidstekort\ntegen een lager rentetarief zou kunnen lenen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste verklaring is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste verklaring is:\nDoor de daling van het overheidstekort (zal de schuld van de overheid\nminder hard groeien,) krijgen beleggers meer vertrouwen in de\nkredietwaardigheid van de overheid en kunnen zij zich bereid tonen om\ntegen een lagere rente aan de overheid leningen te verstrekken.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-1-q14",
+      "exam_id": "vwo-economie-2018-1",
+      "question_number": 14,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Berekenen",
+        "Verklaren & Uitleggen",
+        "Binas / Gegevens opzoeken"
+      ],
+      "group_title": "Opgave 3  Hun probleem ons probleem?",
+      "intro_text": "Volgens een raming van het Centraal Planbureau (CPB) in 2014 zou het\neconomisch herstel in Nederland in 2015 doorzetten. Het CPB\npubliceerde voor Nederland de volgende gegevens:\nTabel 1 macro-economische gegevens CPB voor Nederland\n2014 2015\nparticuliere consumptie € 292,4 mld. € 298,9 mld.\nparticuliere bruto-investeringen € 96,7 mld. € 101,5 mld.\nbruto-overheidsbestedingen € 194,8 mld. € 194,1 mld.\nuitvoer € 544,5 mld. …………\ninvoer € 474,3 mld. € 491,1 mld.\nnominaal bbp € 654,1mld. € 667,7 mld.\noverheidstekort als % van het bbp* 2,8 1,8\n* einde van het jaar\nEen econoom stelt dat de verwachte daling van het overheidstekort als\npercentage van het bbp mede wordt veroorzaakt door de verwachte\ntoename van de particuliere bruto-investeringen.",
+      "question_text": "Verklaar deze stelling. Betrek in je verklaring zowel de teller als de\nnoemer van de berekening van het tekortpercentage.\nMet behulp van tabel 1 kan berekend worden dat het positieve\nuitvoersaldo van Nederland over 2014 10,73% van het bbp bedroeg.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2018-1/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De toename van de bruto-investeringen kan in de naaste toekomst leiden tot toename van de belastingontvangsten van de overheid waarmee het tekort kan afnemen (teller)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "en leidt tevens tot een stijging van het bbp (noemer)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste verklaring is:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-1-q15",
+      "exam_id": "vwo-economie-2018-1",
+      "question_number": 15,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Berekenen",
+        "Bewijzen & Afleiden"
+      ],
+      "group_title": "Opgave 3  Hun probleem ons probleem?",
+      "intro_text": null,
+      "question_text": "Toon met een berekening aan dat volgens de ramingen het uitvoersaldo\nvan Nederland als percentage van het bbp in 2015 hoger is dan in 2014.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste berekening is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\n(Het bbp kan bepaald worden uit de vergelijking\nconsumptie + investeringen + overheidsbestedingen + uitvoer – invoer.)\nVoor 2015 geldt de berekening:\n667,7 = 298,9 + 101,5 + 194,1 + uitvoer − 491,1\nUitvoer = € 564,3 mld.\nUitvoersaldo in % van het bbp = 564,3 − 491,1\nx 100% = 10,96%\n667,7",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-1-q16",
+      "exam_id": "vwo-economie-2018-1",
+      "question_number": 16,
+      "subject": "Economie",
+      "topic": "Internationale Handel & Wisselkoersen",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Import",
+        "Export"
+      ],
+      "group_title": "Opgave 3  Hun probleem ons probleem?",
+      "intro_text": "Sommige economen zien in het groeiende uitvoersaldo en het lage\noverheidstekort van Nederland ruimte voor een stimuleringsbeleid. Dat\nzou Zuid-Europese landen helpen bij hun economisch herstel, wat op zijn\nbeurt ook de continuïteit van de groei in Nederland zou kunnen\nbevorderen.",
+      "question_text": "Verklaar dat een toename van de productie in de Zuid-Europese landen\nuiteindelijk ook kan leiden tot een toename van de Nederlandse uitvoer.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste verklaring is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste verklaring is:\nDe stijging van de productie in de Zuid-Europese landen zal leiden tot een\ntoename van de inkomens en van de bestedingen. Daardoor zal ook de\nvraag naar importen toenemen. Dit kan leiden tot een stijging van de\nexportontvangsten voor Nederlandse bedrijven die aan Zuid-Europese\nlanden leveren.\nOpgave 4 Middeninkomens trekken aan het kortste eind",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-1-q17",
+      "exam_id": "vwo-economie-2018-1",
+      "question_number": 17,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Bewijzen & Afleiden"
+      ],
+      "group_title": "Opgave 4 Middeninkomens trekken aan het kortste eind",
+      "intro_text": "Uit een onderzoek blijkt dat het beleid met betrekking tot het huren van\nwoningen in verhouding weinig voordeel biedt aan mensen met\nmiddeninkomens. Zij hebben relatief weinig profijt van huurtoeslagen, die\nimmers voornamelijk worden verstrekt aan huurders met lage inkomens.\nOok profiteren mensen met middeninkomens in verhouding weinig van\noverheidsbeleid dat is gericht op de markt van koopwoningen.\nDe onderzoeker analyseert allereerst de huurwoningmarkt, geldend voor\nmensen met de laagste inkomens. Hij gaat uit van standaardwoningen,\nwaarbij elke huurder eenzelfde bedrag aan huurtoeslag ontvangt.\nDaarvoor hanteert hij een model met een vraag- en een aanbodfunctie.\nQv t = - 0,5P + 8\nQa = P - 2\nZonder huurtoeslag zou de vraagfunctie de volgende gedaante hebben:\nQv = - 0,5P + 7\nQv t = vraag naar huurwoningen met huurtoeslag ( 100.000)\nQv = vraag naar huurwoningen zonder huurtoeslag ( 100.000)\nQa = aanbod van huurwoningen ( 100.000)\nP = huur per maand ( € 100)",
+      "question_text": "Laat met een berekening zien dat de huurtoeslag per\nstandaardhuurwoning € 200 per maand bedraagt.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste berekening zijn:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste berekening zijn:\nQv = −0,5P + 7 → P = −2 Qv +14\nQv t = −0,5P + 8 → P = −2 Qv t +16\nDe vraaglijn verschuift met 16 − 14 = 2 naar boven en dat betekent € 200\nhuurtoeslag per woning per maand.\nof\nBij bijvoorbeeld een vraag naar 600.000 woningen geldt:\nzonder huurtoeslag:\n6 = −0,5P + 7 → 0,5P = 7 − 6 = 1→ P = 2\nmet huurtoeslag:\n6 = −0,5P + 8 → 0,5P = 8 − 2 = 2→ P = 4\nDit is een prijsverschil van € 200, zijnde het effect van de huurtoeslag.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-1-q18",
+      "exam_id": "vwo-economie-2018-1",
+      "question_number": 18,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Opgave 4 Middeninkomens trekken aan het kortste eind",
+      "intro_text": "Het verstrekken van huurtoeslag beïnvloedt volgens het onderzoek de\nmarktuitkomsten op de markt van huurwoningen. Door huurtoeslag\nverandert namelijk de betalingsbereidheid van huurders. Daarbij blijkt de\nhuurtoeslag onbedoeld te leiden tot inkomensstijging van verhuurders.",
+      "question_text": "Bereken hoeveel procent van de huurtoeslag per woning ten goede komt\naan de verhuurders.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste berekening is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\nzonder huurtoeslag:\nQa = Qv\nP − 2 = −0,5P + 7\n1,5P = 9\nP = 6 De huur bedraagt daarmee € 600,-\nmet huurtoeslag:\nQa = Qv t\nP − 2 = −0,5P + 8\n1,5P = 10\nP = 6,6667 De huur bedraagt daarmee € 666,67\nDe huurtoeslag van € 200,- gaat voor € 66,67 naar huurverhoging.\nDit komt neer op 66,67 × 100% = 33,33% van de huurtoeslag.\n200\nOpmerking\nVoor een andere juiste manier van afronden dienen ook scorepunten te\nworden toegekend.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-1-q19",
+      "exam_id": "vwo-economie-2018-1",
+      "question_number": 19,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Marginale"
+      ],
+      "group_title": "Opgave 4 Middeninkomens trekken aan het kortste eind",
+      "intro_text": "Een ander onderdeel van het woonbeleid, de fiscale aftrek van de\nhypotheekrente, komt voornamelijk ten goede aan mensen met de\nhoogste inkomens. Deze wonen namelijk vaak in relatief dure\nkoopwoningen, en bovendien werkt het progressieve stelsel van\ninkomstenbelasting in hun voordeel.",
+      "question_text": "Leg uit dat door elk van beide genoemde factoren, mensen met de\nhoogste inkomens het meest profiteren van de fiscale aftrek van\nhypotheekrente.\nDe onderzoeker stelt dat aan het ongewenste prijseffect van de\nhuurtoeslag weinig is te doen. Hij betoogt dat er wel mogelijkheden zijn\nom de denivellerende effecten van de hypotheekrenteaftrek tegen te gaan\nen stelt een combinatie van drie maatregelen voor, waarbij de\nontvangsten van de overheid per saldo niet zullen worden aangetast:\n- verlaging van de maximale belastingteruggave over de\nhypotheekrente van 50% (het tarief van de hoogste inkomensschijf)\nnaar 40%;\n- beperking van de fiscale aftrek van hypotheekrente tot een maximale\nhypotheekschuld van € 400.000 (bij een hogere schuld wordt voor de\naftrek uitgegaan van € 400.000);\n- verlaging van het marginale belastingtarief voor de middelste\ninkomensschijf van 42% naar 40%.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Mensen met hogere inkomens wonen in verhouding meer in een koophuis dan mensen met lagere inkomens en kunnen daarbij hypotheekrente aftrekken / Mensen met hogere inkomens kunnen gemiddeld een groter bedrag aan hypotheekrente aftrekken dan mensen met lagere inkomens met een koopwoning (doordat zij een duurder huis bewonen met een hogere hypotheekschuld)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Door de progressie bij de inkomstenbelasting krijgen mensen met hogere inkomens een groter (procentueel) belastingvoordeel bij de aftrek van eenzelfde bedrag aan hypotheekrente (aangezien het marginale tarief hoger is)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-1-q20",
+      "exam_id": "vwo-economie-2018-1",
+      "question_number": 20,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Vraag"
+      ],
+      "group_title": "Opgave 4 Middeninkomens trekken aan het kortste eind",
+      "intro_text": null,
+      "question_text": "Verklaar dat dit voorstel een nivellerend effect kan hebben tussen de\nhoogste inkomens en de middeninkomens. Betrek alle drie onderdelen\nvan het voorstel in je antwoord.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Mensen met de hoogste inkomens kunnen een lager bedrag aan hypotheekrente aftrekken en krijgen over het bedrag aan rente dat ze mogen aftrekken een lager (procentueel) belastingvoordeel",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Vooral mensen met middeninkomens zullen profiteren van de verlaging van het marginale belastingtarief van de middelste schijf",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste verklaring is:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-1-q21",
+      "exam_id": "vwo-economie-2018-1",
+      "question_number": 21,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Pensioen"
+      ],
+      "group_title": "Opgave 4 Middeninkomens trekken aan het kortste eind",
+      "intro_text": null,
+      "question_text": "Verklaar dat deze combinatie van maatregelen kan worden ingevoerd\nzonder dat de ontvangsten van de overheid per saldo hoeven terug te\nlopen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De eerste twee maatregelen betekenen een vermindering van het belastingvoordeel voor mensen met de hoogste inkomens / leiden tot een toename van de belastingontvangsten van de overheid",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Met de verkregen toename van de belastingontvangsten kan de overheid de verlaging van het marginale belastingtarief voor de middelste inkomensschijf compenseren",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste verklaring is:\nOpgave 5 Pensioen: inpakken en wegwezen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-1-q22",
+      "exam_id": "vwo-economie-2018-1",
+      "question_number": 22,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Berekenen",
+        "Pensioen"
+      ],
+      "group_title": "Opgave 5 Pensioen: inpakken en wegwezen",
+      "intro_text": "Tot nu toe worden aanvullende pensioenen in Nederland uitsluitend\nuitgekeerd als een bedrag per maand. Uit onderzoek blijkt echter dat veel\npensioengerechtigden de voorkeur hebben om een deel van dit pensioen\nals een bedrag ineens te ontvangen, dat wordt uitgekeerd op de datum\nvan pensionering. Econoom Theuns, werkzaam bij een pensioenfonds,\ngeeft een overzicht welke keuze dit fonds dan aan pensioengerechtigden\nkan bieden. Hij gaat ervan uit dat pensioendeelnemers vanaf de leeftijd\nvan 67 jaar recht hebben op pensioen. Hoe groter het deel van de\npensioenpot is dat wordt ingezet voor een bedrag ineens, des te lager is\nhet resterende deel van de pensioenpot dat wordt ingezet voor\nmaandelijkse uitkeringen. Figuur 1 geeft de mogelijke combinaties van\nuitkeringen weer.\nFiguur 1 combinaties van keuzemogelijkheden voor pensioen\nbedrag ineens 100\nin % van de 90\npensioenwaarde\n80\n70\n60\n50\n40\n30\n20\n10\n0 0 0,06 0,12 0,18 0,24 0,30 0,36 0,42 0,48 0,54 0,60\nmaandelijkse uitkering in % van de pensioenwaarde\nEen pensioendeelnemer heeft bij pensionering een verwachte\npensioenwaarde van € 200.000, en wil hiervan maandelijks minstens\n€ 480 aan pensioenuitkering ontvangen.",
+      "question_text": "Bereken aan de hand van figuur 1 het bedrag dat deze deelnemer dan\nmaximaal ineens kan ontvangen bij het bereiken van de pensioenleeftijd.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2018-1/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste berekening is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\n480\n200.000 × 100% = 0,24%\nBij 0,24% maandelijkse uitkering kan 60% van de pensioenwaarde ineens\nopgenomen worden. Dat is 0,60 × € 200.000 = € 120.000.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-1-q23",
+      "exam_id": "vwo-economie-2018-1",
+      "question_number": 23,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Pensioen"
+      ],
+      "group_title": "Opgave 5 Pensioen: inpakken en wegwezen",
+      "intro_text": null,
+      "question_text": "Verklaar waarom bij deelname aan een pensioenstelsel gesproken kan\nworden van ‘ruilen over de tijd’.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste verklaring is:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste verklaring is:\nConsumptie tijdens de werkzame fase van het leven wordt opgeofferd voor\nconsumptie na het bereiken van de pensioengerechtigde leeftijd.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-1-q24",
+      "exam_id": "vwo-economie-2018-1",
+      "question_number": 24,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Opgave 5 Pensioen: inpakken en wegwezen",
+      "intro_text": "Er zijn omstandigheden die pensioenfondsen ertoe kunnen aanzetten om\nde percentages voor de maandelijkse pensioenuitkeringen in de loop der\ntijd bij te stellen. Theuns voorziet dat het verwachte beleggingsrendement\nwaarop figuur 1 is gebaseerd, zal dalen. Met het oog daarop waarschuwt\nhij de pensioendeelnemer dat in de loop der jaren zijn maandelijkse\nbedrag kan worden verlaagd.",
+      "question_text": "Leg deze waarschuwing van Theuns uit.\nEen collega merkt op dat pensioengerechtigden bij de keuze tussen een\nbedrag ineens en maandelijkse uitkeringen hun tijdsvoorkeur en ook hun\nlevensverwachting zullen betrekken. De kans bestaat dat mensen met een\n(op medische indicatie gebaseerde) korte levensverwachting eerder zullen\nkiezen om hun hele pensioendeel alvast in één keer te laten uitbetalen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het pensioenfonds kan de pensioenwaarde beleggen tot de maandelijkse uitkeringen gedaan moeten worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De daling van het rendement zorgt ervoor dat er in de toekomst minder vermogen beschikbaar is voor de uitkeringen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-1-q25",
+      "exam_id": "vwo-economie-2018-1",
+      "question_number": 25,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Vraag"
+      ],
+      "group_title": "Opgave 5 Pensioen: inpakken en wegwezen",
+      "intro_text": null,
+      "question_text": "Leg uit dat deze keuze voor pensioenfondsen kostbaar is in vergelijking\nmet een maandelijkse uitkering tot het levenseinde.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste uitleg is:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:\nAls pensioenen uitsluitend worden uitgekeerd als een maandelijks bedrag\ntot aan het levenseinde, zijn pensioendeelnemers die vroeg overlijden voor\nhet pensioenfonds een financiële ‘meevaller’. Als deze mensen kunnen\nkiezen om hun hele pensioendeel ineens te ontvangen is dat in verhouding\nduur voor het pensioenfonds.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-1-q26",
+      "exam_id": "vwo-economie-2018-1",
+      "question_number": 26,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Binas / Gegevens opzoeken"
+      ],
+      "group_title": "Opgave 5 Pensioen: inpakken en wegwezen",
+      "intro_text": "In tabel 1 presenteert Theuns uitkomsten van een onderzoek naar de\nlevensverwachting van pensioengerechtigden.\nTabel 1 inschatting van de levensverwachting bij 65-jarigen\ngeslacht percentage dat 75 jaar of ouder\nwordt\ndoor personen demografisch\nzelf geschat i. bepaald ii.\nman 63% 82%\nvrouw 69% 90%\ni. percentage van de geïnterviewde personen dat verwacht een\nleeftijd te bereiken van 75 jaar of hoger\nii. percentage op basis van demografisch onderzoek",
+      "question_text": "Is het in het huidige systeem van enkel maandelijkse betalingen, voor het\npensioenfonds financieel aantrekkelijker om meer mannen of meer\nvrouwen in bestand te hebben? Licht je antwoord toe aan de hand van de\ngegevens uit tabel 1.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2018-1/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "mannen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "mannen\nEen voorbeeld van een juiste toelichting is:\nDe demografisch bepaalde levensverwachting van mannen is lager dan die\nvan vrouwen (zodat voor mannen de uitkeringsperiode gemiddeld korter\nis).",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-1-q27",
+      "exam_id": "vwo-economie-2018-1",
+      "question_number": 27,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Binas / Gegevens opzoeken",
+        "Argumentatie & Redeneren"
+      ],
+      "group_title": "Opgave 5 Pensioen: inpakken en wegwezen",
+      "intro_text": "Theuns concludeert dat keuzevrijheid, samen met een onjuiste inschatting\nvan de eigen levensverwachting, voor veel pensioengerechtigden ertoe\nkan leiden dat ze op enig moment in de toekomst hun gewenste\nlevensstandaard niet meer kunnen behouden.",
+      "question_text": "Verklaar deze conclusie. Gebruik tabel 1.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste verklaring is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste verklaring is:\nMeer mensen verwachten dat ze geen 75 jaar oud worden dan op basis\nvan objectieve cijfers wordt voorspeld. Deze mensen zullen eerder kiezen\nvoor een vast bedrag ineens (omdat zij inschatten dat ze daarmee in totaal\ntot hun overlijden over een hoger inkomen kunnen beschikken). Een deel\nzal toch een hogere leeftijd bereiken dan door henzelf verwacht, en loopt\ndan de kans dat het resterende pensioenbedrag ontoereikend zal zijn om\nde gewenste levensstandaard te kunnen behouden.\nOpgave 6 Overheid in de greep van markten",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-1-q28",
+      "exam_id": "vwo-economie-2018-1",
+      "question_number": 28,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Werkloosheid",
+        "Belasting"
+      ],
+      "group_title": "Opgave 6 Overheid in de greep van markten",
+      "intro_text": "In een land zijn de uitgaven van de overheid jarenlang sterk gegroeid. De\nbelastingen zijn hoog in verhouding tot het gemiddelde inkomen per hoofd\nvan de bevolking en de loonkosten per product zijn over het algemeen\nhoog. De internationale concurrentiepositie van het land is verslechterd.\nDe groei van het bruto binnenlands product (bbp) is de laatste jaren\nachtergebleven bij die van de belangrijkste buitenlandse handelspartners.\nOndertussen is het overheidstekort flink opgelopen. Op de valutamarkt,\nde vermogensmarkt en de goederenmarkt zijn zowel binnenlandse als\nbuitenlandse vragers en aanbieders actief. Op de arbeidsmarkt zijn alleen\nbinnenlandse vragers en aanbieders actief. Hier is sprake van\nneerwaartse loonstarheid waardoor werkloosheid kan ontstaan. Met het\noog op de geschetste problemen verricht een commissie van het\nministerie van Economische Zaken onderzoek naar het overheidssaldo en\nde werkloosheid. De commissie stelt dat de effectiviteit van\noverheidsbeleid afhankelijk is van ontwikkelingen op de vermogensmarkt,\nde valutamarkt, de goederenmarkt en de arbeidsmarkt.",
+      "question_text": "Noem een oorzaak van neerwaartse loonstarheid.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste oorzaak zijn:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste oorzaak zijn:\n− Op de arbeidsmarkt is sprake van cao’s / langlopende contracten.\n(Hierdoor kunnen op korte termijn de lonen niet neerwaarts worden\naangepast aan veranderende marktomstandigheden.)\n− De overheid kan met regelgeving de mogelijkheden voor neerwaartse\nloonaanpassingen beperkt hebben (zoals wettelijk minimumloon).",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-1-q29",
+      "exam_id": "vwo-economie-2018-1",
+      "question_number": 29,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Vraag"
+      ],
+      "group_title": "Opgave 6 Overheid in de greep van markten",
+      "intro_text": null,
+      "question_text": "Leg uit dat de verslechtering van de internationale concurrentiepositie van\nhet land ertoe kan hebben bijgedragen dat het overheidstekort is\nopgelopen. Ga in je verklaring uit van een doorwerking vanuit de\ngoederenmarkt naar de arbeidsmarkt.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een verslechtering van de concurrentiepositie kan hebben geleid tot vermindering van de vraag op de goederenmarkt, tot afname van de productie en tot vermindering van de vraag naar arbeid, waardoor (bij starre lonen) werkloosheid ontstaat",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Als gevolg van werkloosheid kunnen inkomens wegvallen, waardoor de overheid minder belasting binnenkrijgt / meer uitkeringen moet verstrekken, met als gevolg een toename van het overheidstekort",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-1-q30",
+      "exam_id": "vwo-economie-2018-1",
+      "question_number": 30,
+      "subject": "Economie",
+      "topic": "Geld, Banken & Inflatie",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Rente"
+      ],
+      "group_title": "Opgave 6 Overheid in de greep van markten",
+      "intro_text": "De commissie constateert dat beleggers door ontwikkelingen op de\nvalutamarkt hun vertrouwen kunnen verliezen om in staatsobligaties van\ndit land (uitgedrukt in de nationale valuta) te beleggen.",
+      "question_text": "Leg uit dat de verslechtering van de concurrentiepositie van het land ertoe\nkan hebben bijgedragen dat de overheid te maken krijgt met een hoger te\nbetalen rentepercentage over staatsobligaties. Ga hierbij uit van een\ndoorwerking vanuit de goederenmarkt, via de valutamarkt naar de\nvermogensmarkt.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een verslechtering van de internationale concurrentiepositie kan hebben geleid tot een afname van de (buitenlandse) vraag naar goederen en diensten, waardoor er minder vraag is naar de eigen valuta en de wisselkoers daalt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit leidt tot daling van het vertrouwen van beleggers waardoor deze terughoudend worden om in het land te beleggen. De vermogensmarkt verkrapt hierdoor waardoor het rentepercentage kan oplopen (waartegen ook de overheid moet lenen)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-1-q31",
+      "exam_id": "vwo-economie-2018-1",
+      "question_number": 31,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Werkloosheid",
+        "Bestedingen"
+      ],
+      "group_title": "Opgave 6 Overheid in de greep van markten",
+      "intro_text": "Een politicus pleit voor extra overheidsbestedingen op de goederenmarkt\nom de werkloosheid te bestrijden. De commissie heeft als kritiek dat dit\nplan zou kunnen leiden tot een verder oplopend overheidstekort, als\ngevolg waarvan de werkloosheid zelfs zou kunnen toenemen.",
+      "question_text": "Leg uit dat het door de politicus voorgestelde beleid kan leiden tot een\ndaling van de werkloosheid.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste uitleg is:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:\nAls de overheid meer besteedt op de goederenmarkt, zal deze extra vraag\nleiden tot een toename van de productie (en van de vraag naar arbeid),\nwaardoor de werkloosheid kan afnemen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-1-q32",
+      "exam_id": "vwo-economie-2018-1",
+      "question_number": 32,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Vraag"
+      ],
+      "group_title": "Opgave 6 Overheid in de greep van markten",
+      "intro_text": null,
+      "question_text": "Leg uit dat het voorstel van de politicus via de vermogensmarkt kan leiden\ntot een stijging van de werkloosheid.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Als de overheid meer besteedt op de goederenmarkt kan het overheidstekort toenemen waardoor de overheid moet lenen op de vermogensmarkt. Hierdoor stijgt de rente",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit kan leiden tot een afname van de vraag op de goederenmarkt doordat: − lenen onaantrekkelijker / sparen aantrekkelijker wordt zodat consumptieve bestedingen zullen afnemen / bedrijven minder zullen investeren.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Overige deelstappen / completeren van de uitwerking",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:\nof\n− beleggers meer in het land willen beleggen, de vraag naar de eigen\nvaluta toeneemt en de wisselkoers ten opzichte van andere valuta\nstijgt. Hierdoor worden de producten van het land in het buitenland\nduurder en kan er minder worden geëxporteerd.\nDe productie en de vraag naar arbeid nemen zodoende af, waardoor\nde werkloosheid in het land kan toenemen 2\n5 Aanleveren scores\nVerwerk de scores van de alfabetisch eerste vijf kandidaten per examinator in de\napplicatie Wolf. Accordeer deze gegevens voor Cito uiterlijk op 29 mei. Meteen\naansluitend op deze datum start Cito met de analyse van de examens.\nOok na 29 mei kunt u nog tot en met 12 juni gegevens voor Cito accorderen. Deze\ngegevens worden niet meer meegenomen in hierboven genoemde analyses, maar\nworden wel meegenomen bij het genereren van de groepsrapportage.\nNa accordering voor Cito kunt u in de webbased versie van Wolf de gegevens nog\nwijzigen om ze vervolgens vrij te geven voor het overleg met de externe corrector.\nDeze optie is relevant als u Wolf ook gebruikt voor uitwisseling van de gegevens met de\nexterne corrector.\ntweede tijdvak\nOok in het tweede tijdvak wordt de normering mede gebaseerd op door kandidaten\nbehaalde scores. Wissel te zijner tijd ook voor al uw tweede-tijdvak-kandidaten de\nscores uit met Cito via Wolf. Dit geldt niet voor de aangewezen vakken.\neinde  einde \naanvulling op het correctievoorschrift 2018-1\neconomie vwo\nCentraal examen vwo\nTijdvak 1\nCorrectievoorschrift\nAan de secretarissen van het eindexamen van de scholen voor vwo,\nBij het centraal examen economie vwo:\nOp pagina 9, vraag 20, bij de tweede deelscore moet het scorepunt altijd worden\ntoegekend, ongeacht of er wel of geen antwoord is gegeven, en ongeacht het gegeven\nantwoord.\nToelichting:\nDit antwoord blijkt discutabel.\nVoor het eerste deelscorepunt moet het correctievoorschrift worden toegepast.\nen\nOp pagina 10, vraag 24, bij de eerste deelscore moet het scorepunt altijd worden\ntoegekend, ongeacht of er wel of geen antwoord is gegeven, en ongeacht het gegeven\nantwoord.\nToelichting:\nDe vraagstelling is onvoldoende duidelijk.\nVoor het tweede deelscorepunt moet het correctievoorschrift worden toegepast.\nIk verzoek u dit bericht door te geven aan de correctoren economie vwo.\nNamens het College voor Toetsen en Examens,\ndrs. P.J.J. Hendrikse,\nvoorzitter",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf: parsed (1041 chars)"
+  ]
+}

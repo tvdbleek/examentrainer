@@ -1,0 +1,1003 @@
+{
+  "id": "vwo-wiskunde-a-2025-2",
+  "subject": "Wiskunde A",
+  "year": 2025,
+  "period": 2,
+  "title": "VWO Wiskunde A 2025 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 1.7,
+  "max_points": 77,
+  "source_url": "https://www.examenblad.nl/2025/vwo/vakken/exacte-vakken/wiskunde-a-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-a-2025-2-q01",
+      "exam_id": "vwo-wiskunde-a-2025-2",
+      "question_number": 1,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Exponentieel"
+      ],
+      "group_title": "CO in de atmosfeer",
+      "intro_text": "2\nIn deze opgave kijken we naar het verloop van de concentratie CO2 in de\natmosfeer. Onderzoekers hebben geconstateerd dat de natuurlijke\nconcentratie CO2 eeuwenlang stabiel is gebleven rond de 280 ppm (parts\nper million). De toename van de concentratie CO2 sinds de industriële\nrevolutie wordt met name veroorzaakt door massaproductie van goederen\nen voedsel.\nIn de figuur zie je het verloop van de concentratie CO2 in de periode\n1800–2009.\nfiguur\nDe toename verloopt exponentieel. Het verloop van de concentratie CO2\nkan worden benaderd met het model:\nC = 280 + g t\nHierbij is C de concentratie CO2 in ppm en t de tijd in jaren met t = 0 op\n1 januari 1800. De waarde 280 staat in dit model voor de constante\nnatuurlijke concentratie CO2.\nOp 1 januari 2002 was de concentratie CO2 370 ppm. Met dit gegeven en\nmet behulp van bovenstaande gegevens is te berekenen dat de waarde\nvan g, afgerond op vier decimalen, gelijk is aan 1,0225.",
+      "question_text": "Bereken de waarde van g in vijf decimalen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2025-2/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vergelijking 280 + g 202 = 370 moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft g = 1,02253",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-2-q02",
+      "exam_id": "vwo-wiskunde-a-2025-2",
+      "question_number": 2,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "CO in de atmosfeer",
+      "intro_text": null,
+      "question_text": "Bereken in welk jaar de concentratie CO2 verdubbeld zal zijn ten opzichte\nvan de natuurlijke concentratie.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vergelijking 1,0225 t = 280 moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft t = 253,... dus in 2053",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls met een nauwkeurigere waarde van g wordt gerekend, hiervoor geen\nscorepunten in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-2-q03",
+      "exam_id": "vwo-wiskunde-a-2025-2",
+      "question_number": 3,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Grafiek"
+      ],
+      "group_title": "CO in de atmosfeer",
+      "intro_text": "Zoals je in de figuur kunt zien is de grafiek toenemend stijgend. De\nformule C = 280 1,0225t + benadert deze stijging.\nVanaf 1800 duurde het 150 jaar totdat de concentratie CO2 met\n(ongeveer) 10% was toegenomen. Vanaf 1950 duurde het veel korter\ntotdat de volgende 10% stijging van de concentratie CO2 werd gemeten.",
+      "question_text": "Bereken hoeveel gehele jaren hiervoor nodig waren.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "t = 150 geeft C = 308,15...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Na 10% toename is de concentratie 308,15... 1,1 × = 338,96...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe de vergelijking 280 1,0225 + t = 338,96... kan worden opgelost, dit geeft t = 183,22...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord (183,22... 150 - = 33,22... , dus) 34 (jaar)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Twee keer een stijging van 10% geeft factor 1,1 2 (1p)\n- Dus C = (280 1,1 × 2 = ) 338,8 (1p)\n- Beschrijven hoe de vergelijking 280 + 1,0225 t = 338,8 kan worden\nopgelost, dit geeft t = 183,1... 1\n- Het antwoord (183,1... 150 - = 33,1... , dus) 34 (jaar) (1p)\nOpmerkingen\n- Als met een nauwkeurigere waarde van g wordt gerekend, hiervoor\ngeen scorepunten in mindering brengen.\n- Als gerekend wordt met C = 281 in 1800 (t = 0), hiervoor geen\nscorepunten in mindering brengen.\nVraag Antwoord Scores\nDomino-effect",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-2-q04",
+      "exam_id": "vwo-wiskunde-a-2025-2",
+      "question_number": 4,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Vergelijking"
+      ],
+      "group_title": "Domino-effect",
+      "intro_text": "Een rij dominostenen wordt achter elkaar\ngezet. Vervolgens wordt de eerste\ndominosteen omgeduwd, waarna de rest van\nde rij (als het goed is) ook omvalt. Dit wordt het\ndomino-effect genoemd, waarbij kleine\ndominostenen ook grotere kunnen omduwen.\nDeze opgave gaat over dit domino-effect,\nwaarbij we dominostenen bekijken die telkens\n1,5 keer zo hoog zijn als de voorgaande steen.\nEen Amerikaan beweert dat wanneer de 13e dominosteen 1 meter hoog\nis, de 29e dominosteen hoger is dan het Empire State Building.\nHet Empire State Building is een wolkenkrabber in New York, met een\nhoogte van 381 meter.",
+      "question_text": "Ga met een berekening na of deze Amerikaan gelijk heeft.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2025-2/fig-p06-01.png",
+        "/exam-assets/vwo-wiskunde-a-2025-2/fig-p06-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "( 29 13 - = 16 dus) de 16e steen na steen 13",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "1,5 16 = 656,... (en dat is groter dan 381) dus de Amerikaan heeft gelijk",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Het oplossen van de vergelijking 1,5 n = 381 geeft n = 14,65... (1p)\n- (13 15 + = 28 dus) de Amerikaan heeft gelijk (1p)\nof\n- Het oplossen van de vergelijking b× 1,5 13 = geeft 1 b = 0,005... (1p)\n- 0,005... 1,5 × 29 = 656,... dus de Amerikaan heeft gelijk (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-2-q05",
+      "exam_id": "vwo-wiskunde-a-2025-2",
+      "question_number": 5,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Domino-effect",
+      "intro_text": "In figuur 1 zie je een zijaanzicht van drie figuur 1\ndominostenen. We nemen in het vervolg\nvan deze opgave het volgende aan:\n- De hoogte van de eerste dominosteen\nis 48 mm.\n- De dikte van de eerste dominosteen\nis 7,5 mm.\n- Iedere volgende dominosteen is\n1,5 keer zo hoog en 1,5 keer zo dik\nals de voorgaande.\n- Iedere dominosteen valt tegen het\nmidden van de volgende dominosteen.\n- Als de dominostenen op een rij worden gezet, dan krijgt de kleinste\nsteen nummer 1, de volgende steen nummer 2, enzovoorts.\nDoordat de eerste dominosteen tegen het midden figuur 2\nvan de tweede steen moet vallen, ligt de afstand L\n1\nvast. Zie figuur 2.\nVoor de dominostenen 1 en 2 is deze afstand te\nberekenen met de formule L = h 2 - (0,5 × h ) 2 .\n1 1 2\nHierbij is L de afstand tussen dominostenen 1 en 2,\n1\nh de hoogte van dominosteen 1 en h de hoogte\n1 2\nvan dominosteen 2, alle in mm.",
+      "question_text": "Bereken de afstand tussen dominosteen 1 en 2 in gehele mm.\nVoor de hoogte van dominosteen 2 geldt h = 1,5 × h .",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2025-2/fig-p06-03.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het berekenen van h = 2 1,5 48 ( 72) × =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het berekenen van L = 48 2 -  0,5 72 ×  2 ( 31,7...) = , dus 32 (mm)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-2-q06",
+      "exam_id": "vwo-wiskunde-a-2025-2",
+      "question_number": 6,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Formule"
+      ],
+      "group_title": "Domino-effect",
+      "intro_text": "Door dit in te vullen in de formule L = h 2 - (0,5 × h ) 2 is de afstand L\n1 1 2 1\nook te schrijven als L = a h × .\n1 1\nDe waarde van a is afgerond op twee decimalen 0,66.",
+      "question_text": "Herleid de formule L = h 2 - (0,5 × h ) 2 tot L = a h × en geef de waarde\n1 1 2 1 1\nvan a in drie decimalen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "( h 2 1,5 h 1 invullen in L 1 h 1 0,5 h 2 geeft) = 2 -  ×  2 L 1 h 1 0,5 1,5 h 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit herleiden tot L = 0,4375 × h 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "L = 0,4375 × h 2 geeft L = 0,661 × h",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "= × = 2 -  ×  2\n1 1\n1 1 1 1\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-2-q07",
+      "exam_id": "vwo-wiskunde-a-2025-2",
+      "question_number": 7,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Herleiden"
+      ],
+      "group_title": "Domino-effect",
+      "intro_text": "figuur 3\nIn figuur 3 zie je de algemene situatie.\nEr geldt (voor n  2 ):\n= 48 1,5n × - 1\n- nh , met h de hoogte in mm\nn\n= 7,5 1,5n × - 1\n- d , met d de dikte in mm\nn n\n- L = 0,66 × h , met L de afstand in mm\nn n n\ntussen dominosteen n en de dominosteen\nlinks daarvan\n- A = L + d\nn n - 1 n\nUit bovenstaande gegevens volgt (voor n  2 ):\nA = 19,08 1,5n ×\nn",
+      "question_text": "Toon dit aan.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2025-2/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er geldt: A = 0,66 48 1,5 × × n - 2 + 7,5 1,5 × n - 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit herleiden tot A = 0,66 48 1,5 × × n × 1,5 - 2 + 7,5 1,5 × n × 1,5 - 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit herleiden tot A = 19,08 1,5n ×",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "n\nn\nn\nof\n- Er geldt: A = 0,66 48 1,5 × × n - 2 + 7,5 1,5 × n - 1 (1p)\nn\n- Dit herleiden tot A =  0,66 32 × + 7,5 1,5n  × - 1 ( = 39,18 1,5n- × 1 ) (1p)\nn\n- Dit herleiden tot A = 19,08 1,5n × (1p)\nn",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-2-q08",
+      "exam_id": "vwo-wiskunde-a-2025-2",
+      "question_number": 8,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [],
+      "group_title": "Domino-effect",
+      "intro_text": "In het televisieprogramma MythBusters foto\nwerd een experiment bedacht waarbij na\nhet omduwen van de eerste dominosteen\nuiteindelijk dominosteen nummer 12 op\neen auto valt. Om het experiment uit te\nvoeren werd een 15 meter lange\nparkeerplaats gebruikt.",
+      "question_text": "Onderzoek of deze parkeerplaats lang\ngenoeg is om het experiment uit te voeren.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2025-2/fig-p07-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het inzicht dat voor de eerste dominosteen alleen de dikte meetelt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De totale tussenafstand plus dikte van steen 2 t/m 12 kan berekend 12 worden met   19,08 1,5n ×  en geeft 7340,… (mm)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het inzicht dat de hoogte van dominosteen 12 erbij moet worden opgeteld, deze hoogte is  h = 48 1,5 × 12 1 - =  4151,... (mm)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De totale lengte  7340,... + 7,5 + 4151,... =  11492,... (mm), dus de parkeerplaats was lang genoeg",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "n= 2\n12\nVraag Antwoord Scores\nScheepsgolven\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 8 moet de vierde deelscore • De totale lengte ( ) 7340,... 7,5 4151,... 11492,... + + = (mm), dus de parkeerplaats was lang genoeg 1 vervangen worden door: • De totale lengte ( ) 7340,... 7,5 4151,... 11500,... + + = (mm), dus de parkeerplaats was lang genoeg 1 NB a. Als het werk al naar de tweede corrector is gezonden, past de tweede corrector deze aanvulling op het correctievoorschrift toe in zowel de eigen toegekende scores als in de door de eerste corrector toegekende scores en meldt deze wijziging aan de eerste corrector. De tweede corrector vermeldt daarbij dat deze wijziging e",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-2-q09",
+      "exam_id": "vwo-wiskunde-a-2025-2",
+      "question_number": 9,
+      "subject": "Wiskunde A",
+      "topic": "Veranderingen & Differentiëren",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Raaklijn & Helling",
+        "Optica & Golven"
+      ],
+      "group_title": "Scheepsgolven",
+      "intro_text": "Golven op het water kunnen op verschillende manieren ontstaan,\nbijvoorbeeld door wind of door schepen. In deze opgave bekijken we\ngolven die ontstaan door een varend schip. De golflengte is de afstand\ntussen twee opeenvolgende golftoppen. Zie figuur 1.\nfiguur 1\nGolven verplaatsen zich over het water. De snelheid waarmee een golf\nzich over het water verplaatst, is afhankelijk van de golflengte. Het\nverband tussen de golflengte en de snelheid waarmee een golf zich\nverplaatst, wordt gegeven door de volgende formule:\nV = 1,25 × L (formule 1)\nHierbij is L de golflengte in meters en V de snelheid waarmee de golf zich\nverplaatst in meter per seconde.\nAls L toeneemt, dan neemt ook V toe. De grafiek van V is dus stijgend.",
+      "question_text": "Stel een formule op voor de afgeleide van V en beredeneer met behulp\nhiervan of de stijging afnemend of toenemend is.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2025-2/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "V = 1,25 × L 0,5",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "= 1,25 0,5 × × L  =  (of een vergelijkbare uitdrukking)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een redenatie, schets of getallenvoorbeeld waaruit blijkt dat als L groter wordt, d V L kleiner wordt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De conclusie dat de stijging afnemend is",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "d V - 0,5  0,625 \nd L  L 0,5 \nd",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-2-q10",
+      "exam_id": "vwo-wiskunde-a-2025-2",
+      "question_number": 10,
+      "subject": "Wiskunde A",
+      "topic": "Veranderingen & Differentiëren",
+      "subtopics": [
+        "Berekenen",
+        "Optica & Golven"
+      ],
+      "group_title": "Scheepsgolven",
+      "intro_text": "Als de golflengte twee keer zo groot wordt, dan neemt de snelheid van de\ngolf met een vaste factor toe.",
+      "question_text": "Bereken, zonder een getallenvoorbeeld te gebruiken, deze factor. Geef je\nantwoord in twee decimalen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het invullen van 2L in de formule geeft V = 1,25 × 2 L",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Herleiden tot V = 1,25 × 2 × L ( = 2 1,25 × × L ) , dus de gevraagde factor is 1,41",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-2-q11",
+      "exam_id": "vwo-wiskunde-a-2025-2",
+      "question_number": 11,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Evenwicht & Reactiesnelheid"
+      ],
+      "group_title": "Scheepsgolven",
+      "intro_text": "Een schip en de golf die door dat varende schip ontstaat, verplaatsen zich\nmet gelijke snelheid (samen) door het water. Als een schip langzaam\nvaart, dan ontstaat er langs het schip een golf zoals in figuur 2. Er zijn\ndan meerdere toppen van de golf zichtbaar langs de zijkant van het schip.\nIn figuur 2 is tevens een assenstelsel toegevoegd.\nfiguur 2\nDe voorkant van het schip valt samen met een top van de golf. Omdat het\nschip en de golf samen dezelfde kant op bewegen, blijft die top tijdens het\nvaren samenvallen met de voorkant van het schip.\nEen schip van 30 meter lang vaart met een snelheid van 3 meter per\nseconde. De golf die door het varen ontstaat heeft een amplitude van\n15 centimeter. De golf is te beschrijven met de formule:\nh = 15 sin( ( × a x - b )) (formule 2)\nHierbij is h de hoogte ten opzichte van de evenwichtsstand in centimeters\nen x de afstand vanaf de voorkant van het schip in meters, met 0  x  30 .\nDe waarden van a en b in formule 2 zijn te berekenen door gebruik te\nmaken van formule 1.",
+      "question_text": "Bereken a en b in formule 2. Geef a en b in twee decimalen.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2025-2/fig-p09-01.png",
+        "/exam-assets/vwo-wiskunde-a-2025-2/fig-p09-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het inzicht dat de vergelijking 1,25 × L = 3 moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft L = 5,76 (m)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt ( 2π 1,09... dus) a = 1,09",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het inzicht dat de gevraagde golf een horizontale translatie van een kwart van de golflengte naar links (of ¾ van de golflengte naar rechts",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Overige deelstappen / completeren van de uitwerking",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "5,76 =\nof een andere correcte translatie) heeft ondergaan 1\n- Dus b =- 1,44 (of b = 4,32 of een andere correcte waarde) (1p)\nof\n- Het inzicht dat de vergelijking 1,25 × L = 3 moet worden opgelost (1p)\n- Dit geeft L = 5,76 (m) (1p)\n- Hieruit volgt ( 2π 1,09... dus) a = 1,09 (1p)\n5,76 =\n- Beschrijven hoe de vergelijking 15 = 15 sin(1,09...(0 × - b )) opgelost kan\nworden 1\n- Dit geeft b =- 1,44 (of b = 4,32 of een andere correcte waarde) (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-2-q12",
+      "exam_id": "vwo-wiskunde-a-2025-2",
+      "question_number": 12,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Evenwicht & Reactiesnelheid"
+      ],
+      "group_title": "Scheepsgolven",
+      "intro_text": "Om de hoogte van de golven van een schip te verkleinen, is de\nbulbsteven uitgevonden. De bulbsteven is een uitstekende bult aan de\nvoorkant van een schip. Zie de foto.\nfoto\nNormaal gesproken bevindt de bulbsteven zich (grotendeels) onder water.\nOmdat het schip op de foto geen lading vervoert, is de bulbsteven boven\nwater zichtbaar.\nZowel het schip als de bulbsteven veroorzaken een golf. De golf van de\nbulbsteven dempt de golf van het schip gedeeltelijk. Een schip met een\nlengte van 100 meter veroorzaakt bij een bepaalde vaarsnelheid een golf\nmet de formule:\nh ( ) x = 50 sin( × π ( x + 7,5))\nschip 15\nen de bulbsteven van het schip veroorzaakt een golf met de formule:\nh ( ) x = 30 sin( × π ( x - 6))\nbulb 15\nHierbij zijn h en h de hoogtes ten opzichte van de evenwichtsstand\nschip bulb\nin centimeters en is x de afstand vanaf de voorkant van het schip in\nmeters met 0  x  100 .\nDe formule die hoort bij de gecombineerde golf van het schip en de\nbulbsteven wordt verkregen door h en h op te tellen. Zie figuur 3.\nschip bulb\nfiguur 3\nDe amplitude van de gecombineerde golf is kleiner dan de amplitude van\nde golf van het schip zonder de bulbsteven.",
+      "question_text": "Bereken hoeveel de amplitude van de gecombineerde golf kleiner is dan\nde amplitude van de golf van het schip zonder de bulbsteven. Geef je\nantwoord in gehele centimeters.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2025-2/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De amplitude van de golf van het schip zonder bulbsteven is 50 (cm)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe de amplitude van de gecombineerde golf bepaald kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Deze amplitude is 23,38… (cm)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( 50 - 23,38... = 26,61... , dus) 27 (cm) (kleiner)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores\nBatterijspanning",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-2-q13",
+      "exam_id": "vwo-wiskunde-a-2025-2",
+      "question_number": 13,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Elektrische Schakeling",
+        "Redox & Elektrochemie"
+      ],
+      "group_title": "Batterijspanning",
+      "intro_text": "In het dagelijks leven worden er veel batterijen gebruikt om apparaten te\nlaten werken. Een batterij werkt door het verschil in spanning tussen de\npluspool en de minpool. Dit spanningsverschil noemen we de totale\nspanning van de batterij. Deze totale spanning wordt lager als je de\nbatterij enige tijd hebt gebruikt. Hierdoor gaat bijvoorbeeld een fietslamp\nmet een batterij op een gegeven moment minder fel branden.\nEen van de eerste batterijen werd in 1836 uitgevonden\ndoor de Britse scheikundige Daniell. Bij deze batterij werd\nbij de pluspool koper en bij de minpool zink gebruikt.\nDeze opgave gaat over zo’n batterij.\nDe spanningen van de polen van deze batterij zijn te\nberekenen met de volgende formules:\nV = 0,34 + 0,0296 log( ) × k\nplus\nV =- 0,76 + 0,0296 log( ) × z\nmin\nHierin zijn V en V de spanningen van de polen in volt en k en z de\nplus min\nconcentraties van koper en zink in molair1).\nDe totale spanning van de batterij, V , is het verschil tussen de\nbatterij\nspanningen van beide polen:\nV = V - V\nbatterij plus min\nBij de batterij geldt in het begin dat k en z allebei 1 molair zijn. De totale\nspanning is dan 1,1 volt. Door het gebruik van de batterij neemt k af en\nneemt z toe. Als deze batterij enige tijd stroom heeft geleverd geldt\nk = 0,7 en z = 1,3 .",
+      "question_text": "Bereken met hoeveel procent de totale spanning van de batterij in dit\ngeval is gedaald. Geef je antwoord in twee decimalen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2025-2/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "V =  0,34 + 0,0296 log(0,7) × =  0,335... en plus V =-  0,76 + 0,0296 log(1,3) × =-  0,756...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Vbatterij wordt 0,335... - - 0,756... = 1,092...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "× =- 0,72... dus het antwoord is: (gedaald met) 0,72 (%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "min\n1,092... 1,1 100 -\n1,1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-2-q14",
+      "exam_id": "vwo-wiskunde-a-2025-2",
+      "question_number": 14,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Elektrische Schakeling",
+        "Redox & Elektrochemie"
+      ],
+      "group_title": "Batterijspanning",
+      "intro_text": null,
+      "question_text": "Bereken, zonder gebruik te maken van een getallenvoorbeeld, met\nhoeveel volt de spanning van de pluspool afneemt als k halveert. Geef je\nantwoord in vier decimalen.\nnoot 1 molair is een maat voor het aantal deeltjes per liter\nUit V = V - V en de gegeven formules voor V en V kan de\nbatterij plus min plus min\nvolgende formule worden herleid:\n k \nV = 1,10 + 0,0296 log ×  \nbatterij z\n ",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Halveren van k geeft V = 0,34 + 0,0296 log ×  1 k ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit herleiden tot V = 0,34 0,0296 log + ×  k + 0,0296 log ×  1  = V + 0,0296 log ×  1 ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (een afname van) 0,0089 (volt)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "plus 2\nplus 2 plus 2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-2-q15",
+      "exam_id": "vwo-wiskunde-a-2025-2",
+      "question_number": 15,
+      "subject": "Wiskunde A",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [],
+      "group_title": "Batterijspanning",
+      "intro_text": null,
+      "question_text": "Voer deze herleiding uit.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "V = 0,34 + 0,0296 log( ) × k - -  0,76 + 0,0296 log( ) × z ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "V batterij = 1,10 + 0,0296 log( ) × k - 0,0296 log( ) × z",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De rest van de herleiding",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "batterij",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-2-q16",
+      "exam_id": "vwo-wiskunde-a-2025-2",
+      "question_number": 16,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Bewijzen & Afleiden",
+        "Raaklijn & Helling",
+        "Elektrische Schakeling",
+        "Redox & Elektrochemie"
+      ],
+      "group_title": "Batterijspanning",
+      "intro_text": "Het is mogelijk om voor V een formule op te stellen waarin alleen z\nbatterij\nvoorkomt:\nV = 1,10 + 0,0296 log(2 × z- 1 - 1) , met 1  z  2\nbatterij\nDoordat z, de concentratie van het zink, toeneemt tijdens het gebruik van\nde batterij, daalt de totale spanning van de batterij. Dit kan worden\naangetoond door te kijken naar de afgeleide functie van V . Er geldt\nbatterij\n(na afronding):\nd V - 0,0257\nbatterij =\nd z 2 z - z 2\nd V\nbatterij",
+      "question_text": "Toon aan dat deze formule voor juist is.\nd z",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De afgeleide van 2 z- -  is 1 1 - 2z- 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De afgeleide van log(2 z- - 1) is ×- 2 z",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "=- 0,0257...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De rest van de herleiding",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "1 1 - 2\n(2 z - 1 - 1) ln(10) ×\n- × 2 0,0296\nln(10)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-2-q17",
+      "exam_id": "vwo-wiskunde-a-2025-2",
+      "question_number": 17,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Grafiek tekenen",
+        "Tekenen & Construeren",
+        "Elektrische Schakeling",
+        "Redox & Elektrochemie"
+      ],
+      "group_title": "Batterijspanning",
+      "intro_text": "d V\nbatterij",
+      "question_text": "Onderzoek met een schets van of de daling van de totale\nd z\nspanning tijdens het gebruik van de batterij toenemend of afnemend is.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": ", zoals bijvoorbeeld d z",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Overige deelstappen / completeren van de uitwerking",
+          "points": 3,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een schets van de grafiek van d V batterij\nof 1\n- Het inzicht dat gekeken moet worden naar (1 )  z  2 (1p)\nBij toenemende waarde van z neemt d V batterij\n- af (1p)\nd z\n- Dus V batterij is toenemend dalend (1p)\nVraag Antwoord Scores\nRaad het getal",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-2-q18",
+      "exam_id": "vwo-wiskunde-a-2025-2",
+      "question_number": 18,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Raad het getal",
+      "intro_text": "Raad het getal is een spel voor twee personen waarbij iemand één\ngeheel getal bedenkt, dat de ander vervolgens gaat raden. Diegene die\nhet getal bedenkt, noemen we de bedenker en diegene die gaat raden de\nspeler.\nHet spel werkt als volgt:\nDe bedenker kiest een getal van maximaal vier cijfers, waarbij het eerste\ncijfer geen 0 mag zijn. Het getal kan dus bijvoorbeeld 7 zijn, of 60, of 544,\nof 9328.\nVaak kiest de bedenker een viercijferig getal dat makkelijk te onthouden\nis. Dat is een getal dat\n- bestaat uit vier dezelfde cijfers, of\n- bestaat uit vier opeenvolgende cijfers, die in oplopende of aflopende\nvolgorde staan (bijvoorbeeld 2345 of 4321).",
+      "question_text": "Bereken hoeveel verschillende makkelijk te onthouden getallen er zijn.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er zijn 6 getallen die bestaan uit 4 oplopende cijfers (namelijk 1234, 2345, 3456, 4567, 5678 en 6789)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er zijn 7 getallen die bestaan uit 4 aflopende cijfers (namelijk 9876, 8765, 7654, 6543, 5432, 4321 en 3210)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er zijn 9 getallen die bestaan uit vier dezelfde cijfers",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (6+7+9=) 22",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Er zijn 12 getallen die bestaan uit 4 opeenvolgende cijfers zonder de 0\n(namelijk 1234 en 4321, 2345 en 5432, 3456 en 6543, 4567en 7654,\n5678 en 8765, 6789 en 9876) 1\n- Daarnaast kan ook het getal 3210 (1p)\n- Er zijn 9 getallen die bestaan uit vier dezelfde cijfers (1p)\n- Het antwoord: (12+1+9=) 22 (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-2-q19",
+      "exam_id": "vwo-wiskunde-a-2025-2",
+      "question_number": 19,
+      "subject": "Wiskunde A",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [],
+      "group_title": "Raad het getal",
+      "intro_text": "Het getal dat de bedenker bedenkt, noemen we het bedachte getal. De\ngetallen die de speler noemt, noemen we genoemde getallen.\nOmdat het lang kan duren voordat de speler het bedachte getal noemt,\ngeeft de bedenker feedback. Deze feedback bestaat uit een van de\nvolgende drie mogelijkheden:\n- ‘Goed geraden’ (bedachte getal = genoemde getal).\n- ‘Hoger’ (bedachte getal > genoemde getal).\n- ‘Lager’ (bedachte getal < genoemde getal).\nHet noemen van een getal en het geven van feedback herhaalt zich totdat\nde bedenker de feedback ‘Goed geraden’ geeft en het spel stopt. Het\naantal keer dat de speler een getal noemt en vervolgens feedback krijgt,\nnoemen we het aantal beurten.\nWe bekijken eerst een vereenvoudigde versie van het spel, waarbij de\nspeler aan het begin van het spel weet dat het bedachte getal minimaal 1\nis en maximaal 9. De speler kan in elke beurt het aantal nog mogelijke\ngetallen in ieder geval halveren door de volgende strategie toe te passen:\n- Is het aantal nog mogelijke getallen oneven, noem dan het middelste\nnog mogelijke getal.\n- Is het aantal mogelijke getallen even, noem dan een van de twee\nmiddelste nog mogelijke getallen.\nDe bedenker kiest het getal 8. De speler volgt bovenstaande strategie.\nHet aantal beurten waarin de speler het bedachte getal raadt, ligt dan nog\nniet vast.",
+      "question_text": "Onderzoek welke aantallen beurten mogelijk zijn waarin de speler het\nbedachte getal 8 kan raden.\nIn het vervolg van deze opgave bekijken we een versie van het spel,\nwaarbij we de eis dat het bedachte getal uit maximaal vier cijfers moet\nbestaan, loslaten. We kijken naar getallen tussen 0 en n, waarbij n een\ngeheel getal groter dan 1 is. Hierdoor kan het bedachte getal elk getal\nvanaf 1 tot en met n - zijn. 1",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "In de eerste beurt noemt de speler het getal 5 (feedback: ‘Hoger’)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In de tweede beurt noemt de speler het getal 7 (feedback: ‘Hoger’) of 8 (feedback: ‘Goed geraden’)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In de derde beurt noemt de speler het getal 8 (feedback: ‘Goed geraden’) of 9 (feedback: ‘Lager’)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In de vierde beurt noemt de speler het getal 8 (feedback: ‘Goed geraden’), dus het mogelijke aantal beurten is 2, 3 of 4",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Het kan niet in één beurt, omdat de speler dan het getal 5 moet noemen (1p)\n- Het kan in twee beurten: de speler kiest eerst 5 en daarna 8 (1p)\n- Het kan in drie beurten: de speler kiest eerst 5, dan 7, dan 8 (1p)\n- Het kan in vier beurten: de speler kiest eerst 5, dan 7, dan 9 en dan 8\n(dus het aantal mogelijke beurten is 2, 3 of 4) 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-2-q20",
+      "exam_id": "vwo-wiskunde-a-2025-2",
+      "question_number": 20,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Formule"
+      ],
+      "group_title": "Raad het getal",
+      "intro_text": "Het aantal beurten dat nodig is om het bedachte getal te raden, hangt\nmede af van de gevolgde strategie. Als de eerder beschreven strategie\ntoegepast wordt, dan geldt:\nn -  1 2m - 1\nHierbij is m het maximaal aantal beurten dat nodig is om het bedachte\ngetal te noemen.\nTwee personen spelen het spel met n = 26 . Volgens de formule is de\nkleinst mogelijke waarde van m dan gelijk aan 6.\nn -  1 2m - 1",
+      "question_text": "Toon dit met behulp van de formule aan.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het inzicht dat de vergelijking 25 = 2m- 1 moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft m = 5,6... dus de kleinst mogelijke waarde van m is 6",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- 2 5 1 - = 16( 26 1  - = 25) en 2 6 1 - = 32( 26 1  - = 25) (1p)\n- De conclusie dat de kleinst mogelijke waarde van m 6 is (1p)\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-2-q21",
+      "exam_id": "vwo-wiskunde-a-2025-2",
+      "question_number": 21,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Formule"
+      ],
+      "group_title": "Raad het getal",
+      "intro_text": "De waarde 6 die de formule geeft voor n = 26 gaat uit van het ‘slechtste’\ngeval: dat steeds precies de helft van het aantal mogelijke getallen\noverblijft. Het blijkt echter dat voor n = 26 de speler het bedachte getal\naltijd in maximaal 5 beurten kan noemen.",
+      "question_text": "Bepaal het maximaal aantal overblijvende getallen per beurt en laat\ndaarmee zien dat de speler in maximaal 5 beurten het bedachte getal kan\nnoemen voor n = 26 .",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(Bij 25 mogelijke getallen moet de speler het middelste getal kiezen.) Er blijven 12 getallen over na de eerste beurt (als het middelste getal niet het bedachte getal is)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De speler kan het vervolgens terugbrengen tot maximaal 6 getallen na de tweede beurt (door een van de twee middelste getallen te kiezen) en (door vervolgens nog een keer een van de twee middelste getallen te kiezen) het terugbrengen tot maximaal 3 getallen na de derde beurt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Na de vierde beurt is er nog één getal mogelijk en weet de speler het bedachte getal (immers: is de feedback ‘Goed geraden’, dan is het het middelste getal)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(Als de feedback na de vierde beurt ‘Lager’ is, dan is het het laagste van de drie getallen; als de feedback ‘Hoger’ is, dan is het het hoogste van de drie getallen) dus in de vijfde beurt kan de speler (met zekerheid) het bedachte getal noemen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\nVraag Antwoord Scores\nRecordpoging triatlon",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-2-q22",
+      "exam_id": "vwo-wiskunde-a-2025-2",
+      "question_number": 22,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Vergelijking"
+      ],
+      "group_title": "Recordpoging triatlon",
+      "intro_text": "Een triatlon is een sport waarbij zwemmen, fietsen en hardlopen\ngecombineerd worden. In het najaar van 2022 kreeg de triatleet Adrian\nKostera bekendheid met zijn voornemen om met het uitvoeren van een\nextreem lange triatlon in het boek Guiness World Records (GWR) te\nkomen.\nAdrian Kostera wilde voor zijn recordpoging een triatlon afleggen met een\ntotale afstand van 40 170 km (zwemmen, fietsen en hardlopen samen). Dit\nis ongeveer gelijk aan de omtrek van de aarde.\nHet GWR heeft bepaald hoe Kostera de 40 170 km moest verdelen over\nde drie verschillende onderdelen: hij moest 3% van de totale afstand\nzwemmen, 77,5% fietsen en 19,5% hardlopen.\nKostera legde vanaf 1 juni 2023 tot en met 31 mei 2024 (366 dagen) elke\ndag een stukje van deze triatlon af, waarbij het zijn streven was om elke\ndag evenveel tijd aan deze extreem lange triatlon te besteden. Van het\nGWR moest hij eerst de gehele zwemafstand afleggen, daarna de gehele\nfietsafstand en als laatste de gehele loopafstand.\nKostera ging dus:\n- a dagen x km per dag zwemmen\n- b dagen y km per dag fietsen\n- c dagen z km per dag hardlopen\nOm te weten hoe lang hij over elk onderdeel zou doen, heeft hij vooraf\neen schatting gemaakt van zijn gemiddelde tempo per onderdeel. Zie de\ntabel.\ntabel\nonderdeel geschat gemiddeld tempo\nzwemmen 2 min en 40 seconden per 100 meter\nfietsen 25 km/uur\nhardlopen 8 min en 45 seconden per km\nOp basis hiervan kon vooraf berekend worden hoeveel dagen Kostera\ntijdens deze recordpoging bezig zou zijn met zwemmen, hoeveel dagen\nmet fietsen en hoeveel dagen met hardlopen.",
+      "question_text": "Onderzoek hoeveel gehele dagen Kostera per onderdeel (zwemmen,\nfietsen en hardlopen) naar verwachting nodig had.",
+      "max_points": 7,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2025-2/fig-p16-01.png",
+        "/exam-assets/vwo-wiskunde-a-2025-2/fig-p16-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De totale afstanden van het zwemmen, fietsen, hardlopen zijn respectievelijk (0,03 40170 × = )1205,1 (km), (0,775 40170 × = ) 31131,75 (km), (0,195 40170 × = ) 7833,15 (km)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(2:40 per 100 meter betekent 2,66... 10 × = 26,66... min per km, dus) de totale tijd die hij nodig heeft voor het zwemmen is 1205,1 26,66... × = 535,6 uur",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De totale tijd die hij nodig heeft voor het fietsen is 31131,75 = 1245,27 25 uur",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De totale tijd die hij nodig heeft voor het hardlopen is 7833,15 8,75 × = 1142,33... uur",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De totale tijd (die hij aan deze triatlon besteedt) is (535,6 + 1245,27 + 1142,33... ) 2923,20... = uur",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het aantal uur dat hij per dag (aan deze triatlon) besteedt is 2923,20... = 7,98...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hij moet dus 535,6 7,98... is 67 dagen zwemmen; 1245,27 7,98... is 156 dagen fietsen en 1142,33",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "60\n60\n366\n7,98... is 143 dagen hardlopen\nof\nVraag Antwoord Scores\n- De totale afstanden van het zwemmen, fietsen, hardlopen zijn\nrespectievelijk (0,03 40170 × = )1205,1 (km), (0,775 40170 × = ) 31131,75\n(km), (0,195 40170 × = ) 7833,15 (km) 1\n- De snelheid voor het zwemmen is 2,25 km/uur en de snelheid voor het\nhardlopen is 6,857… km/uur 1\n- Hij moet 1205,1 dagen zwemmen, 31131,75 dagen fietsen en 7833,15\nx y z\ndagen hardlopen, er moet dus gelden: 1205,1 31131,75 7833,15\n+ + = 366 1\nx y z\n- In de tijd dat hij x km zwemt kan hij 25 2,25 x km fietsen en 6,857...\n2,25 x km\n25 6,857...\nhardlopen ( y = x en z = x ) 1\n2,25 2,25\n1205,1 31131,75 7833,15\n- Beschrijven hoe de vergelijking + + = 366\nx 25 x 6,857... x\n2,25 2,25\nopgelost moet worden 1\n- Dit geeft x = 17,97... (km); (en y = 199,66... (km) en z = 54,76... (km)) (1p)\n- Hij moet dus 1205,1 17,97... is 67 dagen zwemmen; 31131,75\n199,66... is 156 dagen\nfietsen en 7833,15 1\n54,76... is 143 dagen hardlopen\nof\nVraag Antwoord Scores\n- De totale afstanden van het zwemmen, fietsen, hardlopen zijn\nrespectievelijk (0,03 40170 × = )1205,1 (km), (0,775 40170 × = )31131,75\n(km), (0,195 40170 × = ) 7833,15 (km) 1\n- De snelheid voor het zwemmen is 2,25 km/uur en de snelheid voor het\nhardlopen is 6,857… km/uur 1\n- Hij moet 1205,1 dagen zwemmen, 31131,75 dagen fietsen en 7833,15\nx y z\ndagen hardlopen, er moet dus gelden: 1205,1 31131,75 7833,15\n+ + = 366 1\nx y z\n- t is de tijd (in uren) die hij dagelijks gebruikt, dan geldt x = 2,25 t ,\ny = 25 t en z = 6,857... × t 1\nBeschrijven hoe de vergelijking 1205,1 31131,75 7833,15\n- + + = 366\n2,25 t 25 t 6,857... t\nopgelost moet worden 1\n- Dit geeft t = 7,98... (uur) (1p)\n1205,1 is 67 dagen zwemmen; 31131,75\n- Hij moet dus is 156\n2,25 7,98... × 25 7,98... ×\n7833,15\ndagen fietsen en is 143 dagen hardlopen 1\n6,857... 7,98... ×\nof\nVraag Antwoord Scores\n- De totale afstanden van het zwemmen, fietsen, hardlopen zijn\nrespectievelijk (0,03 40170 × = )1205,1 (km), (0,775 40170 × = ) 31131,75\n(km), (0,195 40170 × = ) 7833,15 (km) 1\n- De snelheid voor het zwemmen is 26 min per km, de snelheid voor het 2\n3\nfietsen is 2,4 min per km en de snelheid voor het hardlopen is 8,75 min\nper km. 1\n- Hij moet 1205,1 dagen zwemmen, 31131,75 dagen fietsen en 7833,15\nx y z\ndagen hardlopen, er moet dus gelden: 1205,1 31131,75 7833,15\n+ + = 366 1\nx y z\nt\n- t is de tijd (in min) die hij dagelijks gebruikt, dan geldt x = ,\n26 2\n3\nt t\ny = en z = 1\n2,4 8,75\n1205,1 31131,75 7833,15\n- Beschrijven hoe de vergelijking + + = 366\n t   t   t \n 2     \n 26   2,4   8,75 \n3\nopgelost moet worden 1\n- Dit geeft t = 479,21... (min) (1p)\n- Hij moet dus 31131,75 is 156 dagen\n1205,1 is 67 dagen zwemmen;  479,21... \n 479,21...  2,4\n26 2 3\n7833,15 is 143 dagen hardlopen 1\nfietsen en  479,21... \n8,75",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q8: bij vraag 8 moet de vierde deelscore • De totale lengte ( ) 7340,... 7,5 4151,... 11492,... + + = (mm), dus de parkeerplaats was lang genoeg"
+  ]
+}

@@ -1,0 +1,997 @@
+{
+  "id": "vwo-wiskunde-a-2016-1",
+  "subject": "Wiskunde A",
+  "year": 2016,
+  "period": 1,
+  "title": "VWO Wiskunde A 2016 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 0.9,
+  "max_points": 83,
+  "source_url": "https://archief28.sitearchief.nl/archives/sitearchief/20230828000000/https://www.examenblad.nl/examen/wiskunde-a-vwo/2016/vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-a-2016-1-q01",
+      "exam_id": "vwo-wiskunde-a-2016-1",
+      "question_number": 1,
+      "subject": "Wiskunde A",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Aalscholvers en vis",
+      "intro_text": "In het IJsselmeergebied leven veel aalscholvers. Deze vogels voeden zich\nmet vis. Zij zijn daarom een concurrent voor de visserij in het\nIJsselmeergebied.\nIn de periode 1997-2001 is uitgebreid onderzoek gedaan naar de\nvisconsumptie van aalscholvers. Hiervoor werden braakballen van\naalscholvers geanalyseerd.\nUit het braakballenonderzoek bleek dat een volwassen aalscholver\nongeveer 360 gram vis per dag at en een jong ongeveer 285 gram per\ndag.\nIn juni 1999 zijn er in het IJsselmeergebied 30 012 volwassen en\n6961 jonge aalscholvers geteld. We gaan ervan uit dat die aantallen voor\nde gehele maand golden.",
+      "question_text": "Bereken hoeveel kg vis er in die maand door de aalscholvers gegeten is.\nRond je antwoord af op duizendtallen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2016-1/fig-p04-01.png",
+        "/exam-assets/vwo-wiskunde-a-2016-1/fig-p04-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De visconsumptie per dag is 30 012 0,36 ⋅ + 6961 0,285 ( 12 788 (kg)) ⋅ ≈",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In de maand juni is dit 30 ∙ 12788 (kg)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 384 000 (of 384 duizend) (kg)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls een kandidaat heeft gerekend met 31 dagen en tot het antwoord\n396 000 (kg) is gekomen, hiervoor geen scorepunten in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2016-1-q02",
+      "exam_id": "vwo-wiskunde-a-2016-1",
+      "question_number": 2,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Aalscholvers en vis",
+      "intro_text": "Eén keer per dag braakt een foto\naalscholver een bal uit met alle\nonverteerbare resten van de vissen\ndie hij die dag gegeten heeft. In zo'n\nbraakbal zitten onder andere otolieten\n(gehoorsteentjes) en kauwplaatjes\nvan verschillende vissoorten (zie\nfoto). Deze worden gesorteerd op\nvissoort en de lengtes worden\ngemeten.\nMet behulp van formules kan men dan de lengte en het gewicht\nberekenen van de vissen waarvan ze afkomstig zijn. Zo wordt vastgesteld\nwat de aalscholver die dag gegeten heeft.\nIn de tabel staan de gebruikte formules voor twee belangrijke vissoorten\ndie op het menu staan van de aalscholver.\ntabel\nvissoort formule voor de lengte formule voor het gewicht\npos L = − 11,31 + 22,14 ⋅ O log( ) G = − 5,607 + 3,335 log( ) ⋅ L\nblankvoorn log( ) L = 1,692 + 0,734 log( ⋅ K ) log( ) G = − 5,833 + 3,396 log( ) ⋅ L\nIn deze formules is O de gemeten otolietlengte in mm, K de gemeten\nkauwplaatlengte in mm, L de lengte van de vis in mm en G het gewicht\nvan de vis in gram.\nIn een braakbal wordt een otoliet van een pos aangetroffen. Deze otoliet\nheeft een lengte van 3,4 mm.",
+      "question_text": "Bereken het gewicht van deze pos. Geef je antwoord in gram in één\ndecimaal nauwkeurig.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "L = − 11,31 + 22,14 3,4 ( 63,966) ⋅ = (mm)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "log( ) G = − 5,607 + 3,335 log(63,966) ( 0,416) ⋅ ≈",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking opgelost kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 2,6 (gram)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls tussentijds is afgerond op 64 en op 0,42, hiervoor geen scorepunten in\nmindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2016-1-q03",
+      "exam_id": "vwo-wiskunde-a-2016-1",
+      "question_number": 3,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Herleiden"
+      ],
+      "group_title": "Aalscholvers en vis",
+      "intro_text": "Voor de blankvoorn kunnen we de twee formules in de tabel herleiden tot\néén formule waarmee we het gewicht van deze vis uit de kauwplaatlengte\nkunnen berekenen.\nDeze formule heeft de vorm: log( ) G = a + b ⋅ log( K ).",
+      "question_text": "Bereken de waarden van a en b in deze formule. Geef je antwoorden in\ndrie decimalen nauwkeurig.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "log( ) G = − 5,833 + 3,396 (1,692 ⋅ + 0,734 log( ⋅ K ))",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "log( ) G ≈− 5,833 + 5,746 + 2,493 log( ⋅ K )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "log( ) G ≈− 0,087 + 2,493log( K ) (of a = − 0,087 en b = 2,493 )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2016-1-q04",
+      "exam_id": "vwo-wiskunde-a-2016-1",
+      "question_number": 4,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Grafiek tekenen",
+        "Tekenen & Construeren",
+        "Raaklijn & Helling"
+      ],
+      "group_title": "Aalscholvers en vis",
+      "intro_text": "Bij de blankvoorn is het verband tussen kauwplaatlengte en de lengte van\nde vis in de tabel anders te schrijven: de formule\nlog( ) L = 1,692 + 0,734 log(K) ⋅ is te herleiden tot\nL = 49,2 ⋅ K 0,734\nAan de exponent 0,734 in deze formule kunnen we zien dat de lengte van\nde vis steeds minder sterk toeneemt bij toenemende kauwplaatlengte. Dat\nkun je ook met behulp van de afgeleide nagaan.",
+      "question_text": "Stel een formule op voor de afgeleide van L en laat met behulp hiervan\nzien dat L afnemend stijgend is.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "L' = 49,2 0,734 ⋅ ⋅ K − 0,266 (of L' ≈ 36,1 ⋅ K − 0,266 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "L' is positief dus de grafiek van L is stijgend",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "K − 0,266 neemt af als K toeneemt, dus L' neemt af (als K toeneemt)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De grafiek van L is dus afnemend stijgend (dus de vislengte van de blankvoorn neemt steeds minder sterk toe bij toenemende kauwplaatlengte)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- L' = 49,2 0,734 ⋅ ⋅ K − 0,266 (of L' ≈ 36,1 ⋅ K − 0,266 ) (1p)\n- Op basis van een schets van de grafiek van L' constateren dat L' positief\nis en L dus stijgend is 1\n- Op basis van een schets van de grafiek van L' constateren dat L'\nafneemt (als K toeneemt) 1\n- De grafiek van L is dus afnemend stijgend (dus de vislengte van de\nblankvoorn neemt steeds minder sterk toe bij toenemende\nkauwplaatlengte) 1\nVraag Antwoord Scores\nSociale psychologie",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2016-1-q05",
+      "exam_id": "vwo-wiskunde-a-2016-1",
+      "question_number": 5,
+      "subject": "Wiskunde A",
+      "topic": "Kansrekening & Telproblemen",
+      "subtopics": [
+        "Berekenen",
+        "Binas / Gegevens opzoeken",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Sociale psychologie",
+      "intro_text": "Psychologen denken dat een man door een gesprek met een mooie vrouw\nzo afgeleid kan zijn dat daardoor zijn denk- en leerprestaties na het\ngesprek tijdelijk verminderen. De afdeling sociale psychologie van de\nRadboud Universiteit Nijmegen onderzocht dit verschijnsel in 20091). Deze\nopgave gaat over enkele experimenten die daarbij werden gebruikt.\nEerste experiment: de 2-back-taak\nIn het eerste experiment moest een aantal mannelijke proefpersonen een\ntest op de computer doen. Deze test was een zogenoemde 2-back-taak:\nop het scherm verschijnt met tussenpozen steeds een willekeurig gekozen\nletter van het alfabet. De proefpersoon moet deze letter onthouden en\nvergelijken met de letter twee stappen later. Als de letters hetzelfde zijn,\nmoet hij de linkertoets indrukken, anders de rechtertoets. Zie het\nvoorbeeld in tabel 1.\ntabel 1\nletter T B N D W D A P P Q F Q ..\ntoets: li=links; re=rechts .. .. re re re li re re re re re li ..\nDe proefpersoon moet voor een 2-back-taak 200 keer een toets\nindrukken.",
+      "question_text": "Bereken de kans dat de proefpersoon in dat geval meer dan 10 keer de\nlinkertoets moet indrukken.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2016-1/fig-p06-01.png",
+        "/exam-assets/vwo-wiskunde-a-2016-1/fig-p06-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het aantal keren X dat de linkertoets ingedrukt moet worden, is binomiaal verdeeld met n = 200 en p = 1 26",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "P( X > 10) = − 1 P( X ≤ 10)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze kans met de GR berekend kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 0,15 (of 15%) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls een kandidaat met p = 1 rekent, ten hoogste 2 scorepunten voor deze\n2\nvraag toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2016-1-q06",
+      "exam_id": "vwo-wiskunde-a-2016-1",
+      "question_number": 6,
+      "subject": "Wiskunde A",
+      "topic": "Statistiek & Normale Verdeling",
+      "subtopics": [
+        "Berekenen",
+        "Binas / Gegevens opzoeken",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Sociale psychologie",
+      "intro_text": "Na deze test hadden de (mannelijke) proefpersonen een kort gesprek met\neen mannelijke onderzoeker of een vrouwelijke onderzoeker. Hierna\nmoesten ze opnieuw een 2-back-taak doen. Nu werd er niet gekeken naar\nhet aantal goede antwoorden maar naar de reactietijd bij de goede\nantwoorden. De (mannelijke) proefpersonen die een gesprek hadden\ngehad met een vrouw scoorden op deze test aanzienlijk minder goed dan\ndegenen die met een man gesproken hadden. In tabel 2 zie je voor beide\ngroepen de resultaten van deze laatste test.\ntabel 2\nreactietijd van mannen in milliseconde\ngesprek met gemiddelde standaardafwijking\nvrouw 1436 663\nman 1255 589\nnoot 1 Het hier genoemde onderzoek had alleen betrekking op heteroseksuelen.\nWe veronderstellen dat de reactietijden van beide groepen normaal\nverdeeld zijn.",
+      "question_text": "Bereken de kans dat een willekeurig gekozen man uit de groep die een\ngesprek had met een vrouw beter scoorde dan het gemiddelde van de\ngroep die een gesprek had met een man.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "P( X < 1255| µ = 1436 en σ = 663) moet berekend worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze kans met de GR berekend kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 0,39 (of 39%) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2016-1-q07",
+      "exam_id": "vwo-wiskunde-a-2016-1",
+      "question_number": 7,
+      "subject": "Wiskunde A",
+      "topic": "Kansrekening & Telproblemen",
+      "subtopics": [
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Sociale psychologie",
+      "intro_text": "Tweede experiment\nIn een tweede experiment was een groep van 112 proefpersonen\nbetrokken, bestaande uit 54 mannelijke en 58 vrouwelijke willekeurig\ngekozen studenten. Voor dit experiment werden tweetallen gevormd.\nVeronderstel dat van deze personen er steeds willekeurig twee aan elkaar\ngekoppeld werden, zonder erop te letten of de persoon een man of vrouw\nis.",
+      "question_text": "Bereken de kans dat de eerste twee tweetallen die zo gevormd werden\nallebei uit een man en een vrouw bestonden. Rond je antwoord af op\nvier decimalen.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "P(1e tweetal is man en vrouw) = 2 112 111 ⋅ ⋅ of",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "P(2e tweetal is man en vrouw) = 2 110 109 ⋅ ⋅ of",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde kans is 0,2539",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": " 54  58 \n  \n54 58  1  1 \n 112 \n \n 2 \n 53  57 \n  \n53 57  1  1 \n 110 \n \n 2 \nOpmerkingen\n− Als een kandidaat de kans op een geheel mannelijk tweetal en de kans\nop een geheel vrouwelijk tweetal berekent en vervolgens het product\ndaarvan bepaalt, ten hoogste 3 scorepunten hiervoor toekennen.\n− Als de factor 2 bij beide kansen niet vermeld is, ten hoogste\n3 scorepunten voor deze vraag toekennen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2016-1-q08",
+      "exam_id": "vwo-wiskunde-a-2016-1",
+      "question_number": 8,
+      "subject": "Wiskunde A",
+      "topic": "Statistiek & Normale Verdeling",
+      "subtopics": [
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Sociale psychologie",
+      "intro_text": "De proefpersonen van elk tweetal moesten met elkaar een gesprek van\n5 minuten voeren. Na dit gesprek moesten ze individueel een test doen.\nOok hier werd gekeken naar de gemiddelde reactietijd bij de goede\nantwoorden.\nOp grond van eerder onderzoek mogen we aannemen dat de reactietijd\nvan mannen in het algemeen na zo'n gesprek normaal verdeeld is met\neen gemiddelde van 594 milliseconde en een standaardafwijking van\n53 milliseconde.\nZoals al eerder vermeld, vermoeden psychologen dat mannen die een\ngesprek met een vrouw gevoerd hebben, gemiddeld een langere\nreactietijd hebben. De 22 mannen in dit onderzoek die een gesprek met\neen vrouw gevoerd hadden, bleken een gemiddelde reactietijd van\n631 milliseconde te hebben.",
+      "question_text": "Bereken, uitgaande van de genoemde normale verdeling, de kans dat de\ngemiddelde reactietijd van een groep van 22 willekeurig gekozen mannen\n631 milliseconde of meer is.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De standaardafwijking is 53",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "P( X ≥ 631| µ = 594 en σ = ) moet berekend worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze kans met de GR berekend kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De kans is 0,0005 (of 0,05%) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "22\n53\n22\nOpmerkingen\n− Als een oplossing wordt berekend zonder gebruik te maken van de\nn -wet, maximaal 3 scorepunten voor deze vraag toekennen.\n− Als de standaardafwijking wordt afgerond op 11 en de kandidaat\nhierdoor uitkomt op een kans van 0,0004, hiervoor geen scorepunten in\nmindering brengen.\nVraag Antwoord Scores\nFietsen en energie\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 8 moet de volgende opmerking toegevoegd worden: Opmerking: Als een kandidaat het eindantwoord afgerond heeft op 0,001 (of 0,1%) hiervoor geen scorepunten in mindering brengen. Toelichting: In de septembermedelingen is de volgende tekst over groeifactoren en kansen opgenomen: Als een groeifactor of kans wordt gevraagd, geldt voor het eindantwoord: groeifactoren moeten worden genoteerd in minstens twee decimalen en kansen moeten worden genoteerd in minstens twee decimalen of hele procenten. Meer decimalen zijn vereist als dat nodig is om af te wijken van 0 of 1. Hoewel het afronden van",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2016-1-q09",
+      "exam_id": "vwo-wiskunde-a-2016-1",
+      "question_number": 9,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Binas / Gegevens opzoeken",
+        "Formule"
+      ],
+      "group_title": "Fietsen en energie",
+      "intro_text": "De formules voor het basisenergieverbruik, de energie die iemand per\ndag nodig heeft voor alle activiteiten van een lichaam in rust, zoals\nhartwerking, ademhaling, enzovoort, staan in tabel 1. In deze formules is\nB het basisenergieverbruik in kcal (kilocalorieën) per dag en G het\nlichaamsgewicht van de persoon in kg.\ntabel 1\nbasisenergieverbruik\nleeftijdsgroep formule\n18-30 jaar (jongvolwassen) B = 15,3 G + 679\n31-60 jaar (ouder) B = 11,6 G + 879\nEr gelden verschillende formules voor jongvolwassen en voor oudere\npersonen. We vragen ons af welke van deze twee groepen het laagste\nbasisenergieverbruik heeft. Dit hangt volgens de formules in tabel 1 af\nvan het lichaamsgewicht van een persoon.",
+      "question_text": "Onderzoek bij welke lichaamsgewichten tussen 40 en 120 kg de\njongvolwassenen een lager basisenergieverbruik hebben dan de ouderen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2016-1/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het maken van tabellen of grafieken van de bijbehorende formules",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe het snijpunt gevonden kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het basisenergieverbruik voor jongvolwassenen en ouderen is even groot bij 54 kg (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Tot en met 54 kg hebben jongvolwassenen het laagste basisenergieverbruik",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls de grens van 54 kg niet wordt meegerekend voor de jongvolwassenen,\nhiervoor geen scorepunten in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2016-1-q10",
+      "exam_id": "vwo-wiskunde-a-2016-1",
+      "question_number": 10,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Binas / Gegevens opzoeken"
+      ],
+      "group_title": "Fietsen en energie",
+      "intro_text": "Als iemand sport, is de totale energie die hij of zij nodig heeft groter dan\nhet basisenergieverbruik. De formule voor de totale energie T per dag is\nT = 1,3 B + S . Hierbij is B het basisenergieverbruik per dag en S het\nenergieverbruik voor het sporten per dag zoals fietsen, zwemmen en\nhardlopen.\nIn tabel 2 staat het energieverbruik in kcal per kg lichaamsgewicht per uur\nbij fietsen bij een aantal snelheden. Neem aan dat het energieverbruik\ntussen de aangegeven snelheden in lineair verloopt.\ntabel 2\nenergieverbruik bij fietsen\nsnelheid (km/uur) 14 17 20 24 28 35 42\nenergieverbruik 4 6 8 10 12 16 20\n(kcal/kg/uur)\nFrits is 58 jaar en weegt 70 kg. Hij doet mee aan de fietselfstedentocht in\nFriesland, een tocht waarbij op één dag 240 km gefietst wordt. We nemen\naan dat hij de hele tocht rijdt met een snelheid van 25 km/uur.",
+      "question_text": "Bereken het totale energieverbruik van Frits op deze dag.\nBij een hogere snelheid wordt per uur een grotere afstand afgelegd. Je\nkunt voor elke snelheid die in tabel 2 vermeld wordt, het energieverbruik\nper kg lichaamsgewicht bij het fietsen per afgelegde kilometer berekenen.\nAlex beweert dat dit voor elke snelheid gelijk is. Bert zegt dat dit hoger is\nbij hogere snelheden en Carolien beweert dat dit lager is bij hogere\nsnelheden. Eén van deze drie personen heeft gelijk.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2016-1/fig-p08-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "B = 11,6 ∙ 70 + 879 = 1691 (kcal)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hij fietst 240 9,6 (uur)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Per uur verbruikt hij 10 + 1 ⋅ 2 = 10,5 (kcal per kg lichaamsgewicht voor 4 het fietsen)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In totaal verbruikt hij 1,3 1691 10,5 9,6 70 ⋅ + ⋅ ⋅ ≈ 9250 (kcal) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "25 =",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2016-1-q11",
+      "exam_id": "vwo-wiskunde-a-2016-1",
+      "question_number": 11,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Binas / Gegevens opzoeken"
+      ],
+      "group_title": "Fietsen en energie",
+      "intro_text": null,
+      "question_text": "Onderzoek met behulp van tabel 2 wie van de drie gelijk heeft.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voor bijvoorbeeld 14 km fietsen in 1 uur wordt 4 kcal per kg lichaamsgewicht gebruikt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit betekent een energieverbruik voor het fietsen van ( 14 ≈ ) 0,29 (kcal per km per kg lichaamsgewicht)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het berekenen van minstens één waarde van de overige waarden voor het energieverbruik per km (per kg lichaamsgewicht): respectievelijk 0,35; 0,40; 0,42; 0,43; 0,46; 0,48",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus Bert heeft gelijk",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "4",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2016-1-q12",
+      "exam_id": "vwo-wiskunde-a-2016-1",
+      "question_number": 12,
+      "subject": "Wiskunde A",
+      "topic": "Veranderingen & Differentiëren",
+      "subtopics": [
+        "Berekenen",
+        "Snelheid"
+      ],
+      "group_title": "Fietsen en energie",
+      "intro_text": "Bij een triatlon wordt er achtereenvolgens gezwommen, gefietst en\nhardgelopen. Er zijn veel verschillende afstanden mogelijk voor de drie\nonderdelen. Zo bestaat de Ironman − ook wel de hele triatlon genoemd −\nuit een zwemonderdeel van 3800 m, een fietsonderdeel van 180 km en\neen hardlooponderdeel van 42,2 km. De Olympische triatlon echter, gaat\nover 1500 m zwemmen, 40 km fietsen en 10 km hardlopen.\nJe zou een triatlon kunnen samenstellen waarbij voor elk onderdeel het\nenergieverbruik voor het sporten even groot is. We gaan daarbij uit van\neen atleet die met een dusdanige snelheid hardloopt, dat zijn\nenergieverbruik 1 kcal per afgelegde kilometer is. De atleet zwemt met\neen snelheid waarbij zijn energieverbruik 4 kcal per km is. En hij fietst met\neen snelheid waarbij hij 0,4 kcal per km verbruikt. De genoemde waarden\nvoor het energieverbruik gelden steeds per kg lichaamsgewicht.",
+      "question_text": "Bereken de afstanden voor het zwemmen, fietsen en hardlopen in een\ntriatlon van in totaal 21 km waarbij het energieverbruik van deze atleet\nvoor elk onderdeel steeds even groot is.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "10 km fietsen, 4 km hardlopen en 1 km zwemmen kosten evenveel energie",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "De totale afstand is dan 1 + 4 + 10  = 15 km",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus alle afstanden moeten ( 21",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 5,6 km hardlopen, 1,4 km zwemmen en 14 km fietsen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "15 = ) 1,4 maal zo groot worden\nOpmerking\nAls het juiste antwoord gevonden is door middel van proberen, hiervoor\ngeen scorepunten in mindering brengen.\nVraag Antwoord Scores\nElvis",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2016-1-q13",
+      "exam_id": "vwo-wiskunde-a-2016-1",
+      "question_number": 13,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Evenredig"
+      ],
+      "group_title": "Elvis",
+      "intro_text": "De Amerikaan T.J. Pennings heeft onderzocht hoe snel zijn hond Elvis\neen weggegooide bal bereikt. In figuur 1 staat een schets van het\nbovenaanzicht van de situatie. Pennings en Elvis staan bij het vaste\npunt A. Het vaste punt C bevindt zich 15 meter verderop langs de\nwaterkant. Pennings gooit een bal in het water, zodanig dat deze ergens\nop de denkbeeldige lijn door C loodrecht op de waterkant terechtkomt; het\npunt waar de bal terechtkomt, noemen we B. De afstand BC, uitgedrukt in\nmeters, noemen we p.\nfiguur 1\nB\nwater\np\nA D q C\n15 m\nElvis bepaalt zelf het punt vanaf waar hij gaat zwemmen. Dat punt\nnoemen we D. Dus Elvis rent van A naar D langs de waterkant en zwemt\nvervolgens van D naar B.\nPennings doet dit experiment 35 keer1), waarbij hij de afstand p steeds\nvarieert. Bij elke worp noteert hij p en de afstand CD. Deze afstand CD,\nuitgedrukt in meters, noemen we q. De waarden van p en q heeft\nPennings uitgezet in figuur 2: elk punt hoort bij een worp.\nfiguur 2\n5\nq\nin meters\n4\n3\nE\n2\n1\n0\n0 5 10 15 20\np in meters\nnoot 1 Eigenlijk gooide Pennings wel vaker dan 35 keer, maar alle keren waarbij hij er niet in\nslaagde om de bal ter hoogte van C te gooien, schrapte hij uit zijn waarnemingen.\nZo lees je af dat bij een van de worpen geldt: p = 15,3 en q = 2,3 (zie\npunt E). Dat betekent dat Elvis 2,3 meter voor punt C in het water springt.\nUit figuur 2 blijkt dat de punten bij benadering op een rechte lijn door (0,0)\nliggen. Dat betekent dat q recht evenredig is met p.\nOp basis van deze recht evenredigheid kan men de volgende conclusies\ntrekken:\n1 Hoe verder van punt C de bal in het water komt, hoe eerder Elvis het\nwater in springt.\n2 Als de afstand CB twee keer zo klein wordt, wordt de afstand AD ook\ntwee keer zo klein.",
+      "question_text": "Geef van elk van de beide bovenstaande conclusies aan of deze volgt uit\nhet recht evenredige verband. Licht je antwoord toe.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Uit de recht evenredigheid volgt dat q groter wordt als p groter wordt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Conclusie 1 volgt inderdaad uit het recht evenredige verband",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Als p twee keer zo klein wordt, wordt, op basis van de recht evenredigheid, q twee keer zo klein (en wordt 15 – q dus groter)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Conclusie 2 volgt niet uit het recht evenredige verband",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 13 moeten altijd 4 scorepunten worden toegekend, ongeacht of er wel of geen antwoord gegeven is, en ongeacht het gegeven antwoord. NB a. Als het werk al naar de tweede corrector is gezonden, past de tweede corrector deze aanvulling op het correctievoorschrift toe in zowel de eigen toegekende scores als in de door de eerste corrector toegekende scores en meldt deze wijziging aan de eerste corrector. De tweede corrector vermeldt daarbij dat deze late wijziging een gevolg is van de aanvulling door het CvTE. b. Als eerste en tweede corrector al overeenstemming hebben bereikt over de scor",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2016-1-q14",
+      "exam_id": "vwo-wiskunde-a-2016-1",
+      "question_number": 14,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Raaklijn & Helling"
+      ],
+      "group_title": "Elvis",
+      "intro_text": "De vergelijking van de rechte lijn uit figuur 2 is bij benadering q = 0,2 . p\nHierin is de richtingscoëfficiënt 0,2 een grove benadering.",
+      "question_text": "Bereken de waarde van de richtingscoëfficiënt van deze lijn in twee\ndecimalen nauwkeurig met behulp van figuur 2.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2016-1/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het aflezen van een punt op de lijn, bijvoorbeeld (10; 1,5)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "a = = 0,15",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "1,5\n10\nOpmerking\nAls door onnauwkeurig aflezen a = 0,16 is gevonden, hiervoor 1 scorepunt\nin mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2016-1-q15",
+      "exam_id": "vwo-wiskunde-a-2016-1",
+      "question_number": 15,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Elvis",
+      "intro_text": "Het is ook mogelijk het gedrag van Elvis\ntheoretisch te bekijken. Hierover gaat de rest van\ndeze opgave.\nDe afstand AC is 15 meter en de afstand BD is\nvolgens de stelling van Pythagoras gelijk aan\np 2 + q 2. We nemen bovendien aan dat Elvis met\neen constante snelheid van 7 m/s rent en met een\nconstante snelheid van 1 m/s zwemt.\nIn figuur 2 zie je voor punt E dat p = 15,3 en q = 2,3 .",
+      "question_text": "Bereken met deze gegevens de totale tijd die Elvis nodig heeft om de bal\nte bereiken bij de worp die bij punt E hoort.\nVoor elke worp kunnen we de totale tijd die Elvis nodig heeft om de bal te\nbereiken, berekenen met de formule:",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2016-1/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De afstand langs de waterkant AD is 15 − 2,3 (m)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De bijbehorende tijd is 12,7 ≈ 1,8 (seconden)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De afstand in het water DB is 15,3 2 + 2,3 2 ≈ 15,5 (m)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De bijbehorende tijd is 15,5 = 15,5 (seconden)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In totaal heeft Elvis 17 seconden (of nauwkeuriger) nodig",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "7\n1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2016-1-q16",
+      "exam_id": "vwo-wiskunde-a-2016-1",
+      "question_number": 16,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Raaklijn & Helling"
+      ],
+      "group_title": "Elvis",
+      "intro_text": "T = 0,143 (15 ⋅ − q ) + p 2 + q 2\nHierin is T de totale tijd in seconden en q de afstand CD in meters.\nVoor de volgende vraag bekijken we een worp waarbij de afstand\nCB = 20 m, dus p = 20 . De formule wordt dan:\nT = 0,143 (15 ⋅ − q ) + 400 + q 2\nDe afgeleide van deze formule is:\nd T q\n= − 0,143 +\nd q 400 + q 2",
+      "question_text": "Toon met behulp van differentiëren aan dat deze afgeleide juist is en\nbereken door deze afgeleide gelijk aan 0 te stellen, na hoeveel meter\nrennen Elvis het water in moet springen om zo snel mogelijk de bal te\nbereiken.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De afgeleide van de eerste term is [ 0,143 (15 ⋅ − q ) ] ′ = ( 2,145 [ − 0,143 ⋅ q ] ′ = − ) 0,143",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De afgeleide van de tweede term is  2  ′ 1 q 400 + q = 1 ⋅ ⋅ 2 q = (dus de afgeleide is juist)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe de vergelijking − 0,143 + = 0 opgelost kan 400 + q 2 worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "q ≈ 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Elvis moet na 15 – 3 = 12 (meter) rennen in het water springen (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "    2 2 2\n400 + q 400 + q\nq\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2016-1-q17",
+      "exam_id": "vwo-wiskunde-a-2016-1",
+      "question_number": 17,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Bewijzen & Afleiden",
+        "Raaklijn & Helling"
+      ],
+      "group_title": "Elvis",
+      "intro_text": "We gaan nu weer uit van de formule T = 0,143 (15 ⋅ − q ) + p 2 + q 2 en we\nbekijken d T\n. Er geldt:\nd q\nd T q\n= − 0,143 +\nd q p 2 + q 2",
+      "question_text": "Laat zien dat door deze afgeleide gelijk aan 0 te stellen de vergelijking\nq = 0,14 p ontstaat, waarbij 0,14 is afgerond op twee decimalen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "q = 0 geeft = 0,143",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit herleiden tot   p + q",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit herleiden tot 48q 2 = p 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit herleiden tot q = 0,14p",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\nd T q\nd p 2 + q 2\n2\n q = 2 2\n 0,143 \nof\nd T q\n- q = 0 geeft = 0,143 (1p)\nd p 2 + q 2\n- Dit herleiden tot q 2 = (0,143) 2 ⋅ ( p 2 + q 2 ) (1p)\n- Dit herleiden tot 48q 2 = p 2 (1p)\n- Dit herleiden tot q = 0,14p (1p)\nOpmerking\nAls de kandidaat door tussentijds afronden bij de 3e bolletjes tot 49q 2 = p 2\nkomt, hiervoor geen scorepunten in mindering brengen.\nVraag Antwoord Scores\nHuizenprijzen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2016-1-q18",
+      "exam_id": "vwo-wiskunde-a-2016-1",
+      "question_number": 18,
+      "subject": "Wiskunde A",
+      "topic": "Veranderingen & Differentiëren",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Grafiek aflezen",
+        "Berekenen"
+      ],
+      "group_title": "Huizenprijzen",
+      "intro_text": "In dagblad Trouw van 22 augustus 2012 stond bij een artikel over de\ndaling van de gemiddelde huizenprijs de onderstaande figuur. Deze figuur\nstaat ook, vergroot, op de uitwerkbijlage.\nfiguur\n% verandering ten opzichte van dezelfde maand een jaar eerder\n4\n%\n2\nf m a m j j a s o n d j f m a m j j a s o n d j f m a m j j a s o n d j f m a m j j\n0\no n d j\n-2\n-4\n-6\n-8 2008 2009 2010 2011 2012\nIn deze figuur is de verandering in prijs van verkochte koopwoningen in\nNederland weergegeven in procenten ten opzichte van dezelfde maand\neen jaar eerder. Je kunt bijvoorbeeld aflezen dat de huizenprijs in oktober\n2008 gemiddeld 2,3% hoger was dan in oktober 2007. Ook kun je zien dat\nde huizenprijs in oktober 2009 gemiddeld 5,2% lager was dan in oktober\n2008.\nDe huizenprijs in februari 2012 is ten opzichte van februari 2009 met\nongeveer 8,8% gedaald.",
+      "question_text": "Bereken met behulp van de figuur deze daling in procenten in twee\ndecimalen nauwkeurig.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2016-1/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Aflezen in de figuur bij februari 2010, 2011 en 2012: respectievelijk –4,1(%); –1,5(%) en –3,4(%)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De bijbehorende groeifactoren zijn respectievelijk 0,959; 0,985 en 0,966",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "0,959 0,985 0,966 ⋅ ⋅ ≈ 0,9125",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus een daling van 8,75(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nBij het aflezen uit de figuur mag een marge van 0,1% gehanteerd worden.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2016-1-q19",
+      "exam_id": "vwo-wiskunde-a-2016-1",
+      "question_number": 19,
+      "subject": "Wiskunde A",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Grafiek aflezen"
+      ],
+      "group_title": "Huizenprijzen",
+      "intro_text": "In de figuur kun je aflezen dat de huizenprijs in april 2010 gedaald is ten\nopzichte van april 2009. Je kunt echter niet aflezen of de huizenprijs in\napril 2010 gedaald is ten opzichte van de voorgaande maand (maart\n2010).\nMet behulp van indexcijfers kunnen we wel dergelijke conclusies trekken.\nIn de tabel staan de indexcijfers voor maart en april 2009. Bij deze\nindexcijfers is de huizenprijs in januari 2005 op 100 gesteld en de\nhuizenprijs in een bepaalde maand wordt uitgedrukt als percentage van\ndie huizenprijs in januari 2005.\ntabel\nindexcijfers huizenprijs 2009\nmaart april\n110,1 109,5",
+      "question_text": "Onderzoek met behulp van de tabel en de figuur of de huizenprijs in april\n2010 gedaald is ten opzichte van maart 2010.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2016-1/fig-p14-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Aflezen in de figuur voor maart en april 2010 respectievelijk –3,5(%) en –2,3(%)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het indexcijfer voor maart 2010 is 106,2 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het indexcijfer voor april 2010 is 107,0 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De huizenprijs in april 2010 is niet gedaald ten opzichte van maart 2010 (maar juist gestegen)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerkingen\n− Bij het aflezen uit de figuur mag een marge van 0,1% gehanteerd\nworden.\n− Als bij het 2e en/of 3e bolletje afgerond is op gehelen, hiervoor geen\nscorepunten in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2016-1-q20",
+      "exam_id": "vwo-wiskunde-a-2016-1",
+      "question_number": 20,
+      "subject": "Wiskunde A",
+      "topic": "Statistiek & Normale Verdeling",
+      "subtopics": [
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Huizenprijzen",
+      "intro_text": "Dalende huizenprijzen zijn niet alleen vervelend voor huizenbezitters,\nmaar ook voor banken. Banken hebben namelijk vaak geld uitgeleend aan\nhuizenbezitters in de vorm van hypotheken. Als iemand een dergelijke\nlening niet meer kan terugbetalen, verkoopt de bank het huis. Als de\nhuizenprijzen gedaald zijn, is dat huis echter minder waard dan toen de\nlening afgesloten werd.\nOm de waarde van een huis waarvoor een bank geld heeft uitgeleend te\nberekenen, gaat de bank uit van de laatste verkoopprijs van dat huis en\nberekent met behulp van indexcijfers steeds de huidige waarde, de\nzogenoemde berekende waarde.\nEens in de drie jaar moet getoetst worden of de berekende waarden van\nde huizen in het bestand van de bank kloppen.\nDe Nederlandsche Bank schrijft hiervoor de volgende procedure voor:\n− De bank moet uit haar bestand een aselecte steekproef nemen van\nminstens 100 huizen. Deze huizen worden getaxeerd: dit levert de\ngetaxeerde waarde1).\n− De bank berekent van elk huis in de steekproef de verhouding Q\ntussen de berekende waarde en de getaxeerde waarde.\nberekende waarde\nIn formulevorm: Q =\ngetaxeerde waarde\n− De bank toetst met behulp van deze steekproef of de gemiddelde\nwaarde van Q voor de huizen in haar bestand significant lager is dan 1.\nDeze procedure is ingevoerd om met een grote mate van zekerheid vast\nte stellen dat een bank de waarde van de huizen in haar bestand niet\noverschat.",
+      "question_text": "Leg met behulp van de formule voor Q uit waarom de bank de waarde van\nde huizen in haar bestand zou overschatten als de gemiddelde waarde\nvan Q hoger zou zijn dan 1.\nnoot 1 Taxeren betekent dat de waarde van een huis bepaald wordt door een onafhankelijke\ndeskundige, die hiervoor het huis ook werkelijk moet bekijken.\nOm te toetsen of de gemiddelde waarde van Q lager is dan 1 moet er\neenzijdig getoetst worden met een significantieniveau van 1%.\nNeem op grond van ervaringen uit het verleden aan dat Q normaal\nverdeeld is met standaardafwijking 0,35. Voor de nulhypothese H geldt 0\ndan μ = en voor de alternatieve hypothese 1 H geldt μ < . 1\n1",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Q > betekent dat de door de bank berekende waarde hoger is dan de 1 getaxeerde waarde",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus dan overschat de bank (gemiddeld) de waarde van de huizen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2016-1-q21",
+      "exam_id": "vwo-wiskunde-a-2016-1",
+      "question_number": 21,
+      "subject": "Wiskunde A",
+      "topic": "Statistiek & Normale Verdeling",
+      "subtopics": [
+        "Gemiddelde",
+        "Steekproef",
+        "Toets"
+      ],
+      "group_title": "Huizenprijzen",
+      "intro_text": "In een steekproef van 100 huizen wordt de waarde van Q bepaald. Het\nsteekproefgemiddelde blijkt 0,94 te zijn.",
+      "question_text": "Onderzoek of dit resultaat voldoende aanleiding geeft om te concluderen\ndat de gemiddelde waarde van Q significant lager is dan 1.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De overschrijdingskans P( Q gem ≤ 0,94 | µ = 1 en σ = ) moet worden 100 berekend",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze kans met de GR berekend kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Deze kans is 0,04 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De conclusie: 0,04 > 0,01 dus er is geen aanleiding om te concluderen dat de gemiddelde waarde van Q in het bestand van de bank lager is dan 1",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "0,35\nOpmerking\nAls een oplossing wordt berekend zonder gebruik te maken van de n -wet,\nmaximaal 3 scorepunten voor deze vraag toekennen.\n5 Inzenden scores\nVerwerk de scores van de alfabetisch eerste vijf kandidaten per examinator in het\nprogramma WOLF.\nZend de gegevens uiterlijk op 26 mei naar Cito.\nDe normering in het tweede tijdvak wordt mede gebaseerd op door kandidaten behaalde\nscores. Als het tweede tijdvak op uw school wordt afgenomen, zend dan ook van uw\ntweede-tijdvak-kandidaten de deelscores in met behulp van het programma WOLF.\neinde \naanvulling op het correctievoorschrift 2016-1\nwiskunde A vwo\nCentraal examen vwo\nTijdvak 1\nCorrectievoorschrift\nAan de secretarissen van het eindexamen van de scholen voor vwo\nBij het centraal examen wiskunde A vwo:\nOp pagina 8, bij vraag 8 moet de volgende opmerking toegevoegd worden:\nOpmerking:\nAls een kandidaat het eindantwoord afgerond heeft op 0,001 (of 0,1%) hiervoor geen\nscorepunten in mindering brengen.\nToelichting:\nIn de septembermedelingen is de volgende tekst over groeifactoren en kansen\nopgenomen:\nAls een groeifactor of kans wordt gevraagd, geldt voor het eindantwoord: groeifactoren\nmoeten worden genoteerd in minstens twee decimalen en kansen moeten worden\ngenoteerd in minstens twee decimalen of hele procenten. Meer decimalen zijn vereist\nals dat nodig is om af te wijken van 0 of 1.\nHoewel het afronden van een kans van 0,000529… op 0,001 wiskundig gezien\nongewenst is (er is sprake van bijna een verdubbeling), is de afronding op 0,001 (0,1%)\nop grond van de bovenstaande mededeling verdedigbaar.\nOp pagina 10, bij vraag 13 moeten altijd 4 scorepunten worden toegekend, ongeacht of\ner wel of geen antwoord gegeven is, en ongeacht het gegeven antwoord.\nNB\na. Als het werk al naar de tweede corrector is gezonden, past de tweede corrector\ndeze aanvulling op het correctievoorschrift toe in zowel de eigen toegekende scores als\nin de door de eerste corrector toegekende scores en meldt deze wijziging aan de eerste\ncorrector. De tweede corrector vermeldt daarbij dat deze late wijziging een gevolg is van\nde aanvulling door het CvTE.\nb. Als eerste en tweede corrector al overeenstemming hebben bereikt over de scores\nvan de kandidaten, past de eerste corrector deze aanvulling op het correctievoorschrift\ntoe en meldt de hierdoor ontstane wijziging in de scores aan de tweede corrector. De\neerste corrector vermeldt daarbij dat deze late wijziging een gevolg is van de aanvulling\ndoor het CvTE.\nc. Als de aanvulling niet is verwerkt in de naar Cito gezonden WOLF-scores, voert Cito\ndezelfde wijziging door die de correctoren op de verzamelstaat doorvoeren. Dit dient om\nde onderzoeksgegevens gelijk te trekken aan de gegevens zoals die, na wijziging, in de\nschooladministratie voorkomen.\nHet CvTE is zich ervan bewust dat dit leidt tot enkele aanvullende handelingen van\nadministratieve aard. Deze extra werkzaamheden zijn in het belang van een goede\nbeoordeling van de kandidaten.\nIk verzoek u dit bericht door te geven aan de correctoren wiskunde A vwo.\nHet College voor Toetsen en Examens,\nNamens deze, de voorzitter,\ndrs. P.J.J. Hendrikse",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q8: bij vraag 8 moet de volgende opmerking toegevoegd worden: Opmerking: Als een kandidaat het eindantwoord afgerond heeft op 0,001 (of 0,1%) hi",
+    "aanvulling aanvulling.pdf q13: bij vraag 13 moeten altijd 4 scorepunten worden toegekend, ongeacht of er wel of geen antwoord gegeven is, en ongeacht het gegeven antwoord."
+  ]
+}

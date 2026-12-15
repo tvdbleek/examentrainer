@@ -1,0 +1,1004 @@
+{
+  "id": "vwo-economie-2019-2",
+  "subject": "Economie",
+  "year": 2019,
+  "period": 2,
+  "title": "VWO Economie 2019 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 1.3,
+  "max_points": 57,
+  "source_url": "https://www.examenblad.nl/2019/vwo/vakken/maatschappijvakken/economie-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-economie-2019-2-q01",
+      "exam_id": "vwo-economie-2019-2",
+      "question_number": 1,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Externe effecten"
+      ],
+      "group_title": "Opgave 1  Rookremmers",
+      "intro_text": "Roken veroorzaakt veel ziekten die gelden als een economische last voor\nde samenleving. Veel overheden voeren daarom een antirookbeleid. Een\nonderzoeker heeft een maatschappelijke kosten-batenanalyse (MKBA)\nvan roken verricht voor een land. Hij beschouwt rook-gerelateerde\nzorgkosten en productiviteitsverliezen als maatschappelijke kosten.",
+      "question_text": "Leg uit waarom de gegeven voorbeelden van maatschappelijke kosten als\nnegatieve externe effecten van roken worden gezien.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2019-2/fig-p02-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De genoemde bijkomende/onbedoelde (maatschappelijke) kosten/effecten van roken komen ten laste van anderen dan de roker zelf",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "en worden niet verrekend in de prijs van het product",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2019-2-q02",
+      "exam_id": "vwo-economie-2019-2",
+      "question_number": 2,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Binas / Gegevens opzoeken"
+      ],
+      "group_title": "Opgave 1  Rookremmers",
+      "intro_text": "De overheid van het land heeft sigaretten belast met € 2,50 accijns per\npakje. De onderzoeker heeft berekend dat ̶ zonder verder ontmoedigend\nbeleid ̶ de maatschappelijke kosten de baten zullen blijven overtreffen.\nHij presenteert in tabel 1 scenario’s van antirookbeleid. Hieruit blijkt dat\nde verhoging van de accijns met nog eens € 2, eventueel in combinatie\nmet aanvullende maatregelen, de negatieve balans tussen\nmaatschappelijke kosten en baten positief kan doen omslaan.\ntabel 1 scenario’s van een antirookbeleid\nscenario omschrijving MKBA\n1 voortzetting van het huidige beleid - € 1,2 miljard*\n2 € 2 extra accijnsverhoging op een pakje + € 2,5 miljard\nsigaretten\n3 scenario 2 + aanvullende maatregelen + € 1,7 miljard\n(rookverboden, marketingbeperkingen)\n* Per saldo zijn de kosten hoger dan de baten.\nDe directie van sigarettenproducent Mores bestudeert de voorgestelde\nscenario’s om de gevolgen voor de eigen bedrijfsvoering door te rekenen.\nDe financieel directeur stelt daartoe tabel 2 op, met de huidige financiële\ngegevens, en hij geeft een grafische weergave daarvan in figuur 1. Daarin\nschetst hij de marginale kostenlijn zonder accijns en de marginale\nkostenlijnen van scenario 1 en 2. Hij schetst ook de marginale\nopbrengstenlijn waar hij ervan uitgaat dat die niet verandert in scenario 2\nten opzichte van scenario 1. Mores kan in deze markt van heterogene\nproducten enige invloed uitoefenen op de prijs van zijn eigen sigaretten.\ntabel 2 financiële gegevens Mores in 2017 (scenario 1)\nverkoopprijs € 11,20\nafzet q = 120\ntotale omzet € 134,4 miljoen\ntotale winst € 62 miljoen\ntotale kosten in euro’s TK = ( 0,01q² + 4q + 100 )  100.000\n(inclusief € 2,50 accijns)\nprijs-afzetfunctie P = -0,04q + 16\nq is het aantal pakjes sigaretten ( 100.000)\nfiguur 1 kosten en opbrengsten voor Mores, scenario 1 en 2\n16\nMO, MK, P\n(€ per pakje sigaretten) MKscenario2\nMKscenario1\nMKzonder accijns\n4 P\nMO\n1,5\n0\n0 120 200 400\nq (x 100.000 pakjes sigaretten)",
+      "question_text": "Is er bij Mores sprake van proportioneel variabele kosten of progressief\nvariabele kosten? Licht je keuze toe.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2019-2/fig-p03-01.png",
+        "/exam-assets/vwo-economie-2019-2/fig-p03-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "progressief variabele kosten",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "progressief variabele kosten\nVoorbeelden van een juiste toelichting zijn:\n− De TK-functie heeft een progressief verloop / is een kwadratische\nfunctie.\n− De MK-functie is een stijgende lijn.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2019-2-q03",
+      "exam_id": "vwo-economie-2019-2",
+      "question_number": 3,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Bewijzen & Afleiden"
+      ],
+      "group_title": "Opgave 1  Rookremmers",
+      "intro_text": null,
+      "question_text": "Toon met een berekening aan dat Mores in scenario 2 maximale totale\nwinst behaalt bij een productie van 10 miljoen pakjes.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "MO = -0,08q + 16",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "MK = 0,02q + 4 + 2 (accijns)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "-0,08q + 16 = 0,02q + 6 → q = 100 100 × 100.000 = 10 miljoen pakjes",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Maximale winst wordt behaald als MO = MK\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 3, moet het volgende worden toegevoegd: Een tweede voorbeeld van een juist antwoord bij de tweede deelscore is: Indien de kandidaat de MK zou hebben berekend met (x 100.000), dan komt er de volgende MK-functie uit: MK = 2000q + 400.000 + 200.000 en Op pagina 5,\n- bij vraag 3, moet bij de derde deelscore altijd 1 scorepunt worden toegekend, ongeacht of er wel of geen antwoord gegeven is, en ongeacht het gegeven antwoord.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2019-2-q04",
+      "exam_id": "vwo-economie-2019-2",
+      "question_number": 4,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Vraag"
+      ],
+      "group_title": "Opgave 1  Rookremmers",
+      "intro_text": null,
+      "question_text": "Bereken de maximale totale winst voor Mores in scenario 2.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Pscenario2 = -0,04 x 100 + 16 = € 12,00 TOscenario2 = 12 × 100 × 100.000 = € 120 miljoen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Nieuwe TK = 0,01q² + 6q + 100 door € 2 accijnsverhoging TK = (0,01 × 100² + 6 × 100 + 100) × 100.000 = € 80 miljoen TWscenario2  = € 40 miljoen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\nOpmerking\nAls bij de uitwerking sprake is van doorwerkfouten uit vraag 3 (q), hiervoor geen\nscorepunten in mindering brengen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2019-2-q05",
+      "exam_id": "vwo-economie-2019-2",
+      "question_number": 5,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Vraag",
+        "Accijns"
+      ],
+      "group_title": "Opgave 1  Rookremmers",
+      "intro_text": null,
+      "question_text": "Bereken hoeveel procent van de accijnsverhoging door Mores wordt\ndoorberekend in de verkoopprijs bij winstmaximalisatie in scenario 2.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste berekening is:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\n(Pscenario2 = -0,04 x 100 + 16 = € 12,00)\n12,00 − 11,20\nAfwentelingspercentage × 100% = 40%\n2\nOpmerking\nWanneer de prijs bij vraag 4 foutief is berekend en dit antwoord gebruikt is bij vraag\n5, kan het scorepunt worden toegekend.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2019-2-q06",
+      "exam_id": "vwo-economie-2019-2",
+      "question_number": 6,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Vraag",
+        "Accijns"
+      ],
+      "group_title": "Opgave 1  Rookremmers",
+      "intro_text": null,
+      "question_text": "Zal het accijnsbedrag dat Mores bij scenario 3 zou moeten afdragen\nhoger of lager zijn dan bij scenario 2? Licht je keuze toe zonder\nberekening.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "lager",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "lager\nEen voorbeeld van een juiste toelichting is:\nBij scenario 3 zal de prijsafzetlijn van een pakje sigaretten naar links\nverschuiven / zal er minder vraag zijn naar sigaretten bij elke gegeven prijs\nals gevolg van de ontmoedigingsmaatregelen, waardoor de\naccijnsopbrengst zal afnemen.\nOpmerking\nAls het verschuiven van de prijsafzetlijn niet is genoemd of verwoord,\nmaximaal 1 scorepunt toekennen.\nVraag Antwoord Scores\nOpgave 2 Eigen duit in zakje van de zorg",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2019-2-q07",
+      "exam_id": "vwo-economie-2019-2",
+      "question_number": 7,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Verzekering",
+        "Averechtse selectie"
+      ],
+      "group_title": "Opgave 2  Eigen duit in zakje van de zorg",
+      "intro_text": "De overheid van een land overweegt de zorgverzekering voortaan te laten\nuitvoeren door particuliere verzekeringsmaatschappijen zonder\nwinstoogmerk. Daarbij zal iedere burger verplicht zijn om zich te\nverzekeren met een basispakket voor medische zorg. De\nverzekeringsmaatschappijen zullen niemand mogen uitsluiten van dit\nbasispakket.",
+      "question_text": "Leg uit dat zonder verzekeringsplicht voor burgers de\nverzekeringsmaatschappijen te maken kunnen krijgen met een proces van\naverechtse selectie.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Zonder verzekeringsplicht zouden ‘goede’ risico’s / mensen met weinig (verwachte) gezondheidsklachten geneigd kunnen zijn om zich niet te laten verzekeren. De verzekeringsmaatschappijen zouden dan meer ‘slechte’ risico’s / verzekerden met een relatief hoog risico overhouden, waardoor de premies zouden moeten stijgen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hierdoor zouden nog meer ‘goede’ risico’s afvallen / relatief gezonde mensen afzien van verzekering",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2019-2-q08",
+      "exam_id": "vwo-economie-2019-2",
+      "question_number": 8,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Premie",
+        "Eigen risico"
+      ],
+      "group_title": "Opgave 2  Eigen duit in zakje van de zorg",
+      "intro_text": "De overheid vreest een aanhoudend sterke toename van de totale\nzorgkosten in het land. Om deze groei af te remmen overweegt zij in het\nvoorgestelde systeem ook een verplicht eigen risico van € 300 per\nverzekerde per jaar voor te schrijven. Een econome doet onderzoek naar\nde gevolgen van dit eigen risico. Zij verwacht dat de jaarlijkse zorgkosten\nper verzekerde met 44% van het bedrag van het ingestelde eigen risico\nzullen afnemen, en dat verzekerden daarnaast gemiddeld € 173 per jaar\nbinnen het eigen risico voor hun eigen zorg betalen. Volgens de econome\nkan de maandpremie met meer dan € 25 dalen door instelling van het\neigen risico.",
+      "question_text": "Leg uit dat het instellen van een eigen risico kan bijdragen aan een\nbeperking van de toename van de zorgkosten voor het gehele land.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste uitleg is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:\nEen eigen risico houdt in dat verzekerden zelf het eerste deel van de\nzorgkosten moeten betalen. Dit kan leiden tot vermindering van\n(over)consumptie van zorg / dit kan ertoe leiden dat mensen beter letten\nop hun gezondheid, waardoor het de toenemende zorgkosten kan\nbeperken.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2019-2-q09",
+      "exam_id": "vwo-economie-2019-2",
+      "question_number": 9,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Bewijzen & Afleiden"
+      ],
+      "group_title": "Opgave 2  Eigen duit in zakje van de zorg",
+      "intro_text": null,
+      "question_text": "Laat met een berekening zien dat de verwachting van de econome juist is.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(44% van 300) + 173",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "(44% van 300) + 173\n= € 25,42. (Dit is meer dan € 25.)\n12",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2019-2-q10",
+      "exam_id": "vwo-economie-2019-2",
+      "question_number": 10,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Berekenen",
+        "Binas / Gegevens opzoeken",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Opgave 2  Eigen duit in zakje van de zorg",
+      "intro_text": "De overheid wil dat in het nieuwe systeem verzekerden de mogelijkheid\nkrijgen van een vrijwillig eigen risico van € 400 boven op het verplichte\neigen risico. De econome onderzoekt welke verzekerden gebruik zullen\nmaken van die mogelijkheid. Zij gaat uit van een situatie met vier groepen\nverzekerden. Elke verzekerde binnen een groep heeft dezelfde kansen\nom te maken te krijgen met zorgkosten (tabel 1). De econome gaat uit van\neen verlaging van de jaarlijkse premie met € 140 voor wie het vrijwillige\neigen risico accepteert.\ntabel 1 verwachte jaarlijkse zorgkosten per\nverzekerde per risicogroep\ntotale zorgkosten per groep I groep II groep III groep IV\nverzekerde per jaar\n€ 0 10% 25% 46% 80%\n€ 300 20% 18% 15% 10%\n€ 1.000 45% 43% 30% 8%\n€ 10.000 25% 14% 9% 2%\nVoorbeeld ter toelichting:\nVan iedere persoon in groep I is de kans dat ze geen zorgkosten hebben\n10%, de kans dat ze € 300 zorgkosten hebben 20%, enz.\nDe verzekerden in groep IV kunnen gemiddeld een financieel voordeel\nverwachten als ze kiezen voor een vrijwillig eigen risico.",
+      "question_text": "Ga met een berekening na of verzekerden in groep III ook een financieel\nvoordeel zullen hebben als zij kiezen voor een vrijwillig eigen risico.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2019-2/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste berekening zijn:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste berekening zijn:\n− Alleen bij jaarlijkse zorgkosten boven de € 300 heeft een verzekerde bij\neen vrijwillig eigen risico extra kosten. Verzekerden in groep III lopen\n30% kans op zorgkosten van € 1.000 en 9% kans op zorgkosten van\n€ 10.000. In beide gevallen bedragen de extra kosten voor de\nverzekerde de volle € 400 van het vrijwillig eigen risico. De verwachte\nextra zorgkosten voor de verzekerde bedragen dan 39% van\n€ 400 = € 156. Dit is meer dan de besparing op de premie van € 140,\ndus er is geen sprake van financieel voordeel.\n− Gegeven een premie gelden de volgende kosten in de oude situatie:\n(0,46 x 0) + (0,15 x 300) + (0,30 x 300) + (0,09 x 300) = € 162\nGegeven de veranderingen gelden de volgende kosten in de nieuwe\nsituatie:\n(0,46 x 0) + (0,15 x 300) + (0,30 x 700) + (0,09 x 700) - 140 = € 178\nEr is dus geen sprake van een financieel voordeel.\nOpmerking\nWanneer de kandidaat heeft gerekend met een extra eigen risico van\n€ 300, maximaal 1 scorepunt toekennen bij een juiste berekening.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2019-2-q11",
+      "exam_id": "vwo-economie-2019-2",
+      "question_number": 11,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Verzekering",
+        "Premie",
+        "Eigen risico"
+      ],
+      "group_title": "Opgave 2  Eigen duit in zakje van de zorg",
+      "intro_text": "De directeur van een verzekeringsmaatschappij stelt dat het systeem van\nuniforme premies voor alle verzekerden de onderlinge solidariteit tussen\nverzekerden meer bevordert dan een systeem van een vrijwillig eigen\nrisico.",
+      "question_text": "Leg de stelling van de directeur uit.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste uitleg is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:\nNaarmate meer verzekerden (in een systeem van een vrijwillig eigen\nrisico) kiezen voor een vrijwillig eigen risico, zal er tussen verzekerden een\ngroter verschil ontstaan in zorgbetalingen: verzekerden met weinig\nbehoefte aan zorg / die minder zorg nodig hebben zullen relatief minder\nhoeven te betalen. De gezonde mensen zullen dan in mindere mate de\nlasten dragen van de mensen die veel zorg nodig hebben.\nOpmerking\nHet verwoorden in het antwoord van de ‘behoefte aan zorg’ is essentieel\nvoor het toekennen van scorepunten.\nVraag Antwoord Scores\nOpgave 3 Drukte in de spits",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2019-2-q12",
+      "exam_id": "vwo-economie-2019-2",
+      "question_number": 12,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Monopolie"
+      ],
+      "group_title": "Opgave 3  Drukte in de spits",
+      "intro_text": "Vervoersmaatschappij Trains heeft het wettelijk monopolie op het\nverzorgen van het treinvervoer in een land gekregen. In een\novereenkomst heeft de overheid opgenomen dat Trains voorafgaand aan\neen geplande prijsstijging eerst de noodzaak daarvan moet aantonen.",
+      "question_text": "Leg uit dat een principaal-agentprobleem tussen de overheid en Trains\nkan optreden, en leg uit hoe de overeenkomst dit probleem vermindert.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2019-2/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De overheid (principaal) en Trains (agent) hebben naar verwachting verschillende doelstellingen: Trains zal meer gericht zijn op het behalen van winst, terwijl de overheid vooral de belangen van de reizigers op het oog heeft",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De overheid heeft beperkt zicht op de kosten en opbrengsten van Trains. Er is sprake van informatie-asymmetrie",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Deze situatie wordt (gedeeltelijk) opgeheven door de genoemde overeenkomst doordat de overheid (deels) over dezelfde informatie beschikt als Trains",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2019-2-q13",
+      "exam_id": "vwo-economie-2019-2",
+      "question_number": 13,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Bewijzen & Afleiden",
+        "Binas / Gegevens opzoeken"
+      ],
+      "group_title": "Opgave 3  Drukte in de spits",
+      "intro_text": "De minister van Verkeer hoort veel klachten over de kwaliteit van het\ntreinvervoer. Uit tabel 1 blijkt dat de treinen tijdens de spits steeds overvol\nzijn en reizigers dan moeten staan. De minister wil dat daar iets aan\ngebeurt.\ntabel 1 bezettingsgraad van vervoersmaatschappij Trains\nbezettingsgraad gedurende de dag\nspitsuren daluren spitsuren daluren\n06:00 uur tot 10:00 uur tot 16:00 uur tot na 19:00 uur\n10:00 uur 16:00 uur 19:00 uur\n109%* 45% 109%* 30%\n*Er zijn gemiddeld 9% meer reizigers dan er zitplaatsen beschikbaar zijn.\nDe directie van Trains buigt zich over de kritiek. Een directielid stelt voor\nom reizen tijdens de spitsuren 10% duurder te maken en reizen tijdens de\ndaluren 10% goedkoper: “Reizigers zullen voor hun reis steeds meer de\nspits mijden en voor de daluren kiezen, waardoor de overbezetting tijdens\nde spitsuren vermindert. Bovendien is tijdens de daluren extra afzet te\nverwachten door een toeloop van extra reizigers.” De minister betwijfelt of\ndit voorstel het probleem kan oplossen: “Berekening op basis van\nprijselasticiteiten (tabel 2) laat zien dat er bij dit prijsvoorstel sprake blijft\nvan overbezetting tijdens de spits.”\ntabel 2 prijselasticiteiten van de vraag naar treinreizen\nprijselasticiteit van de vraag kruislingse prijselasticiteit van de vraag\nnaar reizen tijdens spitsuren naar reizen tijdens spitsuren als reactie\nop de prijs van reizen tijdens daluren\n- 0,2 + 0,3",
+      "question_text": "Bereken aan de hand van tabel 2 de bezettingsgraad tijdens de spits als\ngevolg van het prijsvoorstel.\nDe directeur van Trains verwacht dat met het prijsvoorstel de totale\nkosten ongeveer gelijk blijven en de kosten per reiziger dalen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2019-2/fig-p06-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Bij de stijging van het tarief in de spits met 10% daalt de gevraagde hoeveelheid in de spits met 2% (doordat Ev = − 0,2)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Bij daling van het tarief in de daluren met 10% daalt de gevraagde hoeveelheid in de spits met 3% (doordat Ek = + 0,3)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De bezettingsgraad wordt: 109 × 0,98 × 0,97 = 103,62",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\nof\n109 × 0,95 = 103,55 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2019-2-q14",
+      "exam_id": "vwo-economie-2019-2",
+      "question_number": 14,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "Opgave 3  Drukte in de spits",
+      "intro_text": null,
+      "question_text": "Verklaar deze verwachting.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een toenemend aantal reizigers (in de daluren) zal nauwelijks tot meer totale kosten leiden, omdat de toename gerealiseerd kan worden binnen de reeds bestaande capaciteit (met enkel een hogere bezettingsgraad)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gemiddelde totale kosten zullen afnemen, omdat de totale constante kosten over meer treinreizigers verdeeld kunnen worden",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste verklaring is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2019-2-q15",
+      "exam_id": "vwo-economie-2019-2",
+      "question_number": 15,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Vraag",
+        "Consumentensurplus"
+      ],
+      "group_title": "Opgave 3  Drukte in de spits",
+      "intro_text": "De Vereniging voor Beter Openbaar Vervoer vindt dat de belangen van\nconsumenten worden geschaad door een verhoging van de tarieven voor\nhet reizen tijdens de spits. Een woordvoerder van Trains antwoordt:\n“Vooral voor recreatieve gebruikers van het spoor kan dit prijsvoorstel het\nconsumentensurplus juist laten toenemen.”",
+      "question_text": "Verklaar de stelling van de woordvoerder.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste verklaring zijn:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste verklaring zijn:\n− Recreatieve gebruikers die tot dusver onvoldoende betalingsbereidheid\nhadden om met het openbaar vervoer te reizen, kunnen met het lage\ntarief voor de daluren hier nu wel voor kiezen. (Dit leidt tot toename\nvan het consumentensurplus voor deze groep)\n− Door verlaging van de (dal)prijs wordt het verschil tussen de\nbetalingsbereidheid van consumenten en de (dal)prijs groter, en neemt\nhet consumentensurplus toe voor de gebruikers van het (dal)tarief.\nVraag Antwoord Scores\nOpgave 4 Zorgen om bezorgen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2019-2-q16",
+      "exam_id": "vwo-economie-2019-2",
+      "question_number": 16,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Argumentatie & Redeneren"
+      ],
+      "group_title": "Opgave 4  Zorgen om bezorgen",
+      "intro_text": "De Nationale Concurrentie Autoriteit (NCA) in een land vraagt zich af of er\nop de snel groeiende markt van pakketbezorging voor bedrijven aan\nconsumenten voldoende concurrentie is en de tarieven niet te hoog zijn.\nDe NCA heeft daarom onderzoek gedaan naar de marktverhoudingen op\ndeze markt. De fragmenten en figuren komen uit het onderzoeksrapport.\nOm de mate van concurrentie vast te stellen bepaalt de NCA de\nconcentratiegraad op de markt met behulp van de Herfindahl-Hirschman\nIndex (HHI, fragment 2). Als de HHI boven de 2.000 ligt, kent de\nbetreffende markt volgens de NCA onvoldoende concurrentie.\nfragment 1\nOp de markt van pakketbezorging voor bedrijven aan consumenten zijn\nvier koeriersbedrijven actief: Rapservice, OBAR, ThuisBest en VDTD. Hun\nklanten zijn met name webwinkels die de bezorging van pakketten laten\nuitvoeren. Het aantal bezorgde pakketten groeit jaarlijks sterk, alleen in\nhet jaar 2015 al met maar liefst 11,3%.\nfragment 2\nDe HHI wordt berekend door de gekwadrateerde marktaandelen (in\nprocenten) van alle spelers in de markt bij elkaar op te tellen. Deze kan\nliggen tussen 0 (volledige concurrentie) en 10.000 (monopolie).\nHHI = α1² + α2² + α3² + ... + αn²\nHHI = Herfindahl-Hirschman Index\nα 1, 2, 3, n = marktaandeel bedrijf 1, 2, 3, ...n (in procenten)\nDe NCA concludeert: “De markt van pakketbezorging voor bedrijven aan\nconsumenten kende in het jaar 2015 onvoldoende concurrentie.”\nGebruik figuur 1 bij vraag 16 op de volgende pagina.",
+      "question_text": "Toon de conclusie van de NCA aan met een berekening.\nfiguur 1 marktaandelen pakketbezorging in 2015,\n% van totale marktafzet",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2019-2/fig-p08-02.png",
+        "/exam-assets/vwo-economie-2019-2/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "In 2015 bedraagt de HHI 602 + 252 + 82 + 72 = 4.338",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Deze waarde is hoger dan 2.000. (Volgens het criterium van de NCA kent deze markt dus onvoldoende concurrentie)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\nOpmerking\nEen alternatieve juiste berekening moet ook goedgekeurd worden,\nbijvoorbeeld HHI > 602 > 2.000.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2019-2-q17",
+      "exam_id": "vwo-economie-2019-2",
+      "question_number": 17,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Argumentatie & Redeneren"
+      ],
+      "group_title": "Opgave 4  Zorgen om bezorgen",
+      "intro_text": "7%\nLegenda:\n8%\nRapservice\nOBAR\nThuisBest\nVDTD\n25% 60%\nfiguur 2 gemiddeld tarief in euro’s per pakket\n7,2\n6,95\n7,0\n6,8 6,75\n6,6 6,53 6,53 6,53\n6,4\n6,25 6,25 6,25\n6,2\n6,0\n5,8\nRapservice OBAR ThuisBest VDTD\nRapservice reageert op de conclusie van de NCA: “NetShop, de grootste\nwebwinkel van het land, laat pakketten bezorgen door Rapservice. In\ntotaal draagt dit voor 75% bij aan de totale afzet van Rapservice. NetShop\nheeft zo een sterke onderhandelingspositie en de tarieven die Rapservice\naan dit bedrijf rekent zijn relatief laag. De leveringen voor dit bedrijf\nbedragen zodoende slechts 50% van onze omzet.”",
+      "question_text": "Bereken hoeveel procent het gemiddelde tarief dat NetShop betaalt bij\nRapservice lager is dan het gemiddelde tarief bij Rapservice.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2019-2/fig-p09-01.png",
+        "/exam-assets/vwo-economie-2019-2/fig-p09-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Stel q = 100; P = € 6,95; TO = € 695 TONetShop is 695 x 50% = € 347,50 qNetShop = 75% (van q=100) PNetshop = 347,50 = € 4,63",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "x 100% = −33,38% 6,95 Het tarief is voor NetShop bij Rapservice 33,38% lager dan het gemiddelde tarief bij Rapservice",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\n75\n4,63 − 6,95\nOpmerking\nEen alternatieve juiste berekening moet ook goedgekeurd worden",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2019-2-q18",
+      "exam_id": "vwo-economie-2019-2",
+      "question_number": 18,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Vraag"
+      ],
+      "group_title": "Opgave 4  Zorgen om bezorgen",
+      "intro_text": "Een tevredenheidsonderzoek wijst uit dat de klanten ook voor Rapservice\nkiezen vanwege het meest fijnmazige bezorgnetwerk en de beste kwaliteit\nvan bezorgen. De NCA toont zich hierdoor extra bezorgd over de\ndominante positie van Rapservice op deze markt.",
+      "question_text": "Verklaar deze bezorgdheid van de NCA. Maak hierbij gebruik van\nfragment 1.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste verklaring is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste verklaring is:\nAls de klanten de kwaliteit van Rapservice beter vinden, zullen ze ook een\nhogere betalingsbereidheid / een voorkeur hebben om bezorgingen door\nRapservice te laten doen. De snelle groei van de markt kan daardoor meer\nten goede komen aan Rapservice, waardoor de mate van concurrentie zal\nverminderen.\nVraag Antwoord Scores\nOpgave 5 Rentebeleid geeft onvoldoende wind in de zeilen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2019-2-q19",
+      "exam_id": "vwo-economie-2019-2",
+      "question_number": 19,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Conjunctuur",
+        "Werkloosheid"
+      ],
+      "group_title": "Opgave 5  Rentebeleid geeft onvoldoende wind in de zeilen",
+      "intro_text": "Tijdens de recessie in de jaren 2008 – 2010 steeg de werkloosheid in een\nland tot 8% van de beroepsbevolking en daalde de inflatie tot 0,2%. Zowel\nde Rijksoverheid als de Centrale Bank (CB) streefden naar een stabiele\ninflatie van 2% per jaar. De CB verlaagde daartoe de rente voor leningen\naan de banken tot 0%. Mede hierdoor nam de groei van het bruto\nbinnenlands product (bbp) weer toe en kon in 2017 gesproken worden van\nhoogconjunctuur, met een forse daling van de werkloosheid. De inflatie\nbleef echter ruim beneden het gewenste percentage.",
+      "question_text": "Leg uit dat een renteverlaging door de CB kan leiden tot toename van de\ninflatie. Maak hierbij een onderscheid tussen bestedingsinflatie en\nloonkosteninflatie.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een renteverlaging kan leiden tot afname van de besparingen / tot toename van kredietverstrekking, waardoor de bestedingen toenemen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit kan leiden tot toename van de productie, waardoor overbezetting / benadering productiecapaciteit / krapte op de goederenmarkt kan ontstaan, wat leidt tot toename van de bestedingsinflatie",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De toename van de productie kan leiden tot een toename van de vraag naar arbeid en van de lonen (sterker dan de stijging van de arbeidsproductiviteit). Bedrijven kunnen de stijging van de loonkosten (per product) doorberekenen in de verkoopprijzen, wat leidt tot toename van de loonkosteninflatie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste verklaring is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2019-2-q20",
+      "exam_id": "vwo-economie-2019-2",
+      "question_number": 20,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Vraag",
+        "Aanbod"
+      ],
+      "group_title": "Opgave 5  Rentebeleid geeft onvoldoende wind in de zeilen",
+      "intro_text": "Een econoom merkte op: “Het achterblijven van de inflatie kan een gevolg\nzijn geweest van technologische ontwikkelingen. Ook het feit dat de\ninternationale handel de afgelopen tien jaar belangrijker is geworden voor\ndit land kan de binnenlandse inflatie hebben afgeremd.”",
+      "question_text": "Verklaar via de arbeidsmarkt dat technologische ontwikkelingen kunnen\nhebben bijgedragen aan het laag blijven van de inflatie.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste verklaring zijn:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste verklaring zijn:\n− Door technologische ontwikkelingen kan de stijging van de\narbeidsproductiviteit groter zijn dan de loonstijging. Op grond van\nkostenoverwegingen bestaat er nu geen aanleiding voor bedrijven om\nde prijzen te verhogen (aangezien de loonkosten per product dalen).\n− Als gevolg van kapitaalintensievere productie (bijvoorbeeld robotica)\nkan de vraag naar arbeid dalen ten opzichte van het aanbod, waardoor\neen neerwaartse druk op de lonen ontstaat / een hogere werkloosheid\nontstaat. De neerwaartse druk op de lonen / hogere werkloosheid leidt\ntot lagere loonkosten of tot minder bestedingen, wat een neerwaarts\neffect heeft op het prijspeil.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2019-2-q21",
+      "exam_id": "vwo-economie-2019-2",
+      "question_number": 21,
+      "subject": "Economie",
+      "topic": "Geld, Banken & Inflatie",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Inflatie",
+        "Rente"
+      ],
+      "group_title": "Opgave 5  Rentebeleid geeft onvoldoende wind in de zeilen",
+      "intro_text": null,
+      "question_text": "Verklaar de opmerking van de econoom over de invloed van de\ninternationale handel op het laag blijven van de inflatie in het land.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste verklaring zijn:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste verklaring zijn:\n− Binnenlandse aanbieders die te maken hebben met concurrentie uit het\nbuitenland kunnen zich extra hebben ingezet om door\nkostenbesparingen hun prijzen laag te houden, wat bijdroeg aan het\nlaag blijven van de inflatie.\n− Binnenlandse aanbieders kunnen zijn weggeconcurreerd door\nefficiënter producerende buitenlandse concurrenten, wat een\nneerwaarts effect heeft gehad op het prijsniveau.\n− Binnenlandse aanbieders kunnen meer grondstoffen of halffabricaten\ninkopen uit het buitenland om de kosten te drukken, met een\nneerwaarts effect op het prijsniveau als gevolg.\n− Door de toegenomen handel maken geïmporteerde producten een\ngroter deel uit van het pakket consumptiegoederen waar de\nconsumentenprijsindex/het inflatiecijfer op gebaseerd is (ervan\nuitgaande dat de prijs van geïmporteerde goederen stabiel is).\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2019-2-q22",
+      "exam_id": "vwo-economie-2019-2",
+      "question_number": 22,
+      "subject": "Economie",
+      "topic": "Geld, Banken & Inflatie",
+      "subtopics": [
+        "Inflatie",
+        "Rente"
+      ],
+      "group_title": "Opgave 5  Rentebeleid geeft onvoldoende wind in de zeilen",
+      "intro_text": "Om de inflatie te verhogen, kan de CB het rente-instrument als gevolg van\nde zero lower bound niet meer verder naar beneden aanpassen.\nDe econoom stelt:\na “Via stimulerend begrotingsbeleid heeft de rijksoverheid nog wel de\nmogelijkheid om de inflatiedoelstelling te bereiken.\nb Gezien de huidige rentestand én de verwachte inverdieneffecten van\nstimulerend begrotingsbeleid zal het laten ontstaan van een\noverheidstekort slechts in geringe mate ten koste gaan van de ruimte\nvoor overheidsbestedingen in de toekomst.”",
+      "question_text": "Licht beide stellingen van de econoom toe.\nOpgave 6 Gedeelde vreugd ...",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Verhoging van de overheidsuitgaven / verlaging van de belastingen kan leiden tot een toename van de bestedingen, waarmee de inflatiedoelstelling alsnog kan worden bereikt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dankzij toename van de bestedingen / van economische bedrijvigheid kan de overheid in komende jaren hogere belastingontvangsten / lagere uitgaven voor de sociale zekerheid tegemoet zien",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Bij een overheidstekort zal de overheid moeten lenen. Door de lage rente zullen de rentelasten over deze leningen in de toekomst laag zijn, zodat deze in mindere mate andere uitgaven zullen verdringen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste toelichting is:\nOpgave 6 Gedeelde vreugd …",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2019-2-q23",
+      "exam_id": "vwo-economie-2019-2",
+      "question_number": 23,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Berekenen",
+        "Economische groei",
+        "Belasting"
+      ],
+      "group_title": "Opgave 5  Rentebeleid geeft onvoldoende wind in de zeilen",
+      "intro_text": "In een ontwikkelingsland is de inkomensverdeling in de laatste jaren\nschever geworden. De minister van economische zaken wijt dit onder\nmeer aan de vertraging van de economische groei in deze periode. Hij\nverwacht dat een herverdeling van hoge inkomens naar lage inkomens via\nbelastingen, subsidies en uitkeringen zal leiden tot extra economische\ngroei en hij laat een voorstel doorrekenen door het Planbureau (PB).\nZonder de herverdeling is de verwachte groei van het bbp 1,1% per jaar.\nDan zou na vijf jaar het bbp 5,62% hoger liggen. Het PB schat dat de\nvoorgestelde herverdeling ertoe zal leiden dat de groei van het bbp in elk\nvan de volgende jaren structureel 0,78 procentpunt hoger zal zijn.",
+      "question_text": "Bereken op basis van de schatting hoeveel procent het bbp, in geval van\nde herverdeling, na vijf jaar hoger zal zijn dan bij ongewijzigd beleid.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste berekening is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\nDe groei van het bbp wordt 1,1 + 0,78 = 1,88% per jaar\n1,01885 = 1,0976\n1,0976\n1,0562 = 1,039\nHet bbp zal met de extra herverdeling na vijf jaar 3,9% hoger worden.\nOpmerking\nVoor een andere juiste wijze van afronden kunnen ook scorepunten\nworden toegekend.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2019-2-q24",
+      "exam_id": "vwo-economie-2019-2",
+      "question_number": 24,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Argumentatie & Redeneren",
+        "Economische groei",
+        "Productiecapaciteit"
+      ],
+      "group_title": "Opgave 5  Rentebeleid geeft onvoldoende wind in de zeilen",
+      "intro_text": "Het PB betoogt dat verkleining van de inkomensongelijkheid de\neconomische groei extra kan stimuleren:\na Door een herverdeling van de inkomens kan via de vraagzijde van de\ngoederenmarkt een toename van de economische groei tot stand\nkomen.\nb Toename van het inkomen in de armste gezinnen kan ertoe leiden dat\nkinderen opleidingskansen die ze anders hadden gemist, nu wel\nkunnen benutten.\nc Dit draagt bij aan een hoger opleidingsniveau van de bevolking,\nwaardoor de toekomstige groei van het bbp kan toenemen.\nEen oppositiepartij betoogt juist dat meer inkomensongelijkheid de\neconomische groei kan stimuleren:\nI. Doordat mensen met hogere inkomens relatief minder van hun\ninkomen consumeren dan mensen met lagere inkomens, kan een\ntoenemende ongelijkheid van de inkomensverdeling via de werking\nvan de vermogensmarkt leiden tot een grotere productiecapaciteit.\nII. Beloningsverschillen die gekoppeld zijn aan de arbeidsproductiviteit\nbevorderen de economische groei.",
+      "question_text": "Leg argument a uit.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste uitleg is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:\nHerverdeling van de inkomens zal leiden tot een toename van het inkomen\nvan de laagste inkomens. Zij besteden een relatief groter gedeelte van hun\ninkomen dan de hoge inkomens. Dit zal leiden tot een toename van de\nconsumptie bij de lagere inkomensgroepen zonder dat de consumptie van\nde hogere inkomensgroepen noemenswaardig zal afnemen. De\nbestedingen in het land zullen dan toenemen (hetgeen leidt tot meer\neconomische groei).",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2019-2-q25",
+      "exam_id": "vwo-economie-2019-2",
+      "question_number": 25,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Argumentatie & Redeneren",
+        "Vraag"
+      ],
+      "group_title": "Opgave 5  Rentebeleid geeft onvoldoende wind in de zeilen",
+      "intro_text": null,
+      "question_text": "Leg argument c uit.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een hoger opleidingsniveau betekent dat arbeiders een hogere arbeidsproductiviteit hebben",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "en daardoor een hoger inkomen hebben, wat ten goede komt aan de toekomstige groei van het bbp",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:\nVraag Vraag Antwoord Antwoord Scores Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2019-2-q26",
+      "exam_id": "vwo-economie-2019-2",
+      "question_number": 26,
+      "subject": "Economie",
+      "topic": "Geld, Banken & Inflatie",
+      "subtopics": [
+        "Argumentatie & Redeneren",
+        "Rente"
+      ],
+      "group_title": "Opgave 5  Rentebeleid geeft onvoldoende wind in de zeilen",
+      "intro_text": null,
+      "question_text": "Leg argument I uit.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Bij sterkere ongelijkheid zal het aanbod op de vermogensmarkt stijgen (doordat mensen met hogere inkomens een groter deel van hun inkomens sparen / beleggen dan mensen met een lager inkomen) met verlaging van de rente als gevolg",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit kan leiden tot toename van de investeringen en daarmee ook van de productiecapaciteit",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:\nOpmerking\nHet tweede scorepunt kan alleen worden toegekend als een juiste uitleg is\ngegeven voor het eerste scorepunt.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2019-2-q27",
+      "exam_id": "vwo-economie-2019-2",
+      "question_number": 27,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Argumentatie & Redeneren",
+        "Vraag"
+      ],
+      "group_title": "Opgave 5  Rentebeleid geeft onvoldoende wind in de zeilen",
+      "intro_text": null,
+      "question_text": "Leg bewering II uit.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2019-2/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste uitleg is:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:\nAlleen als beloning is gekoppeld aan productiviteit zullen mensen die een\nhoger inkomen willen, een prikkel hebben om hun productiviteit te\nvergroten door extra scholing / door harder te werken (waardoor de totale\nproductie zal toenemen).\n5 Aanleveren scores\nVerwerk de scores van alle kandidaten per examinator in de applicatie Wolf.\nAccordeer deze gegevens voor Cito uiterlijk op 24 juni.\n6 Bronvermeldingen\nbron voor opgave 1 Rookremmers:\nMaatschappelijke kosten en baten analyse van tabaksontmoediging;\nMaastricht University, RIVM, Trimbos Instituut, 2016\nISBN: 978 94 6159 342 9\nei nde \naanvulling op het correctievoorschrift 2019-2\neconomie vwo\nCentraal examen vwo\nTijdvak 2\nCorrectievoorschrift\nAan de secretarissen van het eindexamen van de scholen voor vwo,\nBij het centraal examen economie vwo:\nOp pagina 5, bij vraag 3, moet het volgende worden toegevoegd:\nEen tweede voorbeeld van een juist antwoord bij de tweede deelscore is:\nIndien de kandidaat de MK zou hebben berekend met (x 100.000), dan komt er de\nvolgende MK-functie uit:\nMK = 2000q + 400.000 + 200.000\nen\nOp pagina 5, bij vraag 3, moet bij de derde deelscore altijd 1 scorepunt worden\ntoegekend, ongeacht of er wel of geen antwoord gegeven is, en ongeacht het gegeven\nantwoord.\nIk verzoek u dit bericht door te geven aan de correctoren economie vwo.\nNamens het College voor Toetsen en Examens,\ndrs. P.J.J. Hendrikse,\nvoorzitter",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q3: bij vraag 3, moet het volgende worden toegevoegd: Een tweede voorbeeld van een juist antwoord bij de tweede deelscore is: Indien de kandidaa",
+    "aanvulling aanvulling.pdf q3: bij vraag 3, moet bij de derde deelscore altijd 1 scorepunt worden toegekend, ongeacht of er wel of geen antwoord gegeven is, en ongeacht he"
+  ]
+}

@@ -1,0 +1,1067 @@
+{
+  "id": "vwo-economie-2023-2",
+  "subject": "Economie",
+  "year": 2023,
+  "period": 2,
+  "title": "VWO Economie 2023 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 1.5,
+  "max_points": 58,
+  "source_url": "https://www.examenblad.nl/2023/vwo/vakken/maatschappijvakken/economie-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-economie-2023-2-q01",
+      "exam_id": "vwo-economie-2023-2",
+      "question_number": 1,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Berekenen",
+        "Bewijzen & Afleiden"
+      ],
+      "group_title": "Opgave 1  Macro-economische ontwikkelingen",
+      "intro_text": "De Ministers van Economische Zaken en Financiën willen van het\nNationaal Bureau voor de Statistiek (NBS) weten hoe de macro-\neconomische ontwikkeling van het land is geweest. Daarom hebben\nonderzoekers van het NBS een drietal onderzoeksvragen geformuleerd:\n1 Heeft de economie van het land in de periode 2000-2019 beter of\nslechter gepresteerd dan de trendmatige groei van de voornaamste\nhandelspartners? Het nationaal inkomen van de handelspartners\ngroeide gemiddeld met 1% per jaar.\n2 Wat is de invloed van de overheid op de conjunctuur geweest?\n3 Hoe kan de structurele groei worden bevorderd?\nDe onderzoekers hebben een macro-economisch kringloopmodel\nontwikkeld (zie figuur 1) voor de jaren 2000 en 2019. In beide\nonderzochte jaren was er sprake van bestedingsevenwicht.\nFiguur 1 Kringloopmodel in 2000 (en 2019 tussen haakjes) in\nmiljarden euro’s\nB = belastingen\nC = particuliere consumptie\nE = export van goederen en diensten\nI = bedrijfsinvesteringen\nM = import van goederen en diensten\nO = overheidsbestedingen\nS = particuliere besparingen\nY = nationaal inkomen\n(vervangingsinvesteringen en afschrijvingen blijven buiten beschouwing)",
+      "question_text": "Laat met een berekening zien dat het nationaal inkomen € 350 miljard\nbedraagt in 2000.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste berekening is:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\nY (in 2000) = C + I + O + E – M\nY = 199 + 28 + 106 + 197 – 180\nY = 350",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2023-2-q02",
+      "exam_id": "vwo-economie-2023-2",
+      "question_number": 2,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Vraag"
+      ],
+      "group_title": "Opgave 1  Macro-economische ontwikkelingen",
+      "intro_text": null,
+      "question_text": "Heeft het land in 2000-2019 beter of slechter dan het beschreven\ntrendmatige gemiddelde van de voornaamste handelspartners\ngepresteerd? Motiveer je keuze met een berekening.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste berekening zijn:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste berekening zijn:\n- Y (in 2019) = C + I + O + E – M\nY = 260 + 46 + 135 + 211 – 202 = 450 miljard\nIndien de economie met gemiddeld 1% per jaar zou zijn gegroeid, zou\nY in 2019 ongeveer 350 x 1,01^19 = 422,84 miljard zijn geweest. De\nprestatie van de economie is dus bovengemiddeld.\n- De procentuele stijging trendmatige groei =\n1,01^19 x 100 – 100 = 20,81%\nDe procentuele stijging van het inkomen =\n(450 – 350) / 350 x 100 = 28,57%\nOmdat 28,57% > 20,81% geldt dat de groei van de economie\nbovengemiddeld was.\nOpmerkingen\n- Wanneer er wordt gerekend met een periode van 20 jaar maximaal 1\nscorepunt toekennen.\n- Wanneer er wordt gerekend met een groei van 19% (19 x 1%)\nmaximaal 1 scorepunt toekennen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2023-2-q03",
+      "exam_id": "vwo-economie-2023-2",
+      "question_number": 3,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Belasting",
+        "Bestedingen"
+      ],
+      "group_title": "Opgave 1  Macro-economische ontwikkelingen",
+      "intro_text": null,
+      "question_text": "Leg aan de hand van het kringloopmodel uit of de overheid in 2019 een\npositieve of negatieve bijdrage heeft geleverd aan het totaal van de\nbestedingen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juist antwoord is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nHet overheidssaldo (B – O) in 2019 is 160 – 135 = € 25 miljard. Dat wil\nzeggen dat de belastingen (die voor vraaguitval zorgen) groter zijn dan de\ntotale overheidsbestedingen, die macro-economisch voor vraag naar\ngoederen zorgen. De overheid heeft dus een negatieve bijdrage geleverd\naan de bestedingen van het land.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2023-2-q04",
+      "exam_id": "vwo-economie-2023-2",
+      "question_number": 4,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Argumentatie & Redeneren",
+        "Conjunctuur"
+      ],
+      "group_title": "Opgave 1  Macro-economische ontwikkelingen",
+      "intro_text": "Het nationaal spaarsaldo is al jaren (sterk) positief. Vanuit het buitenland\nontstaat er kritiek op het structureel positieve nationaal spaarsaldo. De\nonderzoekers beweren daarom: “Het nationaal spaarsaldo en het\noverheidssaldo in 2019 tonen aan dat de overheid begrotingsbeleid kan\nvoeren om het handelsoverschot te beperken. Dit heeft vervolgens\ngevolgen voor de conjunctuur van het eigen land en de buurlanden.”",
+      "question_text": "Leg de bewering van de onderzoekers uit.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het nationaal spaarsaldo en het overheidssaldo zijn positief waardoor de overheid de overheidsuitgaven kan verhogen (zonder dat er een tekort ontstaat). Hierdoor stijgen de bestedingen, waardoor het inkomen toeneemt en daardoor de conjunctuur van het eigen land verbetert",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Door het stijgend inkomen stijgt de consumptie. Hierdoor stijgt de import van het land. Dit betekent voor het buitenland een toename van de export waardoor de conjunctuur van het buitenland (ook) gestimuleerd wordt",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2023-2-q05",
+      "exam_id": "vwo-economie-2023-2",
+      "question_number": 5,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Argumentatie & Redeneren"
+      ],
+      "group_title": "Opgave 1  Macro-economische ontwikkelingen",
+      "intro_text": "De onderzoekers concluderen: “Bij eenzelfde inzet van productiefactoren\nkan door extra investeringen in R&D de structurele groei van de economie\nworden bevorderd.”",
+      "question_text": "Leg de conclusie van de onderzoekers uit. Betrek de totale\nfactorproductiviteit in je antwoord.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Investeringen in R&D verhogen de productiviteit van de aanwezige productiefactoren (zoals kapitaal en arbeid). Hierdoor stijgt de totale factorproductiviteit",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De groei van de factorproductiviteit betekent (bij gelijkblijvende inzet van productiefactoren) dat de productiecapaciteit groeit (en daarmee de structurele groei)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nOpgave 2 Markt voor hoger onderwijs",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2023-2-q06",
+      "exam_id": "vwo-economie-2023-2",
+      "question_number": 6,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "Opgave 2  Markt voor hoger onderwijs",
+      "intro_text": "In een land kunnen studenten zelf hun vervolgopleiding in het hoger\nonderwijs financieren door middel van een lening bij de overheid. Na het\nafronden van de opleiding moet deze worden terugbetaald. De overheid\nheeft een voorwaarde toegevoegd aan het leenstelsel om jongeren aan te\nzetten tot studeren, ondanks de risico’s van lenen. De voorwaarde is dat\nde aflossingsperiode van de opgebouwde studieschuld 35 jaar wordt\n(langer dan de standaard periode voor aflossingen van langlopende\nschulden).",
+      "question_text": "Verklaar hoe de voorwaarde het leenrisico van een student vermindert.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juist antwoord is:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nStudenten kunnen de opgebouwde studieschuld over 35 jaar aflossen,\nzodat ze bij eventuele betalingsproblemen / een lager inkomen de\naflossingen kunnen uitstellen naar later, en het risico van lenen dus lager\nwordt.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2023-2-q07",
+      "exam_id": "vwo-economie-2023-2",
+      "question_number": 7,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Vraag"
+      ],
+      "group_title": "Opgave 2  Markt voor hoger onderwijs",
+      "intro_text": null,
+      "question_text": "Leg uit dat het leenstelsel op termijn een positief effect heeft op de\nconsumptieve bestedingen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juist antwoord is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nDoor het leenstelsel kunnen studenten een vervolgopleiding doen. Door de\nopleiding zal de verdiencapaciteit toenemen waardoor het toekomstig loon\nhoger is. Als de loonstijging groter is dan de aflossings- en\nrenteverplichtingen, kunnen de bestedingen op termijn hoger zijn.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2023-2-q08",
+      "exam_id": "vwo-economie-2023-2",
+      "question_number": 8,
+      "subject": "Economie",
+      "topic": "Geld, Banken & Inflatie",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Rente"
+      ],
+      "group_title": "Opgave 2  Markt voor hoger onderwijs",
+      "intro_text": "Voordat het leenstelsel werd ingevoerd, waren vooral studenten uit\nhuishoudens met een laag inkomen voor de financiering van hun studie\naangewezen op commerciële banken. Vanwege een risico op wanbetaling\nrekenden deze banken een hogere rente voor dit type leningen. Hierdoor\nwerd de vermogensverdeling tussen huishoudens beïnvloed.",
+      "question_text": "Leg uit op welke wijze de vermogensverdeling tussen huishoudens werd\nbeïnvloed in de periode voordat het leenstelsel werd ingevoerd.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2023-2/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Studenten uit huishoudens met relatief lage inkomens moeten lenen, waardoor zij relatief hoge rentelasten hebben na hun opleiding",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hierdoor hebben zij een negatiever vermogen / minder mogelijkheden om vermogen op te bouwen ten opzichte van de studenten uit huishoudens met (relatief) hoge inkomens. Dit vergroot de vermogensongelijkheid",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nOpmerking\nStrikt genomen is het huishouden waar de student uit komt niet hetzelfde\nals zijn/haar toekomstige huishouden. Voor het toekennen van het tweede\nscorepunt is niet van belang of de kandidaat dit onderscheid heeft\ngemaakt.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2023-2-q09",
+      "exam_id": "vwo-economie-2023-2",
+      "question_number": 9,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Tekenen & Construeren"
+      ],
+      "group_title": "Opgave 2  Markt voor hoger onderwijs",
+      "intro_text": "Onderwijsinstellingen in het hoger onderwijs (aanbieders) rekenen\n€ 12.000 per jaar collegegeld. Het hoger onderwijs wordt toegankelijker\nals het collegegeld daalt door bijvoorbeeld een subsidie aan de\naanbieder. Het Plan Bureau (PB) onderzoekt de effecten van een subsidie\nop het collegegeld voor de markt van hoger onderwijs (zie figuur 1).\nFiguur 1 Vraag- en aanbodmodel van hoger onderwijs\nDe subsidie heeft gevolgen voor de doelmatigheid van het hoger\nonderwijs.",
+      "question_text": "Analyseer de gevolgen van de subsidie voor de doelmatigheid. Ga als\nvolgt te werk:\n- Arceer in de uitwerkbijlage (figuur A) het subsidiebedrag van de\noverheid.\n- Arceer in de uitwerkbijlage (figuur B) het verloren surplus dat ontstaat\ndoor de overheidssubsidie.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-economie-2023-2/worksheet-q09.png",
+      "rubric": [
+        {
+          "criterion": "Het juist arceren van de subsidie (figuur A)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het juist arceren van het surplus verlies (figuur B)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste arcering is:\nFiguur A Figuur B\nof voor de eerste deelscore, figuur A:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2023-2-q10",
+      "exam_id": "vwo-economie-2023-2",
+      "question_number": 10,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Subsidie"
+      ],
+      "group_title": "Opgave 2  Markt voor hoger onderwijs",
+      "intro_text": "Het PB stelt: “Bij het hoger onderwijs treedt door de subsidie een positief\nextern effect op waardoor de maatschappelijke (brede) welvaart stijgt.”",
+      "question_text": "Leg de stelling van het PB uit.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Doordat meer studenten hoger onderwijs genieten, stijgt de productiviteit / worden betere goederen en diensten ontwikkeld",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Deze opbrengsten zijn niet in de prijs van onderwijs inbegrepen / zijn niet voor de student zelf, maar komen ten goede van de maatschappij (en dus stijgt de maatschappelijke brede welvaart)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\nof\n- Een hogere opleiding kan leiden tot meer inzichten in het verbeteren\nvan het milieu / de eigen gezondheid, zodat milieuvervuiling vermindert\n/ zorgkosten dalen 1\n- Deze opbrengsten zijn niet in de prijs van onderwijs inbegrepen / zijn\nniet voor de student zelf, maar komen ten goede aan de maatschappij\n(en dus stijgt de maatschappelijke brede welvaart) 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2023-2-q11",
+      "exam_id": "vwo-economie-2023-2",
+      "question_number": 11,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Subsidie"
+      ],
+      "group_title": "Opgave 2  Markt voor hoger onderwijs",
+      "intro_text": null,
+      "question_text": "Leg uit dat er inverdieneffecten optreden door de subsidie op het\ncollegegeld.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Door de subsidie stijgen de overheidsbestedingen. Door deze bestedingen zullen studenten kunnen studeren en later een (goed) betaalde baan kunnen krijgen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Later zullen de studenten hierdoor (meer) belasting gaan betalen, waardoor de overheid extra belastingontvangsten heeft",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nOpgave 3 Kostenpost",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2023-2-q12",
+      "exam_id": "vwo-economie-2023-2",
+      "question_number": 12,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Bewijzen & Afleiden"
+      ],
+      "group_title": "Opgave 3  Kostenpost",
+      "intro_text": "De overheid van een land vindt het belangrijk dat brievenpost dagelijks\nwordt bezorgd tegen een voor iedereen betaalbare prijs en heeft PostNV\neen tijdelijk wettelijk monopolie gegeven. PostNV streeft naar maximale\ntotale winst. De winstgevendheid van brievenpost komt onder druk te\nstaan, omdat gezinnen en bedrijven brievenpost steeds vaker vervangen\ndoor e-mail en andere digitale communicatievormen.\nBureau Economisch Onderzoek (BEO) onderzoekt de markt van\nbrievenpost en de effecten van de afgenomen vraag naar brievenpost.\nDaartoe hanteert het BEO onderstaand model.\nQv0 = - 500P + 1.225\nQv1 = - 500P + 1.125\nTK = 0,66Q + 300\nwaarbij:\nQv0 = aantal bezorgde brieven in miljoenen in de uitgangssituatie\nQv1 = aantal bezorgde brieven in miljoenen bij afgenomen behoefte\nTK = totale kosten in miljoenen euro’s\nP = prijs per brief in euro’s\nIn de uitgangssituatie worden er 447,5 miljoen brieven bezorgd. BEO\nrekent in het model met een prijs van € 1,56 (afgerond).",
+      "question_text": "Toon met een berekening aan dat de vraag naar brievenpost in de\nuitgangssituatie prijselastisch is. Ga daarbij uit van een tariefsverlaging\nvan 10%.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(Bij een prijs van € 1,56 is Qv0 = 447,5 miljoen ) Bij een prijs van € 1,40 (0,90 x 1,56) geldt Qv0 = 525 miljoen %ΔQv = (525 – 447,5) / 447,5 x 100% = +17,32%",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Ev = %ΔQv / %ΔP  17,32% / - 10% = - 1,7 De elasticiteit is kleiner dan - 1, dus is het prijselastisch",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\nOpmerking\nWanneer de kandidaat rekent met een nieuwe onafgeronde prijs van\n€ 1,404 ook de scorepunten toekennen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2023-2-q13",
+      "exam_id": "vwo-economie-2023-2",
+      "question_number": 13,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Bewijzen & Afleiden"
+      ],
+      "group_title": "Opgave 3  Kostenpost",
+      "intro_text": "PostNV streeft naar maximale winst, maar aandeelhouders willen daarbij\ndat de winst per product minstens 10% van de gemiddelde totale kosten\nis.",
+      "question_text": "Toon met een berekening aan dat de winst per product in de nieuwe\nsituatie lager is dan 10% van de gemiddelde totale kosten (GTK).",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Van Qv naar GO: Qv1 = - 500P + 1.125  GO (=P) = - 0,002Q + 2,25 TO = GO x Q = - 0,002Q² + 2,25Q MO = - 0,004Q + 2,25",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "MK = 0,66 Maximale winst bij MO = MK  0,66 = - 0,004Q + 2,25 Q = 397,50 miljoen brieven",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "GO = - 0,002 x 397,50 + 2,25 = 1,46 (afgerond) GTK = 0,66 + (300 / 397,50) = 1,41 (afgerond) (1,46 – 1,41) / 1,41 x 100 = 3,55% (De winst per product is lager dan 10% van de GTK)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\nOpmerking\nWanneer de kandidaat rekent met een nieuwe onafgeronde prijs van\n€ 1,455 ook de scorepunten toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2023-2-q14",
+      "exam_id": "vwo-economie-2023-2",
+      "question_number": 14,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "Opgave 3  Kostenpost",
+      "intro_text": "Econoom Van Gorkum reageert: “Uit marktonderzoek blijkt dat in de\nnieuwe situatie, consumenten en bedrijven prijselastisch reageren bij een\nverhoging van het posttarief en prijsinelastisch bij een verlaging van het\ntarief.”",
+      "question_text": "Leg uit of het mogelijk is om de omzet te verhogen door een aanpassing\nvan het posttarief.\nFiguur 1 Indexcijfers afzet en omzet van PostNV op de\nbrievenpostmarkt (2010 = 100)",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2023-2/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Consumenten en bedrijven reageren prijselastisch bij een verhoging van het posttarief (en stappen dus sneller over naar digitale communicatiemiddelen). Dit betekent dat de procentuele verandering van de vraag groter is dan de procentuele tariefstijging, waardoor de omzet daalt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Consumenten en bedrijven reageren prijsinelastisch bij een verlaging van het posttarief (omdat ze eenmaal gewend zijn aan digitale communicatiemiddelen). Dit betekent dat een tariefverlaging tot een lagere procentuele stijging van de vraag leidt, waardoor de omzet daalt (beide opties leiden tot een lagere omzet)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2023-2-q15",
+      "exam_id": "vwo-economie-2023-2",
+      "question_number": 15,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Vraag",
+        "Subsidie"
+      ],
+      "group_title": "Opgave 3  Kostenpost",
+      "intro_text": "Figuur 2 Indexcijfers afzet en omzet van PostNV op de\npakketbezorgingsmarkt (2012 = 100)\nNaast brievenpost is PostNV ook actief in pakketbezorging waar PostNV\neen grote speler is. Het is daarom mogelijk dat PostNV aan kruissubsidie\nheeft gedaan om de concurrentiepositie op de markt van pakketbezorging\nte versterken. Kruissubsidie betekent dat PostNV brievenpost relatief\nduurder maakt om pakketpost relatief goedkoper te maken om zo beter te\nkunnen concurreren op de markt van pakketpost.",
+      "question_text": "Leg op basis van figuur 1 en 2 uit hoe er kan worden afgeleid dat er\nsprake kan zijn geweest van kruissubsidie.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2023-2/fig-p07-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juist antwoord is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nUit figuur 1 blijkt dat de omzet procentueel minder is gedaald dan de afzet.\nDat betekent dat de brievenpost duurder is geworden. Uit figuur 2 blijkt dat\nde afzet van pakketpost procentueel meer is gestegen dan de omzet. Dat\nbetekent dat pakketpost relatief goedkoper is geworden. Dan zou er sprake\nkunnen zijn geweest van kruissubsidie.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2023-2-q16",
+      "exam_id": "vwo-economie-2023-2",
+      "question_number": 16,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "Opgave 3  Kostenpost",
+      "intro_text": "Tussen de overheid en PostNV is er sprake van een principaal-agent\nprobleem. De mededingingsautoriteit is daarom door de overheid\naangesteld als toezichthouder.",
+      "question_text": "Beschrijf het principaal-agent probleem tussen PostNV en de overheid én\nleg uit hoe toezicht van de mededingingsautoriteit dit kan verminderen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De overheid is de principaal en PostNV is de agent. De overheid wil een zo goed mogelijke postbezorging tegen een voor iedereen betaalbare prijs terwijl PostNV streeft naar totale maximale winst / brievenpost relatief duurder maakt via kruissubsidie",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De overheid heeft onvoldoende informatie om zeker te weten dat PostNV handelt naar het belang van de overheid",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het toezicht op PostNV vermindert de asymmetrische informatie waardoor de tegenstelling van belangen wordt verminderd",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nOpgave 4 Doelbewust depreciëren",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2023-2-q17",
+      "exam_id": "vwo-economie-2023-2",
+      "question_number": 17,
+      "subject": "Economie",
+      "topic": "Geld, Banken & Inflatie",
+      "subtopics": [
+        "Berekenen",
+        "Rente",
+        "Centrale bank"
+      ],
+      "group_title": "Opgave 4  Doelbewust depreciëren",
+      "intro_text": "De Japanse Centrale Bank (JCB) heeft een duaal mandaat. Dit heeft\ngeleid tot ruim monetair beleid: het rentepercentage waarvoor Japanse\nbanken geld lenen bij de JCB is op 1 januari 2020 verlaagd van 0,35%\nnaar 0,1%.\nHet beleid leidde tot een scherpe daling van de waarde van de yen ten\nopzichte van andere valuta. De Japanse yen is met 20% gedeprecieerd\nten opzichte van de dollar tot een waarde van 0,00793 Amerikaanse\ndollar.",
+      "question_text": "Bereken de wisselkoers van de dollar in yen voor de depreciatie.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "¥ 1 = $ 0,00793 (0,00793 / 80) x 100  ¥ 1 = $ 0,0099125",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "¥ 1 / 0,0099125  $ 1 = ¥ 100,88",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2023-2-q18",
+      "exam_id": "vwo-economie-2023-2",
+      "question_number": 18,
+      "subject": "Economie",
+      "topic": "Internationale Handel & Wisselkoersen",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Wisselkoers",
+        "Depreciatie"
+      ],
+      "group_title": "Opgave 4  Doelbewust depreciëren",
+      "intro_text": null,
+      "question_text": "Leg uit hoe het rentebeleid van de JCB leidt tot een depreciatie van de\nyen ten opzichte van de dollar.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een verlaging van de rente betekent dat buitenlandse beleggers minder geïnteresseerd zullen zijn in het sparen / beleggen in Japan",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hierdoor daalt de vraag naar de Japanse yen en volgt een daling van de wisselkoers van de Japanse yen in dollars",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\nof\n- Een verlaging van de rente betekent dat binnenlandse spaarders\ngeïnteresseerd zullen zijn in het sparen / beleggen in het buitenland 1\n- Hierdoor stijgt het aanbod van de Japanse yen en volgt een daling van\nde wisselkoers van de Japanse yen in dollars 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2023-2-q19",
+      "exam_id": "vwo-economie-2023-2",
+      "question_number": 19,
+      "subject": "Economie",
+      "topic": "Internationale Handel & Wisselkoersen",
+      "subtopics": [
+        "Depreciatie",
+        "Export"
+      ],
+      "group_title": "Opgave 4  Doelbewust depreciëren",
+      "intro_text": "De depreciatie van de yen heeft gevolgen voor de koopkracht van\nAmerikaanse huishoudens. Een woordvoerder van de FED stelt dat de\nhogere waarde van de dollar ten opzichte van de yen op termijn een\npositief effect heeft op het reële inkomen van het gemiddelde\nAmerikaanse huishouden.",
+      "question_text": "Leg de stelling van de woordvoerder uit.\nFiguur 1 toont een model. Hierin heeft het monetair beleid van de JCB en\nde FED via de valutamarkt een sterke invloed op de onderlinge\nexportopbrengsten.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juist antwoord is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nDe hogere koers van de dollar betekent dat buitenlandse goederen\ngoedkoper worden ingekocht. Als deze lagere inkoopprijzen worden\ndoorberekend in de verkoopprijzen, kunnen Amerikaanse huishoudens met\nhun inkomen meer goederen kopen (en dus stijgt de koopkracht).\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2023-2-q20",
+      "exam_id": "vwo-economie-2023-2",
+      "question_number": 20,
+      "subject": "Economie",
+      "topic": "Internationale Handel & Wisselkoersen",
+      "subtopics": [
+        "Evenwicht & Reactiesnelheid",
+        "Wisselkoers",
+        "Export"
+      ],
+      "group_title": "Opgave 4  Doelbewust depreciëren",
+      "intro_text": "Figuur 1 Exportopbrengsten Japan en VS\n- De getallen betreffen uitsluitend de onderlinge exportopbrengst van\nJapan en de VS in de eigen valuta, uitgedrukt in afgeronde gehele\nindexcijfers (de huidige situatie is gelijk aan “ongewijzigd beleid;\nongewijzigd beleid”).\n- De exportprijs wordt uitsluitend bepaald door de hoogte van de\nwisselkoers. Andere factoren die invloed hebben op de exportprijs\nworden constant verondersteld.\nUit het model kunnen de volgende conclusies worden getrokken:\ni. Het model heeft een Nash-evenwicht.\nii. Dit Nash-evenwicht zal gevolgen hebben voor het binnenlands prijspeil\nvan zowel de VS als Japan (die beide in een hoogconjunctuur verkeren)\nwaardoor de internationale concurrentiepositie kan verslechteren.",
+      "question_text": "Leg de conclusies uit en gebruik getallen uit de spelboom voor het\naantonen van het Nash-evenwicht.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2023-2/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Als de JCB kiest voor ongewijzigd beleid, zal de FED kiezen voor ruim monetair beleid want 104 > 100. Als de JCB kiest voor ruim monetair beleid zal de FED kiezen voor ruim monetair beleid want 100 > 62,5. De JCB zal daarom ook ruim monetair beleid voeren want 100 > 75. Het Nash-evenwicht is dus beide ruim beleid (100, 100)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beide verlagen de rente. Hierdoor stijgen de binnenlandse bestedingen in beide landen waardoor (gegeven de hoogconjunctuur) de (bestedings)inflatie stijgt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Omdat het binnenlands prijspeil stijgt (ten opzichte van het buitenlands prijspeil) zal de internationale concurrentiepositie van beide landen verslechteren",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nOpgave 5 Vertrouwen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2023-2-q21",
+      "exam_id": "vwo-economie-2023-2",
+      "question_number": 21,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Keynes",
+        "Bestedingen"
+      ],
+      "group_title": "Opgave 5  Vertrouwen",
+      "intro_text": "De afgelopen maanden is in een land onder invloed van maatschappelijke\nonrust het consumenten- en producentenvertrouwen sterk gedaald,\nwaardoor de consumptie en de investeringen zijn gedaald.\nEconoom Ana Valderrama onderzoekt de macro-economische\nontwikkelingen met behulp van het Keynesiaans kruis en het IS-MB-GA\nmodel. Figuur 1 toont de uitgangssituatie voor de daling van het\nvertrouwen waarbij Y0 gelijk is aan de potentiële productie. De daling van\nde bestedingen is alleen nog in het Keynesiaans kruis weergegeven.\nFiguur 1 Keynesiaans kruis en IS-MB-GA model\nHet Keynesiaans kruis toont aan dat het inkomen sterker daalt dan de\nautonome bestedingen.",
+      "question_text": "Leg uit dat het inkomen sterker daalt dan de autonome bestedingen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juist antwoord is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nDoor het lagere producenten-/consumentenvertrouwen dalen de autonome\ninvesteringen / consumptie. Dit leidt tot een lagere effectieve vraag, en\ndaarmee tot een lager inkomen. Door het lagere inkomen daalt de\nconsumptie / vraag verder (multiplierwerking). Hierdoor ontstaat een nog\nlager inkomen (dat meer is gedaald dan de autonome bestedingen).",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2023-2-q22",
+      "exam_id": "vwo-economie-2023-2",
+      "question_number": 22,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Vraag"
+      ],
+      "group_title": "Opgave 5  Vertrouwen",
+      "intro_text": "Vanuit het Keynesiaans kruis blijkt dat in het IS-MB-GA diagram een\nnegatieve output gap ontstaat. De GA-curve toont daarbij aan dat de\nproductie daalt.",
+      "question_text": "Leg aan de hand van de GA-curve uit dat de productie door de schok\ndaalt.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Door de daling van het inkomen daalt de inflatie. Door de lagere inflatie (dan verwacht) zijn de reële productiekosten gestegen, omdat lonen en inkoopprijzen nog vastliggen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Door de hogere reële productiekosten wordt produceren duurder / dalen de winstmarges, waardoor de productie daalt",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2023-2-q23",
+      "exam_id": "vwo-economie-2023-2",
+      "question_number": 23,
+      "subject": "Economie",
+      "topic": "Geld, Banken & Inflatie",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Evenwicht & Reactiesnelheid"
+      ],
+      "group_title": "Opgave 5  Vertrouwen",
+      "intro_text": "Econoom Valderrama stelt: “Ik neem aan dat de centrale bank de\nbeleidsrente aanpast aan de verwachte inflatie en dat ze effectief de rente\nmet één stap aanpassen zodanig dat deze de economie op een output\ngap van nul brengt.”",
+      "question_text": "Teken in de uitwerkbijlage (figuur C) de nieuwe IS-curve (IS1), MB-curve\n(MB1) en GA-curve (GA1) bij het nieuwe evenwicht.\nNoteer op de relevante assen in het tweede en/of derde diagram het\nnieuwe inkomen (Y*), rente (r1) en de inflatie (π1).",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-economie-2023-2/worksheet-q23.png",
+      "rubric": [
+        {
+          "criterion": "Verschuiving GA-curve omlaag met exact het verschil tussen de inflatie π0 en de lagere inflatie door de schok π1. Op de nieuwe GA-curve komt er bij het nieuwe inkomen (Y0= Y*) een nieuwe inflatie tot stand op basis van de lagere inflatieverwachtingen: π1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Verschuiving IS curve naar links en MB curve omlaag, waarbij snijpunt IS1=MB1 bij Y0= Y*",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2023-2-q24",
+      "exam_id": "vwo-economie-2023-2",
+      "question_number": 24,
+      "subject": "Economie",
+      "topic": "Geld, Banken & Inflatie",
+      "subtopics": [
+        "Evenwicht & Reactiesnelheid",
+        "Inflatie",
+        "Rente"
+      ],
+      "group_title": "Opgave 5  Vertrouwen",
+      "intro_text": "Valderrama stelt dat het aanpassingsmechanisme van de economie wordt\nbepaald door de economische visie van de centrale bank.",
+      "question_text": "Leg het verschil uit tussen de monetaristen en de Keynesianen met\nbetrekking tot het aanpassingsmechanisme naar het nieuwe evenwicht.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juist antwoord is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nKeynesianen stellen dat monetair beleid zwak is en zullen de rente weinig\nverlagen bij een lagere inflatie. De monetaristen verschuiven de MB-curve\nsterker bij een verandering van de inflatie, waardoor bij een\nmonetaristische visie de economie sneller terugkeert naar het oude\nevenwicht / de potentiële productie dan bij de Keynesianen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2023-2-q25",
+      "exam_id": "vwo-economie-2023-2",
+      "question_number": 25,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Evenwicht & Reactiesnelheid"
+      ],
+      "group_title": "Opgave 5  Vertrouwen",
+      "intro_text": "Econoom Valderrama stelt: “De mate van onzekerheid en de trage\ntransitie van de economie vloeien voort uit cao’s met een lange looptijd. Ik\npleit daarom voor cao’s met een kortere looptijd, waardoor de GA-curve\nsteiler wordt en de economie sneller naar het nieuwe evenwicht gaat.”",
+      "question_text": "Leg het pleidooi van de econoom uit.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Als deze (loon- en inkoop)contracten vaker worden heronderhandeld, passen de prijzen zich sneller aan (aan de inflatie), en veranderen de reële productiekosten minder bij een hogere/lagere inflatie",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De helling van de GA-curve (Δπ/ΔY) wordt groter / de GA-curve wordt steiler. Hierdoor zal de productie minder reageren op een verandering van de inflatie waardoor de economie sneller in het evenwicht komt",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nOpgave 6 De woningmarkt in de knel",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2023-2-q26",
+      "exam_id": "vwo-economie-2023-2",
+      "question_number": 26,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Binas / Gegevens opzoeken"
+      ],
+      "group_title": "Opgave 6  De woningmarkt in de knel",
+      "intro_text": "In de gemeente Reder is er sprake van een enorme krapte op de\nwoningmarkt, bijvoorbeeld bij de deelmarkt sociale huurwoningen. Sociale\nhuurwoningen zijn woningen die aangeboden worden aan de lagere\ninkomensgroepen. Daarbij geldt een maximumhuur (door de gemeente\ningesteld) van € 850 per maand. Woningbouwvereniging VastWonen is de\nenige aanbieder van sociale huurwoningen in de gemeente Reder.\nVastWonen is genoodzaakt om met wachtlijsten te werken voor deze\nhuurwoningen. Econoom Mark Knopper onderzoekt de woningmarkt in\nReder en neemt aan dat sociale huurwoningen homogene goederen zijn.\nTabel 1 Huidige financiële gegevens VastWonen\nmaximumhuur € 850 per woning per maand\nwoningvoorraad 6.800 woningen\ntotale kosten (per maand) in euro’s TK = 450Q + 1.400.000\ngemiddelde huuropbrengst per GO = - 0,125Q + 2.150\nwoning per maand in euro’s\nQ aantal sociale huurwoningen",
+      "question_text": "Bereken hoeveel huishoudens op de wachtlijst staan.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2023-2/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste berekening is:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\nHuidige vraag: 850 = - 0,125Q + 2.150  Q = 10.400\ncapaciteitstekort / vraagoverschot: 10.400 – 6.800 = 3.600\nEr staan dus 3.600 huishoudens op de wachtlijst.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2023-2-q27",
+      "exam_id": "vwo-economie-2023-2",
+      "question_number": 27,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Opgave 6  De woningmarkt in de knel",
+      "intro_text": "VastWonen stelt dat bij afschaffing van de maximumhuur, de wachtlijst\nverdwijnt als VastWonen maximale omzet als doelstelling hanteert.",
+      "question_text": "Toon met een berekening aan of de stelling juist is.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2023-2/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "GO = - 0,125Q + 2.150 TO = - 0,125Q² + 2.150Q MO = - 0,25Q + 2.150",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "MO = 0 - 0,25Q + 2.150 = 0 Q = 8.600 Bij een huur die de omzet maximaliseert (bij GO = - 0,125 x 8.600 + 2.150= € 1.075) geldt dat de vraag groter is dan de capaciteit. De stelling is daarom niet juist",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2023-2-q28",
+      "exam_id": "vwo-economie-2023-2",
+      "question_number": 28,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Binas / Gegevens opzoeken",
+        "Vraag",
+        "Aanbod"
+      ],
+      "group_title": "Opgave 6  De woningmarkt in de knel",
+      "intro_text": "De gemeente houdt vast aan de maximumhuur. Om de krapte aan te\npakken wil de directeur van VastWonen oude kantoorpanden opkopen van\nde gemeente en deze ombouwen tot sociale huurwoningen. De aankoop-\nen verbouwingsplannen moeten worden gefinancierd door middel van\nhypothecaire leningen (lening met onderpand).\nEconoom Knopper vindt het een goed plan en onderbouwt het als volgt:\n“De huidige lage hypotheekrente in combinatie met de huidige situatie op\nde sociale huurwoningmarkt zorgen voor een laag risico voor VastWonen,\nwaardoor de schulden voor de woningbouwvereniging geen financieel\nprobleem vormen.”",
+      "question_text": "Leg de onderbouwing van econoom Knopper uit.\nIn de gemeente Reder zijn er naast sociale huurwoningen ook particuliere\nhuurwoningen. Een particuliere huurwoning is een woning in de vrije\nsector (zonder overheidsregulering) en de huur wordt bepaald door vraag\nen aanbod. Ook deze markt wordt krapper (zie tabel 2).",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Door de lage hypotheekrente zijn de rentekosten nu laag en door het grote tekort aan woningen / de grote vraag naar woningen verwacht men stabiele huurinkomsten",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hierdoor is het risico op een verlies / niet afbetalen van de schuld laag",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2023-2-q29",
+      "exam_id": "vwo-economie-2023-2",
+      "question_number": 29,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Binas / Gegevens opzoeken"
+      ],
+      "group_title": "Opgave 6  De woningmarkt in de knel",
+      "intro_text": "Tabel 2 Gegevens particuliere huurwoningen in Reder\nOntwikkeling ten opzichte van\njaar eerder\naantal vrijgekomen huurwoningen - 9,9%\ngemiddelde huur +6%\nhoogte van de middeninkomens +3%\nUit onderzoek blijkt dat de inkomenselasticiteit van particuliere\nhuurwoningen van de middeninkomens gelijk is aan +0,4.\nEen makelaar verklaart de grote prijsstijging van particuliere\nhuurwoningen: “Ontwikkelingen aan zowel de vraagkant als de\naanbodkant van de particuliere huurwoningmarkt zorgen voor stijgende\nhuren.”",
+      "question_text": "Leg de verklaring van de makelaar uit aan de hand van gegevens uit\ntabel 2 én de inkomenselasticiteit.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2023-2/fig-p13-02.png",
+        "/exam-assets/vwo-economie-2023-2/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Vraagkant: Er is een inkomensstijging bij de middeninkomens. Gegeven de positieve inkomenselasticiteit betekent dit een toename van de vraag naar particuliere huurwoningen en dus stijgende huren",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Aanbodkant: Het aantal vrijgekomen huurwoningen is gedaald met 9,9%. Dit betekent dat het aanbod is gedaald en dat leidt, bij gelijkblijvende vraag, tot stijgende huren",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\n5 Aanleveren scores\nVerwerk de scores van alle kandidaten per examinator in de applicatie Wolf.\nAccordeer deze gegevens voor Cito uiterlijk op 3 juli.\n6 Bronvermeldingen\nAlle tabellen, grafieken en teksten: Stichting Cito Instituut voor Toetsontwikkeling, 2023\neinde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": null
+}

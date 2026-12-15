@@ -1,0 +1,987 @@
+{
+  "id": "vwo-wiskunde-a-2023-2",
+  "subject": "Wiskunde A",
+  "year": 2023,
+  "period": 2,
+  "title": "VWO Wiskunde A 2023 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 2.0,
+  "max_points": 76,
+  "source_url": "https://www.examenblad.nl/2023/vwo/vakken/exacte-vakken/wiskunde-a-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-a-2023-2-q01",
+      "exam_id": "vwo-wiskunde-a-2023-2",
+      "question_number": 1,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Bewijzen & Afleiden"
+      ],
+      "group_title": "Herbouwkosten in Amsterdam",
+      "intro_text": "De herbouwkosten zijn de kosten waarvoor een woning na afbraak\nopnieuw gebouwd kan worden. De herbouwkosten zijn voornamelijk\nafhankelijk van het vloeroppervlak, dat is het totale oppervlak van alle\nverdiepingen met een stahoogte van ten minste 1,5 meter.\nDe gemeente Amsterdam gebruikt voor verschillende woningtypen\nverschillende rekenmodellen om de herbouwkosten te berekenen1).\ntwee-onder-een-kapwoningen\nVoor twee-onder-een-kapwoningen hanteert Amsterdam het volgende\nlineaire model:\nH =- 5,63 V + 2366,67 met 30  V  250\ntwee\nHierin zijn H de herbouwkosten voor een twee-onder-een-kapwoning\ntwee\nin euro’s per m2 vloeroppervlak en is V het vloeroppervlak van de woning\nin m2.",
+      "question_text": "Toon aan dat de herbouwkosten van een twee-onder-een-kap-woning met\neen vloeroppervlak van 180 m2 (afgerond) 243 600 euro zijn.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2023-2/fig-p03-02.png",
+        "/exam-assets/vwo-wiskunde-a-2023-2/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "H twee = 1353,27 (euro per m2)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "1353,27 180 × = 243 588,6 (en dat is afgerond 243 600 (euro))",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2023-2-q02",
+      "exam_id": "vwo-wiskunde-a-2023-2",
+      "question_number": 2,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Exponentieel",
+        "Lineair"
+      ],
+      "group_title": "Herbouwkosten in Amsterdam",
+      "intro_text": "portiekflats\nVoor portiekflats met 30  V  180 wordt ook een lineair model voor de\nherbouwkosten per m2 vloeroppervlak ( H ) gehanteerd. Dit model is\nportiek\ngebaseerd op de volgende gegevens:\nV (in m2) 50 90\nH (in euro’s per m2) 2429 2080\nportiek",
+      "question_text": "Bereken met behulp van deze gegevens de maximale herbouwkosten\nvoor een portiekflat met 30  V  180 . Geef je antwoord in honderden\neuro’s.\nnoot 1 In deze opgave wordt uitgegaan van de regels die in 2017 in Amsterdam golden.\nhoekwoningen\nVoor hoekwoningen bestaan de herbouwkosten per m2 vloeroppervlak uit\neen vast bedrag van 1375 euro, met daarbovenop een variabel bedrag dat\nexponentieel afneemt naarmate het vloeroppervlak groter wordt. Zie de\nfiguur.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2023-2/fig-p03-02.png",
+        "/exam-assets/vwo-wiskunde-a-2023-2/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "( H portiek = aV + met) b ( a = ) =- 8,725",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(Bijvoorbeeld V = 50 en H portiek = 2429 geeft) 8,725 50 - × + b = 2429 , dus b = 2865,25 (dus H portiek =- 8,725 V + 2865,25 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus de herbouwkosten zijn ( 8,725 - V + 2865,25) × V",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe het maximum van ( 8,725 - V + 2865,25) × V gevonden kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het gevraagde antwoord is 235 200 (euro)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2080 - 2429\n90 - 50",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2023-2-q03",
+      "exam_id": "vwo-wiskunde-a-2023-2",
+      "question_number": 3,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Grafiek"
+      ],
+      "group_title": "Herbouwkosten in Amsterdam",
+      "intro_text": "figuur\nDe formule die wordt gebruikt is van de vorm H = b g × V + 1375 met\nhoek\n30  V  250 .\nOp de grafiek in de figuur liggen de punten (30, 3480) en (250, 1387).",
+      "question_text": "Bereken de waarden van b en g die uit deze gegevens volgen. Geef de\nwaarde van b in gehelen en de waarde van g in vier decimalen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vergelijkingen b g × 30 + 1375 = 3480 en b g × 250 + 1375 = 1387 opstellen (of twee gelijkwaardige vergelijkingen)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt g 220 = 12",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft g = ( 12 ) 220 1 ( = 0,97678..) , dus de gevraagde waarde van g is 2105 0,9768",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(Bijvoorbeeld) b× 0,97678... = 2105 geeft ( b = = 4258,5... , 0,97678... 30 dus) de gevraagde waarde van b is 4259",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2105\n30 2105\nOpmerking\nAls gerekend is met g 220 = 1387 , voor deze vraag maximaal 3 scorepunten\n3480\ntoekennen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2023-2-q04",
+      "exam_id": "vwo-wiskunde-a-2023-2",
+      "question_number": 4,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Herleiden"
+      ],
+      "group_title": "Herbouwkosten in Amsterdam",
+      "intro_text": "In de regelgeving hanteert men ook de volgende (nauwkeuriger) formule\nvoor hoekwoningen:\n= - 0,02359 V + 8,36 +  \nH e 1375 met 30 V 250\nhoek\nHierin zijn H de herbouwkosten voor een hoekwoning in euro’s per m2\nhoek\nvloeroppervlak en is V het vloeroppervlak van de woning in m2.\nDe herbouwkosten van een hoekwoning zijn soms lager dan die van een\ntwee-onder-een-kapwoning met hetzelfde vloeroppervlak.",
+      "question_text": "Bereken voor welke vloeroppervlakken in gehele m2 dit het geval is.\nDe formule H = e - 0,02359 V + 8,36 + is te herleiden tot de vorm\nhoek\nH = b g × V + 1375 .\nhoek",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2023-2/fig-p04-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vergelijking ( e - 0,02359 V + 8,36 + 1375  × V =-  5,63 V + 2366,67  × V ofwel) e - 0,02359 V + 8,36 + 1375 =- 5,63 V + 2366,67 moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft V = 94,5... en V = 157,7...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: vanaf 95 tot en met 157 (m2)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls gerekend is met de bij vraag 3 gevonden formule, hiervoor geen\nscorepunten in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2023-2-q05",
+      "exam_id": "vwo-wiskunde-a-2023-2",
+      "question_number": 5,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [],
+      "group_title": "Herbouwkosten in Amsterdam",
+      "intro_text": null,
+      "question_text": "Geef deze herleiding. Geef de waarde van b in gehelen en de waarde van\ng in vier decimalen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2023-2/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "e - 0,02359 V + 8,36 = e 8,36 × e - 0,02359 V",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "e - 0,02359 V = (e - 0,02359 ) V",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde waarden zijn b = 4273 en a = 0,9767",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 5 moet het derde antwoordelement De gevraagde waarden zijn b = 4273 en a = 0,9767 vervangen worden door: De gevraagde waarden zijn b = 4273 en g = 0,9767 en Op pagina 10,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2023-2-q06",
+      "exam_id": "vwo-wiskunde-a-2023-2",
+      "question_number": 6,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Formule"
+      ],
+      "group_title": "Herbouwkosten in Amsterdam",
+      "intro_text": "tussenwoningen\nDe formule die men voor tussenwoningen gebruikt, is:\n= - 0,02398 V + 8,144 +  \nH e 1144 met 30 V 250\ntussen\nHierin zijn H de herbouwkosten voor een tussenwoning in euro’s per\ntussen\nm2 vloeroppervlak en is V weer het vloeroppervlak van de woning in m2.\nIn elk model gaat men ervan uit dat de herbouwkosten per m2 afnemen\nnaarmate het vloeroppervlak groter is. De mate waarin de herbouwkosten\nper m2 afnemen, verschilt per model.",
+      "question_text": "Stel de afgeleiden van H en H op en onderzoek met behulp van\nhoek tussen\neen schets van beide afgeleiden bij welke van deze twee woningtypen de\nmate van afname het grootst is. Licht je antwoord toe.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2023-2/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "=- 0,02359e",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "=- 0,02398e",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een schets van beide afgeleiden in één figuur (op het domein [30, 250]), waarbij duidelijk onderscheid is gemaakt tussen beide afgeleiden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De grafiek van ligt (op het domein [30, 250]) verder onder de d V d H tussen V-as dan de grafiek van , dus de mate waarin de d V herbouwkosten per m2 afnemen, is groter bij hoekwoningen (dan bij tussenwoningen)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "d H hoek - 0,02359 V + 8,36\nd V\nd H tussen - 0,02398 V + 8,144\nd V\nd H hoek\nOpmerkingen\n- Als de kettingregel niet is gebruikt, voor deze vraag maximaal\n2 scorepunten toekennen.\n- Als gerekend is met de afgeleide van de bij vraag 5 gevonden formule,\nhiervoor geen scorepunten in mindering brengen.\nVraag Antwoord Scores\nGroeimodellen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2023-2-q07",
+      "exam_id": "vwo-wiskunde-a-2023-2",
+      "question_number": 7,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Ecologie & Kringlopen"
+      ],
+      "group_title": "Groeimodellen",
+      "intro_text": "In de 18e eeuw werd algemeen aangenomen dat de toename van een\npopulatie dieren kan worden beschreven met behulp van een\nmeetkundige rij. Een model uit die tijd is:\n P = r P ×\nn n - 1\n model 1\n P = c\n0\nIn dit model geldt:\n- P is de populatiefractie na n jaar. Dat is de grootte van de populatie\nn\nals deel van de maximale populatie. P is dus een getal tussen 0 en 1.\nn\n- c is de startpopulatiefractie. Ook dit getal wordt uitgedrukt als een\ndeel van de maximale populatie (en dus geldt 0  c ). 1\n- r is de reproductiefactor: een getal dat aangeeft hoe snel een\npopulatie zich per jaar uitbreidt.\nNeem aan dat in een bepaald bosrijk gebied een populatie van\n165 vossen leeft. De reproductiefactor van de vossen in dit gebied is 1,28\nen in het gebied is plaats voor maximaal 500 vossen.",
+      "question_text": "Bereken met behulp van model 1 na hoeveel jaar dit maximale aantal\nbereikt zal zijn.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er geldt c = 165 ( = 0,33)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het inzicht dat gezocht moet worden naar de waarde van n waarvoor geldt nP = 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het geven van ten minste de waarden P = 4 0,885... en P = 5 1,133... , dus na 5 jaar",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "500\nof\n- (Het is een meetkundige rij en) c = 0,33 (dus de populatie kan worden\nbeschreven met de formule nP = 0,33 1,28n × ) 1\n- Het inzicht dat 0,33 1,28 × n = moet worden opgelost 1 (1p)\n- Dit geeft n = 4,49... , dus na 5 jaar (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2023-2-q08",
+      "exam_id": "vwo-wiskunde-a-2023-2",
+      "question_number": 8,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Ecologie & Kringlopen"
+      ],
+      "group_title": "Groeimodellen",
+      "intro_text": "In model 1 wordt ervan uitgegaan dat een populatie altijd even snel groeit.\nDit komt echter niet overeen met de werkelijkheid: als de populatie groeit\nwordt de ruimte per dier namelijk steeds kleiner, waardoor het moeilijker\nwordt om voedsel te vinden. Hierdoor zal een populatie steeds minder\nsnel gaan groeien naarmate deze toeneemt.\nEen verbeterde versie van model 1 is het logistische model:\n P = r P × × (1 - P )\nn n - 1 n - 1\n model 2\n P = c\n0\nDe variabelen in dit model hebben dezelfde betekenis als in model 1.\nDe Oostvaardersplassen is een natuurgebied in de buurt van Lelystad. In\n2020 leefden er in dit gebied een groot aantal edelherten. Door dit grote\naantal konden andere diersoorten, voornamelijk vogels, zich niet meer\ngoed ontwikkelen. Mede daarom wordt sinds 2021 de populatie door het\nafschieten van de dieren stabiel gehouden op 500 edelherten.\nNeem aan dat er maximaal 2000 edelherten in de Oostvaardersplassen\nkunnen leven. Er geldt vanaf 2021 dat r = 1,58 en c = 0,25 .",
+      "question_text": "Bereken met behulp van model 2 hoeveel edelherten er in de periode\n2021-2023 bij zouden komen als er geen dieren zouden worden\nafgeschoten.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Beschrijven hoe P berekend kan worden 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "P = 2 0,329... en dat komt overeen met 658 (of 659) edelherten",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dat is dus een toename van 158 (of 159) edelherten",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2023-2-q09",
+      "exam_id": "vwo-wiskunde-a-2023-2",
+      "question_number": 9,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Argumentatie & Redeneren",
+        "Formule"
+      ],
+      "group_title": "Groeimodellen",
+      "intro_text": "In de rest van deze opgave gaan we bekijken hoe model 2 zich gedraagt\nbij verschillende waarden van r.\nAls je voor r een getal tussen de 0 en 1 invult, dan nadert P voor iedere\nn\nstartwaarde c (met 0  c ) naar 0. Je kunt dat beredeneren met de 1\nformule voor P .\nn",
+      "question_text": "Geef een redenering waaruit blijkt dat wanneer r tussen de 0 en 1 is, P\nn\naltijd naar 0 nadert.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Om P te berekenen moet je de drie getallen r, n nP -  en 1 1 - P - n 1 , met elkaar vermenigvuldigen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( nP -  is een getal tussen 0 en 1, dus) 1 1 - P - n 1 is een getal tussen 0 en 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Omdat je steeds vermenigvuldigt met een getal tussen 0 en 1 zal de uitkomst steeds kleiner worden, en dus nadert de uitkomst ( P ) op den n duur naar 0",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een redenering als:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2023-2-q10",
+      "exam_id": "vwo-wiskunde-a-2023-2",
+      "question_number": 10,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Grafiek tekenen",
+        "Tekenen & Construeren"
+      ],
+      "group_title": "Groeimodellen",
+      "intro_text": "Voor waarden van r groter dan 1 wordt het model erg onvoorspelbaar.\nfiguur\nIn de figuur is de grafiek getekend voor r = 3,15 en c = 0,25 . Er is te zien\ndat de waarde van P op den duur heen en weer gaat springen tussen\nn\ntwee vaste waarden.",
+      "question_text": "Onderzoek tussen welke twee waarden P heen en weer gaat springen\nn\nvoor r = 3,15 en c = 0,25 . Geef deze waarden in twee decimalen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2023-2/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Beschrijven hoe de gevraagde waarden kunnen worden berekend",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De ene waarde is 0,53",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De andere waarde is 0,78",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores\nUnieke woorden",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2023-2-q11",
+      "exam_id": "vwo-wiskunde-a-2023-2",
+      "question_number": 11,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [],
+      "group_title": "Unieke woorden",
+      "intro_text": "Teksten bestaan uit woorden (en leestekens, maar die laten we in deze\nopgave buiten beschouwing). Deze woorden zijn niet allemaal\nverschillend. Dat wil zeggen dat ze niet allemaal uniek zijn. Hoe meer\nunieke woorden je naar verhouding tegenkomt, hoe moeilijker de tekst is.\nIn deze opgave kijken we naar het percentage unieke woorden in een\ntekst. Dit percentage wordt bepaald aan de hand van twee grootheden:\nU: het aantal unieke woorden in een stuk tekst;\nT: het totaal aantal woorden in dat stuk tekst.\nWe bekijken de eerste twee zinnen van deze opgave:\nTeksten bestaan uit woorden (en leestekens, maar die laten we in deze\nopgave buiten beschouwing). Deze woorden zijn niet allemaal\nverschillend.",
+      "question_text": "Bepaal het percentage unieke woorden in de eerste twee zinnen van deze\nopgave samen. Geef je antwoord als geheel getal.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2023-2/fig-p08-01.png",
+        "/exam-assets/vwo-wiskunde-a-2023-2/fig-p08-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "T = 21 en U = 19 (‘woorden’ en ‘deze’ komen twee keer voor)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( 19 21 100 × = 90,4... dus) het gevraagde percentage is 90",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 11 moet de volgende opmerking worden toegevoegd Opmerking Als een kandidaat uitgaat van U=17 en daardoor in het eindantwoord uitkomt op het percentage 81, hiervoor geen scorepunten in mindering brengen. Toelichting: Bij deze vraag kan er onduidelijkheid ontstaan over de betekenis van unieke woorden en hoe deze geteld moeten worden. en Op pagina 14,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2023-2-q12",
+      "exam_id": "vwo-wiskunde-a-2023-2",
+      "question_number": 12,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Berekenen"
+      ],
+      "group_title": "Unieke woorden",
+      "intro_text": "Van het boek On The Origin of Species van Charles Darwin is het\nverband tussen U en T bepaald. Zie figuur 1.\nfiguur 1\nIn figuur 1 is op beide assen een logaritmische schaal gebruikt. De\ngestippelde lijn geeft een benadering van het verband tussen U en T.\nFiguur 1 staat ook vergroot op de uitwerkbijlage.\nOn The Origin of Species bevat in totaal 191 740 woorden en er komen\n8842 unieke woorden in voor. Naarmate je verder leest, kom je steeds\nminder nieuwe unieke woorden tegen. Als je een kwart van dit boek hebt\ngelezen, ben je al meer dan de helft van het totaal aantal unieke woorden\ntegengekomen.",
+      "question_text": "Bereken met behulp van de gestippelde lijn in de figuur op de\nuitwerkbijlage hoeveel procent van het totaal aantal unieke woorden je\ndan al bent tegengekomen. Geef je antwoord als geheel getal.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2023-2/fig-p09-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-a-2023-2/worksheet-q12.png",
+      "rubric": [
+        {
+          "criterion": "Een kwart van het boek is 191 740 ( = ) 47 935 woorden en 4 log(47 935) = 4,68...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "47 935 zit ( 0,68... 4 × =) 2,7 cm rechts van 10 000",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Met behulp van de figuur de bijbehorende waarde aflezen op de verticale as",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Deze waarde is ( 10 + 3 0,75 =) 5623",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( 5623 8842 100 × = 63,5... dus) het gevraagde percentage is 64",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerkingen\n- Bij het aflezen is een marge van 1 mm toegestaan.\n- Als de kandidaat geen gebruikmaakt van de logaritmische schaal op\n(een van) de assen, voor deze vraag maximaal 2 scorepunten\ntoekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2023-2-q13",
+      "exam_id": "vwo-wiskunde-a-2023-2",
+      "question_number": 13,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Grafiek"
+      ],
+      "group_title": "Unieke woorden",
+      "intro_text": "De taalkundige Gustav Herdan ontdekte een algemeen verband tussen U\nen T voor grotere teksten. Dit verband werd door Harold Stanley Heap\nbekendgemaakt en wordt de wet van Herdan-Heap genoemd.\nDe internationale nieuwsdienst Reuters heeft een database – de\nzogeheten RCV1 – beschikbaar gesteld ten behoeve van taalonderzoek.\nOnderzoekers hebben voor RCV1 het verband tussen U en T bepaald.\nZie figuur 2, waarin log( U tegen log( ) ) T is uitgezet.\nfiguur 2\nDe grafiek in figuur 2 geeft het werkelijke verband tussen U en T in RCV1\nen de gestippelde lijn geeft een benadering volgens de wet van Herdan-\nHeap.\nIemand leest een tekst die bestaat uit de eerste 7432 woorden uit RCV1.",
+      "question_text": "Ga met behulp van figuur 2 na of deze tekst voldoet aan de wet van\nHerdan-Heap.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "7432  10 000 (of: log(7432) = 3,8... ) dus je moet links van de waarde log( ) T = 4 kijken",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Daar liggen de grafiek en de stippellijn uit elkaar, dus de tekst voldoet niet aan de wet van Herdan-Heap",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2023-2-q14",
+      "exam_id": "vwo-wiskunde-a-2023-2",
+      "question_number": 14,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Formule"
+      ],
+      "group_title": "Unieke woorden",
+      "intro_text": "Een formule voor de gestippelde lijn in figuur 2 is\nlog( U ) = 0,49log( ) T + 1,64",
+      "question_text": "Benader met behulp van deze formule het aantal unieke woorden in de\neerste 1 000 000 woorden in RCV1. Geef je antwoord in duizenden.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vergelijking log( U = ) 0,49log(1000000) + 1,64 moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( U = 38 018,... dus) het gevraagde aantal is 38 000",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2023-2-q15",
+      "exam_id": "vwo-wiskunde-a-2023-2",
+      "question_number": 15,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Formule"
+      ],
+      "group_title": "Unieke woorden",
+      "intro_text": "De formule log( U ) = 0,49log( ) T + 1,64 kan worden herleid tot de vorm\nU = c T × n . Na afronding van c op gehelen geldt U = 44 × T 0,49 .",
+      "question_text": "Geef deze herleiding en bepaal daarmee c in één decimaal.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Uit log( U ) = 0,49log( ) T + 1,64 volgt U = 10 0,49log( ) 1,64 T +",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft U = 10",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt U = T 0,49 × 10 1,64",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( 10 1,64 = 43,65... dus) de gevraagde waarde van c is 43,7",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "log( T 0,49 ) 1,64 +\nof\nVraag Antwoord Scores\n- Uit log( U ) = 0,49log( ) T + 1,64 volgt log( ) U = log( T 0,49 ) + log(10 1,64 ) (1p)\n- Dit geeft log( ) U = log( T 0,49 × 10 1,64 ) (1p)\nlog( T 0,49 ) 1,64 0,49 1,64\n- Hieruit volgt U = 10 × 10 = T × 10 (1p)\n- ( 10 1,64 = 43,65... dus) de gevraagde waarde van c is 43,7 (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2023-2-q16",
+      "exam_id": "vwo-wiskunde-a-2023-2",
+      "question_number": 16,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Vergelijking"
+      ],
+      "group_title": "Unieke woorden",
+      "intro_text": "Naarmate je vanaf het begin onafgebroken verder leest in RCV1, komen\ner steeds minder unieke woorden bij. Vanaf een bepaald totaal aantal\nwoorden komt er (gemiddeld) minder dan één uniek woord per 50\nwoorden bij.",
+      "question_text": "Onderzoek bij welk totaal aantal woorden dit het geval is. Geef je\nantwoord in duizenden.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het inzicht dat gebruik moet worden gemaakt van het verschil tussen U T + ( 50) en U T ( )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De vergelijking 44( T + 50) 0,49 - 44 T 0,49 = moet worden opgelost 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (dit geeft T = 883 688,... , dus bij) 884 000 (woorden)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Het inzicht dat gebruik moet worden gemaakt van het verschil tussen\nU T + ( 50) en U T ( ) 1\n- Een aanpak (met tabellen) waarbij in ieder geval gegeven wordt:\n( U (883 000) = 36 055,657... en U (883 050) = 36 056,658... , dus)\nU (883 050) - U (883 000)( 36 056,658... 36 055,657...) = - = 1,000...( 1) \n( U (884 000) = 36 075,660... en U (884 050) = 36 076,659... , dus)\nU (884 050) - U (884 000)( 36 076,659... 36 075,660...) = - = 0,999...( 1)  2\n- Het antwoord: (dus bij) 884 000 (woorden) (1p)\nof\n- Er moet (bij benadering) gelden: de afgeleide is (kleiner dan) 1 50 (of\n0,02) 1\nd U - 0,51 - 0,51\n- = 0,49 44 × T ( 21,56 = T ) (1p)\nd T\n- Beschrijven hoe de vergelijking 0,49 44 × T - 0,51 = 0,02 kan worden\nopgelost 1\n- Het antwoord: (dit geeft T = 883 713,... , dus bij) 884 000 (woorden) (1p)\nOpmerkingen\n- Voor het tweede antwoordalternatief mag voor het tweede\nantwoordelement voor een niet volledig juist antwoord 1 scorepunt\nworden toegekend.\n- Als een kandidaat is uitgegaan van een nauwkeuriger waarde van c uit\nde vorige vraag, hiervoor geen scorepunten in mindering brengen.\nVraag Antwoord Scores\nLondon Eye",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2023-2-q17",
+      "exam_id": "vwo-wiskunde-a-2023-2",
+      "question_number": 17,
+      "subject": "Wiskunde A",
+      "topic": "Kansrekening & Telproblemen",
+      "subtopics": [
+        "Berekenen",
+        "Combinatie"
+      ],
+      "group_title": "London Eye",
+      "intro_text": "De London Eye is een reuzenrad in foto\nLonden. Zie de foto.\nEen toerist heeft een kaartje gekocht\nwaarmee hij zelf een dagprogramma\nkan samenstellen. Zo’n dagprogramma\nbestaat uit een bezoek aan de London\nEye en aan nog twee andere attracties.\nDie twee andere attracties mag hij\nkiezen uit vijf bekende attracties in\nLonden. De toerist mag zelf bepalen in welke volgorde hij de\ndrie attracties bezoekt.",
+      "question_text": "Bereken hoeveel verschillende dagprogramma’s de toerist kan maken.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2023-2/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er zijn 5 = 10 verschillende tweetallen attracties mogelijk (naast de   2 London Eye)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "3 attracties kun je op 3! = 6 manieren rangschikken",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus er zijn (10 6 ) × = 60 mogelijke dagprogramma’s",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Als tweede attractie (naast de London Eye) kun je kiezen uit 5\nmogelijkheden en daarnaast kun je als derde attractie nog kiezen uit 4\nmogelijkheden (dus 5 4 × = 20 mogelijke combinaties voor deze twee\nattracties samen) 1\n- De London Eye kun je als eerste, tweede of derde bezoeken (dus 3\nmogelijkheden) 1\n- Dus er zijn (20 3 ) ×= 60 mogelijke dagprogramma’s (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2023-2-q18",
+      "exam_id": "vwo-wiskunde-a-2023-2",
+      "question_number": 18,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Grafiek"
+      ],
+      "group_title": "London Eye",
+      "intro_text": "De London Eye heeft 32 gondels, waarin de bezoekers plaatsnemen.\nEén rondgang van een gondel duurt precies 30 minuten.\nDe grafiek in de figuur hoort bij de hoogte van een van de gondels.\nfiguur\nBij deze grafiek hoort de formule h = 75 + 60 sin(0,209 ) × t . Hierbij is h de\nhoogte van de gondel boven de grond in meters en t de tijd in minuten\nmet t = 0 om 11.00 uur ’s ochtends.\nDeze grafiek hoort echter niet bij de gondel die zich om 11.00 uur bij het\ninstapplatform in het laagste punt bevindt. De grafiek van de gondel die\nzich om 11.00 uur in het laagste punt bevindt, heeft een formule van de\nvorm h = 75 + 60 sin(0,209( × t - d )) .",
+      "question_text": "Bereken een mogelijke waarde van d.\nDe gondels draaien met een dusdanig lage constante snelheid dat bij het\nin- en uitstappen het reuzenrad niet hoeft te worden stilgezet. Deze\nconstante snelheid is even groot als de maximale snelheid waarmee h\ntoeneemt of afneemt.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2023-2/fig-p11-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(Eén rondgang duurt) 30 minuten, een kwart hiervan is 7,5 minuten",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een mogelijke waarde van d is 7,5",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2023-2-q19",
+      "exam_id": "vwo-wiskunde-a-2023-2",
+      "question_number": 19,
+      "subject": "Wiskunde A",
+      "topic": "Veranderingen & Differentiëren",
+      "subtopics": [
+        "Berekenen",
+        "Snelheid"
+      ],
+      "group_title": "London Eye",
+      "intro_text": null,
+      "question_text": "Bereken deze constante snelheid in km/uur. Geef je antwoord in twee\ndecimalen.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een tijdstip waarop h = 75 + 60sin(0,209 ) t de evenwichtsstand passeert, bijvoorbeeld t = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De maximale helling van de grafiek van h is te berekenen met  ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze waarde gevonden kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De maximale helling is 12,54 (meter/minuut)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(12,54 3,6 × = 0,7524 dus) de gevraagde snelheid is 0,75 (km/uur)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": " d h \n d t  t = 0\n60",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2023-2-q20",
+      "exam_id": "vwo-wiskunde-a-2023-2",
+      "question_number": 20,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "London Eye",
+      "intro_text": "Hoe hoger je in het reuzenrad komt, hoe verder je kunt kijken. Met de\nformule a = h 2 + 12742000 h , waarbij a de maximale kijkafstand in\nmeters is en h de hoogte boven de grond in meters, kun je benaderen hoe\nver je kunt kijken vanaf een bepaalde hoogte boven de grond.\nWindsor Castle ligt hemelsbreed 40 kilometer van de London Eye\nvandaan. Op een heldere dag kun je vanuit de London Eye Windsor\nCastle zien liggen.",
+      "question_text": "Bereken hoelang je per rondgang vanuit de London Eye op een heldere\ndag Windsor Castle kunt zien. Geef je antwoord in gehele minuten.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Beschrijven hoe de vergelijking h 2 + 12 742 000 h = 40 000 kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord h = 125,56...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe de vergelijking 75 + 60sin(0,209 ) t = 125,56... kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft de antwoorden t = 4,79... en t = 10,23...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord (10,23... - 4,79... )5,4... = , dus 5 minuten",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores\nNS Flex",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2023-2-q21",
+      "exam_id": "vwo-wiskunde-a-2023-2",
+      "question_number": 21,
+      "subject": "Wiskunde A",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Grafiek aflezen",
+        "Berekenen"
+      ],
+      "group_title": "NS Flex",
+      "intro_text": "Voor reizigers met het openbaar vervoer verkoopt de NS de zogenaamde\nNS Flex-abonnementen. Je kunt dan voor elke maand opnieuw het\nabonnement kiezen waarmee je in die maand in totaal de laagste kosten\nhebt.\nDrie van deze Flex-abonnementen zijn Dal Voordeel, Altijd Voordeel en\nDal Vrij. In de tabel staan voor deze abonnementen de kosten per maand\naangegeven en de kortingen die bij deze abonnementen gegeven worden.\nIn deze opgave beperken we ons tot deze drie abonnementen.\ntabel\nDal Voordeel Altijd Voordeel Dal Vrij\n€ 5,- per maand € 23,- per maand € 105,- per maand\n40% korting in het 40% korting in het onbeperkt reizen in het\nweekend weekend weekend\n40% korting buiten de 40% korting buiten de onbeperkt reizen buiten\nspits spits de spits\ngeen korting in de spits 20% korting in de spits geen korting in de spits\nEefje woont in Enschede en werkt in Deventer. Ze reist altijd met de trein\nnaar haar werk. Het aantal dagen dat ze per maand moet reizen is\nverschillend. Eefje wil een schema maken waaruit ze voor elk mogelijk\naantal reisdagen per maand kan aflezen welk abonnement voor haar het\nvoordeligst is.\nVoor het maken van dit schema moet rekening gehouden worden met de\nvolgende gegevens:\n- Eefjes werkdagen zijn van maandag tot en met donderdag.\n- Eefjes heenreis is met de trein van 6.16 uur vanuit Enschede.\n- Eefjes terugreis is met de trein van 17.30 uur vanuit Deventer.\n- Eefje reist altijd 2e klas en via de goedkoopste route.\n- Eefje reist alleen voor haar werk met de trein.\n- De spits is op werkdagen van 6.30 tot 9.00 uur en van 16.00 tot\n18.30 uur.\n- Het tijdstip waarop je incheckt, bepaalt de korting die wordt berekend\nvoor de hele reis.\n- Een enkele reis Enschede-Deventer vol tarief 2e klas kost € 12,10.",
+      "question_text": "Maak met behulp van berekeningen een schema waaruit Eefje voor elk\nmogelijk aantal reisdagen per maand kan aflezen welk abonnement voor\nhaar het voordeligst is.",
+      "max_points": 7,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2023-2/fig-p13-02.png",
+        "/exam-assets/vwo-wiskunde-a-2023-2/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Met Dal Voordeel moet 0,6 += 1 1,6 keer het vol tarief per reisdag worden betaald; met Altijd Voordeel 0,6 + 0,8 = 1,4 keer het vol tarief per reisdag; met Dal Vrij 0 1 1 += keer het vol tarief per reisdag",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Met Dal Voordeel kost een reisdag 1,6 12,10 × = 19,36 (euro); met Altijd Voordeel kost een reisdag 1,4 12,10 × = 16,94 (euro); met Dal Vrij kost een reisdag  1 12,10 × =  12,10 (euro)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Bij x reisdagen per maand zijn de kosten per abonnement: Dal Voordeel: K Dal Voordeel = 5 19,36 + x Altijd Voordeel: K Altijd Voordeel = 23 16,94 + x Dal Vrij: K DalVrij = 105 12,10 + x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het inzicht dat de snijpunten van K Dal Voordeel en K Altijd Voordeel en van K Altijd Voordeel en K Dal Vrij berekend moeten worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "K Dal Voordeel = K Altijd Voordeel geeft x = 7,4...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "K Altijd Voordeel = K Dal Vrij geeft x = 16,9...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: een schema zoals bovenaan het antwoordmodel van deze vraag is weergegeven",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Na berekening kan een schema gemaakt worden als:\naantal reisdagen per maand\nDal Voordeel minder dan 8\nAltijd Voordeel minimaal 8, maximaal 16\nDal Vrij 17 of meer\nof\nVraag Antwoord Scores\n- Met Dal Voordeel moet 0,6 += 1 1,6 keer het vol tarief per reisdag\nworden betaald;\nmet Altijd Voordeel 0,6 + 0,8 = 1,4 keer het vol tarief per reisdag;\nmet Dal Vrij 0 1 1 += keer het vol tarief per reisdag 1\n- Met Dal Voordeel kost een reisdag 1,6 12,10 × = 19,36 (euro);\nmet Altijd Voordeel kost een reisdag 1,4 12,10 × = 16,94 (euro);\nmet Dal Vrij kost een reisdag  1 12,10 × =  12,10 (euro) 1\n- Een schema als: (4p)\nreisdagen Dal Voordeel Altijd Voordeel Dal Vrij\n1 € 24,36 € 39,94 € 117,10\n… … … …\n7 € 140,52 € 141,58\n8 € 159,88 € 158,52\n… … … …\n16 € 294,04 € 298,60\n17 € 310,98 € 310,70\n- Het antwoord: een schema zoals bovenaan het antwoordmodel van deze\nvraag is weergegeven of in het hierboven gegeven schema duidelijk\naangegeven bij welke aantallen reisdagen de verschillende\nabonnementen het voordeligst zijn 1\nOpmerkingen bij het tweede antwoordalternatief\n- De tabel moet minstens de waarden die hierboven gegeven zijn voor 7,\n8, 16 en 17 reisdagen bevatten.\n- Bij het vierde antwoordelement voor elke fout in de waarden bij 7, 8, 16\nen 17 reisdagen 1 scorepunt in mindering brengen.\nof\nVraag Antwoord Scores\n- Met Dal Voordeel moet 0,6 += 1 1,6 keer het vol tarief per reisdag\nworden betaald;\nmet Altijd Voordeel 0,6 + 0,8 = 1,4 keer het vol tarief per reisdag;\nmet Dal Vrij 0 1 1 += keer het vol tarief per reisdag 1\n- Met Dal Voordeel kost een reisdag 1,6 12,10 × = 19,36 (euro);\nmet Altijd Voordeel kost een reisdag 1,4 12,10 × = 16,94 (euro);\nmet Dal Vrij kost een reisdag  1 12,10 × =  12,10 (euro) 1\n- Met Dal Voordeel is een reisdag (19,36 16,94 - = )2,42 (euro) duurder\ndan met Altijd Voordeel;\nmet Altijd Voordeel is een reisdag (16,94 12,10 - = )4,84 (euro) duurder\ndan met Dal Vrij 1\n- De vaste kosten zijn bij Dal Voordeel (23 - 5 )18 = (euro) per maand\nlager dan bij Altijd Voordeel;\nde vaste kosten zijn bij Altijd Voordeel (105 - 23) = 82 (euro) per\nmaand lager dan bij Dal Vrij 1\n- Om de grens te bepalen tussen Dal Voordeel en Altijd Voordeel:\n18\n2,42 = 7,4... 1\n- Om de grens te bepalen tussen Altijd Voordeel en Dal Vrij:\n82\n4,84 = 16,9... 1\n- Het antwoord: een schema zoals bovenaan het antwoordmodel van deze\nvraag is weergegeven 1\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 21 moet de tweede opmerking bij het tweede antwoordalternatief Bij het vierde antwoordelement voor elke fout in de waarden bij 7, 8, 16 en 17 reisdagen 1 scorepunt in mindering brengen. vervangen worden door: Bij het derde antwoordelement voor elke fout in de waarden bij 7, 8, 16 en 17 reisdagen 1 scorepunt in mindering brengen. VW-1024-a-23-2-c-A",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q5: bij vraag 5 moet het derde antwoordelement De gevraagde waarden zijn b = 4273 en a = 0,9767 vervangen worden door: De gevraagde waarden zijn",
+    "aanvulling aanvulling.pdf q11: bij vraag 11 moet de volgende opmerking worden toegevoegd Opmerking Als een kandidaat uitgaat van U=17 en daardoor in het eindantwoord uitko",
+    "aanvulling aanvulling.pdf q21: bij vraag 21 moet de tweede opmerking bij het tweede antwoordalternatief Bij het vierde antwoordelement voor elke fout in de waarden bij 7, "
+  ]
+}

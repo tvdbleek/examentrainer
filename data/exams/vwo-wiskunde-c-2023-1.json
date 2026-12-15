@@ -1,0 +1,1004 @@
+{
+  "id": "vwo-wiskunde-c-2023-1",
+  "subject": "Wiskunde C",
+  "year": 2023,
+  "period": 1,
+  "title": "VWO Wiskunde C 2023 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 1.2,
+  "max_points": 75,
+  "source_url": "https://www.examenblad.nl/2023/vwo/vakken/exacte-vakken/wiskunde-c-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-c-2023-1-q01",
+      "exam_id": "vwo-wiskunde-c-2023-1",
+      "question_number": 1,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Grafiek aflezen",
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "Toetsrooster",
+      "intro_text": "Toen toetsroosters nog met de hand werden gemaakt, gebruikte de\nroostermaker soms een diagram als hulpmiddel. In de figuur zie je zo’n\ndiagram voor 5 vwo voor de dinsdag in een toetsweek. Op die dinsdag\nworden alleen toetsen gegeven voor de volgende vakken: economie (Ec),\ngeschiedenis (Gs), natuurkunde (Na) en Duits (Du). In het diagram zijn de\ngegevens weergegeven voor de 20 leerlingen uit 5 vwo voor deze vier\nvakken. Zo kun je bijvoorbeeld aflezen dat er 5 leerlingen zijn die van\ndeze vier vakken alleen natuurkunde en Duits hebben: gebied R in het\ndiagram.\nfiguur\nNiemand van de 20 leerlingen uit 5 vwo hoeft op dinsdag vier toetsen te\nmaken.",
+      "question_text": "Leg uit hoe je dit in het diagram kunt zien.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2023-1/fig-p02-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een leerling hoeft alleen 4 toetsen te maken als hij alle vier de vakken heeft; hierbij hoort gebied F",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In gebied F staat een 0 (dus niemand van deze leerlingen hoeft op dinsdag 4 toetsen te maken)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-1-q02",
+      "exam_id": "vwo-wiskunde-c-2023-1",
+      "question_number": 2,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Grafiek aflezen",
+        "Redenering"
+      ],
+      "group_title": "Toetsrooster",
+      "intro_text": "Voor een roostermaker kan het handig zijn om meer toetsen tegelijkertijd\nin te roosteren.",
+      "question_text": "Onderzoek met behulp van het diagram welke toetsen tegelijkertijd\ningeroosterd kunnen worden.\nWe voeren voor Julia, een leerling uit deze 5 vwo-groep, de volgende\nnotaties in:\n- Ec betekent: Julia heeft economie in haar pakket;\n- Na betekent: Julia heeft natuurkunde in haar pakket;\n- Gs betekent: Julia heeft geschiedenis in haar pakket;\n- Du betekent: Julia heeft Duits in haar pakket.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "In het diagram is te zien dat alleen Na en Gs geen gemeenschappelijke leerlingen hebben (en elk van de andere tweetallen van het viertal Na/Ec/Gs/Du bevat altijd ten minste 1 leerling)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (alleen) de toetsen voor Na en Gs kunnen tegelijkertijd ingeroosterd worden",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een redenering als:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-1-q03",
+      "exam_id": "vwo-wiskunde-c-2023-1",
+      "question_number": 3,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Grafiek aflezen",
+        "Argumentatie & Redeneren"
+      ],
+      "group_title": "Toetsrooster",
+      "intro_text": "Roostermaker Hansen, die het vakkenpakket van Julia niet kent, beweert\nhet volgende:\nDu  (Na  Gs)",
+      "question_text": "Vertaal deze bewering in een gewone zin en licht met behulp van het\ndiagram toe dat deze bewering juist is.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Als Julia Duits in haar pakket heeft, dan heeft Julia natuurkunde of geschiedenis in haar pakket",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Als Julia Duits in haar pakket heeft, dan bevindt Julia zich in een van de gebieden G, H, Q of R",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gebieden G en H in het diagram vallen binnen geschiedenis (Gs)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gebieden Q en R in het diagram vallen binnen natuurkunde (Na) (dus de bewering is juist)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een redenering als:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-1-q04",
+      "exam_id": "vwo-wiskunde-c-2023-1",
+      "question_number": 4,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Combinatie"
+      ],
+      "group_title": "Toetsrooster",
+      "intro_text": "In het diagram in de figuur zijn verschillende vakkencombinaties door\nmiddel van een bijbehorend gebied weergegeven. Er zijn echter meer\ncombinaties mogelijk met twee of meer van de vier vakken economie,\ngeschiedenis, natuurkunde en Duits dan in dit diagram weergegeven zijn.\nEen leerling met zo’n vakkencombinatie zou dus niet passen in dit\ndiagram. (Gelukkig kwamen deze vakkencombinaties niet voor bij deze\n20 leerlingen.)",
+      "question_text": "Geef alle theoretisch mogelijke combinaties van twee of meer van deze\nvier vakken en onderzoek voor elke combinatie of deze door middel van\neen bijbehorend gebied in het diagram weergegeven is.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er is 1 mogelijke combinatie van vier vakken: Ec-Gs-Na-Du",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er zijn 4 combinaties van drie vakken mogelijk: Ec-Gs-Na, Ec-Gs-Du, Ec-Na-Du en Gs-Na-Du",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er zijn 6 combinaties van twee vakken mogelijk: Ec-Gs, Ec-Na, Ec-Du, Gs-Na, Gs-Du en Na-Du",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De combinaties Ec-Du en Gs-Na hebben geen bijbehorend gebied in het diagram (en de andere 9 wel)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "VW -1026-a-23-1-c\nVraag Antwoord Scores\nVlinders in Nederland",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-1-q05",
+      "exam_id": "vwo-wiskunde-c-2023-1",
+      "question_number": 5,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Vlinders in Nederland",
+      "intro_text": "De Vlinderstichting in Nederland houdt jaarlijks vlindertellingen. Er wordt\ngeteld op ruim 800 vaste routes en met een vaste methode.\nDe tellingen worden gedaan door vrijwilligers, samen met iemand van de\nVlinderstichting op een route van maximaal een kilometer lang. Op de\nvastgestelde route wordt in een vijf meter brede strook het aantal vlinders\ngeteld.\nVan een van de vlindersoorten, het bruin zandoogje, bruin zandoogje\nblijkt het aantal al jaren min of meer stabiel te zijn.\nEen telling op een route van één kilometer leverde\n200 bruin zandoogjes op.",
+      "question_text": "Bereken in dat geval het gemiddeld aantal bruin\nzandoogjes per 100 m2.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2023-1/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De oppervlakte van de strook is 1000 5 ×= 5000 (m2)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het gevraagde aantal bruin zandoogjes is 200 = 4 (of 200 5000 100 × = 4 ) 50 (per 100 m2)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-1-q06",
+      "exam_id": "vwo-wiskunde-c-2023-1",
+      "question_number": 6,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Groeifactor"
+      ],
+      "group_title": "Vlinders in Nederland",
+      "intro_text": "Het aantal bruin zandoogjes is dan wel min of meer stabiel gebleven maar\nhelaas geldt dat niet voor alle vlindersoorten. Het totaal aantal vlinders is\nin de periode 1992–2017 met 40% afgenomen. Hierbij vermoedt men een\nexponentiële trend.",
+      "question_text": "Bereken de jaarlijkse procentuele afname in deze periode, uitgaande van\nde exponentiële trend. Geef je antwoord in één decimaal.\nDe heivlinder is een van de vlindersoorten heivlinder\nwaarvan het aantal sterk is gedaald. Zie figuur 1.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2023-1/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De groeifactor in de periode 1992–2017 is 0,6",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De groeifactor per jaar in deze periode is 0,6 (of beschrijven hoe de vergelijking g 25 = 0,6 kan worden opgelost)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De groeifactor per jaar is 0,9797…",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het gevraagde percentage is 2,0(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "25 1\nOpmerking\nAls een kandidaat rekent met de groeifactor 0,6\n25 , ten hoogste 1 scorepunt\nvoor deze vraag toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-1-q07",
+      "exam_id": "vwo-wiskunde-c-2023-1",
+      "question_number": 7,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Ecologie & Kringlopen"
+      ],
+      "group_title": "Vlinders in Nederland",
+      "intro_text": "figuur 1 heivlinders\nIn figuur 1 is op de verticale as een logaritmische schaalverdeling\ngebruikt. Op deze as is niet het aantal heivlinders maar de populatie-\nindex weergegeven. Deze index geeft het percentage heivlinders aan ten\nopzichte van het totaal aantal heivlinders in 1992. De populatie-index van\nhet jaar 1992 is dus 100. In 1995 is de populatie-index weer (ongeveer)\n100. Met andere woorden: in 1995 waren er (ongeveer) evenveel\nheivlinders als in 1992.\nNadat het aantal heivlinders vanaf 2003 stabiel leek en zich in de periode\n2011–2013 zelfs wat leek te herstellen, was 2017 weer een rampjaar voor\nde heivlinder.",
+      "question_text": "Bereken met behulp van de figuur het percentage heivlinders in 2017 ten\nopzichte van het aantal heivlinders in 1992. Geef je antwoord in één\ndecimaal.\nIn figuur 2 zie je dezelfde grafiek als in figuur 1 maar nu is een trendlijn\ntoegevoegd.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Meten in figuur 1 bij 2017 geeft 1,6 cm (bij een schaalverdeling van 2 cm)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De populatie-index in 2017 is 10",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 6,3(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "1,6 2\nOpmerking\nBij het meten is een marge van 0,1 cm toegestaan.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-1-q08",
+      "exam_id": "vwo-wiskunde-c-2023-1",
+      "question_number": 8,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Ecologie & Kringlopen"
+      ],
+      "group_title": "Vlinders in Nederland",
+      "intro_text": "figuur 2 heivlinders met trend\nDe trendlijn in figuur 2 hoort bij een exponentieel model voor de afname\nvan de populatie-index. De trendlijn kan worden beschreven met de\nvolgende formule:\nlog( ) P =- 0,026 t + 1,8\nHierin is P de populatie-index en is t het aantal jaren na 1992.\nAls de trend zich op dezelfde manier blijft doorzetten, zal het aantal\ngetelde heivlinders in een gegeven jaar minder dan 2% zijn van het aantal\ngetelde heivlinders in 1992.",
+      "question_text": "Bereken in welk jaar dat volgens de gegeven formule voor het eerst het\ngeval zal zijn.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2023-1/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Beschrijven hoe de vergelijking 0,026 - t + 1,8 = log(2) kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft t = 57,6... , dus in het jaar 2050",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-1-q09",
+      "exam_id": "vwo-wiskunde-c-2023-1",
+      "question_number": 9,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Ecologie & Kringlopen"
+      ],
+      "group_title": "Vlinders in Nederland",
+      "intro_text": "De formule log( ) P =- 0,026 t + 1,8 kan worden herleid tot P = 63 0,942t ×\nwaarmee de populatie-index in een bepaald jaar in één keer kan worden\nberekend.",
+      "question_text": "Laat zien hoe de formule log( ) P =- 0,026 t + 1,8 herleid kan worden tot\nP = 63 0,942t × .",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "P = 10 - 0,026 t + 1,8",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "P = 10 1,8 × 10 - 0,026 t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "P = 10 1,8 × (10 - 0,026 )t (en dit geeft P = 63 0,942t × )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "VW-1026-a-23 -1-c\nVraag Antwoord Scores\nEngelendeel",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-1-q10",
+      "exam_id": "vwo-wiskunde-c-2023-1",
+      "question_number": 10,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Engelendeel",
+      "intro_text": "Traditioneel gebrouwen whisky wordt enkele jaren in houten vaten\nopgeslagen om daarin te rijpen. In het algemeen geldt: hoe langer de\nwhisky rijpt, hoe beter hij smaakt. Lang rijpen heeft echter een nadeel:\neen deel van de whisky gaat verloren doordat deze in het houten vat trekt\nof verdampt.\nHet deel van de whisky dat tijdens het rijpen verloren gaat, wordt het\nengelendeel genoemd. Het engelendeel wordt uitgedrukt in een\npercentage per jaar.\nVan een bepaald soort whisky is het engelendeel 4,5%. Neem aan dat het\nengelendeel elk jaar hetzelfde percentage is.",
+      "question_text": "Bereken hoelang het duurt totdat nog maar de helft van de whisky over is.\nGeef je antwoord in jaren en gehele maanden.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het inzicht dat de vergelijking 0,955 x = 0,5 moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: x = 15,05... , dus 15 jaar en 1 maand",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-1-q11",
+      "exam_id": "vwo-wiskunde-c-2023-1",
+      "question_number": 11,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Engelendeel",
+      "intro_text": "In werkelijkheid is bij traditioneel gebrouwen whisky het engelendeel niet\nieder jaar even groot. Zeker aan het begin van de rijpingsperiode is dit\ndeel een stuk groter, doordat de whisky nog in het hout moet trekken.\nPappy Van Winkle 23 is een zeer exclusieve whisky die op traditionele\nwijze geproduceerd wordt en, zoals de naam al suggereert, 23 jaar in een\nhouten vat rijpt voordat hij in flessen gedaan wordt. Op de website van de\nproducent staat het volgende:\nHet rijpingsproces begint met een vat met 200 liter whisky. Het eerste jaar\ngaat er maar liefst 10% verloren, doordat de whisky in het hout trekt. De\n8 jaren erna gaat er 4% per jaar verloren en daarna steeds 3% per jaar.\nTenslotte gaat er van het eindproduct ook nog 6 liter verloren bij het\nvullen van de flessen.\nPappy Van Winkle 23 wordt verkocht in flessen van 750 ml.",
+      "question_text": "Bereken hoeveel van zulke flessen kunnen worden gevuld, uitgaande van\n200 liter whisky.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2023-1/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Na het eerste jaar is er nog 200 0,9 × = 180 liter over",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Na 23 jaar is er nog 180 0,96 × 8 × 0,97 14 = 84,77... liter over",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Uiteindelijk belandt 84,77... - 6 = 78,77... liter in flessen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "= 105,02... , dus 105 (flessen)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "78,77...\n0,75",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-1-q12",
+      "exam_id": "vwo-wiskunde-c-2023-1",
+      "question_number": 12,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Grafiek aflezen",
+        "Formule",
+        "Tabel"
+      ],
+      "group_title": "Engelendeel",
+      "intro_text": "De meeste whisky rijpt tegenwoordig niet meer in houten vaten. In plaats\ndaarvan wordt de whisky in grote metalen ketels gedaan en worden er\nhoutsnippers aan toegevoegd. Hierdoor wordt het engelendeel beperkt tot\nzo’n 3% per jaar. Voor het vervolg van de opgave gaan we ervan uit dat\nhet engelendeel ieder jaar 3% is.\nBij de massaproductie van whisky wordt ervoor gezorgd dat de totale\nhoeveelheid whisky gelijk blijft door jaarlijks de ketel weer bij te vullen met\nnieuw geproduceerde whisky. Hierdoor ontstaat er een mengsel dat maar\nvoor een deel uit de oorspronkelijke whisky bestaat.\nBijvoorbeeld: Een ketel bevat 500 liter whisky. Na een jaar is daarvan 3%,\ndus 15 liter, verloren gegaan. Er wordt aan het eind van dat jaar\n15 liter nieuw geproduceerde whisky in de ketel gedaan, zodat er dan\n485 liter whisky van 1 jaar oud en 15 liter whisky van 0 jaar oud in zit. Aan\nhet eind van het tweede jaar is er weer 15 liter verloren gegaan en ook dit\nwordt weer aangevuld met nieuw geproduceerde whisky, enzovoorts.\nIn de tabel staat voor een aantal jaren de samenstelling van het mengsel\naan het eind van het jaar, in procenten.\ntabel\nleeftijd van de whisky\njaar (n) n n –1 n –2 n –3 n –4\n0 100 0 0 0 0\n1 97 3 0 0 0\n2 94,09 2,91 3 0 0\n3 91,27 2,82 2,91 3 0\n4 88,53 2,74 2,82 2,91 3\n5 85,87 … … … …\nIn de tabel kun je bijvoorbeeld aflezen dat aan het eind van het 4e jaar\n88,53% van het mengsel bestaat uit 4 jaar oude whisky, 2,74% uit 3 jaar\noude whisky, 2,82% uit 2 jaar oude whisky, 2,91% uit 1 jaar oude whisky\nen 3% uit nieuw geproduceerde whisky (0 jaar oude whisky).\nAan het eind van jaar n is een deel van het mengsel dus n jaar oud. De\nrest is een mengsel van whisky’s van leeftijd 0 jaar tot en met n - jaar 1\noud. De percentages later toegevoegde whisky’s in dat mengsel vormen\nde rij: 3; 2,91; 2,82; 2,74; … .",
+      "question_text": "Stel een recursieve formule op van deze rij.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2023-1/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "W (1) = 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "W n ( + 1) = 0,97 × W n ( ) (of een vergelijkbare vorm)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 12 moet de volgende opmerking geplaatst worden: Als een kandidaat bij het eerste antwoordelement W(0)=3 heeft genoteerd, hiervoor geen scorepunten in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-1-q13",
+      "exam_id": "vwo-wiskunde-c-2023-1",
+      "question_number": 13,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Tabel"
+      ],
+      "group_title": "Engelendeel",
+      "intro_text": null,
+      "question_text": "Bereken hoeveel procent van het mengsel aan het eind van het 7e jaar\nbestaat uit whisky van 5 jaar of ouder. Geef je antwoord in twee\ndecimalen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het percentage whisky van 7 jaar oud is 100 0,97 × 7 = 80,79...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De percentages whisky van 6 en 5 jaar oud zijn respectievelijk 3 0,97 × 6 = 2,49... en 3 0,97 × 5 = 2,57...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het totale percentage is dus 85,873…",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 85,87(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Het maken van een verder ingevulde tabel (3p)\n- Het antwoord: 85,87(%) (1p)\nOpmerkingen\n- Bij het tweede antwoordalternatief mogen bij het eerste\nantwoordelement voor een niet volledig juist antwoord 1 of\n2 scorepunten worden toegekend.\n- Bij het tweede antwoordalternatief mag ook, als gevolg van tussentijds\nafronden, het antwoord 85,88(%) worden geaccepteerd.\nVW-1026-a-23 -1-c\nVraag Antwoord Scores\nTot hier\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 13 moet de tweede opmerking - Bij het tweede antwoordalternatief mag ook, als gevolg van tussentijds afronden, het antwoord 85,88(%) worden geaccepteerd. vervangen worden door: - Bij beide antwoordalternatieven mag, als gevolg van tussentijds afronden, het antwoord 85,88(%) worden geaccepteerd. NB a. Als het werk al naar de tweede corrector is gezonden, past de tweede corrector deze aanvulling op het correctievoorschrift toe in zowel de eigen toegekende scores als in de door de eerste corrector toegekende scores en meldt deze wijziging aan de eerste corrector. De tweede corrector ver",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-1-q14",
+      "exam_id": "vwo-wiskunde-c-2023-1",
+      "question_number": 14,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Berekenen"
+      ],
+      "group_title": "Tot hier",
+      "intro_text": "Aan de oever van de Nederrijn bij Rijswijk staat een kunstwerk van Jan\nKleingeld bestaande uit letters van staal. Zie de foto. Zoals je ziet, staat\nelke letter op een voetstuk. De foto is ook vergroot afgebeeld op de\nuitwerkbijlage.\nfoto\nDe tekst TOT HIER duidt aan dat hier zo’n 2000 jaar geleden de\nnoordgrens van het Romeinse rijk lag. De letters zijn inclusief hun\nvoetstuk 365 cm hoog.",
+      "question_text": "Bereken met behulp van de uitwerkbijlage de hoogte waarop de foto\ngenomen is. Geef je antwoord in gehele cm.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2023-1/fig-p10-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2023-1/worksheet-q14.png",
+      "rubric": [
+        {
+          "criterion": "Het tekenen van het verdwijnpunt en de horizon",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De hoogte van de linkerpoot van de R inclusief voetstuk op de foto op de uitwerkbijlage is 74 mm en de hoogte tot aan de horizon is 16 mm",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De foto is genomen op een hoogte van 16 365 ( = 78,9... cm )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 79 (cm)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een berekening als:\n74 ×\nOpmerking\nAls gevolg van onnauwkeurigheden bij het opmeten in de foto kunnen\nredelijk grote afwijkingen in de gevonden hoogte voorkomen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-1-q15",
+      "exam_id": "vwo-wiskunde-c-2023-1",
+      "question_number": 15,
+      "subject": "Wiskunde C",
+      "topic": "Vorm & Ruimte (Perspectief & Symmetrie)",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Lijnen tekenen",
+        "Tekenen & Construeren"
+      ],
+      "group_title": "Tot hier",
+      "intro_text": "Op de uitwerkbijlage is een begin gemaakt met een perspectieftekening\nvan het woord HIER. De letters hebben een vereenvoudigde vorm en het\nvoetstuk is weggelaten. De letter H ontbreekt nog. De afstand tussen de\nH en de I is even groot als de afstand tussen de I en de E, en de letter H\nis ook even breed als deze afstand. De horizontale middenstreep van de\nletter E zit, net zoals de horizontale middenstreep van de letter H, precies\nhalverwege de totale hoogte van die letter.",
+      "question_text": "Teken de letter H op de juiste plaats in de perspectieftekening op de\nuitwerkbijlage.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2023-1/worksheet-q15.png",
+      "rubric": [
+        {
+          "criterion": "Het tekenen van een lijn door de boven- en onderkant van de letters en het tekenen van het verdwijnpunt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het verdubbelen met behulp van de diagonalen van de afstand van I tot E en het tekenen van de rechterpoot van de H",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het nogmaals verdubbelen met behulp van de diagonalen van de afstand en het tekenen van de linkerpoot van de H",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De dwarsbalk van de H tekenen met behulp van het verdwijnpunt",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\nVW-1026-a-23 -1-c\nVraag Antwoord Scores\nCementproductie",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-1-q16",
+      "exam_id": "vwo-wiskunde-c-2023-1",
+      "question_number": 16,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Exponentieel",
+        "Groeifactor"
+      ],
+      "group_title": "Cementproductie",
+      "intro_text": "Cement is een belangrijk bouwmateriaal. Het wordt voornamelijk gebruikt\nbij het maken van beton.\nIn figuur 1 staat de wereldwijde cementproductie tussen 1970 en 2010 in\nmiljoenen tonnen per jaar.\nfiguur 1\nIn figuur 1 is te zien dat de cementproductie (ongeveer) exponentieel\ntoenam van 575 miljoen ton in 1970 tot 3800 miljoen ton in 2010.\nIn 2010 was de verwachting dat de wereldwijde cementproductie ook na\n2010 exponentieel door zou blijven stijgen tot ten minste 5000 miljoen ton\nper jaar. Voor de volgende vraag gaan we van deze verwachting uit.",
+      "question_text": "Bereken in welk jaar de cementproductie in dat geval voor het eerst meer\ndan 5000 miljoen ton was.\nIn werkelijkheid heeft de exponentiële stijging zich niet doorgezet. In de\nperiode 2010-2013 was er nog wel sprake van (niet-exponentiële)\ntoename, maar in de periode 2013-2017 bleef de wereldwijde\ncementproductie nagenoeg stabiel op 4300 miljoen ton per jaar. Dit is te\nzien in figuur 2.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2023-1/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De groeifactor per 40 jaar is 3800 575 ( 6,6...) =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De groeifactor per jaar is dus 6,6... 1,0483...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het inzicht dat de vergelijking 575 1,0483... × t = 5000 moet worden opgelost (met t de tijd in jaren en t = 0 in het jaar 1970)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: t = 45,8... dus voor het eerst in 2016",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "40 1 =\nof\n- De groeifactor per 40 jaar is 3800 575 ( 6,6...) = (1p)\n- Het inzicht dat de vergelijking 575 6,6... × t = 5000 moet worden opgelost\n(met t de tijd in eenheden van 40 jaren en t = 0 in het jaar 1970) 1\n- Beschrijven hoe deze vergelijking kan worden opgelost (1p)\n- Dit geeft: t = 1,145... (1p)\n- Het antwoord: dat is (1,145... 40 × = )45,8... dus voor het eerst in 2016 (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-1-q17",
+      "exam_id": "vwo-wiskunde-c-2023-1",
+      "question_number": 17,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Lineair"
+      ],
+      "group_title": "Cementproductie",
+      "intro_text": "figuur 2\nVolgens een artikel van de BBC uit 2018 zal de vraag naar beton, en dus\nook de productie van cement, na 2017 weer sterk toenemen.\nHet artikel stelt dat er in 2030 wereldwijd 25% meer cement geproduceerd\nzal worden dan in 2017.\nNeem aan dat de toename na 2017 lineair verloopt.",
+      "question_text": "Bereken in welk jaar de totale cementproductie in dat geval voor het eerst\nmeer is dan 4500 miljoen ton per jaar volgens het artikel.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2023-1/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De cementproductie in 2030 is 1,25 4300 × = 5375 (miljoen ton)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De toename per jaar is 5375 4300 - = 82,6... (miljoen ton)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe de vergelijking 4300 + 82,6... ×= t 4500 kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: t = 2,4... dus voor het eerst in 2020",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "13\nVW-1026-a-23 -1-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-1-q18",
+      "exam_id": "vwo-wiskunde-c-2023-1",
+      "question_number": 18,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Berekenen"
+      ],
+      "group_title": "Cementproductie",
+      "intro_text": "Voor de productie van cement is veel energie nodig en bovendien komt er\nbij het proces behoorlijk wat CO2 vrij. Volgens het artikel van de BBC\nwordt 8% van de wereldwijde CO2-uitstoot veroorzaakt door de productie\nvan cement.\nIn Europa gelden strenge regels voor de productie van cement. Geschat\nwordt dat in Europa gemiddeld per ton1) geproduceerd cement 750 kg aan\nCO2 uitgestoten wordt. In China, veruit de grootste producent van cement\nter wereld, is deze uitstoot 220 kg per ton geproduceerd cement méér dan\nin Europa.\nHet aandeel van China en dat van Europa in de cementproductie zijn in\nfiguur 2 weergegeven. De grafiek staat ook, vergroot, op de\nuitwerkbijlage.",
+      "question_text": "Bereken met behulp van de figuur op de uitwerkbijlage voor het jaar 2017\nhoeveel keer zo groot de CO2-uitstoot als gevolg van cementproductie in\nChina was ten opzichte van die in Europa. Geef je antwoord in één\ndecimaal.\nnoot 1 1 ton = 1000 kg\nCement wordt voornamelijk gebruikt bij het maken van beton. Het\novergrote deel van de CO2-uitstoot als gevolg van het maken van beton\nkomt voort uit de productie van cement. Vanwege de enorme CO2-uitstoot\ndie gepaard gaat met de productie van cement, wordt er volop gezocht\nnaar milieuvriendelijkere alternatieven.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2023-1/worksheet-q18.png",
+      "rubric": [
+        {
+          "criterion": "De cementproductie in Europa is (ongeveer) 150 miljoen ton per jaar en die in China is (ongeveer) 2300 miljoen ton per jaar",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De CO2-uitstoot in China is (750+220=) 970 kg per ton geproduceerd cement",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De totale CO2-uitstoot in Europa is 112,5 miljard kg per jaar en in China 2231 miljard kg per jaar",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De uitstoot in China is dus 19,8 keer zo groot.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- De cementproductie in Europa is (ongeveer) 150 miljoen ton per jaar en\ndie in China is (ongeveer) 2300 miljoen ton per jaar 1\n- De CO2-uitstoot in Europa is 0,75 ton per ton geproduceerd cement en\nin China is 0,97 ton per ton geproduceerd cement 1\n- De totale CO2-uitstoot in Europa is 112,5 miljoen ton per jaar en in\nChina 2231 miljoen ton per jaar 1\n- De uitstoot in China is dus 19,8 keer zo groot. (1p)\nOpmerking:\nBij het aflezen mag een marge van 50 miljoen ton per jaar gehanteerd\nworden.\nVW-1026-a-23 -1-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-1-q19",
+      "exam_id": "vwo-wiskunde-c-2023-1",
+      "question_number": 19,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Tabel"
+      ],
+      "group_title": "Cementproductie",
+      "intro_text": "Een van die alternatieven is het maken van beton zonder daarbij cement\nte gebruiken. Het Nederlandse bedrijf Sqape ontwikkelde een technologie\nwaarmee dat mogelijk is. Volgens de website van Sqape wordt de\nCO2-uitstoot zo per ton gemaakt beton verminderd van 750 kg tot 120 kg.\nOp de foto zie je een vernieuwd fietspad foto\nin Zeewolde. Het fietspad bestaat voor\n70% uit beton dat met de nieuwe\ntechnologie van Sqape is gemaakt en\nvoor 30% uit beton waarbij cement is\ngebruikt.\nDe hoeveelheid CO2 die vrijkomt bij\nhet maken van het beton dat voor dit\nfietspad gebruikt wordt, kan als volgt berekend worden:\n0,7 120 × + 0,3 750 × = 309 kg per ton gemaakt beton.\nEen van de Europese klimaatdoelstellingen is dat de uitstoot van CO2 als\ngevolg van het maken van beton wordt verminderd van 750 kg tot\n450 kg per ton. Dat kan bereikt worden door een deel van het beton te\ngaan maken met behulp van de technologie van Sqape.",
+      "question_text": "Onderzoek met een berekening hoeveel procent van het beton ten minste\nmet deze technologie gemaakt moet worden om aan de genoemde\nklimaatdoelstelling te voldoen. Geef je antwoord in gehele procenten.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2023-1/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Stel het aandeel cement met Sqape-technologie p. Het aandeel zonder gebruik van de technologie is dan (1 - p )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het inzicht dat moet gelden 120 p + 750(1 - p ) = 450 (of een equivalente vergelijking)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Oplossen van deze vergelijking geeft p = 0,476...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 48(% van het beton moet met de technologie van Sqape gemaakt worden)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Het maken van een tabel met ten minste 2 percentages Sqape-beton en\nde bijbehorende CO2-uitstoot in kg per ton gemaakt beton 1\n- Bij 47% Sqape-beton hoort een uitstoot van 453,9 kg per ton (1p)\n- Bij 48% Sqape-beton hoort een uitstoot van 447,6 kg per ton (1p)\n- Het antwoord: 48(% van het beton moet met de technologie van Sqape\ngemaakt worden) 1\nof\n- De CO2-uitstoot moet verminderd worden met 750 - 450 = 300 kg\nper ton gemaakt beton 1\n- De technologie van Sqape zorgt voor een vermindering van\n750 120 - = 630 kg per ton gemaakt beton 1\n- Het benodigde aandeel cement met Sqape-technologie is 300 0,476...\n630 =\n1\n- Het antwoord: 48(% van het beton moet met de technologie van Sqape\ngemaakt worden) 1\nVW-1026-a-23 -1-c\nVraag Antwoord Scores\nNew York Pizza",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-1-q20",
+      "exam_id": "vwo-wiskunde-c-2023-1",
+      "question_number": 20,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "New York Pizza",
+      "intro_text": "New York Pizza is een Nederlandse pizzaketen, die in 1993 in Amsterdam\nis opgericht. New York Pizza is een zogenaamde franchise. Dat wil\nzeggen dat iedereen die dat wil een New York Pizza-filiaal kan openen.\nEen ondernemer moet dan elk jaar 6,5% van zijn omzet betalen aan het\nhoofdkantoor van New York Pizza. Door het betalen van deze\nzogenaamde franchise fee krijgt de ondernemer het recht om het concept\nvan New York Pizza te gebruiken en profiteert hij bovendien van de\nnaamsbekendheid.\nIn 2017 was de totale omzet van New York Pizza € 99,7 miljoen. Hiervan\nwerd € 23 miljoen gerealiseerd door de groothandel die bij het bedrijf\nhoort en de rest door de 143 filialen.",
+      "question_text": "Bereken hoeveel er gemiddeld per maand per filiaal aan franchise fee\nbetaald werd in 2017. Geef je antwoord in hele euro’s.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "miljoen (euro)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Franchise fee per filiaal per jaar: 0,065 0,536... miljoen ( 34 863,6...) × =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: ( 1 12 34 863,6... × = 2905,3... dus) 2905 (euro)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "De omzet per filiaal was 99,7 - 23 (= 0,536...)\n143",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-1-q21",
+      "exam_id": "vwo-wiskunde-c-2023-1",
+      "question_number": 21,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "New York Pizza",
+      "intro_text": "Een van de voordelen van het franchisemodel is dat een ondernemer zelf\nbeslissingen mag nemen binnen bepaalde grenzen. Zo is bijvoorbeeld de\nmenukaart niet bij alle New York Pizza-vestigingen hetzelfde.\nBij een bepaalde vestiging van New York Pizza staan er 32 verschillende\npizzavarianten op het menu. Denk daarbij bijvoorbeeld aan een Pizza\nHawaii en een Pizza Margherita.\nVeel pizza’s worden gemaakt op een zogeheten New York Style-bodem,\ndie verkrijgbaar is in vier verschillende maten (20 cm, 25 cm,\n30 cm en 35 cm). Ook kan er gekozen worden uit een Italiaanse, een\nglutenvrije of een biologische bodem, maar van elk van deze drie bodems\nis er maar één maat beschikbaar (30 cm).\nDaarnaast bestaat er de mogelijkheid om van één pizzabodem de beide\nhelften te beleggen met twee verschillende varianten van het menu: de\nzogeheten double tasty.",
+      "question_text": "Bereken hoeveel verschillende pizza’s er bij dit filiaal samengesteld\nkunnen worden.\nIn 2018 was een van de meest verkochte bodems de 25 cm New York\nStyle. Volgens de website van New York Pizza is deze pizza goed voor\néén persoon. De grootste pizzabodem, de 35 cm New York Style, is\nvolgens de website goed voor één à twee personen.\nAls je met drie personen pizza gaat eten, dan kun je bijvoorbeeld kiezen\nuit óf twee pizza’s met een diameter van 35 cm óf drie pizza’s met een\ndiameter van 25 cm.\nEen pizza met een diameter van 25 cm kostte € 8,99 in 2018 en een pizza\nmet een diameter van 35 cm kostte toen € 15,49.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er zijn 4 + 3 ( = 7) verschillende bodems",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er zijn   496) mogelijkheden voor de double tasty",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er zijn dus ((32 + 496) 7  = ) 3696 verschillende mogelijkheden",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": " 32 ( =\n 2 ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-1-q22",
+      "exam_id": "vwo-wiskunde-c-2023-1",
+      "question_number": 22,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [],
+      "group_title": "New York Pizza",
+      "intro_text": "Arie deed in 2018 twee uitspraken:\nA: De totale hoeveelheid pizza bij de keuze voor twee grote pizza’s is\ngroter dan bij de keuze voor drie kleine pizza’s.\nB: De prijs per cm2 is bij de keuze voor twee grote pizza’s hoger dan\nbij de keuze voor drie kleine pizza’s.",
+      "question_text": "Onderzoek van elk van beide uitspraken of deze waar is.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2023-1/fig-p15-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De straal van de grote pizza is 17,5 cm en de straal van de kleine pizza is 12,5 cm",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oppervlakte van de grote pizza is: × 17,5 ( 2 = 962,1...) cm2 en de oppervlakte van de kleine pizza is × 12,5 ( 2 = 490,8...) cm2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De totale pizza-oppervlakte bij de keuze voor 2 grote is 1924,2… cm2 en de totale pizza-oppervlakte bij de keuze voor 3 kleine is 1472,6… cm2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De prijs per cm2 bij de keuze voor de grote pizza is 0,016… euro/cm2 en de prijs per cm2 bij de keuze voor de kleine is 0,018… euro/cm2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: uitspraak A is waar en uitspraak B is niet waar",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q12: bij vraag 12 moet de volgende opmerking geplaatst worden: Als een kandidaat bij het eerste antwoordelement W(0)=3 heeft genoteerd, hiervoor ",
+    "aanvulling aanvulling_2.pdf q13: bij vraag 13 moet de tweede opmerking - Bij het tweede antwoordalternatief mag ook, als gevolg van tussentijds afronden, het antwoord 85,88("
+  ]
+}

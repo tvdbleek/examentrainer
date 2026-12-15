@@ -1,0 +1,988 @@
+{
+  "id": "vwo-wiskunde-a-2017-2",
+  "subject": "Wiskunde A",
+  "year": 2017,
+  "period": 2,
+  "title": "VWO Wiskunde A 2017 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 1.1,
+  "max_points": 83,
+  "source_url": "https://archief28.sitearchief.nl/archives/sitearchief/20230828000000/https://www.examenblad.nl/examen/wiskunde-a-vwo/2017/vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-a-2017-2-q01",
+      "exam_id": "vwo-wiskunde-a-2017-2",
+      "question_number": 1,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Berekenen",
+        "Koolstofchemie & Polymeren"
+      ],
+      "group_title": "Eiwit en vet in melk",
+      "intro_text": "Nederlandse koeien zijn de afgelopen tientallen jaren spectaculair meer\nmelk gaan produceren. In figuur 1 zie je het verloop van de gemiddelde\nmelkproductie per koe. In deze figuur staat boven elk jaartal de waarde\nzoals deze op 31 december van dat jaar was. Figuur 1 staat vergroot op\nde uitwerkbijlage.\nfiguur 1\n10000\nmelkproductie 9000\nper koe\n8000\n(kg/jaar)\n7000\n6000\n5000\n4000\n3000\n2000\n1000\n0\n1945 1955 1965 1975 1985 1995 2005\njaar\nAls we aannemen dat de gemiddelde melkproductie per koe vanaf 1985\nlineair toeneemt, kunnen we met behulp van figuur 1 een schatting geven\nvan het jaar waarin de gemiddelde melkproductie per koe 12 000 kg per\njaar is.",
+      "question_text": "Bereken vanaf welk jaar de gemiddelde melkproductie per koe voor het\neerst meer dan 12 000 kg per jaar zal zijn.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2017-2/fig-p04-01.png",
+        "/exam-assets/vwo-wiskunde-a-2017-2/fig-p04-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-a-2017-2/worksheet-q01.png",
+      "rubric": [
+        {
+          "criterion": "De punten ( 1985, 5500 en ( ) 2005, 8500 aflezen )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De toename per jaar is 150",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De vergelijking 8500 150 + t = 12 000 oplossen (met t = 0 op 31 december 2005)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft t = 23,3 (of nauwkeuriger), dus het antwoord: (vanaf) 2029",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeeld van een juiste berekening:\nOpmerking\nBij het aflezen uit figuur 1 mag een marge van 100 (kg/jaar) gehanteerd\nworden.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2017-2-q02",
+      "exam_id": "vwo-wiskunde-a-2017-2",
+      "question_number": 2,
+      "subject": "Wiskunde A",
+      "topic": "Statistiek & Normale Verdeling",
+      "subtopics": [
+        "Berekenen",
+        "Optica & Golven",
+        "Koolstofchemie & Polymeren",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Eiwit en vet in melk",
+      "intro_text": "In 2004 ging het Milk Genomics Initiative (MGI) van start. Het MGI is een\nonderzoek naar de mogelijkheid om door fokkerijmaatregelen de\nsamenstelling van melk te beïnvloeden. Door selectie van de meest\ngeschikte dieren is de samenstelling van het vet en het eiwit aan te\npassen aan specifieke wensen.\nIn figuur 2 zie je dat de verdeling van het vetpercentage in de melk van\nNederlandse koeien in 2005 bij benadering normaal verdeeld is. Het\ngemiddelde vetpercentage is 4,4% en de standaardafwijking is 0,7%.\nfiguur 2\n400\nfrequentie\n350\n300\n250\n200\n150\n100\n50\n0\n2,0 2,4 2,8 3,2 3,6 4,0 4,4 4,8 5,2 5,6 6,0 6,4 6,8\nvetpercentage\nVolle melk moet volgens de wet minimaal 3,5% vet bevatten. Niet alle\ngeproduceerde melk kan dus verwerkt worden tot volle melk.",
+      "question_text": "Bereken, uitgaande van bovengenoemde normale verdeling, hoeveel\nprocent van de geproduceerde melk verwerkt kan worden tot volle melk.\nRond je antwoord af op een geheel percentage.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "P( X ≥ 3,5| µ = 4,4 en σ = 0,7)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze kans berekend kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 90(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls in plaats van een percentage in deze en in de twee volgende vragen een\nkans is gegeven, hiervoor eenmaal 1 scorepunt in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2017-2-q03",
+      "exam_id": "vwo-wiskunde-a-2017-2",
+      "question_number": 3,
+      "subject": "Wiskunde A",
+      "topic": "Statistiek & Normale Verdeling",
+      "subtopics": [
+        "Berekenen",
+        "Koolstofchemie & Polymeren",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Eiwit en vet in melk",
+      "intro_text": "Ook bij het eiwitpercentage gaan we uit van een normale verdeling. Het\ngemiddelde eiwitpercentage is 3,5% en de standaardafwijking is 0,4%.\nNeem aan dat het eiwitpercentage (E) en het vetpercentage (V)\nonafhankelijk van elkaar zijn.\nVan de melk van een koe moet het eiwitpercentage ten minste 3,0% zijn\nen het vetpercentage ten minste 3,8%. Als één van deze percentages of\nbeide percentages te laag zijn, wordt de koe extra in de gaten gehouden.",
+      "question_text": "Bereken hoeveel procent van de koeien extra in de gaten moet worden\ngehouden.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een koe wordt niet in de gaten gehouden als V ≥ 3,8 én E ≥ 3,0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe P( V ≥ 3,8 ) en P( E ≥ 3,0 ) berekend kunnen worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "P( V ≥ 3,8 én E ≥ 3,0 ) ( = 0,804 0,894 ⋅ ) = 0,719 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De kans dat een koe in de gaten wordt gehouden, is 1 – 0,719 (= 0,281)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 28(%) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Beschrijven hoe P(V < 3,8) en P(E < 3,0) berekend kunnen worden (1p)\n- De som van deze kansen is 0,196 + 0,106 = 0,302 (of nauwkeuriger) (1p)\n- Maar nu is P(V < 3,8 én E < 3,0) dubbel geteld (1p)\n- Deze kans is ( 0,196 0,106 ⋅ =) 0,021 (of nauwkeuriger) (1p)\n- De kans dat een koe in de gaten wordt gehouden, is\n0,302 – 0,021 = 0,281, het antwoord is dus 28(%) (of nauwkeuriger) 1\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2017-2-q04",
+      "exam_id": "vwo-wiskunde-a-2017-2",
+      "question_number": 4,
+      "subject": "Wiskunde A",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen",
+        "Koolstofchemie & Polymeren"
+      ],
+      "group_title": "Eiwit en vet in melk",
+      "intro_text": "Als het vetpercentage van de melk lager is dan het eiwitpercentage\nbestaat het risico dat de koe last krijgt van pensverzuring. Noem het\nvetpercentage V en het eiwitpercentage E. Dan loopt een koe dus het\nrisico op pensverzuring als V  E , ofwel als V - E  0 .\nWe nemen dus aan dat de toevalsvariabelen V en E beide normaal\nverdeeld zijn en ook dat V en E onafhankelijk zijn. Hierdoor is de\ntoevalsvariabele V - E ook normaal verdeeld.",
+      "question_text": "Bereken met behulp van V - E bij hoeveel procent van de koeien het\nrisico op pensverzuring bestaat.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het gemiddelde van V – E is μ = 4,4 − 3,5 = 0,9",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De standaardafwijking van V – E is σ = 0,7 2 + 0,4 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe P( V − E < 0) berekend kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 13(%) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 4 moeten altijd 4 scorepunten worden toegekend, ongeacht of er wel of geen antwoord gegeven is, en ongeacht het gegeven antwoord. Toelichting: De vraag wordt niet volledig gedekt door de syllabus.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2017-2-q05",
+      "exam_id": "vwo-wiskunde-a-2017-2",
+      "question_number": 5,
+      "subject": "Wiskunde A",
+      "topic": "Statistiek & Normale Verdeling",
+      "subtopics": [
+        "Koolstofchemie & Polymeren",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Eiwit en vet in melk",
+      "intro_text": "Om het eiwitpercentage in de melk te verhogen wordt speciale voeding\naangeboden, waarvan de leverancier beweert dat het eiwitpercentage\nhoger zal worden. Bij een bedrijf met 44 koeien werd onderzocht of\nhierdoor het eiwitpercentage inderdaad hoger werd. Voordat de speciale\nvoeding werd aangeboden, was het gemiddelde eiwitpercentage van deze\n44 koeien 3,49%. Met de speciale voeding was dit eiwitpercentage 3,60%.\nNeem aan dat voor elke koe de standaardafwijking van het\neiwitpercentage 0,4% was.",
+      "question_text": "Onderzoek met behulp van een hypothesetoets of er aanleiding is om te\nveronderstellen dat door de speciale voeding bij dit bedrijf het\neiwitpercentage in de melk inderdaad hoger werd. Neem een\nsignificantieniveau van 5%.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De hypothese H : 0 µ = 3,49 moet getoetst worden tegen H : 1 µ > 3 ,49",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De standaardafwijking van het gemiddelde eiwitpercentage is 0,4 ( 0,06) ≈",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De overschrijdingskans P( X > 3,60 | µ = 3,49 en σ = )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze kans berekend kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Deze kans is 0,03 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "0,03 < 0,05, dus er mag verondersteld worden dat de speciale voeding het eiwitpercentage verhoogt",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "44\n0,4\n44\nOpmerking\nAls de n -wet niet gebruikt is, voor deze vraag maximaal 4 scorepunten\ntoekennen.\nGewicht van dieren",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2017-2-q06",
+      "exam_id": "vwo-wiskunde-a-2017-2",
+      "question_number": 6,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Berekenen"
+      ],
+      "group_title": "Gewicht van dieren",
+      "intro_text": "Bij dieren is het energieverbruik afhankelijk van het gewicht.\nIn de figuur staat voor een aantal diersoorten het verband tussen het\nenergieverbruik E en het gewicht G. Hierbij is E het energieverbruik in\nwatt en G het gewicht in kg. De figuur staat ook op de uitwerkbijlage.\nfiguur\n104\nE (watt)\n103 B\npaard paard paard\nkoe koe koe\n102 schaap schaap schaap\nhond hond hond\ngans gans gans\n101\nA kat kat kat\nrat rat rat\n100 kleine kleine kleine\nvogels vogels vogels\nmuis muis muis\n10−1\n10−2 10−1 100 101 102 103 104\nG (kg)\nZowel langs de horizontale as als langs de verticale as is een\nlogaritmische schaalverdeling gebruikt. De punten die de verschillende\ndieren weergeven, liggen nagenoeg op de getekende rechte lijn door de\npunten A  1; 3,27  en B  1000; 520  . Het verband tussen E en G is te\nschrijven als:\nE = a G × b\nHierin is E het energieverbruik in watt en G het gewicht in kg.\nAfgerond zijn de waarden van a en b: a = 3,3 en b = 0,73 .",
+      "question_text": "Bereken, uitgaande van de genoemde punten A en B, de waarde van a in\ntwee decimalen nauwkeurig en de waarde van b in drie decimalen\nnauwkeurig.\nAan de hand van de figuur en de formule E = 3,3 × G 0,73 kun je\nonderzoeken of de volgende stellingen waar zijn.\nI. Een tien keer zo zwaar dier verbruikt ook tien keer zo veel energie.\nII. Een kat verbruikt per kg gewicht minder energie dan een schaap.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2017-2/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het opstellen van de vergelijkingen 3,27 = a ⋅ 1b en 520 = a ⋅ 1000b",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Uit de eerste vergelijking volgt a =  =  3,27",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De tweede vergelijking wordt hiermee 520 = 3,27 1000b ⋅",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "b = 0,734",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": " 3,27 \n 1b \nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2017-2-q07",
+      "exam_id": "vwo-wiskunde-a-2017-2",
+      "question_number": 7,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Grafiek tekenen",
+        "Tekenen & Construeren"
+      ],
+      "group_title": "Gewicht van dieren",
+      "intro_text": null,
+      "question_text": "Onderzoek voor beide stellingen of ze waar zijn. Gebruik zo nodig de\nuitwerkbijlage.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-a-2017-2/worksheet-q07.png",
+      "rubric": [
+        {
+          "criterion": "G = geeft 1 E = 3,3 en G = 10 geeft E = 3,3 10 ⋅ 0,73 ≈ 17,72",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "3,3 ≠ 10 , dus stelling I is niet waar",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Aflezen: coördinaten kat ( 3, 7 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Aflezen: coördinaten schaap ( 50, 60 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor de kat geldt G ≈ 2 , voor het schaap G ≈, dus stelling II is niet 1 waar",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "17,72\nE E\nof\n- 10 0,73 ≠ 10 , dus stelling I is niet waar (2p)\nE − 0,27\n- Een formule voor de energie per kg gewicht is = 3,3 ⋅ G (1p)\nG\n- Een schets van de grafiek van E G , waaruit blijkt dat E (1p)\nG dalend is\n- Het gewicht van een kat is kleiner dan dat van een schaap, dus\nstelling II is niet waar 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2017-2-q08",
+      "exam_id": "vwo-wiskunde-a-2017-2",
+      "question_number": 8,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Grafiek tekenen",
+        "Tekenen & Construeren",
+        "Raaklijn & Helling"
+      ],
+      "group_title": "Gewicht van dieren",
+      "intro_text": null,
+      "question_text": "Stel een formule op voor de afgeleide van E en onderzoek met behulp\nhiervan of E toenemend stijgend of afnemend stijgend is.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "E' = 3,3 0,73 ⋅ ⋅ G− 0,27 ( = 2,409 G− ⋅ 0,27 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "G− 0,27 neemt af als G toeneemt, dus E' neemt af (als G toeneemt)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "E is afnemend stijgend",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- E' = 3,3 0,73 ⋅ ⋅ G− 0,27 ( = 2,409 G− ⋅ 0,27 ) (1p)\n- Op basis van een schets van de grafiek van E' constateren dat E'\nafneemt (als G toeneemt) 1\n- E is afnemend stijgend (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2017-2-q09",
+      "exam_id": "vwo-wiskunde-a-2017-2",
+      "question_number": 9,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Formule",
+        "Herleiden"
+      ],
+      "group_title": "Gewicht van dieren",
+      "intro_text": "Je kunt de formule E = 3,3 × G 0,73 herleiden tot de vorm\nlog( ) E = p + q × log( ) G .",
+      "question_text": "Geef deze herleiding en geef de waarden van p en q in twee decimalen\nnauwkeurig.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "log( ) E = log 3,3 ( ⋅ G 0,73 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "log( ) E = log(3,3) + log ( G 0,73 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "log( ) E = log(3,3) + 0,73 log( ) ⋅ G",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "log( ) E = 0,52 + 0,73 log( ) ⋅ G (dus p = 0,52 en q = 0,73 )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores\nAccountantscontrole",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2017-2-q10",
+      "exam_id": "vwo-wiskunde-a-2017-2",
+      "question_number": 10,
+      "subject": "Wiskunde A",
+      "topic": "Kansrekening & Telproblemen",
+      "subtopics": [
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Accountantscontrole",
+      "intro_text": "Een accountant controleert de financiële administratie van\nondernemingen.\nOm na te gaan of een ondernemer de geldbedragen mogelijk zelf\nverzonnen heeft, gebruikt een accountant een speciale methode. Deze\nmethode is erop gebaseerd dat mensen een voorkeur of juist een afkeer\nhebben voor bepaalde cijfers. Vaak zijn zij zich daarvan niet bewust. In\ndeze opgave gaan we hier nader op in.\nAan een proefpersoon wordt gevraagd om 100 keer een willekeurig cijfer\nvan 0 tot en met 9 te noteren. Neem aan dat hierbij elk cijfer een even\ngrote kans heeft om te worden genoteerd.",
+      "question_text": "Bereken de kans dat het cijfer 8 precies 10 keer voorkomt als iemand\nwillekeurig 100 cijfers noteert.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2017-2/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het aantal achten X is binomiaal verdeeld met n = 100 en p = 0,1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe P(X = 10) berekend kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 0,13 (of 13%) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2017-2-q11",
+      "exam_id": "vwo-wiskunde-a-2017-2",
+      "question_number": 11,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Binas / Gegevens opzoeken",
+        "Optica & Golven"
+      ],
+      "group_title": "Accountantscontrole",
+      "intro_text": "Onderzoek heeft aangetoond dat de meeste mensen, als zij zelf getallen\nverzinnen, niet alle cijfers ongeveer even vaak noteren. Meestal komen\néén of twee cijfers zó vaak of juist zó weinig voor, dat er niet meer\ngesproken kan worden van een afwijking die op het toeval is gebaseerd.\nDe financiële administratie van schoenenwinkel De Klomp wordt\ngecontroleerd door een accountant. Hij controleert de bedragen van de\ndagomzetten van een heel jaar en hij gaat hierbij na hoe vaak de cijfers 0\ntot en met 9 daarin voorkomen. Van elk getal laat hij het eerste cijfer en\nde cijfers achter de komma buiten beschouwing.\nHij gaat ervan uit dat elk cijfer even vaak voorkomt. Als een of meer cijfers\nveel vaker of veel minder vaak voorkomen dan mag worden verwacht, is\ndat een aanwijzing dat de ondernemer de bedragen zelf heeft verzonnen.\nIn tabel 1 zijn de resultaten opgenomen van de controle op de\ndagomzetten. De accountant heeft 920 cijfers in zijn onderzoek betrokken.\ntabel 1\ncijfer 0 1 2 3 4 5 6 7 8 9\nfrequentie 78 92 85 111 98 104 84 89 85 94\nDe accountant gebruikt voor zijn onderzoek de frequenties van alle cijfers.\nDe methode gaat als volgt:\n- Bepaal voor elk cijfer het verschil tussen de echte frequentie en de\nverwachte frequentie.\n- Kwadrateer die verschillen.\n- Tel alle kwadraten op.\n- Deel de uitkomst door de verwachte frequentie van een willekeurig\ncijfer.\nDe accountant vindt in zijn handboek dat het zo gevonden getal niet\ngroter mag zijn dan 19,0.",
+      "question_text": "Bereken of de accountant reden heeft om aan te nemen dat de cijfers van\nde dagomzetten door de ondernemer zijn verzonnen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De verschillen zijn: –14, 0, –7, 19, 6, 12, –8, –3, –7, 2 (of alle verschillen positief)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De kwadraten van die verschillen zijn opgeteld 912",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "92 = 9,9 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(9,9 < 19,0 dus) er is geen reden om aan te nemen dat de cijfers door de ondernemer zijn verzonnen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "912",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2017-2-q12",
+      "exam_id": "vwo-wiskunde-a-2017-2",
+      "question_number": 12,
+      "subject": "Wiskunde A",
+      "topic": "Kansrekening & Telproblemen",
+      "subtopics": [
+        "Grafiek aflezen",
+        "Berekenen",
+        "Binas / Gegevens opzoeken",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Accountantscontrole",
+      "intro_text": "De accountant controleert ook de kosten die door De Klomp zijn\nopgevoerd. De rekeningen van die kosten zijn door De Klomp bewaard in\n40 ordners. In 2 van de 40 ordners ontbreken rekeningen. We noemen dit\n‘foute ordners’.\nDe accountant controleert bij wijze van steekproef 20 willekeurig gekozen\nordners. In zo’n steekproef kunnen 0,1 of 2 foute ordners zitten. In tabel 2\nkun je de kans aflezen op elk van die mogelijkheden.\ntabel 2\naantal foute ordners 0 1 2\nkans 0,2436 0,5128 0,2436\nDe kansen in tabel 2 zijn afgerond op vier decimalen.",
+      "question_text": "Bereken de kans op 2 foute ordners in vijf decimalen nauwkeurig.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2017-2/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De accountant kiest 2 foute ordners en dus 18 niet-foute",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "  (= 190) volgordes mogelijk",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor elke volgorde is de kans 2 ⋅ 1 ⋅ 38 ⋅ 37 ⋅ ... ⋅ 21 ( = 1 ) 40 39 38 37 21 780 (of 0,001282 (of nauwkeuriger))",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (190 ⋅ = ) 0,24359",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Er zijn 20  \n 2 \n1\n780\nof\n- De accountant kiest 2 foute ordners en dus 18 niet-foute (1p)\n 2 38 \n ⋅ \n 2 18 \n- De kans is (2p)\n 40 \n \n 20 \n- Het antwoord: 0,24359 (1p)\nOpmerkingen\n− Voor het tweede antwoordelement van het tweede antwoordalternatief\nuitsluitend 0 of 2 scorepunten toekennen\n− Als is gerekend met de binomiale kansverdeling voor deze vraag\nmaximaal 2 scorepunten toekennen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2017-2-q13",
+      "exam_id": "vwo-wiskunde-a-2017-2",
+      "question_number": 13,
+      "subject": "Wiskunde A",
+      "topic": "Kansrekening & Telproblemen",
+      "subtopics": [
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Accountantscontrole",
+      "intro_text": "Als de accountant een ordner controleert waarin rekeningen ontbreken, is\nhet niet zeker dat hij dat ook zal ontdekken.\nDe bedrijfsleiding van De Klomp heeft dit bij eerdere controles regelmatig\ngezien. Zij schat de kans dat de accountant het ontbreken van rekeningen\nontdekt op 0,75 voor elke foute ordner.\nNeem aan dat die kans nu inderdaad 0,75 is.\nDe accountant kiest willekeurig 20 ordners en controleert deze.",
+      "question_text": "Bereken de kans dat de accountant bij de controle van de kosten zal\nconcluderen dat er rekeningen ontbreken.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De kans dat de accountant minstens 1 foute ordner ontdekt, is 1 – P(geen ontdekkingen)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De kans op 0 foute ordners is 0,2436",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De kans op 1 foute ordner die niet ontdekt wordt, is 0,25 0,5128 ⋅",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De kans op 2 foute ordners die beide niet ontdekt worden, is 0,25 2 ⋅ 0,2436",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde kans is 1– 0,2436 ( + 0,25 0,5128 ⋅ + 0,25 2 ⋅ 0,2436 ) = 0,61 (of 61%) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Bij 1 foute ordner in de steekproef is de kans op ontdekken daarvan\ngelijk aan 0,75 1\n- De kans op 1 foute ordner die ook wordt ontdekt, is 0,75 0,5128 ⋅ (1p)\n- Als de steekproef 2 foute ordners bevat, is de kans op ontdekken van\nminstens 1 daarvan 1 – P(geen ontdekkingen) 1\n- 1 – P(geen ontdekkingen) = 1– 0,25 2 = 0,9375 (1p)\n- De kans op 2 foute ordners waarvan er minstens 1 wordt ontdekt,\nis 0,9375 0,2436 ⋅ 1\n- De gevraagde kans is 0,75 0,5128 ⋅ + 0,9375 0,2436 ⋅ = 0,61 (of 61%) (of\nnauwkeuriger) 1\nVraag Antwoord Scores\nZuiniger rijden",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2017-2-q14",
+      "exam_id": "vwo-wiskunde-a-2017-2",
+      "question_number": 14,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Zuiniger rijden",
+      "intro_text": "Veel moderne auto’s tonen op het bedieningspaneel figuur 1\neen schatting van het aantal kilometers dat je\nActieradius 545 km\nnog kunt rijden zonder te tanken.\n--------------------\nDit noem je de actieradius.\nTot. afstand 7927 km\nEen automobilist zag bijvoorbeeld de informatie\nvan figuur 1 op zijn bedieningspaneel.\nHier is ‘Tot. afstand’ de totale afstand die de\nauto tot dat moment heeft gereden.\nDe actieradius wordt berekend op basis van:\n- de nog aanwezige hoeveelheid benzine in de tank;\n- het rijgedrag tot op dat moment.\nToen dezelfde automobilist wat zuiniger ging rijden, figuur 2\nkreeg hij de informatie van figuur 2 te zien.\nActieradius 528 km\nZoals je ziet, heeft hij 20 km gereden.\n--------------------\nToch is zijn actieradius niet met 20 km\nTot. afstand 7947 km\nafgenomen, maar slechts met 17 km.\nHij is dus inderdaad iets zuiniger gaan rijden\nen hij heeft zodoende 3 kilometer ‘gewonnen’.\nDe automobilist neemt zich voor om op zekere dag zijn benzinetank\nvolledig te vullen en dan zo zuinig mogelijk te gaan rijden. De afstand in\nkm die hij rijdt vanaf het moment dat hij getankt heeft, noemen we x.\nDe automobilist houdt de eerste 200 km bij wat er gebeurt met de\nactieradius A (in km) op zijn bedieningspaneel. Zie de tabel.\ntabel\nx 0 50 100 150 200\nA(x) 625 582 539 496 452\nTussen x = 0 en x = 100 neemt de actieradius met minder dan 100 km af.\nDe automobilist ‘wint’ dus kilometers op dit traject.",
+      "question_text": "Bereken hoeveel kilometer hij op dit traject wint door zuinig te rijden.\nDe automobilist maakt een wiskundig model bij de tabel. Hij stelt de\nvolgende formule op:\n5000 - 7,2 x\nA x ( ) = ×\n5000 40000 - 3 x",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2017-2/fig-p10-03.png",
+        "/exam-assets/vwo-wiskunde-a-2017-2/fig-p10-01.png",
+        "/exam-assets/vwo-wiskunde-a-2017-2/fig-p10-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De actieradius neemt af met 625 − 539 = 86 km",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hij legt 100 km af terwijl zijn actieradius met 86 km afneemt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus hij wint 14 (km)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2017-2-q15",
+      "exam_id": "vwo-wiskunde-a-2017-2",
+      "question_number": 15,
+      "subject": "Wiskunde A",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Zuiniger rijden",
+      "intro_text": "Op het moment dat hij begint te rijden met de volle tank, dus als x = 0 , is\nde actieradius veel kleiner dan de afstand die hij in werkelijkheid zal rijden\nmet deze tankinhoud.\nOp het moment dat de tank leeg is, is de actieradius gelijk aan 0.",
+      "question_text": "Bereken hoeveel km de automobilist volgens het model met een volle tank\nin werkelijkheid méér kan rijden dan het bedieningspaneel bij vertrek\naangaf.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Bij de volle tank geldt A (0) = 625",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De vergelijking A x = ( ) 0 moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oplossing: x = 694 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus hij kan ( 694 − 625 = ) 69 (km) méér rijden (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2017-2-q16",
+      "exam_id": "vwo-wiskunde-a-2017-2",
+      "question_number": 16,
+      "subject": "Wiskunde A",
+      "topic": "Veranderingen & Differentiëren",
+      "subtopics": [
+        "Grafiek tekenen",
+        "Tekenen & Construeren",
+        "Raaklijn & Helling"
+      ],
+      "group_title": "Zuiniger rijden",
+      "intro_text": "Dat de automobilist inderdaad kilometers wint, kun je ook nagaan door het\nverloop te bekijken van de som ( ) S x van het aantal werkelijk gereden\nkilometers en de actieradius. Als de automobilist kilometers wint, zal ( ) S x\nnamelijk stijgend zijn. De formule voor ( ) S x is:\n5000 - 7,2 x\nS x ( ) = x + A x ( ) = x + ×\n5000 40000 - 3 x",
+      "question_text": "Bepaal de afgeleide van ( ) S x en laat met behulp van een schets van de\nafgeleide zien dat de automobilist op het traject van x = 0 tot x = 500\nvoortdurend kilometers wint.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voor het juiste gebruik van de quotiëntregel",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "De formule van de afgeleide − 7,2 (40000 ⋅ − 3 ) x − (5000 − 7,2 ) x ⋅− 3 S' x ( ) = + 1 5000 ⋅ (of een (40000 − 3 ) x 2 gelijkwaardige vorm)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een schets van de grafiek van de afgeleide op het interval [ 0;500 ]",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De grafiek van deze afgeleide ligt boven de x-as, dus S is stijgend (en dus wint de automobilist voortdurend kilometers)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nVoor het eerste antwoordelement uitsluitend 0 of 2 scorepunten toekennen.\nVraag Antwoord Scores\nGitaar",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2017-2-q17",
+      "exam_id": "vwo-wiskunde-a-2017-2",
+      "question_number": 17,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Exponentieel"
+      ],
+      "group_title": "Gitaar",
+      "intro_text": "In figuur 1 zie je een gitaar. De snaren zijn gespannen tussen de brug en\nde kam. Op de hals zijn zogenoemde frets (smalle metalen strips) te\nzien.\nfiguur 1\nAls je een snaar aanslaat zonder op een fret te drukken, gaat de hele\nsnaar tussen de brug en de kam trillen. Door een snaar tegen een fret aan\nte drukken, wordt de gebruikte snaarlengte korter. Je krijgt dan een\nandere toon. Om de goede tonen te krijgen, moet bij het bouwen van een\ngitaar de juiste plaats van de frets berekend worden.\nFiguur 2 geeft een schematisch zijaanzicht van de hals. De eerste 12 frets\nzijn daarin vanaf de brug genummerd.\nfiguur 2\nkam snaar brug\n12 11 10 9 8 7 6 5 4 3 2 1 0\nA4 d4\nL\nDe lengte van een snaar in cm tussen de brug en de kam noemen we L .\nA is de afstand in cm tussen de fret met nummer n en de kam, en d is\nn n\nde afstand in cm tussen de fret met nummer n en de brug.\nIn figuur 2 zijn A en d aangegeven. Voor A geldt de volgende formule:\n4 4 n\nA = L × 0,9439n\nn\nVan een bepaalde gitaar is de afstand tussen fret nummer 6 en de brug\ngelijk aan 20 cm.",
+      "question_text": "Bereken de lengte L van een snaar van deze gitaar. Rond je antwoord af\nop hele cm.\nDe groeifactor in de formule is berekend op basis van de volgende\nuitgangspunten:\n- er is een exponentieel verband tussen A en n;\nn\n- de 12e fret ligt precies midden tussen de brug en de kam.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2017-2/fig-p12-01.png",
+        "/exam-assets/vwo-wiskunde-a-2017-2/fig-p12-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "A 6 = L − 20",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "L − 20 = L ⋅ 0,9439 6",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking opgelost kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 68 (cm)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2017-2-q18",
+      "exam_id": "vwo-wiskunde-a-2017-2",
+      "question_number": 18,
+      "subject": "Wiskunde A",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen",
+        "Groeifactor"
+      ],
+      "group_title": "Gitaar",
+      "intro_text": null,
+      "question_text": "Bereken met behulp van deze twee uitgangspunten de groeifactor in vijf\ndecimalen nauwkeurig.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "A moet precies de helft van L zijn 12",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "g 12 = 0,5 (hierin is g de groeifactor per fretnummer)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking opgelost kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: g = 0,94387",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2017-2-q19",
+      "exam_id": "vwo-wiskunde-a-2017-2",
+      "question_number": 19,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Formule"
+      ],
+      "group_title": "Gitaar",
+      "intro_text": "De theoretische formule die hiervoor geldt, is:\nL\nA =\nn  n \n 12 \n2  \nDeze formule kan worden herleid tot:\nA = L × 0,9439n\nn",
+      "question_text": "Laat deze herleiding zien.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "A = L ⋅ 2 12",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "A = L ⋅  2 12 ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "2 12 ≈ 0,9439 geeft A = L ⋅ 0,9439n",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "− n\nn\n1 n\n − \nn \n \n− 1\nn",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2017-2-q20",
+      "exam_id": "vwo-wiskunde-a-2017-2",
+      "question_number": 20,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Gitaar",
+      "intro_text": "In de zestiende eeuw werd voor het berekenen van de positie van de frets\nde ‘Regel van 18’ gebruikt. Deze rekenwijze gaat als volgt:\n- Deel de totale snaarlengte L door 18. De uitkomst is de afstand\ntussen de brug en fret 1. Deze afstand is dus d .\n1\n- Bereken nu A , de afstand tussen fret 1 en de kam.\n1\n- Deel A door 18 en tel bij het antwoord vervolgens d op. Je hebt nu\n1 1\nd , de afstand tussen de brug en fret 2.\n2\n- Herhaal deze procedure om de afstand tussen de brug en fret 3 te\nberekenen, enzovoort.\nEen gitaarbouwer wil voor het plaatsen van de frets de afstanden tussen\nde brug en de frets weten. Hij kan deze afstanden met de Regel van 18 of\nmet de formule berekenen. Deze twee methoden leveren verschillende\nafstanden op. Ga uit van een afstand tussen brug en kam van 65 cm.",
+      "question_text": "Onderzoek hoeveel de afstand tussen de brug en fret 2, berekend met de\nformule, verschilt van de afstand berekend met de Regel van 18. Geef je\nantwoord in tienden van mm nauwkeurig.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De Regel van 18 geeft: d = 1 = 3,611 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "A = 1 65 − 3,611 = 61,389",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "+ 3,611 = 7,022 (of nauwkeuriger), dus d = 2 7,022 (cm) (of 18 nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De formule geeft: d = 65 − 65 0,9439 ⋅ 2 = 7,088 (cm) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: ( 7,088 − 7,022 = ) 0,07 cm (of 0,7 (mm))",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "65\n18\n61,389\n2\nOpmerking\n1\nAls in de formule de groeifactor 0,94387 of 0,5 12 gebruikt wordt, hiervoor\ngeen scorepunten in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q4: bij vraag 4 moeten altijd 4 scorepunten worden toegekend, ongeacht of er wel of geen antwoord gegeven is, en ongeacht het gegeven antwoord. "
+  ]
+}

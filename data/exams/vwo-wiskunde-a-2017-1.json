@@ -1,0 +1,956 @@
+{
+  "id": "vwo-wiskunde-a-2017-1",
+  "subject": "Wiskunde A",
+  "year": 2017,
+  "period": 1,
+  "title": "VWO Wiskunde A 2017 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 0.6,
+  "max_points": 78,
+  "source_url": "https://archief28.sitearchief.nl/archives/sitearchief/20230828000000/https://www.examenblad.nl/examen/wiskunde-a-vwo/2017/vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-a-2017-1-q01",
+      "exam_id": "vwo-wiskunde-a-2017-1",
+      "question_number": 1,
+      "subject": "Wiskunde A",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [],
+      "group_title": "Zonnepanelen1)",
+      "intro_text": "Veel mensen denken erover om zonnepanelen aan te schaffen. Bedrijven\nspelen daarop in en geven daar allerlei informatie over op hun websites.\nOp een dergelijke website tref je de volgende tekst aan:\nOmdat de elektriciteitsprijs voortdurend stijgt, kan investeren in\nzonnepanelen interessant zijn. Laten we om te beginnen eens uitgaan van\neen stijging van de elektriciteitsprijs van 5% per jaar. Verder gaan we uit\nvan een zonnepanelen-installatie met een opbrengst van 1750 kWh\n(kilowattuur) elektriciteit per jaar en een aanschafprijs van € 2995.",
+      "question_text": "Hoeveel jaar duurt het, volgens de informatie op deze website, voordat de\nelektriciteitsprijs verdubbeld is?",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2017-1/fig-p04-02.png",
+        "/exam-assets/vwo-wiskunde-a-2017-1/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Na t jaar is de prijs met een factor 1,05t vermenigvuldigd",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De vergelijking 1,05 t = 2 moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "15 (jaar) (of 14 (jaar)) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2017-1-q02",
+      "exam_id": "vwo-wiskunde-a-2017-1",
+      "question_number": 2,
+      "subject": "Wiskunde A",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "verwachte elektriciteitsopbrengst (kWh per jaar) 1667 2500 3750",
+      "intro_text": "De overheidssubsidie2) van 15% van de aanschafprijs is nog niet verwerkt in\nde prijzen van de tabel. De overheidssubsidie bedraagt maximaal € 650.\nDe terugverdientijd is de periode die het duurt tot het aankoopbedrag\nvan het systeem is terugverdiend via besparing op de elektriciteitskosten.\nIn het begin van 2013 schafte iemand het systeem van 12 zonnepanelen\naan met overheidssubsidie.",
+      "question_text": "Bereken, uitgaande van de verwachte elektriciteitsopbrengst, in welk jaar\nhet aankoopbedrag volledig is terugverdiend.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2017-1/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De opbrengst per jaar is 0,225 2500 ⋅ = 562,50 (euro)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "6299 0,15 ⋅ = 944,85 ; dit is meer dan 650 (euro) dus 650 (euro) subsidie",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het aankoopbedrag is 6299 − 650 = 5649 (euro)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De terugverdientijd is 5649 10,04 (jaar) dus in 2023 is het volledig 562,50 ≈ terugverdiend",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls een kandidaat als antwoord geeft ‘in het elfde jaar’, hiervoor geen\nscorepunten in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2017-1-q03",
+      "exam_id": "vwo-wiskunde-a-2017-1",
+      "question_number": 3,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Formule"
+      ],
+      "group_title": "verwachte elektriciteitsopbrengst (kWh per jaar) 1667 2500 3750",
+      "intro_text": "Als je de panelen zelf installeert, is de aanschafprijs lager. De aanbieder\nrekent dan € 1300 vaste kosten voor het systeem en € 325 per paneel. De\nelektriciteitsopbrengst van de panelen verandert niet bij een doe-het-\nzelfsysteem. Bij de volgende vragen laten we de subsidie buiten\nbeschouwing.\nVoor T, de terugverdientijd in jaren, kun je dan de volgende formule\nopstellen:\n1300 + 325 x\nT =\n46,9 x\nmet x het aantal panelen dat aangeschaft wordt.",
+      "question_text": "Leid deze formule af uit de gegevens.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Uit de tabel volgt dat de elektriciteitsopbrengst per paneel per jaar 208,3 (of 208,4) (kWh) is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De opbrengst in euro's voor x panelen is O = 0,225 208,3 ⋅ ⋅ x = 46,9 x (euro per jaar)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor de aanschafprijs geldt: P = 1300 + 325 x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De formule is dan: T  =  =",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": " P  1300 + 325 x\n O  46,9 x",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2017-1-q04",
+      "exam_id": "vwo-wiskunde-a-2017-1",
+      "question_number": 4,
+      "subject": "Wiskunde A",
+      "topic": "Veranderingen & Differentiëren",
+      "subtopics": [
+        "Raaklijn & Helling",
+        "Afgeleide"
+      ],
+      "group_title": "verwachte elektriciteitsopbrengst (kWh per jaar) 1667 2500 3750",
+      "intro_text": null,
+      "question_text": "Laat met behulp van de afgeleide van T zien dat de terugverdientijd daalt\nals je meer panelen aanschaft.\nnoot 2 In 2013 werd er door de overheid subsidie verstrekt bij het aanschaffen van\nzonnepanelen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2017-1/fig-p05-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "=",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Deze afgeleide herleiden tot  = ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De afgeleide is altijd negatief (dus de terugverdientijd daalt)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "d T 325 46,9 ⋅ x − (1300 + 325 ) 46,9 x ⋅\nd x (46,9 ) x 2\n− 1300 46,9 ⋅  − 60970 \n(46,9 ) x 2 (46,9 ) x 2\n \nof\nd T 325 46,9 ⋅ x − (1300 + 325 ) 46,9 x ⋅\n- = (2p)\nd x (46,9 ) x 2\n- Een schets van de afgeleide (1p)\n- De afgeleide is altijd negatief (dus de terugverdientijd daalt) (1p)\nVraag Antwoord Scores\nDe sociale ladder",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2017-1-q05",
+      "exam_id": "vwo-wiskunde-a-2017-1",
+      "question_number": 5,
+      "subject": "Wiskunde A",
+      "topic": "Kansrekening & Telproblemen",
+      "subtopics": [
+        "Grafiek aflezen",
+        "Berekenen",
+        "Argumentatie & Redeneren",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "De sociale ladder",
+      "intro_text": "In het najaar van 2012 publiceerde NRC Handelsblad een artikel over de\ninkomensverdeling in de Verenigde Staten.\nIn dit artikel wordt een model beschreven waarin per inkomensklasse\naangegeven wordt hoe groot de kans is dat je, als je geboren bent in een\ngezin in die inkomensklasse, zelf terechtkomt in een bepaalde\ninkomensklasse. Zie onderstaande figuur. Er worden vijf even grote\ninkomensklassen onderscheiden. Dit model gebruiken we in de rest van\nde opgave.\nfiguur\nINDELING INKOMENSGROEPEN VAN DE OUDERS\nlaagste hoogste\n20% 20% 20% 20% 20% 20% 20% 20% 20% 20%\nkansen van kinderen\n4% 4%\n9% 9% 14% 14%\n19% 19%\n24% 24%\n17% 17%\n20% 20%\n40% 40%\n24% 24%\n24% 24%\n18% 18%\n27% 27%\n23% 23%\n23% 23%\n23% 23%\n24% 24%\n19% 19%\n20% 20%\n20% 20% 10% 10%\n43% 43% 25% 25% 14% 14% 9% 9% 8% 8%\nJe kunt bijvoorbeeld aflezen dat van de kinderen met ouders in de laagste\ninkomensklasse 4% in de hoogste inkomensklasse terecht zal komen.\nDus: als je in de laagste inkomensklasse geboren wordt, heb je 4% kans\nom zelf in de hoogste inkomensklasse terecht te komen.\nDe bewering \"Amerikanen zitten vast op de sociale ladder\" die in het\nartikel gedaan wordt, wekt de suggestie dat de kans heel groot is dat\niemand in dezelfde inkomensklasse terechtkomt als zijn ouders.",
+      "question_text": "Bereken hoeveel procent van de mensen in de VS volgens de figuur in\ndezelfde inkomensklasse als hun ouders zal komen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Van de laagste inkomensklasse zal 43% van de kinderen in de laagste klasse blijven, dat is 8,6% van alle inwoners",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Zo ook voor de overige klassen: 4,8%; 4,6%; 4,8% en 8%",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 31(%) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Alle inkomensklassen zijn even groot, dus de percentages mogen\ngemiddeld worden 1\nDat gemiddelde is 43 + 24 + 23 + 24 + 40\n- 1 (1p)\n5\n- Het antwoord: 31(%) (of nauwkeuriger) (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2017-1-q06",
+      "exam_id": "vwo-wiskunde-a-2017-1",
+      "question_number": 6,
+      "subject": "Wiskunde A",
+      "topic": "Kansrekening & Telproblemen",
+      "subtopics": [
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "De sociale ladder",
+      "intro_text": "Iemand die in de laagste inkomensklasse geboren is, heeft (zie figuur)\neen kans van 0,57 om zelf in een hogere inkomensklasse terecht te\nkomen. We kijken nu naar een groep van 200 mensen die allemaal in de\nlaagste inkomensklasse geboren zijn.",
+      "question_text": "Bereken de kans dat meer dan de helft van deze mensen in een hogere\ninkomensklasse terechtkomt.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het aantal personen (X) dat in een hogere inkomensklasse terechtkomt, is binomiaal verdeeld met n = 200 en p = 0,57",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "P(X ≥ 101) = 1 – P(X ≤ 100)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze kans berekend kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 0,97 (of 97%) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2017-1-q07",
+      "exam_id": "vwo-wiskunde-a-2017-1",
+      "question_number": 7,
+      "subject": "Wiskunde A",
+      "topic": "Statistiek & Normale Verdeling",
+      "subtopics": [
+        "Steekproef",
+        "Significantie"
+      ],
+      "group_title": "De sociale ladder",
+      "intro_text": "Er zijn wel kritische geluiden als het gaat om de gegevens uit de figuur.\nDat slechts 4% van alle kinderen van ouders uit de laagste klasse het tot\nde hoogste klasse zou brengen, vindt men wel erg weinig.\nOm te onderzoeken of die 4% inderdaad te laag is ingeschat, heeft men\neen steekproef van 600 Amerikanen genomen van wie de ouders uit de\nlaagste inkomensklasse kwamen. Hiervan bleken 34 personen nu tot de\nhoogste inkomensklasse te behoren.",
+      "question_text": "Onderzoek of dit resultaat voldoende aanleiding geeft om te concluderen\ndat die 4% te laag is ingeschat. Neem een significantieniveau van 5%.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De hypothese H0: p = 0,04 moet getoetst worden tegen H1: p > 0,04",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het aantal (X) is binomiaal verdeeld met n = 600 en p = 0,04 (onder H0)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "P(X ≥ 34) = 1 – P(X ≤ 33)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze kans berekend kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "P( X ≥ 34) ≈ 0,03",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "0,03 < 0,05, er is dus voldoende aanleiding (om te concluderen dat 4% te laag is ingeschat)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2017-1-q08",
+      "exam_id": "vwo-wiskunde-a-2017-1",
+      "question_number": 8,
+      "subject": "Wiskunde A",
+      "topic": "Kansrekening & Telproblemen",
+      "subtopics": [
+        "Berekenen",
+        "Bewijzen & Afleiden",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "De sociale ladder",
+      "intro_text": "In het krantenartikel stond bij de figuur rechtsonder naast de 8%:\n\"8% kans dat je in de hoogste inkomensklasse geboren wordt en in de\nlaagste inkomensklasse terechtkomt.\" Volgens Nico is die tekst niet juist:\nde kans dat een willekeurig iemand in de VS in de hoogste\ninkomensklasse geboren wordt en later in de laagste inkomensklasse\nterechtkomt, is niet 8%.",
+      "question_text": "Laat zien dat Nico gelijk heeft door te berekenen hoe groot deze kans dan\nwel is.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De kans dat je in de hoogste inkomensklasse geboren wordt, is 20% (of 0,2)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De kans dat je in de hoogste inkomensklasse geboren wordt en in de laagste inkomensklasse terechtkomt, is 0,20 0,08 ⋅ = 0,016 (of 1,6%) (en dit is ongelijk aan 8%, dus Nico heeft gelijk)",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores\nEén miljard hartslagen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2017-1-q09",
+      "exam_id": "vwo-wiskunde-a-2017-1",
+      "question_number": 9,
+      "subject": "Wiskunde A",
+      "topic": "Statistiek & Normale Verdeling",
+      "subtopics": [
+        "Berekenen",
+        "Argumentatie & Redeneren"
+      ],
+      "group_title": "Eén miljard hartslagen",
+      "intro_text": "Een veelgehoorde bewering is dat het hart van zoogdieren gedurende hun\nleven ongeveer een miljard keer slaat. We gaan dat in deze opgave\nonderzoeken.\nEen zeker hondenras heeft een gemiddelde hartslag van 125 slagen per\nminuut. Met behulp van de bewering kun je dan de gemiddelde\nlevensduur van dit ras berekenen.",
+      "question_text": "Bereken zo de gemiddelde levensduur in jaren van dit hondenras.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het hondenras heeft een levensduur van  1 miljard   =  8 000 000 minuten",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "60 24 365 ≈ 15 (of 60 24 365,25 ≈ 15 ) (jaar) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": " 125 \nDat is 8 000 000 8 000 000\n⋅ ⋅ ⋅ ⋅\nof\n- 125 slagen per minuut betekent 365 24 60 125 ⋅ ⋅ ⋅ = 65 700 000 slagen per\njaar (of 365,25 24 60 125 ⋅ ⋅ ⋅ ≈ 65 745 000 slagen per jaar) 1\n- De levensduur is 1000 000 000 ≈ 15 (jaar) (of nauwkeuriger) (of\n65 700 000\n1000 000 000\n≈ 15 (jaar) (of nauwkeuriger)) 1\n65 745 000",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2017-1-q10",
+      "exam_id": "vwo-wiskunde-a-2017-1",
+      "question_number": 10,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Bewijzen & Afleiden",
+        "Argumentatie & Redeneren"
+      ],
+      "group_title": "Eén miljard hartslagen",
+      "intro_text": "Naar aanleiding van deze bewering kan een formule voor het verband\ntussen de hartslag en de levensverwachting opgesteld worden:\n1900\nH =\nL\nHier is L de levensverwachting (in jaren) en H de hartslag (in slagen per\nminuut).",
+      "question_text": "Toon aan dat deze formule uit de veelgehoorde bewering volgt.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het aantal minuten in een jaar is: 60 24 365 ⋅ ⋅ = 525600 (of 60 24 365,25 ⋅ ⋅ = 525960 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er geldt: L ⋅ 525600 H = 10 9",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "H =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "525600 ≈ 1900 dus H =",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "10 9\n525600 L\n10 9 1900\nL\nOpmerkingen\n− Als een kandidaat de vraag beantwoordt door met behulp van\n1900\nH = na te gaan dat 525600 H L ⋅ ⋅ gelijk is aan 1 miljard, ten\nL\nhoogste 2 scorepunten voor deze vraag toekennen.\n− Als een kandidaat voor het aantonen van de formule gebruik heeft\ngemaakt van de figuur, hiervoor geen scorepunten toekennen.\n− Als een kandidaat bij de vorige vraag en bij deze vraag tweemaal op\ndezelfde wijze rekent op basis van een foute omzetting van minuten in\njaren, hiervoor bij deze vraag geen scorepunten in mindering brengen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2017-1-q11",
+      "exam_id": "vwo-wiskunde-a-2017-1",
+      "question_number": 11,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Grafiek"
+      ],
+      "group_title": "Eén miljard hartslagen",
+      "intro_text": "Bij controle blijkt dat er dieren zijn waarvoor de formule ongeveer klopt,\nmaar ook dieren waar de formule helemaal niet voor klopt, zoals de aap\nen de muis. In werkelijkheid is het verband anders. In de figuur is de\nhartslag van een aantal soorten zoogdieren uitgezet tegen hun\nlevensverwachting. Langs de verticale as is een logaritmische\nschaalverdeling gebruikt.\nfiguur\nhartslag H 1000\n(slagen per\nminuut)\nmuis muis muis\nhamster hamster hamster\nrat rat rat\naap aap aap\nmarmot marmot marmot kat kat kat\nhond hond hond\n100\ngiraf giraf giraf\ntijger tijger tijger\nezel ezel ezel paard paard paard\nleeuw leeuw leeuw\nolifant olifant olifant\nwalvis walvis walvis\n10\n0 10 20 30 40 50 60 70\nlevensverwachting L (jaren)\nDe punten die de hamster en de walvis weergeven, liggen nagenoeg op\nde getekende rechte lijn. De walvis heeft een levensverwachting van\n60 jaar en een hartslag van 25 slagen per minuut. De hamster heeft een\nlevensverwachting van 3 jaar en een hartslag van 450 slagen per minuut.\nHet verband tussen H (de hartslag in slagen per minuut) en L (de\nlevensverwachting in jaren) is (bij benadering) exponentieel en is dus te\nschrijven als:\nH = b g ⋅ L\nUit de grafiek volgt dat b bij benadering 520 is en g bij benadering 0,95.",
+      "question_text": "Bereken met behulp van de gegevens van de hamster en de walvis g in\ndrie decimalen en b in gehelen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2017-1/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voor de groeifactor g geldt: g =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De groeifactor is g =  ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De beginwaarde is dus in gehelen 524",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De groeifactor in drie decimalen is 0,951",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "57 25\n450\n57 1\n 25 \n 450 \n450\n1 3\n  25  57 \n   \n  450  \n ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2017-1-q12",
+      "exam_id": "vwo-wiskunde-a-2017-1",
+      "question_number": 12,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Herleiden"
+      ],
+      "group_title": "Eén miljard hartslagen",
+      "intro_text": "Met de formule H = 520 0,95L ⋅ kun je de hartslag berekenen als je de\nlevensverwachting weet. Logischer is het om de levensverwachting te\nberekenen als je van een zoogdier de hartslag gemeten hebt.\nDaarom willen we de formule H = 520 0,95L ⋅ herleiden tot de vorm:\nL = a ⋅ log( H ) + b",
+      "question_text": "Voer deze herleiding uit. Geef a en b in 2 decimalen nauwkeurig.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "0,95 =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "L = 0,95 log 520  ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "L =  ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "L =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "L = − 44,89 log ⋅ ( H ) + 121,92 (dus a = − 44,89 en b = 121,92 )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "L H\n520\n H \n \n H \nlog 520  \nlog(0,95)\nlog ( H ) − log(520)\nlog(0,95)\nof\n- log( H ) = log(520 0,95 ) ⋅ L (1p)\n- log( H ) = log(520) + log(0,95 ) L (1p)\n- log( H ) = log(520) + L ⋅ log(0,95) (1p)\nlog ( H ) − log(520)\n- L = (1p)\nlog(0,95)\n- L = − 44,89 log ⋅ ( H ) + 121,92 (dus a = − 44,89 en b = 121,92 ) (1p)\nVraag Antwoord Scores\nDe Vierdaagse van Nijmegen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2017-1-q13",
+      "exam_id": "vwo-wiskunde-a-2017-1",
+      "question_number": 13,
+      "subject": "Wiskunde A",
+      "topic": "Kansrekening & Telproblemen",
+      "subtopics": [
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "De Vierdaagse van Nijmegen",
+      "intro_text": "De Vierdaagse van Nijmegen is een wandelevenement in juli dat ieder\njaar heel wat uitvallers kent. Dat aantal uitvallers heeft vaak te maken met\nde temperatuur tijdens de Vierdaagse.\nRegelmatig maakt het KNMI, voorafgaand aan een bepaald jaar, een\nkansmodel van de verdeling van de hoogste temperatuur in dat jaar. Deze\nkansmodellen worden gebaseerd op de gegevens (de hoogste\ntemperaturen) uit de voorgaande jaren. Het KNMI gaat ervan uit dat het\ndaarbij steeds om normale verdelingen gaat. Twee van dergelijke\nmodellen zie je in figuur 1. Je kunt zien dat het model van 2006 ten\nopzichte van dat van 1980 sterk naar rechts is verschoven. In figuur 1 is\nte zien dat de kans op een hoogste temperatuur van, bijvoorbeeld, 35 °C\nof meer in 2006 fors groter is dan in 1980.\nfiguur 1\nnormale verdeling voor 1980 normale verdeling voor 1980 normale verdeling voor 1980 normale verdeling voor 1980\nnormale verdeling voor 2006 normale verdeling voor 2006 normale verdeling voor 2006 normale verdeling voor 2006\n22 24 26 28 30 32 34 36 38 40\nwarmste moment in het jaar in ºC\nBij de normale verdelingscurve van 2006 hoort μ = 33,5 en σ = 1,8 .",
+      "question_text": "Bereken voor 2006 op basis van het model van 2006 de kans op een\nhoogste temperatuur van 35 °C of meer.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2017-1/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "P( X ≥ 35 µ = 33,5 en σ = 1,8) moet berekend worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze kans berekend kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 0,20 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls een kandidaat met 34,5 °C heeft gerekend in plaats van 35 °C, hiervoor\ngeen scorepunten in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2017-1-q14",
+      "exam_id": "vwo-wiskunde-a-2017-1",
+      "question_number": 14,
+      "subject": "Wiskunde A",
+      "topic": "Statistiek & Normale Verdeling",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "De Vierdaagse van Nijmegen",
+      "intro_text": "Voor 1980 was de kans op een hoogste temperatuur van 35 °C of meer\nveel kleiner. Die kans was slechts 0,01. De kans op een hoogste\ntemperatuur van 31,0 °C of meer was toen 0,5.",
+      "question_text": "Bereken de standaardafwijking voor het jaar 1980. Geef je antwoord in\néén decimaal nauwkeurig.\nOok voor 1951 heeft het KNMI een normale verdelingscurve bepaald.\nVoor die verdeling van 1951 geldt: μ = 29,8 en σ = 1,8 .\nOp de uitwerkbijlage zijn, behalve de temperatuurverdelingen van 1980 en\n2006, ook nog vier andere verdelingen A tot en met D getekend. Eén van\ndeze vier hoort bij de verdeling van 1951.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het gemiddelde van 1980 is 31,0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er moet gelden: P( X ≥ 35 µ = 31,0 en σ = ?) = 0,01",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking opgelost kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 1,7",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls een kandidaat met 34,5 °C heeft gerekend in plaats van 35 °C, hiervoor\ngeen scorepunten in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2017-1-q15",
+      "exam_id": "vwo-wiskunde-a-2017-1",
+      "question_number": 15,
+      "subject": "Wiskunde A",
+      "topic": "Statistiek & Normale Verdeling",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "De Vierdaagse van Nijmegen",
+      "intro_text": null,
+      "question_text": "Welke van de vier grafieken A tot en met D op de uitwerkbijlage hoort\nbij 1951? Licht je antwoord toe.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-a-2017-1/worksheet-q15.png",
+      "rubric": [
+        {
+          "criterion": "De standaardafwijking van 1951 is gelijk aan die van 2006",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De grafiek van 1951 heeft dezelfde vorm als die van 2006 (of de top ligt even hoog of de grafiek is even breed als die van 2006)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De grafiek van 1951 moet symmetrisch zijn in de verticale lijn bij μ = 29,8",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Grafiek B hoort dus bij 1951",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\nof\n- Grafieken C en D vallen af in verband met het gemiddelde (1p)\n- De standaardafwijking van 1951 is gelijk aan de standaardafwijking van\n2006 1\n- De grafiek van 1951 heeft dezelfde vorm als die van 2006 (of de top\nligt even hoog of de grafiek is even breed als die van 2006) 1\n- Grafiek B hoort dus bij 1951 (1p)\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2017-1-q16",
+      "exam_id": "vwo-wiskunde-a-2017-1",
+      "question_number": 16,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Grafiek"
+      ],
+      "group_title": "De Vierdaagse van Nijmegen",
+      "intro_text": "Het is natuurlijk niet zo dat het warmste moment van een jaar ook altijd\ntijdens de Vierdaagse valt. Zoals te zien is in figuur 2 gebeurde dat wel in\n1972 en in 2006. In deze figuur staat ook de trendlijn van de maximale\ntemperaturen tijdens de Vierdaagse.\nfiguur 2\n38\ntemperatuur\nin ˚C\n36\n34\n32\n30\n28\n26\n24\n22\n20\n18\n1950 1955 1960 1965 1970 1975 1980 1985 1990 1995 2000 2005 2010\nLegenda: jaar\nmax. jaartemp. max. temp. tijdens Vierd.\ngeschatte trend geschatte trend Vierd.\nDeze trendlijn van de Vierdaagse is een rechte lijn.",
+      "question_text": "Stel een formule op van deze trendlijn en bereken daarmee in welk jaar\nde trendlijn een maximale temperatuur van 28 °C zal geven tijdens de\nVierdaagse.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2017-1/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een formule van de trendlijn is van de vorm y = at + b (met t = 0 in 1950)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De begintemperatuur is 22 °C, dus b  = 22",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een punt op de grafiek is (40, 24) dus a = = 0,05 (dus de 40 gevraagde formule is y = 0,05 t + 22)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De vergelijking 0,05 t + 22 = 28 moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: t = 120, dus in het jaar 2070",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\n24 − 22\nOpmerking\nVoor het aflezen van een of meer punten uit de grafiek geldt, uitgaande van\nde horizontale coördinaat, een afleesmarge van 0,3 °C voor de verticale\ncoördinaat.\nVraag Antwoord Scores\nDe formule van Riegel en kilometertijden",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2017-1-q17",
+      "exam_id": "vwo-wiskunde-a-2017-1",
+      "question_number": 17,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "De formule van Riegel en kilometertijden",
+      "intro_text": "De marathonloper Pete Riegel ontwikkelde een eenvoudige formule om te\nvoorspellen welke tijd een hardloper nodig zou hebben om een bepaalde\nafstand af te leggen, op basis van zijn tijden op eerder gelopen afstanden.\nDie formule luidt als volgt:\n1,07\n d \nT = T ⋅ 2 \n2 1 d\n 1 \n1T is de tijd, uitgedrukt in seconden, die gelopen is op de afstand 1d en 2T\nis de voorspelde tijd in seconden op de afstand d . De formule is geldig\n2\nvoor afstanden vanaf 1500 meter tot en met 42 195 meter, de marathon.\nDe formule is onafhankelijk van de gebruikte eenheden, dus 1d en d\n2\nmogen bijvoorbeeld allebei in km worden ingevuld of allebei in m.\nHarald loopt de 1500 meter in 4 minuten en 52 seconden.",
+      "question_text": "Bereken in minuten en seconden Haralds te verwachten tijd op de\n10 000 meter.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "4 minuten en 52 seconden komt overeen met 292 seconden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "T 2 = 292 ⋅   ≈ 2223 (seconden) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dat is 37 minuten en 3 seconden",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "10000 1,07\n \n 1500 ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2017-1-q18",
+      "exam_id": "vwo-wiskunde-a-2017-1",
+      "question_number": 18,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "De formule van Riegel en kilometertijden",
+      "intro_text": "Het ligt voor de hand dat de gemiddelde snelheid lager wordt als de te\nlopen afstand groter wordt. Dat is ook in overeenstemming met de\nformule: als de afstand tweemaal zo groot wordt, dan geldt volgens de\nformule van Riegel dat de gemiddelde snelheid altijd met hetzelfde\npercentage afneemt.",
+      "question_text": "Bereken dit percentage.\nEen andere maat voor de snelheid is de kilometertijd K, het aantal\nseconden dat een hardloper gemiddeld per kilometer nodig heeft. In\nformulevorm:\nK = T\nd\nHierbij is T de totale tijd in seconden en d de afstand in kilometers.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Als, bijvoorbeeld, d = 1 1500 (m) en 1 T = 292 (s), dan is d 2 = 2 ⋅ d 1 = 3000 (m)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dan geldt: T 2 = 292 ⋅   ( 613,03) ≈ (s)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gemiddelde snelheden zijn: 1500 ( 5,137) (m/s) en 292 ≈ 3000 ( 4,894) (m/s)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "4,894 ( 0,953)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (een afname van) 5(%) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\n3000 1,07\n \n 1500 \n613,03 ≈\n5,137 ≈\nof\n- Als 1T de tijd op afstand 1d is, dan geldt, met d 2 = 2 ⋅ d 1 , dat\n  1,07   1,07\nd 2 2 ⋅ d 1\nT 2 = T 1 ⋅   = T 1 ⋅   1\n d 1   d 1 \n- T = T ⋅ 2 1,07 ( ≈ 2,099 ⋅ T ) (1p)\n2 1 1\nd  d  2 d\n- De gemiddelde snelheid 2 =  2 =  1 (1p)\nT 2 1,07 ⋅ T 2 1,07 ⋅ T\n2  1  1\n- 2 ( 0,953) ≈ (1p)\n2 1,07\n- Het antwoord: (een afname van) 5(%) (of nauwkeuriger) (1p)\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2017-1-q19",
+      "exam_id": "vwo-wiskunde-a-2017-1",
+      "question_number": 19,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "De formule van Riegel en kilometertijden",
+      "intro_text": "Als we naar de wereldrecords op de langere loopafstanden kijken, dan\nblijken de kilometertijden heel goed te voorspellen te zijn met de formule\nvan Riegel. Dat is opmerkelijk want die afstanden werden door\nverschillende hardlopers gelopen.\nHet wereldrecord op de 1500 meter is precies 3 minuten en 26\nseconden1). Uitgaande van dit wereldrecord kunnen de tijden voor de\nwereldrecords op de andere afstanden met behulp van de formule van\n1,07\n d \nRiegel berekend worden met T = 206 ⋅  . In deze formule is T de\n 1,5 \ngelopen tijd in seconden voor het wereldrecord op de afstand d km.\nT\nMet behulp van deze formule en de formule K = is het mogelijk de\nd\nvolgende formule op te stellen voor de kilometertijden van de\nwereldrecords:\nK = 133,49 ⋅ d 0,07\nHierbij is K de kilometertijd in seconden en d de afstand in kilometers.",
+      "question_text": "Laat zien hoe de laatste formule met behulp van de andere formules kan\nworden opgesteld.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "K =  = ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "K =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "K =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "K = 133,49 ⋅ d 0,07",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "  1,07\nd\n206 ⋅ \n T   1,5 \n d  d\nd 1,07\n206 1,5 ⋅\n1,07\nd\n133,49⋅ d 1,07\nd\nof\n   1,07  1,07\nd d\n- T =  206 ⋅   =  206 ⋅ (1p)\n  1,5   1,5 1,07\n \n- T = 133,49 ⋅ d 1,07 (1p)\n T  133,49 ⋅ d 1,07\n- K =  =  (1p)\n d  d\n- K = 133,49 ⋅ d 0,07 (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2017-1-q20",
+      "exam_id": "vwo-wiskunde-a-2017-1",
+      "question_number": 20,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Grafiek tekenen",
+        "Tekenen & Construeren",
+        "Raaklijn & Helling"
+      ],
+      "group_title": "De formule van Riegel en kilometertijden",
+      "intro_text": null,
+      "question_text": "Laat, uitgaande van K = 133,49 ⋅ d 0,07 , met behulp van de afgeleide K ′\nzien dat de kilometertijden afnemend stijgen.\nnoot 1 Dit record geldt sinds 1998. In deze opgave gaan we ervan uit dat dit record nog\nsteeds geldt.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2017-1/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "K ′= 133,49 0,07 ⋅ ⋅ d 0,07 1 −",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "K ′= 133,49 0,07 ⋅ ⋅ d − 0,93 ( 9,34 ≈ ⋅ d − 0,93 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "K is positief, dus K is stijgend ′",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "K daalt vanwege de negatieve exponent (dus K is afnemend stijgend) ′",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- K ′= 133,49 0,07 ⋅ ⋅ d 0,07 1 − (1p)\n- Een schets van de grafiek van K ′ (1p)\n- K is positief, dus K is stijgend ′ (1p)\n- De grafiek van K daalt (dus K is afnemend stijgend) ′ (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf: parsed (582 chars)"
+  ]
+}

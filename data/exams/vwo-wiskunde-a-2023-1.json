@@ -1,0 +1,1022 @@
+{
+  "id": "vwo-wiskunde-a-2023-1",
+  "subject": "Wiskunde A",
+  "year": 2023,
+  "period": 1,
+  "title": "VWO Wiskunde A 2023 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 1.4,
+  "max_points": 80,
+  "source_url": "https://www.examenblad.nl/2023/vwo/vakken/exacte-vakken/wiskunde-a-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-a-2023-1-q01",
+      "exam_id": "vwo-wiskunde-a-2023-1",
+      "question_number": 1,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Lineair"
+      ],
+      "group_title": "Duiken",
+      "intro_text": "Karima volgt een duikcursus voor beginners. In het theorieboekje wordt\nuitgelegd dat er onder water een grotere druk heerst dan boven water.\nAan de oppervlakte is de druk 1 bar. Omdat een duiker op grotere diepte\nlucht inademt onder een hogere druk verbruikt hij zijn luchtvoorraad\nsneller en is de maximale duiktijd korter.\nDoor het gewicht van het water neemt de druk onder water lineair toe met\nde diepte: zie de onderstaande tabel.\ntabel\ndiepte druk\n0 m 1 bar\n10 m 2 bar\n20 m 3 bar\n30 m 4 bar\n40 m 5 bar\nEen duiker neemt samengeperste lucht mee in een duikfles om onder\nwater te kunnen ademen. Het is van levensbelang om een duik goed te\nplannen, zodat de duiker nooit zonder lucht komt te zitten. De maximale\nduiktijd op grond van de beschikbare luchtvoorraad kan volgens het\ntheorieboekje van Karima berekend worden met de volgende formule1):\nV b ( - e )\nT =\nq p ×\nHierin is T de maximale duiktijd op een vaste diepte in minuten, V de\ninhoud van de duikfles in liters, zijn b en e de druk in de fles in bar aan het\nbegin respectievelijk aan het eind van de duik, is q het luchtverbruik van\nde duiker in liter/minuut en p de druk op de duikdiepte.\nKarima is van plan een duik op een diepte van 10 meter uit te voeren. Ze\nheeft een duikfles met een inhoud van 14 liter die gevuld is met lucht met\neen druk van 200 bar. Karima weet in eerste instantie haar luchtverbruik\nniet en maakt gebruik van het gegeven dat het luchtverbruik van een met\nhaar vergelijkbare duiker 18 liter/minuut is. Aan het einde van de duik wil\nze als reserve nog minstens 50 bar druk in haar fles hebben.",
+      "question_text": "Bereken met deze gegevens hoeveel minuten haar duik maximaal mag\nduren. Geef je antwoord in hele minuten.\nnoot 1 Er zijn ook formules waarbij rekening gehouden wordt met de tijdsduur van de duik en\nde druk tijdens het dalen en stijgen, maar in deze opgave laten we dat buiten\nbeschouwing.\nIn bovenstaande berekening is voor het luchtverbruik van Karima een\nwaarde van een met haar vergelijkbare duiker gebruikt. Voor een\nnauwkeuriger berekening wil zij haar individuele luchtverbruik berekenen\nop basis van gegevens van een vorige duik. Eerder heeft Karima een duik\ngemaakt met een duikdiepte van 15 meter. Ze begon met een volle\nduikfles van 14 liter met 200 bar druk. Aan het einde van haar duik, na\n49 minuten, had ze nog 63 bar druk in haar duikfles.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2023-1/fig-p03-02.png",
+        "/exam-assets/vwo-wiskunde-a-2023-1/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Op 10 meter diepte is de druk volgens de tabel 2 bar",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "T =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 58 (minuten)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "14(200 50) -\n18 2 ×",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2023-1-q02",
+      "exam_id": "vwo-wiskunde-a-2023-1",
+      "question_number": 2,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Duiken",
+      "intro_text": null,
+      "question_text": "Bereken haar luchtverbruik in liter per minuut tijdens die duik. Geef je\nantwoord in één decimaal.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Op 15 meter diepte is de druk 2,5 bar",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "49 =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 15,7 (liter/minuut)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "14(200 - 63)\nq × 2,5",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2023-1-q03",
+      "exam_id": "vwo-wiskunde-a-2023-1",
+      "question_number": 3,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Duiken",
+      "intro_text": "Om sneller de maximale duiktijd te berekenen, is het handig om in plaats\nvan de druk p op de duikdiepte direct de duikdiepte d in meter in de\nformule in te kunnen vullen. Hiervoor moet de formule aangepast worden.",
+      "question_text": "Stel met behulp van de tabel een dergelijke formule voor T op.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Met behulp van de tabel kan een verband tussen p en d opgesteld worden van de vorm p = a d × + b",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het verband is p = 0,1 d + 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De bedoelde formule voor de maximale duiktijd wordt dan V b ( - e ) T = (of een gelijkwaardige formule)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "q (0,1 d + 1)\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2023-1-q04",
+      "exam_id": "vwo-wiskunde-a-2023-1",
+      "question_number": 4,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Grafiek tekenen",
+        "Tekenen & Construeren",
+        "Raaklijn & Helling"
+      ],
+      "group_title": "Duiken",
+      "intro_text": "Voor een situatie met een fles van 10 liter met een begindruk van 180 bar,\neen einddruk van 60 bar en een luchtverbruik van een duiker van\n25 liter/minuut geldt voor de maximale duiktijd de volgende formule:\n1200\nT =\n2,5 d + 25\nDeze functie is dalend.",
+      "question_text": "Onderzoek met behulp van de afgeleide van T of de maximaal toegestane\nduiktijd in deze situatie toenemend of afnemend daalt bij grotere\nduikdiepte.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "T ' d ( ) =",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Een schets van de grafiek van T '",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "T ' (is negatief en) wordt ‘steeds minder negatief’, dus de maximaal toegestane duiktijd is afnemend dalend (bij grotere duikdiepte)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "0 (2,5 × d + 25) - 1200 2,5 ×\n(2,5 d + 25) 2\nof\n- T = 1200(2,5 d + 25) - 1 (1p)\n- 2 - 3000\n- T ' d ( ) =- 3000(2,5 d + 25) ( = ) (1p)\n(2,5 d + 25) 2\n2 1\n- Als d toeneemt, dan (neemt (2,5 d + 25) toe en) neemt af\n(2,5 d + 25) 2\n- 3000 - 3000\ndus neemt toe (of wordt ‘steeds minder\n(2,5 d + 25) 2 (2,5 d + 25) 2\nnegatief’) 1\n- T ' neemt toe dus de maximaal toegestane duiktijd is afnemend dalend (bij\ngrotere duikdiepte) 1\nOpmerkingen\n- Voor het eerste antwoordelement van het eerste antwoordalternatief\nmag voor een niet volledig juist antwoord 1 scorepunt worden\ntoegekend.\n- Als bij het differentiëren de quotiëntregel niet is gebruikt, mogen voor\nhet eerste antwoordelement van het eerste antwoordalternatief geen\nscorepunten worden toegekend.\nVraag Antwoord Scores\nEngelendeel",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2023-1-q05",
+      "exam_id": "vwo-wiskunde-a-2023-1",
+      "question_number": 5,
+      "subject": "Wiskunde A",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Engelendeel",
+      "intro_text": "Traditioneel gebrouwen whisky wordt enkele jaren in houten vaten\nopgeslagen om daarin te rijpen. In het algemeen geldt: hoe langer de\nwhisky rijpt, hoe beter hij smaakt. Lang rijpen heeft echter een nadeel:\neen deel van de whisky gaat verloren doordat deze in het houten vat trekt\nof verdampt.\nHet deel van de whisky dat tijdens het rijpen verloren gaat, wordt het\nengelendeel genoemd. Het engelendeel wordt uitgedrukt in een\npercentage per jaar.\nVan een bepaald soort whisky is het engelendeel 4,5%. Neem aan dat het\nengelendeel elk jaar hetzelfde percentage is.",
+      "question_text": "Bereken hoelang het duurt totdat nog maar de helft van de whisky over is.\nGeef je antwoord in jaren en gehele maanden.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het inzicht dat de vergelijking 0,955 x = 0,5 moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: x = 15,05... , dus 15 jaar en 1 maand",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2023-1-q06",
+      "exam_id": "vwo-wiskunde-a-2023-1",
+      "question_number": 6,
+      "subject": "Wiskunde A",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Engelendeel",
+      "intro_text": "In werkelijkheid is bij traditioneel gebrouwen whisky het engelendeel niet\nieder jaar even groot. Zeker aan het begin van de rijpingsperiode is dit\ndeel een stuk groter, doordat de whisky nog in het hout moet trekken.\nPappy Van Winkle 23 is een zeer exclusieve whisky die op traditionele\nwijze geproduceerd wordt en, zoals de naam al suggereert, 23 jaar in een\nhouten vat rijpt voordat hij in flessen gedaan wordt. Op de website van de\nproducent staat het volgende:\nHet rijpingsproces begint met een vat met 200 liter whisky. Het eerste jaar\ngaat er maar liefst 10% verloren, doordat de whisky in het hout trekt. De\n8 jaren erna gaat er 4% per jaar verloren en daarna steeds 3% per jaar.\nTenslotte gaat er van het eindproduct ook nog 6 liter verloren bij het\nvullen van de flessen.\nPappy Van Winkle 23 wordt verkocht in flessen van 750 ml.",
+      "question_text": "Bereken hoeveel van zulke flessen kunnen worden gevuld, uitgaande van\n200 liter whisky.\nDe meeste whisky rijpt tegenwoordig niet meer in houten vaten. In plaats\ndaarvan wordt de whisky in grote metalen ketels gedaan en worden er\nhoutsnippers aan toegevoegd. Hierdoor wordt het engelendeel beperkt tot\nzo’n 3% per jaar. Voor het vervolg van de opgave gaan we ervan uit dat\nhet engelendeel ieder jaar 3% is.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2023-1/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Na het eerste jaar is er nog 200 0,9 × = 180 liter over",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Na 23 jaar is er nog 180 0,96 × 8 × 0,97 14 = 84,77... liter over",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Uiteindelijk belandt 84,77... - 6 = 78,77... liter in flessen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "= 105,02... , dus 105 (flessen)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "78,77...\n0,75",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2023-1-q07",
+      "exam_id": "vwo-wiskunde-a-2023-1",
+      "question_number": 7,
+      "subject": "Wiskunde A",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Grafiek aflezen",
+        "Berekenen"
+      ],
+      "group_title": "Engelendeel",
+      "intro_text": "Bij de massaproductie van whisky wordt ervoor gezorgd dat de totale\nhoeveelheid whisky gelijk blijft door jaarlijks de ketel weer bij te vullen met\nnieuw geproduceerde whisky. Hierdoor ontstaat er een mengsel dat maar\nvoor een deel uit de oorspronkelijke whisky bestaat.\nBijvoorbeeld: Een ketel bevat 500 liter whisky. Na een jaar is daarvan 3%,\ndus 15 liter, verloren gegaan. Er wordt aan het eind van dat jaar\n15 liter nieuw geproduceerde whisky in de ketel gedaan, zodat er dan\n485 liter whisky van 1 jaar oud en 15 liter whisky van 0 jaar oud in zit. Aan\nhet eind van het tweede jaar is er weer 15 liter verloren gegaan en ook dit\nwordt weer aangevuld met nieuw geproduceerde whisky, enzovoorts.\nIn de tabel staat voor een aantal jaren de samenstelling van het mengsel\naan het eind van het jaar, in procenten.\ntabel\nleeftijd van de whisky\njaar (n) n n –1 n –2 n –3 n –4\n0 100 0 0 0 0\n1 97 3 0 0 0\n2 94,09 2,91 3 0 0\n3 91,27 2,82 2,91 3 0\n4 88,53 2,74 2,82 2,91 3\n5 85,87 … … … …\nIn de tabel kun je bijvoorbeeld aflezen dat aan het eind van het 4e jaar\n88,53% van het mengsel bestaat uit 4 jaar oude whisky, 2,74% uit 3 jaar\noude whisky, 2,82% uit 2 jaar oude whisky, 2,91% uit 1 jaar oude whisky\nen 3% uit nieuw geproduceerde whisky (0 jaar oude whisky).",
+      "question_text": "Bereken hoeveel procent van het mengsel aan het eind van het 7e jaar\nbestaat uit whisky van 5 jaar of ouder. Geef je antwoord in twee\ndecimalen.\nAls we alleen kijken naar de later toegevoegde whisky in een bepaald\njaar, dan vormen de percentages later toegevoegde whisky’s in dat jaar\neen meetkundige rij.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2023-1/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het percentage whisky van 7 jaar oud is 100 0,97 × 7 = 80,79...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De percentages whisky van 6 en 5 jaar oud zijn respectievelijk 3 0,97 × 6 = 2,49... en 3 0,97 × 5 = 2,57...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het totale percentage is dus 85,873…",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 85,87(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Het maken van een verder ingevulde tabel (3p)\n- Het antwoord: 85,87(%) (1p)\nOpmerkingen\n- Bij het tweede antwoordalternatief mogen bij het eerste\nantwoordelement voor een niet volledig juist antwoord 1 of\n2 scorepunten worden toegekend.\n- Bij het tweede antwoordalternatief mag ook, als gevolg van tussentijds\nafronden, het antwoord 85,88(%) worden geaccepteerd.\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 7 moet de tweede opmerking - Bij het tweede antwoordalternatief mag ook, als gevolg van tussentijds afronden, het antwoord 85,88(%) worden geaccepteerd. vervangen worden door: - Bij beide antwoordalternatieven mag, als gevolg van tussentijds afronden, het antwoord 85,88(%) worden geaccepteerd. en Op pagina 9,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2023-1-q08",
+      "exam_id": "vwo-wiskunde-a-2023-1",
+      "question_number": 8,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Engelendeel",
+      "intro_text": "Om te berekenen hoeveel procent van een whiskymengsel bestaat uit\nlater toegevoegde whisky, kun je de termen uit deze meetkundige rij bij\nelkaar optellen.\nn - 1\nEr geldt dus: T n ( ) = W k ( ) met W k =× ( ) 3 0,97k\nk = 0\nIn deze formule is ( ) T n het percentage later toegevoegde whisky\nna n jaar en W k het percentage whisky van k jaar oud in het mengsel. ( )",
+      "question_text": "Bereken, gebruik makend van bovenstaande somformule, welk\npercentage van het mengsel na 7 jaar bestaat uit alle later toegevoegde\nwhisky. Geef je antwoord in één decimaal.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Beschrijven hoe T (7) = W k ( ) met de GR berekend kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 19,2(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "6\nk = 0\nof\n- ( W (0) = 3; W (1) = 2,91; W (2) = 2,82; W (3) = 2,74;)\nW (4) = 2,65...; W (5) = 2,57...; W (6) = 2,49... 1\n- Het antwoord: 19,2(%) (1p)\nVraag Antwoord Scores\nGewicht in beweging",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2023-1-q09",
+      "exam_id": "vwo-wiskunde-a-2023-1",
+      "question_number": 9,
+      "subject": "Wiskunde A",
+      "topic": "Veranderingen & Differentiëren",
+      "subtopics": [
+        "Berekenen",
+        "Straling & Kernfysica"
+      ],
+      "group_title": "Gewicht in beweging",
+      "intro_text": "Begin deze eeuw deed de bioloog Yunsheng Ma samen met andere\nbiologen onderzoek naar het verband tussen het lichaamsgewicht, de\nhoeveelheid lichaamsbeweging en het eetpatroon tijdens feestdagen van\neen groep Amerikanen.\nBij het onderzoek naar de invloed van beweging op het lichaamsgewicht\nspeelt de MET-waarde1) een rol. De MET-waarde is een eenheid voor de\nhoeveelheid energie die een bepaalde fysieke activiteit kost ten opzichte\nvan de hoeveelheid benodigde energie in rust. Eén MET komt overeen\nmet de ruststofwisseling, de hoeveelheid energie die verbruikt wordt\ntijdens stilzitten. De MET-waarde van lichamelijke activiteiten varieert van\n0,9 MET (tijdens slaap) tot 18 MET (bij zware inspanning). In de tabel is\nvoor een aantal activiteiten de MET-waarde voor volwassen mannen\nweergegeven.\ntabel\nactiviteit MET-waarde 18 jaar en ouder\nstilzitten 1\nwandelen, rustig, 3-5 km/uur 3,5\nwandelen, stevig, 5-6 km/uur 4,3\nfietsen, rustig, 16-19 km/uur 4,0\nfietsen, stevig, 19-22 km/uur 8,0\nhardlopen, algemeen 8,0\nwielrennen 15,8\nzwemmen, recreatief 4,0\nzwemmen, sportief 9,8\nMet behulp van de MET-waarde en de duur van de activiteit kan het\naantal MET-minuten of MET-uren van een activiteit berekend worden. Als\neen volwassen man bijvoorbeeld 45 minuten lang rustig fietst, dan zegt\nmen ook wel dat hij 180 MET-minuten of 3 MET-uren heeft uitgevoerd. Dit\ngebruikt men om de mate van lichaamsbeweging te beschrijven.\nEen volwassen man wandelt wekelijks met een snelheid van 4 km/uur in\n2 uur een rondje van 8 km. Hij wil meer MET-uren realiseren en besluit\nom hetzelfde rondje met een snelheid van 6 km/uur te gaan wandelen. De\ntijd die ‘overblijft’ van die 2 uur, wordt stilzittend doorgebracht.",
+      "question_text": "Onderzoek of dit voor hem het gewenste resultaat oplevert.\nnoot 1 MET: Metabolic Equivalent of Task\nOm meer MET-uren te realiseren, wil deze volwassen man per week\nmaximaal 3 keer (op dinsdag, woensdag en/of donderdag) een uur fietsen\nof een uur hardlopen en daarmee in totaal precies 12 MET-uren\nrealiseren. Hij kan dan bijvoorbeeld hardlopen op dinsdag en rustig\nfietsen op donderdag. Hij wil op één dag één uur dezelfde activiteit\nuitvoeren dus wisselen van activiteit na een half uur is voor hem geen\noptie.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2023-1/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het aantal MET-uren van de wandeling was 2 3,5 × = 7 (of 420 MET- minuten)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De nieuwe tijd voor zijn wandeling is 8 1,33... uur (of 80 minuten)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het aantal MET-uren van de wandeling wordt 1,33... 4,3 × = 5,73... (of 344 MET-minuten)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De overblijvende 0,66… uur (of 40 minuten) komt overeen met 0,66… MET-uren (of 40 MET-minuten)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De totale MET-tijd wordt (0,66... + 5,73... ) 6,4 = (MET-uren) (of 384 MET-minuten) dus dit levert niet het gewenste resultaat op",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "6 =",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2023-1-q10",
+      "exam_id": "vwo-wiskunde-a-2023-1",
+      "question_number": 10,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [],
+      "group_title": "Gewicht in beweging",
+      "intro_text": null,
+      "question_text": "Onderzoek hoeveel verschillende weekindelingen hij kan maken.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "3 dagen rustig fietsen: 1 weekindeling",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "1 dag rustig fietsen en 1 dag stevig fietsen of hardlopen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dat kan op (3 2 2 ×× =)12 manieren over de 3 dagen verdeeld worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (1 12 + =)13 (verschillende weekindelingen)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 10 moet de volgende opmerking geplaatst worden: Opmerking Als een kandidaat ervan is uitgegaan dat een activiteit sowieso op de dinsdag moet plaatsvinden en hierdoor bij het derde antwoordelement op 8 manieren uitkomt, resulterend in het eindantwoord van 9 verschillende weekindelingen, hiervoor geen scorepunten in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2023-1-q11",
+      "exam_id": "vwo-wiskunde-a-2023-1",
+      "question_number": 11,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Straling & Kernfysica"
+      ],
+      "group_title": "Gewicht in beweging",
+      "intro_text": "Na de feestdagen blijken Amerikanen gemiddeld zwaarder dan daarvoor.\nDat zou mede veroorzaakt kunnen worden door de geringe hoeveelheid\nlichaamsbeweging in die periode. In figuur 1 is voor de groep onderzochte\nAmerikanen het verband geschetst tussen de totale fysieke activiteit per\ndag en de tijd. Hierbij komt t = 0 overeen met 1 januari.\nfiguur 1\nDe totale fysieke activiteit per dag varieert jaarlijks van minimaal\n29,4 MET-uren per dag tot 30,5 MET-uren per dag. Op 21 december, de\nkortste dag, is de totale fysieke activiteit per dag minimaal. De totale\nfysieke activiteit wordt gemodelleerd met een formule van de vorm:\nF = a + b sin( ( c t - d ))\nHierin is F de totale fysieke activiteit in MET-uren per dag en is t de tijd in\ndagen met t = 0 op 1 januari.",
+      "question_text": "Bereken de waarden van a, b, c en d. Geef a en b in twee decimalen, c in\nvijf decimalen en d in gehelen.\nMen heeft ook bijgehouden hoeveel calorieën de deelnemers gemiddeld\nper dag gedurende het jaar binnenkregen en hoe het gemiddelde gewicht\nvan de deelnemers gedurende het jaar varieerde. Zie figuren 2 en 3.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2023-1/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "a ( = ) = 29,95",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "b ( = ) = 0,55",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "c = ( ) = 0,01721",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Op 21 december geldt t =- 11 (of t = 354 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde waarde van d is d =- 11 + 1 × 365 = 80 (of 4 d = 354 - × 3 365 = 80 )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\n30,5 + 29,4\n2\n30,5 - 29,4\n2\n2π\n365\n4\nOpmerking\nAls een kandidaat bij het berekenen van c en d uitgegaan is van 365,25\ndagen in een jaar, hiervoor geen scorepunten in mindering brengen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2023-1-q12",
+      "exam_id": "vwo-wiskunde-a-2023-1",
+      "question_number": 12,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Formule"
+      ],
+      "group_title": "Gewicht in beweging",
+      "intro_text": "figuur 2\nfiguur 3\nDe gemiddelde calorie-inname wordt gemodelleerd met de formule:\nC = 2005 + 45sin(0,0172 t + 2,3756)\nHierin is C de gemiddelde calorie-inname in kcal per dag en is t weer de\ntijd in dagen met t = 0 op 1 januari.\nHet gemiddelde gewicht wordt gemodelleerd met de formule:\nG = 83,87 + 0,24sin(0,0172 t + 1,1017)\nHierin is G het gemiddelde gewicht in kg en is t weer de tijd in dagen met\nt = 0 op 1 januari.\nHet grootste verschil in gemiddeld gewicht in een jaar is procentueel\ngezien kleiner dan het grootste verschil in gemiddelde calorie-inname in\neen jaar.",
+      "question_text": "Toon dit aan met behulp van de formules.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voor de gemiddelde calorie-inname is het minimum (2005 - 45 )1960 = (kcal) en is het maximum (2005 + 45 )2050 = (kcal)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor de gemiddelde calorie-inname is het maximum 2050 1960 - ( × 100(%) ) 4,5...(%) = hoger dan het minimum",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor het gemiddelde gewicht is het minimum (83,87 - 0,24 ) 83,63 = (kg) en is het maximum (83,87 + 0,24 ) 84,11 = (kg)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor het gemiddelde gewicht is het maximum 84,11 83,63 - ( × 100(%) ) 0,5...(%) = hoger dan het minimum (en dat is 83,63 inderdaad minder dan bij de gemiddelde calorie-inname)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "1960\nOpmerking\nAls zowel bij antwoordelement 2 als bij antwoordelement 4 gedeeld wordt\ndoor het maximum of de evenwichtsstand, hiervoor geen scorepunten in\nmindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2023-1-q13",
+      "exam_id": "vwo-wiskunde-a-2023-1",
+      "question_number": 13,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Gewicht in beweging",
+      "intro_text": "Het gemiddelde gewicht is later maximaal dan de gemiddelde calorie-\ninname.",
+      "question_text": "Bereken hoeveel dagen later dit volgens de formules is.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Beschrijven hoe voor C en G de t-waarde van het maximum gevonden kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(Bijvoorbeeld) C is maximaal voor t = 319 en G is maximaal voor t = 27",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (27 + 365 - 319 ) 73 = (dagen later)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- C = 2005 + 45sin(0,0172 t + 2,3756) geeft\nC = 2005 + 45sin(0,0172( t + 138,11...)) 1\n- G = 83,87 + 0,24sin(0,0172 t + 1,1017) geeft\nG = 83,87 + 0,24sin(0,0172( t + 64,05...)) 1\n- (138,11… 64,05... - = 74,0… geeft) het antwoord: 74 (dagen later) (1p)\nOpmerkingen\n- Als een kandidaat in het tweede antwoordelement van het eerste\nantwoordalternatief niet op gehelen afrondt en hierdoor op een verschil\nvan 74 dagen uitkomt, hiervoor geen scorepunten in mindering\nbrengen.\n- Als een kandidaat uitgegaan is van 365,25 dagen in een jaar, hiervoor\ngeen scorepunten in mindering brengen.\nVraag Antwoord Scores\nVlinders in Nederland",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2023-1-q14",
+      "exam_id": "vwo-wiskunde-a-2023-1",
+      "question_number": 14,
+      "subject": "Wiskunde A",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen",
+        "Groeifactor"
+      ],
+      "group_title": "Vlinders in Nederland",
+      "intro_text": "De Vlinderstichting in Nederland houdt jaarlijks vlindertellingen.\nHet totaal aantal vlinders is in de periode 1992–2017 met 40%\nafgenomen. Hierbij vermoedt men een exponentiële trend.",
+      "question_text": "Bereken de jaarlijkse procentuele afname in deze periode, uitgaande van\nde exponentiële trend. Geef je antwoord in één decimaal.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De groeifactor in de periode 1992–2017 is 0,6",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De groeifactor per jaar in deze periode is 0,6 (of beschrijven hoe de vergelijking g 25 = 0,6 kan worden opgelost)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De groeifactor per jaar is 0,9797…",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het gevraagde percentage is 2,0(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "25 1\nOpmerking\nAls een kandidaat rekent met een groeifactor 0,6\n25 , ten hoogste 1 scorepunt\nvoor deze vraag toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2023-1-q15",
+      "exam_id": "vwo-wiskunde-a-2023-1",
+      "question_number": 15,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Ecologie & Kringlopen"
+      ],
+      "group_title": "Vlinders in Nederland",
+      "intro_text": "De heivlinder is een van de vlindersoorten heivlinder\nwaarvan het aantal sterk is gedaald. Zie\nfiguur 1.\nfiguur 1 heivlinders\nIn figuur 1 is op de verticale as een logaritmische schaalverdeling\ngebruikt. Op deze as is niet het aantal heivlinders maar de populatie-\nindex weergegeven. Deze index geeft het percentage heivlinders aan ten\nopzichte van het totaal aantal heivlinders in 1992. De populatie-index van\nhet jaar 1992 is dus 100. In 1995 is de populatie-index weer (ongeveer)\n100. Met andere woorden: in 1995 waren er (ongeveer) evenveel\nheivlinders als in 1992.\nNadat het aantal heivlinders vanaf 2003 stabiel leek en zich in de periode\n2011–2013 zelfs wat leek te herstellen, was 2017 weer een rampjaar voor\nde heivlinder.",
+      "question_text": "Bereken met behulp van de figuur het percentage heivlinders in 2017 ten\nopzichte van het aantal heivlinders in 1992. Geef je antwoord in één\ndecimaal.\nIn figuur 2 zie je dezelfde grafiek als in figuur 1 maar nu is een trendlijn\ntoegevoegd.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2023-1/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Meten in figuur 1 bij 2017 geeft 1,6 cm (bij een schaalverdeling van 2 cm)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De populatie-index in 2017 is 10 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 6,3(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "1,6\nOpmerking\nBij het meten is een marge van 0,1 cm toegestaan.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2023-1-q16",
+      "exam_id": "vwo-wiskunde-a-2023-1",
+      "question_number": 16,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Ecologie & Kringlopen"
+      ],
+      "group_title": "Vlinders in Nederland",
+      "intro_text": "figuur 2 heivlinders met trendlijn\nDe trendlijn in figuur 2 hoort bij een exponentieel model voor de afname\nvan de populatie-index. De trendlijn kan worden beschreven met de\nvolgende formule:\nlog( ) P =- 0,026 t + 1,8\nHierin is P de populatie-index en is t het aantal jaren na 1992.\nAls de trend zich op dezelfde manier blijft doorzetten, zal het aantal\ngetelde heivlinders in een gegeven jaar minder dan 2% zijn van het aantal\ngetelde heivlinders in 1992.",
+      "question_text": "Bereken in welk jaar dat volgens de gegeven formule voor het eerst het\ngeval zal zijn.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2023-1/fig-p14-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Beschrijven hoe de vergelijking 0,026 - t + 1,8 = log(2) kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft t = 57,6... , dus in het jaar 2050",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2023-1-q17",
+      "exam_id": "vwo-wiskunde-a-2023-1",
+      "question_number": 17,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Ecologie & Kringlopen"
+      ],
+      "group_title": "Vlinders in Nederland",
+      "intro_text": "De formule log( ) P =- 0,026 t + 1,8 kan worden herleid tot een formule van\nde vorm P = b g × t waarmee de populatie-index in een bepaald jaar in één\nkeer kan worden berekend.",
+      "question_text": "Geef deze herleiding. Geef b in gehelen en g in drie decimalen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "P = 10 - 0,026 1,8 t +",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "P = 10 1,8 × 10 - 0,026 t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "P = 10 1,8 × (10 - 0,026 )t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus P = 63 0,942t ×",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores\nZwemtijden en FINA-punten",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2023-1-q18",
+      "exam_id": "vwo-wiskunde-a-2023-1",
+      "question_number": 18,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Zwemtijden en FINA-punten",
+      "intro_text": "Bij wedstrijdzwemmen worden er verschillende zwemnummers\ngezwommen, bijvoorbeeld de 50 meter rugslag voor heren en de\n200 meter schoolslag voor vrouwen. Om prestaties bij verschillende\nzwemnummers met elkaar te vergelijken, wordt gebruikgemaakt van\nFINA-punten1). Hoe meer FINA-punten, hoe beter de prestatie van een\nzwemmer.\nHet aantal FINA-punten wordt berekend met de formule:\n3\n1000 B  \nP =   (formule 1)\n T \nP is hierbij het aantal FINA-punten, T de gezwommen tijd in seconden in\ntwee decimalen en B de basistijd in seconden in twee decimalen. De\nbasistijd2) is het wereldrecord op een zwemnummer aan het begin van\nhet jaar.\nHet aantal FINA-punten is altijd een geheel getal. Als de uitkomst van de\nformule geen geheel getal is, dan wordt er een geheel getal van gemaakt\ndoor alle cijfers achter de komma weg te laten. Zo wordt 345,798\nbijvoorbeeld 345.\nGegeven zijn de volgende (basis)tijden:\n- Maarten Brzoskowski zwom in november 2021 de 50 meter vrije slag\nin 22,26 seconden; de bijbehorende basistijd is 20,16 seconden.\n- Op 16 december 2021 zwom Anne Louise Palmans de 100 meter\nschoolslag in 1 minuut en 10,25 seconden; de bijbehorende basistijd is\n1 minuut en 4,13 seconden.",
+      "question_text": "Bepaal welke van de twee genoemde zwemmers het hoogste aantal\nFINA-punten scoorde.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voor Maarten Brzoskowski geldt ( P = 1000 22,26   ); zijn score is   742 (FINA-punten)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor Anne Louise Palmans geldt ( P = 1000 70,25   ); haar score is   760 (FINA-punten), dus: Anne Louise Palmans",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "  3\n20,16\n  3\n64,13\nOpmerking\nAls de kandidaat de berekende scores noteert als niet-gehele waarden,\nhiervoor geen scorepunten in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2023-1-q19",
+      "exam_id": "vwo-wiskunde-a-2023-1",
+      "question_number": 19,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Zwemtijden en FINA-punten",
+      "intro_text": "Omdat het aantal FINA-punten altijd een geheel getal is, is het mogelijk\ndat verschillende gezwommen tijden bij dezelfde basistijd een gelijk\naantal FINA-punten opleveren.\nAls 0,01 s sneller gezwommen wordt dan de basistijd, dan zijn er twee\nopties voor de bijbehorende score:\n1 1000 FINA-punten (dit is het geval voor langere basistijden)\n2 1001 of meer FINA-punten (dit is het geval voor kortere basistijden)",
+      "question_text": "Bereken de grootste basistijd waarbij 0,01 s sneller zwemmen dan de\nbasistijd leidt tot een score van minimaal 1001 FINA-punten. Geef je\nantwoord in seconden en in twee decimalen.\nnoot 1 De FINA is een internationale zwembond: Fédération Internationale de Natation.\nnoot 2 In deze opgave wordt gebruikgemaakt van de basistijden uit 2021.\nDe FINA-punten worden onder andere gebruikt om te bepalen welke\nzwemmers mee mogen doen aan het NJK (Nederlands junioren-\nkampioenschap). Voor het NJK wordt een plaatsingslijst gemaakt door per\nzwemmer voor 6 verschillende zwemnummers het aantal FINA-punten uit\nte rekenen en deze punten bij elkaar op te tellen. Diegene die in totaal de\nmeeste FINA-punten heeft, komt boven aan de plaatsingslijst, daarna\nvolgt diegene met het een-na-hoogste totaal, et cetera. Op basis van de\nplaatsingslijst wordt bepaald wie mee mag doen aan het NJK.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het inzicht dat T = B - 0,01",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het opstellen van de vergelijking 1000   1001",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(B=30,019…), dus het antwoord is 30,01 (seconden)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": " 3\nB =\n B - 0,01 \nof\n- Het inzicht dat T = B - 0,01 (1p)\n  3\nB\n- Het opstellen van de formule P = 1000   (1p)\n B - 0,01 \n- Het maken van een tabel met daarin in ieder geval de waarden van P en\nB voor B = 30,01 en B = 30,02 1\n- Dus het antwoord is 30,01 (seconden) (1p)\nOpmerking\nAls bij het tweede antwoordalternatief het antwoord 30,02 is gevonden en\nde waarden van P en B voor B = 30,02 en B = 30,03 zijn gegeven, hiervoor\ngeen scorepunten in mindering brengen. Doordat er met een beperkt aantal\ndecimalen achter de komma gerekend wordt, kan de grafische\nrekenmachine mogelijk uitkomen op 30,02 in plaats van op 30,01.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2023-1-q20",
+      "exam_id": "vwo-wiskunde-a-2023-1",
+      "question_number": 20,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Zwemtijden en FINA-punten",
+      "intro_text": "Met formule 1 kan het aantal FINA-punten berekend worden op basis van\neen gezwommen tijd en een basistijd. Als je als zwemmer bezig bent met\nje plek op de plaatsingslijst, dan is het nuttig om uit te rekenen welke tijd\nje moet zwemmen om een bepaald aantal FINA-punten te halen. Dit kan\nmet de formule:\n10B\nT = (formule 2)\n3 P",
+      "question_text": "Toon door middel van een herleiding aan dat formule 1 en formule 2 met\nelkaar overeenkomen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "T = 3 P",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "T =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "T × P = 10 B dus T =",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord:\nB 1\n1000\nB 3 P\n10\n3 10B\n3 P\nof\n3 10B\n- P = (1p)\nT\n10B 3\n \n- P =  (1p)\n T \n10 3 B 3 B 3\n \n- P = = 1000   (1p)\nT 3  T ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2023-1-q21",
+      "exam_id": "vwo-wiskunde-a-2023-1",
+      "question_number": 21,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Raaklijn & Helling"
+      ],
+      "group_title": "Zwemtijden en FINA-punten",
+      "intro_text": "De snelste tijd die een zwemmer ooit gezwommen heeft, noemen we het\npersoonlijk record van die zwemmer. Een van de zwemnummers die\ngebruikt wordt voor de plaatsingslijst van het NJK is de 100 meter vrije\nslag. Bij de 100 meter vrije slag voor meisjes is de basistijd 50,25\nseconden. Er geldt dus:\nT = 502,5 × P- (formule 3)\nIn de volgende vraag vergelijken we twee zwemsters. De ene heeft als\nbeste prestatie een tijd staan met een score van 300 FINA-punten, de\nander een tijd met een score van 500 FINA-punten.\nWe laten de eis dat FINA-punten altijd een geheel getal zijn buiten\nbeschouwing.",
+      "question_text": "Laat met behulp van de formule van de afgeleide zien dat\nT '(300)  2 × T '(500) en leg uit wat de praktische betekenis hiervan voor\nde zwemsters is.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "= 502,5 ×- P ( = )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "T '(300) =- 0,08... en T '(500) =- 0,04... (en dus T '(300)  2 × T '(500) )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een zwemster met een score van 300 FINA-punten moet meer van haar persoonlijk record afzwemmen om een FINA-punt te stijgen dan een zwemster met een score van 500 FINA-punten (0,08 seconden versus 0,04 seconden, dus ongeveer 2 keer zoveel)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "- 1 -\ndT 1 13 167,5\ndP 3 1\nP 13\nVraag Antwoord Scores\nBaby’s in Nigeria",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2023-1-q22",
+      "exam_id": "vwo-wiskunde-a-2023-1",
+      "question_number": 22,
+      "subject": "Wiskunde A",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Berekenen",
+        "Argumentatie & Redeneren"
+      ],
+      "group_title": "Baby’s in Nigeria",
+      "intro_text": "Nigeria is een dichtbevolkt land in Afrika, met een sterke bevolkingsgroei.\nTijdens het WK voetbal in 2018 was Nigeria het deelnemende land met na\nBrazilië de meeste inwoners en IJsland het deelnemende land met de\nminste inwoners. Tijdens de wedstrijd tussen IJsland en Nigeria deed de\nNederlandse verslaggever Frank Wielaard de volgende uitspraak:\n“In Nigeria komen er tijdens de 26 dagen van dit WK minstens zoveel\nbaby’s bij als het totale aantal inwoners van IJsland.”\nHet is natuurlijk de vraag of deze uitspraak klopt. Om dit uit te zoeken heb\nje een aantal gegevens nodig. Die volgen hieronder.\nTen tijde van dit WK had IJsland 341 000 inwoners. In de figuur op de\nuitwerkbijlage staan de inwoneraantallen van Nigeria voor de jaren 1960\ntot en met 2009. Neem aan dat de bevolkingsgroei exponentieel is en dat\ndeze exponentiële groei zich tot en met het WK van 2018 heeft\nvoortgezet.\nIn het jaar van dit WK heerste er in Nigeria een mannenoverschot. Dit\nbetekent dat er meer mannen dan vrouwen waren. Per vrouw waren er\n1,04 mannen.\nEr werden in het jaar 2018 gemiddeld 0,09 baby’s geboren per vrouw in\nNigeria. Hierbij is het gemiddelde berekend over alle vrouwen, dus ook\nbaby’s, peuters en hoogbejaarden. Neem aan dat de geboorten in Nigeria\ngelijkmatig over de dagen van het jaar verdeeld zijn.",
+      "question_text": "Onderzoek met behulp van bovenstaande gegevens en met de figuur op\nde uitwerkbijlage of de bewering van Frank Wielaard klopt.",
+      "max_points": 7,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2023-1/fig-p17-02.png",
+        "/exam-assets/vwo-wiskunde-a-2023-1/fig-p17-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-a-2023-1/worksheet-q22.png",
+      "rubric": [
+        {
+          "criterion": "Het aflezen van het aantal inwoners in Nigeria in bijvoorbeeld 1960: 46 (miljoen) en 2009: 156 (miljoen)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De groeifactor per jaar is   (= 1,025…)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus in 2018 zijn er 156 1,025... × 9 (= 195,2…) miljoen inwoners",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus in Nigeria zijn er in 2018: 195,2... 1 (= 95,6…) miljoen vrouwen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus in Nigeria komen er in 2018: 95,6... 0,09 × (= 8,6…) miljoen baby’s bij",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit zijn 8,6... 26 = 0,6... miljoen (ongeveer 600 000) nieuwe baby’s 365 × gedurende de 26 dagen van het WK",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit is meer dan de 341 000 inwoners van IJsland, dus de verslaggever heeft gelijk",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "1\n 156  49\n 46 \n1 1,04 × +\nof\n- Het aflezen van het aantal inwoners in Nigeria in bijvoorbeeld 1960:\n46 (miljoen) en 2009: 156 (miljoen) 1\n1\n 156  49\n- De groeifactor per jaar is   (= 1,025…) (1p)\n 46 \n- Dus in 2018 zijn er 156 1,025... × 9 (= 195,2…) miljoen inwoners (1p)\n- Dus in Nigeria zijn er in 2018: 195,2... 1 (= 95,6…) miljoen vrouwen (1p)\n1 1,04 × +\n- Dus in Nigeria komen er in 2018: 95,6... 0,09 × (= 8,6…) miljoen baby’s\nbij 1\n- In IJsland zijn er in 2018: 341 000 inwoners. Dus er zouden in Nigeria\n341000 365 × = 4,7... miljoen baby’s bij moeten komen 1\n26\n- Dit is minder dan de 8,6... miljoen die er in Nigeria bij komen, dus de\nverslaggever heeft gelijk 1\nOpmerking\nDe toegestane marge bij het aflezen van de inwoneraantallen is 2 miljoen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q7: bij vraag 7 moet de tweede opmerking - Bij het tweede antwoordalternatief mag ook, als gevolg van tussentijds afronden, het antwoord 85,88(%",
+    "aanvulling aanvulling.pdf q10: bij vraag 10 moet de volgende opmerking geplaatst worden: Opmerking Als een kandidaat ervan is uitgegaan dat een activiteit sowieso op de di"
+  ]
+}

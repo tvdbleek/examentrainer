@@ -1,0 +1,1041 @@
+{
+  "id": "vwo-wiskunde-a-2025-1",
+  "subject": "Wiskunde A",
+  "year": 2025,
+  "period": 1,
+  "title": "VWO Wiskunde A 2025 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 1.8,
+  "max_points": 78,
+  "source_url": "https://www.examenblad.nl/2025/vwo/vakken/exacte-vakken/wiskunde-a-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-a-2025-1-q01",
+      "exam_id": "vwo-wiskunde-a-2025-1",
+      "question_number": 1,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Berekenen"
+      ],
+      "group_title": "Energiebehoefte van vogels",
+      "intro_text": "Vogels hebben voor al hun normale activiteiten elke dag een bepaalde\nhoeveelheid energie nodig. In de figuur is deze dagelijkse\nenergiebehoefte E (in kilojoule, kJ) voor een aantal vogels uitgezet tegen\nhet lichaamsgewicht G (in gram). Deze figuur staat ook op de\nuitwerkbijlage.\nDe stippellijn in de figuur geeft bij benadering het verband tussen E en G\nweer.\nfiguur\nDe duif heeft in vergelijking met de meeste andere vogels voor zijn\ngewicht veel energie nodig.",
+      "question_text": "Bereken hoeveel procent de dagelijkse energiebehoefte van een duif\nmeer is dan de dagelijkse energiebehoefte die volgens de stippellijn bij\nzijn lichaamsgewicht hoort. Geef je antwoord in hele procenten.\nHet verband tussen E en G volgens de stippellijn wordt gegeven door de\nformule:\nE = 5,0 × G 0,75",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De waarde volgens de stippellijn is 170 (kJ)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De werkelijke waarde is 230 (kJ)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "× = 35,2... , dus) 35(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Het antwoord: ( 230 - 170 100\n170\nOpmerking\nBij het aflezen in de grafiek is zowel bij de waarde volgens de stippellijn als\nbij de werkelijke waarde een marge van 10 kJ toegestaan.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-1-q02",
+      "exam_id": "vwo-wiskunde-a-2025-1",
+      "question_number": 2,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Energiebehoefte van vogels",
+      "intro_text": "Hierin is E in kJ en G in gram.",
+      "question_text": "Bereken aan de hand van deze formule het gewicht van een vogel die\ndagelijks 1000 kJ energie nodig heeft. Geef je antwoord in hele grammen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vergelijking 5,0 × G 0,75 = 1000 moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: ( G = )1170 (g)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-1-q03",
+      "exam_id": "vwo-wiskunde-a-2025-1",
+      "question_number": 3,
+      "subject": "Wiskunde A",
+      "topic": "Veranderingen & Differentiëren",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Raaklijn & Helling"
+      ],
+      "group_title": "Energiebehoefte van vogels",
+      "intro_text": "Vogels met een groter lichaamsgewicht hebben volgens de formule ook\neen grotere dagelijkse energiebehoefte.",
+      "question_text": "Beredeneer aan de hand van een formule van de afgeleide van E, zonder\ngetallen in te vullen of een schets te maken, of de dagelijkse\nenergiebehoefte toenemend of afnemend stijgend is.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "= 5,0 0,75 × × G ( = × )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt = G af d G G 0,25 d (dus d E G is dalend)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus E is afnemend stijgend",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "d E - 0,25 3,75 G- 0,25\nd G\nd E 3,75 , dus als G toeneemt, neemt d E\nd",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-1-q04",
+      "exam_id": "vwo-wiskunde-a-2025-1",
+      "question_number": 4,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Formule",
+        "Herleiden"
+      ],
+      "group_title": "Energiebehoefte van vogels",
+      "intro_text": "Je kunt de formule E = 5,0 × G 0,75 herleiden tot de vorm\nln  E = a +× b ln  G .",
+      "question_text": "Geef deze herleiding en geef daarbij de waarden van a en b in twee\ndecimalen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "ln  E = ln 5,0  × G 0,75 ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "ln  E = ln 5,0   + ln  G 0,75 ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "ln  E = ln 5,0   + 0,75 ln ×  G",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "ln  E = 1,61 0,75 ln + ×  G (dus a = 1,61 en b = 0,75 )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-1-q05",
+      "exam_id": "vwo-wiskunde-a-2025-1",
+      "question_number": 5,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Lijnen tekenen",
+        "Tekenen & Construeren"
+      ],
+      "group_title": "Energiebehoefte van vogels",
+      "intro_text": "De stippellijn die in de figuur het verband aangeeft tussen E en G gaat\nover vogels die normale activiteiten verrichten zoals vliegen, voedsel\nzoeken, enzovoort. Vogels die niet deze activiteiten verrichten, verbruiken\nveel minder energie. De minimale dagelijkse energiebehoefte noemen\nwe M.\nWe nemen aan dat de minimale dagelijkse energiebehoefte M steeds\n40% is van de normale dagelijkse energiebehoefte E. Ook de grafiek die\nbij benadering het verband weergeeft tussen M en het lichaamsgewicht G\nwordt in de figuur een rechte lijn.",
+      "question_text": "Teken in de figuur op de uitwerkbijlage de grafiek die bij benadering het\nverband weergeeft tussen M en G. Licht je werkwijze toe.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-a-2025-1/worksheet-q05.png",
+      "rubric": [
+        {
+          "criterion": "M = 2,0 × G 0,75",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De coördinaten van een punt bijvoorbeeld  1000, 356 ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De coördinaten van een tweede punt bijvoorbeeld  10 000, 2000 ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het tekenen van de gevraagde lijn",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\nVraag Antwoord Scores\n- M = 2,0 × G 0,75 (1p)\n- De coördinaten van een punt bijvoorbeeld  10 000, 2000  (1p)\n- De gevraagde lijn loopt evenwijdig aan de getekende lijn (1p)\n- Het tekenen van de gevraagde lijn (1p)\nof\n- Bij bijvoorbeeld G = 1000 is E = 889 (1p)\n- (40% van 889 is 356 dus) het punt  1000, 356 ligt op de gevraagde lijn  (1p)\n- De gevraagde lijn loopt evenwijdig aan de getekende lijn (1p)\n- Het tekenen van de gevraagde lijn (1p)\nof\n- Bij bijvoorbeeld G = 1000 is E = 889 (1p)\n- (40% van 889 is 356 dus) het punt  1000, 356 ligt op de gevraagde lijn  (1p)\n- Bij bijvoorbeeld G = 10 000 is E = 5000 en M = 2000 dus het punt\n 10 000, 2000 ligt op de gevraagde lijn  1\n- Het tekenen van de gevraagde lijn (1p)\nof\n- De coördinaten van een punt op de stippellijn aflezen, bijvoorbeeld\n 1000, 900  1\n- (40% van 900 is 360 dus) het punt  1000, 360 ligt op de gevraagde lijn  (1p)\n- Bijvoorbeeld aflezen dat het punt  10 000, 5000 ook op de stippellijn \nligt, dus het punt  10 000, 2000 ligt op de gevraagde lijn  1\n- Het tekenen van de gevraagde lijn (1p)\nOpmerking\nBij het aflezen van de waarden in de grafiek is een marge van 5%\ntoegestaan.\nVraag Antwoord Scores\nGolven in de Nieuw-Zeelandse economie",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-1-q06",
+      "exam_id": "vwo-wiskunde-a-2025-1",
+      "question_number": 6,
+      "subject": "Wiskunde A",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen",
+        "Periodiek"
+      ],
+      "group_title": "Golven in de Nieuw-Zeelandse economie",
+      "intro_text": "De economische historicus Keith Rankin modelleerde in 1998 de\nschommelingen in de ontwikkeling van de economie van Nieuw-Zeeland\nop basis van drie periodieke processen oftewel cycli. Hij ging ervan uit dat\nde zogeheten voorraadcyclus, investeringscyclus en prijzencyclus de\neconomische groei beïnvloeden. Hij baseerde zijn onderzoek op\nhistorische gegevens over de economie in de periode 1948–1998.\nIn figuur 1 zijn de invloeden van de drie cycli afzonderlijk weergegeven.\nHierbij is de invloed in procenten per jaar ten opzichte van een jaar eerder\nuitgezet tegen de tijd.\nfiguur 1\nHet valt in figuur 1 op dat de periodes van de drie cycli nogal van elkaar\nverschillen. Zo duurt de cyclus met de langste periode vele malen langer\ndan de cyclus met de kortste periode.",
+      "question_text": "Bepaal met behulp van figuur 1 hoeveel keer zo lang. Geef je antwoord in\ngehelen.\nDe invloed van de voorraadcyclus kan worden beschreven met de\nformule:\nV t ( ) = 0,8 + sin(2,445( t - 0,024))",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2025-1/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De periodes van de voorraadcyclus en de prijzencyclus moeten met elkaar vergeleken worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In 1 periode van de prijzencyclus passen 19 periodes van de voorraadcyclus, dus de cyclus met de langste periode is 19 keer zo lang",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls een kandidaat bij het tweede antwoordelement erop uitkomt dat in\n1 periode van de prijzencyclus 20 periodes van de voorraadcyclus passen,\nmet als conclusie dat de cyclus met de langste periode 20 keer zo lang is,\nhiervoor geen scorepunten in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-1-q07",
+      "exam_id": "vwo-wiskunde-a-2025-1",
+      "question_number": 7,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Formule"
+      ],
+      "group_title": "Golven in de Nieuw-Zeelandse economie",
+      "intro_text": "Hierin is V de (voorspelde) economische groei door de voorraadcyclus in\nprocenten per jaar ten opzichte van het voorgaande jaar en t de tijd in\njaren met t = 0 op 1 januari 1948.\nIn figuur 1 kun je zien dat de voorraadcyclus op 1 september 1948 zorgde\nvoor een maximale economische groei van 1,8% ten opzichte van het jaar\nervoor. Verder geldt dat de minimale economische groei die veroorzaakt\nwordt door de voorraadcyclus gelijk is aan -0,2% ten opzichte van het jaar\nervoor. De voorraadcyclus heeft een periode van 2,57 jaar.",
+      "question_text": "Licht toe hoe de formule voor V uit deze gegevens volgt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(formule van de vorm V t ( ) = a + b sin( ( c t - d )) , met) ( a = ) 1,8 +- 0,2 = 0,8 en ( b = )1,8 - 0,8 = 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "2π = 2,4448... (dus c = 2,445 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "8 - × 1 4 2,57 = 0,0241... (dus d = 0,024 )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2\n2,57\n12",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-1-q08",
+      "exam_id": "vwo-wiskunde-a-2025-1",
+      "question_number": 8,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Golven in de Nieuw-Zeelandse economie",
+      "intro_text": "De formule voor V geeft de economische groei door de voorraadcyclus in\nprocenten per jaar ten opzichte van het voorgaande jaar, zoals eerder\naangegeven. Zo betekent V (74) - 0,17 bijvoorbeeld dat op 1 januari\n2022 de voorraadcyclus zorgt voor (ongeveer) –0,17% economische groei\nten opzichte van 1 januari 2021. Er was dus sprake van negatieve\neconomische groei.\nOp 1 januari 2023 was de economische groei door de voorraadcyclus ten\nopzichte van 1 januari 2022 weer positief.",
+      "question_text": "Bereken de totale economische groei door de voorraadcyclus op\n1 januari 2023 ten opzichte van 1 januari 2021. Geef je antwoord in\nprocenten in één decimaal.\nDe investeringscyclus en de prijzencyclus uit figuur 1 kunnen beschreven\nworden met de formules:\nI t ( ) = 1,6 1,6sin(0,604( + t - 2,933)) en P t ( ) = sin(0,126( t + 5,083))",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "V (75) = 1,69... (%)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De groeifactoren 0,9983 en 1,0169…",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "0,9983 1,0169... × = 1,0152...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 1,5(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-1-q09",
+      "exam_id": "vwo-wiskunde-a-2025-1",
+      "question_number": 9,
+      "subject": "Wiskunde A",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Golven in de Nieuw-Zeelandse economie",
+      "intro_text": "Hierin is I de economische groei door de investeringscyclus in procenten\nper jaar ten opzichte van het voorgaande jaar, P de economische groei\ndoor de prijzencyclus in procenten per jaar ten opzichte van het\nvoorgaande jaar en t de tijd in jaren met t = 0 op 1 januari 1948.\nIn 1998 vergeleek Rankin een theoretisch patroon op basis van de som\nvan de drie cycli met de werkelijke economische groei in de periode\n1978–1998. Zie figuur 2.\nfiguur 2\nOndanks de verschillen tussen het theoretische patroon en het werkelijke\npatroon, vond Rankin dat er voldoende overeenkomsten waren om\nvoorspellingen te doen. Hij voorspelde bijvoorbeeld dat na een periode\nvan flinke groei in de jaren vóór 2008, de groei daarna sterk zou afnemen.\nDeze voorspelling bleek uit te komen.\nHet theoretische patroon van Rankin ontstaat door de invloeden van de\ndrie cycli bij elkaar op te tellen. Volgens dit patroon zal de economische\ngroei ergens in de periode 2025–2035 negatief zijn. Er is dan sprake van\nkrimp.\nIn de periode 2025–2035 is er een jaar waarin de krimp maximaal is.",
+      "question_text": "Bereken deze maximale krimp. Geef je antwoord in procenten per jaar in\ntwee decimalen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2025-1/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het patroon laat zich beschrijven door V ++ I P (of 0,8 + sin(2,445( t - 0,024)) + 1,6 + 1,6sin(0,604( t - 2,933)) + sin(0,126( t + 5,083)) )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er is maximale krimp als V ++ I P minimaal is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe het (juiste) minimum (tussen t = 77 en t = 87 ) gevonden kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (–)1,06 (procent per jaar)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores\nDe slimste mens",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-1-q10",
+      "exam_id": "vwo-wiskunde-a-2025-1",
+      "question_number": 10,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Vergelijking"
+      ],
+      "group_title": "De slimste mens",
+      "intro_text": "‘De slimste mens’ is een televisiequiz. In elke aflevering van deze quiz\nstrijden drie kandidaten tegen elkaar. In verschillende rondes moet\ngeprobeerd worden zoveel mogelijk seconden te verdienen door juiste\nantwoorden te geven. De kandidaat die aan het einde de meeste\nseconden heeft, is 'De slimste van de dag'.\nVan deze quiz worden per jaar twee seizoenen uitgezonden, één in de\nzomer en één in de winter. Elk seizoen bevat 30 of 35 afleveringen. Alleen\nhet 11e seizoen bevatte slechts 5 afleveringen.\nIn de zomer van 2020 werd het 17e seizoen uitgezonden. De 30e\naflevering van dit seizoen was de 500e aflevering van deze quiz.",
+      "question_text": "Bereken hoeveel van de seizoenen vóór dit 17e seizoen uit\n35 afleveringen bestonden.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er zijn 15 seizoenen met in totaal  500 - 30 - 5 =  465 afleveringen geweest",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "15 seizoenen met elk 30 afleveringen levert  15 30 × =  450 afleveringen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": " =  3 (seizoenen met 35 afleveringen)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Het antwoord: 465  - 450 \n 5 \nof\n- Stel het aantal seizoenen met 35 afleveringen gelijk aan x , dan is het\naantal seizoenen met 30 afleveringen (tot en met het 16e seizoen) gelijk\naan 15 - x 1\n- De vergelijking 35 x + 30(15 - x ) + 5 = 470 moet worden opgelost (1p)\n- Het antwoord: 3 (seizoenen met 35 afleveringen) (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-1-q11",
+      "exam_id": "vwo-wiskunde-a-2025-1",
+      "question_number": 11,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "De slimste mens",
+      "intro_text": "Bij de eerste ronde van de quiz start iedere kandidaat met 60 seconden.\nIn deze ronde kunnen vijf keer 10 seconden worden verdiend. Een\nmogelijke stand na de eerste ronde is: kandidaat A heeft 70 seconden,\nkandidaat B heeft 80 seconden en kandidaat C heeft 70 seconden. In\ntotaal zijn er dan 40 seconden verdiend in deze ronde.",
+      "question_text": "Bereken hoeveel verschillende standen er na de eerste ronde mogelijk\nzijn als er in deze ronde in totaal 40 seconden worden verdiend.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Mogelijke verdelingen van de seconden na deze ronde zijn: 100/60/60, 90/70/60, 80/80/60 en 80/70/70",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor de verdeling 100/60/60 zijn (  )3 mogelijkheden  1 = 3 Voor de verdeling 80/80/60 zijn (  )3 mogelijkheden  1 = 3 Voor de verdeling 80/70/70 zijn (  )3 mogelijkheden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor de verdeling 90/70/60 zijn (3! )6 = mogelijkheden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(In totaal zijn er) (3 + 3 + 3 + 6 = )15 (verschillende standen mogelijk)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "= 3\n 1\nOpmerking\nAls bij het eerste en het tweede antwoordelement een van de verdelingen\n100/60/60, 80/80/60 of 80/70/70 ontbreekt, voor deze opgave maximaal\n3 scorepunten toekennen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-1-q12",
+      "exam_id": "vwo-wiskunde-a-2025-1",
+      "question_number": 12,
+      "subject": "Wiskunde A",
+      "topic": "Kansrekening & Telproblemen",
+      "subtopics": [
+        "Combinatie"
+      ],
+      "group_title": "De slimste mens",
+      "intro_text": "In de tweede ronde worden er door drie bekende Nederlanders vragen\naan de kandidaten gesteld. Een bekende Nederlander mag in meerdere\nafleveringen een vraag stellen. In een seizoen met 30 afleveringen is voor\nelke aflevering een ander drietal bekende Nederlanders nodig.",
+      "question_text": "Onderzoek hoeveel bekende Nederlanders er minimaal nodig zijn om in\nelk van de 30 afleveringen een ander drietal te kunnen vormen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het inzicht dat het aantal drietallen berekend kan worden met een  n combinatie van de vorm 3 ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In ieder geval gegeven: (  )20 en (  )35",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 7 (bekende Nederlanders)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "\n= 6 = 7\n 3  3\nOpmerking\nAls niet gewerkt is met combinaties, voor deze vraag maximaal één\nscorepunt toekennen.\nVraag Antwoord Scores\nBandenspanning en aquaplaning",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-1-q13",
+      "exam_id": "vwo-wiskunde-a-2025-1",
+      "question_number": 13,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Bandenspanning en aquaplaning",
+      "intro_text": "Vliegtuigen die landen op een zeer natte landingsbaan, kunnen te maken\nkrijgen met aquaplaning. Hierbij vormt zich een laagje water tussen de\nvliegtuigband en de landingsbaan, waardoor het vliegtuig gaat glijden en\nonbestuurbaar wordt. Het risico op aquaplaning neemt toe bij een te lage\nbandenspanning.\nOm de minimale snelheid te berekenen waarbij aquaplaning kan optreden\nbij vliegtuigen gebruikt men de formule van Horne:\nS = 63,5 × P (formule 1)\nvliegtuig\nHierin is S de laagste snelheid van een vliegtuig in km/uur waarbij\nvliegtuig\naquaplaning kan optreden en P de bandenspanning van de banden in bar.",
+      "question_text": "Bereken in één decimaal de minimale bandenspanning die een vliegtuig\nmet een landingssnelheid van 223 km/uur moet hebben, om bij een\nlanding op een zeer natte landingsbaan géén last te krijgen van\naquaplaning.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Beschrijven hoe de vergelijking 223 = 63,5 × P kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dat geeft P = 12,3... (bar)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (minimaal) 12,4 (bar)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-1-q14",
+      "exam_id": "vwo-wiskunde-a-2025-1",
+      "question_number": 14,
+      "subject": "Wiskunde A",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen",
+        "Elektrische Schakeling"
+      ],
+      "group_title": "Bandenspanning en aquaplaning",
+      "intro_text": "Het is voor de veiligheid dus van groot belang dat de bandenspanning van\nvliegtuigbanden voldoende hoog blijft. Gemiddeld verliezen banden 2%\naan spanning per dag. De bandenspanning mag maximaal 5% lager zijn\ndan de aanbevolen bandenspanning. Banden worden vaak iets harder\nopgepompt dan aanbevolen.\nWe gaan ervan uit dat de bandenspanning elke ochtend gecontroleerd\nwordt en dat de vliegtuigband weer wordt opgepompt op de dag voordat\nde bandenspanning te laag zal zijn.",
+      "question_text": "Bereken na hoeveel dagen een vliegtuigband met een 4% hogere\nbandenspanning dan aanbevolen, weer opgepompt moet worden.\nOok bij auto’s kan aquaplaning optreden. Bij personenauto’s is de laagste\nsnelheid waarbij aquaplaning kan ontstaan afhankelijk van hoe zwaar de\nauto is beladen. De mate van belading heeft invloed op de verhouding V\ntussen de lengte l en de breedte b van het contactoppervlak van de band\nmet de weg. Zie figuur 1.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De groeifactor per dag is 0,98",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor de aanbevolen bandenspanning P geldt P = 104 0,98t × en het inzicht dat P niet lager mag zijn dan 95",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "t = geeft 4 P = 95,9...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "t = geeft 5 P = 94,0... dus (na) 4 (dagen)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- De groeifactor per dag is 0,98 (1p)\n- Het inzicht dat de vergelijking 104 0,98 × t = 95 moet worden opgelost (1p)\n- Beschrijven hoe deze vergelijking kan worden opgelost (1p)\n- Het antwoord: (dit geeft t = 4,4... , dus) (na) 4 (dagen) (1p)\nOpmerkingen\n- In het eerste antwoordalternatief moet het derde antwoordelement\nexpliciet genoemd worden.\n- Als een kandidaat via een zelf gekozen getallenvoorbeeld op een\nvergelijking equivalent aan de vergelijking uit het tweede\nantwoordelement komt, hiervoor geen scorepunten in mindering\nbrengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-1-q15",
+      "exam_id": "vwo-wiskunde-a-2025-1",
+      "question_number": 15,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Formule"
+      ],
+      "group_title": "Bandenspanning en aquaplaning",
+      "intro_text": "figuur 1\nlicht beladen auto zwaar beladen auto\nVoor de verhouding V geldt:\nb\nV = (formule 2)\nl\nVoor personenauto’s geldt een aangepaste variant van de formule van\nHorne. Deze formule luidt:\nP\nS = 55,5 × (formule 3)\nauto V\nIn deze formule is S de laagste snelheid in km/uur van een auto\nauto\nwaarbij aquaplaning kan ontstaan, P de bandenspanning in bar en V de\nverhouding uit formule 2.\nBij een zwaar beladen auto is l in verhouding tot b groter dan bij een licht\nbeladen auto.",
+      "question_text": "Beredeneer met behulp van formules 2 en 3 of de laagste snelheid\nwaarbij aquaplaning bij een zwaar beladen auto kan ontstaan hoger of\njuist lager is dan bij een licht beladen auto met dezelfde bandenspanning.\nDe zwaarte van de belading van een auto heeft – behalve invloed op de\nmate van aquaplaning – meer effecten. Bij een zwaar beladen auto slijten\nde banden sneller. Bovendien neemt het rijcomfort af, doordat de banden\nmeer geluid maken tijdens het rijden. Sommige bandenfabrikanten\nadviseren daarom het V-getal (de V uit formule 2) niet kleiner te laten\nworden dan 1,05.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2025-1/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(Voor een zwaar beladen auto is l naar verhouding groter ten opzichte van b dan bij een licht beladen auto dus) V is voor een zwaar beladen auto kleiner dan voor een licht beladen auto",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Als V kleiner is, dan is V (bij constante P) groter",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Als V groter is, dan is S auto = 55,5 × ook groter(, dus bij een V zwaar beladen auto is de laagste snelheid waarbij aquaplaning kan optreden hoger dan bij een licht beladen auto)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "P\nP P\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-1-q16",
+      "exam_id": "vwo-wiskunde-a-2025-1",
+      "question_number": 16,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Bandenspanning en aquaplaning",
+      "intro_text": "figuur 2\nIn figuur 2 is voor een standaard testband het verband weergegeven\ntussen het gewicht dat één band draagt en het V-getal.\nIn figuur 2 is ook een trendlijn getekend. Deze trendlijn gaat door de\npunten (0,9; 507) en (1,4; 214).\nEen bepaald type personenauto weegt 1200 kg. Neem aan dat voor het\nverband tussen het V-getal en het gewicht per band de trendlijn uit de\nfiguur van toepassing is. Ga er verder van uit dat het gewicht van de auto\nmet lading gelijkmatig verdeeld is over de autobanden.",
+      "question_text": "Stel een formule op voor de trendlijn en bereken hiermee hoeveel gehele\nkilogrammen de totale lading van deze auto maximaal mag zijn zodat het\nV-getal minimaal 1,05 is.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2025-1/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": " =-  586",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( 507 + 0,9 × 586 = 1 034,4 , dus) een formule voor het gewicht per band is G =- 586 V + 1034,4",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het gewicht per band mag maximaal ( - 586 × 1,05 + 10 34,4 =) 419,1 (kg) zijn",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: ( 4 419,1 1200 × - = 476,4 , dus) 476 (kg)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "De richtingscoëfficiënt van de trendlijn is 507  - 214 \n 0,9 1,4 - \nMyopie",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-1-q17",
+      "exam_id": "vwo-wiskunde-a-2025-1",
+      "question_number": 17,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Exponentieel"
+      ],
+      "group_title": "Myopie",
+      "intro_text": "Myopie is een veelvoorkomende oogafwijking die beter bekend staat als\nbijziendheid. Iemand die lijdt aan myopie ziet objecten dichtbij scherp,\nterwijl objecten verder weg wazig zijn.\nMyopie onder kinderen is enorm toegenomen, met name doordat kinderen\nmet hun ogen steeds vaker dicht bij schermen van tablets en telefoons\nzitten. Naar aanleiding van een onderzoek van het Erasmus Medisch\nCentrum Rotterdam (Erasmus MC) waarschuwde de Nederlandse\nVereniging van Optiekbedrijven in 2018 dat als dit gedrag zo blijft, het\npercentage Nederlanders met myopie flink zou stijgen: van 20% in 2018\nnaar 50% in 2050.\nIn 2018 waren er 17,2 miljoen Nederlanders. Men neemt aan dat het\naantal inwoners van Nederland tot 2050 exponentieel zal toenemen met\n0,36% per jaar.\nNeem aan dat de voorspelling van de Nederlandse Vereniging voor\nOptiekbedrijven uitkomt en dat het aantal Nederlanders met myopie\ntussen 2018 en 2050 elk jaar met hetzelfde aantal toeneemt.",
+      "question_text": "Bereken hoeveel Nederlanders die lijden aan myopie er tussen 2018 en\n2050 jaarlijks gemiddeld bijkomen. Geef je antwoord in een geheel aantal\nduizendtallen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2025-1/fig-p15-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het aantal inwoners van Nederland zal in 2050 gelijk zijn aan 17,2 1,0036 × 32 = 19,2... (miljoen)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "20% van 17,2 (miljoen) is 3,44 (miljoen) en 50% van 19,2… (miljoen) is 9,64… (miljoen)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "× 10 0 00 00 , dus) een toename van 194 000 (per jaar)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "( 9,64... - 3,44. . .\n3 2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-1-q18",
+      "exam_id": "vwo-wiskunde-a-2025-1",
+      "question_number": 18,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Grafiek"
+      ],
+      "group_title": "Myopie",
+      "intro_text": "Er bestaan meerdere vormen van myopie. In het vervolg van deze opgave\ngaat het alleen over as-myopie. Bij iemand met deze vorm van myopie\nheeft de oogbol een grotere as-lengte dan bij iemand met normaal zicht.\nDe as-lengte is de afstand van de pupil tot aan de achterkant van het\nnetvlies. Zie figuur 1.\nfiguur 1\nDe grafieken in figuur 2 komen uit het onderzoek van het Erasmus MC. In\nfiguur 2 staat de gemiddelde as-lengte bij jongens en meisjes van\nverschillende leeftijden.\nfiguur 2\nFiguur 2 is gebaseerd op meetwaarden op vier leeftijden: 5, 10, 15 en\n20 jaar. De onderzoekers hebben de as-lengtes bij de tussenliggende\nleeftijden geschat door de meetpunten te verbinden.\nHet is ook mogelijk om de as-lengtes bij de tussenliggende leeftijden te\nschatten door een formule op te stellen die goed bij de vier meetwaarden\npast. Voor de jongens luidt deze formule:\nJ = 0,5646 ln( × t - 4) + 21,7\nHierin is J de gemiddelde as-lengte bij jongens in millimeters en t de\nleeftijd in jaren.",
+      "question_text": "Bereken voor jongens met een leeftijd van 7 jaar en 3 maanden het\nverschil tussen de schatting in figuur 2 en de schatting volgens de\nformule. Geef je antwoord in millimeters in één decimaal.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2025-1/fig-p16-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Volgens de grafiek is de aslengte bij jongens van 7 jaar en 3 maanden  22,8 - 21,8  gelijk aan 21,8 +   × 2,25 = 22,25 (mm)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Volgens de formule is de aslengte bij jongens van 7 jaar en 3 maanden gelijk aan 22,36… (mm)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het verschil is dus 0,1 (mm)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": " 5 \nOpmerking\nAls een kandidaat bij het eerste antwoordelement 22,25 heeft verkregen\ndoor de waarde af te lezen uit de grafiek, hiervoor geen scorepunten in\nmindering brengen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-1-q19",
+      "exam_id": "vwo-wiskunde-a-2025-1",
+      "question_number": 19,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Grafiek"
+      ],
+      "group_title": "Myopie",
+      "intro_text": "De grafiek voor de meisjes is te benaderen met de formule:\nM = 0,7112 ln( × t - 4) + 21,9\nHierin is M de gemiddelde as-lengte bij meisjes in millimeters en t de\nleeftijd in jaren.\nBij kinderen die aan myopie lijden, wordt regelmatig gecontroleerd of en\nhoeveel de as-lengte van het oog is toegenomen. Eventueel kunnen er\ndan voorzorgsmaatregelen genomen worden om verdere verslechtering\nvan het zicht tegen te gaan.\nVolgens een deskundige is het oog stabiel als de snelheid waarmee de\nas-lengte toeneemt, minder dan 0,05 mm per jaar is. Verdere controles\nzijn dan niet meer nodig. Volgens de formules voor J en M is dat bij\njongens eerder het geval dan bij meisjes.",
+      "question_text": "Bereken met behulp van de formules voor J en M hoeveel jaar eerder het\noog stabiel is bij jongens. Geef je antwoord in één decimaal.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het inzicht dat de toenamesnelheid van de aslengte gegeven wordt door de formule van de afgeleide",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "= =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe de vergelijkingen 0,5646 = 0,05 en 0,7112 = 0,05 t - 4 t - 4 kunnen worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dat geeft respectievelijk t = 15,292 en t = 18,224 , dus 2,9 (jaar) eerder",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "De afgeleiden zijn d J 0,5646 en d M 0,7112\nd t t - 4 d t t - 4\nof\n- Het inzicht dat de toenamesnelheid van de aslengte gegeven wordt door\nde formule van de afgeleide 1\nBeschrijven hoe met de GR de vergelijkingen d J en d M\n- t = 0,05 t = 0,05\nd d\nkunnen worden opgelost 2\n- Dat geeft respectievelijk t = 15,292 en t = 18,224 , dus 2,9 (jaar) eerder (1p)\nOpmerking\nVoor het tweede antwoordelement van het tweede antwoordalternatief\nmogen uitsluitend 0 of 2 scorepunten worden toegekend.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-1-q20",
+      "exam_id": "vwo-wiskunde-a-2025-1",
+      "question_number": 20,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Kansrekening & Statistiek",
+        "Formule"
+      ],
+      "group_title": "Myopie",
+      "intro_text": "Op basis van het onderzoek van het Erasmus MC is van een bepaalde\ngroep kinderen met myopie bekend dat ze een grote kans hebben om als\nvolwassene te maken te krijgen met ernstige myopie. Deze groep\nkinderen heeft gemiddeld op 6-jarige leeftijd een as-lengte van 23,4 mm.\nVier jaar later is deze lengte toegenomen tot 24,4 mm.\nIn deze groep kinderen zijn de gegevens van jongens en meisjes samen\ngenomen, dus de formules voor J en M kunnen niet meer gebruikt worden.\nWe nemen nu aan dat de as-lengte van deze groep benaderd kan worden\nmet een formule van de vorm\nA = p × ln( t - 4) + q\nHierin is A de as-lengte in millimeter en t de leeftijd in jaren.\nMet behulp van de gegevens voor een 6-jarige met een as-lengte van\n23,4 mm volgt hieruit na afronding op drie decimalen:\nq = 23,4 - 0,693 p (formule 1)",
+      "question_text": "Toon dit aan.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "( t = en 6 A = 23,4 geeft) de vergelijking p × ln(6 - 4) + q = 23,4",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt 0,6931... p + q = 23,4 en dit geeft q = 23,4 - 0,6931... p (dus na afronding op drie decimalen geldt dan q = 23,4 - 0,693 p )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-1-q21",
+      "exam_id": "vwo-wiskunde-a-2025-1",
+      "question_number": 21,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Myopie",
+      "intro_text": "Met behulp van de gegevens voor een 10-jarige met een as-lengte van\n24,4 mm geldt na afronding op drie decimalen:\nq = 24,4 - 1,792 p (formule 2)\nMet behulp van formules (1) en (2) kunnen de waarden van p en q\nbepaald worden zodat de formule voor A opgesteld kan worden. Op twee\ndecimalen afgerond geldt p = 0,91 en q = 22,77 .",
+      "question_text": "Bereken de waarden voor p en q in drie decimalen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vergelijking 23,4 - 0,693 p = 24,4 - 1,792 p moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: p = 0,910 en q = 22,769",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-1-q22",
+      "exam_id": "vwo-wiskunde-a-2025-1",
+      "question_number": 22,
+      "subject": "Wiskunde A",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Myopie",
+      "intro_text": "Als de as-lengte groter is dan 26 mm, spreekt men van ernstige myopie.",
+      "question_text": "Bereken op welke leeftijd de kinderen in de genoemde groep gemiddeld\nlast krijgen van ernstige myopie. Geef je antwoord in een geheel aantal\njaren.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vergelijking 0,91 ln( × t - 4) + 22,77 = 26 moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (de oplossing van de vergelijking is t = 38,7... , dus) op 38-jarige leeftijd",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores\nAmnesty-monument",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2025-1-q23",
+      "exam_id": "vwo-wiskunde-a-2025-1",
+      "question_number": 23,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Evenredig"
+      ],
+      "group_title": "Amnesty-monument",
+      "intro_text": "In het Oranjepark in Vlaardingen staat het Amnesty-monument, ontworpen\ndoor Joop van Dorp en Cor Maarleveld. Zie de foto.\nfoto figuur\nHet monument bestaat uit een gedenksteen omringd door metalen buizen\ndie met cement gevuld zijn. Deze opgave gaat over die buizen.\nIn de figuur staat een bovenaanzicht van het monument, met een aantal\nvan deze buizen. Hierin is te zien dat de buizen op de rand van een\nvierkant staan, waarbij er bij het hoekpunt rechtsonder (op de foto\nrechtsvoor) een kleine opening is, omdat daar geen buizen zijn geplaatst.\nDe buizen zijn allemaal even dik, maar hebben verschillende lengtes. De\nrechter buis in de onderste rij uit de figuur is de kleinste buis en die is\n30 cm hoog. Vanaf hier met de klok mee is elke buis steeds hetzelfde\naantal centimeters hoger dan de buis daarvoor. De langste buis heeft een\nhoogte van 270 cm.\nDe hoeveelheid cement die in een buis gaat, is evenredig met de hoogte\nvan die buis. Voor de kleinste buis, met een hoogte van 30 cm, is\n6030 cm3 cement nodig.",
+      "question_text": "Bereken hoeveel liter cement er in totaal nodig is om de buizen van dit\nmonument volledig te vullen. Geef je antwoord in gehele liters.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2025-1/fig-p18-02.png",
+        "/exam-assets/vwo-wiskunde-a-2025-1/fig-p18-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het kunstwerk bestaat uit 25 buizen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "= 10 (cm) langer dan de vorige",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe de totale lengte van de buizen berekend kan worden 24 (bijvoorbeeld 30 + 40 + ... + 260 + 270 of  (30 10 ) + k )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft 3750 (cm)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Elke centimeter buis is gevuld met 6030 = 201 (cm3) cement",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De benodigde hoeveelheid cement is 201 3750 × = 753 750 (cm3), dus (ongeveer) 754 (liter)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Elke buis is 270 - 30\n24\nk = 0\n30\nof\n- Het kunstwerk bestaat uit 25 buizen (1p)\n- Elke centimeter buis is gevuld met 6030 = 201 (cm3) cement (1p)\n30\n- De langste buis bevat dus 201 270 × = 54 270 (cm3) cement (1p)\nElke buis bevat 54 270 - 6030\n- = 2010 (cm3) meer cement dan de vorige (1p)\n24\n- Beschrijven hoe de totale hoeveelheid cement berekend kan worden\n24\n(bijvoorbeeld 6030 + 8040 + ... + 54 270 of  (6030 + 2010 ) k ) 1\nk = 0\n- Dit geeft 753 750 (cm3), dus (ongeveer) 754 (liter) (1p)\nof\n- Het kunstwerk bestaat uit 25 buizen (1p)\nDe gemiddelde hoogte van de buizen is 30 + 270\n- = 150 (cm) (2p)\n2\n- Voor 150 cm is 150 ( = ) 5 keer zo veel cement nodig als voor 30 cm (1p)\n30\n- Dit geeft 5 6030 × = 30150 (cm3) cement (1p)\n- In totaal is er 25 30150 × = 753 750 (cm3) cement nodig, dus (ongeveer)\n754 (liter) 1\nof\nVraag Antwoord Scores\n- Het kunstwerk bestaat uit 25 buizen (1p)\n- Voor 270 cm is ( 270 = ) 9 keer zo veel cement nodig als voor 30 cm (1p)\n30\n- Dit geeft 9 6030 × = 54 270 (cm3) cement (1p)\nEr is gemiddeld 6030 + 54 270\n- = 30150 (cm3) cement per buis nodig (2p)\n2\n- In totaal is er 25 30150 × = 753 750 (cm3) cement nodig, dus (ongeveer)\n754 (liter) 1\nOpmerking\nVoor het tweede antwoordelement van het derde antwoordalternatief en\nvoor het vierde antwoordelement van het vierde antwoordalternatief mogen\nuitsluitend 0 of 2 scorepunten worden toegekend.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": null
+}

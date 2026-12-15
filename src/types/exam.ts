@@ -1,11 +1,21 @@
 export type Subject =
   | 'Natuurkunde'
   | 'Scheikunde'
+  | 'Wiskunde A'
   | 'Wiskunde B'
+  | 'Wiskunde C'
   | 'Wiskunde D'
   | 'Biologie'
+  | 'Economie'
+  | 'Bedrijfseconomie'
+  | 'Geschiedenis'
+  | 'Aardrijkskunde'
+  | 'Maatschappijwetenschappen'
+  | 'Filosofie'
   | 'Nederlands'
   | 'Engels'
+  | 'Duits'
+  | 'Frans'
   | 'BSM';
 
 export type DifficultyCategory = 'makkelijk' | 'gemiddeld' | 'moeilijk';
@@ -13,13 +23,27 @@ export type DifficultyCategory = 'makkelijk' | 'gemiddeld' | 'moeilijk';
 export const SUBJECTS: readonly Subject[] = [
   'Natuurkunde',
   'Scheikunde',
+  'Wiskunde A',
   'Wiskunde B',
+  'Wiskunde C',
   'Wiskunde D',
   'Biologie',
+  'Economie',
+  'Bedrijfseconomie',
+  'Geschiedenis',
+  'Aardrijkskunde',
+  'Maatschappijwetenschappen',
+  'Filosofie',
   'Nederlands',
   'Engels',
+  'Duits',
+  'Frans',
   'BSM',
 ] as const;
+
+export function subjectToSlug(subject: Subject): string {
+  return subject.toLowerCase().replace(/\s+/g, '-');
+}
 
 export const SUBJECT_TOPICS: Record<Subject, readonly string[]> = {
   Natuurkunde: [
@@ -38,6 +62,13 @@ export const SUBJECT_TOPICS: Record<Subject, readonly string[]> = {
     'Analytische Chemie',
     'Groene Chemie & Materialen',
   ],
+  'Wiskunde A': [
+    'Algebra & Functies',
+    'Veranderingen & Differentiëren',
+    'Kansrekening & Telproblemen',
+    'Statistiek & Normale Verdeling',
+    'Rijen & Groeimodellen',
+  ],
   'Wiskunde B': [
     'Functies & Grafieken',
     'Differentiaalrekening',
@@ -45,6 +76,13 @@ export const SUBJECT_TOPICS: Record<Subject, readonly string[]> = {
     'Goniometrie',
     'Meetkunde met Coördinaten',
     'Vectoren',
+  ],
+  'Wiskunde C': [
+    'Logisch Redeneren',
+    'Functies & Grafieken',
+    'Kansrekening & Statistiek',
+    'Vorm & Ruimte (Perspectief & Symmetrie)',
+    'Rijen & Groeimodellen',
   ],
   'Wiskunde D': [
     'Kansrekening & Statistiek',
@@ -61,6 +99,50 @@ export const SUBJECT_TOPICS: Record<Subject, readonly string[]> = {
     'Afweer & Gezondheid',
     'Voortplanting',
   ],
+  Economie: [
+    'Marktwerking & Prijsvorming',
+    'Speltheorie & Onderhandelen',
+    'Risico, Informatie & Verzekeren',
+    'Welvaart, Groei & Conjunctuur',
+    'Geld, Banken & Inflatie',
+    'Internationale Handel & Wisselkoersen',
+  ],
+  Bedrijfseconomie: [
+    'Organisatie & Rechtsvormen',
+    'Financiering & Vermogensmarkt',
+    'Investeringsselectie & Renterekening',
+    'Kosten, Kostprijs & Break-even',
+    'Financiële Verslaggeving (Balans & Liquiditeit)',
+    'Marketing & Personeelsbeleid',
+  ],
+  Geschiedenis: [
+    'Oudheid & Middeleeuwen',
+    'Vroegmoderne Tijd (Republiek & Verlichting)',
+    'Moderne Tijd (19e Eeuw & Industrialisatie)',
+    'Wereldoorlogen & Interbellum',
+    'Koude Oorlog & Dekolonisatie',
+    'Nederland & Europa na 1945',
+  ],
+  Aardrijkskunde: [
+    'Wereld (Globalisering & Ongelijkheid)',
+    'Aarde (Klimaat & Landschap)',
+    'Gebieden (Zuid-Amerika / Zuidoost-Azië)',
+    'Leefomgeving (Waterbeheer & Stedelijke Gebieden)',
+  ],
+  Maatschappijwetenschappen: [
+    'Vorming & Socialisatie',
+    'Verhouding & Sociale Ongelijkheid',
+    'Binding & Sociale Cohesie',
+    'Verandering & Globalisering',
+    'Politiek, Macht & Democratie',
+  ],
+  Filosofie: [
+    'Kennisleer & Wetenschapsfilosofie',
+    'Ethiek & Moraal',
+    'Mensbeeld & Bewustzijn',
+    'Politieke & Sociale Filosofie',
+    'Techniek, Natuur & Taal',
+  ],
   Nederlands: [
     'Tekstbegrip & Structuur',
     'Argumentatieleer',
@@ -68,6 +150,18 @@ export const SUBJECT_TOPICS: Record<Subject, readonly string[]> = {
     'Stijl & Toon',
   ],
   Engels: [
+    'Hoofdgedachte & Conclusies',
+    'Detailvragen & Citeervragen',
+    'Toon, Houding & Doel',
+    'Tekstverbanden & Gatenteksten',
+  ],
+  Duits: [
+    'Hoofdgedachte & Conclusies',
+    'Detailvragen & Citeervragen',
+    'Toon, Houding & Doel',
+    'Tekstverbanden & Gatenteksten',
+  ],
+  Frans: [
     'Hoofdgedachte & Conclusies',
     'Detailvragen & Citeervragen',
     'Toon, Houding & Doel',
@@ -84,22 +178,42 @@ export const SUBJECT_TOPICS: Record<Subject, readonly string[]> = {
 export const SUBJECT_DURATION_MINUTES: Record<Subject, number> = {
   Natuurkunde: 180,
   Scheikunde: 180,
+  'Wiskunde A': 180,
   'Wiskunde B': 180,
+  'Wiskunde C': 180,
   'Wiskunde D': 180,
   Biologie: 180,
+  Economie: 180,
+  Bedrijfseconomie: 180,
+  Geschiedenis: 180,
+  Aardrijkskunde: 180,
+  Maatschappijwetenschappen: 180,
+  Filosofie: 180,
   Nederlands: 180,
   Engels: 150,
+  Duits: 150,
+  Frans: 150,
   BSM: 120,
 } as const;
 
 export const SUBJECT_MINUTES_PER_POINT: Record<Subject, number> = {
   Natuurkunde: 2.4,
   Scheikunde: 2.4,
+  'Wiskunde A': 2.3,
   'Wiskunde B': 2.3,
+  'Wiskunde C': 2.4,
   'Wiskunde D': 2.4,
   Biologie: 2.3,
+  Economie: 2.6,
+  Bedrijfseconomie: 2.6,
+  Geschiedenis: 2.6,
+  Aardrijkskunde: 2.6,
+  Maatschappijwetenschappen: 2.7,
+  Filosofie: 2.8,
   Nederlands: 3.5,
   Engels: 3.2,
+  Duits: 3.2,
+  Frans: 3.2,
   BSM: 2.4,
 } as const;
 

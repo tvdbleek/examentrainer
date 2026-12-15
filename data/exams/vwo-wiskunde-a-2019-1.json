@@ -1,0 +1,941 @@
+{
+  "id": "vwo-wiskunde-a-2019-1",
+  "subject": "Wiskunde A",
+  "year": 2019,
+  "period": 1,
+  "title": "VWO Wiskunde A 2019 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 1.2,
+  "max_points": 79,
+  "source_url": "https://www.examenblad.nl/2019/vwo/vakken/exacte-vakken/wiskunde-a-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-a-2019-1-q01",
+      "exam_id": "vwo-wiskunde-a-2019-1",
+      "question_number": 1,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Goudplevieren",
+      "intro_text": "Een goudplevier (zie foto) is een vogel die niet in foto\nNederland broedt, maar tijdens zijn trektochten wel in\nNederland te vinden is. Er zijn grote verschillen in\naantallen goudplevieren tussen de verschillende jaren.\nIn figuur 1 zijn de aantallen goudplevieren in\nNederland in de jaren 1975 tot en met 2012\nweergegeven als zwarte stippen.\nfiguur 1\nGoudplevier\n50 000\naantal\n40 000\n30 000\n20 000\n10 000\n0\n’75 ’80 ’85 ’90 ’95 ’00 ’05 ’10\njaar\nIn figuur 1 is ook een kromme getekend die de trend aangeeft. We nemen\naan dat vanaf 2003 deze trend een rechte lijn is en dat dit ook na 2012 zo\nblijft.",
+      "question_text": "Bereken hoeveel goudplevieren er volgens de trendlijn zijn in 2020. Geef\nje antwoord in gehele duizendtallen.\nTijdens hun verblijf in Nederland bouwen de goudplevieren een reserve\nop voor de komende trektochten. Hierdoor nemen ze toe in gewicht.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2019-1/fig-p03-01.png",
+        "/exam-assets/vwo-wiskunde-a-2019-1/fig-p03-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Aflezen van twee punten in de figuur: bijvoorbeeld (2005, 30 000) en (2012, 27 000)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft een afname van 3000 per jaar",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een berekening als 27 000 − ⋅ 8",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 24 000 (goudplevieren)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "7\n3000\n7\nOpmerking\nBij het aflezen mag een marge van 1000 gehanteerd worden.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2019-1-q02",
+      "exam_id": "vwo-wiskunde-a-2019-1",
+      "question_number": 2,
+      "subject": "Wiskunde A",
+      "topic": "Statistiek & Normale Verdeling",
+      "subtopics": [
+        "Gemiddelde"
+      ],
+      "group_title": "Goudplevieren",
+      "intro_text": "In figuur 2 zie je het resultaat van een onderzoek naar deze\ngewichtstoename: van een aantal op verschillende tijdstippen gevangen\ngoudplevieren is het gewicht en/of de hoeveelheid vet bepaald. De open\nstippen horen bij waarnemingen in het najaar en de dichte stippen bij\nwaarnemingen in het voorjaar. Ook zijn de trendlijnen getekend.\nfiguur 2\n260\nlichaamsgewicht (g) trend voorjaar trend voorjaar\n240\n0,6 g/dag 0,6 g/dag\n220\ntrend najaar trend najaar\n200\n180\n80\nhoeveelheid vet (g)\n70\n60 trend najaar trend najaar\n50\n0,6 g/dag 0,6 g/dag\n40\n30\n20 trend voorjaar trend voorjaar\n10\n0\n0 10 20 30 40 50 60\ndagen na het begin van gewichtstoename\nOp grond van specifieke biologische kenmerken kunnen de onderzoekers\nbepalen wanneer de gewichtstoename van een goudplevier begint.\nAan de hand van de trendlijnen in figuur 2 kun je onderzoeken of de\nvolgende stellingen waar zijn.\nI In het voorjaar is de gemiddelde gewichtstoename per dag van een\ngoudplevier ongeveer 2 keer zo groot als in het najaar.\nII De gewichtstoename in het voorjaar bestaat niet uit vet.",
+      "question_text": "Onderzoek voor elk van beide stellingen of deze waar is.\nHet vetpercentage van een vogel is de hoeveelheid lichaamsvet als\npercentage van het totale gewicht van de vogel. Met behulp van de\ntrendlijnen in het voorjaar van zowel lichaamsgewicht als vethoeveelheid\nleiden de onderzoekers het volgende verband af:\n1600\nP =\nvoorjaar 2,3 ×+ t 198",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2019-1/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Uit de bovenste grafiek ‘lichaamsgewicht’ blijkt dat de helling van de trendlijn voorjaar veel meer dan 2 keer zo groot is (zelfs ongeveer 4 keer zo groot) dan de helling van de trendlijn najaar dus stelling I is niet waar",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Uit de onderste grafiek ‘hoeveelheid vet’ blijkt dat de trendlijn voorjaar horizontaal loopt en dus niet toeneemt, (maar in het bovenste plaatje zie je dat het lichaamsgewicht wel toeneemt,) dus stelling II is waar",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\nOpmerking\nVoor zowel het eerste als het tweede antwoordelement mag voor een niet\nvolledig juist antwoord 1 scorepunt worden toegekend.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2019-1-q03",
+      "exam_id": "vwo-wiskunde-a-2019-1",
+      "question_number": 3,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Formule"
+      ],
+      "group_title": "Goudplevieren",
+      "intro_text": "Hierbij is P voorjaar het vetpercentage van de vogel in het voorjaar en t de tijd\nin dagen na het begin van de gewichtstoename.",
+      "question_text": "Laat zien, gebruikmakend van de punten (0, 198) en (20, 244), hoe deze\nformule is af te leiden uit de gegevens in de figuur.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De richtingscoëfficiënt van de rechte die door de punten (0, 198) en (20, 244) gaat, is 2,3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor het lichaamsgewicht geldt, uitgaande van (0, 198) en (20, 244), G = 2,3 ⋅+ t 198 (met t is het aantal dagen na het begin van de gewichtstoename)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De hoeveelheid vet in het voorjaar blijft de hele tijd gelijk aan 16 (g)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De formule voor het vetpercentage is 16 1600 P voorjaar = ⋅ 100 =",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "2,3 ⋅+ t 198 2,3 ⋅+ t 198\nOpmerking\nVoor het vierde antwoordelement mag voor een niet volledig juist antwoord\n1 scorepunt worden toegekend.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2019-1-q04",
+      "exam_id": "vwo-wiskunde-a-2019-1",
+      "question_number": 4,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Formule"
+      ],
+      "group_title": "Goudplevieren",
+      "intro_text": null,
+      "question_text": "Beredeneer uitsluitend met behulp van de formule, zonder getallen in te\nvullen of een schets te maken, of het vetpercentage in het voorjaar\ntoeneemt of juist afneemt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "In deze formule is de teller constant (en positief)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De noemer wordt steeds groter bij toenemende t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus de waarde van P wordt kleiner (dus het vetpercentage neemt af)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2019-1-q05",
+      "exam_id": "vwo-wiskunde-a-2019-1",
+      "question_number": 5,
+      "subject": "Wiskunde A",
+      "topic": "Veranderingen & Differentiëren",
+      "subtopics": [
+        "Grafiek tekenen",
+        "Tekenen & Construeren",
+        "Raaklijn & Helling"
+      ],
+      "group_title": "Goudplevieren",
+      "intro_text": "Voor het vetpercentage in het najaar gaan we uit van de volgende\nformule:\n2300 + 60 t\nP =\nnajaar 207 + 0,6 t\nHierin is P het vetpercentage van de vogel in het najaar en t de tijd in\nnajaar\ndagen na het begin van de gewichtstoename.\nMet behulp van de afgeleide van P najaar kan men onderzoeken of het\nvetpercentage P najaar afnemend stijgend is.",
+      "question_text": "Stel de formule van de afgeleide van P najaar op en onderzoek daarmee of\nP najaar afnemend stijgend is.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "=",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "=",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Omdat teller en noemer van altijd positief zijn, is d t d t positief",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus P najaar stijgt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Omdat bij toenemende t de noemer van groter wordt en de d t d P najaar teller gelijk blijft, neemt af",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus P najaar is afnemend stijgend",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "d P najaar 60 (207 ⋅ + 0,6 ) t − (2300 + 60 ) 0,6 t ⋅\nd t (207 + 0,6 ) t 2\nd P najaar 11040\nd t (207 + 0,6 ) t 2\nd P najaar d P najaar\nd P najaar\nd t\nof\nd P najaar 60 (207 ⋅ + 0,6 ) t − (2300 + 60 ) 0,6 t ⋅\n- = (1p)\nd t (207 + 0,6 ) t 2\nd P najaar\n- Een schets van de grafiek van (1p)\nd t\nd P najaar\n- De grafiek van ligt overal boven de t-as (1p)\nd t\n- Dus P najaar is stijgend (1p)\nd P najaar\n- De grafiek van is dalend (1p)\nd t\n- Dus P najaar is afnemend stijgend (1p)\nVraag Antwoord Scores\nKentekens",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2019-1-q06",
+      "exam_id": "vwo-wiskunde-a-2019-1",
+      "question_number": 6,
+      "subject": "Wiskunde A",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen",
+        "Elektrische Schakeling"
+      ],
+      "group_title": "Kentekens",
+      "intro_text": "Tussen mei 2008 en februari 2013 werd foto\nvoor personenauto’s de kentekenserie\ngebruikt die door de Rijksdienst voor het\nWegverkeer sidecode 7 genoemd wordt.\nOp de foto staat een van de eerste\nkentekens uit deze serie.\nDe kentekens bestaan uit twee cijfers, gevolgd door drie letters en\ntenslotte nog één cijfer.\nAls we ervan uitgaan dat er geen beperkingen zijn aan de te gebruiken\ncijfers en letters, dan zijn er bijna 18 miljoen verschillende kentekens te\nmaken met sidecode 7.",
+      "question_text": "Bereken het aantal verschillende kentekens met sidecode 7. Geef je\nantwoord in gehele honderdduizendtallen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2019-1/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het aantal verschillende kentekens is gelijk aan 10 2 ⋅ 26 3 ⋅ 10",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 17,6 miljoen (of 17 600 000)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nVoor het eerste antwoordelement mag voor een niet volledig juist antwoord\n1 scorepunt worden toegekend.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2019-1-q07",
+      "exam_id": "vwo-wiskunde-a-2019-1",
+      "question_number": 7,
+      "subject": "Wiskunde A",
+      "topic": "Kansrekening & Telproblemen",
+      "subtopics": [
+        "Berekenen",
+        "Combinatie"
+      ],
+      "group_title": "Kentekens",
+      "intro_text": "In deze opgave gaan we echter van de volgende beperkingen uit:\n- Een kenteken mag niet met 00 beginnen\n- De eerste letter is G, H, J, K, L, N, P, R, S, T, X of Z\n- Klinkers (A, E, I, O, U, Y) worden niet gebruikt\n- De letters C en Q worden niet gebruikt\n- Bepaalde drielettercombinaties (zoals NSB) kunnen als\naanstootgevend worden gezien en als gevolg daarvan zijn 82\ndrielettercombinaties uitgesloten.\nEen verslaggever van een autotijdschrift schrijft in een artikel dat door al\ndeze beperkingen minder dan 20% van alle mogelijke kentekens\nuiteindelijk op een personenauto terecht zal komen.",
+      "question_text": "Ga met een berekening na of de verslaggever gelijk heeft.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voor de eerste twee cijfers zijn 99 mogelijkheden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor de eerste letter zijn 12 mogelijkheden, voor de andere twee letters zijn 18 mogelijkheden.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er zijn dus 12 18 18 ⋅ ⋅ − 82 = 3806 drielettercombinaties",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In totaal zijn er dus 99 3806 10 ⋅ ⋅ = 3 767 940 mogelijkheden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dat is, uitgaande van 18 miljoen, 20,9% van het totaal aantal mogelijkheden, dus de verslaggever heeft geen gelijk",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls een kandidaat bij de berekening van het percentage is uitgegaan van\nzijn antwoord bij de eraan voorafgaande vraag (of van 17 576 000),\nhiervoor geen scorepunten in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2019-1-q08",
+      "exam_id": "vwo-wiskunde-a-2019-1",
+      "question_number": 8,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Grafiek tekenen",
+        "Berekenen",
+        "Tekenen & Construeren",
+        "Elektrische Schakeling"
+      ],
+      "group_title": "Kentekens",
+      "intro_text": "Vanaf 1 maart 2013 werd voor kentekens de serie sidecode 8 gebruikt.\nSidecode 8 bevat eerst een cijfer, dan drie letters en tenslotte twee cijfers.\nSidecode 8 lijkt dus erg op sidecode 7 maar omdat er andere beperkingen\ngelden, zijn in totaal 1,46 miljoen kentekens beschikbaar voor\npersonenauto’s.\nIn oktober 2013 vraagt de verslaggever zich af tot wanneer deze serie\n(ongeveer) mee zal gaan. Hij maakt zelf een grafiek met daarin de\nverkoop van nieuwe personenauto’s vanaf 2011. Ook maakt hij als\nbijpassend model een trendlijn met een afname van de verkoop van\n375 nieuwe auto’s per maand.\nfiguur\nAutoverkoop januari 2011 - september 2013\n70.000\n60.000\n50.000\n40.000\n30.000\n20.000\n10.000\n0\njan-11 mrt-11 mei-11 jul-11 sep-11 nov-11 jan-12 mrt-12 mei-12 jul-12 sep-12 nov-12 jan-13 mrt-13 mei-13 jul-13 sep-13\nLegenda:\nautoverkoop\ntrend\nDe formule die bij dit model hoort, is:\nA =- 375 n + 37250\nn\nHierbij is A het aantal verkochte nieuwe auto’s in maand n met n = 0 n\nvoor maart 2013, de eerste maand waarin sidecode 8 gebruikt wordt.\nHet model geeft voor mei 2013 een hoger aantal verkochte nieuwe auto’s\ndan er volgens de grafiek werden verkocht.",
+      "question_text": "Bereken hoeveel procent hoger de uitkomst van het model is. Geef je\nantwoord in gehele procenten.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2019-1/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "In mei 2013 zijn er volgens de figuur 30 000 nieuwe auto’s verkocht",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Volgens het model zouden dat er 36 500 zijn",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( ⋅ 100 ) 22(%) ≈",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Dat is 36500 − 30000\n30000\nOpmerking\nBij het aflezen mag een marge van 1000 gehanteerd worden.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2019-1-q09",
+      "exam_id": "vwo-wiskunde-a-2019-1",
+      "question_number": 9,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Formule"
+      ],
+      "group_title": "Kentekens",
+      "intro_text": "Er is ook een recursieve formule op te stellen bij dit model.",
+      "question_text": "Stel deze recursieve formule op.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "A n = A − n 1 − 375",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "A = 0 37250",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nVoor het eerste antwoordelement mogen uitsluitend 0 of 2 twee scorepunten\nworden toegekend.\nVraag Antwoord Scores\nVerpakkingen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2019-1-q10",
+      "exam_id": "vwo-wiskunde-a-2019-1",
+      "question_number": 10,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Verpakkingen",
+      "intro_text": "Om een verpakking in de vorm van een balk te maken, wordt een karton\nvan 30x40 cm gebruikt. In de afbeeldingen hieronder zie je links een\nverpakking en rechts hoe de uitslag daarvan uit het karton geknipt wordt.\nHierbij is h de hoogte, b de breedte en l de lengte van de verpakking in\ncm. De uitslag eindigt precies bij de randen van het karton. Zie de figuur.\nfiguur\n30 cm\n40 cm\nh\ngrondvlak l\ngrondvlak\nl\nb\nh b\nVan een bepaalde verpakking is de hoogte gelijk aan 3 cm.",
+      "question_text": "Bepaal de lengte en breedte van deze verpakking en bereken daarmee\nvervolgens de inhoud van deze verpakking.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2019-1/fig-p08-02.png",
+        "/exam-assets/vwo-wiskunde-a-2019-1/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De lengte van het grondvlak is 17 (cm)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De breedte van het grondvlak is 24 (cm)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De inhoud is 17 24 3 ⋅ ⋅= 1224 (cm3)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls een kandidaat gebruikmaakt van de formule die verderop in deze\nopgave gegeven wordt, voor deze vraag geen scorepunten toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2019-1-q11",
+      "exam_id": "vwo-wiskunde-a-2019-1",
+      "question_number": 11,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Formule"
+      ],
+      "group_title": "Verpakkingen",
+      "intro_text": "De formule voor de inhoud V in cm3 van de verpakking uitgedrukt in de\nhoogte h in cm is:\nV = 2 h 3 - 70 h 2 + 600 h",
+      "question_text": "Toon, zonder getallenvoorbeelden, aan dat deze formule juist is.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voor de breedte geldt: b = 30 − 2 h",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor de lengte geldt: l = (of l = 20 − h )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "V = (30 − 2 ) h ⋅ ⋅ h",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Herleiden tot V = 2 h 3 − 70 h 2 + 600 h",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "40 − 2 h\n2\n40 − 2 h\n2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2019-1-q12",
+      "exam_id": "vwo-wiskunde-a-2019-1",
+      "question_number": 12,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Ruimtemeetkunde & Vectoren"
+      ],
+      "group_title": "Verpakkingen",
+      "intro_text": "Met behulp van deze formule is vast te stellen voor welke hoogte h (met\nh  15 ) de inhoud maximaal is.",
+      "question_text": "Bereken met behulp van differentiëren bij welke hoogte de inhoud\nmaximaal is. Geef je antwoord in één decimaal.\nEfficiëntie van een verpakking\nBedrijven willen zo efficiënt mogelijk omgaan met verpakkingsmateriaal.\nMeestal is er een vaststaande inhoud en wil men dat de oppervlakte van\nde verpakking zo klein mogelijk wordt, maar je kunt het ook andersom\nbekijken: bij een bepaalde oppervlakte wil je een verpakking met zo groot\nmogelijke inhoud. De maximale inhoud krijg je als je een bol neemt, maar\neen bol als verpakkingsmateriaal is vaak niet handig.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "V ' = 6 h 2 − 140 h + 600",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe de vergelijking V = ' 0 opgelost kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dat geeft: h = 5,7 (cm)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2019-1-q13",
+      "exam_id": "vwo-wiskunde-a-2019-1",
+      "question_number": 13,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Ruimtemeetkunde & Vectoren",
+        "Formule"
+      ],
+      "group_title": "Verpakkingen",
+      "intro_text": "Om de efficiëntie E van een verpakking met een inhoud V en een\noppervlakte A te weten te komen, vergelijk je de inhoud V van die\nverpakking met de inhoud van een bol met diezelfde oppervlakte A.\nEr geldt:\ninhoud V van verpakking met oppervlakte A\nformule 1: E =\ninhoud van bol met oppervlakte A\nVoor een bol geldt het volgende:\nformule 2: Oppervlakte bol = 12,57r 2\nformule 3: Inhoud bol = 4,19r 3\nIn deze formules is r de straal van de bol.\nUitgaande van de formules 1, 2 en 3 geldt voor de efficiëntie van een\nverpakking de volgende formule:\nV\nE =\n3\n4,19  0,08 A ",
+      "question_text": "Toon met de formules 1, 2 en 3 aan dat deze laatste formule juist is.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Uit oppervlakte bol =12,57r volgt dat r = = 0,08 A",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt dat r = 0,08 A",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus: inhoud bol = 4,19 r = 4,19 ( 0,08 A )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "E = inhoud van bol met oppervlakte =",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 2 A\n12,57\n3 3\nV V\nA 3\n4,19 ( 0,08 A )\nVraag Antwoord Scores\nGroningse aardbevingen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2019-1-q14",
+      "exam_id": "vwo-wiskunde-a-2019-1",
+      "question_number": 14,
+      "subject": "Wiskunde A",
+      "topic": "Veranderingen & Differentiëren",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Argumentatie & Redeneren"
+      ],
+      "group_title": "Groningse aardbevingen",
+      "intro_text": "In de provincie Groningen vinden, als gevolg van gasproductie, regelmatig\naardbevingen plaats. In 2013 is daar grootschalig onderzoek naar\ngedaan. Zo werd er gekeken naar het verband tussen de gasproductie en\naardbevingen. Enkele resultaten daarvan staan in figuur 1. Deze figuur\nstaat ook, vergroot, op de uitwerkbijlage. Hier zie je bijvoorbeeld dat er in\n1993 zeven aardbevingen zijn geweest en er in datzelfde jaar 42 miljard\nkubieke meter gas is geproduceerd.\nfiguur 1\n60 60 gasproductie\njaarlijks aantal\nin miljarden m3\naardbevingen\n50 50 per jaar\n40 40\n30 30\n20 20\n10 10\n0 0\n’89 ’91 ’93 ’95 ’97 ’99 ’01 ’03 ’05 ’07 ’09 ’11\njaar\nLegenda:\njaarlijks aantal aardbevingen\njaarlijkse gasproductie\nWe bekijken de volgende drie beweringen:\n1 De gasproductie en het aantal aardbevingen zijn over de gehele\nperiode 2000-2011 procentueel evenveel gestegen.\n2 Als na 2000 de gasproductie daalt, dan heeft dat altijd een jaar later\nook een daling van het aantal aardbevingen tot gevolg.\n3 In de periode 2005-2011 is de gemiddelde stijging per jaar van het\naantal aardbevingen groter dan in de periode 1998-2004.",
+      "question_text": "Geef van elke bewering aan of deze waar is of niet. Gebruik in je\ntoelichting gegevens uit figuur 1 en gebruik daarbij eventueel de figuur op\nde uitwerkbijlage.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2019-1/fig-p11-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-a-2019-1/worksheet-q14.png",
+      "rubric": [
+        {
+          "criterion": "× ≈ 114%",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het aantal aardbevingen stijgt met (ongeveer) 31 3 100% −× ≈ 933% dus 3 bewering 1 is niet waar",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Na 2000 daalt de gasproductie in 2003 maar het aantal aardbevingen stijgt in 2004 dus bewering 2 is niet waar",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het aantal aardbevingen in de periode 2005-2011 is gemiddeld per jaar met 2 (of nauwkeuriger) gestegen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het aantal aardbevingen in de periode 1998-2004 is gemiddeld per jaar met 1 (of nauwkeuriger) gestegen dus bewering 3 is waar",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\nDe gaswinning stijgt met (ongeveer) 47 − 22 100%\n22\nOpmerking\nAls bewering 3 geverifieerd wordt op basis van een toelichting met behulp\nvan de helling van twee lijnstukjes in de figuur, hiervoor geen scorepunten\nin mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2019-1-q15",
+      "exam_id": "vwo-wiskunde-a-2019-1",
+      "question_number": 15,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Grafiek"
+      ],
+      "group_title": "Groningse aardbevingen",
+      "intro_text": "De magnitude, de kracht van een aardbeving, wordt uitgedrukt in een\ngetal op de schaal van Richter.\nIn figuur 2 zijn de Groningse aardbevingen vanaf 1994 verzameld en\ningedeeld naar sterkte. Dat geeft bij een logaritmische schaalverdeling\nlangs de verticale as een opvallend patroon: alle grafieken zijn bij\nbenadering evenwijdige rechte lijnen.\nElke stip in deze figuur stelt een aardbeving van een zekere magnitude\nvoor: zo kun je zien dat er vlak voor juli 2009 een aardbeving van\nmagnitude > 3,0 heeft plaatsgevonden: die aardbeving zie je dus ook\nterug bij de aardbevingen van de klassen > 2,5; > 2,0 en > 1,5.\nfiguur 2\n1000\ntotaal aantal\naardbevingen ≥\nmagnitude\n≥ 1,5 ≥ 1,5 ≥ 1,5\n100\n≥ 2,0 ≥ 2,0 ≥ 2,0\n≥ 2,5 ≥ 2,5 ≥ 2,5\n10\n≥ 3,0 ≥ 3,0 ≥ 3,0\n≥ 3,5 ≥ 3,5 ≥ 3,5\n1\ntijd in maanden\nt = 0 t = 117 t = 220\n(april 1994) (januari 2004) (augustus 2012)\nt = 51 t = 183\n(juli 1998) (juli 2009)\nIn het onderzoek werden alleen aardbevingen bekeken die schade\nzouden kunnen veroorzaken. Omdat aardbevingen met een magnitude\nvan minder dan 1,5 geen schade aanrichten, zijn deze niet in figuur 2\nopgenomen.",
+      "question_text": "Bereken voor augustus 2012 hoeveel procent van het aantal\naardbevingen van magnitude > 2,0 een magnitude van 2,5 of hoger heeft.\nGeef je antwoord in gehele procenten.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2019-1/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het aantal aardbevingen van magnitude ≥ 2,0 is 66 (of een ander geheel getal in het interval [64,68])",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het aantal aardbevingen van magnitude ≥ 2,5 is 22 (of een ander geheel getal in het interval [21,24])",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 33(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 15 moet bij de eerste deelscore • Het aantal aardbevingen van magnitude > 2,0 is 66 (of een ander geheel getal in het interval [64,68]) 1 vervangen worden door: • Het aantal aardbevingen van magnitude > 2,0 is 66 (of een ander geheel getal in het interval [63,69]) 1 en Op pagina 11,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2019-1-q16",
+      "exam_id": "vwo-wiskunde-a-2019-1",
+      "question_number": 16,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Verklaren & Uitleggen",
+        "Raaklijn & Helling"
+      ],
+      "group_title": "Groningse aardbevingen",
+      "intro_text": "Het feit dat de grafieken in figuur 2 evenwijdige rechte lijnen zijn, betekent\ndat het aantal aardbevingen van elke klasse exponentieel toeneemt met\ndezelfde groeifactor. Het totaal aantal aardbevingen A voor\nmagnitudes > 1,5 is te beschrijven met de volgende formule:\nA = 12 e × 0,013 t met t = 0 voor april 1994 en t in maanden.",
+      "question_text": "Bereken door middel van differentiëren de waarde van de afgeleide van A\nvoor t = 117. Geef je antwoord in één decimaal en leg uit wat de\nbetekenis van deze waarde is in deze situatie.\nDe formules van de overige lijnen in figuur 2 kunnen worden afgeleid van\ndie voor de magnitudes > 1,5. Bekijk de grafiek voor de magnitudes > 2,0.\nDeze grafiek is 85 maanden later op dezelfde hoogte als de grafiek voor\nmagnitudes > 1,5.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "A' = 12 0,013 e ⋅ ⋅ 0,013 t ( 0,156 e = ⋅ 0,013 t )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( A' (117) = 0,71... dus) de waarde van de afgeleide voor t = 117 is afgerond 0,7",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In januari 2004 neemt (volgens deze formule) het aantal aardbevingen met magnitude > 1,5 per maand toe met 0,7",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerkingen\n− Als januari 2004 niet genoemd wordt, dan ten hoogste 3 scorepunten\nvoor deze vraag toekennen.\n− Voor het derde antwoordelement mag voor een niet volledig juist\nantwoord 1 scorepunt worden toegekend.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2019-1-q17",
+      "exam_id": "vwo-wiskunde-a-2019-1",
+      "question_number": 17,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Formule",
+        "Grafiek"
+      ],
+      "group_title": "Groningse aardbevingen",
+      "intro_text": "Hieronder staan vier formules. Een van de vier is juist voor de\nmagnitudes > 2,0:\nA A = 12 e × 0,013( t + 85) met t = 0 voor april 1994\n2,0\nB A = 12 e × 0,013( t - 85) met t = 0 voor april 1994\n2,0\nC A = 12 e × 0,013 t + 85 met t = 0 voor april 1994\n2,0\nD A = 12 e × 0,013 t - 85 met t = 0 voor april 1994\n2,0",
+      "question_text": "Beredeneer welke van de vier formules juist is.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Bij een verschuiving naar rechts moet t vervangen worden door t – 85",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "De formule is dus A 2,0=12 e ⋅ 0,013( t − 85) (en dus is formule B de juiste)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\nof\n- De grafiek van A2,0 moet door (85,12) gaan (1p)\n- Met behulp van berekeningen verifiëren dat formule B de formule is\nwaar (85,12) aan voldoet 2\nOpmerkingen\n− Voor het eerste antwoordalternatief mogen voor het eerste\nantwoordelement uitsluitend 0 of 2 scorepunten worden toegekend.\n− Voor het tweede antwoordalternatief mogen voor het tweede\nantwoordelement uitsluitend 0 of 2 scorepunten worden toegekend.\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 17 moet de volgende Opmerking worden toegevoegd: - Als een kandidaat met een correcte redenering tot de conclusie komt dat geen van de vier formules juist is, hiervoor alle scorepunten toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2019-1-q18",
+      "exam_id": "vwo-wiskunde-a-2019-1",
+      "question_number": 18,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Bewijzen & Afleiden"
+      ],
+      "group_title": "Groningse aardbevingen",
+      "intro_text": "In een rapport van het Staatstoezicht op de Mijnen wordt geconstateerd\ndat er een duidelijk verband is tussen de magnitude en het percentage\naardbevingen boven die magnitude. In figuur 3 is dat verband\nweergegeven.\nfiguur 3\n100\npercentage 90\naardbevingen\n80\nboven bepaalde\nmagnitude (N) 70\n60\n50\n40\n30\n20\n10\n00 0,5 1,0 1,5 2,0 2,5\nmagnitude aardbeving op de schaal van Richter (M)\nZo is bijvoorbeeld af te lezen dat 10% van de aardbevingen een\nmagnitude boven de 1,0 heeft.\nBij deze grafiek hoort de volgende formule:\nN = 10a M -\nHierbij is M de magnitude en N het percentage van de aardbevingen\nboven magnitude M.",
+      "question_text": "Laat met een berekening zien dat geldt: a = 2 .",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2019-1/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voor M  = 1 geldt N = 10",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er geldt dus 10 = 10a− 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "1 = a − dus 1 a = 2",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Voor M = 0 geldt N = 100 (1p)\n- Er geldt dus 100 = 10a− 0 (1p)\n- 2 = a − dus 0 a = 2 (1p)\nof\n- a = 2 invullen leidt tot N = 10 2 − M (1p)\n- M = hierin invullen leidt tot 1 N ( 10 = 2 1 − ) = 10 (1p)\n- Dit komt overeen met het gegeven dat de grafiek door (1,0;10) gaat (1p)\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2019-1-q19",
+      "exam_id": "vwo-wiskunde-a-2019-1",
+      "question_number": 19,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Herleiden"
+      ],
+      "group_title": "Groningse aardbevingen",
+      "intro_text": "Omgekeerd kun je je ook afvragen welke magnitude de (bijvoorbeeld)\n20% zwaarste aardbevingen minstens hadden. Om vragen als deze te\nbeantwoorden, is het handig de formule te herschrijven.\nDe formule N = 10 2 - M is te herleiden tot M = p +× q log( N ) .",
+      "question_text": "Bereken p en q.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "log( N ) = log(10 2 − M )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "log( N ) = 2 − M",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "M = 2 − log( N ) (dus p = 2 en q = −) 1",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zandpad",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2019-1-q20",
+      "exam_id": "vwo-wiskunde-a-2019-1",
+      "question_number": 20,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Evenwicht & Reactiesnelheid"
+      ],
+      "group_title": "Zandpad",
+      "intro_text": "Langs het Zandpad in Utrecht staat een hek dat bestaat uit twee\nsinusoïden, die elkaar raken. Zie de foto.\nfoto\nIn de figuur hieronder zijn de twee sinusoïden in het hek schematisch\nweergegeven.\nfiguur\nhoogte\nO\nx\nDe formule die bij de onderste sinusoïde hoort, luidt:\n\nS = 100 + 50sin( x )\nonderste 3\nHierbij is S onderste de hoogte in centimeters en x de afstand tot het\nbeginpunt op de evenwichtsstand in meters.\nDe toppen van de onderste sinusoïde liggen op de evenwichtsstand van\nde bovenste sinusoïde. De amplitudes van beide sinusoïden zijn gelijk.\nVerder is gegeven dat de twee sinusoïden elkaar bij x = 1 en ook bij\n2\nx = 6 1 raken.\n2",
+      "question_text": "Geef de formule voor de bovenste sinusoïde en licht toe hoe je je\nantwoord gevonden hebt.",
+      "max_points": 8,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2019-1/fig-p14-01.png",
+        "/exam-assets/vwo-wiskunde-a-2019-1/fig-p14-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De formule die bij de bovenste sinusoïde hoort, heeft de vorm S = a + b sin ( c x ( − d ) )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De sinusoïden hebben dezelfde amplitude, dus b = 50",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De evenwichtslijn van de bovenste ligt op de hoogte van de top van de onderste dus a = 100+50 = 150",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De sinusoïden hebben dezelfde periode, dus c =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De hoogte (van het raakpunt) is 100 + 50sin 3  ⋅  = 125 (cm)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De vergelijking 150 + 50sin 3  2( − d )  = 125 moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe de vergelijking opgelost kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een mogelijke waarde van d: d = 1 (of 7 of 13 of …) (dus  π  S bovenste = 150 + 50sin  ( x − 1)  of …)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\nbovenste\nπ\n3\n π 1 \n 2 \n π 1 \n \n 3 ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q15: bij vraag 15 moet bij de eerste deelscore • Het aantal aardbevingen van magnitude > 2,0 is 66 (of een ander geheel getal in het interval [64",
+    "aanvulling aanvulling.pdf q17: bij vraag 17 moet de volgende Opmerking worden toegevoegd: - Als een kandidaat met een correcte redenering tot de conclusie komt dat geen va"
+  ]
+}

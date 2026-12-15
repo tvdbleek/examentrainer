@@ -1,0 +1,1026 @@
+{
+  "id": "vwo-wiskunde-c-2022-2",
+  "subject": "Wiskunde C",
+  "year": 2022,
+  "period": 2,
+  "title": "VWO Wiskunde C 2022 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 1.1,
+  "max_points": 76,
+  "source_url": "https://www.examenblad.nl/2022/vwo/vakken/exacte-vakken/wiskunde-c-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-c-2022-2-q01",
+      "exam_id": "vwo-wiskunde-c-2022-2",
+      "question_number": 1,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Ruimtemeetkunde & Vectoren"
+      ],
+      "group_title": "Ballonnen",
+      "intro_text": "Bij feestwinkel De Zevenklapper zijn heliumballonnen te koop. De\nballonnen worden in de winkel door een speciale machine gevuld met een\nmengsel van helium en lucht, beter bekend als ballongas.\nBallongas wordt verkocht in cilinders die op een vulmachine kunnen\nworden aangesloten. Het voordeel van een vulmachine is dat het\nopblazen van de ballonnen heel snel gaat, maar het nadeel is dat er bij\nhet vullen nog weleens wat ballongas verloren gaat.\nEen medewerker van De Zevenklapper weet uit ervaring dat de\nvulmachine met een cilinder, gevuld met 0,5 m3 ballongas, precies\n52 ballonnen kan vullen met 9 dm3 ballongas.",
+      "question_text": "Bereken hoeveel procent van het ballongas verloren gaat tijdens het\nvullen van deze 52 ballonnen met de vulmachine. Geef je antwoord in één\ndecimaal.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "0,5 m3 is 500 dm3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In 52 ballonnen gaat (52 9 × =) 468 dm3 (ballongas)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "  100 = 6,4(%) (ballongas) verloren",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Er gaat dus 500  - 468 ×\n 500 \nof\n- 0,5 m3 is 500 dm3 (1p)\n- Hiermee kunnen 500 ( 55,55...) = ballonnen gevuld worden (1p)\n9\nEr gaat dus 55,55... 52  - ×\n-   100 = 6,4(%) (ballongas) verloren (1p)\n 55,55... ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2022-2-q02",
+      "exam_id": "vwo-wiskunde-c-2022-2",
+      "question_number": 2,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [],
+      "group_title": "Ballonnen",
+      "intro_text": "Als er te veel ballongas in een ballon geblazen wordt, zal deze op een\nbepaald moment knappen. Dat komt doordat de latex waarvan de ballon is\ngemaakt dan zo veel uitgerekt is, dat deze kapotgaat.\nHet is lastig om precies op het foto\ngoede moment een foto te maken\nwaarop een ballon knapt, zoals de\nfoto hiernaast.\nHiervoor maakt men een filmpje van\nhet opblazen en knappen van de\nballon. Dan wordt het filmbeeld\ngezocht waarop het knappen te zien\nis.\nMet een goede camera kunnen 250,\n420 of 1000 beelden per seconde\nworden gemaakt.\nStel dat het knappen van een ballon 3 milliseconden duurt.",
+      "question_text": "Onderzoek bij de drie bovengenoemde filmbeeldsnelheden of het\nknappen van de ballon altijd op een filmbeeld te zien is.\nLatex is niet helemaal luchtdicht, waardoor ballonnen langzaam\nleeglopen. Hoe snel dat gaat, hangt af van veel factoren. In het vervolg\nvan deze opgave gaan we ervan uit dat voor de hoeveelheid ballongas H\nin dm3 van een ballon die werd gevuld met 9 dm3 ballongas geldt:\nH = 9 0,98t × , met t de tijd in uren nadat de ballon is opgeblazen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2022-2/fig-p02-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "3 milliseconden is 0,003 seconden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De tijdsduur tussen twee opeenvolgende beelden moet kleiner dan 0,003 seconden zijn",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "1 : 1000 = 0,001; 1 : 420 = 0,002… ; 1 : 250 = 0,004 (> 0,003)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: bij 420 en 1000 (beelden per seconde) is het knappen altijd te zien en bij 250 (beelden per seconde) niet",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- 1 seconde is 1000 milliseconden (1p)\n- Per seconde moeten er minimaal 1000 beelden worden gemaakt (1p)\n3\n- Dus minimaal 333,… (beelden per seconde) (1p)\n- Het antwoord: bij 420 en 1000 (beelden per seconde) is het knappen\naltijd te zien en bij 250 (beelden per seconde) niet 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2022-2-q03",
+      "exam_id": "vwo-wiskunde-c-2022-2",
+      "question_number": 3,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Procent"
+      ],
+      "group_title": "Ballonnen",
+      "intro_text": null,
+      "question_text": "Bereken met hoeveel procent de hoeveelheid ballongas per dag afneemt.\nGeef je antwoord in hele procenten.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De groeifactor per dag is 0,98 24 ( = 0,615...)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 38(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2022-2-q04",
+      "exam_id": "vwo-wiskunde-c-2022-2",
+      "question_number": 4,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Ballonnen",
+      "intro_text": "Een ballon zal niet meer zweven als 30% van het ballongas uit de ballon\nverdwenen is. De Zevenklapper biedt de mogelijkheid om de ballonnen te\nbewerken met een zogenoemde hi-floatcoating, waardoor de ballonnen\nlanger blijven zweven. De ballonnen worden dan voorzien van een\nspeciale laag gel, waardoor er per uur nog maar 1% lucht uit wegloopt.",
+      "question_text": "Onderzoek hoeveel uur een ballon met de hi-floatcoating langer zweeft\ndan een ballon die niet met de hi-floatcoating bewerkt is. Geef je\nantwoord in hele uren.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "30% van het ballongas eruit betekent 70% over",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De vergelijkingen 0,99 t = 0,70 en 0,98 t = 0,70 moeten worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe de oplossingen t = 35,48... respectievelijk t = 17,65... kunnen worden gevonden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(35,48... 17,65... - = 17,83... , dus) het antwoord is 17 (of 18) (hele uren)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls slechts één vergelijking is opgelost, voor deze vraag maximaal\n2 scorepunten toekennen.\nSupermaan",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2022-2-q05",
+      "exam_id": "vwo-wiskunde-c-2022-2",
+      "question_number": 5,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Supermaan",
+      "intro_text": "De maan beweegt in een baan om de figuur 1\naarde. Deze baan is niet volmaakt\ncirkelvormig. Hierdoor staat de maan niet\naltijd even dicht bij de aarde. Het punt waar\nde maan het dichtst bij de aarde staat heet\nperigeum en het punt waar deze afstand\nhet grootst is heet apogeum. Zie figuur 1.\nfiguur 2",
+      "question_text": "Bereken met behulp van de afmetingen in figuur 2 de minimale afstand en\nde maximale afstand in km van het aardoppervlak tot het maanoppervlak.\nAfhankelijk van de positie van de maan ten opzichte van de aarde en de\nzon zien we een groter of kleiner deel van de verlichte kant van de maan.\nGemiddeld één keer per 29,53 dagen is de verlichte maan helemaal\nzichtbaar. We noemen dat volle maan.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2022-2/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De straal van de aarde is 6350 (km) en de straal van de maan is 1750 (km)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De minimale afstand is 363 000 - 6350 1750 - = 354 900 (km) en de maximale afstand is 406 000 - 6350 1750 - = 397 900 (km)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2022-2-q06",
+      "exam_id": "vwo-wiskunde-c-2022-2",
+      "question_number": 6,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Tabel"
+      ],
+      "group_title": "Supermaan",
+      "intro_text": "Er is een supermaan als het volle maan is op dezelfde dag dat de maan\nin het perigeum staat. Doordat de maan in gemiddeld 27,55 dagen om de\naarde draait, komt dit niet vaak voor.\nJe kunt berekenen hoeveel dagen er steeds tussen twee supermanen\nzitten door de periode van zowel de volle maan als van het perigeum te\nbekijken. In de tabel is daar een begin mee gemaakt. In de tweede en\nderde kolom zie je het aantal dagen na een supermaan.\ntabel\naantal dagen na een\nsupermaan\nperiode volle maan perigeum\n1 29,53 27,55\n2 59,06 55,10\n3 88,59 82,65\n4 118,12 110,20\n5 147,65 137,75\n6 177,18 165,30\n7 206,71 192,85\n8 236,24 220,40\n9 265,77 247,95\n10 295,30 275,50\n11 … …\nDe eerste drie volle manen vallen op de 30e, 59e en 89e dag, terwijl de\nmaan op de 28e, 55e en 83e dag in het perigeum staat. Gedurende de\neerste 89 dagen na een supermaan vallen de twee verschijnselen dus\nnooit op dezelfde dag en is er dus ook geen supermaan.\nDoor de tabel uit te breiden en verder in te vullen kun je onderzoeken\nhoeveel dagen het duurt voordat er weer een supermaan is.",
+      "question_text": "Voer dit onderzoek uit.\nIn de praktijk wordt er een ruimere definitie voor een supermaan gebruikt:",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2022-2/fig-p06-01.png",
+        "/exam-assets/vwo-wiskunde-c-2022-2/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het inzicht dat in de tabel gezocht moet worden naar twee dezelfde afgeronde waarden in beide kolommen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het verder invullen van de tabel",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "14 29,53 ( × = 413,42) en 15 27,55 ( × = 413,25 , dus deze) zijn beide afgerond gelijk aan 413",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (na) 413 (dagen)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2022-2-q07",
+      "exam_id": "vwo-wiskunde-c-2022-2",
+      "question_number": 7,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Grafiek"
+      ],
+      "group_title": "Supermaan",
+      "intro_text": "Een supermaan doet zich voor als het volle maan is en als de maan dicht\nbij de aarde staat. Dat is zo, als de afstand van het middelpunt van de\nmaan tot het middelpunt van de aarde minder dan 360 000 kilometer is.\nDeze ruimere definitie van een supermaan leidt ertoe dat er soms\nmeerdere supermanen in een jaar kunnen voorkomen. In 2016 waren er\nzelfs drie!\nDe minimale afstand van het middelpunt van de aarde tot het middelpunt\nvan de maan is in werkelijkheid erg variabel. De in figuur 2 vermelde\nafstand van 363 000 km is de gemiddelde afstand in het perigeum. In\nfiguur 3 zie je in de grafiek de werkelijke afstand in km van het middelpunt\nvan de maan tot het middelpunt van de aarde in het jaar 2016.\nfiguur 3 afstand middelpunt maan - middelpunt aarde\nin 2016 (in km)\nDe eerste drie volle manen van 2016 zijn in de grafiek aangegeven met\neen zwarte stip. We gaan er weer van uit dat er eens in de 29,53 dagen\neen volle maan is.\nZoals eerder vermeld waren er in 2016 precies drie supermanen.\nFiguur 3 is niet nauwkeurig genoeg om de data af te lezen waarop de\nsupermanen voorkwamen. Maar met behulp van deze figuur en de\nruimere definitie voor een supermaan kan wel worden beredeneerd in\nwelke maanden van 2016 de drie supermanen zijn voorgekomen.",
+      "question_text": "Beredeneer met behulp van figuur 3 in welke drie maanden er een\nsupermaan moet zijn voorgekomen in 2016.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2022-2/fig-p06-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De mogelijke maanden voor een supermaan zijn (maart,) april, mei, oktober, november en december (waarbij maart niet kan aangezien er volgens de figuur al een volle maan was halverwege maart)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het kan niet april zijn, want er was geen volle maan in het begin van april, daar waar de afstand tot de maan volgens figuur 3 kleiner dan 360 000 km was",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het kan ook niet mei zijn, want er was geen volle maan in het begin van mei, daar waar de afstand tot de maan volgens figuur 3 kleiner dan 360 000 km was",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De drie supermanen moeten dus zijn voorgekomen in de maanden oktober, november en december",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeeld van een juist antwoord:\nVraag Antwoord Scores\nSkûtsjesilen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2022-2-q08",
+      "exam_id": "vwo-wiskunde-c-2022-2",
+      "question_number": 8,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Tabel"
+      ],
+      "group_title": "Skûtsjesilen",
+      "intro_text": "Elk jaar vindt in Friesland het skûtsjesilen plaats. Dit zijn zeilwedstrijden\nmet oude vrachtschepen, skûtsjes genaamd. Er zijn twee organisaties die\ndeze wedstrijden organiseren: de SKS1) en de IFKS2).\ntabel\nVoor het jaarlijkse SKS-kampioenschap\nuitslag punten\nworden 11 wedstrijden gezeild, waaraan\n14 skûtsjes meedoen. winnaar 0,9\nVoor elke wedstrijd krijgen de skûtsjes punten 2e plaats 2\nin volgorde van aankomst. De winnaar krijgt\n3e plaats 3\n0,9 punt. Nummer twee krijgt 2 punten,\nnummer drie krijgt 3 punten, enzovoort. Zie de … …\ntabel. 14e plaats 14\nNa afloop van de 11 wedstrijden wordt voor elk skûtsje het slechtste\nresultaat geschrapt. De punten van de overige 10 wedstrijden worden per\nskûtsje bij elkaar opgeteld. Het skûtsje dat dan de minste punten heeft, is\nkampioen.",
+      "question_text": "Onderzoek of het theoretisch mogelijk is dat elk skûtsje in de einduitslag\neen geheel aantal punten heeft.\nnoot 1 SKS = Sintrale Kommisie Skûtsjesilen\nnoot 2 IFKS = Iepen Fryske Kampioenskippen Skûtsjesilen\nDe afmetingen van de deelnemende skûtsjes zijn niet identiek. Om er toch\neen eerlijke wedstrijd van te maken, wordt voor elk skûtsje het maximaal\ntoegestane zeiloppervlak berekend.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2022-2/fig-p07-01.png",
+        "/exam-assets/vwo-wiskunde-c-2022-2/fig-p07-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Skûtsjes die geen enkele wedstijd winnen, hebben altijd een geheel aantal punten",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een skûtsje dat 10 wedstrijden wint, heeft ook een geheel aantal punten",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Maar dan moet dit skûtsje alle 11 wedstrijden winnen, zodat bij dit skûtsje 1 keer winst niet meetelt, anders heeft een van de andere skûtsjes geen geheel aantal punten, dus het is mogelijk",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2022-2-q09",
+      "exam_id": "vwo-wiskunde-c-2022-2",
+      "question_number": 9,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Skûtsjesilen",
+      "intro_text": "In eerste instantie rekende de SKS met formule Amels, maar deze\nformule is in 2000 aangepast en opnieuw aangepast in 2016:\nS = 1,90 × L × ( B + 2 ) D (formule Amels)\nS = 2,15 × L × ( B + 2 ) D (formule 2000)\nS = 2,15 × L × ( 2 B + 1,25 + 2 ) D (formule 2016)\n3\nHierin is S het maximaal toegestane zeiloppervlak in m2, L de lengte van\nhet skûtsje, B de breedte en D de diepgang (L, B en D in meters).\nDe invoering van formule 2000 had tot gevolg dat elk skûtsje hetzelfde\npercentage extra zeil mocht hebben.",
+      "question_text": "Bereken het percentage extra zeil dat elk skûtsje van formule 2000 mag\nhebben ten opzichte van formule Amels. Geef je antwoord in hele\nprocenten.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "1,90 = 1,131... (of met behulp van een getallenvoorbeeld)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 13(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2,15",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2022-2-q10",
+      "exam_id": "vwo-wiskunde-c-2022-2",
+      "question_number": 10,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Skûtsjesilen",
+      "intro_text": "Een van de skûtsjes is 17,13 m lang en 3,57 m breed en mag volgens\nformule 2000 een maximaal zeiloppervlak van 160,2 m2 hebben.",
+      "question_text": "Bereken hoeveel m2 zeiloppervlak dit skûtsje volgens formule 2016 meer\nmag hebben dan volgens formule 2000. Geef je antwoord in één\ndecimaal.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Beschrijven hoe de vergelijking 160,2 = 2,15 17,13 (3,57 × × + 2 D ) kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft: D = 0,38... (m)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Invullen van de gegevens in formule 2016 geeft dan: S = 162,4... (m2)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (162,4... 160,2 - = 2,2 (m2) )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2022-2-q11",
+      "exam_id": "vwo-wiskunde-c-2022-2",
+      "question_number": 11,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Formule"
+      ],
+      "group_title": "Skûtsjesilen",
+      "intro_text": "Bij de invoering van formule 2016 waren er ook skûtsjes die ten opzichte\nvan formule 2000 minder zeil mochten hebben. Dit heeft te maken met de\nbreedte van de skûtsjes.",
+      "question_text": "Onderzoek bij welke breedte van het skûtsje de invoering van formule\n2016 betekent dat dit skûtsje minder zeil mag hebben dan bij formule\n2000. Geef je antwoord in meters en in twee decimalen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het verschil in formules ontstaat doordat B is vervangen door 2 B + 1,25",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe de vergelijking 2 B + 1,25 = B kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: B  3,75 (m)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "3\n3\nOpmerking\nVoor een antwoord als B  3,75 geen scorepunten in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2022-2-q12",
+      "exam_id": "vwo-wiskunde-c-2022-2",
+      "question_number": 12,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Skûtsjesilen",
+      "intro_text": "Voor het IFKS-kampioenschap worden andere regels gehanteerd voor het\nmaximaal toegestane zeiloppervlak. Hier wordt gebruikgemaakt van de\nvolgende formule:\nS = (3,2525 - 0,05 ) L × L B × (formule IFKS)\nHierin is S het maximaal toegestane zeiloppervlak in m2, L de lengte van\nhet skûtsje en B de breedte (L en B in meters).\nVoor een skûtsje met een breedte van 3,52 m en een diepgang van\n0,42 m geeft formule 2016 van de SKS een zeiloppervlak dat 25 m2 groter\nis dan het toegestane zeiloppervlak volgens formule IFKS.",
+      "question_text": "Bereken de lengte van dit skûtsje. Geef je antwoord in meters en in twee\ndecimalen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vergelijking 2,15 × L × ( 2 × 3,52 + 1,25 + 2 0,42) × = (3,2525 - 0,05 ) L × L × 3,52 + 25 moet 3 worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: L = 18,52 (m)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores\nBerlijnse stoel",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2022-2-q13",
+      "exam_id": "vwo-wiskunde-c-2022-2",
+      "question_number": 13,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Uitwerkbijlage"
+      ],
+      "group_title": "Berlijnse stoel",
+      "intro_text": "Gerrit Rietveld (1888-1964) was een foto\nbelangrijke kunstenaar van de\nkunststroming De Stijl. In 1923 ontwierp hij de\nBerlijnse stoel. Zie de foto.\nDe Berlijnse stoel bestaat uit acht houten\nplanken. De stoel wordt nog steeds door\nmeerdere fabrikanten gemaakt, niet altijd met\ndezelfde afmetingen.\nOp de uitwerkbijlage zie je een bouwtekening,\nmet alle afmetingen in mm.",
+      "question_text": "Geef de minimale (binnen)afmetingen van een\ndoos waarin deze stoel past. Gebruik hierbij\nde uitwerkbijlage. Geef je antwoorden in hele\ncm.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2022-2/fig-p09-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2022-2/worksheet-q13.png",
+      "rubric": [
+        {
+          "criterion": "(Hoogte =) 920 (mm)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(Diepte =) 545 (mm)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(Breedte =) 685 (mm)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: de afmetingen zijn 92 bij 55 bij 69 (cm)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2022-2-q14",
+      "exam_id": "vwo-wiskunde-c-2022-2",
+      "question_number": 14,
+      "subject": "Wiskunde C",
+      "topic": "Vorm & Ruimte (Perspectief & Symmetrie)",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Horizon"
+      ],
+      "group_title": "Berlijnse stoel",
+      "intro_text": "Op de uitwerkbijlage staat een foto van een Berlijnse stoel. Deze stoel\nheeft een hoogte van 106 cm. De horizon loopt op deze foto horizontaal.",
+      "question_text": "Onderzoek met behulp van de foto op de uitwerkbijlage op welke hoogte\nde foto genomen is. Geef je antwoord in hele cm.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2022-2/worksheet-q14.png",
+      "rubric": [
+        {
+          "criterion": "Het tekenen van een verdwijnpunt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het tekenen van de horizon",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De hoogte van de stoel aan de achterkant rechts op de foto is 5,2 cm, de horizon ligt op hoogte 1,0 cm",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De hoogte waarop de foto is genomen, is 1,0 106 = 20,3... (cm), dus 5,2 × het antwoord is 20 (cm)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\nOpmerking\nDe gemeten horizonhoogte kan, als gevolg van teken- dan wel\nafleesafwijkingen, redelijk variëren. Bij correctie dient daarmee coulant te\nworden omgegaan.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2022-2-q15",
+      "exam_id": "vwo-wiskunde-c-2022-2",
+      "question_number": 15,
+      "subject": "Wiskunde C",
+      "topic": "Vorm & Ruimte (Perspectief & Symmetrie)",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Lijnen tekenen",
+        "Verklaren & Uitleggen",
+        "Tekenen & Construeren"
+      ],
+      "group_title": "Berlijnse stoel",
+      "intro_text": "Op de uitwerkbijlage staat een perspectieftekening van de Berlijnse stoel.\nIn deze tekening zijn er meerdere dingen die niet juist getekend zijn.",
+      "question_text": "Noem twee dingen in de tekening die volgens de regels van het\nperspectief niet juist getekend zijn. Licht je antwoord toe met behulp van\nde uitwerkbijlage.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2022-2/worksheet-q15.png",
+      "rubric": [
+        {
+          "criterion": "Het tekenen van het verdwijnpunt V van de zitting",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het tekenen van het verdwijnpunt van het armpaneel rechts op de tekening, dit verdwijnpunt zou moeten samenvallen met punt V: dit armpaneel is dus onjuist getekend",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het tekenen van de verdwijnlijn van de onderkant van de voorpoot links op de tekening",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Deze lijn zou naar verdwijnpunt V van de zitting moeten lopen, maar dat is niet het geval: de onderkant van de voorpoot links op de tekening is dus onjuist getekend",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeeld van een juist antwoord:\nVraag Antwoord Scores\nRondetijden",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2022-2-q16",
+      "exam_id": "vwo-wiskunde-c-2022-2",
+      "question_number": 16,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Rondetijden",
+      "intro_text": "Bij het langebaanschaatsen spelen rondetijden een belangrijke rol. Bij\nkorte afstanden, zoals de 500 meter, gaat het erom zo snel mogelijk na de\nstart een zo hoog mogelijke snelheid te krijgen en daarna die snelheid zo\nlang mogelijk vast te houden. Op middellange afstanden zoals de 1500 en\nde 3000 meter werkt dat echter niet, omdat de schaatser dan ruim voor de\nfinish al zo vermoeid raakt dat hij haast niet meer vooruitkomt.\nDe meeste schaatsers rijden daarom op de middellange afstanden\nvolgens een schema waarbij de rondetijden steeds iets toenemen.\nIn de figuur zie je het verloop van de rondetijden van Kjeld Nuis op de\n1500 meter tijdens de Olympische Winterspelen van 2018.\nDe 1500 meter bestaat uit een eerste deel van 300 meter en daarna nog\ndrie volledige ronden van elk 400 meter. In de figuur staan alleen de\nrondetijden van de drie volledige ronden.\nfiguur\nKjeld Nuis werd in 2018 olympisch kampioen op de 1500 meter met een\nwinnende eindtijd van 1.44,0 (1 minuut en 44,0 seconden).",
+      "question_text": "Bereken met behulp van de figuur zijn tijd in seconden op de eerste\n300 meter. Geef je antwoord in één decimaal.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het aflezen van de rondetijden: 25,0; 26,6; 29,1 (seconden)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "1.44,0 is gelijk aan 104 seconden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (104 - 25,0 - 26,6 - 29,1 =) 23,3 (seconden)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nBij het aflezen van de rondetijden is een marge van 0,1 seconde toegestaan.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2022-2-q17",
+      "exam_id": "vwo-wiskunde-c-2022-2",
+      "question_number": 17,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Straling & Kernfysica"
+      ],
+      "group_title": "Rondetijden",
+      "intro_text": "In de figuur is goed te zien dat de rondetijden van Kjeld Nuis steeds\ntoenemen. Deze toename per ronde wordt het verval genoemd. Je kunt\nbijvoorbeeld zeggen dat het verval van Kjeld Nuis in de tweede ronde\n1,6 seconden was.\nAmateurschaatser Piet Versnel schaatst de 3000 meter. Deze afstand\nbestaat uit een eerste deel van 200 meter en daarna nog zeven volledige\nronden van elk 400 meter. Hij schaatst zijn eerste volledige ronde in\n40,0 seconden. Het verval is iedere ronde 0,4 seconden. De rondetijden\nvan de volledige ronden van Piet vormen een rij.\nDe rondetijd in seconden van de n-de volledige ronde noteren we als R .\nn",
+      "question_text": "Stel een recursieve formule op van deze rij.\nDe directe formule die bij de rondetijden van de volledige ronden van Piet\nhoort, is:\nR = 40,0 + 0,4 ( × n - 1) (formule 1)\nn\nUitgaande van gelijkblijvend verval per ronde, kan de eindtijd T in\nseconden van schaatsers worden berekend met de formule:\nT = E + 1 × R + R ) × a (formule 2)\n2 ( 1 a",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "R n = R - n 1 + 0,4",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "R = 1 40,0 (of R = 1 40 )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nVoor het eerste antwoordelement mogen uitsluitend 0 of 2 scorepunten\nworden toegekend.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2022-2-q18",
+      "exam_id": "vwo-wiskunde-c-2022-2",
+      "question_number": 18,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Rondetijden",
+      "intro_text": "Hierin is E de tijd in seconden over de eerste 200 meter, R de rondetijd\n1\nvan de eerste volledige ronde, R de rondetijd van de laatste ronde en a\na\nhet aantal volledige ronden.\nDe tijd over de eerste 200 meter van Piet Versnel op de 3000 meter\nis 24,2 seconden. Daarna verlopen zijn rondetijden volgens formule 1.",
+      "question_text": "Bereken de gemiddelde snelheid van Piet op de 3000 meter. Geef je\nantwoord in kilometers per uur en in één decimaal.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De tijd van de laatste volledige ronde is ( R =) 42,4 (s) 7",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Invullen in de formule geeft T = 312,6 (s)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gemiddelde snelheid is dus 3000",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (9,5... 3,6 × =) 34,5 (km/u)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "312,6 (= 9,5… (m/s))",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2022-2-q19",
+      "exam_id": "vwo-wiskunde-c-2022-2",
+      "question_number": 19,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Straling & Kernfysica",
+        "Formule"
+      ],
+      "group_title": "Rondetijden",
+      "intro_text": "Door flink te trainen heeft Piet op de 3000 meter zijn tijd over de eerste\n200 meter verbeterd tot 23,3 seconden. Hij schaatst zijn eerste volledige\nronde nu in 38,4 seconden en zijn verval v is iedere ronde constant.\nMet behulp van deze gegevens en formule 2 kan de volgende formule\nvoor de eindtijd T in seconden worden opgesteld:\nT = 292,1 + 21 × v (formule 3)\nHierin is v het verval in seconden.",
+      "question_text": "Laat zien hoe formule 3 kan worden opgesteld.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De laatste rondetijd is 38,4 + 6v",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Invullen in formule 2 geeft T = 23,3 + 1 × (38,4 + 38,4 + 6 ) 7 v ×",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Herleiden tot T = 292,1 + 21 × v",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\n2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2022-2-q20",
+      "exam_id": "vwo-wiskunde-c-2022-2",
+      "question_number": 20,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Straling & Kernfysica"
+      ],
+      "group_title": "Rondetijden",
+      "intro_text": "Piet wil graag het record van zijn schaatsvereniging op de 3000 meter\nverbeteren. Dat record staat op 4.59,5 (4 minuten en 59,5 seconden).",
+      "question_text": "Bereken met behulp van formule 3 hoe groot het verval van Piet maximaal\nmag zijn om het record te verbeteren. Geef je antwoord in seconden en in\néén decimaal.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "4.59,5 is gelijk aan 299,5 seconden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe de vergelijking 292,1 + 21 × v = 299,5 kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft v = 0,352...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (het verval is maximaal) 0,3 (s)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores\nHotelschakeling",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2022-2-q21",
+      "exam_id": "vwo-wiskunde-c-2022-2",
+      "question_number": 21,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Argumentatie & Redeneren",
+        "Bewering"
+      ],
+      "group_title": "Hotelschakeling",
+      "intro_text": "De lamp bij een trap kan vaak met twee verschillende schakelaars aan-\nen uitgedaan worden. In dat geval spreekt men van een hotelschakeling.\nBij een trap zit de ene schakelaar beneden en de andere boven.\nIn de figuren 1 en 2 zijn twee mogelijke situaties weergegeven. De twee\nschakelaars A en B kunnen onafhankelijk van elkaar in twee standen\nstaan: stand 1 en stand 2. De stand van de schakelaars bepaalt of er wel\nof geen stroom naar de lamp kan lopen en dus of de lamp wel of niet aan\nis.\nfiguur 1 lamp aan figuur 2 lamp uit\nIn de situatie van figuur 1 staan beide schakelaars in stand 1 en is de\nlamp aan, omdat de stroom via schakelaar A naar schakelaar B loopt en\nvanaf daar verder naar de lamp. Als de verbinding is onderbroken, is de\nlamp uit. Dit zie je in figuur 2, waar schakelaar A is omgezet naar stand 2.\nAls schakelaar A in stand 1 staat, noteren we dit als A1. Verder noteren\nwe L voor de situatie dat de lamp aan is.\nIn de situatie van figuur 1 geldt dan:  A 1  B 1   L .\nEen andere ware bewering is:  A 2  B 1   L .",
+      "question_text": "Vertaal deze laatste bewering in een gewone zin.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2022-2/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voor het deel voor de implicatiepijl: “Als schakelaar A in stand 2 staat en schakelaar B in stand 1”",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De volledige bewering: “Als schakelaar A in stand 2 staat en schakelaar B in stand 1, dan is de lamp uit”",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2022-2-q22",
+      "exam_id": "vwo-wiskunde-c-2022-2",
+      "question_number": 22,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Elektrische Schakeling",
+        "Implicatie"
+      ],
+      "group_title": "Hotelschakeling",
+      "intro_text": "Let op: de laatste vragen van dit examen staan op de volgende pagina.\nIn hotels wordt ook weleens gebruikgemaakt van de zogenaamde\nslaapkamerschakeling. Deze schakeling is bedoeld om in een\nhotelkamer de plafondlamp óf de lamp in de badkamer aan te doen. De\ntwee lampen kunnen nooit gelijktijdig aan zijn.\nfiguur 3\nslaapkamerschakeling\nBij de slaapkamerschakeling wordt gebruikgemaakt\nvan drie schakelaars. De eerste twee schakelaars\n(A en B) vormen samen een hotelschakeling: één bij\nde deur en één bij het bed. De derde schakelaar (C)\nwordt in de badkamer geplaatst. Deze derde\nschakelaar dient als keuzeschakelaar tussen de\nplafondlamp (lamp 1) en de lamp in de badkamer\n(lamp 2). In figuur 3 is dit schematisch weergegeven.\nWe noteren L1 voor de situatie dat lamp 1 aan is en\nL2 voor de situatie dat lamp 2 aan is.\nIn de situatie van figuur 3 geldt dan:  A 1  B 1  C 1   L 1 .\nEr zijn twee verschillende standen van de drie schakelaars die ervoor\nzorgen dat lamp 2 aan is.",
+      "question_text": "Noteer die twee manieren in logische symbolen en combineer deze\nvervolgens tot één formule van de vorm: ...  L 2 .",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2022-2/fig-p14-01.png",
+        "/exam-assets/vwo-wiskunde-c-2022-2/fig-p14-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De bewering  A 1  B 1  C 2   L 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De bewering  A 2  B 2  C 2   L 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De volledige bewering  ( 1 A  B 1  C 2)  ( 2 A  B 2  C 2)   L 2",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls in het antwoord om het deel links van de implicatiepijl de buitenste\nhaakjes ontbreken, hiervoor geen scorepunten in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2022-2-q23",
+      "exam_id": "vwo-wiskunde-c-2022-2",
+      "question_number": 23,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "Hotelschakeling",
+      "intro_text": "We nemen aan dat je aan de buitenkant van een schakelaar niet kan zien\nof deze in stand 1 of stand 2 staat. Verder nemen we aan dat de\nschakelaars niet kapot zijn.\nWe bekijken de volgende situatie van een slaapkamerschakeling waarin\nten minste één lamp kapot is.\nIemand komt een donkere hotelkamer in en zet schakelaar A om, maar\nbeide lampen blijven uit. In dat geval is er minstens één lamp kapot. Om\nte achterhalen welke lamp kapot is, of dat zelfs beide lampen kapot zijn,\nzet zij schakelaar C om. Er zijn dan twee mogelijkheden: er is meteen\nduidelijk wat er aan de hand is, of er moet nog een andere schakelaar\nworden omgezet om te achterhalen wat er aan de hand is.",
+      "question_text": "Beredeneer hoe je er na het omzetten van schakelaar C en eventueel nog\neen andere schakelaar achter kunt komen welke lamp kapot is of welke\nlampen kapot zijn.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2022-2/fig-p14-03.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Gaat er een lamp aan (als schakelaar C wordt omgezet), dan is die lamp heel en is de andere kapot (en is dus meteen duidelijk wat er aan de hand is)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Gaat er geen lamp aan (als schakelaar C wordt omgezet), dan moet schakelaar A (of B) omgezet worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Gaat er een lamp aan (als schakelaar A (of B) wordt omgezet), dan is die lamp heel en is de andere lamp kapot",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Gaat er geen lamp aan (als schakelaar A (of B) wordt omgezet), dan zijn beide lampen kapot",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": null
+}

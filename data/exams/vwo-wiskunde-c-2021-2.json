@@ -1,0 +1,1065 @@
+{
+  "id": "vwo-wiskunde-c-2021-2",
+  "subject": "Wiskunde C",
+  "year": 2021,
+  "period": 2,
+  "title": "VWO Wiskunde C 2021 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 1.5,
+  "max_points": 77,
+  "source_url": "https://www.examenblad.nl/2021/vwo/vakken/exacte-vakken/wiskunde-c-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-c-2021-2-q01",
+      "exam_id": "vwo-wiskunde-c-2021-2",
+      "question_number": 1,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Gemiddelde",
+        "Procent"
+      ],
+      "group_title": "Aankoop en verkoop van woningen",
+      "intro_text": "In de zomer van 2007 ontstond de wereldwijde kredietcrisis. Ten gevolge\nvan de kredietcrisis is de gemiddelde huizenprijs van koopwoningen in\nNederland in de periode 2008-2013 flink gedaald. Zie de figuur.\nfiguur\nIn de figuur kun je zien dat het hoogtepunt van de huizenprijzen in\naugustus 2008 was en dat het dieptepunt in juni 2013 was.",
+      "question_text": "Bereken met hoeveel procent de gemiddelde huizenprijs in deze periode\nis gedaald. Geef je antwoord in één decimaal.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2021-2/fig-p02-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "× (%)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (–)21,3(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "206114 - 261948 100\n261948\nOpmerking\nAls in het eerste antwoordelement is gedeeld door 206 114, voor deze vraag\ngeen scorepunten toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-2-q02",
+      "exam_id": "vwo-wiskunde-c-2021-2",
+      "question_number": 2,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Berekenen"
+      ],
+      "group_title": "Aankoop en verkoop van woningen",
+      "intro_text": "Op de uitwerkbijlage zie je de procentuele verandering van de gemiddelde\nprijs van woningen in Nederland ten opzichte van het jaar ervoor.\nBijvoorbeeld –6% op 1-1-2013 betekent dat tussen 1-1-2012 en 1-1-2013\nde gemiddelde prijs van een woning in Nederland met 6% is gedaald.",
+      "question_text": "Bereken met behulp van de figuur op de uitwerkbijlage met hoeveel\nprocent de gemiddelde prijs van woningen in Nederland tussen 1-1-2012\nen 1-1-2017 is toegenomen. Geef je antwoord in hele procenten.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2021-2/worksheet-q02.png",
+      "rubric": [
+        {
+          "criterion": "De percentages aflezen: (–6;) –0,8; 2,8; 3,6; 5,6(%)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De groeifactoren 0,94; 0,992; 1,028; 1,036; 1,056",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De berekening 0,94 0,992 1,028 1,036 1,056 × × × × = 1,0487...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 5(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nBij het aflezen van de percentages is de toegestane marge 0,2%.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-2-q03",
+      "exam_id": "vwo-wiskunde-c-2021-2",
+      "question_number": 3,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Aankoop en verkoop van woningen",
+      "intro_text": "Om ervoor te zorgen dat meer mensen met lage inkomens een\nkoopwoning kunnen betalen, werd in 2004 in Nederland de zogeheten\nKoopgarantregeling of kortweg Koopgarant ontwikkeld.\nBij Koopgarant verkoopt een woningcorporatie een woning aan een\nparticulier, die dan bij de aankoop korting krijgt op de marktwaarde van de\nwoning.\nWoningcorporatie Prowonen in de gemeente Berkelland in de Achterhoek\nverkocht in 2012 met Koopgarant een hoekwoning met een marktwaarde\nvan € 191 000. De particuliere koper kreeg een korting van 10% op de\nmarktwaarde. De koper leende voor het kopen van de woning het destijds\nmaximaal haalbare bedrag ter grootte van 108% van de marktwaarde van\nde woning.",
+      "question_text": "Bereken hoeveel euro de koper hierdoor meer leende dan hij voor de\nkoop van het huis nodig had.\nAls de particulier na een aantal jaren wil verhuizen, koopt Prowonen de\nwoning weer terug. De terugkoopprijs wordt altijd berekend met de\nformule:\nP = p M × + V + q × ( T - V - M )",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De koper moet 0,9 191000 ( 171900) × = (€) voor de woning betalen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De hoogte van de lening is 1,08 191000 ( × = 206 280) (€)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 206 280 171900 - = 34 380 (€)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-2-q04",
+      "exam_id": "vwo-wiskunde-c-2021-2",
+      "question_number": 4,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Aankoop en verkoop van woningen",
+      "intro_text": "Hierin is:\nP de terugkoopprijs;\nM de marktwaarde bij de aankoop van de woning;\nV de bij terugkoop getaxeerde waarde van de verbeteringen die de\nparticulier heeft aangebracht;\nT de marktwaarde van de woning bij terugkoop;\np het deel van de marktwaarde dat de particulier betaalde bij de\naankoop;\nq het deel van de veranderde marktwaarde dat bij terugkoop\nverrekend wordt.\nAlle bedragen zijn in euro.\nIn 2019 kocht Prowonen de eerder genoemde hoekwoning terug. De\nveranderde marktwaarde werd voor 85% verrekend in de terugkoopprijs,\ndus q = 0,85 .\nDe particulier gaf in totaal € 41 000 uit voor verbeteringen aan het huis.\nEen deel van de € 41 000 heeft in de loop der jaren zijn waarde verloren,\nwant bij de terugkoop in 2019 werd de marktwaarde van deze hoekwoning\ngetaxeerd op € 212 500. Zonder de verbeteringen werd de marktwaarde\ngetaxeerd op € 194 000.\nDe particulier kreeg minder voor deze hoekwoning terugbetaald dan hij\nvoor de aankoopprijs en verbeteringen had uitgegeven.",
+      "question_text": "Bereken met behulp van de formule voor de terugkoopprijs hoeveel euro\nhij minder terugbetaald kreeg.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De particulier betaalde in totaal 0,9 191000 × + 41000 ( 212 900) = (€)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "V = 212 500 194 000 ( 18500) - = (€)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De terugkoopprijs is P = 0,9 191000 18 500 × + + 0,85 (212 500 18 500 191000) × - - ( 192 950) = (€)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het gevraagde verschil is 212 900 192 950 - = 19 950 (€)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls is doorgerekend met een in de vorige vraag foutief berekende\naankoopprijs, hiervoor geen scorepunten in mindering brengen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-2-q05",
+      "exam_id": "vwo-wiskunde-c-2021-2",
+      "question_number": 5,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Formule"
+      ],
+      "group_title": "Aankoop en verkoop van woningen",
+      "intro_text": "Prowonen bood in 2012 ook tussenwoningen aan met Koopgarant. Voor\ndeze tussenwoningen werd een korting van 15% op de marktwaarde op\nhet moment van aankoop gegeven. Bij de terugkoop zal 77,5% van de\nveranderde marktwaarde worden verrekend in de terugkoopprijs.",
+      "question_text": "Stel de formule op van de terugkoopprijs P voor tussenwoningen en\nherleid deze tot de vorm P = a M × + b T × +× c V .",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De formule: P = 0,85 × M + V + 0,775 ( × T - V - M )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Haakjes wegwerken: P = 0,85 × M + V + 0,775 × T - 0,775 × V - 0,775 × M",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: P = 0,075 × M + 0,775 × T + 0,225 × V",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Insectenafname",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-2-q06",
+      "exam_id": "vwo-wiskunde-c-2021-2",
+      "question_number": 6,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Grafiek aflezen",
+        "Berekenen"
+      ],
+      "group_title": "Insectenafname",
+      "intro_text": "In oktober 2017 publiceerde PLOS One1) een onderzoek2) naar de afname\nvan insecten in natuurgebieden in Duitsland.\nIn de periode 1989-2016 zijn in diverse Duitse natuurgebieden insecten in\nvallen gevangen. De insecten werden niet geteld, maar de onderzoekers\nnoteerden dagelijks het gewicht van alle insecten in zo’n val. Vervolgens\nhebben de onderzoekers voor elk jaar het gemiddelde gewicht per val per\ndag berekend. Aan de hand van dit gemiddelde gewicht konden de\nonderzoekers een uitspraak doen over de toename of afname van het\naantal insecten.\nIn deze opgave is het gemiddeld gewicht G steeds het gemiddeld gewicht\nper val per dag in gram. In figuur 1 zijn de resultaten van het onderzoek\nweergegeven. Figuur 1 staat vergroot op de uitwerkbijlage.\nfiguur 1\nIn figuur 1 is G uitgezet tegen de tijd t in jaren, met t = 0 in 1989.\nDe schaalverdeling op de verticale as is logaritmisch. Je kunt in de figuur\nop de uitwerkbijlage bijvoorbeeld aflezen dat in 1989 het gemiddeld\ngewicht G gelijk was aan 8,4 gram.\nnoot 1 PLOS One is een internationaal online tijdschrift.\nnoot 2 Er is veel kritiek geweest op de uitvoering van het onderzoek van PLOS One, omdat er\ngebruikgemaakt zou zijn van incomplete data. In deze opgave gaan we toch uit van de\nresultaten op basis van het onderzoek.\nIn een krant stond dat de hoeveelheid insecten in de Duitse\nnatuurgebieden in 27 jaar met ruim 75% afgenomen is.",
+      "question_text": "Onderzoek met behulp van de figuur op de uitwerkbijlage of een afname\nvan ruim 75% in de periode 1989-2016 te verdedigen is.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2021-2/worksheet-q06.png",
+      "rubric": [
+        {
+          "criterion": "Bij t = 27 de hoogte opmeten in de figuur op de uitwerkbijlage geeft 3 cm",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(In 2016 gold dus) G = 10 10 ( 1,9...) =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "× =- 76,2... (%)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus een afname van ruim 75% is te verdedigen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "3\n1,9... 8,4 100 -\n8,4\nof\n- 25% van 8,4 is 2,1 (1p)\n- log(2,1) = 0,32… en 0,32... 10 × = 3,22... (1p)\n- Bij t = 27 de hoogte opmeten in figuur 1 geeft 3 cm (1p)\n- Dus een afname van ruim 75% is te verdedigen (1p)\nOpmerkingen\n- De toegestane afleesmarge in de figuur op de uitwerkbijlage is 0,1 cm.\n- Als in het derde antwoordelement van het eerste antwoordalternatief is\ngedeeld door 1,9…, voor deze vraag maximaal 2 scorepunten\ntoekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-2-q07",
+      "exam_id": "vwo-wiskunde-c-2021-2",
+      "question_number": 7,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Insectenafname",
+      "intro_text": "In figuur 2 zijn de resultaten van het onderzoek nogmaals weergegeven.\nEr is een trendlijn toegevoegd.\nfiguur 2\nEen formule voor de trendlijn in figuur 2 is:\nlog( ) G =- 0,028 t + 0,924\nHierin is G het gemiddeld gewicht in gram en t de tijd in jaren, met t = 0\nin 1989.\nAls het onderzoek na 2016 voortgezet zou zijn en als G zich volgens\ndezelfde trend blijft ontwikkelen, zal G op een gegeven moment minder\ndan 0,5 gram zijn.",
+      "question_text": "Bereken in welk jaar dat volgens de gegeven formule voor het eerst het\ngeval is.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2021-2/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vergelijking 0,028 - t + 0,924 = log(0,5) moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe de oplossing t = 43,7... kan worden gevonden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: in het jaar 2033",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-2-q08",
+      "exam_id": "vwo-wiskunde-c-2021-2",
+      "question_number": 8,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Formule",
+        "Exponentieel"
+      ],
+      "group_title": "Insectenafname",
+      "intro_text": "De trendlijn in figuur 2 hoort bij een exponentieel model voor de afname\nvan het gewicht G. De formule van de trendlijn is te herleiden tot\nG = 10 - 0,028 t + 0,924",
+      "question_text": "Herleid deze formule tot de vorm G = b g × t en bepaal hiermee, zonder\ngetallen in te vullen, de jaarlijkse procentuele afname. Geef je antwoord in\néén decimaal.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "G = 10 × 10 ( 10 = ×  10  )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De jaarlijkse groeifactor is ( 10- 0,028 =) 0,9375…",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 6,2(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "0,924 - 0,028 t 0,924 - 0,028 t\nVraag Antwoord Scores\nKaartenhuis",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-2-q09",
+      "exam_id": "vwo-wiskunde-c-2021-2",
+      "question_number": 9,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Formule",
+        "Lineair"
+      ],
+      "group_title": "Kaartenhuis",
+      "intro_text": "Door speelkaarten op elkaar te stapelen, foto 1\nkan je een kaartenhuis bouwen.\nOp foto 1 zie je een kaartenhuis van drie\nlagen.\nHet kaartenhuis op foto 1 is gebouwd\nvolgens de zogeheten\ndriehoeksconstructie. Bij de\ndriehoeksconstructie ga je als volgt te\nwerk:\n- Zet steeds naast elkaar twee kaarten\nschuin tegen elkaar (de zwarte\nlijnstukken in de figuur hieronder).\n- Leg een kaart op de toppen (de\ngestippelde lijnstukken in de figuur).\n- Ga door tot het kaartenhuis af is.\nIn de figuur is dit schematisch weergegeven voor een kaartenhuis van vier\nlagen.\nfiguur\nIn deze opgave beschouwen we kaartenhuizen die volgens de\ndriehoeksconstructie zijn gebouwd.\nZowel het aantal staande kaarten als het aantal liggende kaarten in een\nlaag vormt een rij behorend bij een lineair verband. Door voor beide\naantallen een directe formule op te stellen, kan een directe formule voor\nhet totaal aantal kaarten in een laag gevonden worden.\nDeze formule is K n ( ) = 3 n - , met 1 K n het totaal aantal kaarten in de ( )\nn-de laag. De liggende kaarten horen bij de laag waarop ze liggen, dus de\nbovenste liggende kaart in de figuur hoort bij laag 2.",
+      "question_text": "Stel voor zowel de staande kaarten als voor de liggende kaarten in de\nn-de laag een directe formule op en toon daarmee aan dat K n ( ) = 3 n - . 1\nEen pakje speelkaarten, inclusief jokers, bestaat uit 54 kaarten. Met de\nkaarten van één pakje speelkaarten wordt een zo hoog mogelijk\nkaartenhuis gebouwd. Met de kaarten die overblijven wordt daarna een\ntweede zo hoog mogelijk kaartenhuis gebouwd. Zo gaat men door totdat\nalle kaarten op zijn of totdat er te weinig kaarten over zijn om nog een\nkaartenhuis te bouwen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2021-2/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het aantal staande kaarten in de n-de laag is 2n",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het aantal liggende kaarten in de n-de laag is n - , 1 dus K n ( ) = 2 n + n - = 1 3 n - 1",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Het aantal liggende kaarten in de n-de laag is n - 1 (1p)\n- Het aantal staande kaarten in de n-de laag is 2n,\ndus K n ( ) = n - + 1 2 n = 3 n - 1 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-2-q10",
+      "exam_id": "vwo-wiskunde-c-2021-2",
+      "question_number": 10,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Kaartenhuis",
+      "intro_text": null,
+      "question_text": "Onderzoek met een berekening welke kaartenhuizen gebouwd zullen\nworden.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "K (1) = 2 , K (2) = 5 , K (3) = 8 , K (4) = 11 , K (5) = 14 en K (6) = 17",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "5 lagen: (2 + 5 + 8 11 14 + + = ) 40 kaarten; 6 lagen: (2 + 5 + 8 11 14 + + + 17 = ) 57 kaarten, dat is te veel",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor het volgende kaartenhuis zijn (54 - 40 )14 = kaarten beschikbaar",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "2 lagen: (2 + 5 ) 7 = kaarten; 3 lagen: (2 + 5 + 8 )15 = kaarten, dat is te veel",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er wordt dus één kaartenhuis van 5 lagen gebouwd en twee kaartenhuizen van 2 lagen (en er blijft geen kaart over)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls in het tweede antwoordelement niet is aangetoond dat 6 lagen niet kan\nen/of in het vierde antwoordelement niet is aangetoond dat 3 lagen niet\nkan, hiervoor in totaal 1 scorepunt in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-2-q11",
+      "exam_id": "vwo-wiskunde-c-2021-2",
+      "question_number": 11,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Kaartenhuis",
+      "intro_text": "De driehoeken van drie kaarten in het vooraanzicht van het kaartenhuis\nhebben allemaal drie even lange zijden.\nDe kaarten van het kaartenhuis op foto 1 zijn 63 mm breed en 88 mm\nlang. We verwaarlozen de dikte van de kaarten.\nMet kaarten van deze afmetingen wordt een kaartenhuis gebouwd dat\nminimaal 1 meter hoog is.",
+      "question_text": "Bereken uit hoeveel lagen dit kaartenhuis dan minimaal moet bestaan.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De hoogte van een gelijkzijdige driehoek van drie kaarten in het vooraanzicht is 88 2 - 44 2 = 76,2... (mm)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(1 meter is 1000 mm, dus) het minimale aantal lagen is 1000",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: ( 1000 13,1... , dus minimaal) 14 (lagen)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "76,2...\n76,2... =\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-2-q12",
+      "exam_id": "vwo-wiskunde-c-2021-2",
+      "question_number": 12,
+      "subject": "Wiskunde C",
+      "topic": "Vorm & Ruimte (Perspectief & Symmetrie)",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Tekenen & Construeren"
+      ],
+      "group_title": "Kaartenhuis",
+      "intro_text": "De kunstenares Lisa Greenfield heeft het kunstwerk House of Cards II\nontworpen. Zie foto 2.\nfoto 2\nOp de uitwerkbijlage is een begin gemaakt van een perspectieftekening\nvan dit kunstwerk. De twee meest linker staande kaarten onderaan zijn\ngetekend. Bovendien is de onderrand van een van de twee staande\nkaarten direct ernaast getekend.",
+      "question_text": "Teken in de tekening op de uitwerkbijlage de twee staande kaarten direct\nnaast de staande kaarten die al getekend zijn.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2021-2/fig-p07-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2021-2/worksheet-q12.png",
+      "rubric": [
+        {
+          "criterion": "Het tekenen van de twee verdwijnpunten V1 en V2 en het tekenen van de horizon",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het tekenen van de twee verdwijnlijnen van bovenrand AB naar verdwijnpunt V2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het tekenen van het verdwijnpunt V3 van diagonaal CD",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het tekenen van de bovenrand EF: E is het snijpunt van BV3 en AV2; F is het snijpunt van EV1 en BV2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het afmaken van de perspectieftekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeeld van een juiste tekening:\nof\nVraag Antwoord Scores\n- Het tekenen van de twee verdwijnpunten V1 en V2 en het tekenen\nvan de horizon 1\n- Het tekenen van de twee verdwijnlijnen van bovenrand AB naar\nverdwijnpunt V2 1\n- Met behulp van de diagonalen van rechthoek PQRS en verdwijnpunt V1\nde middens M1 en M2 bepalen 1\n- Vanuit M1 (of M2) een (verticale) lijn loodrecht op de horizon tekenen;\nhiermee bovenrand EF tekenen 1\n- Het afmaken van de perspectieftekening (1p)\nOpmerkingen\n- Als gevolg van onnauwkeurigheden bij het tekenen kunnen redelijk\ngrote afwijkingen voorkomen. Bij correctie dient daarmee coulant te\nworden omgegaan.\n- De niet-zichtbare kaartranden en de hulplijnen mogen als\ndoorgetrokken lijnen getekend zijn.\nVraag Antwoord Scores\nVolvo Ocean Race",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-2-q13",
+      "exam_id": "vwo-wiskunde-c-2021-2",
+      "question_number": 13,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Tabel"
+      ],
+      "group_title": "Volvo Ocean Race",
+      "intro_text": "De Volvo Ocean Race (VOR) is een zeilwedstrijd rond de wereld die om\nde drie jaar gevaren wordt. Aan de editie van 2017-2018 namen zeven\nteams deel.\nDe VOR bestaat uit etappes en havenraces. De etappes gaan van de ene\nhavenplaats naar de andere en duren meerdere dagen. De havenraces\nzijn wedstrijden van enkele uren dicht bij de kust.\nZowel voor de etappes als voor de havenraces zijn punten te verdienen.\nDe tussenstand na tien etappes en negen havenraces staat in de tabel. Er\nmoeten dan nog één etappe en twee havenraces worden gevaren.\ntabel\npunten voor punten voor\nplaats team\nde etappes de havenraces\n1 MAPFRE (M) 65 56\n2 Team Brunel (B) 65 41\n3 Dongfeng Race Team (D) 64 49\n4 Team AkzoNobel (A) 53 39\n5 Vestas 11th Hour Racing (V) 38 26\n6 Team Sun Hung 30 21\nKai/Scallywag (S)\n7 Turn the Tide on Plastic (T) 29 17\nVoor de havenraces geldt de volgende puntentelling: de winnaar van een\nwedstrijd krijgt 7 punten, het tweede team krijgt 6 punten, het derde team\n5 punten, enzovoort. Een team dat de finish niet haalt, krijgt 0 punten.",
+      "question_text": "Beredeneer of het mogelijk is dat in één van de reeds gevaren\nhavenraces drie of meer teams de finish niet haalden.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2021-2/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Als in alle havenraces alle teams zouden zijn gefinisht, dan zouden er in totaal (9 (7 × + 6 + 5 + 4 ++ 3 2 + 1) = ) 252 punten behaald zijn",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er zijn in totaal (56 + 41 49 + + 39 + 26 + 21 17 + =) 249 punten behaald",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Als drie teams in één havenrace niet finishen, worden er (1 2 + + 3 =) 6 punten niet behaald (en er zijn 252 - 249 = 3 punten niet verdiend), dus het is niet mogelijk",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-2-q14",
+      "exam_id": "vwo-wiskunde-c-2021-2",
+      "question_number": 14,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Tabel"
+      ],
+      "group_title": "Volvo Ocean Race",
+      "intro_text": "In het klassement zijn de punten voor de etappes belangrijker dan de\npunten voor de havenraces. De eindwinnaar van de VOR is het team dat\naan het einde de meeste punten voor de etappes behaald heeft.\nAls twee teams evenveel punten voor de etappes hebben, wordt gekeken\nnaar de punten voor de havenraces om te bepalen welk team hoger in het\nklassement staat. In de tussenstand in de tabel is bijvoorbeeld te zien dat\nteam M en team B allebei 65 punten hebben voor de etappes en dat\nteam M op de eerste plaats staat, omdat team M meer punten heeft voor\nde havenraces.\nVoor de laatste etappe zijn nog de volgende punten te verdienen:\n- De winnaar van de laatste etappe krijgt 8 punten, het tweede team\nkrijgt 6 punten, het derde team 5 punten, enzovoort (steeds 1 punt\nminder). Een team dat de finish niet haalt, krijgt 0 punten.\n- Het team dat de snelste totale tijd over alle etappes heeft gevaren\nkrijgt een bonuspunt bij de totale punten voor de etappes. Op basis\nvan hun prestaties op de eerdere etappes is nu al bekend dat dit punt\nnaar team D gaat.",
+      "question_text": "Leg uit dat voor de teams die nu in de top 3 staan, geldt dat de laatste\ntwee havenraces alleen nog van invloed zijn op de einduitslag als ten\nminste twee van de top 3-teams uitvallen in de laatste etappe.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Vanwege het bonuspunt van team D hebben de drie beste teams allemaal 65 punten",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Elk team dat in de laatste etappe de finish haalt, krijgt een verschillend aantal punten, dus daarmee ligt de einduitslag vast",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De twee havenraces kunnen alleen de einduitslag veranderen als ten minste twee teams op een gelijk aantal punten eindigen, dit kan alleen als ten minste twee teams in de laatste etappe de finish niet halen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeeld van een juist antwoord:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-2-q15",
+      "exam_id": "vwo-wiskunde-c-2021-2",
+      "question_number": 15,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [],
+      "group_title": "Volvo Ocean Race",
+      "intro_text": "Met nog één etappe en twee havenraces te varen, staat ook voor de\noverige vier teams de einduitslag nog niet vast.\nWe voeren de volgende notatie in:\nH ‘de havenraces zijn nodig om de einduitslag te bepalen’\nVerder voegen we extra informatie toe, tussen haakjes, over de uitslag in\nde laatste etappe. Bijvoorbeeld:\n- V (5) ‘team V wordt vijfde in de laatste etappe’\n- T F ( ) ‘team T haalt de finish in de laatste etappe’\nEr geldt bijvoorbeeld:\nAls in de laatste etappe team S vierde wordt en team T derde, dan zijn de\nhavenraces nodig om de einduitslag te bepalen.",
+      "question_text": "Schrijf deze zin met behulp van bovenstaande afkortingen en met logische\nsymbolen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het gebruik van de implicatiepijl",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord:  S (4)  T (3)   H",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls bij het antwoord geen haakjes zijn geplaatst om (4) S  T (3) , hiervoor\ngeen scorepunt in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-2-q16",
+      "exam_id": "vwo-wiskunde-c-2021-2",
+      "question_number": 16,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Argumentatie & Redeneren",
+        "Bewering"
+      ],
+      "group_title": "Volvo Ocean Race",
+      "intro_text": "Er geldt ook:  T (2)  ( (1) S  S (3))   H",
+      "question_text": "Vertaal deze bewering in een gewone zin.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het juist vertalen van de implicatiepijl naar een als-dan-bewering",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het juist vertalen van het deel  ( (1) S  S (3))",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (een zin als) ‘Als team T tweede wordt en team S wordt niet eerste en niet derde in de laatste etappe, dan zijn de havenraces niet nodig om de einduitslag te bepalen’",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-2-q17",
+      "exam_id": "vwo-wiskunde-c-2021-2",
+      "question_number": 17,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Tabel"
+      ],
+      "group_title": "Volvo Ocean Race",
+      "intro_text": "In de tabel lijkt team V zeker te zijn van een vijfde plaats. Dat is echter\nniet zo. Er is een uitslag van de laatste etappe mogelijk waarbij de\nhavenraces nodig zijn om de einduitslag te bepalen.",
+      "question_text": "Onderzoek welke uitslag van de laatste etappe dat is en beschrijf dit\nvervolgens met behulp van bovenstaande afkortingen en met logische\nsymbolen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Team S moet dan 8 punten meer halen dan team V",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dat kan alleen als team S de laatste etappe wint en team V uitvalt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord:   V F ( )  S (1)   H",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls bij het antwoord geen haakjes zijn geplaatst om  V F ( )  S (1) , hiervoor\ngeen scorepunt in mindering brengen.\nVraag Antwoord Scores\nBevolkingsgroei",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-2-q18",
+      "exam_id": "vwo-wiskunde-c-2021-2",
+      "question_number": 18,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Grafiek"
+      ],
+      "group_title": "Bevolkingsgroei",
+      "intro_text": "Er bestaan veel modellen voor het voorspellen van de groei van de\nwereldbevolking. De voorspellingen kunnen per model behoorlijk\nuiteenlopen. In de figuur staan een lage, een gemiddelde en een hoge\nvoorspelling voor de totale wereldbevolking. Deze voorspellingen lopen tot\nen met het jaar 2100.\nfiguur\nDe grafiek van de lage voorspelling kan benaderd worden met behulp van\nde formule\nW = 0,0000513 t 4 - 0,0196 t 3 + 1,8607 t 2 + 19,825 t + 2595,5\nlaag\nHierin is W de wereldbevolking in miljoenen volgens de lage\nlaag\nvoorspelling en t het aantal jaren na 1 juli 1950.\nVolgens de grafiek van de lage voorspelling bereikt de wereldbevolking\neerder dan in het jaar 2100 een maximumwaarde.",
+      "question_text": "Bereken met behulp van de formule voor W deze maximale grootte van\nlaag\nde wereldbevolking. Geef je antwoord in gehele miljoenen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het maximum van W = 0,0000513 t 4 - 0,0196 t 3 + 1,8607 t 2 + 19,825 t + 2595,5 moet laag worden bepaald",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe dit maximum kan worden bepaald",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (dit geeft t = 104,9... en W = 8737,4... , dus) laag 8737 (miljoen)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-2-q19",
+      "exam_id": "vwo-wiskunde-c-2021-2",
+      "question_number": 19,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Grafiek"
+      ],
+      "group_title": "Bevolkingsgroei",
+      "intro_text": "De grafiek van de hoge voorspelling kan benaderd worden met behulp\nvan de formule\nW = 0,1927 t 2 + 64,866 t + 2313,4\nhoog\nHierin is W de wereldbevolking in miljoenen volgens de hoge\nhoog\nvoorspelling en t het aantal jaren na 1 juli 1950.\nDe hoge en lage voorspelling lopen nogal uiteen. Nog voor het jaar 2100\nzal de hoge voorspelling zelfs meer dan twee keer zo groot zijn als de\nlage voorspelling.",
+      "question_text": "Bereken in welk jaar de hoge voorspelling voor het eerst meer dan twee\nkeer zo groot is als de lage voorspelling.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er moet gelden W hoog = 2 × W laag",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (dit geeft t = 141,6... , dus) in het jaar 2092",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-2-q20",
+      "exam_id": "vwo-wiskunde-c-2021-2",
+      "question_number": 20,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Lijnen tekenen",
+        "Grafiek aflezen",
+        "Tekenen & Construeren"
+      ],
+      "group_title": "Bevolkingsgroei",
+      "intro_text": "De meeste deskundigen gaan uit van de grafiek van de gemiddelde\nvoorspelling. De grafiek van de gemiddelde voorspelling staat vergroot op\nde uitwerkbijlage. De gemiddelde voorspelling gaat uit van een eerst\nsteeds sneller groeiende wereldbevolking en vervolgens een steeds\nlangzamer groeiende wereldbevolking. Er is dus een moment volgens de\ngemiddelde voorspelling waarop de wereldbevolking het snelst groeit.",
+      "question_text": "Bepaal met behulp van de grafiek op de uitwerkbijlage met hoeveel\nmensen per jaar de wereldbevolking op dat moment groeit.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2021-2/worksheet-q20.png",
+      "rubric": [
+        {
+          "criterion": "Het tekenen van een geschikte raaklijn (ongeveer bij het jaar 2000)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het berekenen van de richtingscoëfficiënt van deze lijn",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 82 miljoen (mensen per jaar)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nHet antwoord moet in het interval [77, 87] miljoen mensen per jaar liggen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-2-q21",
+      "exam_id": "vwo-wiskunde-c-2021-2",
+      "question_number": 21,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "Bevolkingsgroei",
+      "intro_text": "De grafiek van deze gemiddelde voorspelling kan benaderd worden met\nbehulp van de formule\n30 000\nW =\nmiddel + 9,6625 0,973t ×\n2,5\nHierin is W de wereldbevolking in miljoenen volgens de gemiddelde\nmiddel\nvoorspelling en t het aantal jaren na 1 juli 1950.\nVolgens de formule van W bereikt de wereldbevolking na het jaar\nmiddel\n2100 op den duur de grenswaarde van 12 miljard.",
+      "question_text": "Leg uit hoe die grenswaarde uit deze formule volgt en bereken in welk\njaar de wereldbevolking volgens deze formule voor het eerst minder dan\n10% verschilt van de grenswaarde.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het inzicht dat 9,6625 0,973t × nadert naar 0 voor grote waarden van t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De grenswaarde is dan 30 000 = 12 000 (miljoen) (dus 12 miljard)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "10% onder de grenswaarde is 0,9 12 000 × (= 10 800 (miljoen))",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe de vergelijking 9,6625 0,973t = 10 800 kan 2,5 + × worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (dit geeft t = 129,6... , dus) in het jaar 2080",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2,5\n30 000\nOpmerking\nAls zowel in vraag 19 als in deze vraag een jaartal genoemd wordt dat\n1 minder is dan het correcte jaartal, hiervoor bij deze vraag geen\nscorepunt in mindering brengen.\nVraag Antwoord Scores\nHet Rembrandt Lokaal",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-2-q22",
+      "exam_id": "vwo-wiskunde-c-2021-2",
+      "question_number": 22,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Het Rembrandt Lokaal",
+      "intro_text": "De ontwerpers Maarten Kolk en Guus Kusters deden onderzoek naar het\nkleurgebruik van Rembrandt. De resultaten van hun onderzoek werden in\n2016 tentoongesteld in Het Rembrandt Lokaal in Leiden, in het pand waar\nde jonge Rembrandt ooit zijn eerste schilderlessen kreeg.\nRembrandt mengde zijn verf niet, maar schilderde verschillende kleuren in\nlaagjes over elkaar. Doordat de verf niet dekkend was, hadden ook de\nonderste lagen nog invloed op de uiteindelijke kleur. De volgorde waarin\nde laagjes werden aangebracht, was hierin ook belangrijk. Tot slot\nleverden meerdere laagjes van dezelfde kleur een verdieping op van de\nkleur, en daarmee dus steeds een andere kleur.\nIn zijn latere jaren schilderde Rembrandt met slechts 6 verschillende\nbasiskleuren. Daarmee kon hij veel meer kleuren maken dan de 120\nkleuren die in de meest uitgebreide schilderskist met olieverf zitten die je\ntegenwoordig in de winkel kunt kopen.",
+      "question_text": "Bereken hoeveel laagjes verf Rembrandt minimaal moest gebruiken om\nmeer dan 120 kleuren te kunnen maken.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2021-2/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voor 2 laagjes: 6 +× 6 6 = 42 (kleuren)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor 3 laagjes: 6 +×+×× 6 6 6 6 6 = 258 (kleuren)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (minimaal) 3 (laagjes)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nVoor een berekening met 6 6 × = 36 kleuren voor 2 laagjes en 6 6 6 ×× = 216\nkleuren voor 3 laagjes maximaal 1 scorepunt toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-2-q23",
+      "exam_id": "vwo-wiskunde-c-2021-2",
+      "question_number": 23,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Tekenen & Construeren",
+        "Berekenen"
+      ],
+      "group_title": "Het Rembrandt Lokaal",
+      "intro_text": "De ontwerpers hebben geprobeerd de kleuren van Rembrandt na te\nbootsen. Ze ontdekten dat Rembrandt voor elke kleur altijd precies 4 of 5\nlaagjes verf gebruikte.\nJe ziet op foto 1 Rembrandts schilderij De anatomische les van\nDr. Nicolaes Tulp. Op de trap ervoor staan gekleurde torentjes. De foto\nstaat vergroot op de uitwerkbijlage.\nfoto 1\nBij vijf verschillende kleuren die in het schilderij voorkomen, zijn op de\ntrap achter elkaar 4 of 5 torentjes geplaatst. Op deze torentjes is de\nopbouw van een kleur in het schilderij te zien. Het voorste torentje is\nvolledig beschilderd met de kleur van de ondergrond. Hiervoor koos\nRembrandt uit de kleuren wit, bruin of rood. Daarachter staan altijd 3 of 4\ntorentjes, iedere keer met een extra laag verf, maar wel zodanig dat de\nlaag of lagen eronder zichtbaar blijven. Vanaf laag 2 is gekozen uit de\n12 verschillende basiskleuren die Rembrandt in zijn jonge jaren gebruikte.\nDe bovenste kleurencombinatie op het achterste torentje komt overeen\nmet de kleur in het schilderij.\nOp foto 2 staan vijf torentjes die de opbouw van een kleurencombinatie\nmet 5 lagen verf laten zien.\nfoto 2\nVoorafgaand aan de analyse van het schilderij hebben de ontwerpers de\ntorentjes van alle mogelijke kleurencombinaties gemaakt volgens\nbovenstaand voorschrift. Zij hebben hier 4 maanden aan gewerkt. Ga uit\nvan 20 werkdagen per maand.",
+      "question_text": "Bereken hoeveel kleurencombinaties de ontwerpers gemiddeld per\nwerkdag hebben gemaakt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2021-2/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Laag 1 heeft 3 mogelijkheden, de lagen 2, 3 en 4 hebben alle 12 mogelijkheden en laag 5 heeft 13 mogelijkheden, omdat daar ‘leeg’ als extra mogelijkheid bij komt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Totaal dus 3 12 12 12 13 × × × × = 67 392 mogelijke kleurencombinaties",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dat zijn gemiddeld 67 392 842,4 (of 842) (kleurencombinaties per 4 20 = × werkdag)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Bij 4 torentjes zijn er 3 12 12 12 ( × × × = 5184) mogelijkheden, bij\n5 torentjes zijn er 3 12 12 12 12 ( × × × × = 62 208) mogelijkheden 1\n- Totaal dus 5184 + 62 208 = 67 392 mogelijke kleurencombinaties (1p)\n- Dat zijn gemiddeld 67 392 842,4 (of 842) (kleurencombinaties per\n4 20 = ×\nwerkdag) 1\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-2-q24",
+      "exam_id": "vwo-wiskunde-c-2021-2",
+      "question_number": 24,
+      "subject": "Wiskunde C",
+      "topic": "Vorm & Ruimte (Perspectief & Symmetrie)",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Lijnen tekenen",
+        "Tekenen & Construeren"
+      ],
+      "group_title": "Het Rembrandt Lokaal",
+      "intro_text": "De horizontale vlakken van de trappen waarop de torentjes staan, zijn\nrechthoekig en allemaal gelijk.",
+      "question_text": "Laat met behulp van de foto op de uitwerkbijlage zien dat de traptreden\nook allemaal even hoog zijn.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2021-2/fig-p13-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2021-2/worksheet-q24.png",
+      "rubric": [
+        {
+          "criterion": "Het tekenen, op een goed zichtbare plaats, van een lijn door de bovenkanten (of de onderkanten) van de traptreden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De traptreden zijn even hoog, want de bovenkanten (of de onderkanten) van de traptreden liggen op één lijn",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeeld van een juist antwoord:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": null
+}

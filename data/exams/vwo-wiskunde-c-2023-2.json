@@ -1,0 +1,1020 @@
+{
+  "id": "vwo-wiskunde-c-2023-2",
+  "subject": "Wiskunde C",
+  "year": 2023,
+  "period": 2,
+  "title": "VWO Wiskunde C 2023 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 1.1,
+  "max_points": 74,
+  "source_url": "https://www.examenblad.nl/2023/vwo/vakken/exacte-vakken/wiskunde-c-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-c-2023-2-q01",
+      "exam_id": "vwo-wiskunde-c-2023-2",
+      "question_number": 1,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen",
+        "Ruimtemeetkunde & Vectoren"
+      ],
+      "group_title": "Showroom",
+      "intro_text": "Op de foto zie je de showroom van een autobedrijf in Lochem. De pijl in\nde foto geeft de voorkant van de showroom aan.\nfoto\nDe showroom heeft de vorm van een balk met afmetingen 18 bij 18 bij\n2,8 meter met daarbovenop een regelmatige piramide met hetzelfde\nvierkante grondvlak en hoogte 5,6 meter.",
+      "question_text": "Bereken de inhoud van de showroom. Geef je antwoord in een geheel\naantal m3.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2023-2/fig-p02-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De inhoud van de balk is 18 18 2,8 ( × × = 907,2) (m3)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De inhoud van de piramide is 1 3 18 18 5,6 ( 604,8) × × × = (m3)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(907,2 + 604,8 = 1512 dus) de gevraagde inhoud is 1512 (m3)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-2-q02",
+      "exam_id": "vwo-wiskunde-c-2023-2",
+      "question_number": 2,
+      "subject": "Wiskunde C",
+      "topic": "Vorm & Ruimte (Perspectief & Symmetrie)",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Tekenen & Construeren"
+      ],
+      "group_title": "Showroom",
+      "intro_text": "Een opvallend aspect in het ontwerp van de showroom is dat de\nopstaande ribben van het piramidevormige dak tot op de grond verlengd\nzijn. Dat betekent dat de vier ijzeren balken van de top tot aan de grond\ndoorlopen. Links voor op de foto is van een van deze ijzeren balken het\ndeel dat buiten de showroom zit goed te zien.\nOp de uitwerkbijlage is de grond aangegeven waarop de showroom is\ngebouwd.",
+      "question_text": "Teken op de uitwerkbijlage op schaal 1 : 200 het vooraanzicht van de\nshowroom inclusief de ijzeren balken. Laat daarbij ramen, deuren en\ndergelijke buiten beschouwing.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2023-2/worksheet-q02.png",
+      "rubric": [
+        {
+          "criterion": "Het op de grond tekenen van een rechthoek met lengte 9 cm en hoogte 1,4 cm",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het hier bovenop tekenen van de gelijkbenige driehoek met hoogte 2,8 cm",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het verlengen van de gelijke benen van de driehoek tot op de grond",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-2-q03",
+      "exam_id": "vwo-wiskunde-c-2023-2",
+      "question_number": 3,
+      "subject": "Wiskunde C",
+      "topic": "Vorm & Ruimte (Perspectief & Symmetrie)",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Perspectief",
+        "Horizon"
+      ],
+      "group_title": "Showroom",
+      "intro_text": "Op de uitwerkbijlage is het onderste balkvormige deel van de showroom\nin perspectief getekend. De horizon is ook getekend.",
+      "question_text": "Teken in deze tekening de drie ijzeren balken die zichtbaar zijn. Geef\nhierbij door middel van punten duidelijk de eindpunten aan van de ijzeren\nbalken op de grond.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2023-2/worksheet-q03.png",
+      "rubric": [
+        {
+          "criterion": "Het tekenen en verlengen van de diagonalen van het ondervlak van de balk, waarbij de diagonaal uit het hoekpunt linksvoor ten minste tot aan de horizon verlengd wordt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Punt op dubbele hoogte boven het verticale lijnstuk linksvoor verbinden met verdwijnpunt op de horizon van de diagonaal",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het vinden van de top van de piramide door een verticale lijn door het snijpunt van de diagonalen in het ondervlak te laten snijden met de vorige lijn",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Lijn door top en hoekpunt rechtsvoor laten snijden met bijbehorende naar voren verlengde diagonaal voor de ijzeren balk rechtsvoor",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Op vergelijkbare wijze de ijzeren balken linksvoor en linksachter tekenen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het aangeven van de eindpunten van de ijzeren balken",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\nof\nVraag Antwoord Scores\nEen aanpak als:\n- Het tekenen van de diagonalen van het ondervlak van de balk (1p)\n- Het tekenen van de diagonalen van het bovenvlak van de balk (1p)\n- Het verbinden van de twee snijpunten en het tekenen van de top van de\npiramide op hoogte twee maal de lengte van het lijnstuk tussen de twee\nsnijpunten, gemeten vanaf het bovenvlak van de balk 1\n- Lijn door top en hoekpunt rechtsvoor laten snijden met bijbehorende\nnaar voren verlengde diagonaal voor de ijzeren balk rechtsvoor 1\n- Op vergelijkbare wijze de ijzeren balken linksvoor en linksachter\ntekenen 1\n- Het aangeven van de eindpunten van de ijzeren balken (1p)\nVraag Antwoord Scores\nHet internet der dingen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-2-q04",
+      "exam_id": "vwo-wiskunde-c-2023-2",
+      "question_number": 4,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Het internet der dingen",
+      "intro_text": "Tegenwoordig zijn er steeds meer apparaten die via het internet met\nelkaar in verbinding kunnen staan. Denk bijvoorbeeld aan smartphones en\nsmartwatches maar ook aan de ‘slimme’ deurbel en thermostaat,\nenzovoorts.\nAls bijvoorbeeld vier apparaten A, B, C en D volledig onderling met elkaar\nverbonden zijn – dat wil zeggen dat ieder apparaat met ieder ander\napparaat verbonden is – dan zijn daar zes verbindingen voor nodig. In\nfiguur 1 wordt dit geïllustreerd, waarbij de lijnen de onderlinge\nverbindingen voorstellen.\nfiguur 1",
+      "question_text": "Bereken het minimale aantal onderling volledig verbonden apparaten\nwaarbij er meer dan honderd verbindingen nodig zijn.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2023-2/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Bij 14 onderling volledig verbonden apparaten is het aantal verbindingen 1 2 14 13 × × = 91",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Bij 15 onderling volledig verbonden apparaten is het aantal verbindingen 1 2 15 14 × × = 105",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (dus bij) 15 (onderling volledig verbonden apparaten)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Het inzicht dat het aantal verbindingen bij n apparaten gelijk is aan\n1 2 ( n n - 1) 1\n- Beschrijven hoe de vergelijking 1 2 ( n n - 1) = 100 kan worden opgelost (1p)\n- Het antwoord: (dit geeft n = 14,6... , dus bij) 15 (onderling volledig\nverbonden apparaten) 1\nof\n- (Bij één apparaat zijn er 0 verbindingen, bij twee apparaten is er 1\nverbinding nodig, bij drie apparaten zijn dat er 3, bij vier apparaten zijn\ndat er 6, … dus) het aantal verbindingen dat erbij komt als er een\napparaat aan het netwerk wordt toegevoegd, is steeds één meer dan bij\nhet vorige apparaat dat werd toegevoegd (of voor het aantal\nverbindingen dat erbij komt als er een apparaat aan het netwerk wordt\ntoegevoegd, geldt de rij 1, 2, 3, …) 1\n- Bij 14 onderling volledig verbonden apparaten is het aantal\nverbindingen 1 + 2 + 3 + 4 + ... 13 + = 91 en bij 15 apparaten zijn dat\n(91 14 )105 + = verbindingen 1\n- Het antwoord: (dus bij) 15 (onderling volledig verbonden apparaten) (1p)\nOpmerking\nAls in het eerste antwoordalternatief slechts een van de eerste twee\nantwoordelementen genoemd is, voor deze vraag maximaal 2 scorepunten\ntoekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-2-q05",
+      "exam_id": "vwo-wiskunde-c-2023-2",
+      "question_number": 5,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Berekenen",
+        "Geldig"
+      ],
+      "group_title": "Het internet der dingen",
+      "intro_text": "Elk apparaat dat met het internet verbonden is, heeft zijn eigen, unieke\nIP-adres nodig. IP-adressen kunnen worden geschreven als acht groepen\nvan vier zogeheten hexadecimale cijfers, gescheiden door dubbele\npunten. Hiervoor worden de gewone cijfers 0 tot en met 9 uitgebreid met\nde cijfers A (=10) tot en met F (=15). Dus A tot en met F zijn in deze\ntoepassing ook cijfers en géén letters.\nvoorbeeld van een geldig IP-adres:\n2001:0DB8:85A3:0000:1319:8A2E:0370:7344",
+      "question_text": "Bereken hoeveel IP-adressen er theoretisch mogelijk zijn. Geef je\nantwoord in de vorm a × 10b met a in één decimaal en b als geheel getal.\nHet totaal aantal apparaten (‘dingen’) die via internetverbindingen met\nandere apparaten of systemen in contact staan en daarmee gegevens\nuitwisselen, wordt het internet der dingen genoemd. Het internet der\ndingen wordt afgekort tot IoT (naar het Engels: Internet of Things).",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er zijn (10 + 6 )16 = hexadecimale cijfers en een IP-adres bestaat uit (8 4 ) 32 × = hexadecimale cijfers",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus het aantal IP-adressen is 16 32",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 3,4 10 × 38 (IP-adressen)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-2-q06",
+      "exam_id": "vwo-wiskunde-c-2023-2",
+      "question_number": 6,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Grafiek"
+      ],
+      "group_title": "Het internet der dingen",
+      "intro_text": "In figuur 2, uit een internet-artikel uit november 2013, gaat men uit van\n31% jaarlijkse groei van het IoT.\nfiguur 2\nDe grafiek in figuur 2 uit het internet-artikel en de aanname van 31%\njaarlijkse groei uit datzelfde artikel spreken elkaar tegen.",
+      "question_text": "Leg uit waar dit uit blijkt.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2023-2/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Bij een vast groeipercentage per jaar hoort een exponentieel verband",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De grafiek in figuur 2 is een rechte lijn (of: hoort bij een lineair verband), dus de grafiek en de aanname spreken elkaar tegen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Bij een vast groeipercentage zou het aantal verbonden apparaten in\n2013 gelijk zijn aan 1,31 9 × = 11,79 (miljard) 1\n- Dat is minder dan de 17 (miljard) in de grafiek, dus de grafiek en de\naanname spreken elkaar tegen 1\nOpmerking\nIn het tweede antwoordalternatief is bij het aflezen een marge van 1 miljard\ntoegestaan.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-2-q07",
+      "exam_id": "vwo-wiskunde-c-2023-2",
+      "question_number": 7,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Groeifactor"
+      ],
+      "group_title": "Het internet der dingen",
+      "intro_text": null,
+      "question_text": "Bereken na hoeveel hele weken het IoT verdubbeld is bij 31% jaarlijkse\ngroei.\nDe 31% jaarlijkse groei uit het eerder genoemde internet-artikel is\ninmiddels naar beneden bijgesteld. In figuur 3 zie je hoe het IoT zich\nvolgens een ander onderzoek sinds het jaar 2015 ontwikkelt. Hierin zijn\nde gegevens voor de jaren na 2018 voorspelde gegevens. De trendlijn is\ngestippeld weergegeven.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vergelijking 1,31 t = 2 moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft t = 2,56...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: ( 2,56... 52 × = 133,48... , dus na) 134 (weken)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- De groeifactor per week is 1,31 ( 1,005...) 52 1 = (1p)\n- 1,005... 133 = 1,9... (1p)\n- 1,005... 134 = 2,0... (1p)\n- Het antwoord: (na) 134 (weken) (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-2-q08",
+      "exam_id": "vwo-wiskunde-c-2023-2",
+      "question_number": 8,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Het internet der dingen",
+      "intro_text": "figuur 3\nIn december 2015 was de omvang van het IoT 15,41 miljard apparaten. In\ndecember 2025 is dit (volgens de voorspelling) 75,44 miljard.\nOok volgens de gegevens in figuur 3 groeit het IoT bij benadering met een\nvast percentage per jaar.",
+      "question_text": "Bereken dit percentage met behulp van de gegevens van de jaren 2015\nen 2025. Geef je antwoord in één decimaal.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2023-2/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De (groei)factor (over 10 jaar is) 75,44 ( 4,895...)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "4,895...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "4,895... = 1,1721... , dus) 17,2 (%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "15,41 =\nDe (groei)factor per jaar is   10 1\nHet antwoord: (  10 1\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-2-q09",
+      "exam_id": "vwo-wiskunde-c-2023-2",
+      "question_number": 9,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen",
+        "Fibonacci"
+      ],
+      "group_title": "Het internet der dingen",
+      "intro_text": "De trendlijn in figuur 3 kan benaderd worden met de volgende formule:\nI = 14,7 1,17t ×\nHierin is I de omvang van het IoT in miljarden en t de tijd in jaren met\nt = 0 in december 2015. Veronderstel dat de formule voor I ook na 2025\ngeldt.",
+      "question_text": "Bereken met behulp van de formule voor I in welk jaar het IoT voor het\neerst meer dan drie keer zo veel apparaten zal bevatten als eind 2025.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(In 2025 geldt t = 10 dus) (10) I = 70,6...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De vergelijking 14,7 1,17 × t = 211,9... moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "t = 16,9... dus in 2032",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Er geldt 1,17 t = 3 (1p)\n- Beschrijven hoe deze vergelijking kan worden opgelost (1p)\n- t = 6,9... (1p)\n- Dus (7 jaar na 2025 dus) in 2032 (1p)\nof\n- De waarde in de figuur in 2025 is 75 (miljard) (1p)\n- De vergelijking 14,7 1,17 × t = 225 moet worden opgelost (1p)\n- Beschrijven hoe deze vergelijking kan worden opgelost (1p)\n- t = 17,3... dus in 2033 (1p)\nVraag Antwoord Scores\nFibonacci-klok",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-2-q10",
+      "exam_id": "vwo-wiskunde-c-2023-2",
+      "question_number": 10,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen",
+        "Fibonacci"
+      ],
+      "group_title": "Fibonacci-klok",
+      "intro_text": "Op internet is een bijzondere klok te koop: foto\nde Fibonacci-klok. Zie de foto.\nDe klok is gebaseerd op een bekende wiskundige\nrij: de rij van Fibonacci. Van deze rij zijn de\neerste tien termen de getallen:\n1 – 1 – 2 – 3 – 5 – 8 – 13 – 21 – 34 – 55\nOp de foto zie je dat de klok uit vijf vierkanten\nbestaat. Deze vierkanten stellen de getallen uit de rij van Fibonacci voor.\nDit is ook in onderstaande figuur weergegeven.\nfiguur\nDe getallen in de figuur geven een maat voor de lengte van de zijden van\nde vierkanten in de figuur aan.",
+      "question_text": "Bereken hoeveel keer zo groot de oppervlakte van het grootste vierkant\nis als de oppervlakte van het op één na grootste vierkant. Geef je\nantwoord in één decimaal.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2023-2/fig-p06-02.png",
+        "/exam-assets/vwo-wiskunde-c-2023-2/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(De zijde van het grootste vierkant is 5, dus) de oppervlakte van het grootste vierkant is 25 en de oppervlakte van het op één na grootste vierkant is 9",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: ( 25 = 2,77... dus ongeveer) 2,8 (keer zo groot)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "9\nof\n- (De verhouding van de zijden is 5 : 3, dus) de oppervlakte van het\ngrootste vierkant is  5 2\n3 keer zo groot als de oppervlakte van het op één\nna grootste vierkant 1\nHet antwoord: ( 5 2\n- = 2,77... dus ongeveer) 2,8 (keer zo groot) (1p)\n3",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-2-q11",
+      "exam_id": "vwo-wiskunde-c-2023-2",
+      "question_number": 11,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Grafiek aflezen",
+        "Berekenen",
+        "Binas / Gegevens opzoeken"
+      ],
+      "group_title": "Fibonacci-klok",
+      "intro_text": "Achter elk van de vierkanten zitten drie lampjes verborgen: een rood, een\ngroen en een blauw. Van deze lampjes brandt er steeds hooguit één.\nHierdoor zijn er voor elk vierkant 4 mogelijkheden: het vlak staat ‘uit’, óf\nhet vlak heeft een kleur: rood, groen of blauw. Met behulp van deze\nkleuren kun je de tijd aflezen.\nDe klok werkt volgens de 12-uurs-notatie. Daarbij wordt 12.00\nweergegeven als 0.00.\nElke 5 minuten verspringt de klok. Als de werkelijke tijd bijvoorbeeld 14.50\nof 14.53 is, geeft de klok op beide tijdstippen 2.50 weer.\nDe klok heeft veel meer standen dan dat er tijden zijn die de klok kan\nweergeven.",
+      "question_text": "Bereken hoeveel keer zo veel. Geef je antwoord als geheel getal.\nJe kunt de tijd op de klok als volgt aflezen:\n- Tel de waarden van getallen in de blauw gekleurde en de rood\ngekleurde vierkanten bij elkaar op. Dat zijn de uren.\n- Tel de waarden van getallen in de blauw gekleurde en de groen\ngekleurde vierkanten bij elkaar op en vermenigvuldig de uitkomst\nmet 5. Dat zijn de minuten.\nDe blauw gekleurde vierkanten tellen dus bij zowel de uren als de minuten\nmee. In tabel 1 zie je een manier om met alleen maar rood en groen\ngekleurde vierkanten de tijd 7.25 weer te geven.\ntabel 1",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2023-2/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "In totaal heeft de klok 4 5 = 1024 standen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De klok kan 12 verschillende uren aangeven en er zijn bij elk uur 12 verschillende standen voor de minuten (omdat er alleen maar vijfvouden aangegeven kunnen worden)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De klok kan dus 12 12  = 144 verschillende tijden aangeven",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: ( 1024 = 7,1... dus) 7 keer zo veel",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "144",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-2-q12",
+      "exam_id": "vwo-wiskunde-c-2023-2",
+      "question_number": 12,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Binas / Gegevens opzoeken"
+      ],
+      "group_title": "Fibonacci-klok",
+      "intro_text": "vierkant 1 1 2 3 5\nkleur rood rood rood rood groen\nOp een bepaald moment branden de lampjes op de klok zoals in tabel 2 is\nweergegeven.\ntabel 2\nvierkant 1 1 2 3 5\nkleur blauw – (uit) groen rood rood",
+      "question_text": "Bereken welke tijd de klok volgens tabel 2 weergeeft.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2023-2/fig-p07-01.png",
+        "/exam-assets/vwo-wiskunde-c-2023-2/fig-p07-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voor de uren geldt (1 3 ++ 5 ) 9 =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor de minuten geldt (1 + 2 ) 3 =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 9.15 (of 21.15)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-2-q13",
+      "exam_id": "vwo-wiskunde-c-2023-2",
+      "question_number": 13,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Binas / Gegevens opzoeken",
+        "Tabel"
+      ],
+      "group_title": "Fibonacci-klok",
+      "intro_text": "Op deze klok kunnen veel tijden op meer dan een manier worden\nweergegeven. In tabel 3 staan twee verschillende manieren om de tijd\n7.25 weer te geven.\ntabel 3\nvierkant 1 1 2 3 5\nkleur rood rood rood rood groen\nkleur – (uit) – (uit) rood – (uit) blauw",
+      "question_text": "Geef nog twee andere manieren om de tijd 7.25 weer te geven.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2023-2/fig-p07-03.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voor elke correct gegeven mogelijkheid 2",
+          "points": 4,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voor elke correct gegeven mogelijkheid 2\nEen tabel met alle andere (van de totaal 9) mogelijkheden is:\n1 1 2 3 5\n– (uit) – (uit) blauw groen rood\ngroen groen rood groen rood\nrood rood – (uit) – (uit) blauw\nrood rood groen groen rood\nblauw blauw – (uit) groen rood\nrood rood blauw blauw – (uit)\nblauw blauw rood blauw – (uit)\nOpmerking\nVoor iedere gegeven mogelijkheid kunnen uitsluitend 0 of 2 scorepunten\nworden toegekend.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-2-q14",
+      "exam_id": "vwo-wiskunde-c-2023-2",
+      "question_number": 14,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Fibonacci"
+      ],
+      "group_title": "Fibonacci-klok",
+      "intro_text": "Iemand wil een vergelijkbare Fibonacci-klok met groene, rode en blauwe\nlampjes maken, die de werkelijke tijden op de minuut nauwkeurig kan\nweergeven in de 24-uurs notatie (dus van 0.00 tot en met 23.59). Die klok\nmoet dan aan twee eisen voldoen:\n1 Het grootst mogelijke getal moet een optelling zijn met als uitkomst\n(minstens) 59.\n2 Alle getallen van 0 t/m 59 moeten kunnen worden gevormd.\nOm zo’n klok te maken, moeten er aan de klok uit de figuur vierkanten\nworden toegevoegd die Fibonacci-getallen voorstellen.",
+      "question_text": "Onderzoek welke opeenvolgende getallen uit de rij van Fibonacci dan\nminimaal aan de klok moeten worden toegevoegd en licht toe dat de klok\ndan inderdaad aan beide eisen voldoet.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "1 1 ++ 2 ++ 3 5 ++ 8 13 + 21 34 + = 88 (en daarmee voldoet de klok aan de eerste van de twee eisen)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De originele klok kan de waarden van 0 t/m 12 maken",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Door toevoeging van het vlak met waarde 8 kunnen dan ook de getallen van 13 t/m 20 worden gemaakt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Na het toevoegen van achtereenvolgens vlakken met getallen 13, 21 en 34 kunnen ook de getallen 21 t/m 33, 34 t/m 54 en 55 t/m 88 worden gemaakt (dus de getallen 8, 13, 21 en 34 moeten worden toegevoegd)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een antwoord als:\nOpmerking\nAls een kandidaat niet toelicht hoe de waarden 13 tot en met 59 voor de\nminuten kunnen worden gemaakt, kan voor deze vraag maximaal\n1 scorepunt worden toegekend.\nVraag Antwoord Scores\nUnieke woorden",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-2-q15",
+      "exam_id": "vwo-wiskunde-c-2023-2",
+      "question_number": 15,
+      "subject": "Wiskunde C",
+      "topic": "Vorm & Ruimte (Perspectief & Symmetrie)",
+      "subtopics": [
+        "Verhouding"
+      ],
+      "group_title": "Unieke woorden",
+      "intro_text": "Teksten bestaan uit woorden (en leestekens, maar die laten we in deze\nopgave buiten beschouwing). Deze woorden zijn niet allemaal\nverschillend. Dat wil zeggen dat ze niet allemaal uniek zijn. Hoe meer\nunieke woorden je naar verhouding tegenkomt, hoe moeilijker de tekst is.\nIn deze opgave kijken we naar het percentage unieke woorden in een\ntekst. Dit percentage wordt bepaald aan de hand van twee grootheden:\nU: het aantal unieke woorden in een stuk tekst;\nT: het totaal aantal woorden in dat stuk tekst.\nWe bekijken de eerste twee zinnen van deze opgave:\nTeksten bestaan uit woorden (en leestekens, maar die laten we in deze\nopgave buiten beschouwing). Deze woorden zijn niet allemaal\nverschillend.",
+      "question_text": "Bepaal het percentage unieke woorden in de eerste twee zinnen van deze\nopgave samen. Geef je antwoord als geheel getal.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2023-2/fig-p08-01.png",
+        "/exam-assets/vwo-wiskunde-c-2023-2/fig-p08-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "T = 21 en U = 19 (‘woorden’ en ‘deze’ komen twee keer voor)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( 19 21 100 × = 90,4... dus) het gevraagde percentage is 90",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 15 moet de volgende opmerking toegevoegd worden Opmerking Als een kandidaat uitgaat van U=17 en daardoor in het eindantwoord uitkomt op het percentage 81, hiervoor geen scorepunten in mindering brengen. Toelichting: Bij deze vraag kan er onduidelijkheid ontstaan over de betekenis van unieke woorden en hoe deze geteld moeten worden.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-2-q16",
+      "exam_id": "vwo-wiskunde-c-2023-2",
+      "question_number": 16,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Berekenen"
+      ],
+      "group_title": "Unieke woorden",
+      "intro_text": "Van het boek On The Origin of Species van Charles Darwin is het\nverband tussen U en T bepaald. Zie figuur 1.\nfiguur 1\nIn figuur 1 is op beide assen een logaritmische schaal gebruikt. De\ngestippelde lijn geeft een benadering van het verband tussen U en T.\nFiguur 1 staat ook vergroot op de uitwerkbijlage.\nOn The Origin of Species bevat in totaal 191 740 woorden en er komen\n8842 unieke woorden in voor. Naarmate je verder leest, kom je steeds\nminder nieuwe unieke woorden tegen. Als je een kwart van dit boek hebt\ngelezen, ben je al meer dan de helft van het totaal aantal unieke woorden\ntegengekomen.",
+      "question_text": "Bereken met behulp van de gestippelde lijn in de figuur op de\nuitwerkbijlage hoeveel procent van het totaal aantal unieke woorden je\ndan al bent tegengekomen. Geef je antwoord als geheel getal.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2023-2/fig-p09-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2023-2/worksheet-q16.png",
+      "rubric": [
+        {
+          "criterion": "Een kwart van het boek is 191 740 ( = ) 47 935 woorden en 4 log(47 935) = 4,68...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "47 935 zit ( 0,68... 4 × =) 2,7 cm rechts van 10 000",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Met behulp van de figuur de bijbehorende waarde aflezen op de verticale as",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Deze waarde is ( 10 + 3 0,75 =) 5623",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( 5623 8842 100 × = 63,5... dus) het gevraagde percentage is 64",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerkingen\n- Bij het aflezen is een marge van 1 mm toegestaan.\n- Als de kandidaat geen gebruikmaakt van de logaritmische schaal op\n(een van) de assen, voor deze vraag maximaal 2 scorepunten\ntoekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-2-q17",
+      "exam_id": "vwo-wiskunde-c-2023-2",
+      "question_number": 17,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Grafiek"
+      ],
+      "group_title": "Unieke woorden",
+      "intro_text": "De taalkundige Gustav Herdan ontdekte een algemeen verband tussen U\nen T voor grotere teksten. Dit verband werd door Harold Stanley Heap\nbekendgemaakt en wordt de wet van Herdan-Heap genoemd.\nDe internationale nieuwsdienst Reuters heeft een database – de\nzogeheten RCV1 – beschikbaar gesteld ten behoeve van taalonderzoek.\nOnderzoekers hebben voor RCV1 het verband tussen U en T bepaald.\nZie figuur 2, waarin log( U tegen log( ) ) T is uitgezet.\nfiguur 2\nDe grafiek in figuur 2 geeft het werkelijke verband tussen U en T in RCV1\nen de gestippelde lijn geeft een benadering volgens de wet van Herdan-\nHeap.\nIemand leest een tekst die bestaat uit de eerste 7432 woorden uit RCV1.",
+      "question_text": "Ga met behulp van figuur 2 na of deze tekst voldoet aan de wet van\nHerdan-Heap.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "7432  10 000 (of: log(7432) = 3,8... ) dus je moet links van de waarde log( ) T = 4 kijken",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Daar liggen de grafiek en de stippellijn uit elkaar, dus de tekst voldoet niet aan de wet van Herdan-Heap",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-2-q18",
+      "exam_id": "vwo-wiskunde-c-2023-2",
+      "question_number": 18,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Formule"
+      ],
+      "group_title": "Unieke woorden",
+      "intro_text": "Een formule voor de gestippelde lijn in figuur 2 is\nlog( U ) = 0,49log( ) T + 1,64",
+      "question_text": "Benader met behulp van deze formule het aantal unieke woorden in de\neerste 1 000 000 woorden in RCV1. Geef je antwoord in duizenden.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vergelijking log( U = ) 0,49log(1000000) + 1,64 moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( U = 38 018,... dus) het gevraagde aantal is 38 000",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-2-q19",
+      "exam_id": "vwo-wiskunde-c-2023-2",
+      "question_number": 19,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Unieke woorden",
+      "intro_text": "De formule log( U ) = 0,49log( ) T + 1,64 kan geschreven worden als\nU = 43,65 × T 0,49 .\nStel nu dat je RCV1 in zijn geheel gaat lezen. Als je dan drie keer zo ver\nbent gekomen, wil dat niet zeggen dat je ook drie keer zo veel unieke\nwoorden bent tegengekomen. Met behulp van de formule U = 43,65 × T 0,49\nkun je berekenen hoeveel procent meer unieke woorden je dan wel bent\ntegengekomen.",
+      "question_text": "Bereken dit percentage. Geef je antwoord als geheel getal.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een passend getallenvoorbeeld, bijvoorbeeld T = 100 000 en T = 300 000",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "T = 100 000 geeft U = 12 302 en T = 300 000 geeft U = 21075",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "21 075 = 1,713...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het gevraagde percentage is 71",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "12 302\nVraag Antwoord Scores\nExamenzitting",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-2-q20",
+      "exam_id": "vwo-wiskunde-c-2023-2",
+      "question_number": 20,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Procent"
+      ],
+      "group_title": "Examenzitting",
+      "intro_text": "Om ervoor te zorgen dat tijdens een zitting van een centraal examen alles\neerlijk en in heel Nederland zo gelijk mogelijk verloopt, zijn er strikte\nregels.\nHieronder zie je een voorbeeld van een aantal regels die in het\nexamenreglement van een school in Nederland opgenomen zijn.\nGang van zaken tijdens zittingen van het centraal examen\n1. Het bevoegd gezag draagt er zorg voor dat het nodige toezicht bij het\ncentraal examen wordt uitgeoefend.\n…\n7. Een kandidaat die te laat komt, mag tot uiterlijk een half uur na de\naanvang van de zitting worden toegelaten. (Hij/zij levert zijn werk in op\nhet tijdstip dat voor de andere kandidaten geldt.)\n8. Het eerste uur van de zitting mag de kandidaat geen werk inleveren of\nhet examenlokaal verlaten.\n9. Gedurende het laatste kwartier mag de kandidaat geen werk inleveren\nen het examenlokaal niet verlaten.\nIn deze opgave laten we het recht op tijdverlenging, dat voor een aantal\nkandidaten geldt, buiten beschouwing. Ook gaan we ervan uit dat alle\nkandidaten op tijd komen.\nDe zitting van het centraal examen vwo wiskunde C duurt 180 minuten.",
+      "question_text": "Bereken hoeveel procent van de tijd kandidaten het examenlokaal mogen\nverlaten. Geef je antwoord in hele procenten.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2023-2/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(60 15 ) 75 + = (minuten) mag niemand weg",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "× = 58,3...(%) , dus) het gevraagde percentage is 58",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "(180 - 75 100(%)\n180",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-2-q21",
+      "exam_id": "vwo-wiskunde-c-2023-2",
+      "question_number": 21,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Grafiek tekenen",
+        "Tekenen & Construeren"
+      ],
+      "group_title": "Examenzitting",
+      "intro_text": "We voeren de volgende notaties in:\n- H: het eerste halfuur van de examenzitting is bezig;\n- U: het eerste uur van de examenzitting is bezig;\n- K: het laatste kwartier van de examenzitting is bezig.\nOp de uitwerkbijlage is een begin gemaakt van een Venn-diagram van\neen examenzitting. De rechthoek stelt de hele examenzitting voor en het\ngebied voor U is hierin al getekend.",
+      "question_text": "Vul het Venn-diagram op de uitwerkbijlage op de juiste wijze aan met de\ngebieden voor H en K.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2023-2/worksheet-q21.png",
+      "rubric": [
+        {
+          "criterion": "Het tekenen en benoemen van een gebied voor H volledig binnen het gebied voor U",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het tekenen en benoemen van een gebied voor K volledig buiten het gebied voor U en volledig binnen de rechthoek",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "voorbeeld van een juiste uitwerking:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-2-q22",
+      "exam_id": "vwo-wiskunde-c-2023-2",
+      "question_number": 22,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Formule"
+      ],
+      "group_title": "Examenzitting",
+      "intro_text": "Let op: de laatste vragen van dit examen staan op de volgende pagina.\nVerder voeren we de volgende notaties in:\n- V: de kandidaat mag de zaal verlaten;\n- I: de kandidaat mag zijn/haar werk inleveren.\nJohan vertaalt regel 8 met de volgende formule: U  ( I V) . Dit is\nechter niet de bedoeling van regel 8, want de bedoeling van regel 8 is dat\nde kandidaat het eerste uur van de examenzitting geen werk mag\ninleveren en het examenlokaal niet mag verlaten.\nAls de formule van Johan juist zou zijn, kunnen er twee situaties optreden\ndie niet de bedoeling zijn van regel 8.",
+      "question_text": "Geef de vertaling van de formule van Johan en geef vervolgens de twee\nsituaties die volgens deze formule kunnen optreden, maar niet de\nbedoeling zijn van regel 8.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2023-2/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vertaling van Johan is ‘als het eerste uur van de examenzitting bezig is, dan mag de kandidaat zijn werk niet inleveren of (de kandidaat mag) de zaal verlaten’",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Situatie 1: (het eerste uur is bezig en) de kandidaat levert zijn werk niet in en verlaat het examenlokaal",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Situatie 2: (het eerste uur is bezig en) de kandidaat levert zijn werk in en verlaat het examenlokaal",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een antwoord als:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2023-2-q23",
+      "exam_id": "vwo-wiskunde-c-2023-2",
+      "question_number": 23,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Argumentatie & Redeneren",
+        "Bewering"
+      ],
+      "group_title": "Examenzitting",
+      "intro_text": "Voor het laatste onderdeel gaan we ervan uit dat regel 8 luidt:\n\"Het eerste uur van de zitting mag de kandidaat geen werk inleveren én\nhet examenlokaal niet verlaten.\"\nVolgens regels 8 en 9 geldt voor het eerste uur en het laatste kwartier\nprecies hetzelfde. Door middel van één logische bewering over U, K, V,\nen I kunnen regels 8 en 9 tegelijkertijd beschreven worden.",
+      "question_text": "Noteer deze bewering met behulp van logische symbolen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2023-2/fig-p12-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(Het samennemen van U en K door middel van) de uitdrukking U  K",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(Voor zowel het eerste uur als laatste kwartier geldt) de uitdrukking  I V",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De volledige bewering (U  K)  ( I V)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls de kandidaat in het laatste antwoordelement geen haakjes zet, hiervoor\ngeen scorepunten in mindering brengen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q15: bij vraag 15 moet de volgende opmerking toegevoegd worden Opmerking Als een kandidaat uitgaat van U=17 en daardoor in het eindantwoord uitko"
+  ]
+}

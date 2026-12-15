@@ -1,0 +1,1023 @@
+{
+  "id": "vwo-wiskunde-a-2022-2",
+  "subject": "Wiskunde A",
+  "year": 2022,
+  "period": 2,
+  "title": "VWO Wiskunde A 2022 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 1.9,
+  "max_points": 79,
+  "source_url": "https://www.examenblad.nl/2022/vwo/vakken/exacte-vakken/wiskunde-a-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-a-2022-2-q01",
+      "exam_id": "vwo-wiskunde-a-2022-2",
+      "question_number": 1,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Dauwpunt",
+      "intro_text": "Als je op een zomerse dag een glas limonade op tafel zet, dan kan het\nglas binnen de kortste keren aan de buitenkant nat zijn. Dat komt doordat\nwaterdamp uit de lucht neerslaat op het glas. We noemen dat condens.\nCondens ontstaat als de temperatuur van het glas lager is dan het\nzogenaamde dauwpunt: de temperatuur waarbij waterdamp uit de lucht\ncondenseert.\nHet dauwpunt T in °C is afhankelijk van de luchttemperatuur en de\nd\nluchtvochtigheid en kan worden berekend met formule 1:\n237,7 × G 17,27 × L  R \nT = , met G = + ln   (formule 1)\nd 17,27 - G 237,7 + L 100\n \nHierin is L de luchttemperatuur in °C en R de (relatieve) luchtvochtigheid\nin % (met 0  R  100 ).\nHoewel de eerste condens al eerder ontstaat, is de condens pas goed\nzichtbaar als de temperatuur van het glas minimaal 3 °C onder het\ndauwpunt ligt.\nOp een dag is de luchttemperatuur 23 °C en de luchtvochtigheid 65%. Op\ntafel staat een glas limonade. Het glas heeft een temperatuur van 12 °C.",
+      "question_text": "Onderzoek of er dan goed zichtbare condens op het glas ontstaat.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2022-2/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "G = + ln   (= 1,09…)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "T d = (= 16,0…)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "16,0... 12 - = 4,0... (°C), dus er ontstaat zichtbare condens op het glas",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "17,27 23 ×  65 \n237,7 + 23  100 \n237,7 1,09... ×\n17,27 1,09... -",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2022-2-q02",
+      "exam_id": "vwo-wiskunde-a-2022-2",
+      "question_number": 2,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Vergelijking"
+      ],
+      "group_title": "Dauwpunt",
+      "intro_text": "Er wordt vaak gezegd dat een hoge luchtvochtigheid oncomfortabel is.\nAmerikaans onderzoek toonde echter aan dat comfortgevoel niet alleen\nbepaald wordt door de luchtvochtigheid, maar ook door het dauwpunt. In\nde tabel wordt het verband tussen het dauwpunt en het comfortgevoel\naangegeven.\ntabel\ndauwpunt (°C) comfortgevoel\n 26 ernstig onaangenaam\n24 - < 26 zeer onaangenaam\n21 - < 24 behoorlijk onaangenaam\n18 - < 21 enigszins onaangenaam\n16 - < 18 voor de meeste mensen acceptabel\n13 - < 16 comfortabel\n10 - < 13 zeer comfortabel\n< 10 aan de droge kant\nDe zomer van 2018 was in heel Europa erg warm. Bij een hoge\nluchttemperatuur is het dauwpunt ook hoog en dan wordt de\nluchttemperatuur dus als onaangenaam ervaren. In Nederland liep de\ntemperatuur op tot 33 °C en in het zuiden van Spanje zelfs tot 46 °C.\nIn Nederland werd de maximumtemperatuur als zeer onaangenaam\nervaren, terwijl in Spanje de veel hogere maximumtemperatuur dankzij\neen lage luchtvochtigheid als enigszins onaangenaam werd ervaren.",
+      "question_text": "Bereken de minimale luchtvochtigheid in Nederland bij de\nmaximumtemperatuur in de zomer van 2018. Geef je antwoord in hele\nprocenten.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het inzicht dat bij een lagere luchtvochtigheid een lager dauwpunt hoort",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(Bij zeer onaangenaam hoort T  d 24 (en T  d 26 ), dus) de vergelijking 237,7 × G 24 = moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe de oplossing G = 1,58... kan worden gevonden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "+ ln   = 1,58... moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe de oplossing R = 59,3... kan worden gevonden, dus de minimale luchtvochtigheid was in Nederland 60(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "17,27 - G\nDe vergelijking 17,27 33 ×  R \n237,7 + 33  100 \nof\n- Het inzicht dat bij een lagere luchtvochtigheid een lager dauwpunt\nhoort 1\n- (Bij zeer onaangenaam hoort T  d 24 (en T  d 26 ), dus) de vergelijking\n237,7 × G\n24 = moet worden opgelost 1\n17,27 - G\n- De juiste substitutie van G in de formule voor het dauwpunt T d (1p)\n 17,27 33 ×  R  \n237,7 ×  + ln   \n 237,7 + 33  100  \n- De vergelijking 24 = moet worden\n 17,27 33 ×  R  \n17,27 -  + ln   \n 237,7 + 3 3  100  \nopgelost 1\n- Beschrijven hoe de oplossing R = 59,3... kan worden gevonden, dus de\nminimale luchtvochtigheid was in Nederland 60(%) 1\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2022-2-q03",
+      "exam_id": "vwo-wiskunde-a-2022-2",
+      "question_number": 3,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Formule"
+      ],
+      "group_title": "Dauwpunt",
+      "intro_text": "In de winter zetten de meeste mensen hun verwarming op 20 °C.\nBij een vaste luchttemperatuur van 20 °C kan formule 1 herleid worden\ntot:\n237,7 (ln( ) × R - 3,265)\nT = (formule 2)\nd 20,535 - ln( ) R",
+      "question_text": "Laat deze herleiding zien.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "G = + ln  ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "G = + ln( ) R - ln(100) ( = 1,34... ln( ) + R - ln(100) )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "G = ln( ) R - 3,2648...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "T d = = (en dit geeft 17,27 - (ln( ) R - 3,2648...) 20,5348... - ln( ) R 237,7 (ln( ) × R - 3,265) na afronden: T d = )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "17,27 20 ×  R \n237,7 + 20  100 \n17,27 × 20\n237,7 + 20\n237,7 (ln( ) × R - 3,2648...) 237,7 (ln( ) × R - 3,2648...)\n20,535 - ln( ) R",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2022-2-q04",
+      "exam_id": "vwo-wiskunde-a-2022-2",
+      "question_number": 4,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Formule",
+        "Vergelijking"
+      ],
+      "group_title": "Dauwpunt",
+      "intro_text": "In de winter is de luchtvochtigheid in huis vaak aan de lage kant. Als de\nluchtvochtigheid lager is dan 30%, is dit schadelijk voor de gezondheid.\nIn een huiskamer met een luchttemperatuur van 20 °C blijkt het dauwpunt\n3 °C te zijn.",
+      "question_text": "Onderzoek met behulp van formule 2 of de luchtvochtigheid in deze\nhuiskamer schadelijk is voor de gezondheid.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "= 3 kan worden 20,535 - ln( ) R opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oplossing is R = 32,4...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (32,4...  30 , dus) nee, de relatieve luchtvochtigheid is niet schadelijk",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Beschrijven hoe de vergelijking 237,7 (ln( ) × R - 3,265)\nVraag Antwoord Scores\nSkûtsjesilen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2022-2-q05",
+      "exam_id": "vwo-wiskunde-a-2022-2",
+      "question_number": 5,
+      "subject": "Wiskunde A",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Skûtsjesilen",
+      "intro_text": "Elk jaar vindt in Friesland het skûtsjesilen plaats. Dit zijn zeilwedstrijden\nmet oude vrachtschepen, skûtsjes genaamd. Er zijn twee organisaties die\ndeze wedstrijden organiseren: de SKS1) en de IFKS2).\ntabel\nVoor het jaarlijkse SKS-kampioenschap\nuitslag punten\nworden 11 wedstrijden gezeild, waaraan\n14 skûtsjes meedoen. winnaar 0,9\nVoor elke wedstrijd krijgen de skûtsjes punten 2e plaats 2\nin volgorde van aankomst. De winnaar krijgt\n3e plaats 3\n0,9 punt. Nummer twee krijgt 2 punten,\nnummer drie krijgt 3 punten, enzovoort. … …\nZie de tabel. 14e plaats 14\nNa afloop van de 11 wedstrijden wordt voor elk skûtsje het slechtste\nresultaat geschrapt. De punten van de overige 10 wedstrijden worden per\nskûtsje bij elkaar opgeteld. Het skûtsje dat dan de minste punten heeft, is\nkampioen.",
+      "question_text": "Onderzoek of het theoretisch mogelijk is dat elk skûtsje in de einduitslag\neen geheel aantal punten heeft.\nnoot 1 SKS = Sintrale Kommisie Skûtsjesilen\nnoot 2 IFKS = Iepen Fryske Kampioenskippen Skûtsjesilen\nDe afmetingen van de deelnemende skûtsjes zijn niet identiek. Om er toch\neen eerlijke wedstrijd van te maken, wordt voor elk skûtsje het maximaal\ntoegestane zeiloppervlak berekend.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2022-2/fig-p07-01.png",
+        "/exam-assets/vwo-wiskunde-a-2022-2/fig-p07-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Skûtsjes die geen enkele wedstijd winnen, hebben altijd een geheel aantal punten",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een skûtsje dat 10 wedstrijden wint, heeft ook een geheel aantal punten",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Maar dan moet dit skûtsje alle 11 wedstrijden winnen, zodat bij dit skûtsje 1 keer winst niet meetelt, anders heeft een van de andere skûtsjes geen geheel aantal punten, dus het is mogelijk",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2022-2-q06",
+      "exam_id": "vwo-wiskunde-a-2022-2",
+      "question_number": 6,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Skûtsjesilen",
+      "intro_text": "In eerste instantie rekende de SKS met formule Amels, maar deze\nformule is in 2000 aangepast en opnieuw aangepast in 2016:\nS = 1,90 × L × ( B + 2 D ) (formule Amels)\nS = 2,15 × L × ( B + 2 ) D (formule 2000)\nS = 2,15 × L × ( 2 B + 1,25 + 2 ) D (formule 2016)\n3\nHierin is S het maximaal toegestane zeiloppervlak in m2, L de lengte van\nhet skûtsje, B de breedte en D de diepgang (L, B en D in meters).\nDe invoering van formule 2000 had tot gevolg dat elk skûtsje hetzelfde\npercentage extra zeil mocht hebben.",
+      "question_text": "Bereken het percentage extra zeil dat elk skûtsje van formule 2000 mag\nhebben ten opzichte van formule Amels. Geef je antwoord in hele\nprocenten.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "1,90 = 1,131... (of met behulp van een getallenvoorbeeld)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 13(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2,15",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2022-2-q07",
+      "exam_id": "vwo-wiskunde-a-2022-2",
+      "question_number": 7,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Skûtsjesilen",
+      "intro_text": "Een van de skûtsjes is 17,13 m lang en 3,57 m breed en mag volgens\nformule 2000 een maximaal zeiloppervlak van 160,2 m2 hebben.",
+      "question_text": "Bereken hoeveel m2 zeiloppervlak dit skûtsje volgens formule 2016 meer\nmag hebben dan volgens formule 2000. Geef je antwoord in één\ndecimaal.\nVoor het IFKS-kampioenschap worden andere regels gehanteerd voor het\nmaximaal toegestane zeiloppervlak. Hier wordt gebruikgemaakt van de\nvolgende formule:\nS = (3,2525 - 0,05 ) L × L B × (formule IFKS)",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Beschrijven hoe de vergelijking 160,2 = 2,15 17,13 (3,57 × × + 2 ) D kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft: D = 0,38... (m)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Invullen van de gegevens in formule 2016 geeft dan: S = 162,4... (m2)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (162,4... 160,2 ) - = 2,2 (m2)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2022-2-q08",
+      "exam_id": "vwo-wiskunde-a-2022-2",
+      "question_number": 8,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Skûtsjesilen",
+      "intro_text": "Hierin is S het maximaal toegestane zeiloppervlak in m2, L de lengte van\nhet skûtsje en B de breedte (L en B in meters).\nVoor een skûtsje met een breedte van 3,52 m en een diepgang van\n0,42 m geeft formule 2016 van de SKS een zeiloppervlak dat 25 m2 groter\nis dan het toegestane zeiloppervlak volgens formule IFKS.",
+      "question_text": "Bereken de lengte van dit skûtsje. Geef je antwoord in meters en in twee\ndecimalen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vergelijking 2,15 × L × ( 2 × 3,52 + 1,25 + 2 0,42) × = (3,2525 - 0,05 ) L × L × 3,52 + 25 moet 3 worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: L = 18,52 (m)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2022-2-q09",
+      "exam_id": "vwo-wiskunde-a-2022-2",
+      "question_number": 9,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Raaklijn & Helling",
+        "Formule",
+        "Functie"
+      ],
+      "group_title": "Skûtsjesilen",
+      "intro_text": "Een skûtsje heeft altijd een lengte L tussen de 12 en 20 meter.\nBij een vaste breedte van het skûtsje geldt: hoe langer het skûtsje, des te\ngroter het maximaal toegestane zeiloppervlak.\nDit is echter niet meteen duidelijk te zien in formule IFKS.\nOm dit aan te tonen kun je een vaste waarde voor B kiezen en daarna\nlaten zien dat de afgeleide d S\nvan formule IFKS positief is.\nd L\nKies een vaste waarde voor B, stel hiermee de afgeleide d S",
+      "question_text": "op en toon\nd L\naan, zonder een schets te maken, dat voor een skûtsje de afgeleide van\nformule IFKS positief is.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het kiezen van een waarde voor B, met B  0 , bijvoorbeeld B = 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er geldt dan (bijvoorbeeld) S = 3,2525 L - 0,05 L 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "L = 3,2525 - 0,1 L",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "L = 0 geeft L = 32,525 L  0 geeft L  32,525 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor L  32,525 L  0 , dus voor 12  L  20 L  0 , (en dus is d d voor een skûtsje de afgeleide van formule IFKS positief)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Daaruit volgt (bijvoorbeeld) d S\nd\nd S (of d S\nd d\nis d S is d S\nof\n- Het kiezen van een waarde voor B, met B  0 , bijvoorbeeld B = 1 (1p)\nEr geldt (bijvoorbeeld) d S\n- L =- 0,05 × L ×+ 1 (3,2525 - 0,05 ) L × 1\nd\n( =- 0,1 L + 3,2525 ) 2\nd S (of d S\n- L = 0 geeft L = 32,525 L  0 geeft L  32,525 ) (1p)\nd d\nis d S is d S\n- Voor L  32,525 L  0 , dus voor 12  L  20 L  0 , (en dus is\nd d\nvoor een skûtsje de afgeleide van formule IFKS positief) 1\nof\n- Het kiezen van een waarde voor B, met B  0 , bijvoorbeeld B = 1 (1p)\n- Er geldt dan (bijvoorbeeld) S = 3,2525 L - 0,05 L 2 (1p)\nDaaruit volgt (bijvoorbeeld) d S\n- L = 3,2525 - 0,1 L (1p)\nd\nis d S is d S\n- Voor L = 12 L = 2,0525 en voor L = 20 L = 1,2525 (1p)\nd d\nOmdat d S dat d S\n- L een lineaire functie is, geldt voor 12  L  20 L  0\nd d\n(en dus is voor een skûtsje de afgeleide van formule IFKS positief) 1\nof\n- Het kiezen van een waarde voor B, met B  0 , bijvoorbeeld B = 1 (1p)\nEr geldt (bijvoorbeeld) d S\n- L =- 0,05 × L ×+ 1 (3,2525 - 0,05 ) L × 1\nd\n( =- 0,1 L + 3,2525 ) 2\nis d S is d S\n- Voor L = 12 L = 2,0525 en voor L = 20 L = 1,2525 (1p)\nd d\nOmdat d S dat d S\n- L een lineaire functie is, geldt voor 12  L  20 L  0\nd d\n(en dus is voor een skûtsje de afgeleide van formule IFKS positief) 1\nVraag Antwoord Scores\nOpmerkingen\n- Voor het tweede antwoordelement van het tweede en het vierde\nantwoordalternatief mag voor een niet volledig juist antwoord 1\nscorepunt worden toegekend.\n- Als in het tweede en het vierde antwoordalternatief de productregel niet\nis gebruikt voor deze vraag maximaal 3 scorepunten toekennen.\n- Als een kandidaat de uitkomsten van dS\ndL voor de gehele getallen 13 t/m\n19 berekent en daaruit concludeert dat dS\ndL altijd positief is, voor deze\nvraag maximaal 3 scorepunten toekennen.\nVraag Antwoord Scores\nWaalbrug",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2022-2-q10",
+      "exam_id": "vwo-wiskunde-a-2022-2",
+      "question_number": 10,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Waalbrug",
+      "intro_text": "De Waalbrug is een verkeersbrug die\nNijmegen en Lent met elkaar verbindt.\nIn figuur 1 is een schematische tekening\nvan de Waalbrug weergegeven.\nHierin zijn de rechthoekjes de pijlers\nvan de brug en is de horizontale lijn het\nwegdek.\nfiguur 1\nDe Waalbrug heeft vijf bogen, waarvan er vier zich geheel onder het\nwegdek bevinden. De middelste boog, de zogenaamde hoofdboog, heeft\neen boven- en een onderrand. De onderrand komt tussen de punten A en\nB boven het wegdek uit.\nIn figuur 1 is het wegdek als x-as genomen en gaat de y-as door de top\nvan de hoofdboog. Voor de onderrand van de hoofdboog kan de volgende\nformule worden opgesteld:\n  \ny =- 11 + 38,6 sin ×   x + 122   (formule 1)\n 244 \nHierin zijn x en y in meters.",
+      "question_text": "Bereken de afstand van het wegdek tussen de punten A en B. Geef je\nantwoord in gehele meters.\nDe formule van de bovenrand wordt verkregen door formule 1 in verticale\nrichting te herschalen met factor 1,17 en vervolgens met 1,87 omhoog te\nschuiven.\nMet behulp van de formules voor de boven- en de onderrand kan de\nverticale afstand tussen de boven- en de onderrand van de hoofdboog\nworden berekend.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2022-2/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Beschrijven hoe de vergelijking - 11 38,6 sin + ×  244 x  + 122   = 0 kan   worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft x = 99,55... (en/of x =- 99,55... )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 199 (m)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "  ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2022-2-q11",
+      "exam_id": "vwo-wiskunde-a-2022-2",
+      "question_number": 11,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Waalbrug",
+      "intro_text": null,
+      "question_text": "Bereken de verticale afstand tussen de boven- en de onderrand bij het\nhoogste punt van de hoofdboog. Geef je antwoord in meters en in één\ndecimaal.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Herschaling in verticale richting met factor 1,17 geeft      y = 1,17 ×-  11 38,6 sin + ×   x + 122   ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Verschuiving 1,87 omhoog geeft      y = 1,17 ×-  11 38,6 sin + ×   x + 122    + 1,87",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Invullen van x = 0 in de formules voor de boven- en de onderrand geeft y = 34,162 en y = 27,6",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (34,162 - 27,6 ) 6,6 = (m)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "  244  \n  244  \nof\n- Herschaling in verticale richting met factor 1,17 geeft\n    \ny = 1,17 ×-  11 38,6 sin + ×   x + 122    1\n  244  \n- Verschuiving 1,87 omhoog geeft\n    \ny = 1,17 ×-  11 38,6 sin + ×   x + 122    + 1,87 1\n  244  \n- Voor de afstand tussen de boven- en de onderrand geldt\n       \ny =- 11 + 45,162 sin ×   x + 122   - -  11 38,6 sin + ×   x + 122    1\n 244    244  \n- Het antwoord: (de optie maximum geeft) 6,6 (m) (1p)\nof\n- Invullen van x = 0 in de formule voor de onderrand geeft voor de\nhoogte van de onderste boog 27,6 1\n- De hoogte van de bovenste boog is 27,6 1,17 1,87( 34,162) × + = (2p)\n- Het antwoord: (34,162 - 27,6 ) 6,6 = (m) (1p)\nOpmerking\nVoor het tweede antwoordelement van het laatste antwoordalternatief mag\nvoor een niet volledig juist antwoord 1 scorepunt worden toegekend.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2022-2-q12",
+      "exam_id": "vwo-wiskunde-a-2022-2",
+      "question_number": 12,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Formule",
+        "Functie"
+      ],
+      "group_title": "Waalbrug",
+      "intro_text": "De gehele lengte van het wegdek dat hoort bij de hoofdboog – het stuk\ntussen de twee middelste pijlers – bedraagt 244 meter. Zie figuur 2.\nfiguur 2\nNet als de hoofdboog bestaan de andere vier bogen uit een halve periode\nvan een sinusfunctie. Voor de boog direct rechts van de hoofdboog kan\neen formule worden opgesteld van de vorm y = a +× b sin  c x ( - d )  .\nHiervoor zijn de volgende gegevens van belang, zie figuur 2:\n- De pijlers zijn 7 meter breed.\n- De boog begint direct naast de pijler op 11 meter onder het wegdek.\n- Het hoogste punt van de boog raakt het wegdek.\n- Het wegdek dat boven de boog ligt, heeft een lengte van 95 m.",
+      "question_text": "Stel de formule op voor de boog direct rechts van de hoofdboog.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2022-2/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(De evenwichtsstand ligt 11 m onder het wegdek, dus) a =- 11",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(De amplitude is 11, dus) b = 11",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(De halve periode is 95, dus) c = (of c = 0,03 of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(De grafiek begint bij x = + 7 = 129 (m), dus) d = 129 2    (en dit geeft de formule: y =- 11 11 sin + ×   x - 129   )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "\n95\n244\n 95 \nOpmerking\nAls een andere mogelijke waarde voor d is gegeven, bijvoorbeeld d =- 61\nof d = 319 , hiervoor geen scorepunten in mindering brengen.\nVraag Antwoord Scores\nBonte vliegenvanger",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2022-2-q13",
+      "exam_id": "vwo-wiskunde-a-2022-2",
+      "question_number": 13,
+      "subject": "Wiskunde A",
+      "topic": "Veranderingen & Differentiëren",
+      "subtopics": [
+        "Berekenen",
+        "Minimum",
+        "Stijgen"
+      ],
+      "group_title": "Bonte vliegenvanger",
+      "intro_text": "De bonte vliegenvanger is een trekvogel die in de lente\nen zomer in Nederland broedt en in Afrika overwintert. In\nNederland nam het aantal bonte vliegenvangers aan\nhet eind van de twintigste eeuw af. Daarna namen\nde aantallen weer toe. Zie de figuur.\nfiguur\nDe aantallen worden gegeven als percentages, waarbij het aantal in 1990\nop 100% gesteld is. De relatieve aantallen bonte vliegenvangers per jaar\nten opzichte van 1990 zijn in de figuur weergegeven met stippen.\nIn de figuur is door middel van een stippellijn een kwadratische trendlijn\ngetekend. Deze trendlijn bereikt een minimum van 81% in 1998 en is\ndaarna stijgend. Ook na 2008 heeft deze trend zich doorgezet.\nDe formule voor de trendlijn kan worden geschreven als:\nV =× c t 2 + 81\nHierin is V het aantal bonte vliegenvangers als percentage van het aantal\nin 1990, t de tijd in jaren met t = 0 in 1998 en c een constante.\nIn 2015 was het werkelijke aantal bonte vliegenvangers 50% hoger dan in\n1990.",
+      "question_text": "Bereken met behulp van de figuur de waarde van c in de formule en\nonderzoek vervolgens of het werkelijke aantal bonte vliegenvangers in\n2015 in overeenstemming met de formule was.\nOm de afname en de toename van het aantal bonte vliegenvangers te\nverklaren, gebruiken onderzoekers een model waarbij ze uitgaan van\nprecies twee typen bonte vliegenvangers, type A en type B. De vogels van\ntype A starten eerder met broeden dan die van type B. In de loop der\njaren is er steeds vroeger veel voedsel beschikbaar voor de jonge vogels,\nwaardoor er steeds meer vogels van type A en minder van type B komen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2022-2/fig-p12-01.png",
+        "/exam-assets/vwo-wiskunde-a-2022-2/fig-p12-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(Bijvoorbeeld) in 2008 is t = 10 en V = 100 ; (10, 100) invullen geeft 100 = c × 10 2 + 81",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe de oplossing c = 0,19 kan worden gevonden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Invullen van t = 17 in V = 0,19 × t 2 + 81 geeft V = 135,91",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In 2015 was het aantal in werkelijkheid V = 150 en een passende conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2022-2-q14",
+      "exam_id": "vwo-wiskunde-a-2022-2",
+      "question_number": 14,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Formule"
+      ],
+      "group_title": "Bonte vliegenvanger",
+      "intro_text": "Voor elk van de typen A en B nemen we het volgende aan:\n- Het aantal volwassen vogels in (de lente van) jaar n + is het aantal 1\nvolwassen vogels uit jaar n dat de winter overleefd heeft plus het\naantal jonge vogels dat er in jaar n bij gekomen is en die de winter\noverleefd hebben.\n- Er zijn evenveel volwassen mannetjes als vrouwtjes. Deze vormen\nallemaal paartjes, elk paartje maakt een nest.\n- Jonge vogels worden geboren in een nest. Ze zijn na een jaar\nvolwassen of ze hebben de winter niet overleefd.\nVan beide typen overleeft 50% van de volwassen vogels de winter.\nVan type A vliegen gemiddeld 5,9 jongen per nest uit en van deze jongen\noverleeft 20% de winter. Voor type B is dit ongunstiger: er vliegen\ngemiddeld 5,0 jongen per nest uit en daarvan overleeft 18% de winter.\nMet behulp van deze gegevens kan het volgende model opgesteld\nworden:\nA += 1,09 × A met beginwaarde A\nn 1 n 0\nB += 0,95 × B met beginwaarde B\nn 1 n 0\nHierin is A n het aantal volwassen vogels van type A en B n het aantal\nvolwassen vogels van type B in jaar n.",
+      "question_text": "Leg uit hoe de formule B += 0,95 × B volgt uit de gegevens.\nn 1 n",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het aantal volwassen vogels van type B dat in jaar n + de winter 1 overleefd heeft, is 0,5 × B n",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Per nest vliegen 5 jongen uit, dit is 2,5 jong per volwassen vogel",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hiervan overleeft 18%, dus het aantal jongen dat in jaar n + volwassen 1 is geworden, is 2,5 0,18 × × B n",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Totaal is dat B n += 1 0,5 × B n + 2,5 0,18 × × B n = 0,95 × B n",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Per nest overleeft 1 volwassen vogel de winter (1p)\n- Per nest overleven 5,0 0,18 × (= 0,9) jongen de winter (1p)\n- Dus per nest overleven (1 0,9 ) + = 1,9 vogels (1p)\n- Dat is per vogel 1,9 0,95 (dus B += 0,95 × B ) (1p)\n2 = n 1 n",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2022-2-q15",
+      "exam_id": "vwo-wiskunde-a-2022-2",
+      "question_number": 15,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Vergelijking"
+      ],
+      "group_title": "Bonte vliegenvanger",
+      "intro_text": "In het verleden waren er veel meer volwassen vogels van type B.\nNeem aan dat in een zeker jaar het aantal volwassen vogels van type B\nvijf keer zo groot was als het aantal volwassen vogels van type A.",
+      "question_text": "Bereken na hoeveel jaar het aantal volwassen vogels van type A dan voor\nhet eerst groter is dan dat van type B.\nIn 1984 waren er 60 000 bonte vliegenvangers. Het totale aantal vogels N\nin jaar t, met t = 0 in 1984, kan worden benaderd met de volgende\ncontinue formule:\nN t ( ) = 60 000 ×  a × 1,09 t +× b 0,95 t ",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het maken van tabellen voor B n += 1 0,95 × B n met bijvoorbeeld beginwaarde B = 0 5000 en A n += 1 1,09 × A n met beginwaarde A = 0 1000",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "B 11 = 2844,... en A 11 = 2580,...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "B 12 = 2701,... en A 12 = 2812,... , dus na 12 jaar",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een oplossing als:\nof\n- De directe formules zijn A = n 1,09n en B = n 5 0,95n × (1p)\n- Beschrijven hoe de vergelijking A n = B n kan worden opgelost (1p)\n- De oplossing is n = 11,7... , dus na 12 jaar (1p)\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2022-2-q16",
+      "exam_id": "vwo-wiskunde-a-2022-2",
+      "question_number": 16,
+      "subject": "Wiskunde A",
+      "topic": "Veranderingen & Differentiëren",
+      "subtopics": [
+        "Raaklijn & Helling",
+        "Afgeleide",
+        "Minimum"
+      ],
+      "group_title": "Bonte vliegenvanger",
+      "intro_text": "Hierin is a het beginaandeel van type A en b het beginaandeel van type\nB. Dus als er in jaar 0 bijvoorbeeld 20% van type A is en dus 80% van\ntype B, dan is a = 0,2 en b = 0,8 . In dat geval is er een minimumaantal\nbonte vliegenvangers in 1990.\nWe weten dat a en b samen 1 moeten zijn, dus a + b =. 1\nNu kunnen we de afgeleide van N(t), met t = 0 in 1984, als volgt\nbenaderen:\nN' t ( ) = 60 000 ×  a × 0,086 1,09 × t - (1 - a ) 0,051 0,95 × × t ",
+      "question_text": "Toon dit aan.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het invullen van b =- 1 a in N t geeft ( ) N t ( ) = 60 000 ×  a × 1,09 t + (1 - a ) 0,95 × t ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "N t  ( ) = 60 000 ×  a × ln(1,09) 1,09 × t + (1 - a ) ln(0,95) 0,95 × × t  (en dit geeft bij benadering N t  ( ) = 60 000 ×  a × 0,086 1,09 × t - (1 - a ) 0,051 0,95 × × t  )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2022-2-q17",
+      "exam_id": "vwo-wiskunde-a-2022-2",
+      "question_number": 17,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Raaklijn & Helling",
+        "Formule"
+      ],
+      "group_title": "Bonte vliegenvanger",
+      "intro_text": "We willen onderzoeken met welke waarden van a en b dit model zou\nkunnen passen bij de waargenomen trend van de aantallen bonte\nvliegenvangers in de figuur. We zien dat dan het totale aantal vogels\nminimaal moet zijn in 1998.",
+      "question_text": "Onderzoek met behulp van de formule van de afgeleide bij welke\nbeginverdeling van type A en type B het totale aantal vogels minimaal is\nin 1998. Geef de beginverdeling in hele procenten.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Bij 1998 hoort t = 14 , dus er moet gelden N (14) = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe de vergelijking 60 000 ×  a × 0,086 1,09 × 14 - (1 - a ) 0,051 0,95 × × 14  = 0 kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 8(%) van type A en 92(%) van type B",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls gewerkt is met N t  ( ) = 60 000 ×  a × ln(1,09) 1,09 × t + (1 - a ) ln(0,95) 0,95 × × t \nuit vraag 16, hiervoor geen scorepunten in mindering brengen.\nVraag Antwoord Scores\nAfname van de kindersterfte in Mali",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2022-2-q18",
+      "exam_id": "vwo-wiskunde-a-2022-2",
+      "question_number": 18,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Afname van de kindersterfte in Mali",
+      "intro_text": "Een van de landen met de hoogste kindersterfte ter wereld is Mali in\nWest-Afrika. De kindersterfte in een bepaald jaar is gedefinieerd als het\npercentage kinderen van onder de vijf jaar dat in dat jaar komt te\noverlijden. In deze opgave wordt met ‘kinderen’ steeds ‘kinderen onder de\nvijf jaar’ bedoeld.\nIn 1900 waren er wereldwijd naar schatting 33,1 miljoen kinderen, van wie\ner zo’n 12 miljoen in dat jaar kwamen te overlijden. In 2007 was het aantal\nkinderen met 380% gestegen ten opzichte van 1900, terwijl er in dat jaar\n2,8 miljoen minder kinderen kwamen te overlijden dan in 1900.",
+      "question_text": "Bereken hoeveel keer zo klein de kindersterfte in 2007 was als in 1900.\nGeef je antwoord als geheel getal.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "In 1900 was de kindersterfte 12 100 (= 36,2…)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In 2007 waren er 4,8 33,1 × ( = 158,88 ) (miljoen kinderen)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "× (= 5,7…)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De kindersterfte was in 2007 dus 36,2... 5,7... = 6 keer zo klein (of 1/6 keer zo groot)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "33,1×\nIn 2007 was de kindersterfte 12 - 2,8 100\n158,88",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2022-2-q19",
+      "exam_id": "vwo-wiskunde-a-2022-2",
+      "question_number": 19,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Herleiden"
+      ],
+      "group_title": "Afname van de kindersterfte in Mali",
+      "intro_text": "In Mali nam het aantal kinderen in de periode 1960-2015 flink toe. We\ngebruiken hiervoor het volgende model:\nK = 240 900 e × 0,0203 t (formule 1)\nHierin is K het aantal kinderen in Mali en t de tijd in jaren met t = 0 op\n31 december 1960. Het aantal kinderen wordt net als de kindersterfte aan\nhet einde van ieder jaar bepaald.",
+      "question_text": "Bereken, zonder waarden voor K uit te rekenen, het percentage waarmee\nhet aantal kinderen in Mali volgens formule 1 iedere 10 jaar toeneemt.\nGeef je antwoord in één decimaal.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De groeifactor per jaar is e 0,0203 = 1,0205...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De groeifactor per 10 jaar is dus 1,0205... 10 = 1,2250...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 22,5(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n240 900 e × 0,0203 ( ×+ t 10)\n- × (1p)\n240 900 e × 0,0203 t\n- Herleiden geeft e 0,203 = 1,2250... (1p)\n- Het antwoord: 22,5(%) (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2022-2-q20",
+      "exam_id": "vwo-wiskunde-a-2022-2",
+      "question_number": 20,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Lineair"
+      ],
+      "group_title": "Afname van de kindersterfte in Mali",
+      "intro_text": "Het aantal kinderen S dat jaarlijks in Mali komt te overlijden kun je\nberekenen door het totale aantal kinderen in Mali te vermenigvuldigen met\nhet deel van de kinderen dat komt te overlijden. Er geldt dus:\nS = 0,01 × P K × (formule 2)\nHierin is P het percentage kinderen dat jaarlijks komt te overlijden.\nIn 1960 was de kindersterfte in Mali 41,2%. In 2015 was dit percentage\ngedaald tot 11,4%. Neem aan dat de afname van dit percentage P in de\nperiode 1960-2015 lineair is verlopen.\nFormule 2 kan met behulp van deze gegevens worden herleid tot:\nS = (99 251 1305 - t × ) e 0,0203 t (formule 3)\nIn deze formule is S het aantal kinderen in Mali dat overlijdt in het jaar t,\nmet t de tijd in jaren en t = 0 op 31 december 1960.",
+      "question_text": "Leid formule 3 uit de gegevens af.\nfiguur",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2022-2/fig-p17-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voor P, het percentage kinderen dat sterft, geldt P = at + b met b = 41,2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "a = =- 0,54...)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "S = 0,01 ( 0,54... ×- ×+ t 41,2) 240 900 e × × 0,0203 t herleiden tot S = (99 251 1305 ) e - t × 0,0203 t",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een afleiding als:\n11,4 - 41,2 (\n2015 1960 -\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2022-2-q21",
+      "exam_id": "vwo-wiskunde-a-2022-2",
+      "question_number": 21,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Grafiek tekenen",
+        "Tekenen & Construeren",
+        "Raaklijn & Helling"
+      ],
+      "group_title": "Afname van de kindersterfte in Mali",
+      "intro_text": "In de figuur zie je de grafiek van S. In de grafiek is te zien dat het aantal\nkinderen dat jaarlijks in Mali overlijdt na 1960, dus vanaf t = 0 , eerst\ntoenam en pas later begon af te nemen.",
+      "question_text": "Stel de formule op van de afgeleide S' en toon met behulp van deze\nafgeleide aan dat volgens dit model de afname van het aantal kinderen\ndat jaarlijks in Mali overlijdt na 1990 steeds sneller gaat.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "S' = - 1305 e × 0,0203 t + 0,0203 (99 251 1305 ) e × - t × 0,0203 t (of een gelijkwaardige uitdrukking)",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Een schets van de grafiek van S'",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Na t = 30 (na 1990) ligt de grafiek van S' altijd onder de t-as en is de waarde van S' steeds meer negatief (dus de afname van de kindersterfte S gaat steeds sneller)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een redenering als:\nof\n- S' = (709,7953 - 26,4915 ) e t × 0,0203 t (of een gelijkwaardige uitdrukking) (2p)\n- Bij t = 30 is 709,7953 26,4915t - negatief (1p)\n- Voor alle t  30 (na 1990) is 709,7953 26,4915t - steeds meer negatief\nen e 0,0203 t is altijd positief, dus de waarde van S' wordt steeds meer\nnegatief (dus de afname van de kindersterfte S gaat steeds sneller) 1\nOpmerkingen\n- Voor het eerste antwoordelement mag voor een niet volledig juist\nantwoord 1 scorepunt worden toegekend.\n- Als de product- en/of kettingregel niet is gebruikt, voor deze vraag\nmaximaal 2 scorepunten toekennen.\nVraag Antwoord Scores\nRondetijden",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2022-2-q22",
+      "exam_id": "vwo-wiskunde-a-2022-2",
+      "question_number": 22,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Straling & Kernfysica",
+        "Formule",
+        "Vergelijking"
+      ],
+      "group_title": "Rondetijden",
+      "intro_text": "Bij het langebaanschaatsen spelen rondetijden een belangrijke rol. Bij\nkorte afstanden, zoals de 500 meter, gaat het erom zo snel mogelijk na de\nstart een zo hoog mogelijke snelheid te krijgen en daarna die snelheid zo\nlang mogelijk vast te houden. Op middellange afstanden zoals de\n3000 meter werkt dat echter niet, omdat de schaatser dan ruim voor de\nfinish al zo vermoeid raakt dat hij haast niet meer vooruitkomt.\nVeel schaatsers proberen op de middellange afstanden hun race zó in te\ndelen dat ze elke ronde iets langzamer rijden dan de ronde ervoor, zodat\nze niet voor het eind van de wedstrijd instorten. De toename van de\nrondetijden wordt verval genoemd. Een schaatser die bijvoorbeeld eerst\neen ronde in 36 seconden aflegt en daarna in 39 seconden, heeft een\nverval van 3 seconden.\nAmateurschaatser Piet Versnel is aan het trainen om de 3000 meter in\nminder dan 5 minuten af te leggen. De 3000 meter bestaat uit een eerste\ndeel van 200 meter en daarna nog zeven volledige ronden van elk 400\nmeter.\nDe tijd over de eerste 200 meter van Piet is na enkele maanden trainen\ngelijk aan 23,3 seconden. Piet weet dat hij 65% langer doet over de\neerste volledige ronde dan over de eerste 200 meter.\nHij wil de 3000 meter zó rijden dat zijn verval gedurende de 7 volledige\nronden elke ronde constant is.",
+      "question_text": "Onderzoek hoe groot het verval van Piet Versnel maximaal mag zijn om\nde 3000 meter in minder dan 5 minuten af te leggen. Geef je antwoord in\nseconden en in twee decimalen.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2022-2/fig-p18-02.png",
+        "/exam-assets/vwo-wiskunde-a-2022-2/fig-p18-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De 7 volledige ronden moeten worden afgelegd in minder dan (300 - 23,3 =) 276,7 (s)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De tijd van de eerste volledige ronde is 1,65 23,3 × = 38,445 (s)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De rondetijden van de overige 6 volledige ronden zijn 38,445 +, v 38,445 + 2v , 38,445 + 3v ,…,38,445 + 6v (met v het verval)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De totale tijd van de 7 volledige ronden is dus 269,115 + 21v",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe de vergelijking 269,115 + 21 v = 276,7 kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 0,36 (s)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van juiste uitwerkingen zijn:\nof\n- De 7 volledige ronden moeten worden afgelegd in minder dan\n(300 - 23,3 =) 276,7 (s) 1\n- De tijd van de eerste volledige ronde is 1,65 23,3 × = 38,445 (s) (1p)\n- Het inzicht dat vanwege het lineaire karakter de eerste en de laatste\nvolledige ronde evenveel van de gemiddelde rondetijd verschillen 1\n- De gemiddelde rondetijd is ( 276,7:7 =) 39,52… (s) (1p)\n- De gemiddelde rondetijd is de tijd van de vierde volledige ronde, dus\n39,52... = 38,445 + 3v (met v het verval) 1\n- Het antwoord: 0,36 (s) (1p)\nof\n- De 7 volledige ronden moeten worden afgelegd in minder dan\n(300 - 23,3 =) 276,7 (s) 1\n- De tijd van de eerste volledige ronde is 1,65 23,3 × = 38,445 (s) (1p)\n- Een formule voor de tijd T van de ne volledige ronde is n\nT n = 38,445 + v n ( - 1) (met v het verval) 1\n7\n- De vergelijking  T k = 276,7 moet worden opgelost (1p)\nk = 1\n- Beschrijven hoe deze vergelijking kan worden opgelost (1p)\n- Het antwoord: 0,36 (s) (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": null
+}

@@ -1,0 +1,987 @@
+{
+  "id": "vwo-wiskunde-c-2018-2",
+  "subject": "Wiskunde C",
+  "year": 2018,
+  "period": 2,
+  "title": "VWO Wiskunde C 2018 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 0.5,
+  "max_points": 75,
+  "source_url": "https://www.examenblad.nl/2018/vwo/vakken/exacte-vakken/wiskunde-c-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-c-2018-2-q01",
+      "exam_id": "vwo-wiskunde-c-2018-2",
+      "question_number": 1,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Gemiddelde",
+        "Procent"
+      ],
+      "group_title": "Rijksmuseum",
+      "intro_text": "Op 13 april 2013 heropende foto\nhet Amsterdamse Rijksmuseum\n(zie de foto), na een verbouwing\nvan tien jaar. Het museum doet er\nsindsdien veel aan om publiciteit te\ngenereren: er zijn grote exposities\nin de tuinen en er worden grote\naanwinsten verworven.\nOok online timmert het museum\naan de weg. Zo is het gedeelte van\nde website van het museum waar je je eigen collectie kunt samenstellen\nongekend populair.\nHet aantal bezoeken aan de website nam van 2 861 948 in 2012 toe tot\n6 091 312 in 2013. Daarnaast nam het gemiddelde aantal pagina’s dat per\nbezoek opgevraagd werd toe van 5,62 tot 7,35.",
+      "question_text": "Bereken met hoeveel procent het totale aantal opgevraagde pagina’s in\n2013 is toegenomen ten opzichte van 2012. Rond je antwoord af op\ngehele procenten.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2018-2/fig-p02-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "In 2012 werden er 2 861948 5,62 ⋅ (= 16 084 148) pagina’s bezocht en in 2013 werden er 6 091312 7,35 ⋅ (= 44 771 143) pagina’s bezocht",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "×",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 178 (%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "44 771143 16 084148 100 (%) −\n16 084148",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2018-2-q02",
+      "exam_id": "vwo-wiskunde-c-2018-2",
+      "question_number": 2,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Gemiddelde"
+      ],
+      "group_title": "Rijksmuseum",
+      "intro_text": "Het aantal bezoeken aan de website nam dus toe van 2 861 948 in 2012\ntot 6 091 312 in 2013. De totale verblijfsduur in 2012 van al die bezoeken\nsamen was 15 025 248 minuten. De totale verblijfsduur in 2013 was\n3,75 keer zo groot als de totale verblijfsduur in 2012.",
+      "question_text": "Bereken hoeveel de gemiddelde verblijfsduur per bezoek in 2013 langer\nwas dan in 2012. Rond je antwoord af op gehele minuten.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De gemiddelde verblijfsduur per bezoek in 2012 was 15 025 248 2 861948 = 5,25...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gemiddelde verblijfsduur per bezoek in 2013 was 15 025 248 3,75 ⋅ = 9,25...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het gevraagde antwoord is (9,25... − 5,25 … =) 4 (minuten)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "6091312",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2018-2-q03",
+      "exam_id": "vwo-wiskunde-c-2018-2",
+      "question_number": 3,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Rijksmuseum",
+      "intro_text": "Enige tijd later bracht het Rijksmuseum een publicatie uit over de\neconomische waarde van het Rijksmuseum. Daarin werd beschreven wat\n(direct of indirect) de bijdrage van een Rijksmuseumbezoeker aan het\nNederlandse bruto binnenlands product (BBP) is. Er werd toen nog\nuitgegaan van 1,5 miljoen bezoekers aan het museum in 2013.\nAls er meer dan 1,5 miljoen Rijksmuseumbezoekers zijn, dan levert elke\nRijksmuseumbezoeker boven die 1,5 miljoen, direct of indirect, een\nbijdrage van € 110 aan het BBP. In formulevorm: B = 110 ( × x - 1,5) , met B\nde bijdrage aan het BBP in miljoenen euro’s en x het aantal bezoekers\nvan het museum in miljoenen (met x  1,5 ).",
+      "question_text": "Bereken bij hoeveel bezoekers de bijdrage aan het BBP € 200 miljoen is.\nRond je antwoord af op tienduizenden bezoekers.\nOnder het Rijksmuseum loopt een onderdoorgang, die veelvuldig door\nvoetgangers en fietsers gebruikt wordt. Amsterdammers vreesden dat, na\nde heropening, de onderdoorgang voor fietsers verboden zou worden,\nomdat zich hierin ook de ingangen van het museum bevinden en het dan\nte druk zou kunnen gaan worden.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vergelijking 110 ( ⋅ x − 1,5) = 200 moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "x = 3,31...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus bij 3 320 000 (of 3,32 miljoen) (bezoekers)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2018-2-q04",
+      "exam_id": "vwo-wiskunde-c-2018-2",
+      "question_number": 4,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Berekenen"
+      ],
+      "group_title": "Rijksmuseum",
+      "intro_text": "Vóór de heropening is dan ook onderzoek gedaan naar het aantal\nvoetgangers dat zich tegelijkertijd zou gaan ophouden in de\nonderdoorgang. Hierbij was vooral het aantal voetgangers tijdens de\npiekuren op drukke dagen van belang. Uitgaande van het aantal van\n2 miljoen jaarlijkse museumbezoekers, andere passanten én rekening\nhoudend met enkele aannames die onder de tabel staan, kan de tabel\nworden ingevuld. Deze tabel staat ook op de uitwerkbijlage.\ntabel\ntotaal aantal voetgangers (museumbezoekers en passanten samen)\nAantal per dag gemiddeld piekuur minuut in minuut in\nuur een een\nOp een… gemiddeld piekuur\nuur\nrustige dag\ngemiddelde dag 15 100\ndrukke dag\n- Op een drukke dag zijn er driemaal zoveel voetgangers als op een\ngemiddelde dag; op een rustige dag is dat 1/3e deel van het aantal\nvoetgangers op een gemiddelde dag.\n- In een gemiddeld uur loopt er 1/10e deel van het dagelijks aantal\nvoetgangers, tijdens een piekuur loopt er 1/5e deel van het dagelijkse\naantal.\n- Elke minuut loopt er 1/60e deel van het aantal dat er in een uur loopt.\nOm een beeld te krijgen van de drukte wordt uit de voorgaande cijfers de\nvoetgangersdichtheid k berekend, het aantal voetgangers per vierkante\nmeter:\naantal voetgangers per minuut\nk =\n60 loopsnelheid   breedte van het voetpad\nHierin is de loopsnelheid in m/s en de breedte van het voetpad in m.\nDe gemiddelde loopsnelheid is 0,75 m/s. De beschikbare breedte van de\nvoetpaden in de onderdoorgang is 6 meter. Als de voetgangersdichtheid\nboven de 0,71 komt, is er sprake van onacceptabele drukte.",
+      "question_text": "Ga met een berekening na of de voetgangersdichtheid op het drukste\nmoment, een minuut tijdens een piekuur op een drukke dag, onder de\n0,71 blijft. Je kunt hierbij gebruikmaken van de tabel op de uitwerkbijlage.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2018-2/fig-p03-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2018-2/worksheet-q04.png",
+      "rubric": [
+        {
+          "criterion": "Het aantal voetgangers per dag op een drukke dag is 45 300",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het aantal voetgangers in een piekuur op een drukke dag is 9060",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het aantal voetgangers in een minuut tijdens een piekuur op een drukke dag is 151",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "k = ( = ) 0,5... ( < 0,71 ) (dus het blijft onder de 0,71)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "151\n60 0,75 6 × ×\nVraag Antwoord Scores\nCupcakes",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2018-2-q05",
+      "exam_id": "vwo-wiskunde-c-2018-2",
+      "question_number": 5,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Cupcakes",
+      "intro_text": "Carmen gaat cupcakes (zie foto 1) bakken. foto 1\nZij gebruikt daarvoor de onderstaande ingrediënten:\nVoor 12 vanille cupcakes\n- 180 gram boter\n- 135 gram suiker\n- 8 gram vanillesuiker\n- 4 eieren\n- 180 gram zelfrijzend bakmeel\n- snufje zout\nCarmen heeft 300 gram suiker in huis en van alle andere ingrediënten\nheeft ze ruim voldoende. Ze wil zo veel mogelijk cupcakes bakken.",
+      "question_text": "Bereken hoeveel cupcakes Carmen maximaal kan bakken.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2018-2/fig-p04-01.png",
+        "/exam-assets/vwo-wiskunde-c-2018-2/fig-p04-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "300 gram suiker is 300 135 (of 2,22…) keer het recept",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dat zijn dus maximaal 300 135 12 ⋅ (of 2,22... 12 ⋅ ) cupcakes",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "135 12 300 ⋅ = 26,6... (of 2,22... 12 ⋅ = 26,6... ), dus ze kan maximaal 26 cupcakes bakken",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- 135 gram suiker voor 12 cupcakes, dus 135 = 11,25 gram per cupcake (1p)\n12\n- Met 300 gram suiker kun je dan 300 11,25 cupcakes maken (1p)\n- 300 = 26,6... dus ze kan maximaal 26 cupcakes bakken (1p)\n11,25",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2018-2-q06",
+      "exam_id": "vwo-wiskunde-c-2018-2",
+      "question_number": 6,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Exponentieel"
+      ],
+      "group_title": "Cupcakes",
+      "intro_text": "Volgens het recept moeten de cupcakes 20 minuten gebakken worden op\neen temperatuur van 175 C . Carmen weet dat cupcakes gaar zijn als de\nkerntemperatuur van de cupcakes 95 C is.\nCarmen veronderstelt daarom dat de kerntemperatuur van cupcakes in\n20 minuten van kamertemperatuur (20 C) stijgt naar 95 C. Als deze\ntoename exponentieel verloopt, dan hoort daar de volgende formule bij:\nK = 20 1,081t × , met K de kerntemperatuur en t de tijd in minuten.\nHierbij is t = 0 het tijdstip waarop de cupcakes de oven ingaan.\nDe groeifactor 1,081 in de formule is afgerond op drie decimalen.",
+      "question_text": "Bereken de waarde van deze groeifactor in vijf decimalen nauwkeurig.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De groeifactor per 20 minuten is 95 ( 4,75)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De groeifactor per minuut is  ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 1,08102",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "20 =\n  1  \n 95   20 \n 20 ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2018-2-q07",
+      "exam_id": "vwo-wiskunde-c-2018-2",
+      "question_number": 7,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Lineair"
+      ],
+      "group_title": "Cupcakes",
+      "intro_text": "Carmen vraagt zich af of ze ook had kunnen aannemen dat de\nkerntemperatuur lineair stijgt. Ze wil onderzoeken welk model het beste\npast: het lineaire of het eerder gebruikte exponentiële model. Daartoe\nmeet Carmen na 12 minuten de kerntemperatuur van haar cupcakes.\nDeze blijkt 52 °C te zijn.",
+      "question_text": "Onderzoek of het lineaire of het exponentiële model het beste past bij\ndeze waarneming.\nHet Amerikaanse bedrijf Tasty Layers heeft zich gespecialiseerd in het\nmaken van heel hoge en grote torens van cupcakes. Voor grote feesten en\nbruiloften maakt Tasty Layers bouwwerken met daarop honderden\ncupcakes.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De temperatuurstoename per minuut is 3,75 (oC)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De kerntemperatuur zal met een lineaire toename na 12 minuten gelijk zijn aan 20 12 3,75 + ⋅ = 65 (oC)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Volgens het exponentiële model is de kerntemperatuur na 12 minuten gelijk aan 50,9… (oC)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het exponentiële model past dus beter bij de waarneming",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2018-2-q08",
+      "exam_id": "vwo-wiskunde-c-2018-2",
+      "question_number": 8,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Cupcakes",
+      "intro_text": "Op foto 2 zie je een voorbeeld van zo’n foto 2\nbouwwerk. De toren op foto 2 heeft 9 lagen.\nOm uit te rekenen hoeveel cupcakes er (ongeveer) op\ndeze toren staan gebruiken we het volgende model:\n A = 1,4 × A\nn n - 1\n\n A = 6\n1\nIn deze formule is A een benadering van het aantal\nn\ncupcakes op de n laag, met e n = voor de bovenste 1\nlaag.\nOmdat er natuurlijk op iedere laag een geheel aantal cupcakes staat,\nmoeten we de waarden van A op de gebruikelijke manier op helen\nn\nafronden. Omdat A = 8,4 komen er 8 cupcakes op de tweede laag, en\n2\nomdat A = 1,4 8,4 × = 11,76 komen er dus 12 cupcakes op de derde laag.\n3\nEnzovoort.\nZo krijg je voor de bovenste vijf lagen 6, 8, 12, 16 en 23 cupcakes, dus in\ntotaal 65 cupcakes.\nIn werkelijkheid staan er 300 cupcakes op de toren.",
+      "question_text": "Bereken hoeveel cupcakes het model afwijkt van de werkelijkheid.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2018-2/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Beschrijven hoe de waarden voor A , 6 A , 7 A en 8 A gevonden kunnen 9 worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De waarden voor A , 6 A , 7 A en 8 A zijn na afronden respectievelijk 32, 9 45, 63 en 89",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Het totaal aantal cupcakes is dus 294, dus het model wijkt 6 cupcakes af",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nIn het tweede scorebolletje voor elke foute of ontbrekende waarde een\nscorepunt in mindering brengen tot een maximum van twee scorepunten.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2018-2-q09",
+      "exam_id": "vwo-wiskunde-c-2018-2",
+      "question_number": 9,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Cupcakes",
+      "intro_text": "Voor een groot bedrijfsfeest krijgt Tasty Layers de opdracht een\ncupcaketoren te maken met daarop 1000 cupcakes. Het bedrijf gebruikt\nvoor deze opdracht een toren met op de bovenste laag 6 cupcakes en op\nelke volgende laag 18 cupcakes meer. We nemen weer n = voor de 1\nbovenste laag.",
+      "question_text": "Stel een formule op voor het aantal cupcakes op de n laag en bereken e\ndaarmee vanaf welke laag er meer dan 160 cupcakes op een laag staan.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(Het aantal cupcakes A op de ne laag is) n A n = A − n 1 + 18 met A = 1 6 (met n = de bovenste laag) 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe het aantal cupcakes op de ne laag berekend kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "A = 9 150 en A 10 = 168",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: vanaf de 10e (laag)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- (Het aantal cupcakes A op de ne laag is) n A n = 6 18( + n − 1) (of een\ngelijkwaardige uitdrukking) (met n = de bovenste laag) 1 1\n- Beschrijven hoe de vergelijking 6 18( + n − 1) = 160 opgelost kan worden (1p)\n- n = 9,5... (1p)\n- Het antwoord: vanaf de 10e (laag) (1p)\nVraag Antwoord Scores\nDaling nieuwe eerstejaars pabo’s",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2018-2-q10",
+      "exam_id": "vwo-wiskunde-c-2018-2",
+      "question_number": 10,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Procent"
+      ],
+      "group_title": "Daling nieuwe eerstejaars pabo’s",
+      "intro_text": "De onderstaande tekst is gebaseerd op een artikel van februari 2016 uit\nhet Onderwijsblad van de Algemene Onderwijsbond.\nDe pabo’s krijgen gemiddeld een derde minder nieuwe eerstejaars\nbinnen. Schrijnend is de situatie bij de Haagse Hogeschool waar, volgens\nde cijfers van Vereniging Hogescholen, de instroom keldert met 58%.\nHet Onderwijsblad voorspelde al een flinke duikeling bij de pabo’s door de\nvele toelatingstoetsen. Uiteindelijk noteren de pabo’s 1820 nieuwe\neerstejaars minder, een daling van 32 procent.\nMinister Jet Bussemaker is niet verrast. Zij wijt de daling aan de\nafschaffing van de studiebeurs en de strengere eisen op de pabo’s.\nHet artikel spreekt van een daling van 32% nieuwe eerstejaars in 2015\nten opzichte van het jaar ervoor.",
+      "question_text": "Bereken het aantal nieuwe eerstejaars in 2014. Rond je antwoord af op\ntientallen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2018-2/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "1820 staat gelijk aan een afname van 32%",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het aantal nieuwe eerstejaars in het jaar ervoor is 1820",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (1820 5687,5 , dus) 5690 (eerstejaars)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "0,32\n0,32 =",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2018-2-q11",
+      "exam_id": "vwo-wiskunde-c-2018-2",
+      "question_number": 11,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Combinatie"
+      ],
+      "group_title": "Daling nieuwe eerstejaars pabo’s",
+      "intro_text": "We kijken nu naar de laatste zin van het artikel.\nHiervoor introduceren we de volgende afkortingen:\nD: daling van het aantal nieuwe eerstejaars\nA: afschaffing van de studiebeurs\nS: strengere eisen op de pabo’s\nStel nu dat minister Bussemaker met het woordje ‘en’ bedoelt dat de\nafschaffing van de studiebeurs in combinatie met de strengere eisen op\nde pabo’s zorgt voor een daling van het aantal nieuwe eerstejaars.",
+      "question_text": "Schrijf dan de uitspraak van minister Bussemaker met behulp van\nlogische symbolen en bovenstaande afkortingen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het antwoord: ( A ∧ S ) ⇒ D",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Het antwoord: ( A ∧ S ) ⇒ D\nOpmerkingen\n− Voor deze vraag uitsluitend 0 of 2 scorepunten toekennen.\n− Als de haakjes in het antwoord ontbreken, hiervoor geen scorepunten in\nmindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2018-2-q12",
+      "exam_id": "vwo-wiskunde-c-2018-2",
+      "question_number": 12,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Argumentatie & Redeneren",
+        "Bewering"
+      ],
+      "group_title": "Daling nieuwe eerstejaars pabo’s",
+      "intro_text": "Naar aanleiding van de uitspraak van minister Bussemaker vermoedde\nmen op sommige pabo’s dat het volgende zou gaan gelden: ( A  D )  V\nHierin betekent de afkorting V: het collegegeld wordt verlaagd.",
+      "question_text": "Vertaal de bewering ( A  D )  V in een gewone zin.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "A ⇒ D vertalen in een zin als “Afschaffing van de studiebeurs zorgt voor een daling (van het aantal nieuwe eerstejaars).”",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( A ⇒ D ) ⇒ V vertalen in een zin als “Als afschaffing van de studiebeurs zorgt voor een daling (van het aantal nieuwe eerstejaars) dan wordt het collegegeld verlaagd.”",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2018-2-q13",
+      "exam_id": "vwo-wiskunde-c-2018-2",
+      "question_number": 13,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [],
+      "group_title": "Daling nieuwe eerstejaars pabo’s",
+      "intro_text": "Bij sommige pabo’s krijgen studenten aan het begin van hun eerste jaar\neen rekentoets. Bij een onvoldoende worden ze in de loop van het eerste\njaar bijgespijkerd en krijgen ze voor de zomer een nieuwe rekentoets. Als\nze hier niet voor slagen, mogen ze niet door naar het tweede jaar.\nWe introduceren weer afkortingen:\nR: slagen voor rekentoets\nO: overgaan naar tweede jaar",
+      "question_text": "Onderzoek of R  O volgt uit de tekst hierboven.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Als ze wel slagen, hoeft dat nog niet te betekenen dat ze ook naar het tweede jaar mogen",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Dus R ⇒ O volgt niet uit de tekst",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores\nVerdwenen piramide?",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2018-2-q14",
+      "exam_id": "vwo-wiskunde-c-2018-2",
+      "question_number": 14,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Ruimtemeetkunde & Vectoren"
+      ],
+      "group_title": "Verdwenen piramide?",
+      "intro_text": "Op foto 1 zie je de piramide van het Louvre, die fungeert als ingang voor\nhet museum. Het is een regelmatige vierzijdige piramide met zijvlakken\ndie bestaan uit ruitvormige en driehoekige glazen panelen.\nfoto 1\nSommige mensen beweren dat er in totaal 666 glazen panelen in de\nwanden verwerkt zijn. Dit is echter niet juist. De drie zijvlakken zonder\ningang hebben aan de onderkant elk 18 driehoekige panelen en\ndaarboven 17 rijen ruitvormige panelen. De onderste van deze 17 rijen\nheeft 17 ruitvormige panelen en de rijen daarboven hebben telkens één\npaneel minder.\nHet vierde zijvlak is op dezelfde manier opgebouwd, maar het heeft\n2 driehoekige en 9 ruitvormige panelen minder doordat daar een opening\nis voor de ingang.\nVoor de som van de getallen 1 tot en met n geldt de volgende formule:\nsom = 1 n + n )\n2 (1",
+      "question_text": "Bereken het totale aantal glazen panelen in de wanden van de piramide.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2018-2/fig-p07-01.png",
+        "/exam-assets/vwo-wiskunde-c-2018-2/fig-p07-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een zijvlak zonder ingang heeft 18 17 16 + + + ... 1 + panelen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit zijn 1 2 18 (1 18) ⋅ ⋅ + = 171 panelen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In totaal zijn er 171 4 11 ⋅− = 673 panelen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Een zijvlak zonder ingang heeft 17+16+15+…+1 ruitvormige panelen (1p)\n- Dit zijn 1 2 17 (1 17) ⋅ ⋅ + = 153 ruitvormige panelen (1p)\n- Er zijn 4 153 ⋅ − 9 = 603 ruitvormige panelen, en 4 18 ⋅ − 2 = 70\ndriehoekige panelen dus 603 + 70 = 673 panelen in totaal 1\nOpmerking\nAls de som van de getallen 1 tot en met 17 respectievelijk 18 is berekend\ndoor deze getallen direct bij elkaar op te tellen (dus zonder gebruik te\nmaken van de gegeven formule), hiervoor geen scorepunten in mindering\nbrengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2018-2-q15",
+      "exam_id": "vwo-wiskunde-c-2018-2",
+      "question_number": 15,
+      "subject": "Wiskunde C",
+      "topic": "Vorm & Ruimte (Perspectief & Symmetrie)",
+      "subtopics": [
+        "Ruimtemeetkunde & Vectoren",
+        "Schaal"
+      ],
+      "group_title": "Verdwenen piramide?",
+      "intro_text": "In juni 2016 liet de Franse kunstenaar JR het voorste zijvlak van de\npiramide beplakken met een reusachtige foto van het gebouw dat zich\nachter de piramide bevindt. Zie foto’s 2 en 3.\nfoto 2\nfoto 3\nPrecies vanaf de plek waar foto 3 is gemaakt, leek het net alsof de\npiramide verdwenen was. De maker van foto 4 stond niet precies op deze\nplek, want de foto op de piramide sluit niet precies aan bij het gebouw\ndaarachter.\nfoto 4",
+      "question_text": "Leg met behulp van een schets van het zijaanzicht van de situatie uit of\nde maker van foto 4 dichter bij de piramide stond dan de maker van foto 3\nof juist verder weg.\nAls het voorste zijvlak van de piramide verticaal was geweest, had de\nkunstenaar de foto van het gebouw gewoon vergroot op die verticale\nwand kunnen plakken. Omdat het voorste zijvlak van de piramide schuin\nis, moest hij de foto bewerken om het juiste effect te krijgen. Om hiervan\neen indruk te krijgen is in figuur 1 een vereenvoudigde situatie\nweergegeven. De vierhoek ABCD op de piramide wordt door het oog\nwaargenomen als de verticaal staande rechthoek ABC'D' .",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2018-2/fig-p08-01.png",
+        "/exam-assets/vwo-wiskunde-c-2018-2/fig-p08-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het schetsen van een zijaanzicht van de situatie",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "De maker van foto 4 (B) stond dichter bij de piramide dan de maker van foto 3 (A)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nDe schets hoeft niet op schaal te zijn.\nVoorbeeld van een schets:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2018-2-q16",
+      "exam_id": "vwo-wiskunde-c-2018-2",
+      "question_number": 16,
+      "subject": "Wiskunde C",
+      "topic": "Vorm & Ruimte (Perspectief & Symmetrie)",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Berekenen",
+        "Verklaren & Uitleggen",
+        "Ruimtemeetkunde & Vectoren"
+      ],
+      "group_title": "Verdwenen piramide?",
+      "intro_text": "figuur 1\npiramide 130\n325\nC\nC'\nD D'\nO\n165\nB\n55\nA\nHet oog bevindt zich op 165 cm hoogte in punt O. Het vlak door O, C, D,\nC' en D' is horizontaal. In figuur 2 is dit vlak apart getekend met daarin\naangegeven de maten in cm.\nfiguur 2\n130 325\nC\nC'\n55 O\nD'\nD\nOp de uitwerkbijlage is een begin gemaakt met de tekening van vierhoek\nABCD op schaal 1:20.",
+      "question_text": "Maak de tekening op de uitwerkbijlage af. Licht je antwoord toe met\nberekeningen.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2018-2/fig-p09-02.png",
+        "/exam-assets/vwo-wiskunde-c-2018-2/fig-p09-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2018-2/worksheet-q16.png",
+      "rubric": [
+        {
+          "criterion": "De hoogte van (het trapezium) ABCD is h = 130 2 + 165 2 = 210,... (cm)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Driehoek OCD is gelijkvormig met driehoek OC'D' (met O is het oog)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "= 1,4",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "CD = 1,4 ⋅ C'D' = 1,4 55 ⋅ = 77 (cm)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een tekening van het gelijkbenige trapezium ABCD met hoogte (ongeveer) 105 mm en CD (ongeveer) 39 mm",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "De vergrotingsfactor is 325 130 +\n325\nVraag Antwoord Scores\nHet nieuwe vliegen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2018-2-q17",
+      "exam_id": "vwo-wiskunde-c-2018-2",
+      "question_number": 17,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Lineair"
+      ],
+      "group_title": "Het nieuwe vliegen",
+      "intro_text": "Vliegtuigen stoten veel vervuilend CO2 uit. Daarom moet de luchtvaart\neen belangrijke bijdrage leveren aan de vermindering van de CO2-uitstoot.\nDe CO2-uitstoot van vliegtuigen wordt gemeten in gram CO2 per\nzogeheten vliegtuigkilometer. Een vliegtuigkilometer is een afgelegde\nkilometer door een vliegtuigpassagier.\nIn figuur 1 zie je vanaf het jaar 1970 de jaarlijkse gemiddelde CO2-uitstoot\nper vliegtuigkilometer.\nfiguur 1\n450\njaarlijkse gemiddelde\nCO2-uitstoot in gram 400\nper vliegtuigkilometer\n350\n300\n250\n200\n150\n100\n50\n0\n1970 1980 1990 2000 2010 2020 2030 2040 2050 2060\njaar\nIn figuur 1 is te zien dat de jaarlijkse gemiddelde CO2-uitstoot per\nvliegtuigkilometer sinds 1970 sterk daalt.\nIn de periode van 1980 tot 2010 is de jaarlijkse gemiddelde CO2-uitstoot\nper vliegtuigkilometer vrijwel lineair gedaald van 250 tot 135 gram.\nNeem aan dat deze lineaire daling zich zo voortzet.",
+      "question_text": "Bereken in welk jaar de jaarlijkse gemiddelde CO2-uitstoot per\nvliegtuigkilometer dan voor het eerst onder de 50 gram zal komen.\nHet is niet waarschijnlijk dat de uitstoot lineair zal blijven dalen. Een\nrealistischer model gaat uit van een daling die telkens minder sterk wordt\ntot een zekere grenswaarde is bereikt. Hiervoor geldt de formule:\nC = 40 + a b × t",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2018-2/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "= 3,83  gram per jaar",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dalen tot 50 gram kost nog = 22,1  jaar",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus in het jaar 2033",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "De uitstoot daalt met 250 135 −\n30\n85\n3,83 ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2018-2-q18",
+      "exam_id": "vwo-wiskunde-c-2018-2",
+      "question_number": 18,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Gemiddelde"
+      ],
+      "group_title": "Het nieuwe vliegen",
+      "intro_text": "Hierbij is C de jaarlijkse gemiddelde CO2-uitstoot per vliegtuigkilometer in\ngrammen en t in jaren met t = 0 in 1980.",
+      "question_text": "Bereken de waarden van a en b om dit model in overeenstemming te\nkrijgen met de eerder gegeven waarden in 1980 en 2010. Geef in je\nantwoord a als een geheel getal en b afgerond op drie decimalen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "In 1980 was de uitstoot 250, dus a = 250 − 40 = 210",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In 2010 was de uitstoot 135, dus 135 = 40 + 210 b ⋅ 30",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde waarde van b is 0,974",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2018-2-q19",
+      "exam_id": "vwo-wiskunde-c-2018-2",
+      "question_number": 19,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Gemiddelde",
+        "Procent"
+      ],
+      "group_title": "Het nieuwe vliegen",
+      "intro_text": "In figuur 1 is goed te zien dat de aanvankelijk sterke daling van de\njaren 70 steeds minder werd. Daarom wordt ook wel gerekend met een\nmodel waarin de jaarlijkse gemiddelde CO2-uitstoot per vliegtuigkilometer\nin de periode van 1970 tot 2010 exponentieel is gedaald met 2,7% per jaar.\nDeze daling zal niet het gewenste effect hebben. Het aantal\nvliegtuigkilometers per jaar stijgt exponentieel. Zie figuur 2. En als het\naantal vliegtuigkilometers per jaar blijft stijgen zoals het de afgelopen\ndecennia heeft gedaan, zal de totale jaarlijkse CO2-uitstoot niet dalen\nmaar blijven toenemen.\nfiguur 2\n7000\naantal vliegtuigkilometers\nper jaar wereldwijd\nin miljarden 6000\n5000\n4000\n3000\n2000\n1000\n0\n1945 1955 1965 1975 1985 1995 2005 2015\njaartal\nNeem aan dat het aantal vliegtuigkilometers per jaar exponentieel blijft\ntoenemen zoals in de periode van 1980 tot 2015 in figuur 2 en dat de\njaarlijkse gemiddelde CO2-uitstoot per vliegtuigkilometer blijft dalen met\n2,7% per jaar.",
+      "question_text": "Bereken met hoeveel procent per jaar de totale jaarlijkse CO2-uitstoot dan\nstijgt in de komende jaren. Rond je antwoord af op één decimaal.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2018-2/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "In 1980 1000 miljard vliegtuigkilometers en in 2015 6000 miljard",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het aantal vliegtuigkilometers is gestegen met een factor 6 in 35 jaar",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dat geeft een groeifactor van 6  35 = 1,052...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een afname van 2,7% betekent een groeifactor van 0,973",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De totale uitstoot stijgt met een groeifactor van 0,973 1,052... ⋅ = 1,024...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 2,4 (%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "  1  \nOpmerking\nPer afgelezen punt is een afleesmarge van 100 miljard vliegtuigkilometers\ntoegestaan.\nVraag Antwoord Scores\nSchildpadden",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2018-2-q20",
+      "exam_id": "vwo-wiskunde-c-2018-2",
+      "question_number": 20,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Schildpadden",
+      "intro_text": "Sommige mensen hebben een schildpad als huisdier. Bepaalde soorten\nhouden onder natuurlijke omstandigheden een winterslaap. De eigenaar\nkan ervoor kiezen om zijn schildpad ook in winterslaap te laten gaan,\nomdat hij anders de hele winter extra licht en warmte moet geven aan zijn\nhuisdier. Een schildpad moet een gezond gewicht hebben bij het begin\nvan zijn winterslaap, anders is er een kans dat hij het niet overleeft. Om\nvast te stellen of de schildpad een gezond gewicht heeft, wordt vaak de\nJackson Ratio gebruikt.\nG\nDe Jackson Ratio R wordt berekend met de formule R = .\nL 3\nHierin is G het gewicht van de schildpad in gram en L de lengte van het\nschild van de schildpad in cm.\nVoor de Griekse landschildpad geldt de volgende vuistregel: een\nschildpad kan veilig aan een winterslaap beginnen als zijn Jackson Ratio\ntussen 0,18 en 0,22 ligt.\nJesse heeft een Griekse landschildpad met een schildlengte van 15 cm en\nwil hem een winterslaap laten houden.",
+      "question_text": "Bereken in hele grammen nauwkeurig tussen welke waarden zijn gewicht\ndan mag liggen volgens de vuistregel.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "0,18 < < 0,22",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze ongelijkheid kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: G moet liggen tussen 607 en 743 (of: vanaf 608 tot en met 742) (gram)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "G\n15 3",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2018-2-q21",
+      "exam_id": "vwo-wiskunde-c-2018-2",
+      "question_number": 21,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "Schildpadden",
+      "intro_text": "De lengte van het schild moet recht gemeten worden, bijvoorbeeld door\nde schildpad met ingetrokken kop tussen een schuifmaat te zetten (zie\nfoto 1). Veronderstel dat iemand toch de lengte over het schild heen meet\n(zie foto 2).\nfoto 1 foto 2",
+      "question_text": "Beredeneer of een schildpad door op die manier te meten een grotere of\neen kleinere Jackson Ratio krijgt dan hij in werkelijkheid heeft.\nOp een Engelse website staat het volgende: als je het gewicht meet in\nEngelse ponden (lbs) en de schildlengte in inches, kun je de Jackson\nW\nRatio berekenen met de formule R =× .\nc l 3",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2018-2/fig-p12-01.png",
+        "/exam-assets/vwo-wiskunde-c-2018-2/fig-p12-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De lengte wordt groter (dan bij een correcte meting)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(Het gewicht verandert niet, dus de teller in de formule voor R blijft gelijk en) de noemer wordt groter",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus de schildpad krijgt een kleinere Jackson Ratio (dan hij in werkelijkheid heeft)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2018-2-q22",
+      "exam_id": "vwo-wiskunde-c-2018-2",
+      "question_number": 22,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Schildpadden",
+      "intro_text": "Hierin is W het gewicht in Engelse ponden en l de schildlengte in inches.\n1 Engels pond (lb)  454 gram en 1 inch = 2,54 cm.\nDe Jackson Ratio moet dan ook weer dezelfde waarde opleveren.",
+      "question_text": "Bereken de waarde van c in deze formule. Rond je antwoord af op één\ndecimaal.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "G = W ⋅ 454 en L = ⋅ l 2,54",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "R = herleiden tot R = ⋅ (of R = )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde waarde van c is 27,7",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "W ⋅ 454 454 W 454 W\n( l ⋅ 2,54) 3 2,54 3 l 3 2,54 3 3 l\nof\nEen oplossing met voorbeeldwaarden, zoals\n- G = 675 wordt W = 675 ( 1,48...) = en L = 15 wordt l = 15 ( 5,90...) = (1p)\n454 2,54\n675 1,48...\n- = 0,20 geeft 0,20 = ⋅ c (1p)\n15 3 5,90... 3\n- De gevraagde waarde van c is 27,7 (1p)\nof\n- Als W = en 1 l = , dan geldt R 1 = c (1p)\n454\n- G = 454 en L = 2,54 geeft R = c = (1p)\n2,54 3\n- Het antwoord: 27,7 (1p)\nOpmerking\n2,54 3\nAls de kandidaat gerekend heeft met c = voor deze vraag geen\n454\nscorepunten toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": null
+}

@@ -1,0 +1,989 @@
+{
+  "id": "vwo-wiskunde-a-2024-1",
+  "subject": "Wiskunde A",
+  "year": 2024,
+  "period": 1,
+  "title": "VWO Wiskunde A 2024 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 2.1,
+  "max_points": 77,
+  "source_url": "https://www.examenblad.nl/2024/vwo/vakken/exacte-vakken/wiskunde-a-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-a-2024-1-q01",
+      "exam_id": "vwo-wiskunde-a-2024-1",
+      "question_number": 1,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [],
+      "group_title": "Horen",
+      "intro_text": "Het ene geluid klinkt zachter dan het andere. We zeggen dan dat het\ngeluidsniveau in decibel (dB) lager is. Een spreekstem bijvoorbeeld heeft\neen geluidsniveau van 60 dB en in een discotheek is het geluidsniveau\nongeveer 100 dB.\nSommige geluiden zijn zo zacht dat het menselijk oor ze niet meer kan\nwaarnemen. Deze geluiden zijn zachter dan de zogenoemde\ngehoordrempel. Andere geluiden zijn zo hard dat ze een onverdraagbaar\npijngevoel veroorzaken: ze liggen boven de zogenoemde pijngrens.\nDe hoogte van gehoordrempel en pijngrens hangen niet alleen af van het\ngeluidsniveau maar ook van de toonhoogte van het geluid. De figuur\nhieronder geeft hier informatie over. Langs de verticale as staat het\ngeluidsniveau in dB. Langs de horizontale as staat, met een logaritmische\nschaalverdeling, de toonhoogte; deze wordt uitgedrukt in hertz (Hz).\nfiguur\nIn de figuur kun je zien dat geluid met een toonhoogte van 100 Hz en een\nniveau van 130 dB op de pijngrens ligt en dus erg onaangenaam is voor\nhet menselijk oor.\nIn de figuur kun je ook zien dat er bij een geluidsniveau van 10 dB\ngeluiden met verschillende toonhoogtes zijn die precies op de\ngehoordrempel liggen.",
+      "question_text": "Bepaal met behulp van de figuur welke toonhoogtes hier worden bedoeld.\nBij popconcerten en in discotheken is er vaak een erg hoog\ngeluidsniveau. In een artikel over gehoorschade bij jongeren staan de tips\nen tricks zoals vermeld in onderstaande tekst.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2024-1/fig-p05-01.png",
+        "/exam-assets/vwo-wiskunde-a-2024-1/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "200 (Hz)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "7000 (Hz)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "10 000 (Hz)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2024-1-q02",
+      "exam_id": "vwo-wiskunde-a-2024-1",
+      "question_number": 2,
+      "subject": "Wiskunde A",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen",
+        "Groeifactor"
+      ],
+      "group_title": "Horen",
+      "intro_text": "Tips & Tricks\n- De vuistregel is dat je acht uur lang zonder problemen 80 dB op je\noren kunt hebben. Bij een toename van het geluidsniveau van 3 dB\nhalveert de tijd. Dus: vier uur lang bij 83 dB, twee uur lang bij 86 dB,\nenzovoort.\n- Goede oordoppen kunnen het geluid tijdens een dancefeest of concert\ndempen tot een geluidsniveau van 80 dB. Het geluidsniveau tijdens\nzulke gelegenheden is vaak zo hoog dat een aantal minuten zonder\ndoppen al schade kan opleveren.\nUit bovengenoemde vuistregel volgt het exponentiele verband\nT = 8 × g D - 80 tussen de maximale tijd T in uren die je zonder\ngehoorschade ergens kunt zijn en het geluidsniveau D in dB. De\ngroeifactor g is bij benadering 0,79.",
+      "question_text": "Bereken deze groeifactor in drie decimalen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er geldt: g = 3 0,5",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking opgelost kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde groeifactor is 0,794",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2024-1-q03",
+      "exam_id": "vwo-wiskunde-a-2024-1",
+      "question_number": 3,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Horen",
+      "intro_text": "In een discotheek is het geluidsniveau ongeveer 100 dB. Een verblijf van\neen paar minuten zonder oordoppen kan dan al gehoorschade opleveren.",
+      "question_text": "Bereken met behulp van de formule T = 8 0,79D × - 80 hoeveel gehele\nminuten je maximaal zonder oordoppen in een discotheek met een\ngeluidsniveau van 100 dB aanwezig kunt zijn zonder dat dat\ngehoorschade oplevert.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Invullen van D = 100 levert T =× 8 0,79 100 80 -",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "T =× 8 0,79 20 = 0,071... (uur)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De conclusie: maximaal 4 minuten",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls een kandidaat gerekend heeft met de in de vorige vraag berekende\n1 3\ngroeifactor in drie decimalen of met de groeifactor 0,5 en correct heeft\nafgerond, hiervoor geen scorepunten in mindering brengen.\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 3 moet de derde deelscore • De conclusie: maximaal 4 minuten 1 vervangen worden door: • De conclusie: (maximaal) 4 (minuten) 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2024-1-q04",
+      "exam_id": "vwo-wiskunde-a-2024-1",
+      "question_number": 4,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Optica & Golven"
+      ],
+      "group_title": "Horen",
+      "intro_text": "Door het trillen van de lucht hoor je geluid. Deze trillingen veroorzaken\neen kleine variatie in de luchtdruk. Deze variatie in luchtdruk wordt\ngeluidsdruk p genoemd. Het is mogelijk om de geluidsdruk te meten en\nhiermee het bijbehorende geluidsniveau D vast te stellen. Daarvoor wordt\ngebruikgemaakt van de volgende formule:\nD = 20 log ×  p - 26,02\nIn deze formule is p de geluidsdruk, gemeten in Pa  (micropascal), en D\nweer het geluidsniveau in dB.",
+      "question_text": "Bereken de geluidsdruk die hoort bij een geluid met een geluidsniveau\nvan 70 dB. Geef je antwoord in hele duizendtallen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vergelijking 70 = 20 log ×  p - 26,02 moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking opgelost kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 63 000 (μPa )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2024-1-q05",
+      "exam_id": "vwo-wiskunde-a-2024-1",
+      "question_number": 5,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Argumentatie & Redeneren",
+        "Formule",
+        "Logaritme"
+      ],
+      "group_title": "Horen",
+      "intro_text": "Iemand doet de volgende bewering:\n“Volgens de formule D = 20 log ×  p - 26,02 geldt: wanneer de geluidsdruk\nverdubbelt, neemt het geluidsniveau toe met (ongeveer) 6 dB.”",
+      "question_text": "Toon met behulp van de rekenregels voor logaritmen aan dat deze\nbewering klopt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Bij dubbele geluidsdruk is D = 20 log 2 ×  p  - 26,02",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus D = 20 log 2 ×  + 20 log ×  p - 26,02",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "20 log 2 ×   6 (dus de bewering is juist)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerkingen\n- Als een kandidaat zich bij de beantwoording van deze vraag uitsluitend\nbaseert op een of meer uitgewerkte getallenvoorbeelden, hiervoor geen\nscorepunten toekennen.\n- Als een kandidaat in het tweede antwoordelement de factor 20 voor\nlog p is vergeten, maximaal 1 scorepunt voor deze vraag toekennen. \nVraag Antwoord Scores\nWater bottle flip",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2024-1-q06",
+      "exam_id": "vwo-wiskunde-a-2024-1",
+      "question_number": 6,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Water bottle flip",
+      "intro_text": "Bij ‘water bottle flipping’ gooit men een plastic\nflesje dat gedeeltelijk met water is gevuld in de\nlucht. Hierbij is het de bedoeling om het flesje\nin de lucht te laten draaien en op de bodem te\nlaten landen, zodanig dat het flesje rechtop\nblijft staan.\nVijf studenten natuurkunde van de Universiteit Twente hebben onderzocht\nwat de optimale vullingsgraad van een plastic flesje is voor een goede flip.\nDe optimale vullingsgraad is het gewicht aan water (in gram) dat in het\nflesje zit gedeeld door het totale gewicht aan water (in gram) dat in het\nflesje kan, waarbij de flip zo goed mogelijk lukt.\nVoor het berekenen van de optimale vullingsgraad V van een flesje\nhebben de studenten de volgende formules opgesteld:\n1 + M - 1 w\nV = met M =\nM f\nHierin is\n- V de optimale vullingsgraad\n- w het totale gewicht aan water in gram dat in het flesje kan\n- f het gewicht van het lege flesje in gram\nEen klein leeg plastic flesje weegt 17 gram. Dit flesje kan gevuld worden\nmet in totaal 330 gram water.",
+      "question_text": "Bereken, gebruikmakend van bovenstaande formules voor V en M,\nhoeveel gram water in dit flesje gedaan moet worden voor de optimale\nvulling. Geef je antwoord in een geheel aantal grammen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2024-1/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "M = 330 ( 19,41...) =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "V = =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(0,181... 330 ) 60 × = (gram)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "17\n1 19,41... 1 ( 0,181...) + -\n19,41...",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2024-1-q07",
+      "exam_id": "vwo-wiskunde-a-2024-1",
+      "question_number": 7,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Water bottle flip",
+      "intro_text": "Veel plastic flesjes kunnen gevuld worden met in totaal 500 gram water.\nVoor deze flesjes geldt voor het gewicht in gram G dat nodig is voor de\noptimale vulling: G = 500 × V . Voor deze flesjes kan met behulp van\nbovenstaande formules voor V en M een formule opgesteld worden,\nwaarmee G direct berekend kan worden als het gewicht van het lege\nflesje ( f ) bekend is. Een formule voor G is:\n500\nG = f × 1 + - f\nf",
+      "question_text": "Geef de herleiding van deze formule voor G uit de gegeven formules voor\nV en M en G = 500 × V .\nIn een grote plastic fles kan meer water ten opzichte van het gewicht van\nde fles dan in een klein plastic flesje. Hierdoor neemt M toe naarmate de\ngrootte van de fles toeneemt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2024-1/fig-p06-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "V =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dan volgt G = 500 × =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus G = f ×   1 + - 1   = f 1 + - f",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "500\n1 + - 1\nf\n500\nf\n500 500\n1 + - 1 1 + - 1\nf f\n500 1\nf f\n 500  500\n f  f\nof\n500\n1 + - 1\nf\n- V = (1p)\n500\nf\n 500  f  500  f\n- V =   1 + - 1   × en dan volgt G = 500 ×   1 + - 1   × (1p)\n f  500  f  500\n 500  500\n- Dus G =   1 + - 1   × f = f 1 + - f (1p)\n f  f\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2024-1-q08",
+      "exam_id": "vwo-wiskunde-a-2024-1",
+      "question_number": 8,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Grafiek tekenen",
+        "Tekenen & Construeren",
+        "Verklaren & Uitleggen",
+        "Raaklijn & Helling"
+      ],
+      "group_title": "Water bottle flip",
+      "intro_text": "De optimale vullingsgraad van kleine plastic flessen kan vergeleken wor-\nden met die van grote plastic flessen met behulp van de afgeleide d V\n.\nd M\nSchets de grafiek van d V",
+      "question_text": "en beredeneer aan de hand van deze schets\nd M\nof de optimale vullingsgraad toeneemt of afneemt naarmate de grootte\nvan de fles toeneemt.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "M (met de GR) kan worden bepaald",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "M",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "M ligt geheel onder de horizontale as, dus de grafiek d van V is dalend (voor alle waarden van M)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus (naarmate de grootte van de fles toeneemt, neemt M toe en dus) neemt de optimale vullingsgraad af",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Beschrijven hoe d V\nd\nEen getekende schets van d V\nd\nvoorbeeld van een schets:\nDe grafiek van d V\nVraag Antwoord Scores\nMeerlingen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2024-1-q09",
+      "exam_id": "vwo-wiskunde-a-2024-1",
+      "question_number": 9,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "Meerlingen",
+      "intro_text": "Een vrouw bevalt na een zwangerschap meestal van één kind. Een\nmeerling, dat zijn twee of meer kinderen die uit één zwangerschap\ngeboren worden, komt van nature weinig voor.\nEen drieling is een meerling van drie kinderen. Een drieling kan op drie\nmanieren ontstaan:\n- uit één eitje: in dat geval zijn de drie kinderen van een drieling\ngenetisch identiek en dus van hetzelfde geslacht. We spreken dan van\neen eeneiige drieling.\n- uit twee eitjes: in dat geval zijn twee kinderen genetisch identiek en\ndus van hetzelfde geslacht, maar het derde kind is genetisch\nverschillend (en kan van hetzelfde of verschillend geslacht zijn). We\nspreken dan van een twee-eiige drieling.\n- uit drie eitjes: in dat geval zijn alle drie de kinderen onderling\ngenetisch verschillend. We spreken dan van een drie-eiige drieling.\nWe gaan er in deze opgave verder van uit dat een kind bij de geboorte\naltijd een jongen of een meisje is.",
+      "question_text": "Onderzoek hoeveel verschillende samenstellingen er voor een drieling\nbestaan als je let op geslacht en op de drie manieren waarop een drieling\nkan ontstaan. Licht je antwoord toe.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een eeneiige drieling bestaat uit drie genetisch identieke jongens of drie genetisch identieke meisjes, dus er zijn 2 samenstellingen voor een eeneiige drieling",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een twee-eiige drieling bestaat uit twee genetisch identieke jongens en één daarvan verschillende jongen of meisje, of bestaat uit twee genetisch identieke meisjes en één daarvan verschillende jongen of meisje, dus er zijn (2 2 )4 × = samenstellingen voor een twee-eiige drieling",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een drie-eiige drieling bestaat uit drie jongens, drie meisjes, twee jongens en een meisje of twee meisjes en een jongen, dus er zijn 4 samenstellingen voor een drie-eiige drieling",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (2 + 4 + 4 )10 = (samenstellingen)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Er zijn 3 samenstellingen met drie jongens, namelijk drie genetisch\nidentieke jongens, twee genetisch identieke jongens en één daarvan\nverschillende jongen of drie onderling verschillende jongens 1\n- Er zijn 2 samenstellingen met twee jongens en één meisje, namelijk\ntwee genetisch identieke jongens en een meisje of twee verschillende\njongens en een meisje 1\n- Het aantal samenstellingen voor drie meisjes is gelijk aan het aantal\nsamenstellingen voor drie jongens en het aantal samenstellingen voor\ntwee meisjes en één jongen is gelijk aan het aantal samenstellingen voor\ntwee jongens en één meisje 1\n- Het antwoord: 2·(3+2) = 10 (samenstellingen) (1p)\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2024-1-q10",
+      "exam_id": "vwo-wiskunde-a-2024-1",
+      "question_number": 10,
+      "subject": "Wiskunde A",
+      "topic": "Kansrekening & Telproblemen",
+      "subtopics": [
+        "Berekenen",
+        "Kans"
+      ],
+      "group_title": "Meerlingen",
+      "intro_text": "Bij de opkomst van de zogeheten IVF-techniek1) eind jaren tachtig van de\nvorige eeuw werden vaak meerdere bevruchte eicellen teruggeplaatst om\nde slagingskans van IVF te vergroten. Hierdoor nam in verhouding het\naantal drie(-plus)lingen (een meerling van drie of meer kinderen) ook toe.\nIn 1980 waren er in Nederland 180 517 geboorten, waarvan slechts 25\nvan een drie(-plus)ling. In 1991 waren er in Nederland van de 196 698\ngeboorten 124 drie(-plus)linggeboorten.",
+      "question_text": "Bereken met hoeveel procent het percentage drie(-plus)lingen in 1991 is\ntoegenomen ten opzichte van het percentage drie(-plus)lingen in 1980.\nGeef je antwoord in gehele procenten.\nnoot 1 Bij de IVF-techniek worden eicellen in het laboratorium bevrucht en vervolgens in de\nbaarmoeder teruggeplaatst.\nAlgemeen wordt aangenomen dat de grootste meerling die op natuurlijke\nwijze kan ontstaan een negenling is. De Duitse onderzoeker Hellin\nvoorspelde al in 1895 het volgende voor meerlingen bij natuurlijke\nzwangerschappen:\n- Gemiddeld 1 op de 89 geboorten is de geboorte van een tweeling.\n- Gemiddeld 1 op de 892 geboorten is de geboorte van een drieling.\n- Gemiddeld 1 op de 893 geboorten is de geboorte van een vierling.\n- …..\n- Gemiddeld 1 op de 898 geboorten is de geboorte van een negenling.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2024-1/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "In 1980 was het percentage drie(-plus)lingen 25 180 517 × 100 ( = 0,01384...) (%) en in 1991 was dat 124 196 698 × 100 ( = 0,06304...) (%)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "× (%)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 355(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "De gevraagde toename is 0,06304... - 0,01384... 100\n0,01384...\nof\n- Het aantal drie(-plus)lingen is 124 ( = 4,96) keer zo groot en het aantal\n25\ngeboorten is 196 698 ( 1,089...) keer zo groot 1\n180 517 =\n4,96\n- De gevraagde toename is 1,089...× 100 100 - (%) (1p)\n- Het antwoord: 355(%) (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2024-1-q11",
+      "exam_id": "vwo-wiskunde-a-2024-1",
+      "question_number": 11,
+      "subject": "Wiskunde A",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Directe formule",
+        "Groeifactor"
+      ],
+      "group_title": "Meerlingen",
+      "intro_text": "Dit werd later door andere wetenschappers de wet van Hellin genoemd.\nDe getallen (1 op de) 89, 892, 893, …, 898 in de wet van Hellin vormen\neen rij. Deze rij kan worden gebruikt om een formule op te stellen voor de\nrij P n , waarbij ( ) P n het percentage n-ling-geboorten ten opzichte van ( )\nhet totale aantal geboorten is.\nEen recursieve formule voor P n is: ( )\nP n ( ) = 1 P n ( - 1) , met P (2) = 100 . Hierbij is n  2 .\n89 89\nEr kan ook een directe formule voor P n opgesteld worden. ( )",
+      "question_text": "Stel een directe formule op voor P n . Geef deze in de vorm ( ) P n ( ) = b r × n .",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(Het betreft een rij van de vorm) P n ( ) = ×  (met n  2 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt P n ( ) = ×  ×  (met n  2 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft P n = ( ) × 89 × = 8900 × (met n  2 )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "100 1 n - 2\n89 89\n100 1 - 2 1 n\n89 89 89\n100 2  1 n  1 n\n89 89 89\nof\n1 n - 1\n- (Het betreft een rij van de vorm) P n ( ) = 100 ×  (met n  2 ) (1p)\n89\n1 - 1 1 n\n- Hieruit volgt P n ( ) = 100 ×  ×  (met n  2 ) (1p)\n89 89\n 1 n  1 n\n- Dit geeft P n = ( ) 100 89 × × = 8900 × (met n  2 ) (1p)\n89 89\nof\n- In de formule P n ( ) = b r × n is de groeifactor r = 1 (1p)\n89\n 1 2 100\n- Beschrijven hoe de vergelijking b× = opgelost kan worden (1p)\n89 89\n 1 n\n- ( b = 8900 dus) P n = ( ) 8900 × (met n  2 ) (1p)\n89\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2024-1-q12",
+      "exam_id": "vwo-wiskunde-a-2024-1",
+      "question_number": 12,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Meerlingen",
+      "intro_text": "Er zijn tegenwoordig wetenschappers die aannemen dat bij een\nnatuurlijke zwangerschap gemiddeld 1 op de 80 geboorten de geboorte\nvan een tweeling is, 1 op de 802 de geboorte van een drieling, …, 1 op de\n808 de geboorte van een negenling. We nemen hierbij aan dat de grootst\nmogelijke meerling een negenling is.",
+      "question_text": "Bereken hoeveel procent van de geboorten in dat geval de geboorte van\neen eenling is. Geef je antwoord in één decimaal.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(Het inzicht dat de formule voor P n verandert in) ( ) P n ( ) = 1 P n ( - 1) , met P (2) = 100",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het inzicht dat de som = P k ( ) berekend moet worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": " P k ( ) = 1,26...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 98,7(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "80 80\n9\nk 2\n9\nk = 2\nof\n1 1 1\n- Het berekenen van de som + + ... + = 0,0126... (2p)\n80 80 2 80 8\n- Dus 1,26…(%) is meerling (1p)\n- Het antwoord: 98,7(%) (1p)\nOpmerking\nVoor het tweede antwoordalternatief mag voor het eerste antwoordelement\nvoor een niet volledig juist antwoord 1 scorepunt worden toegekend.\nVraag Antwoord Scores\nVeldleeuweriken",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2024-1-q13",
+      "exam_id": "vwo-wiskunde-a-2024-1",
+      "question_number": 13,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Veldleeuweriken",
+      "intro_text": "De laatste tientallen jaren is het in Nederland voor veel weidevogels\nlastiger geworden om geschikte broedplaatsen te vinden. Dit komt doordat\nlandbouwgrond steeds intensiever en gevarieerder wordt gebruikt, en\ndoordat steden voortdurend verder uitbreiden.\nGrasland is het voornaamste broedgebied voor weidevogels. Uit een\nonderzoek van Sovon Vogelonderzoek Nederland blijkt dat in de jaren\nvanaf 1990 tot en met 2014 ruim 150 000 hectare grasland verloren is\ngegaan. Dat is een daling van 14 procent.",
+      "question_text": "Bereken hoeveel hectare grasland er nog was in Nederland in 2014. Geef\nje antwoord in duizenden hectares.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2024-1/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(Het aantal hectare grasland in 1990 was) 150 000 = 1071 428,... (of 0,14 150 0,14 = 1071,4... duizend)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 1071428,... 150 000 - = 921428,... , dus 921 000 (hectare) (of 1071,4... 150 - = 921,4... , dus 921 duizend (hectare))",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n86\n- 150 000 × = 921428,... , dus 921 000 (hectare)\n14\n86\n(of 150 × = 921,4... , dus 921 duizend (hectare)) 2\n14\nOpmerking\nVoor het tweede antwoordalternatief mag voor een niet volledig juist\nantwoord 1 scorepunt worden toegekend.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2024-1-q14",
+      "exam_id": "vwo-wiskunde-a-2024-1",
+      "question_number": 14,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Veldleeuweriken",
+      "intro_text": "Een van de weidevogelsoorten die het meest in aantal is afgenomen, is\nde veldleeuwerik. In de jaren vanaf 1990 tot en met 2000 bleef de\nprocentuele afname per jaar ten opzichte van het jaar ervoor nagenoeg\ngelijk. Dit gold ook voor de jaren vanaf 2001 tot en met 2005. In figuur 1\nzijn deze jaarlijkse procentuele afnames voor deze twee periodes\nweergegeven voor drie verschillende soorten gebieden: duingebieden,\nheidegebieden en agrarische gebieden.\nfiguur 1 - jaarlijkse afname aantal veldleeuweriken in %\nIn de figuur is bijvoorbeeld te zien dat in de jaren vanaf 2001 tot en met\n2005 het aantal veldleeuweriken in duingebieden jaarlijks met 7,8% afnam.",
+      "question_text": "Bereken met behulp van figuur 1 hoeveel procent minder veldleeuweriken\ner in duingebieden waren in 2005 ten opzichte van het aantal in 1989.\nGeef je antwoord in gehele procenten.\nIn figuur 2 zie je voor heel Nederland hoe het percentage veldleeuweriken\nzich in de jaren vanaf 1990 tot en met 2014 ontwikkelde ten opzichte van\nhet totale aantal veldleeuweriken in 1990.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het aflezen van de percentages (–)9,6(%) in de periode 1990–2000 (en (–)7,8(%) in de periode 2001–2005)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De groeifactoren 0,904 in de periode 1990–2000 en 0,922 in de periode 2001–2005",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Over de periode 1990–2005 is de groeifactor 0,904 11 × 0,922 5",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: ( 0,904 11 × 0,922 5 = 0,219... , dus) 78(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nVoor het aflezen van de percentages mag een afleesmarge van 0,2%\ngehanteerd worden.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2024-1-q15",
+      "exam_id": "vwo-wiskunde-a-2024-1",
+      "question_number": 15,
+      "subject": "Wiskunde A",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Directe formule"
+      ],
+      "group_title": "Veldleeuweriken",
+      "intro_text": "figuur 2\nWe voeren de variabelen P en t in. Hierin is P het percentage\nveldleeuweriken ten opzichte van het totale aantal veldleeuweriken in\n1990 in Nederland en is t de tijd in jaren met t = 0 in het jaar 1990.\nOndanks de schommelingen kan het verband tussen P en t in de jaren\nvanaf 1990 tot en met 2005 goed benaderd worden met een\nmeetkundige rij.\nUit figuur 2 valt af te lezen dat het totale aantal veldleeuweriken in\nNederland in 2005 nog maar 40% was van het totale aantal\nveldleeuweriken in 1990.",
+      "question_text": "Stel met behulp van dit gegeven een recursieve formule op voor de rij.\nGeef de getallen in je antwoord zo nodig in drie decimalen.\nSovon deed niet alleen onderzoek naar het aantal veldleeuweriken in\nNederland, maar ving ook regelmatig jonge veldleeuweriken om ze te\nmeten en te wegen. In figuur 3 is van 265 gevangen jonge\nveldleeuweriken het gewicht uitgezet tegen de zogeheten tarsuslengte1),\ndat is de lengte van het onderbeen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2024-1/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(Voor de factor r van de rij geldt) r 15 = 0,4",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft r = 0,9407...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De recursieve formule is P t ( ) = 0,941 × P t ( - 1)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De beginterm is P (0) = 100",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Per 15 jaar geldt een factor 0,4 (1p)\n- De recursieve formule is P T ( ) = 0,4 × P T ( - 1) (1p)\n- T is per 15 jaar (dus T = 0 in 1990 en T = in 2005) 1 (1p)\n- De beginterm is P (0) = 100 (1p)\nOpmerkingen\n- Als de kandidaat gebruikmaakt van de recursieve formule voor een\nrekenkundige rij, voor deze vraag maximaal 1 scorepunt toekennen.\n- Als de kandidaat alleen de directe formule opstelt, voor deze vraag\nmaximaal 2 scorepunten toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2024-1-q16",
+      "exam_id": "vwo-wiskunde-a-2024-1",
+      "question_number": 16,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Formule"
+      ],
+      "group_title": "Veldleeuweriken",
+      "intro_text": "figuur 3\nIn figuur 3 is ook een kromme weergegeven die het verband tussen het\ngewicht en de tarsuslengte benadert. Deze kromme kan worden\nbeschreven met de formule:\n22\nG = + 9\n1 1420 e + × - 0,307 × T\nHierin is G het gewicht in grammen en T de tarsuslengte in millimeters.\nHet gewicht van een jonge veldleeuwerik heeft een grenswaarde.",
+      "question_text": "Beredeneer aan de hand van de formule voor G, dus zonder gebruik te\nmaken van getallenvoorbeelden, hoe groot deze grenswaarde is.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2024-1/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voor grote waarden van T (is e - 0,307 × ongeveer gelijk aan 0, dus) is T 1420 e × - 0,307 × T ongeveer gelijk aan 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dan is 1 1420 e + × - 0,307 × T ongeveer gelijk aan 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "- × is dan ongeveer gelijk aan 22",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde grenswaarde is (22 + 9 ) 31 = (gram)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "22\n1 1420 e + × 0,307 T",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2024-1-q17",
+      "exam_id": "vwo-wiskunde-a-2024-1",
+      "question_number": 17,
+      "subject": "Wiskunde A",
+      "topic": "Veranderingen & Differentiëren",
+      "subtopics": [
+        "Berekenen",
+        "Raaklijn & Helling"
+      ],
+      "group_title": "Veldleeuweriken",
+      "intro_text": "Het gewicht van jonge veldleeuweriken neemt in het begin steeds sneller\ntoe naarmate de tarsuslengte toeneemt. Op een bepaald moment is deze\ntoenamesnelheid maximaal.",
+      "question_text": "Bereken met behulp van de formule voor de afgeleide van G de maximale\ntoenamesnelheid van het gewicht. Geef je antwoord in grammen per mm\nin één decimaal.\nnoot 1 Men meet de tarsuslengte als een maat voor de leeftijd van de jonge veldleeuwerik\nomdat de leeftijd zelf moeilijk te bepalen valt.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De afgeleide van 1420 e × - 0,307 × T is 1420 e × - 0,307 × T ×- 0,307",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus wordt de afgeleide van G gegeven door d G - 22 1420 e × × - 0,307 × T ×- 0,307 = (of een gelijkwaardige uitdrukking)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "T kan worden bepaald",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 1,7 (gram per mm)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "d T - 0,307 × T 2\n 1 1420 e + × \nBeschrijven hoe het maximum van d G\nd\nVraag Antwoord Scores\nHonkbalsalarissen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2024-1-q18",
+      "exam_id": "vwo-wiskunde-a-2024-1",
+      "question_number": 18,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Grafiek aflezen",
+        "Formule",
+        "Grafiek"
+      ],
+      "group_title": "Honkbalsalarissen",
+      "intro_text": "Honkbal is een van de populairste sporten in de Verenigde Staten.\nOmdat honkbal vooral een tactische sport is en kracht en snelheid minder\nbelangrijk zijn dan bij veel andere sporten, kunnen professionele\nhonkballers normaal gesproken tot rond hun veertigste jaar aan de top\nmeespelen. Naarmate een speler ouder wordt en meer seizoenen mee\nheeft gespeeld, zal deze speler meer ervaring opdoen en beter worden,\nen zijn salaris zal dus ook stijgen.\nIn figuur 1 staan de gemiddelde salarissen van alle honkballers uit de\nbelangrijkste Amerikaanse competities tussen 1995 en 2018.\nfiguur 1\nIn de grafiek kun je bijvoorbeeld aflezen dat honkballers van 21 jaar\ngemiddeld 0,4 miljoen dollar per jaar verdienen en honkballers van 28 jaar\ngemiddeld 2,6 miljoen dollar.\nUit de figuur blijkt dat het salaris tussen de 21 en 28 jaar nagenoeg\nexponentieel toeneemt. Het is, uitgaande van exponentiële groei, mogelijk\neen formule op te stellen van het verband tussen de leeftijd en het\ngemiddelde jaarsalaris van honkballers.",
+      "question_text": "Stel met behulp van de gegevens van 21- en 28-jarige spelers een\nformule op voor het gemiddelde jaarsalaris S in duizenden dollars van\nhonkballers van t jaar oud. Geef de getallen in je antwoord zo nodig in\ndrie decimalen.\nZo’n exponentiële benadering gaat ervan uit dat de salarissen steeds\nmaar blijven stijgen, maar in de grafiek is duidelijk te zien dat de\nexponentiële stijging niet doorzet.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2024-1/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De groeifactor per 7 jaar is 2600 ( 6,5) =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De groeifactor per jaar is dus 6,5 ( 1,3065...) 1 7 =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De waarde bij t = 0 is ( 1,4565...) =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een formule is dus S = 1,457 1,307 t ×",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "400\n400\n1,306... 21\nof\n- De groeifactor per 7 jaar is 2600 ( 6,5) = (1p)\n400\n- De groeifactor per jaar is dus 6,5 ( 1,3065...) 1 7 = (1p)\n- De waarde bij t = 21 is 400 (1p)\n- Een formule is dus S = 400 1,307 t × - 21 (1p)\nOpmerkingen\n- Als gerekend wordt met (2600 - 400) 1 7 , voor deze vraag maximaal\n2 scorepunten toekennen.\n- Als gerekend wordt met 2600 :7 , voor deze vraag maximaal\n400\n2 scorepunten toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2024-1-q19",
+      "exam_id": "vwo-wiskunde-a-2024-1",
+      "question_number": 19,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Honkbalsalarissen",
+      "intro_text": "Een andere benadering van de salarissen van honkballers is de formule:\n5500\nW =\n1 1600000 0,598t + ×\nHierbij is W het gemiddelde jaarsalaris in duizenden dollars en t de leeftijd\nin jaren.\nVolgens de formule voor W zal het salaris naar een grenswaarde toe\nstijgen. In werkelijkheid nemen de salarissen vanaf een leeftijd van\n(ongeveer) 36 jaar juist weer af. Professionele honkballers van 39 jaar\nverdienen gemiddeld 4,54 miljoen dollar per jaar.",
+      "question_text": "Bereken hoeveel procent lager dit salaris is dan de grenswaarde van W.\nGeef je antwoord in één decimaal.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Beschrijven hoe de grenswaarde van W gevonden kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De grenswaarde is 5500",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "5500 = 0,8254...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 17,5(%) (lager)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "4540",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2024-1-q20",
+      "exam_id": "vwo-wiskunde-a-2024-1",
+      "question_number": 20,
+      "subject": "Wiskunde A",
+      "topic": "Statistiek & Normale Verdeling",
+      "subtopics": [
+        "Berekenen",
+        "Gemiddelde"
+      ],
+      "group_title": "Honkbalsalarissen",
+      "intro_text": "De WAR-waarde van een honkballer is een getal dat aangeeft hoe\nbelangrijk deze honkballer voor een team is.\nVoor een honkballer wordt elke wedstrijd zijn WAR-waarde berekend. In\neen seizoen worden deze WAR-waarden opgeteld tot zijn totale WAR-\nwaarde. Uit deze totale WAR-waarde en het aantal wedstrijden dat deze\nhonkballer speelde, is zijn gemiddelde WAR-waarde per wedstrijd te\nberekenen.\nIn figuur 2 zijn de gemiddelde WAR-waarden per wedstrijd in de\nAmerikaanse competitie van 2019 weergegeven voor honkballers van\nverschillende leeftijden.\nfiguur 2\nIn de praktijk is de gemiddelde WAR-waarde per wedstrijd een getal\ntussen de 0 en de 1, waarbij een 0 betekent dat de honkballer geen\nenkele bijdrage heeft geleverd en een 1 betekent dat een honkballer een\nzeer grote bijdrage leverde.\nMet behulp van de gegevens uit figuur 2 kan worden berekend hoeveel\neen honkballer gemiddeld per WAR-punt aan salaris ontvangt.\nVoorbeeld\nHonkballers van 30 jaar oud verdienen gemiddeld 4,1 miljoen dollar.\nIn figuur 2 is af te lezen dat deze honkballers een WAR-gemiddelde\nhebben van 0,30. Het gemiddelde salaris per WAR-punt is dan\n4,1\n0,30 = 13,67 miljoen.\nCody Bellinger was een van de best presterende honkballers in de\nAmerikaanse competitie van 2019. Cody was toen 24 jaar oud en had een\nWAR-gemiddelde van 0,76. Hij was daarmee destijds de meest\nwaardevolle honkballer van de competitie. Zijn salaris was in dat seizoen\n$ 605 000 per jaar en dat is minder dan het gemiddelde van zijn\nleeftijdgenoten; dat was namelijk $ 660 000.",
+      "question_text": "Bereken met behulp van bovenstaande gegevens en figuur 2 hoeveel\nsalaris Cody had moeten krijgen zodat zijn salaris per WAR-punt\nhetzelfde was als het gemiddelde van zijn leeftijdgenoten. Geef je\nantwoord in miljoenen dollars en rond in je antwoord af op twee\ndecimalen.\nLet op: de laatste vragen van dit examen staat op de volgende pagina.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2024-1/fig-p15-01.png",
+        "/exam-assets/vwo-wiskunde-a-2024-1/fig-p15-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De gemiddelde WAR-waarde per wedstrijd voor 24-jarigen is 0,26",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het salaris per WAR-punt is dus 0,66 2,538... (miljoen dollar)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "2,538... 0,76 × = 1,929... dus het antwoord: 1,93 (miljoen dollar)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "0,26 =\nOpmerking\nHet scorepunt voor het eerste antwoordelement kan alleen worden\ntoegekend indien de afgelezen WAR-waarde ligt in het interval [0,25; 0,27].\nVraag Antwoord Scores\nGetij",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2024-1-q21",
+      "exam_id": "vwo-wiskunde-a-2024-1",
+      "question_number": 21,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Functie"
+      ],
+      "group_title": "Getij",
+      "intro_text": "Getij ontstaat door de aantrekkingskracht die de zon en de maan hebben\nop het zeewater. De zeewaterstand gaat hierdoor afwisselend omhoog en\nomlaag. Er zijn verschillende manieren om deze waterstand te benaderen.\nManus en Jan Willem bepalen bij Nes op Ameland de waterstanden bij\nlaag- en hoogwater. Bij laagwater is de waterstand –123 centimeter ten\nopzichte van NAP (Normaal Amsterdams Peil). Zes uur later is het\nhoogwater, en de waterstand is dan +87 centimeter ten opzichte van NAP.\nManus benadert de waterstand tussen de tijdstippen van laag- en\nhoogwater met een sinusfunctie en Jan Willem benadert de waterstand\nmet de twaalfdelenregel.\nBij de twaalfdelenregel wordt de waterstand benaderd door lijnstukken\n(delen van een rechte lijn) met elkaar te verbinden. De tijd tussen laag- en\nhoogwater wordt in zes gelijke delen verdeeld. Beginnend op het tijdstip\nvan laagwater gaat de verandering van de waterstand bij de\ntwaalfdelenregel als volgt:\n- Gedurende het eerste, tweede en derde deel stijgt de waterstand\nrespectievelijk 1/6, 2/6 en 3/6 deel van de amplitude.\n- Gedurende het vierde, vijfde en zesde deel stijgt de waterstand\nrespectievelijk 3/6, 2/6 en 1/6 deel van de amplitude.\nfiguur\nIn de figuur zijn de benaderingen van de waterstanden met de\ntwaalfdelenregel en de sinusfunctie weergegeven met respectievelijk een\ndoorgetrokken en een gestippelde kromme. Deze figuur staat vergroot op\nde uitwerkbijlage. Het grootste verschil tussen beide benaderingen treedt\nop vlak voor en vlak na laagwater en vlak voor en vlak na hoogwater.",
+      "question_text": "Onderzoek wat het maximale verschil is tussen de manieren waarop\nManus en Jan Willem de waterstand benaderen. Geef je antwoord in hele\nmillimeters.",
+      "max_points": 9,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2024-1/fig-p16-02.png",
+        "/exam-assets/vwo-wiskunde-a-2024-1/fig-p16-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-a-2024-1/worksheet-q21.png",
+      "rubric": [
+        {
+          "criterion": "De sinusfunctie is van de vorm W sin( ) t = a +× b sin( ( c t - d )) , met Wsin de waterstand t.o.v. NAP in cm en t de tijd in uren na laagwater",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "= 105 cm, dus b = 105",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(De periode van de sinusfunctie is 12 uur, dus) c = (of 0,523…)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(De evenwichtsstand is –18 cm t.o.v. NAP en bij t = 3 gaat de grafiek stijgend door de evenwichtsstand, dus) a =- 18 en d = 3 (dus W sin( ) t =- 18 105 sin 0,523...( + ×  t - 3)  )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Volgens de twaalfdelenregel stijgt het water het eerste uur na laagwater met 105    =  17,5 (cm)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor de eerste periode van de twaalfdelenregel geldt de formule W twaalfdelenregel( ) t =- 123 17,5 + t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het inzicht dat het maximale verschil tussen W sin( ) t =- 18 105 sin 0,523...( + ×  t - 3)  en W twaalfdelenregel( ) t =- 123 17,5 + t bepaald moet worden (op het interval [0,1])",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe dit maximale verschil gevonden kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(Het maximale verschil is) 5,4 dus het antwoord is 54 (mm) (of 5,4 cm)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\nDe amplitude van de sinusfunctie is 87 - - 123\n2\n\n6\n 6 ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q3: bij vraag 3 moet de derde deelscore • De conclusie: maximaal 4 minuten 1 vervangen worden door: • De conclusie: (maximaal) 4 (minuten) 1"
+  ]
+}

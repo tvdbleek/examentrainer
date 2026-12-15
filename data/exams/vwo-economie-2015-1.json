@@ -1,0 +1,920 @@
+{
+  "id": "vwo-economie-2015-1",
+  "subject": "Economie",
+  "year": 2015,
+  "period": 1,
+  "title": "VWO Economie 2015 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 0.8,
+  "max_points": 53,
+  "source_url": "https://archief28.sitearchief.nl/archives/sitearchief/20230828000000/https://www.examenblad.nl/examen/economie-vwo-2/2015/vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-economie-2015-1-q01",
+      "exam_id": "vwo-economie-2015-1",
+      "question_number": 1,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Vraag",
+        "Volkomen concurrentie"
+      ],
+      "group_title": "Opgave 1",
+      "intro_text": "Zonnepanelen, wie krijgt de subsidie?\nDe overheid van een land wil het gebruik van zonnepanelen stimuleren.\nNaarmate meer huishoudens zonnepanelen installeren, zal de opwekking\nvan energie in het land minder vervuilend worden. Om het gebruik van\nzonnepanelen te stimuleren wil de overheid subsidies verstrekken. In\neerste instantie wordt gekeken naar subsidieverstrekking aan de\nleveranciers per geleverd zonnepaneel. Een onderzoeker krijgt de\nopdracht om de effecten van de subsidie te onderzoeken. Hij werkt met\nhet onderstaande model. Daarbij wordt voorlopig aangenomen dat op de\nmarkt voor zonnepanelen sprake is van volkomen concurrentie.\nQa = - 200.000 + 2.000P\nQv = 400.000 - 1.000P\nQa = de aangeboden hoeveelheid zonnepanelen in stuks\nQv = de gevraagde hoeveelheid zonnepanelen in stuks\nP = de marktprijs van een zonnepaneel in euro’s\nDe onderzoeker merkt op dat veel consumenten bij hun beslissing om\nzonnepanelen te installeren, rekening houden met de tijd die nodig is om\nde aanschaf- en overige kosten van een zonnepaneel terug te verdienen\n(de terugverdientijd).",
+      "question_text": "Verklaar het minteken in de vraagvergelijking met behulp van de\nopmerking van de onderzoeker over de terugverdientijd.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2015-1/fig-p02-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste verklaring is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste verklaring is:\nBij een lagere prijs wordt de aanschaf van een zonnepaneel eerder\nterugverdiend, zodat er een grotere vraag ontstaat naar zonnepanelen.\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 1 moeten altijd 2 scorepunten worden toegekend, ongeacht of er wel of geen antwoord gegeven is, en ongeacht het gegeven antwoord.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-1-q02",
+      "exam_id": "vwo-economie-2015-1",
+      "question_number": 2,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Vraag",
+        "Aanbod"
+      ],
+      "group_title": "Opgave 1",
+      "intro_text": "figuur 1 marktsituatie zonnepanelen met en zonder subsidie\nprijs per 440\nzonnepaneel\nin euro’s 400\n360\nvraag vraag vraag\n320\naanbod zonder\n280 subsidie\na\n240 aanbod met\nsubsidie\n200 f\ne\nb d\n160\n120 c\n80\n40\n0\n0 40 80 120 160 200 240 280 320 360 400\naantal zonnepanelen (x 1.000)\nDe onderzoeker bestudeert het effect van een subsidie van € 60 per\ngeleverd paneel. De situatie is weergegeven in figuur 1. Bij zijn\nberekeningen gaat de onderzoeker ervan uit dat voor elk verkocht\nzonnepaneel het volgende geldt:\n- een besparing van 500 kWh per jaar op andere energie\n- een gebruiksduur van 10 jaar",
+      "question_text": "Bereken aan de hand van de figuur en de overige gegevens het\nsubsidiebedrag per extra bespaard kWh.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "subsidie: 240.000 × € 60 = € 14.400.000",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "aantal eenheden bespaard = (240.000 − 200.000) × 500kWh × 10 jaar = 200.000.000 kWh subsidie per bespaard kWh =  14.400.000",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\n200.000.000 = € 0,07 per kWh",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-1-q03",
+      "exam_id": "vwo-economie-2015-1",
+      "question_number": 3,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Producentensurplus",
+        "Subsidie"
+      ],
+      "group_title": "Opgave 1",
+      "intro_text": "De onderzoeker constateert dat, afgezien van de te behalen milieuwinst,\nde bestudeerde subsidie zal leiden tot een daling van de gerealiseerde\nwelvaart. Het totale bedrag van de overheidssubsidie is namelijk groter\ndan de toename van de som van het consumenten- en\nproducentensurplus.",
+      "question_text": "Welk vlak of combinatie van vlakken in de figuur stelt de daling van de\nwelvaart voor waarop de econoom doelt? Noteer de juiste letter(s).",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "e en f",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "e en f\nOpmerking\nUitsluitend 2 of 0 scorepunten toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-1-q04",
+      "exam_id": "vwo-economie-2015-1",
+      "question_number": 4,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Argumentatie & Redeneren"
+      ],
+      "group_title": "Opgave 1",
+      "intro_text": "Vervolgens kijkt de onderzoeker naar een variant waarbij niet aan de\nproducent, maar aan de consument een subsidie wordt verstrekt van € 60\nper aangeschaft zonnepaneel. De onderzoeker concludeert dat het voor\nde kosten van de aanschaf van een zonnepaneel voor de consument niet\nuitmaakt of de subsidie wordt verstrekt aan de aanbieder of aan de\nconsument.",
+      "question_text": "Toon met berekeningen en met behulp van de figuur aan dat deze\nconclusie juist is. Stel daartoe eerst de nieuwe vraagvergelijking op.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Qv = 400.000 − 1.000 × (P − 60) Qv = 400.000 − 1.000P + 60.000 Qv = 460.000 − 1.000P",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Qa = QV → −200.000 + 2.000P = 460.000 − 1.000P → 3.000P = 660.000 → P = 220",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Na aftrek van subsidie betaalt de consument 220 − 60 = € 160 en dat is gelijk aan de marktprijs met subsidie aan de producent die uit de grafiek valt af te lezen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-1-q05",
+      "exam_id": "vwo-economie-2015-1",
+      "question_number": 5,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Argumentatie & Redeneren"
+      ],
+      "group_title": "Opgave 1",
+      "intro_text": "De onderzoeker stelt dat er in werkelijkheid geen sprake is van volkomen\nconcurrentie op de markt voor zonnepanelen. Er is slechts een beperkt\naantal leveranciers, en zonnepanelen zijn heterogene producten. Hij\nconcludeert dat deze twee kenmerken betekenen dat een subsidie leidt tot\nminder besparing op energie dan verwacht.",
+      "question_text": "Verklaar de conclusie van de onderzoeker met verwijzing naar één van de\ngenoemde kenmerken: de beperktheid van het aantal leveranciers of de\nheterogeniteit van de producten.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Bij heterogene producten wordt de concurrentie beperkt doordat klanten voorkeur hebben voor de producten van een bepaalde producent. / Bij een beperkt aantal aanbieders wordt de concurrentie beperkt doordat mogelijk stilzwijgende prijsafspraken worden gemaakt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Daardoor daalt de prijs voor de consument minder (dan door het verlenen van subsidie was verwacht) en zal de toename van het aantal verkochte zonnepanelen beperkt blijven (waardoor er minder besparing op andere energie wordt gerealiseerd)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste verklaring is:\nOpgave 2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-1-q06",
+      "exam_id": "vwo-economie-2015-1",
+      "question_number": 6,
+      "subject": "Economie",
+      "topic": "Speltheorie & Onderhandelen",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Binas / Gegevens opzoeken",
+        "Evenwicht & Reactiesnelheid"
+      ],
+      "group_title": "Opgave 2",
+      "intro_text": "Stratego met medicijnen\nIn een land zijn de fabrikanten Pharmax en Medix de enige aanbieders\nvan medicijnen tegen maagklachten. Beide streven naar maximale totale\nwinst. Pharmax overweegt de ontwikkeling van een nieuw medicijn.\nPharmax heeft daarbij de keuze uit drie typen, elk werkzaam tegen één\nbepaald soort maagklacht. De vereiste investeringen in onderzoek zijn\nspecifiek gericht op één type medicijn, en zijn daarmee als verzonken\nkosten te beschouwen.\nPharmax wil vanwege concurrentie-overwegingen tot het moment van de\nmarktintroductie geheimhouden welk type medicijn het gaat ontwikkelen.\nPharmax gaat ervan uit dat Medix voor eenzelfde keuze staat wat betreft\nde ontwikkeling van een bepaald type medicijn. Afspraken tussen\nproducenten over verdeling van de markt worden niet toegestaan door de\nMarktautoriteit van het land.\nDe situatie tussen Pharmax en Medix kan worden beschouwd als een\neenmalig simultaan spel met onderstaande verwachte winsten in\nmiljoenen euro’s over de patentperiode van 10 jaar.\ntabel 1\nbeslissing Medix om te kiezen voor\ntype I type II type III\nbeslissing type I a - 200 ; - 200 b 250 ; 300 c 200 ; 400\nPharmax om te type II d 300 ; 250 e - 400 ; - 400 f 250 ; 300\nkiezen voor\ntype III g 400 ; 200 h 300 ; 250 i - 300 ; - 300",
+      "question_text": "Noteer de letter(s) van de cel(len) waar sprake is van een Nash-\nevenwicht. Verklaar de keuze.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2015-1/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "f en h",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "f en h\nEen voorbeeld van een juiste verklaring is:\nGeen van de aanbieders kan zijn winst hier vergroten, gegeven de keuze\nvan de ander.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-1-q07",
+      "exam_id": "vwo-economie-2015-1",
+      "question_number": 7,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [],
+      "group_title": "Opgave 2",
+      "intro_text": "Een adviseur meent dat geheimhouding juist niet verstandig is: “Pharmax\nkan het beste direct zijn keuze voor een type medicijn bekendmaken,\nzodat Medix zich gedwongen zal zien om rekening te houden met die\nkeuze van Pharmax.” Het sequentiële spel dat zo kan ontstaan, staat\nweergegeven in de spelboom in figuur 1, met verwachte winsten in\nmiljoenen euro’s over de patentperiode van 10 jaar.\nfiguur 1 spelboom bij keuze van te ontwikkelen type medicijn\nI -200 ; -200\nMedix II 250 ; 300\nIII 200 ; 400\nI I 300 ; 250\nPharmax II Medix II -400 ; -400\nIII III 250 ; 300\nI 400 ; 200\nMedix II 300 ; 250\nIII -300 ; -300",
+      "question_text": "Voor welk type medicijn zal Pharmax kiezen op basis van de gegevens in\nde spelboom? Licht de keuze toe.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2015-1/fig-p05-01.png",
+        "/exam-assets/vwo-economie-2015-1/fig-p05-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "type III",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "type III\nEen voorbeeld van een juiste toelichting is:\nAls Pharmax kiest voor type III, reageert Medix met een keuze voor type II,\nwaarmee Pharmax de hoogste winst zal maken (namelijk 300).\n(Als Pharmax kiest voor type I of type II, zal Medix in beide gevallen kiezen\nvoor type III, waarbij de winst voor Pharmax lager zal zijn dan 300,\nnamelijk respectievelijk 200 en 250.)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-1-q08",
+      "exam_id": "vwo-economie-2015-1",
+      "question_number": 8,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Vraag"
+      ],
+      "group_title": "Opgave 2",
+      "intro_text": "De adviseur plaats hierbij wel een kanttekening:\n“Om ervoor te zorgen dat deze sequentiële spelsituatie zich inderdaad\nontwikkelt, is het essentieel dat Pharmax zijn eerste keuze zo overtuigend\nmaakt, dat daarover bij Medix geen twijfel meer kan bestaan. Dit kan\nPharmax bereiken door direct bekend te maken dat er grote specifieke\ninvesteringen zijn gedaan in de ontwikkeling van het gekozen type\nmedicijn. Medix zal zich er namelijk van bewust zijn wat het verschijnsel\n‘verzonken kosten’ voor een bedrijf betekent.”",
+      "question_text": "Verklaar de kanttekening van de adviseur.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Medix zou een betere positie kunnen krijgen door zelf de eerste zet te maken. Alleen met de overtuiging dat Pharmax zijn eerste keuze hoe dan ook zal uitvoeren, zal Medix zich laten leiden door de keuze van Pharmax",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Als de (verzonken) kosten door Pharmax in verband met de ontwikkeling van het gekozen type medicijn al zijn gemaakt, zal Medix inschatten dat Pharmax deze alleen kan terugverdienen door dit type ook daadwerkelijk aan te bieden",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste verklaring is:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-1-q09",
+      "exam_id": "vwo-economie-2015-1",
+      "question_number": 9,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [],
+      "group_title": "Opgave 2",
+      "intro_text": null,
+      "question_text": "Geef een voordeel en een nadeel voor de patiënten ingeval er een\nverdeling van de markt tot stand komt waarbij beide fabrikanten een\nverschillend type medicijn op de markt brengen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "er aanbod blijft van medicijnen tegen meerdere soorten maagklachten (voordeel)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "maar dat mogelijk het ontbreken van concurrentie zal leiden tot een hogere prijs (op de deelmarkten) (nadeel)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nEen antwoord waaruit blijkt dat in de genoemde situatie:\nOpgave 3",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-1-q10",
+      "exam_id": "vwo-economie-2015-1",
+      "question_number": 10,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Argumentatie & Redeneren",
+        "Verzekering",
+        "Premie"
+      ],
+      "group_title": "Opgave 3",
+      "intro_text": "Uitgesproken zorg\nDe inwoners van een land zijn verplicht verzekerd tegen ziektekosten. Alle\nrekeningen van zorgverleners worden rechtstreeks ingediend bij de\nzorgverzekeraars. Er is geen sprake van een eigen bijdrage van de\npatiënt. De vier grootste verzekeraars bedienen samen bijna de gehele\nmarkt voor zorgverzekeringen in het land.\nAls onderdeel van dit stelsel van verplichte verzekeringen hebben alle\nlogopedisten een verplicht contract bij de zorgverzekeraars, waarin is\nvastgelegd dat zij in principe 30 euro per afspraak kunnen rekenen. Een\nhoger tarief van rond de 35 euro is mogelijk voor logopedisten die kunnen\naantonen dat ze voldoen aan extra kwaliteitseisen. Veel logopedisten\nvinden beide tarieven te laag om hun beroep goed te kunnen uitoefenen.\nLogopedist Ruiter: “Uit onderzoek is gebleken dat met het oog op de\npraktijkkosten een tarief van 38 euro redelijk is.”\nDe zorgverzekeraars verdedigen hun tarieven met het argument dat ze de\npremies voor hun klanten zo laag mogelijk willen houden. Daarnaast\nstellen ze dat dit systeem met verplichte verzekeringen en vaste\ncontracten ook voordelen heeft voor de logopedisten.",
+      "question_text": "Geef een voordeel dat logopedisten in dit systeem hebben.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juist antwoord zijn:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n− Als klanten verplicht verzekerd zijn, zullen zij makkelijker (een serie)\nbehandelingen aangaan dan als zij zelf zouden moeten betalen.\n− Door het systeem van het rechtstreeks indienen van de rekeningen bij\nde zorgverzekeraars zullen logopedisten mogelijk meer zekerheid\nhebben van tijdige betaling.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-1-q11",
+      "exam_id": "vwo-economie-2015-1",
+      "question_number": 11,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Berekenen",
+        "Premie"
+      ],
+      "group_title": "Opgave 3",
+      "intro_text": "Een van de grote zorgverzekeraars, ZVI (Zorg Voor Iedereen), heeft\n1 miljoen verzekerden. ZVI gaat ervan uit dat jaarlijks 0,5% van de\nverzekerden logopedische hulp zal aanvragen. ZVI wil aan logopedisten\nuitsluitend een tarief betalen van 30 euro per afspraak. ZVI gaat ervan uit\ndat er gemiddeld 20 afspraken nodig zijn per behandeling.",
+      "question_text": "Bereken het verschil in premie dat ZVI per jaar zou moeten rekenen aan\nzijn klanten als ZVI niet 30 euro maar 38 euro per afspraak zou uitbetalen\naan logopedisten.\nDe directeur van de Mededingingsautoriteit, de toezichthouder op deze\nmarkt, schrijft een brief naar een medisch vakblad.\nHieronder staat het eerste deel van deze brief.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2015-1/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste berekening is:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\n38 × 20 × 0,005 3,80 euro\n30 × 20 × 0,005 3,00 euro −\nverschil in premie 0,80 euro",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-1-q12",
+      "exam_id": "vwo-economie-2015-1",
+      "question_number": 12,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Vraag"
+      ],
+      "group_title": "Opgave 3",
+      "intro_text": "“De zorgverzekeraars zien het als hun taak om de zorgkosten en daarmee\nde premies in de hand te houden. Daarnaast moeten zij ten behoeve van\nhun klanten contracten sluiten met zorgverleners om voldoende zorg van\ngoede kwaliteit te garanderen. De keuze om in de contracten met\nlogopedisten gedifferentieerde tarieven te hanteren, kan een oplossing\nbieden voor een te verwachten principaal-agentprobleem.\nIk verwacht dat logopedisten als gevolg van de marktverhoudingen in\ntoenemende mate zullen willen fuseren. Met het oog op het garanderen\nvan een goede prijs-kwaliteitverhouding is de Mededingingsautoriteit hier\nalert op. Fusies kunnen enerzijds leiden tot lagere tarieven, maar\nanderzijds ziet de Mededingingsautoriteit ook gevaar van prijsopdrijving.\nIk zal deze tegenstelling in het vervolg van deze brief onderbouwen.”",
+      "question_text": "Verklaar de verwachting van de directeur dat:\n- er sprake is van een principaal-agentprobleem tussen\nzorgverzekeraars en logopedisten,\n- en dat dit deels kan worden ondervangen door de gekozen\ncontractvoorwaarden.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De zorgverzekeraars verkeren in de positie van principaal, en de logopedisten in die van agent. Beide partijen hebben verschillende doelstellingen. De zorgverzekeraars hebben beperkt zicht op de kwaliteit van de logopedisten: er is sprake van informatie-asymmetrie",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Door een hoger tarief afhankelijk te maken van de extra kwaliteitseisen worden logopedisten gestimuleerd om meer kwaliteit te leveren",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste verklaring is:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-1-q13",
+      "exam_id": "vwo-economie-2015-1",
+      "question_number": 13,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [],
+      "group_title": "Opgave 3",
+      "intro_text": null,
+      "question_text": "Schrijf het vervolg van de brief waarin de directeur de tegenstelling\nonderbouwt.\nGebruik ongeveer 80 woorden.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Enerzijds zijn fusies een goede ontwikkeling omdat logopedisten zo de totale praktijkkosten kunnen verminderen, waardoor ze akkoord kunnen gaan met een lager tarief",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Anderzijds zullen logopedisten door middel van fusies een groter marktaandeel van de logopedische hulp / een grotere marktmacht in een regio krijgen. (Daarmee krijgen zij een sterkere positie in de onderhandelingen met de grote zorgverzekeraars over de contractvoorwaarden.) De zorgverzekeraars zullen dan naar verwachting eerder akkoord gaan met een hoger tarief om in staat te blijven voldoende zorg voor hun klanten in te kopen",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nOpgave 4",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-1-q14",
+      "exam_id": "vwo-economie-2015-1",
+      "question_number": 14,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Binas / Gegevens opzoeken"
+      ],
+      "group_title": "Opgave 4",
+      "intro_text": "Zeker flexibel\nEconoom Theo Julot bestudeert de werking van de arbeidsmarkt in\nNederland. In een publicatie in 2013 onderscheidde hij twee deelmarkten:\nde markt met vaste contracten en die met flexibele contracten (zie tabel).\ntabel 1\ndeelmarkten binnen de arbeidsmarkt\nvaste contracten flexibele contracten\nontslagbescherming sterk zwak / niet\naanpassing lonen neerwaarts star flexibel\nproeftijd mogelijk niet van toepassing\nrelatie werkgever - relatief sterke meer vrijblijvend van\nwerknemer loyaliteit karakter\nJulot meent dat de mobiliteit tussen de arbeidsmarkt met vaste\narbeidscontracten en de arbeidsmarkt met flexibele arbeidscontracten\nonvoldoende is. Zowel de doorstroming van vaste naar flexibele\narbeidscontracten (pijl 1 in figuur 1) als de doorstroming van flexibele naar\nvaste arbeidscontracten (pijl 2 in figuur 1) beschouwt hij als stroef.\nfiguur 1 mobiliteit tussen contractvormen\nflexibele contracten\nzonder ontslagbescherming\nvaste contracten\nmet ontslagbescherming\n1 2\nNaarmate er op de arbeidsmarkt in verhouding meer vaste contracten\nbestaan, kan door loonstarheid en ontslagbescherming bij een recessie\nde prijsvorming op de goederenmarkt gehinderd worden. Met name\ngezien het open karakter van de Nederlandse economie kan zo’n recessie\ndaardoor hardnekkiger worden. Julot zou het in dat opzicht wenselijk\nvinden als vaste arbeidscontracten makkelijker kunnen worden omgezet\nin flexibele arbeidscontracten.",
+      "question_text": "Leg uit op welke manier een recessie hardnekkiger kan worden door\nloonstarheid en ontslagbescherming.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "In een recessie neemt de afzet van bedrijven af. Naarmate er op de arbeidsmarkt meer sprake is van vaste contracten kunnen bedrijven minder snel reageren met een verlaging van de prijzen, aangezien vaste arbeidscontracten het moeilijk maken om de lonen te verlagen (waarmee sprake is van loonstarheid) of tot ontslag over te gaan",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "hierdoor neemt de internationale concurrentiepositie verder af en kan de recessie langer aanhouden / loopt herstel van de concurrentiepositie mogelijk vertraging op",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-1-q15",
+      "exam_id": "vwo-economie-2015-1",
+      "question_number": 15,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Argumentatie & Redeneren"
+      ],
+      "group_title": "Opgave 4",
+      "intro_text": "Julot stelt dat bij beter functionerende arbeidsmarkten het loonniveau bij\nflexibele arbeidscontracten hoger zou moeten zijn dan bij vaste\narbeidscontracten. Hij beargumenteert deze stelling in het licht van\nafwegingen door werkgevers tussen (winst)risico en loonhoogte en\nafwegingen door werkenden tussen (ontslag)risico en loonhoogte.",
+      "question_text": "Verklaar deze stelling en argumentatie van Julot. Betrek in je antwoord\nachtereenvolgens de vraagkant en de aanbodkant van de arbeidsmarkt.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Vragers van arbeid / werkgevers kunnen bij flexibele contracten sneller inspelen op schommelingen in de vraag naar producten. Hierdoor lopen ze niet het risico te blijven zitten met hoge loonkosten van overtollige werknemers. De winstgevendheid stijgt daardoor. Hierdoor valt te verwachten dat ze bereid zullen zijn om extra te betalen aan mensen met een flexibel contract",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Aanbieders van arbeid / werknemers lopen bij flexibele contracten meer risico op verlies van hun baan. Te verwachten valt dat zij ter compensatie een hoger loon zullen vragen dan bij een vast contract",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste verklaring is:\nOpmerking\nVoor antwoorden waarbij vragers en aanbieders op de arbeidsmarkt zijn\nverwisseld, maximaal drie scorepunten toekennen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-1-q16",
+      "exam_id": "vwo-economie-2015-1",
+      "question_number": 16,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "Opgave 4",
+      "intro_text": "Collega-econoom Grootmeester verwacht op basis van de publicatie van\nJulot dat werkgevers minder zullen investeren in het menselijk kapitaal\nvan werknemers met een flexibel contract met het oog op een mogelijk\nberovingsprobleem. Aan de andere kant ziet hij een mogelijkheid dat juist\nde werknemers bij flexibele contracten meer zullen investeren in hun\neigen menselijk kapitaal.",
+      "question_text": "Verklaar dat, met het oog op een mogelijk berovingsprobleem,\nwerkgevers bij flexibele contracten minder bereid zullen zijn om\ninvesteringen te doen in menselijk kapitaal (van werknemers) dan bij\nvaste contracten.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Als werkgevers investeren in menselijk kapitaal van hun werknemers kunnen ze geconfronteerd worden met een berovingsprobleem, omdat de werknemer na de scholing / opleiding dit extra menselijk kapitaal bij een andere werkgever te gelde kan maken met een hoger loon",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Bij flexibele contracten is deze kans groter dan bij vaste contracten, omdat er in mindere mate sprake is van loyaliteit van de kant van de werknemer",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste verklaring is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-1-q17",
+      "exam_id": "vwo-economie-2015-1",
+      "question_number": 17,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "Opgave 4",
+      "intro_text": null,
+      "question_text": "Geef een verklaring voor de mogelijkheid dat werknemers met flexibele\ncontracten zelf meer zullen investeren in hun menselijk kapitaal.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste verklaring zijn:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste verklaring zijn:\n− Werknemers met flexibele contracten zullen mogelijk sterker geneigd\nzijn om zich te scholen, om zo een sterkere positie te krijgen / om zo\nhun verwachte productiviteit / verdiencapaciteit te doen stijgen. Dit\nbiedt uitzicht op een betere onderhandelingspositie / betere\narbeidsvoorwaarden.\n− Werknemers weten dat ze met een flexibel contract het gevaar lopen\nom hun baan te verliezen. Dit kan voor hen aanleiding zijn om nu al in\nzichzelf te investeren, zodat zij bij contractbeëindiging mogelijk sneller\neen nieuwe baan kunnen vinden.\nOpgave 5",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-1-q18",
+      "exam_id": "vwo-economie-2015-1",
+      "question_number": 18,
+      "subject": "Economie",
+      "topic": "Geld, Banken & Inflatie",
+      "subtopics": [
+        "Bewijzen & Afleiden",
+        "Inflatie"
+      ],
+      "group_title": "Opgave 5",
+      "intro_text": "Zekerheid voor de armen\nIn een land bestaat een groot deel van de bevolking uit arme\nhuishoudens, voor wie het vinden van voedsel en een dak boven het\nhoofd steeds een onzekerheid is. Het gezinsinkomen van krap tien dollar\nper week wordt, meestal met meerdere gezinsleden, vaak verdiend met\neenvoudige bedrijfjes: straathandel, vervoer met een handkar of het\nbereiden van eten op straat. Vaste banen bij grotere bedrijven of de\noverheid zijn voor deze armen niet bereikbaar vanwege een gebrek aan\nscholing. Arme mensen zijn gezien hun levensomstandigheden heel\nvatbaar voor ziektes. Goede medische hulp is vaak niet betaalbaar. Veel\narmen komen dan terecht in een situatie van almaar toenemende\narmoede, zonder mogelijkheden om hieraan te ontsnappen, de\nzogenaamde poverty trap.\nEen econoom gaat uit van een model voor de verwachte\ninkomensontwikkeling van gezinnen met relatief lage inkomens. Dit\nmodel, waarbij wordt afgezien van inflatie, wordt weergegeven in figuur 1.\nfiguur 1 huidige en verwachte gezinsinkomens\n24\nverwacht\ngezinsinkomen 22\nna 5 jaar in dollars\nper week 20\nb\n18\n16\n14\n12\na\n10\n8\n6\n4\n2\n00 2 4 6 8 10 12 14 16 18 20\nhuidig gezinsinkomen in dollars per week\nDe gestippelde diagonaal geeft ter referentie de punten waarbij het\nverwachte gezinsinkomen na 5 jaar gelijk is aan het huidige\ngezinsinkomen.\nDe econoom doet twee uitspraken:\n1 De figuur laat zien dat huishoudens met een inkomen van rond de\nUS$ 10 per week het risico lopen in de poverty trap terecht te komen\nals bijvoorbeeld een gezinslid ziek wordt.\n2 Het verschil in lengte tussen pijl a en pijl b correspondeert met een\nverschil in de mogelijkheid om te ruilen over de tijd.",
+      "question_text": "Leg uitspraak 1 uit.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste uitleg is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:\nAls het inkomen onder de US$ 8 uitkomt (doordat bijvoorbeeld bij ziekte\nhet inkomen van een gezinslid wegvalt), is het over 5 jaar verwachte\ninkomen lager dan het huidige.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-1-q19",
+      "exam_id": "vwo-economie-2015-1",
+      "question_number": 19,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Vraag"
+      ],
+      "group_title": "Opgave 5",
+      "intro_text": null,
+      "question_text": "Leg uitspraak 2 uit.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste uitleg is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:\nEen hoger inkomen maakt het mogelijk om meer scholing te volgen\ndoordat kinderen niet meer hoeven mee te werken om het gezinsinkomen\naan te vullen / doordat meer geld beschikbaar is voor investeringen in\nscholing. Dit biedt uitzicht op een hogere inkomenstoename in latere jaren.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-1-q20",
+      "exam_id": "vwo-economie-2015-1",
+      "question_number": 20,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Verzekering",
+        "Averechtse selectie"
+      ],
+      "group_title": "Opgave 5",
+      "intro_text": "De econoom vraagt zich af of een vermindering van het risico dat de\narmen lopen in verband met ziekte, zou kunnen leiden tot een stijging van\nhun welvaart. Daartoe zouden verschillende maatregelen genomen\nkunnen worden. De econoom wil de haalbaarheid van een\nbasisverzekering tegen ziektekosten voor de armen bekijken. Hij verwacht\ndat averechtse selectie een succesvolle invoering van een vrijwillige\nverzekering in de weg zal staan.",
+      "question_text": "Verklaar deze verwachting van de econoom.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Naarmate mensen een laag gezondheidsrisico menen te hebben, zullen zij minder geneigd zijn een ziektekostenverzekering af te sluiten",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De verzekeringsmaatschappij blijft daarmee met relatief slechte risico’s zitten, waardoor hogere premies gerekend moeten worden. (Dit zal vervolgens opnieuw de groep mensen met de minste gezondheidsklachten doen afzien van een verzekering et cetera)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste verklaring is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-1-q21",
+      "exam_id": "vwo-economie-2015-1",
+      "question_number": 21,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Argumentatie & Redeneren",
+        "Verzekering",
+        "Premie"
+      ],
+      "group_title": "Opgave 5",
+      "intro_text": "De econoom adviseert daarom een verplichte verzekering, met als extra\nargument dat door de hoge tijdsvoorkeur van de arme huishoudens geen\ngoed werkende vrijwillige ziektekostenverzekering in dit land mogelijk is.\nHij wil een advies schrijven, waarin hij aanbeveelt dat de overheid de\nverzekering verplicht stelt. In het advies betrekt hij de afweging van de\narmen tussen hun risico-aversie enerzijds en hun tijdsvoorkeur anderzijds\nbij het bepalen van hun bereidheid om premies te betalen voor de\nziektekostenverzekering.",
+      "question_text": "Schrijf dit advies. Ondersteun je argumenten met informatie uit de\ncontext.\nGebruik ongeveer 60 woorden.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Arme huishoudens hebben een hoge tijdsvoorkeur omdat zij (bijna) al hun geld nodig hebben voor dagelijkse primaire behoeften. De armen willen aan de andere kant het risico bij ziekte als het even kan vermijden",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "De tijdsvoorkeur van armen weegt (gezien de conclusie van de econoom) zwaarder dan hun risico-aversie (zij kunnen nu veelal niet betalen om later eventueel een uitkering te ontvangen)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nOpgave 6",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-1-q22",
+      "exam_id": "vwo-economie-2015-1",
+      "question_number": 22,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Berekenen",
+        "Binas / Gegevens opzoeken",
+        "Zuur-base & pH"
+      ],
+      "group_title": "Opgave 6",
+      "intro_text": "Consumptiediamant\nOnderzoeksbureau Leon analyseert het consumptiegedrag van de\ninwoners van een land dat zich langzaam herstelt uit een periode van\nlaagconjunctuur. Het bureau hanteert bij de voorspelling van de\nontwikkeling van de consumptie een zogenoemde consumptiediamant.\nVoor elke maand wordt van een aantal indicatoren berekend in hoeverre\ndeze gunstig of ongunstig zullen zijn voor toename van de consumptie.\nDe berekende waarden worden weergegeven in een figuur. Hoe verder de\nwaarde van een indicator afligt van het midden van de grafiek, des te\ngunstiger de omstandigheden zijn voor de bereidheid van huishoudens\nom meer goederen en diensten te kopen. Een waarde van 0 betekent\nneutraal, dus niet gunstig en niet ongunstig. Een waarde van - 4 betekent\nzeer ongunstig en een waarde van 4 betekent zeer gunstig. Hieronder is\nde consumptiediamant voor oktober afgebeeld.\nfiguur 1 consumptiediamant van oktober\nrente Legenda:\n4 oktober\nneutraal\n3\n2\n1\n0\n-1-1-1\nontwikkeling van ontwikkeling van\nde koopkracht -2-2-2\nde werkloosheid\n-3-3-3\n-4-4-4\nwaarde waarde\naandelenbezit woningbezit\nBureau Leon kent bij het voorspellen van de consumptie niet aan elke\nindicator eenzelfde belang toe. De waarden van elke indicator in de\nconsumptiediamant wordt gecombineerd met de bijbehorende\nwegingsfactor in tabel 1 om tot één samengestelde indicator te komen.\nDeze geeft aan in hoeverre de omstandigheden gunstig zijn voor een\nstijging van de consumptie. In september had de samengestelde indicator\neen waarde van - 0,4.\ntabel 1 wegingsfactoren bij beïnvloeding van consumptie\nbepalende variabelen wegingsfactor\nrente 15\nontwikkeling van de werkloosheid 25\nwaarde woningbezit 20\nwaarde aandelenbezit 15\nontwikkeling van de koopkracht 25\ntotaal 100\nDe toelichting van bureau Leon bevat onder andere de volgende punten:\na Bij het bepalen van de wegingsfactor voor de indicator werkloosheid is\nrekening gehouden met ingebouwde stabilisatoren in de\noverheidsbegroting.\nb In de laagconjunctuur zijn gezinnen voorzichtig en zullen zij mogelijk\nbeslissen hun consumptie uit te stellen. Dit uitstel kan afgeremd\nworden doordat het financieel niet aantrekkelijk is om de consumptie\nuit te stellen.\nc Twee voorraadgrootheden in de figuur geven samen een beeld van de\ninvloed van de vermogenspositie op de ontwikkeling van de\nconsumptie.",
+      "question_text": "Blijkt uit de waarden van de consumptiediamant een daling of een stijging\nvan de werkloosheid in oktober? Licht het antwoord toe.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2015-1/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "een daling van de werkloosheid",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "een daling van de werkloosheid\nEen voorbeeld van een juiste toelichting is:\nWerkloosheid heeft in de diamant de waarde +1, hetgeen duidt op een\npositief effect op de consumptie. Er is dus sprake van daling van de\nwerkloosheid: dit leidt tot een hoger gemiddeld inkomen / geeft de\nconsument meer zekerheid waardoor die meer zal uitgeven.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-1-q23",
+      "exam_id": "vwo-economie-2015-1",
+      "question_number": 23,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Argumentatie & Redeneren",
+        "Zuur-base & pH"
+      ],
+      "group_title": "Opgave 6",
+      "intro_text": null,
+      "question_text": "Zou de indicator voor de ontwikkeling van de werkloosheid hoger of lager\nzijn geweest indien geen rekening was gehouden met automatische\nstabilisatoren? Geef een argument voor je keuze.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "hoger",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "hoger\nVoorbeelden van een juist argument zijn:\n− Door de werkloosheidsuitkeringen zijn de werknemers minder in\ninkomen teruggegaan bij werkloosheid / minder in inkomen gestegen\nbij het weer vinden van werk, waardoor het gevolg van werkloosheid\nvoor de consumptie minder is.\n− Indien in het land sprake is van een progressief stelsel van\ninkomstenbelasting zal bij stijging van de werkloosheid de terugval in\ninkomsten leiden tot een minder dan evenredige daling van de\nconsumptie / zal bij daling van de werkloosheid de toename van\ninkomsten leiden tot een minder dan evenredige stijging van de\nconsumptie.\n(Beide effecten weerspiegelen zich in een lagere wegingsfactor voor\nwerkloosheid dan zonder deze stabilisator zou zijn gehanteerd.)\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-1-q24",
+      "exam_id": "vwo-economie-2015-1",
+      "question_number": 24,
+      "subject": "Economie",
+      "topic": "Geld, Banken & Inflatie",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Rente"
+      ],
+      "group_title": "Opgave 6",
+      "intro_text": null,
+      "question_text": "Kun je uit de waarde die in de figuur aan de rente is gegeven concluderen\ndat uitstel van consumptie in verband hiermee financieel aantrekkelijk is\ngeweest in oktober? Verklaar het antwoord.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "nee",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "nee\nEen voorbeeld van een juiste verklaring is:\nDe rente heeft een positief effect gehad op de consumptie, en daarmee is\nuitstel dus niet aantrekkelijk geweest in oktober.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-1-q25",
+      "exam_id": "vwo-economie-2015-1",
+      "question_number": 25,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "Opgave 6",
+      "intro_text": null,
+      "question_text": "Zal volgens bureau Leon de vermogenspositie van de gezinnen in oktober\neen positieve invloed hebben op de ontwikkeling van de consumptie?\nVerklaar je antwoord met behulp van de figuur en de tabel.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "nee",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "nee\nEen voorbeeld van een juiste verklaring is:\nHet positieve effect van de indicator ‘waarde aandelenbezit’ (+1) is als\ngevolg van de lagere wegingsfactor minder sterk dan het negatieve effect\nvan ‘waarde woningbezit’ (−1). (Dit betekent dat de vermogenspositie\nongunstig is voor de ontwikkeling van de consumptie.)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2015-1-q26",
+      "exam_id": "vwo-economie-2015-1",
+      "question_number": 26,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "Opgave 6",
+      "intro_text": null,
+      "question_text": "Zal bureau Leon concluderen dat de omstandigheden voor de consumptie\nin oktober verbeterd zijn ten opzichte van september? Verklaar het\nantwoord met een berekening.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "ja",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "ja\nVoorbeeld van een juiste berekening:\n15 × 2 + 25 × 1 + 20 × −1 + 15 × 1 + 25 × −2 = 0 en dat is hoger dan −0,4\n5 Inzenden scores\nVerwerk de scores van de alfabetisch eerste vijf kandidaten per examinator in het\nprogramma WOLF.\nZend de gegevens uiterlijk op 26 mei naar Cito.\nDe normering in het tweede tijdvak wordt mede gebaseerd op door kandidaten behaalde\nscores. Als het tweede tijdvak op uw school wordt afgenomen, zend dan ook van uw\ntweede-tijdvak-kandidaten de deelscores in met behulp van het programma WOLF.\neinde \naanvulling op het correctievoorschrift 2015-1\neconomie vwo\nCentraal examen vwo\nTijdvak 1\nCorrectievoorschrift\nAan de secretarissen van het eindexamen van de scholen voor vwo\nBij het centraal examen economie vwo:\nOp pagina 5 van het correctievoorschrift, bij vraag 1 moeten altijd 2 scorepunten\nworden toegekend, ongeacht of er wel of geen antwoord gegeven is, en ongeacht het\ngegeven antwoord.\nIk verzoek u dit bericht door te geven aan de correctoren economie vwo.\nNamens het College voor Toetsen en Examens,\nDrs. P.J.J. Hendrikse,\nVoorzitter",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q1: bij vraag 1 moeten altijd 2 scorepunten worden toegekend, ongeacht of er wel of geen antwoord gegeven is, en ongeacht het gegeven antwoord."
+  ]
+}

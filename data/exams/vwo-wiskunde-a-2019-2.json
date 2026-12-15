@@ -1,0 +1,1012 @@
+{
+  "id": "vwo-wiskunde-a-2019-2",
+  "subject": "Wiskunde A",
+  "year": 2019,
+  "period": 2,
+  "title": "VWO Wiskunde A 2019 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 1.4,
+  "max_points": 83,
+  "source_url": "https://www.examenblad.nl/2019/vwo/vakken/exacte-vakken/wiskunde-a-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-a-2019-2-q01",
+      "exam_id": "vwo-wiskunde-a-2019-2",
+      "question_number": 1,
+      "subject": "Wiskunde A",
+      "topic": "Statistiek & Normale Verdeling",
+      "subtopics": [
+        "Berekenen",
+        "Ecologie & Kringlopen"
+      ],
+      "group_title": "Continu Vakantie Onderzoek",
+      "intro_text": "Het Centraal Bureau voor de Statistiek (CBS) doet sinds 1990 jaarlijks\nonderzoek naar het vakantiegedrag van Nederlanders. Dit onderzoek\nwordt het Continu Vakantie Onderzoek (CVO) genoemd.\nBij dit onderzoek gaat het CBS niet uit van alle Nederlanders. Mensen die\nniet op vakantie kunnen doordat ze bijvoorbeeld in een instelling zitten,\ndoen niet mee in het onderzoek. De onderzochte populatie wordt de CVO-\npopulatie genoemd. Deze is dus kleiner dan de hele Nederlandse\npopulatie.\nUit het CVO blijkt dat 80,7% van de CVO-populatie in 2016 ten minste één\nkeer op vakantie is geweest. Deze 80,7% ging maar liefst 35,5 miljoen\nkeer op vakantie: een gemiddelde van 2,78 vakanties per persoon.\nMet behulp van deze gegevens is de omvang van de CVO-populatie\nin 2016 te berekenen.",
+      "question_text": "Bereken de omvang van de CVO-populatie in 2016. Geef je antwoord in\ngehele duizendtallen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2019-2/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het aantal personen dat op vakantie gaat, is 35,5 ( 12,76...) miljoen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gehele CVO-populatie is 12,76...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 15 824000",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2,78 =\n0,807 miljoen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2019-2-q02",
+      "exam_id": "vwo-wiskunde-a-2019-2",
+      "question_number": 2,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Ecologie & Kringlopen"
+      ],
+      "group_title": "Continu Vakantie Onderzoek",
+      "intro_text": "In het vervolg van deze opgave zullen we de CVO-populatie gewoon\n‘Nederlanders’ noemen. Uit het CVO blijkt dat het aantal vakanties naar\nhet buitenland in de loop van de jaren behoorlijk veranderd is. In figuur 1\nis het verloop van het aantal buitenlandse vakanties weergegeven.\nfiguur 1 aantal buitenlandse vakanties\n19 000\naantal (x1000) 18 000\n17 000\n16 000\n15 000\n14 000\n13 000\n12 000\n11 000\n10 000\n0\n1990 1992 1994 1996 1998 2000 2002 2004 2006 2008 2010 2012 2014\njaar\nIn figuur 1 is bovendien de trendlijn voor het verloop van het aantal\nbuitenlandse vakanties met een stippellijn in de periode tot en met 2001\nweergegeven.\nHoewel het CVO pas sinds 1990 plaatsvindt, is er, gebruikmakend van de\ntrendlijn tot en met 2001, toch een uitspraak te doen over het aantal\nbuitenlandse vakanties in de periode voorafgaand aan 1990.",
+      "question_text": "Bereken met behulp van lineair extrapoleren het aantal buitenlandse\nvakanties in 1985.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het aflezen van twee punten van de grafiek in de periode 1990−2001, bijvoorbeeld (1990, 11 100) en (2001, 14 400)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "=",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(Uitgaande van, bijvoorbeeld, 11100 in 1990:) de bijbehorende waarde in 1985 is (11100 −⋅ 5 300 ) 9600 =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (het aantal buitenlandse vakanties in 1985 is gelijk aan) 9 600 000 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\nDe gemiddelde toename per jaar is 14 400 11100 ( 300) −\n2001 1990 −\nof\n- Het aflezen van twee punten van de grafiek in de periode 1990−2001,\nbijvoorbeeld (1990, 11 100) en (2001, 14 400) 1\nDe richtingscoëfficiënt van de trendlijn is 14 400 11100 ( 300) −\n- = (1p)\n2001 1990 −\n- (Met de formule van de trendlijn A = 300 ⋅+ t 11100 met A het aantal\nbuitenlandvakanties in duizendtallen en t de tijd in jaren met t = 0 in\nhet jaar 1990:) de waarde in 1985 is (300 ⋅−+ 5 11100 ) 9600 = 1\n- Het antwoord: (het aantal buitenlandse vakanties in 1985 is gelijk aan)\n9 600 000 (of nauwkeuriger) 1\nOpmerkingen\n− Bij het aflezen is een marge van 100 (×1000) toegestaan.\n− Voor een aanpak gebaseerd op het verlengen van de grafiek, geen\nscorepunten toekennen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2019-2-q03",
+      "exam_id": "vwo-wiskunde-a-2019-2",
+      "question_number": 3,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Formule",
+        "Lineair"
+      ],
+      "group_title": "Continu Vakantie Onderzoek",
+      "intro_text": "In figuur 1 is te zien dat de lineaire trend die er tot en met 2001 was,\neindigt. In 2002 is er een forse toename. Die is te verklaren doordat het\nCBS sinds 2002 één of meer overnachtingen bij familie in het buitenland\nook als een vakantie telt, terwijl dat in de jaren ervoor niet het geval was.\nIn figuur 2 is nogmaals het aantal buitenlandse vakanties weergegeven.\nVerder is ook het verloop van het totaal aantal vakanties (in binnen- en\nbuitenland samen) weergegeven. Bovendien is voor beide een model\nopgesteld en weergegeven. Die modellen komen pas na de volgende\nvraag aan de orde.\nfiguur 2 aantal vakanties in binnen- en buitenland\n40 000\naantal (x1000) 35 000\n30 000\n25 000\n20 000\n15 000\n10 000\n0\n1990 1992 1994 1996 1998 2000 2002 2004 2006 2008 2010 2012 2014\njaar\nLegenda:\ntotaal aantal vakanties model totaal aantal vakanties\naantal vakanties buitenland model aantal vakanties buitenland",
+      "question_text": "Onderzoek met behulp van de werkelijke aantallen in figuur 2 of het\npercentage buitenlandse vakanties als percentage van het totaal aantal\nvakanties in de periode 2002–2016 is toe- of afgenomen.\nBij de modellen in figuur 2 horen de volgende formules:\nB = - 10,1 ² t + 587 t + 10 200 en T = - 20,3 ² t + 951 t + 24 800",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2019-2/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het totaal aantal vakanties is in 2002 en 2016 gelijk",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het aantal buitenlandse vakanties is in 2016 groter dan in 2002",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het percentage buitenlandse vakanties is dus toegenomen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Het aantal buitenlandse vakanties was in 2002 en 2016 respectievelijk\n16 750 en 17 800 (duizend) en het totaal aantal vakanties was in beide\njaren (ongeveer) 35 500 (duizend) 1\n- Het aantal buitenlandse vakanties is (in de periode 2002–2016)\ngestegen en het totaal aantal vakanties niet 1\n- De conclusie: het percentage buitenlandse vakanties is (in de periode\n2002–2016) toegenomen 1\nof\n- Het aantal buitenlandse vakanties was in 2002 en 2016 respectievelijk\n16 750 en 17 800 (duizend) en het totaal aantal vakanties was in beide\njaren (ongeveer) 35 500 (duizend) 1\n- In 2002 was het aantal buitenlandse vakanties minder dan de helft van\nhet totaal aantal vakanties en in 2016 was dat meer dan de helft 1\n- De conclusie: het percentage buitenlandse vakanties is (in de periode\n2002–2016) toegenomen 1\nof\n- Het aantal buitenlandse vakanties was in 2002 en 2016 respectievelijk\n16 750 en 17 800 (duizend) en het totaal aantal vakanties was in beide\njaren (ongeveer) 35 500 (duizend) 1\n- De percentages: 16 750 35 500 100 ⋅ = 47,1...(%) en 17 800 35 500 100 ⋅ = 50,1...(%) (1p)\n- De conclusie: het percentage buitenlandse vakanties is (in de periode\n2002–2016) toegenomen 1\nOpmerking\nBij het aflezen is een marge van 500(duizend) toegestaan.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2019-2-q04",
+      "exam_id": "vwo-wiskunde-a-2019-2",
+      "question_number": 4,
+      "subject": "Wiskunde A",
+      "topic": "Veranderingen & Differentiëren",
+      "subtopics": [
+        "Berekenen",
+        "Maximum"
+      ],
+      "group_title": "Continu Vakantie Onderzoek",
+      "intro_text": "In dit model is B het aantal buitenlandse vakanties per jaar, T het totaal\naantal vakanties per jaar en t de tijd in jaren met t = 0 in het jaar 1990.\nB en T zijn beide in duizenden.\nVolgens bovenstaand model had het aantal binnenlandse vakanties ook\neen maximum.",
+      "question_text": "Bereken in welk jaar dat was.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het aantal binnenlandse vakanties is gelijk aan T − B",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "T − B = − 20,3 ² t + 951 t + 24 800 − ( 10,1 ² − t + 587 t + 10 200) ( = − 10,2 t 2 + 364 t + 14 600)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe de t-waarde bij het maximum van T − B kan worden bepaald",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: ( t = 17,8... , dus in het jaar) 2008",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2019-2-q05",
+      "exam_id": "vwo-wiskunde-a-2019-2",
+      "question_number": 5,
+      "subject": "Wiskunde A",
+      "topic": "Veranderingen & Differentiëren",
+      "subtopics": [
+        "Berekenen",
+        "Stijgen"
+      ],
+      "group_title": "Continu Vakantie Onderzoek",
+      "intro_text": "Het CBS onderzoekt ook hoe lang mensen op vakantie gaan. Hoewel\nNederlanders steeds vaker op vakantie gaan, worden deze vakanties\nsteeds korter.\nEen model dat het aantal vakanties per jaar en de lengte van deze\nvakanties beschrijft, is:\nA = 0,0136 t + 2,43 en L =- 0,024 t + 9,3\nIn dit model is A het gemiddelde aantal vakanties per jaar per\nNederlander, L de gemiddelde lengte van een vakantie in dagen, en t is\nweer de tijd in jaren met t = 0 in het jaar 1990.\nVolgens dit laatste model blijft het aantal dagen per jaar dat een\nNederlander gemiddeld op vakantie gaat, de rest van deze eeuw stijgen.",
+      "question_text": "Bereken vanaf welk jaar een Nederlander gemiddeld minstens 25 dagen\nop vakantie gaat per jaar.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het aantal dagen per jaar dat een Nederlander gemiddeld op vakantie gaat, is gelijk aan A L ⋅",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "A L ⋅ = (0,0136 t + 2,43)( 0,024 − t + 9,3) ( = − 0,0003264 t 2 + 0,06816 t + 22,599)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe de vergelijking (0,0136 t + 2,43)( 0,024 − t + 9,3) = 25 (of − 0,0003264 t 2 + 0,06816 t + 22,599 = 25 ) kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: ( t = 44,8... , dus vanaf het jaar) 2035",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\nOpmerking\nAls een kandidaat gerekend heeft met 24,5 dagen vakantie per jaar,\nhiervoor geen scorepunten in mindering brengen.\nVraag Antwoord Scores\nLengtegroei bij jongens",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2019-2-q06",
+      "exam_id": "vwo-wiskunde-a-2019-2",
+      "question_number": 6,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Lengtegroei bij jongens",
+      "intro_text": "In deze opgave bekijken we de (gemiddelde) lengte van Nederlandse\njongens tot 21 jaar. Met ‘lengte’ wordt in de hele opgave de gemiddelde\nlengte bedoeld.\nWe gebruiken in deze opgave een veelgebruikt model uit de\nkindergeneeskunde, het zogenaamde KKP-model. In dit model bestaat de\nlengte uit drie componenten L1, L2 en L3. Bij elkaar opgeteld geven deze\ndrie componenten de lengte van Nederlandse jongens. In figuur 1 staan\nde drie componenten L1, L2 en L3 en is ook de som van de drie getekend.\nfiguur 1\n200\nlengte\n(in cm) L1 + L2 + L3\n180\n160\n140\n120\n100\nL2\n80 L1\n60\n40\n20\nL3\n0\n0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21\nleeftijd (in jaren)\nIn het eerste half jaar is de bijdrage van de componenten L2 en L3 voor de\nlengte verwaarloosbaar en is L1 alleen een goede benadering voor de\nlengte. De formule voor L1 is:\nL = 76,4 19,4 0,9704 - × w\n1 met L1 in cm en w de leeftijd in weken\nDe formule die hoort bij L1 heeft een grenswaarde.",
+      "question_text": "Bereken na hoeveel weken de waarde van L1 10 cm van deze\ngrenswaarde verwijderd is. Geef je antwoord in gehele weken.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2019-2/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De grenswaarde is 76,4 (cm)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De vergelijking 76,4 19,4 0,9704 − ⋅ w = 66,4 moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe de vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: ( w = 22,0... , dus: na) 22 (weken)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2019-2-q07",
+      "exam_id": "vwo-wiskunde-a-2019-2",
+      "question_number": 7,
+      "subject": "Wiskunde A",
+      "topic": "Veranderingen & Differentiëren",
+      "subtopics": [
+        "Berekenen",
+        "Raaklijn & Helling"
+      ],
+      "group_title": "Lengtegroei bij jongens",
+      "intro_text": null,
+      "question_text": "Bereken met behulp van de afgeleide van L1 de groeisnelheid in cm/week\nvan een jongen een half jaar na zijn geboorte, dus als w = 26 . Geef je\nantwoord in twee decimalen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "L ′ = − 19,4 ln(0,9704) 0,9704 ( 0,582... 0,9704 ) ⋅ ⋅ w = ⋅ w",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "L ′ 1 (26) = 0,266...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 0,27 (cm/week)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2019-2-q08",
+      "exam_id": "vwo-wiskunde-a-2019-2",
+      "question_number": 8,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Bewijzen & Afleiden",
+        "Raaklijn & Helling"
+      ],
+      "group_title": "Lengtegroei bij jongens",
+      "intro_text": "Na het eerste halfjaar is de bijdrage van de component L2 niet meer te\nverwaarlozen. De formule voor L2 is:\nL =- 0,235 t 2 + 9,5 t - 4,7\n2 met L2 in cm en t de leeftijd in jaren\nDeze formule speelt verderop in deze opgave nog een rol.\nDe component L3 is de extra lengte als gevolg van de groeispurt die\njongens in de pubertijd ondergaan. De formule voor L3 is:\n16,1\nL = met L3 in cm en t de leeftijd in jaren\n3 + 16,4 1,2 - t\n1 e\nVoor de afgeleide van L3 geldt:\n19,32 e × 16,4 1,2 - t\nL =\n3 2\n 1 + e 16,4 1,2 - t ",
+      "question_text": "Toon aan dat de bovenstaande formule van de afgeleide juist is.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De afgeleide van 16,4 1,2 e − t is − 1,2 e ⋅ 16,4 1,2 − t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "L ′ = 16,1 ⋅−⋅− 1 1,2 e ⋅ ⋅ ( 1 e + ) (of 3 ( 1 e + 16,4 1,2 − t ) ⋅− 0 16,1 ⋅− 1,2 e ⋅ 16,4 1,2 − t L ′ = )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit herleiden tot: L ′ =",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "16,4 1,2 − t 16,4 1,2 − t − 2\n3 16,4 1,2 − t 2\n( 1 e + )\n19,32 e ⋅ 16,4 1,2 − t\n3 16,4 1,2 − t 2\n( 1 e + )",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2019-2-q09",
+      "exam_id": "vwo-wiskunde-a-2019-2",
+      "question_number": 9,
+      "subject": "Wiskunde A",
+      "topic": "Veranderingen & Differentiëren",
+      "subtopics": [
+        "Berekenen",
+        "Raaklijn & Helling"
+      ],
+      "group_title": "Lengtegroei bij jongens",
+      "intro_text": "Met behulp van de afgeleide van L3 kun je op elk moment in de pubertijd\nberekenen hoe groot de extra groeisnelheid als gevolg van die\ngroeispurt is.",
+      "question_text": "Bereken met behulp van die afgeleide hoe groot de extra groeisnelheid in\ncm/jaar maximaal is. Geef je antwoord in één decimaal.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het maximum van L ′ moet worden berekend 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe het maximum van L ′ kan worden berekend 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 4,8 (cm/jaar)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2019-2-q10",
+      "exam_id": "vwo-wiskunde-a-2019-2",
+      "question_number": 10,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Formule",
+        "Grafiek"
+      ],
+      "group_title": "Lengtegroei bij jongens",
+      "intro_text": "De som van L1, L2 en L3 levert de lengte L van een jongen. L kan met de\nvolgende formule beschreven worden:\nt 2 16,1\nL =- 19,4 0,2096 0,235 × - t + 9,5 t + 71,7 +\n1 + e 16,4 1,2 - t\nHierbij is L in cm en t de leeftijd in jaren.",
+      "question_text": "Laat zien hoe deze formule met behulp van de drie genoemde\ncomponenten kan worden opgesteld.\nIn figuur 2 zijn voor de leeftijden van 1 jaar tot en met 21 jaar zowel de\nmodellengte volgens de KKP-formule (de vloeiende kromme) als de echte\ngroeigegevens, gebaseerd op de gemiddelde (werkelijke) lengte van\njongens, (de stippen) weergegeven. Zoals je kunt zien, past het KKP-\nmodel behoorlijk goed bij de werkelijkheid; de stippen passen nagenoeg\nperfect op de kromme.\nOmdat het verschil tussen de echte groeigegevens en die van het model\nzo klein is, is die afwijking tussen de echte groeigegevens en de lengte\nvolgens het model nog eens weergegeven als de gestippelde,\nonregelmatige grafiek. Hierbij moet de rechter verticale as gebruikt\nworden. Zo is uit figuur 2 bijvoorbeeld af te lezen dat de werkelijke lengte\nop 8-jarige leeftijd 0,15 cm afwijkt van de lengte volgens het model.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De variabele w in 1L vertalen in de variabele t in jaren: w = 52t dus L w ( ) = L (52 ) t = 76,4 19,4 0,9704 − ⋅ 52 t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "L = 76,4 19,4 − ⋅ ( 0,9704 ) 76,4 19,4 0,2096 ≈ − ⋅",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus L + L 2( = ( 76,4 19,4 0,2096 − ⋅ t ) ( + − 0,235 t 2 + 9,5 t − 4,7 ) 1 = 76,4 − 4,7 19,4 0,2096 − ⋅ t − 0,235 t 2 + 9,5 ) t = 71,7 19,4 0,2096 − ⋅ t − 0,235 t 2 + 9,5 t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "L ( = L 1 + L 2 + L 3 ) = − 19,4 0,2096 ⋅ − 0,235 t + 9,5 t + 71,7 +",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "1 1\n52 t t\n1\nt 2 16,1\n1 e + 16,4 1,2 − t",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2019-2-q11",
+      "exam_id": "vwo-wiskunde-a-2019-2",
+      "question_number": 11,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Berekenen",
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "Lengtegroei bij jongens",
+      "intro_text": "figuur 2\n245,00 0,5\nechte lengte; 235,00 afwijking\nKKP-formule 0,4 (in cm)\n225,00\n(beide in cm)\n215,00\n205,00 0,3\n195,00\n185,00 0,2\n175,00\n165,00 0,1\n155,00\n145,00 0\n135,00\n125,00 −0,1\n115,00\n105,00 −0,2\n95,00\n85,00 −0,3\n75,00\n65,00 −0,4\n0\n1 3 5 7 9 11 13 15 17 19 21\nlengte (in jaren)\nLegenda:\nwerkelijkheid\nmodel\nafwijking\nIn figuur 2 is af te lezen bij welke leeftijd de absolute afwijking van de\nberekende gemiddelde lengte met de KKP-formule ten opzichte van de\nechte groeigegevens het grootst is.\nDe figuur staat ook, vergroot, op de uitwerkbijlage.",
+      "question_text": "Bepaal met behulp van de figuur op de uitwerkbijlage bij welke leeftijd die\nafwijking relatief het grootst is. Licht je antwoord toe.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2019-2/fig-p10-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-a-2019-2/worksheet-q11.png",
+      "rubric": [
+        {
+          "criterion": "Het bepalen van de afwijking (–)0,26 (cm) en de lengte 76 (cm) op leeftijd 1 (jaar)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het bepalen van de afwijking 0,42 (cm) en de lengte 162 (cm) op leeftijd 13 (jaar)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De berekening van de procentuele afwijkingen op deze momenten: 0,34… (%) respectievelijk 0,25…(%)",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (op een leeftijd van) 1 jaar (is die afwijking relatief het grootst)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\nOpmerkingen\n− Voor de afgelezen afwijkingen mag 0,02 cm worden afgeweken; voor de\nafgelezen lengtes mag 2 cm worden afgeweken.\n− Voor het derde antwoordelement mag voor een niet volledig juist\nantwoord 1 scorepunt worden toegekend.\n− Als een kandidaat zijn redenering baseert op (minimaal) twee\nwaarnemingen bij andere leeftijden dan 1 en 13 jaar, ten hoogste\n3 scorepunten voor deze vraag toekennen.\nVraag Antwoord Scores\nWetmatige beweging",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2019-2-q12",
+      "exam_id": "vwo-wiskunde-a-2019-2",
+      "question_number": 12,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Wetmatige beweging",
+      "intro_text": "Ruim 50 jaar geleden maakte de kunstenaar figuur 1\nPeter Struycken het werk ‘Wetmatige beweging’.\nDit kunstwerk is opgebouwd uit 625 zwarte\nvormen: vierkanten en andere rechthoeken, die\nmet een bepaalde regelmaat verdeeld zijn over\neen wit vlak.\nZie figuur 1.\nElk van de 625 zwarte vormen is gemaakt op\nbasis van een 3×3-rooster van 9 vierkanten.\nHierbij gelden de volgende voorwaarden:\n- het middelste vierkant in zo’n 3×3-rooster is altijd zwart;\n- een vorm bestaat uit 1, 2, 3, 4, 6 of 9 zwarte vierkanten;\n- een vorm is een rechthoek (en kan dus ook een vierkant zijn).\nZie figuur 2 voor vier voorbeelden.\nfiguur 2\nDe twee vierkante vormen in figuur 2 worden als verschillende vormen\nopgevat, omdat ze op verschillende plaatsen in het 3×3-rooster staan.",
+      "question_text": "Bereken hoeveel verschillende vormen de kunstenaar op deze manier kan\nmaken.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2019-2/fig-p12-02.png",
+        "/exam-assets/vwo-wiskunde-a-2019-2/fig-p12-03.png",
+        "/exam-assets/vwo-wiskunde-a-2019-2/fig-p12-04.png",
+        "/exam-assets/vwo-wiskunde-a-2019-2/fig-p12-05.png",
+        "/exam-assets/vwo-wiskunde-a-2019-2/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een vorm van 1 vierkant kan op 1 manier geplaatst worden, een vorm van 9 vierkanten kan ook op 1 manier geplaatst worden en een vorm van 4 vierkanten kan op 4 manieren geplaatst worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een vorm van 2 vierkanten kan liggend (of staand) op 2 manieren geplaatst worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een vorm van 3 vierkanten kan liggend (of staand) op 1 manier geplaatst worden en een vorm van 6 vierkanten kan liggend (of staand) op 2 manieren geplaatst worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een vorm van 2, 3 of 6 vierkanten kan zowel liggend als staand geplaatst worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het gevraagde aantal verschillende vormen is 1 1 + + 4 + ⋅+ ⋅+ ⋅ 2 2 2 1 2 2 = 16",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Er is 1 vorm bestaande uit 1 vierkant en er is 1 vorm bestaande uit 9\nvierkanten en er zijn 4 vormen bestaande uit 4 vierkanten 1\n- Er zijn 4 vormen bestaande uit 2 vierkanten (1p)\n- Er zijn 2 vormen bestaande uit 3 vierkanten (1p)\n- Er zijn 4 vormen bestaande uit 6 vierkanten (1p)\n- Het gevraagde aantal verschillende vormen is 1 1 + + 4 + 4 + 2 + 4 = 16 (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2019-2-q13",
+      "exam_id": "vwo-wiskunde-a-2019-2",
+      "question_number": 13,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Berekenen"
+      ],
+      "group_title": "Wetmatige beweging",
+      "intro_text": "In deze opgave gaan we ervan uit dat de hokjes in het 3×3-rooster\nallemaal 1 cm bij 1 cm zijn.\nOm de totale oppervlakte te berekenen van de 625 gebruikte zwarte\nvormen, verdelen we het werk in 9 delen. Zie de uitwerkbijlage. In elk deel\nkomt slechts één type vorm voor.\n- Het middelste deel bestaat uit één vorm met oppervlakte 4 cm2.\n- Er zijn 4 delen die elk uit 12 dezelfde vormen bestaan.\n- Er zijn 4 driehoekige delen met elk evenveel vormen.",
+      "question_text": "Bereken de totale oppervlakte in cm2 van de 625 gebruikte zwarte vormen\ndoor uitsluitend gebruik te maken van bovenstaande gegevens en de\nfiguur op de uitwerkbijlage.\nIn het midden van het kunstwerk staat dus één vorm met oppervlakte\n4 cm2. Dat is tevens de enige vorm met oppervlakte 4 cm2 die in het\nkunstwerk voorkomt. Je kunt het kunstwerk opgebouwd zien vanuit het\nmidden door vanuit dat midden naar de rand van het kunstwerk te ‘lopen’.\nJe komt dan steeds een volgende zogeheten schil tegen, een\nrechthoekige rand van vormen. Zie ook figuur 3. Vanuit het midden is het\nwerk opgebouwd uit 12 schillen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-a-2019-2/worksheet-q13.png",
+      "rubric": [
+        {
+          "criterion": "Het aantal vormen in elk van de genoemde driehoekige delen is 625 −⋅ 4 12 1 −= 144",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oppervlaktes van de vormen op de diagonalen zijn 2 (cm2) en 6 (cm2), de oppervlaktes van de vormen in de driehoekige delen zijn 1, 3 en 9 (cm2)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De totale oppervlakte is 1 4 12 (2 ⋅+ ⋅ + 2 + 6 + 6) 144 (1 3 + ⋅ + + + 3 9) (cm2)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 2500 (cm2)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "4\nOpmerking\nAls uitsluitend en herkenbaar gewerkt is met de later in de opgave\ngenoemde formules voor O n , voor deze vraag geen scorepunten ( )\ntoekennen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2019-2-q14",
+      "exam_id": "vwo-wiskunde-a-2019-2",
+      "question_number": 14,
+      "subject": "Wiskunde A",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Wetmatige beweging",
+      "intro_text": "In het vervolg van deze opgave bekijken we delen van dit kunstwerk,\nwaarbij het aantal schillen variabel is. Het aantal schillen noemen we n.\nVoor het originele kunstwerk geldt dus n = 12 .\nMet bijvoorbeeld n = 2 krijgen we het deel van het figuur 3\nkunstwerk zoals in figuur 3. In figuur 3 zie je ook\nde 2 verschillende schillen plus de middenvorm\nmet oppervlakte 4 cm2.\nIn figuur 3 zijn in totaal 24 vormen rondom de vorm met oppervlakte 4 cm2\nin het midden gerangschikt. Deze 24 vormen zijn als volgt onderverdeeld:\n- vier keer , vier keer , vier keer en vier keer ;\n- twee keer , twee keer , twee keer en twee keer .\nStel je voor dat je deze 24 vormen weghaalt van hun huidige posities en\nze daarna willekeurig over de zo vrijgekomen posities gaat herverdelen\nzonder de vormen te draaien. De middenvorm met oppervlakte 4 cm2 blijft\ndaarbij dus op zijn plaats.",
+      "question_text": "Bereken hoeveel verschillende figuren je zo kunt krijgen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2019-2/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "  manieren geplaatst  4  worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "         manieren",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "  ⋅  ⋅  ⋅  ⋅ ⋅ ⋅",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 1 10 ⋅ 17 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "De eerste vier dezelfde vormen kunnen op 24  \nDe andere vormen op 20   , 16   , 12   , 8  , 6  en 4 \n 4   4   4   2  2  2\nHet totaal aantal manieren is 24   20  16  12  8 6 4\n 4  4  4  4  2 2 2\nof\n- De 24 vormen kunnen op 24! manieren geplaatst worden (als de 24\nvormen als allemaal van elkaar verschillend beschouwd worden) 1\n24!\n- Herhaald gebruik van dezelfde vormen leidt tot: (2p)\n( ) 4! 4 ⋅ ( ) 2! 4\n- Het antwoord: 1 10 ⋅ 17 (of nauwkeuriger) (1p)\nOpmerking\nVoor het tweede antwoordelement in het tweede antwoordalternatief mag\nvoor een niet volledig juist antwoord 1 scorepunt worden toegekend.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2019-2-q15",
+      "exam_id": "vwo-wiskunde-a-2019-2",
+      "question_number": 15,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Bewijzen & Afleiden",
+        "Formule",
+        "Herleiden"
+      ],
+      "group_title": "Wetmatige beweging",
+      "intro_text": "De totale oppervlakte in cm2 van de gebruikte vormen bij n schillen\nnoemen we O n . ( )\nVoor O n is een formule opgesteld: ( )\n(1) O n ( ) =× 1 4 + n × (2 + 2 + 6 + 6) + 1 n × (1 + 2 n - 1) (1 × + 3 + 3 + 9)\n2\nDeze formule is te herschrijven als:\n(2) O n ( ) = (4 n + 2) 2",
+      "question_text": "Laat zien dat beide formules (1) en (2) te herleiden zijn tot dezelfde\nformule.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "1 ⋅⋅ n (1 + 2 n − 1) = n 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Formule (1) kan als volgt herschreven worden: O n ( ) = 4 16 + n + 16 n 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Formule (2) kan als volgt herschreven worden: O n ( ) = ( 4 n + 2 ) 2 = 16 n 2 + 16 n + 4 ( = 4 16 + n + 16 n 2 )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\n2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2019-2-q16",
+      "exam_id": "vwo-wiskunde-a-2019-2",
+      "question_number": 16,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Wetmatige beweging",
+      "intro_text": "Formule (2) is een directe formule. We kunnen deze formule ook\ngebruiken om een recursieve formule op te stellen voor O n . ( )\nZo’n formule heeft de vorm:\nO n ( + 1) = O n ( ) + an + b met O (0) = 4",
+      "question_text": "Bereken de waarden van a en b.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "O (1) = 4 + b",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "O (1) = 36 dus b = 32",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "O (2) = O (1) + a ⋅+ 1 b = 36 + a + 32",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "O (2) = 100 dus a = 32",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak op basis van voorbeeldwaarden:\nof een aanpak als:\n- O n ( + 1) = (4( n + 1) + 2) 2 = (4 n + 6) 2 = 16 n 2 + 48 n + 36 (1p)\n- O n ( + 1) − O n ( ) = 16 n 2 + 48 n + 36 − (16 n 2 + 16 n + 4) (1p)\n- Dit geeft O n ( + 1) − O n ( ) = 32 n + 32 (1p)\n- O n ( + 1) = O n ( ) + 32 n + 32 (dus a = 32 en b = 32 ) (1p)\nVraag Antwoord Scores\nDe bankenformule",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2019-2-q17",
+      "exam_id": "vwo-wiskunde-a-2019-2",
+      "question_number": 17,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "De bankenformule",
+      "intro_text": "Binnen de economie spelen rentepercentages en de bijbehorende\nverdubbelingstijden een grote rol. De verdubbelingstijd is de tijd die nodig\nis om een bedrag te verdubbelen.\nIn de praktijk wordt er binnen de economie vaak gebruikgemaakt van\nvuistregels om bij een gegeven rentepercentage de verdubbelingstijd te\nschatten.\nTwee voorbeelden van zo’n vuistregel zijn de zogeheten 72-regel en de\nzogeheten bankenformule:\n72\n- volgens de 72-regel geldt: T = ;\np\n70\n- volgens de bankenformule geldt: T = .\np\nIn beide vuistregels is p het rentepercentage per jaar en is T de\nverdubbelingstijd in jaren.\nEen bank biedt een spaarrekening met een rente van 1,00% per jaar aan.\nMet behulp van de bankenformule kan geschat worden welke\nverdubbelingstijd hierbij geldt. Om met de 72-regel tot dezelfde\nverdubbelingstijd te komen, zou er een iets hoger rentepercentage\nmoeten gelden.",
+      "question_text": "Bereken dit percentage. Geef je antwoord in twee decimalen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De schatting van de verdubbelingstijd (met de bankenformule): 70 (jaar)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe de vergelijking 72 70 kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 1,03 (%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "p =",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2019-2-q18",
+      "exam_id": "vwo-wiskunde-a-2019-2",
+      "question_number": 18,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Vergelijking"
+      ],
+      "group_title": "De bankenformule",
+      "intro_text": "De schatting van de verdubbelingstijd volgens de 72-regel valt altijd hoger\nuit dan de schatting volgens de bankenformule. Hoe hoger het\nrentepercentage echter is, hoe kleiner het verschil in verdubbelingstijd\nwordt tussen beide vuistregels.",
+      "question_text": "Bereken vanaf welk rentepercentage de schattingen ten hoogste een\nmaand van elkaar verschillen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "−",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "− = kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (vanaf een rentepercentage van) 24(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Het verschil tussen de twee schattingen is 72 70\np p\nBeschrijven hoe de vergelijking 72 70 1\np p 12",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2019-2-q19",
+      "exam_id": "vwo-wiskunde-a-2019-2",
+      "question_number": 19,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "De bankenformule",
+      "intro_text": "Het werkelijke verband tussen p en T is (1 + 0,01 ) p T = 2 .\nVan de twee genoemde vuistregels wijkt de schatting volgens de\nbankenformule bij lage rentepercentages het minst af van de werkelijke\nverdubbelingstijd.\nBij een rentepercentage van 1,10% per jaar is het verschil tussen de\nschatting van de verdubbelingstijd volgens de bankenformule en de\nwerkelijke verdubbelingstijd slechts enkele maanden.",
+      "question_text": "Bereken dit verschil. Geef je antwoord in gehele maanden.\nDe schatting volgens de 72-regel en de schatting volgens de\nbankenformule worden beide gegeven door een formule van de\nvorm p T × = c met c = 72 bij de 72-regel en c = 70 bij de bankenformule.\nDeze waarden voor c zijn onder andere zo gekozen om het rekenwerk te\nvergemakkelijken.\nDoor in de formule p T × = c met een andere waarde van c te rekenen, kan\ner een nauwkeurigere schatting van de verdubbelingstijd gegeven\nworden.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Schatting van de verdubbelingstijd (met de bankenformule): 70 1,1 = 63,63... (jaar)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe de vergelijking 1,011 t = 2 (of b ⋅ 1,011 t = 2 ⋅, met b voor b een zelfgekozen getallenvoorbeeld) kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De werkelijke verdubbelingstijd is 63,35… (jaar)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (het verschil is 63,63... − 63,35... = 0,27... jaar, dus) 3 (maanden)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2019-2-q20",
+      "exam_id": "vwo-wiskunde-a-2019-2",
+      "question_number": 20,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "De bankenformule",
+      "intro_text": "Hiervoor bekijken we nogmaals het werkelijke verband tussen p en T.\nDit verband kan ook geschreven worden als:\nln (1  + 0,01 ) p T  = ln(2)\nBij economen is bovendien bekend dat – voor de gangbare waarden van p\ndie in de economie gelden – de volgende benadering gebruikt mag\nworden:\nln(1 + 0,01 ) p  0,01 p\nMet behulp van het verband  ln (1 + 0,01 ) p T  = ln(2) en de aanname\nln(1 + 0,01 ) p = 0,01 p kan nu een nauwkeurigere waarde van c berekend\nworden.",
+      "question_text": "Onderzoek met behulp van  ln (1 + 0,01 ) p T  = ln(2) en",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(Uit ln (1 0,01 ) ( + p T ) = ln(2) volgt) T ⋅ ln(1 0,01 ) + p = ln(2)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(Uit ln(1 0,01 ) + p = 0,01 p volgt dan) T ⋅ 0,01 p = ln(2)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft T p ⋅ ( = 100 ln(2) ⋅ ) = 69,3... (dus c = 69,3... )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De nauwkeurigere waarde van c is lager (dan 70)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores\nKantwerk",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2019-2-q21",
+      "exam_id": "vwo-wiskunde-a-2019-2",
+      "question_number": 21,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Vergelijking"
+      ],
+      "group_title": "Kantwerk",
+      "intro_text": "Aan de rand van het dorp Olst in Overijssel is in 2008 het kunstwerk\n'Kantwerk' geplaatst van de Belgische kunstenaar Marc de Roover.\nZie de foto.\nfoto\nHet kunstwerk stelt de golvende rivier de IJssel voor. De voorkant van het\nkunstwerk kan door een sinusoïde benaderd worden.\nOp de website van de betreffende gemeente is te lezen dat er voor dit\nkunstwerk 3200 latten zijn gebruikt en dat het een lengte heeft van\n100 meter. Telwerk leverde op dat iedere hele periode is opgebouwd\nuit 60 latten.\nDe uiteindes van de laagste en de hoogste latten liggen respectievelijk\n17 cm en 70 cm boven het gras.\nAnnemarie en Floortje willen een figuur\npaar mooie foto’s voor hun\nprofielwerkstuk maken. Hiervoor\nwillen ze een soort bankje creëren\ndoor een plank horizontaal in de golf plank\nneer te leggen. Zie de schets in de\nfiguur.\nAnnemarie neemt hiervoor een plank met een lengte van één meter mee.\nFloortje neemt een plank mee met een andere lengte. De zithoogte van\nhet bankje van Floortje komt uit op 50 cm boven het gras.",
+      "question_text": "Onderzoek of Annemarie hoger of lager dan Floortje zit.",
+      "max_points": 9,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2019-2/fig-p16-02.png",
+        "/exam-assets/vwo-wiskunde-a-2019-2/fig-p16-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De hoogte in cm van de golf is een sinusoïde van de vorm H x ( ) = a ⋅ sin( bx ) + d met x de afstand in m en H de hoogte in cm",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een periode is 100 ⋅ = 1,875 (meter)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "b = = 3,35...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "a = = 26,5",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "d = 17 + 26,5 = 43,5",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De plank van Annemarie zit midden boven een laagste punt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "x = 3 1,875 ⋅ = 1,40625",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De hoogte van de plank van Annemarie zit dan bij x = 1,40625 − 0,5 = 0,90625 (of x = 1,40625 + 0,5 = 1,90625 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De hoogte van de plank van Annemarie is H (0,90625) = 26,5 sin(3,35... 0,90625) ⋅ ⋅ + 43,5 = 46,... cm. Dus Annemarie zit lager dan Floortje",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\n60\n3200\n2 π\n1,875\n70 17 −\n2\nlaagste punt 4\nof\n- De hoogte in cm van de golf is een sinusoïde van de vorm\nH x ( ) = a ⋅ sin( bx ) + d met x de afstand in m en H de hoogte in cm 1\n60\n- Een periode is 100 ⋅ = 1,875 (meter) (1p)\n3200\n2 π\n- b = = 3,35... (1p)\n1,875\n70 17 −\n- a = = 26,5 (1p)\n2\n- d = 17 + 26,5 = 43,5 (1p)\n- De vergelijking 26,5 sin(3,35... ⋅ ⋅ x ) + 43,5 = 50 moet worden opgelost (1p)\n- Dit geeft x = 0,8… en x = 1,9… (1p)\n- De lengte van de plank van Floortje is ( 1,9... − 0,8... = ) 1,08... m (1p)\n- De plank van Floortje is langer dan die van Annemarie dus Annemarie\nzit lager dan Floortje 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": null
+}

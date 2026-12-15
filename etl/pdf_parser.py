@@ -358,7 +358,7 @@ def _parse_paragraphs_from_text(body: str) -> List[ContextParagraph]:
         if len(lead) >= 20:
             paragraphs.append(ContextParagraph(number=1, start_line=None, text=lead))
         for i in range(1, len(parts_paren), 2):
-            num = int(parts_paren[i])
+            num = max(1, int(parts_paren[i]))
             txt = parts_paren[i + 1].strip() if i + 1 < len(parts_paren) else ""
             # Remove standalone margin line numbers (5, 10, 15, ...)
             txt_clean = re.sub(r"(?m)^\d{1,3}\s*$", "", txt)
@@ -375,7 +375,7 @@ def _parse_paragraphs_from_text(body: str) -> List[ContextParagraph]:
         if len(lead) >= 20:
             paragraphs.append(ContextParagraph(number=1, start_line=None, text=lead))
         for i in range(1, len(parts_num), 2):
-            num = int(parts_num[i])
+            num = max(1, int(parts_num[i]))
             txt = parts_num[i + 1].strip() if i + 1 < len(parts_num) else ""
             txt_clean = re.sub(r"\n{3,}", "\n\n", txt).strip()
             if txt_clean:
@@ -1207,6 +1207,12 @@ def _parse_correctievoorschrift_pdf(cv_pdf: Path) -> Dict[int, _ParsedAnswer]:
     for idx, (_, txt, _) in enumerate(merged_rows):
         if "beoordelingsmodel" in txt.lower():
             start_idx = idx + 1
+            break
+
+    # Stop before administrative Compensatiescore section (Wiskunde A/C Wolf entry)
+    for idx in range(start_idx, len(merged_rows)):
+        if re.match(r"^\s*compensatiescore\b", merged_rows[idx][1], re.IGNORECASE):
+            merged_rows = merged_rows[:idx]
             break
 
     answers: Dict[int, _ParsedAnswer] = {}

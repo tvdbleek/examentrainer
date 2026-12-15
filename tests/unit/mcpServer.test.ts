@@ -60,8 +60,8 @@ describe('VWO Examentrainer MCP Server', () => {
     const textBlock = (result.content as Array<{ type: string; text: string }>)[0];
     const data = JSON.parse(textBlock.text);
 
-    expect(data.total_exams_loaded).toBeGreaterThanOrEqual(8);
-    expect(data.subjects).toHaveLength(8);
+    expect(data.total_exams_loaded).toBeGreaterThanOrEqual(18);
+    expect(data.subjects).toHaveLength(18);
   });
 
   it('searches questions and hides/reveals model_answer based on include_answer', async () => {

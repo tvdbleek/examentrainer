@@ -1,0 +1,1057 @@
+{
+  "id": "vwo-economie-2021-2",
+  "subject": "Economie",
+  "year": 2021,
+  "period": 2,
+  "title": "VWO Economie 2021 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 1.5,
+  "max_points": 60,
+  "source_url": "https://www.examenblad.nl/2021/vwo/vakken/maatschappijvakken/economie-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-economie-2021-2-q01",
+      "exam_id": "vwo-economie-2021-2",
+      "question_number": 1,
+      "subject": "Economie",
+      "topic": "Speltheorie & Onderhandelen",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Koolstofchemie & Polymeren",
+        "Complexe Getallen & Matrices"
+      ],
+      "group_title": "Opgave 1  Een gewenste prijsstijging van friet?",
+      "intro_text": "De centrale overheid in een land probeert de volksgezondheid te\nverbeteren door een heffing op tabak en alcohol. Per 1-1-2021 wordt ook\neen heffing ingevoerd op friet: 20% van de verkoopprijs.\nDe gemeente Sanuscha bestudeert de gevolgen van de invoering van de\nheffing op friet voor twee cafetaria’s: die van Jan en die van Willem. Beide\ncafetaria’s zijn eenmanszaken en beide eigenaar-ondernemers betalen\ninkomstenbelasting. De wethouder van Economische Zaken heeft enkele\nonderzoekers de opdracht gegeven een pay-off matrix op te stellen om de\ngevolgen van de heffing te voorspellen.\nMatrix 1 de verwachte omzetten van twee cafetaria’s in Sanuscha\nWillem verandert zijn Willem verhoogt zijn\nfrietprijs op 1-1-2021 niet frietprijs op 1-1-2021\nmet 20%\nJan verandert zijn (10.000 + 5.000), (10.500 + 5.250),\nfrietprijs op 1-1- (9.000 + 4.000) (8.000 + 3.600)\n2021 niet\nJan verhoogt (9.000 + 4.500), (9.700 + 4.650),\nzijn frietprijs op (9.300 + 4.120) (8.500 + 3.850)\n1-1-2021 met 20%\nToelichting bij de matrix:\n- de omzetten zijn maandgemiddelden en luiden in euro’s. Alle omzetten\nzijn na afdracht van indirecte belastingen.\n- per cafetaria staat eerst de totale omzet aan friet en vervolgens de\ntotale omzet aan andere producten uit het assortiment\n- de prijs van een zakje friet bedraagt bij beide cafetaria’s vlak voor\ninvoering van de heffing € 2\n- overige prijzen blijven gelijk\n- beide eigenaren-ondernemers streven naar een zo hoog mogelijke\ntotale omzet van het gehele assortiment.",
+      "question_text": "Zijn de andere producten uit het assortiment van Jan en Willem gemiddeld\ngenomen vooral complementaire goederen of vooral substitutiegoederen\nvan friet? Leg uit met behulp van de matrix.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2021-2/fig-p02-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "complementaire goederen",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "complementaire goederen\nEen voorbeeld van een juiste uitleg is:\nWanneer de eigen verkoopprijs van friet wordt verhoogd met de heffing,\ndaalt (de afzet van friet en ook) de totale omzet / de totale afzet aan\nandere goederen uit het assortiment. Het zijn dus complementaire\ngoederen bij het (hoofd)product friet.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2021-2-q02",
+      "exam_id": "vwo-economie-2021-2",
+      "question_number": 2,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Complexe Getallen & Matrices"
+      ],
+      "group_title": "Opgave 1  Een gewenste prijsstijging van friet?",
+      "intro_text": "Uit de gegevens uit de matrix is af te leiden dat de vraag naar friet van\nWillem’s cafetaria prijselastisch is.",
+      "question_text": "Toon dit aan door middel van een berekening van de prijselasticiteit van\nde vraag naar friet van Willem’s cafetaria.\nVW-1022-a-o\nDe matrix bevat een voorspelling over de gevolgen van de heffing voor de\nconsumptie van friet in de gemeente Sanuscha.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Als Willem de heffing niet doorberekent, dan blijft de verkoopprijs €2. Zijn eigen netto prijs na afdracht van de heffing is dan €1,67 (2 / 1,20). In die situatie geldt bij TO = € 9.000 en p =1,67 dat de afzet 5.390 stuks is (afgerond). In de nieuwe situatie als Willem wel de heffing doorberekent is zijn nettoprijs € 2 en is de afzet 4.000 stuks (8.000 /2)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De afname van de vraag naar friet bij Willem is: 4.000 - 5.390  100% =- 25,8%",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Ev= p %  Ev= - 25,77 = - 1,29 20 De elasticiteit is kleiner dan - 1, dus is de vraag naar friet elastisch",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\n5.390\n%  Qv\nVW-1022-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2021-2-q03",
+      "exam_id": "vwo-economie-2021-2",
+      "question_number": 3,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Complexe Getallen & Matrices"
+      ],
+      "group_title": "Opgave 1  Een gewenste prijsstijging van friet?",
+      "intro_text": null,
+      "question_text": "Zal op basis van de gegeven matrix de consumptie van friet afnemen als\ngevolg van de heffing? Licht je antwoord toe aan de hand van de getallen\nuit de matrix.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Jan heeft als dominante strategie om de prijs van friet gelijk te houden, want € 15.000 is meer dan € 13.500 (totale omzet van het gehele assortiment); en € 15.750 is meer dan € 14.350. Voor Willem geldt een analoge redenering: € 13.000 is meer dan € 11.600 euro en € 13.440 is meer dan € 12.350. Willem heeft dus dezelfde dominante strategie",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Omdat beide cafetaria’s de verkoopprijzen van friet gelijk houden, neemt de consumptie van friet niet af",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nOpmerking\nVoor het toekennen van het eerste scorepunt moet de totale\nomzetontwikkeling uit de matrix benoemd worden.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2021-2-q04",
+      "exam_id": "vwo-economie-2021-2",
+      "question_number": 4,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [],
+      "group_title": "Opgave 1  Een gewenste prijsstijging van friet?",
+      "intro_text": "De gemeente wil dat beide cafetaria’s veel meer gezonde producten in\nhun assortiment gaan opnemen. Daarom wil ze een\nbewustwordingscampagne starten op de basisscholen en de middelbare\nschool in de gemeente om de leerlingen te laten kennismaken met\ngezonde alternatieven.\nDe onderzoekers stellen dat een succesvolle bewustwordingscampagne\nde betalingsbereidheid voor friet zodanig kan veranderen dat, bij een\nongewijzigd assortiment, beide cafetaria’s op termijn geen winst meer\nkunnen maken op de verkoop van friet.",
+      "question_text": "Leg de stelling van de onderzoekers uit.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De (jeugdige) klanten krijgen dan een lagere betalingsbereidheid, waardoor de vraaglijn naar friet naar links verschuift. De cafetaria’s zullen hun verkoopprijzen moeten verlagen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Op termijn kan daardoor de kostprijs van friet groter worden dan de verkoopprijs, waardoor er verlies wordt geleden op de verkoop van friet",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeeld van een juiste uitleg is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2021-2-q05",
+      "exam_id": "vwo-economie-2021-2",
+      "question_number": 5,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Vraag"
+      ],
+      "group_title": "Opgave 1  Een gewenste prijsstijging van friet?",
+      "intro_text": "Om het voor de cafetaria’s aantrekkelijk te maken om te investeren in een\nassortiment met gezonde producten stuurt de wethouder van\nEconomische Zaken een voorstel naar de centrale overheid. Daarin pleit\nhij voor het volgende: “De cafetaria’s die hun assortiment voor ten minste\n75% uit gezonde producten samenstellen, zouden een fiscale prikkel\nmoeten krijgen in de vorm van een vast bedrag als extra aftrekpost of als\nextra heffingskorting.” De wethouder wil graag die fiscale prikkel\ningevoerd hebben die het best stuurt richting de gewenste verandering\nvan het assortiment.",
+      "question_text": "Leg uit welke van beide fiscale prikkels het beste stuurt richting de\ngewenste verandering van het assortiment.\nVW-1022-a-o",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Bij een aftrekpost zal het voordeel van de cafetaria het marginale belastingtarief zijn / Slechts een deel van de aftrekpost zal door middel van een lager belastingbedrag voordelig zijn voor de cafetaria",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Bij een heffingskorting zal het volledige bedrag in mindering worden gebracht op het belastingbedrag. Dit is een groter voordeel dan een aftrekpost (en zal de transitie naar een gezonder assortiment bevorderen)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "heffingskorting\nVoorbeeld van een juiste uitleg:\nVW-1022-a-c\nVraag Antwoord Scores\nOpgave 2 Verzekeren op maat",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2021-2-q06",
+      "exam_id": "vwo-economie-2021-2",
+      "question_number": 6,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Binas / Gegevens opzoeken",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Opgave 2  Verzekeren op maat",
+      "intro_text": "Verzekeringsmaatschappij YouSure wil autoverzekeringen aanbieden\nvoor jongeren die voor het eerst een eigen autoverzekering afsluiten: de\nStartPolis. Deze verzekering zal de schade aan de eigen auto dekken en\nkan worden afgesloten naast de verplichte verzekering voor wettelijke\naansprakelijkheid (WA), die alleen de schade aan de tegenpartij dekt.\nPer jaar bedragen de gemiddelde verwachte variabele poliskosten voor de\nStartpolis (exclusief schade-uitkering) € 25 en de totale verwachte\nconstante kosten € 500.000. YouSure streeft naar maximale winst.\nOm een indruk te krijgen van de winstgevendheid van de StartPolis heeft\neen onderzoeker van YouSure een simulatie uitgevoerd. In deze simulatie\nwordt uitgegaan van één doelgroep, opgedeeld in twee risicogroepen:\nrisicogroep A en risicogroep B (tabel 1).\nTabel 1 Aannames over risicogroepen van autobezitters\nrisicogroep kans op gemiddeld aantal autobezitters in de\nschade schadebedrag groep\nper jaar\nA 10% € 6.000 10.000\nB 7% € 5.500 15.000\nOverige aannames bij de simulatie:\n- De maatschappij weet van een individuele verzekerde niet tot welke\nrisicogroep die behoort. Alle verzekerden hebben zelf wel een juist\nbeeld van hun eigen kans op schade en de gemiddelde hoogte van de\nschade.\n- De maatschappij gaat ervan uit dat de betalingsbereidheid van alle\nverzekerden gelijk is aan 120% van het gemiddelde verwachte\nschadebedrag dat voor hen van toepassing is.",
+      "question_text": "Zijn de potentiële verzekerden volgens de aannames risico-zoekend,\nrisiconeutraal of risico-avers? Licht je antwoord toe.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2021-2/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "risico-avers",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "risico-avers\nEen voorbeeld van een juiste toelichting is:\nDe tweede aanname dat verzekerden meer dan het verwachte\nschadebedrag (120%) als premie willen betalen geeft aan dat potentiële\nverzekerden risico-avers zijn.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2021-2-q07",
+      "exam_id": "vwo-economie-2021-2",
+      "question_number": 7,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Berekenen",
+        "Premie"
+      ],
+      "group_title": "Opgave 2  Verzekeren op maat",
+      "intro_text": "Een optie is om de StartPolis aan beide doelgroepen aan te bieden met\neen uniforme premie. Een manager van YouSure stelt:\ni Als de StartPolis wordt aangeboden voor een premie die gelijk is aan\nde betalingsbereidheid van autobezitters uit groep A, dan zal deze\nwinstgevend zijn.\nii Als de uniforme premie wordt verlaagd tot de betalingsbereidheid van\nautobezitters in groep B, dan zal verlies worden gemaakt.",
+      "question_text": "Bereken het resultaat bij stelling ii.\nVW-1022-a-o\nYouSure kiest voor optie i. De onderzoeker komt met een voorstel om\npremiedifferentiatie toe te passen. Verzekerden komen in aanmerking\nvoor een lagere premie als zij een nieuw apparaat (de Carmonitor) in hun\nauto laten installeren. De Carmonitor registreert het rijgedrag (hoe de\nverzekerde optrekt, remt en stuurt) en geeft dit door aan de verzekeraar.\nHiermee kunnen verzekerden bewijzen dat ze bij groep B horen en\nkunnen ze een lagere premie krijgen. De Carmonitor wordt hun kosteloos\nter beschikking gesteld. De kosten van de Carmonitor komen voor de\nverzekeraar tot uiting in een toename van de variabele poliskosten.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De betalingsbereidheid van groep B is 1,20  0,07  € 5.500 = € 462. Bij deze bereidheid zullen beide groepen zich verzekeren",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Als de (uniforme) premie hieraan gelijk is, wordt de winst: TO = p x q TO = 462 x 25.000 = € 11.550.000 TK = GVK x q + TCK TK = (10.000  600) + (15.000  385) + (25.000  25) + 500.000 = € 12.900.000 TW = € 11.550.000 -  € 12.900.000 = -  € 1.350.000 (Er is een verlies als de premie gelijk is aan de betalingsbereidheid van groep B)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2021-2-q08",
+      "exam_id": "vwo-economie-2021-2",
+      "question_number": 8,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Argumentatie & Redeneren"
+      ],
+      "group_title": "Opgave 2  Verzekeren op maat",
+      "intro_text": "De onderzoeker concludeert: “Moral hazard zal afnemen door dit plan\nvoor premiedifferentiatie. Hierdoor veranderen twee gegevens in de tabel\nen stijgt de winstgevendheid van de verzekering.”",
+      "question_text": "Verklaar de conclusie van de onderzoeker en leg uit welke gegevens\nzullen veranderen door het plan voor premiedifferentiatie.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Doordat de Carmonitor het rijgedrag van de automobilist bijhoudt, zullen automobilisten voorzichtiger gaan rijden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hierdoor gaan meer mensen van groep A naar groep B waardoor het gemiddelde schadebedrag lager zal uitvallen.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Overige deelstappen / completeren van de uitwerking",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:\nof\nDe kans op schade daalt waardoor het gemiddelde schadebedrag\nlager zal uitvallen door het voorzichtigere rijgedrag 1\n- Door de daling van de kans op schade en het gemiddelde schade-\nbedrag zullen de schadekosten voor de verzekeraar dalen (meer dan\nde stijging van de variabele poliskosten) en stijgt de winstgevendheid\nvan de verzekering 1\nVW-1022-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2021-2-q09",
+      "exam_id": "vwo-economie-2021-2",
+      "question_number": 9,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Consumentensurplus",
+        "Producentensurplus"
+      ],
+      "group_title": "Opgave 2  Verzekeren op maat",
+      "intro_text": "Door premiedifferentiatie toe te passen hoopt de onderzoeker dat\nverzekerden uit groep B zich ook gaan verzekeren. De onderzoeker stelt:\n“Als mensen met een laag risico zich verzekeren, heeft dit een positief\neffect op het totale surplus op dit deel van de verzekeringsmarkt.”",
+      "question_text": "Leg de stelling van de onderzoeker uit.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste uitleg zijn:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste uitleg zijn:\n- Doordat mensen met een laag risico zich verzekeren, zullen deze\nmensen nu wel een consumentensurplus genereren op de\nverzekeringsmarkt. Als gevolg hiervan stijgt het totale surplus binnen\ndeze markt.\n- Doordat mensen met een laag risico zich verzekeren, zijn er meer\nverzekerden waardoor de verzekeraars meer verzekeringen verkopen.\nHierdoor stijgt het producentensurplus / het totale surplus binnen deze\nmarkt.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2021-2-q10",
+      "exam_id": "vwo-economie-2021-2",
+      "question_number": 10,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Vraag"
+      ],
+      "group_title": "Opgave 2  Verzekeren op maat",
+      "intro_text": "Een woordvoerder van de consumentenbond ziet het idee van de\nCarmonitor niet zitten. Hij stelt dat het niet lang duurt voordat andere\nverzekeraars eenzelfde apparaat gaan aanbieden, ieder onder zijn eigen\nvoorwaarden. Als gevolg hiervan kan onvolledige informatie ontstaan en\nde transactiekosten van potentiële verzekerden kunnen hierdoor\ntoenemen.",
+      "question_text": "Leg uit hoe de transactiekosten van potentiële verzekerden kunnen\ntoenemen door onvolledige informatie.\nVW-1022-a-o",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Wanneer andere verzekeraars ook overgaan tot het aanbieden van een Carmonitor en daar anders mee omgaan, ontstaat er onvolledige informatie bij potentiële verzekerden over de verschillen tussen verzekeraars en de verzekeringen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hierdoor moeten de potentiële verzekerden meer tijd besteden aan het uitzoeken van de verschillen en maken zij meer zoekkosten / transactiekosten",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:\nVW-1022-a-c\nVraag Antwoord Scores\nOpgave 3 Groei op de klippen\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 10 moet Een voorbeeld van een juiste uitleg is: • Wanneer andere verzekeraars ook overgaan tot het aanbieden van een Carmonitor en daar anders mee omgaan, ontstaat er onvolledige informatie bij potentiële verzekerden over de verschillen tussen verzekeraars en de verzekeringen 1 • Hierdoor moeten de potentiële verzekerden meer tijd besteden aan het uitzoeken van de verschillen en maken zij meer zoekkosten / transactiekosten 1 vervangen worden door: Door onvolledige informatie bij potentiële verzekerden over de verschillen tussen verzekeraars en de verzekeringen moeten zij meer tijd be",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2021-2-q11",
+      "exam_id": "vwo-economie-2021-2",
+      "question_number": 11,
+      "subject": "Economie",
+      "topic": "Geld, Banken & Inflatie",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Rente",
+        "Krediet"
+      ],
+      "group_title": "Opgave 3  Groei op de klippen",
+      "intro_text": "Turkije behoorde tot 2016 tot de economisch opkomende landen met een\nsterke groei van het bbp. Deze groei was vooral gebaseerd op\ninvesteringen in de bouwsector. Turkse bedrijven hebben deze\ninvesteringen gefinancierd door in de eurozone leningen af te sluiten\ntegen de lage rente die daar geldt. In 2017 verloren internationale\nbeleggers het vertrouwen in de ontwikkeling van de Turkse economie. De\nTurkse lira daalde met 40% in waarde ten opzichte van de euro.",
+      "question_text": "Leg uit dat de daling van de lira, via de kredietkosten van bedrijven, een\nnegatief effect heeft op de winstgevendheid van Turkse bedrijven.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste uitleg is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:\nDoor de koersdaling van de lira ten opzichte van de euro stegen de\naflossingen en renteverplichtingen van de bedrijven uitgedrukt in lira. Dit\nbetekende hogere (krediet)kosten, waardoor de winstgevendheid van de\nTurkse bedrijven zou kunnen afnemen (gegeven een omzet in lira’s).",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2021-2-q12",
+      "exam_id": "vwo-economie-2021-2",
+      "question_number": 12,
+      "subject": "Economie",
+      "topic": "Geld, Banken & Inflatie",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Argumentatie & Redeneren"
+      ],
+      "group_title": "Opgave 3  Groei op de klippen",
+      "intro_text": "De Turkse overheid heeft zich voor veel van deze Turkse\nbedrijfskredieten garant gesteld. De garantie geldt uitsluitend voor de\naflossing. Een analist schrijft hierover: “In 2017 daalde de lira, nam de\ninflatie toe en dreigde de economie van Turkije in een recessie te komen.\nDe Turkse regering moet, in verband met de kredietgarantie aan\nbedrijven, de belastingen op termijn verhogen en zal van de Turkse\ncentrale bank eisen de rente laag te houden om de recessie te vermijden.\nDe Turkse centrale bank zal de rente juist willen verhogen om de inflatie\nte bestrijden.”",
+      "question_text": "Verklaar de bewering van de analist dat de Turkse overheid op termijn de\nbelastingen zal moeten verhogen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De Turkse overheid heeft zich garant gesteld voor de aflossing van veel leningen (in euro’s). Door de koersdaling van de lira ten opzichte van de euro zullen veel bedrijven mogelijk niet meer kunnen voldoen aan de aflossingsverplichtingen (in euro’s) en zal de Turkse overheid de aflossingsverplichtingen moeten overnemen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit zal leiden tot (extra) uitgaven. Hierdoor zal de Turkse overheid op termijn de belastingen moeten verhogen om het tekort niet te laten oplopen / om een begrotingsevenwicht te behouden",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste verklaring is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2021-2-q13",
+      "exam_id": "vwo-economie-2021-2",
+      "question_number": 13,
+      "subject": "Economie",
+      "topic": "Internationale Handel & Wisselkoersen",
+      "subtopics": [
+        "Wisselkoers",
+        "Import",
+        "Export"
+      ],
+      "group_title": "Opgave 3  Groei op de klippen",
+      "intro_text": "De analist geeft ook aan dat een recessie in Turkije gevolgen kan hebben\nvoor het bbp van andere landen. Hij onderscheidt twee landengroepen:\n- de voornaamste handelspartners Bulgarije, Iran en Georgië,\n- de eurolanden via het Europese bankwezen.",
+      "question_text": "Leg voor beide landengroepen uit welke gevolgen de Turkse recessie\nheeft voor hun bbp.\nVW-1022-a-o\nDe analist stelt dat de daling van de wisselkoers het saldo op de lopende\nrekening van Turkije positief beïnvloedt. Hij stelt het volgende: “Door de\ndaling van de lira van 40% ten opzichte van de euro is de exportwaarde in\neigen valuta gestegen met 36%. De importwaarde zal ook veranderen en\nde prijselasticiteit van het importvolume wordt op - 0,75 geschat.”\nHij gaat ervan uit dat overige factoren constant blijven.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Als de Turkse economie in een recessie terechtkomt, zal Turkije minder importeren waardoor de handelspartners minder exporteren. Hierdoor komen de bestedingen / komt de productie en daarmee (de groei van) het bbp van deze landen onder druk te staan",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voorbeelden van een juiste uitleg van het bankwezen zijn (één van de volgende):",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg van de handelspartners is:\n- De Europese banken hebben krediet uitstaan bij Turkse bedrijven.\nAls door de Turkse recessie / lage koers van de lira bedrijven niet\nmeer kunnen voldoen aan renteverplichtingen, zullen er minder\nmogelijkheden zijn om krediet te verlenen aan Europese particulieren.\nDit heeft een negatief effect op (de groei van) het bbp van Europese\nlanden.\n- De Europese banken hebben krediet uitstaan bij Turkse bedrijven.\nAls door de Turkse recessie / lage koers van de lira bedrijven niet\nmeer kunnen voldoen aan renteverplichtingen zullen Europese banken\nhun winst zien afnemen. Hierdoor kan de aandelenkoers van deze\nbanken dalen wat een negatief effect heeft op het vermogen van\n(particuliere) beleggers. Dit heeft een negatief effect op (de groei van)\nhet bbp van Europese landen.\nVW-1022-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2021-2-q14",
+      "exam_id": "vwo-economie-2021-2",
+      "question_number": 14,
+      "subject": "Economie",
+      "topic": "Internationale Handel & Wisselkoersen",
+      "subtopics": [
+        "Berekenen",
+        "Bewijzen & Afleiden"
+      ],
+      "group_title": "Opgave 3  Groei op de klippen",
+      "intro_text": "Prijselasticiteit van het importvolume:\nprocentuele verandering importvolume\nE =\nimport procentuele verandering prijs van import in lira's",
+      "question_text": "Bereken de verandering van de importwaarde in eigen valuta en toon aan\ndat het saldo lopende rekening is verbeterd.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Bij een begin van € 1 = L 1 geldt dat er nu 1/0,6 = 1,67 lira betaald moeten worden voor dezelfde euro (€ 1 = L 1,67). De prijsstijging van de import in lira’s is 66,67%",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De verandering van het importvolume is dan 66,67 x - 0,75 = - 50%",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "indexcijfer exportwaarde (in eigen valuta): 100 x 1,36 = 136 indexcijfer importwaarde (in eigen valuta): 100 x 0,5 x 1,667 = 83,35 De exportwaarde is gestegen en de importwaarde is gedaald, waardoor het saldo lopende rekening is verbeterd",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2021-2-q15",
+      "exam_id": "vwo-economie-2021-2",
+      "question_number": 15,
+      "subject": "Economie",
+      "topic": "Geld, Banken & Inflatie",
+      "subtopics": [
+        "Argumentatie & Redeneren",
+        "Inflatie",
+        "Rente"
+      ],
+      "group_title": "Opgave 3  Groei op de klippen",
+      "intro_text": "Ten slotte merkt de analist in 2018 op dat een renteverhoging\nonvermijdelijk zal zijn om de inflatie te bestrijden. Over het effect daarvan\nop de ontwikkeling van een mogelijke recessie concludeert hij: “Een\nverhoging van de rente kan, via de valutamarkt, een recessie zowel\nverergeren als afzwakken.”",
+      "question_text": "Onderbouw de conclusie van de analist.\nVW-1022-a-o",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een hogere rente zal tot meer aanbod van internationaal kapitaal leiden, waardoor er meer vraag is naar lira’s en de koers van de lira (in euro’s) zal stijgen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Door de koersstijging van de lira worden Turkse exportproducten (in vreemde valuta) duurder. Hierdoor kan de Turkse export afnemen, wat een negatief effect heeft op de groei van het bbp en een mogelijke recessie wordt verergerd",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voorbeelden van een juiste conclusie bij afzwakking van een recessie zijn (één van de volgende):",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste conclusie is:\nEen voorbeeld van een juiste conclusie bij verergeren van een recessie is:\n- Door de koersstijging van de Turkse lira zullen Turkse bedrijven met\nschulden in euro’s minder kredietkosten (in lira’s) hebben waardoor de\nwinstgevendheid verbetert / op peil blijft en de investeringen op peil\nblijven. Dit heeft een positief effect op de groei van het bbp waardoor\neen mogelijke recessie kan worden afgezwakt.\n- Door de koersstijging van de Turkse lira wordt import (van grond- en\nhulpstoffen) goedkoper, waardoor de inflatie wordt beperkt. De\ninternationale concurrentiepositie kan verbeteren waardoor de export\nvan Turkije kan stijgen / de import door Turkije kan afnemen. Dit heeft\neen positief effect op de groei van het bbp waardoor een mogelijke\nrecessie kan worden afgezwakt.\n- Door de koersstijging van de Turkse lira wordt import (van grond- en\nhulpstoffen) goedkoper, waardoor de inflatie wordt beperkt. De\nkoopkracht van Turkse consumenten blijft op peil waardoor de\nconsumptie op peil blijft. Dit heeft een positief effect op de groei van\nhet bbp waardoor een mogelijke recessie kan worden afgezwakt.\nOpmerking\nAls het effect op het bbp niet is benoemd in het tweede en derde\ndeelantwoord, wordt maximaal 1 scorepunt toegekend.\nVW-1022-a-c\nVraag Antwoord Scores\nOpgave 4 Recessie door het buurland",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2021-2-q16",
+      "exam_id": "vwo-economie-2021-2",
+      "question_number": 16,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Vraag",
+        "Aanbod"
+      ],
+      "group_title": "Opgave 4  Recessie door het buurland",
+      "intro_text": "In Hetland gaat het economisch voor de wind totdat bij het buurland (de\nbelangrijkste handelspartner) een recessie optreedt. De overheid en de\ncentrale bank van Hetland bekijken de situatie en overwegen in te grijpen.\nBeide instanties hanteren het macro-economische model dat te zien is in\nfiguur 1. Hierbij wordt uitgegaan van een flexibele arbeidsmarkt en een\nconstante arbeidsproductiviteit. De overheid heeft als enige doelstelling\nde werkloosheid te bestrijden. De centrale bank heeft als enige\ndoelstelling de prijsstabiliteit handhaven.\nFiguur 1 effect van recessie in buurland op Hetland\nGV = geaggregeerde vraag 0 = oude situatie voor recessie buurland\nGA = geaggregeerd aanbod 1 = nieuwe situatie na recessie buurland\nlt = lange termijn\nkt = korte termijn",
+      "question_text": "Welke instantie moet, gezien de eigen doelstelling, in de nieuwe situatie\nin actie komen? Beargumenteer je keuze.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2021-2/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "de overheid",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "de overheid\nVoorbeelden van een juiste argumentatie zijn:\n- Op korte termijn blijft het prijspeil gelijk, dus de centrale bank hoeft\ngezien haar doelstelling niet in actie te komen.\n- Het reële bbp is in de nieuwe situatie gedaald. Dit betekent een lagere\nvraag naar arbeid en dus een toename van de werkloosheid. De\noverheid streeft naar bestrijding van werkloosheid en zal moeten\ningrijpen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2021-2-q17",
+      "exam_id": "vwo-economie-2021-2",
+      "question_number": 17,
+      "subject": "Economie",
+      "topic": "Geld, Banken & Inflatie",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Geldhoeveelheid",
+        "Centrale bank"
+      ],
+      "group_title": "Opgave 4  Recessie door het buurland",
+      "intro_text": "Een politicus in Hetland stelt dat bij een recessie de prijzen verlaagd\nmoeten worden om zo de productie te stimuleren. Zij pleit er bij bedrijven\nvoor om dit nu te doen.",
+      "question_text": "Verklaar waarom bedrijven op korte termijn de prijzen niet verlagen.\nVW-1022-a-o\nDe overheid stelt voor dat de centrale bank de geldhoeveelheid vergroot\nom hiermee de productie op de goederenmarkt te stimuleren.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste verklaring zijn:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste verklaring zijn:\n- Bedrijven zullen hun verkoopprijzen pas verlagen als hun (loon)kosten\ngedaald zijn om zo verliezen te vermijden. Op korte termijn zijn lonen\nstar dus zullen bedrijven de prijzen niet op korte termijn verlagen.\n- Bedrijven zijn op korte termijn gebonden aan verkoopcontracten /\nhebben te maken met menukosten. Hierdoor zullen ze de prijzen op\nkorte termijn niet verlagen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2021-2-q18",
+      "exam_id": "vwo-economie-2021-2",
+      "question_number": 18,
+      "subject": "Economie",
+      "topic": "Geld, Banken & Inflatie",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Geldhoeveelheid"
+      ],
+      "group_title": "Opgave 4  Recessie door het buurland",
+      "intro_text": null,
+      "question_text": "Leg uit hoe een toename van de geldhoeveelheid via de vermogensmarkt\nop korte termijn leidt tot een hogere productie op de goederenmarkt.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een toename van de geldhoeveelheid op de vermogensmarkt leidt tot (een toename van de vraag naar rentedragende vermogenstitels, waardoor de koers van deze vermogenstitels stijgt en) een daling van de rente",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Door een dalende rente wordt sparen minder aantrekkelijk en lenen aantrekkelijker, waardoor de bestedingen stijgen en daarmee ook de productie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2021-2-q19",
+      "exam_id": "vwo-economie-2021-2",
+      "question_number": 19,
+      "subject": "Economie",
+      "topic": "Geld, Banken & Inflatie",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Evenwicht & Reactiesnelheid"
+      ],
+      "group_title": "Opgave 4  Recessie door het buurland",
+      "intro_text": "Nog voordat de overheid of de centrale bank kan ingrijpen, treedt er een\naanbodschok op: een plotselinge stijging van de prijzen van\ngeïmporteerde grondstoffen. Hierdoor ontstaat er een nieuw evenwicht\n(P2, Y2). Dit is weergegeven in figuur 2.\nFiguur 2 aanbodschok en de gevolgen voor Hetland\nDoor de aanbodschok ontstaat er een situatie van ‘stagflatie’: een\nversterkte recessie in combinatie met inflatie. Het prijspeil stijgt verder\n(van P2 naar P3) doordat de inflatieverwachtingen hoger zijn geworden.",
+      "question_text": "Leg uit hoe hogere inflatieverwachtingen leiden tot een verdere stijging\nvan het prijspeil.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2021-2/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste uitleg is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:\nEen hogere verwachte inflatie betekent dat (de verwachte koopkracht gaat\ndalen en) werknemers in de loononderhandelingen hun looneisen naar\nboven aanpassen aan de verwachte inflatie. Dit leidt tot stijgende lonen die\nverrekend worden in de verkoopprijzen. Dat leidt weer tot verdere stijging\nvan het prijspeil.\nVW-1022-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2021-2-q20",
+      "exam_id": "vwo-economie-2021-2",
+      "question_number": 20,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Vraag",
+        "Aanbod"
+      ],
+      "group_title": "Opgave 4  Recessie door het buurland",
+      "intro_text": "De overheid komt na overleg met de centrale bank met twee maatregelen,\ngericht op het herstel van de economie:\n- verlaging van de tarieven van de inkomstenbelasting.\n- verlaging van milieuheffingen voor bedrijven.\nIn de analyse van de overheid wordt de lange-termijnaanbodcurve als\nconstant geacht en kijkt men enkel naar de korte termijn.",
+      "question_text": "Beargumenteer hoe beide maatregelen leiden tot herstel van de\neconomie. Benoem het effect op de relevante lijnen in figuur 2.\nVW-1022-a-o",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Verlaging van de tarieven van de inkomstenbelasting leidt tot een grotere koopkracht van gezinnen (gegeven de rente) en tot een verschuiving van de GV-lijn naar rechts (bij elk prijspeil)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Verlaging van de milieuheffingen voor bedrijven leidt tot lagere kosten per eenheid product. Dit leidt tot een verschuiving van de GAkt-lijn naar beneden",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste argumentatie is:\nVW-1022-a-c\nVraag Antwoord Scores\nOpgave 5 Dividendbelasting",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2021-2-q21",
+      "exam_id": "vwo-economie-2021-2",
+      "question_number": 21,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Belasting"
+      ],
+      "group_title": "Opgave 5  Dividendbelasting",
+      "intro_text": "In een euroland belast de overheid in 2019 de winstuitkeringen\n(dividenden) van binnenlandse en buitenlandse beleggers met een tarief\nvan 15%. De eerste € 10.000 wordt vrijgesteld van belasting.",
+      "question_text": "Is de dividendbelasting in 2019 een voorbeeld van een degressieve, een\nprogressieve of een proportionele belasting? Motiveer je keuze.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "progressieve belasting",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "progressieve belasting\nEen voorbeeld van een juiste motivering is:\nEr is sprake van een proportioneel tarief met een vaste vrijstelling. Dit leidt\ntot een progressief tarief doordat de vrijstelling met het stijgen van het\ndividendbedrag een steeds kleiner voordeel oplevert / het stijgen van het\ndividendbedrag tot een stijgend gemiddeld heffingspercentage leidt.\nOpmerking\nVoor een motivatie door middel van een correcte berekening kunnen ook\nscorepunten worden toegekend.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2021-2-q22",
+      "exam_id": "vwo-economie-2021-2",
+      "question_number": 22,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Zuur-base & pH"
+      ],
+      "group_title": "Opgave 5  Dividendbelasting",
+      "intro_text": "Per 1-1-2020 is minister Hoeksma van Financiën van plan om de\ndividendbelasting af te schaffen. Zij wil daarmee buitenlands kapitaal\naantrekken. Ze mikt hierbij op de hogere inkomens, die over het algemeen\nrelatief meer beleggen in aandelen dan de lagere inkomens.\nOm de gevolgen van Hoeksma’s voorstel op de aandelenmarkt van het\nland te analyseren gebruikt ze het volgende vereenvoudigde model:\nmarktmodel van aandeel X marktmodel van aandeel X\nvoor het afschaffen van de na het afschaffen van de\ndividendbelasting dividendbelasting\nvergelijking (1) Qv = - 2K + 9.000 Qv = - 2K + 9.600\nvergelijking (2) Qa = 398K - 5.000 Qa = 348K - 5.000\nLegenda\nQv = Collectieve vraag naar aandeel X in stuks\nQa = Collectief aanbod van aandeel X in stuks\nK = Koers per aandeel X in euro’s\nToelichting: Aandeel X is al jaren in omloop en betreft een\neigendomsbewijs van een belangrijke multinational. Aandelenkoers K\nwordt beschouwd als een goede indicator voor de algehele\nkoersontwikkelingen op de aandelenbeurs in het land.",
+      "question_text": "Verklaar de verandering van de betalingsbereidheid in vergelijking (1) én de\nverandering van de verkoopbereidheid van beleggers in vergelijking (2).",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2021-2/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste verklaring van de verandering in vergelijking (1) zijn (één van de volgende):",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voorbeelden van een juiste verklaring van de verandering in vergelijking (2) zijn (één van de volgende):",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "- Er komt ongeacht de aandelenkoers K meer vraag naar aandeel X,\nomdat beleggen in het land en ook in X interessanter wordt, want de\nwinstuitkeringen aan de aandeelhouders van X worden niet meer\nbelast (met dividendbelasting) / het netto dividendrendement stijgt.\n- Bij de huidige koers is de prijsgevoeligheid van de vragers naar\naandeel X afgenomen. Hierdoor wil men ook bij hogere koersen\naandelen kopen.\n- De bezitters van aandelen (waaronder X) weten dat hun aandelen\nmeer waard worden voor andere beleggers. Hierdoor zijn ze pas bereid\nom tegen een hoger bod hun aandelen te verkopen (snijpunt met Y-as\ngaat omhoog van 12,56 naar 14,37).\n- Bij de huidige koers is de prijsgevoeligheid van de aanbieders van\naandeel X afgenomen. Beleggers zullen hierdoor pas bij een hogere\nkoers hun aandelen verkopen.\nVW-1022-a-c\nVraag Antwoord Scores\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 22, moet bij de tweede deelscore, bij het tweede voorbeeldantwoord - Bij de huidige koers is de prijsgevoeligheid van de aanbieders van aandeel X afgenomen. Beleggers zullen hierdoor pas bij een hogere koers hun aandelen verkopen. vervangen worden door: VW-1022-a-21-2-c-A - Bij de huidige koers is de prijsgevoeligheid van de aanbieders van aandeel X toegenomen. Beleggers zullen hierdoor pas bij een hogere koers hun aandelen verkopen. Toelichting: De koerselasticiteit van het aanbod neemt toe.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2021-2-q23",
+      "exam_id": "vwo-economie-2021-2",
+      "question_number": 23,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Berekenen",
+        "Bewijzen & Afleiden"
+      ],
+      "group_title": "Opgave 5  Dividendbelasting",
+      "intro_text": "Minister Hoeksma stelt dat de verwachte koerswinst op de aandelenmarkt\nals gevolg van de afschaffing van de dividendbelasting meer dan 10% is.",
+      "question_text": "Toon met een berekening aan dat de verwachte koerswinst meer dan 10%\nzal zijn.\nVW-1022-a-o\nDe afschaffing van de dividendbelasting leidt tot koersstijgingen op de\naandelenmarkt. Hierdoor zal het consumentenvertrouwen toenemen en\nkunnen uiteindelijk inverdieneffecten optreden.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Qv = Qa - 2K + 9.000 = 398K -  5.000 400K = 14.000 dus K was 35 euro. Na afschaffen van dividendbelasting volgt eenzelfde berekening: Qv = Qa - 2K + 9.600 = 348K -  5.000 350K = 14.600 dus K is 41,71 euro",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "koersstijging= ସଵ,଻ଵିଷହ 𝑥100% ≈19,2% (en dat is meer dan 10%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\nଷହ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2021-2-q24",
+      "exam_id": "vwo-economie-2021-2",
+      "question_number": 24,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Belasting"
+      ],
+      "group_title": "Opgave 5  Dividendbelasting",
+      "intro_text": null,
+      "question_text": "Leg uit dat bij afschaffing van de dividendbelasting inverdieneffecten\nkunnen optreden.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2021-2/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Door de afschaffing van de dividendbelasting zullen de inkomsten voor de overheid afnemen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een toename van het consumentenvertrouwen (als gevolg van een toename van de particuliere vermogenspositie) leidt tot stijging van de bestedingen, waardoor de overheid meer (indirecte) belasting- inkomsten ontvangt",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2021-2-q25",
+      "exam_id": "vwo-economie-2021-2",
+      "question_number": 25,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Binas / Gegevens opzoeken",
+        "Belasting",
+        "Gini"
+      ],
+      "group_title": "Opgave 5  Dividendbelasting",
+      "intro_text": "Minister Dams van Sociale Zaken is tegen het voorstel van haar collega\nvan Financiën. Minister Dams kijkt daarbij naar de volgende tabellen:\nTabel 1 ontwikkeling arbeidsinkomensquote in het land en in vier\nbuurlanden\n2000 2005 2010 2015 2019\nAIQ in eigen land 0,74 0,73 0,71 0,69 0,68\nGemiddelde AIQ 0,87 0,88 0,89 0,90 0,90\nin vier\nbuurlanden\nTabel 2 ontwikkeling van de Gini-coëfficiënt van de secundaire\ninkomensverdeling in het land\n2000 2005 2010 2015 2019\n0,49 0,52 0,52 0,55 0,56\nMinister Dams beweert onder meer met verwijzing naar bovenstaande\ntabellen het volgende:\n- “Buitenlandse ondernemingen zouden sowieso meer beleggen in ons\nland zonder het afschaffen van de dividendbelasting. Een aanwijzing\nhiervoor is de structurele ontwikkeling van de arbeidsinkomensquote.”\n- “Ik vind het verwachte gevolg van het afschaffen van de\ndividendbelasting op de secundaire inkomensverdeling in het land\nhoogst ongewenst.”\nMinister Dams schrijft een reactie aan haar collega van Financiën om\nhaar twee beweringen voor de volgende kabinetsvergadering alvast uit te\nleggen.",
+      "question_text": "Schrijf de reactie namens minister Dams.\nVW-1022-a-o",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2021-2/fig-p11-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Met name de hoge inkomens beleggen relatief meer in aandelen, waardoor zij een relatief groter voordeel genieten van de afschaffing van de dividendbelasting. Hierdoor zal er een verwachte denivellering plaatsvinden tussen de hoge en lage inkomens",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Uit tabel 2 blijkt dat de Gini-coëfficiënt is gestegen. Dit wijst op een grotere scheefheid / relatief grotere inkomenskloof tussen lage en hoge inkomensklassen. De afschaffing van de dividendbelasting zal de scheefheid verder vergroten en dat is volgens de minister van Sociale Zaken ongewenst",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Overige deelstappen / completeren van de uitwerking",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste reactie bij de eerste bewering is:\nDoor de verlaging van de arbeidsinkomensquote in het land stijgt de\nwinstquote (bij gelijkblijvende rente- en huur/pachtquotes), terwijl de\nwinstquote in de buurlanden op lange termijn (vrijwel) gelijk blijft.\nVan iedere verdiende euro gaat een groter deel naar winst en dus is het\naantrekkelijker om in dit land te beleggen 2\nEen voorbeeld van een juiste reactie bij de tweede bewering is:\nVW-1022-a-c\nVraag Antwoord Scores\nOpgave 6 Afvalwater, een schone zaak",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2021-2-q26",
+      "exam_id": "vwo-economie-2021-2",
+      "question_number": 26,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Vraag"
+      ],
+      "group_title": "Opgave 6  Afvalwater, een schone zaak",
+      "intro_text": "In een gemeente zuivert waterzuiveringsbedrijf Zuiverwater (ZW)\nafvalwater dat door bedrijven in het riool is geloosd. Bedrijven betalen\nvoor elke liter afvalwater een heffing van 70 euro per vervuilingseenheid\n(VE). ZW heeft specifieke investeringen gedaan en heeft als\nbedrijfsdoelstelling break-even draaien.\nBedrijven kunnen ervoor kiezen om zelf hun afvalwater te zuiveren. Een\ngroep van vier grote bedrijven (de G4) die samen op een bedrijventerrein\nzijn gevestigd overweegt een eigen zuiveringsinstallatie te bouwen. De\nG4 brengt ZW hiervan op de hoogte. ZW ziet zijn break-even doelstelling\nin gevaar komen en zal moeten onderhandelen met de G4 om tot een\noplossing te komen.\nGebruik bovenstaande tekst en tabellen 1 tot en met 3 op pagina 13 bij\nvraag 26.\nAls ZW een korting op de heffing per VE aanbiedt, kan het verhinderen\ndat de G4 overstapt op een eigen zuiveringsinstallatie.",
+      "question_text": "Bereken hoe hoog de korting op de heffing per VE minimaal moet zijn.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Totaalaantal VE’s = 60.000 x 0,023 + 80.000 x 0,015 + 50.000 x 0,088 + 40.000 x 0,056 = 9.220",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "TK eigen installatie = 25 x 9.220 + 300.000 = € 530.500 Kosten per VE per liter = 530.500/9.220 = € 57,54 De korting per VE moet minimaal zijn: 70 -  57,54 = € 12,46",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2021-2-q27",
+      "exam_id": "vwo-economie-2021-2",
+      "question_number": 27,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "Opgave 6  Afvalwater, een schone zaak",
+      "intro_text": null,
+      "question_text": "Verklaar dat ZW bij de onderhandelingen te maken heeft met een\nberovingsprobleem.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "ZW kan zijn (specifieke) investering alleen terugverdienen door voldoende afvalwater te zuiveren (verzonken kosten)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "ZW kan zo door de G4 worden gedwongen akkoord te gaan met een korting op de heffing (berovingsprobleem)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste verklaring is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2021-2-q28",
+      "exam_id": "vwo-economie-2021-2",
+      "question_number": 28,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Vraag",
+        "Aanbod"
+      ],
+      "group_title": "Opgave 6  Afvalwater, een schone zaak",
+      "intro_text": "Er zijn twee mogelijke uitkomsten bij de onderhandelingen tussen ZW en\nde G4:\n- De G4 investeert in een eigen gezamenlijke zuiveringsinstallatie.\n- De G4 accepteert een korting op de heffing.\nBij beide uitkomsten kunnen de overige bedrijven in de gemeente een\nsterkere (financiële) prikkel hebben gekregen om illegaal afvalwater te\nlozen.",
+      "question_text": "Leg uit dat de overige bedrijven bij beide uitkomsten van de\nonderhandelingen een sterkere prikkel hebben gekregen om illegaal\nafvalwater te lozen. Betrek de bedrijfsdoelstelling van ZW in je antwoord.\nVW-1022-a-o\nGegevensoverzicht casus ZW",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Wanneer ZW akkoord gaat met een korting voor de G4 zal (gegeven de doelstelling van break-even) de heffing voor de andere bedrijven omhoog moeten. Hierdoor neemt de kans toe dat bedrijven afvalwater illegaal zullen willen lozen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Wanneer de G4 besluit een afvalwaterzuiveringsinstallatie te bouwen zullen de overige bedrijven de (constante) kosten (van ZW) moeten dekken. Dat kan alleen als ze een hogere heffing moeten betalen. Hierdoor neemt de kans toe dat de overige bedrijven afvalwater illegaal zullen willen lozen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:\n5 Aanleveren scores\nVerwerk per examinator in de applicatie Wolf:\n- de scores van de alfabetische eerste vijf kandidaten voor wie het tweede-tijdvak-\nexamen de eerste afname is én\n- de scores van alle herkansende kandidaten.\nCito gebruikt beide gegevens voor de analyse van de examens. Om de gegevens voor\ndit doel met Cito uit te wisselen dient u ze uiterlijk op 28 juni te accorderen.\nOok na 28 juni kunt u nog tot en met 1 juli gegevens voor Cito accorderen. Deze\ngegevens worden niet meer meegenomen in de hierboven genoemde analyses, maar\nworden wel meegenomen bij het genereren van de groepsrapportage.\nVW-1022-a-c\nNa accordering voor Cito kunt u in Wolf de gegevens nog wijzigen om ze vervolgens vrij\nte geven voor het overleg met de externe corrector. Deze optie is relevant als u Wolf\nook gebruikt voor uitwisseling van de gegevens met de externe corrector.\nderde tijdvak\nOok in het derde tijdvak wordt de normering mede gebaseerd op door kandidaten\nbehaalde scores. Wissel te zijner tijd ook voor al uw derde-tijdvak-kandidaten de scores\nuit met Cito via Wolf. Dit geldt niet voor de aangewezen vakken.\nVW-1022-a-c einde \naanvulling op het correctievoorschrift 2021-2\neconomie vwo\nCentraal examen vwo\nTijdvak 2\nCorrectievoorschrift\nAan de secretarissen van het eindexamen van de scholen voor vwo,\nBij het centraal examen economie vwo:\nOp pagina 8, bij vraag 10 moet\nEen voorbeeld van een juiste uitleg is:\nvervangen worden door:\nDoor onvolledige informatie bij potentiële verzekerden over de verschillen tussen\nverzekeraars en de verzekeringen moeten zij meer tijd besteden aan het uitzoeken\nvan de verschillen en maken zij meer zoekkosten / transactiekosten.\nToelichting:\nDe vraagstelling vraagt geen uitleg van de oorzaak van onvolledige informatie.\nen\nOp pagina 13, bij vraag 22, moet bij de tweede deelscore, bij het tweede\nvoorbeeldantwoord\n- Bij de huidige koers is de prijsgevoeligheid van de aanbieders van aandeel X\nafgenomen. Beleggers zullen hierdoor pas bij een hogere koers hun aandelen\nverkopen.\nvervangen worden door:\n- Bij de huidige koers is de prijsgevoeligheid van de aanbieders van aandeel X\ntoegenomen. Beleggers zullen hierdoor pas bij een hogere koers hun aandelen\nverkopen.\nToelichting:\nDe koerselasticiteit van het aanbod neemt toe.\nIk verzoek u dit bericht door te geven aan de correctoren economie vwo.\nNamens het College voor Toetsen en Examens,\ndrs. P.J.J. Hendrikse,\nvoorzitter",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q10: bij vraag 10 moet Een voorbeeld van een juiste uitleg is: • Wanneer andere verzekeraars ook overgaan tot het aanbieden van een Carmonitor en",
+    "aanvulling aanvulling.pdf q22: bij vraag 22, moet bij de tweede deelscore, bij het tweede voorbeeldantwoord - Bij de huidige koers is de prijsgevoeligheid van de aanbieder"
+  ]
+}

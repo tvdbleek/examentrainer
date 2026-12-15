@@ -25,8 +25,8 @@ describe('Gate 2 Empirical Challenger: Real 134-exam dataset probes', () => {
     window.localStorage.clear();
   });
 
-  it('loads all 134 exams sorted canonically (year DESC, period ASC, subject ASC)', () => {
-    expect(realExams.length).toBe(134);
+  it('loads all 324 exams sorted canonically (year DESC, period ASC, subject ASC)', () => {
+    expect(realExams.length).toBe(324);
     for (let i = 1; i < realExams.length; i++) {
       const a = realExams[i - 1];
       const b = realExams[i];
@@ -81,7 +81,7 @@ describe('Gate 2 Empirical Challenger: Real 134-exam dataset probes', () => {
       }
     }
 
-    expect(gt40Topics.length).toBe(21);
+    expect(gt40Topics.length).toBe(54);
   });
 
   it('keeps localStorage payload bounded for largest topics (Engels 758q, Nederlands 593q) and preserves each question context', () => {
@@ -217,7 +217,7 @@ describe('Gate 2 Empirical Challenger: Real 134-exam dataset probes', () => {
     const select = container.querySelector('#mock-exam-select') as HTMLSelectElement | null;
     expect(select).not.toBeNull();
     const options = Array.from(select!.querySelectorAll('option'));
-    expect(options.length).toBe(134);
+    expect(options.length).toBe(realExams.length);
     expect(options.some((opt) => opt.value === restrictedOnlyExam.id)).toBe(false);
     expect(options[0].value).toBe(realExams[0].id);
     expect(container.textContent).not.toContain('LEAK_FORBIDDEN');

@@ -7,11 +7,21 @@ from typing import Dict, List, Literal
 Subject = Literal[
     "Natuurkunde",
     "Scheikunde",
+    "Wiskunde A",
     "Wiskunde B",
+    "Wiskunde C",
     "Wiskunde D",
     "Biologie",
+    "Economie",
+    "Bedrijfseconomie",
+    "Geschiedenis",
+    "Aardrijkskunde",
+    "Maatschappijwetenschappen",
+    "Filosofie",
     "Nederlands",
     "Engels",
+    "Duits",
+    "Frans",
     "BSM",
 ]
 
@@ -20,11 +30,21 @@ DifficultyCategory = Literal["makkelijk", "gemiddeld", "moeilijk"]
 SUBJECTS: List[Subject] = [
     "Natuurkunde",
     "Scheikunde",
+    "Wiskunde A",
     "Wiskunde B",
+    "Wiskunde C",
     "Wiskunde D",
     "Biologie",
+    "Economie",
+    "Bedrijfseconomie",
+    "Geschiedenis",
+    "Aardrijkskunde",
+    "Maatschappijwetenschappen",
+    "Filosofie",
     "Nederlands",
     "Engels",
+    "Duits",
+    "Frans",
     "BSM",
 ]
 
@@ -45,6 +65,13 @@ SUBJECT_TOPICS: Dict[Subject, List[str]] = {
         "Analytische Chemie",
         "Groene Chemie & Materialen",
     ],
+    "Wiskunde A": [
+        "Algebra & Functies",
+        "Veranderingen & Differentiëren",
+        "Kansrekening & Telproblemen",
+        "Statistiek & Normale Verdeling",
+        "Rijen & Groeimodellen",
+    ],
     "Wiskunde B": [
         "Functies & Grafieken",
         "Differentiaalrekening",
@@ -52,6 +79,13 @@ SUBJECT_TOPICS: Dict[Subject, List[str]] = {
         "Goniometrie",
         "Meetkunde met Coördinaten",
         "Vectoren",
+    ],
+    "Wiskunde C": [
+        "Logisch Redeneren",
+        "Functies & Grafieken",
+        "Kansrekening & Statistiek",
+        "Vorm & Ruimte (Perspectief & Symmetrie)",
+        "Rijen & Groeimodellen",
     ],
     "Wiskunde D": [
         "Kansrekening & Statistiek",
@@ -68,6 +102,50 @@ SUBJECT_TOPICS: Dict[Subject, List[str]] = {
         "Afweer & Gezondheid",
         "Voortplanting",
     ],
+    "Economie": [
+        "Marktwerking & Prijsvorming",
+        "Speltheorie & Onderhandelen",
+        "Risico, Informatie & Verzekeren",
+        "Welvaart, Groei & Conjunctuur",
+        "Geld, Banken & Inflatie",
+        "Internationale Handel & Wisselkoersen",
+    ],
+    "Bedrijfseconomie": [
+        "Organisatie & Rechtsvormen",
+        "Financiering & Vermogensmarkt",
+        "Investeringsselectie & Renterekening",
+        "Kosten, Kostprijs & Break-even",
+        "Financiële Verslaggeving (Balans & Liquiditeit)",
+        "Marketing & Personeelsbeleid",
+    ],
+    "Geschiedenis": [
+        "Oudheid & Middeleeuwen",
+        "Vroegmoderne Tijd (Republiek & Verlichting)",
+        "Moderne Tijd (19e Eeuw & Industrialisatie)",
+        "Wereldoorlogen & Interbellum",
+        "Koude Oorlog & Dekolonisatie",
+        "Nederland & Europa na 1945",
+    ],
+    "Aardrijkskunde": [
+        "Wereld (Globalisering & Ongelijkheid)",
+        "Aarde (Klimaat & Landschap)",
+        "Gebieden (Zuid-Amerika / Zuidoost-Azië)",
+        "Leefomgeving (Waterbeheer & Stedelijke Gebieden)",
+    ],
+    "Maatschappijwetenschappen": [
+        "Vorming & Socialisatie",
+        "Verhouding & Sociale Ongelijkheid",
+        "Binding & Sociale Cohesie",
+        "Verandering & Globalisering",
+        "Politiek, Macht & Democratie",
+    ],
+    "Filosofie": [
+        "Kennisleer & Wetenschapsfilosofie",
+        "Ethiek & Moraal",
+        "Mensbeeld & Bewustzijn",
+        "Politieke & Sociale Filosofie",
+        "Techniek, Natuur & Taal",
+    ],
     "Nederlands": [
         "Tekstbegrip & Structuur",
         "Argumentatieleer",
@@ -75,6 +153,18 @@ SUBJECT_TOPICS: Dict[Subject, List[str]] = {
         "Stijl & Toon",
     ],
     "Engels": [
+        "Hoofdgedachte & Conclusies",
+        "Detailvragen & Citeervragen",
+        "Toon, Houding & Doel",
+        "Tekstverbanden & Gatenteksten",
+    ],
+    "Duits": [
+        "Hoofdgedachte & Conclusies",
+        "Detailvragen & Citeervragen",
+        "Toon, Houding & Doel",
+        "Tekstverbanden & Gatenteksten",
+    ],
+    "Frans": [
         "Hoofdgedachte & Conclusies",
         "Detailvragen & Citeervragen",
         "Toon, Houding & Doel",
@@ -91,22 +181,42 @@ SUBJECT_TOPICS: Dict[Subject, List[str]] = {
 SUBJECT_DURATION_MINUTES: Dict[Subject, int] = {
     "Natuurkunde": 180,
     "Scheikunde": 180,
+    "Wiskunde A": 180,
     "Wiskunde B": 180,
+    "Wiskunde C": 180,
     "Wiskunde D": 180,
     "Biologie": 180,
+    "Economie": 180,
+    "Bedrijfseconomie": 180,
+    "Geschiedenis": 180,
+    "Aardrijkskunde": 180,
+    "Maatschappijwetenschappen": 180,
+    "Filosofie": 180,
     "Nederlands": 180,
     "Engels": 150,
+    "Duits": 150,
+    "Frans": 150,
     "BSM": 120,
 }
 
 SUBJECT_MINUTES_PER_POINT: Dict[Subject, float] = {
     "Natuurkunde": 2.4,
     "Scheikunde": 2.4,
+    "Wiskunde A": 2.3,
     "Wiskunde B": 2.3,
+    "Wiskunde C": 2.4,
     "Wiskunde D": 2.4,
     "Biologie": 2.3,
+    "Economie": 2.6,
+    "Bedrijfseconomie": 2.6,
+    "Geschiedenis": 2.6,
+    "Aardrijkskunde": 2.6,
+    "Maatschappijwetenschappen": 2.7,
+    "Filosofie": 2.8,
     "Nederlands": 3.5,
     "Engels": 3.2,
+    "Duits": 3.2,
+    "Frans": 3.2,
     "BSM": 2.4,
 }
 
@@ -311,6 +421,242 @@ TOPIC_KEYWORDS: Dict[Subject, Dict[str, List[str]]] = {
         "Bewegen en sport": [
             "biomechanica", "hefboom", "draaimoment", "impuls", "aerodynamica", "tactiek",
             "wedstrijdanalyse", "spelprincipe", "kracht-snelheid", "projectiel", "sprong",
+        ],
+    },
+    "Wiskunde A": {
+        "Algebra & Functies": [
+            "formule", "functie", "grafiek", "logaritme", "exponentieel", "macht", "herleiden",
+            "snijpunt", "evenredig", "asymptoot", "vergelijking", "omgekeerd", "lineair",
+        ],
+        "Veranderingen & Differentiëren": [
+            "afgeleide", "helling", "raaklijn", "maximum", "minimum", "extremum", "stijgen",
+            "dalen", "differentiequotiënt", "snelheid", "verandering", "buigpunt",
+        ],
+        "Kansrekening & Telproblemen": [
+            "kans", "combinatie", "permutatie", "faculteit", "binomiaal", "vaasmodel",
+            "zonder terugleggen", "met terugleggen", "verwachtingswaarde", "kansverdeling",
+        ],
+        "Statistiek & Normale Verdeling": [
+            "normale verdeling", "standaardafwijking", "gemiddelde", "steekproef", "hypothese",
+            "significantie", "p-waarde", "boxplot", "mediaan", "kwartiel", "betrouwbaarheidsinterval",
+            "toets", "z-waarde", "correlatie", "regressie",
+        ],
+        "Rijen & Groeimodellen": [
+            "rij", "recursief", "directe formule", "groeifactor", "somrij", "differentievergelijking",
+            "grenswaarde", "periodiek", "groeipercentage", "halveringstijd", "verdubbelingstijd",
+        ],
+    },
+    "Wiskunde C": {
+        "Logisch Redeneren": [
+            "bewering", "conclusie", "premisse", "geldig", "waarheidstabel", "negatie",
+            "implicatie", "tegenvoorbeeld", "redenering", "syllogisme", "venndiagram", "logica",
+        ],
+        "Functies & Grafieken": [
+            "formule", "grafiek", "lineair", "exponentieel", "logaritme", "groeifactor",
+            "verandering", "snijpunt", "tabel", "helling", "asymptoot",
+        ],
+        "Kansrekening & Statistiek": [
+            "kans", "gemiddelde", "standaardafwijking", "normale verdeling", "steekproef",
+            "boxplot", "mediaan", "combinatie", "permutatie", "procent", "indexcijfer",
+        ],
+        "Vorm & Ruimte (Perspectief & Symmetrie)": [
+            "perspectief", "verdwijnpunt", "horizon", "symmetrie", "draaisymmetrie", "spiegel",
+            "gulden snede", "verhouding", "schaal", "projectie", "vlakvulling", "patroon",
+        ],
+        "Rijen & Groeimodellen": [
+            "rij", "recursief", "groeifactor", "groeipercentage", "somrij", "fibonacci",
+            "verdubbelingstijd", "halveringstijd", "grenswaarde",
+        ],
+    },
+    "Economie": {
+        "Marktwerking & Prijsvorming": [
+            "vraag", "aanbod", "evenwichtsprijs", "elasticiteit", "consumentensurplus",
+            "producentensurplus", "monopolie", "oligopolie", "volkomen concurrentie", "marginale",
+            "externe effecten", "accijns", "subsidie", "maximumprijs", "minimumprijs",
+        ],
+        "Speltheorie & Onderhandelen": [
+            "speltheorie", "gevangenendilemma", "dominante strategie", "nash", "pay-off",
+            "opbrengstenmatrix", "meeliftgedrag", "kartel", "zelfbinding", "geloofwaardig",
+        ],
+        "Risico, Informatie & Verzekeren": [
+            "verzekering", "premie", "eigen risico", "averechtse selectie", "moreel wangedrag",
+            "informatieasymmetrie", "risicoavers", "solidariteit", "pensioen", "omslagstelsel",
+            "kapitaaldekkingsstelsel",
+        ],
+        "Welvaart, Groei & Conjunctuur": [
+            "bbp", "conjunctuur", "economische groei", "werkloosheid", "productiecapaciteit",
+            "overheidsbegroting", "staatsschuld", "keynes", "belasting", "lorenzcurve", "gini",
+            "inkomensverdeling", "welvaart", "bestedingen",
+        ],
+        "Geld, Banken & Inflatie": [
+            "inflatie", "deflatie", "ecb", "rente", "geldhoeveelheid", "koopkracht", "cpi",
+            "reëel", "nominaal", "verkeersvergelijking", "fisher", "centrale bank", "krediet",
+        ],
+        "Internationale Handel & Wisselkoersen": [
+            "wisselkoers", "appreciatie", "depreciatie", "betalingsbalans", "lopende rekening",
+            "comparatief voordeel", "import", "export", "invoerrecht", "protectie", "vrijhandel",
+            "eurozone", "concurrentiepositie",
+        ],
+    },
+    "Bedrijfseconomie": {
+        "Organisatie & Rechtsvormen": [
+            "eenmanszaak", "vof", "bv", "nv", "stichting", "vereniging", "aansprakelijkheid",
+            "rechtsvorm", "aandeelhouder", "directie", "raad van commissarissen", "bestuur",
+        ],
+        "Financiering & Vermogensmarkt": [
+            "eigen vermogen", "vreemd vermogen", "aandelen", "emissie", "agio", "obligatie",
+            "hypotheek", "annuïteit", "lineaire lening", "leverancierskrediet", "rekening-courant",
+            "dividend", "hefboomeffect", "solvabiliteit",
+        ],
+        "Investeringsselectie & Renterekening": [
+            "contante waarde", "eindwaarde", "samengestelde interest", "netto contante waarde",
+            "ncw", "terugverdientijd", "investering", "kasstroom", "restwaarde", "disconteringsvoet",
+        ],
+        "Kosten, Kostprijs & Break-even": [
+            "kostprijs", "constante kosten", "variabele kosten", "break-even", "dekkingsbijdrage",
+            "bezettingsresultaat", "efficiencyresultaat", "prijsresultaat", "afschrijving",
+            "omzet", "brutowinst", "nettowinst", "btw",
+        ],
+        "Financiële Verslaggeving (Balans & Liquiditeit)": [
+            "balans", "resultatenrekening", "liquiditeitsbegroting", "current ratio", "quick ratio",
+            "werkkapitaal", "debiteuren", "crediteuren", "voorraad", "rentabiliteit", "rev", "rtv",
+            "cashflow", "jaarrekening", "winst-en-verliesrekening",
+        ],
+        "Marketing & Personeelsbeleid": [
+            "marketingmix", "productlevenscyclus", "marktaandeel", "doelgroep", "positionering",
+            "promotie", "distributie", "personeel", "beloning", "arbeidsovereenkomst", "cao",
+        ],
+    },
+    "Geschiedenis": {
+        "Oudheid & Middeleeuwen": [
+            "grieken", "romeinen", "polis", "democratie", "feodalisme", "horigen", "hofstelsel",
+            "christendom", "islam", "kruistocht", "middeleeuwen", "gilde", "hanze", "karel de grote",
+        ],
+        "Vroegmoderne Tijd (Republiek & Verlichting)": [
+            "republiek", "voc", "wic", "slavernij", "gouden eeuw", "tachtigjarige oorlog",
+            "willem van oranje", "reformatie", "renaissance", "verlichting", "absolutisme",
+            "franse revolutie", "regenten", "stadhouder", "lodewijk",
+        ],
+        "Moderne Tijd (19e Eeuw & Industrialisatie)": [
+            "industriële revolutie", "liberalisme", "socialisme", "confessionalisme", "feminisme",
+            "nationalisme", "imperialisme", "kolonialisme", "thorbecke", "grondwet", "kiesrecht",
+            "sociale kwestie", "verzuiling", "afschaffing",
+        ],
+        "Wereldoorlogen & Interbellum": [
+            "eerste wereldoorlog", "tweede wereldoorlog", "hitler", "nazi", "nationaalsocialisme",
+            "weimar", "versailles", "beurskrach", "crisisjaren", "holocaust", "verzet",
+            "bezetting", "communisme", "stalin", "fascisme", "interbellum",
+        ],
+        "Koude Oorlog & Dekolonisatie": [
+            "koude oorlog", "ijzeren gordijn", "navo", "warschaupact", "berlijnse muur",
+            "cubacrisis", "vietnam", "marshallplan", "dekolonisatie", "indonesië", "soekarno",
+            "politionele acties", "sovjet-unie", "verenigde staten", "atoombom",
+        ],
+        "Nederland & Europa na 1945": [
+            "europese unie", "eeg", "egks", "ontzuiling", "verzorgingsstaat", "gastarbeiders",
+            "wederopbouw", "jaren zestig", "jeugdcultuur", "val van de muur", "globalisering",
+            "multicultureel", "drees",
+        ],
+    },
+    "Aardrijkskunde": {
+        "Wereld (Globalisering & Ongelijkheid)": [
+            "globalisering", "centrum", "periferie", "semiperiferie", "mne", "multinational",
+            "migratie", "bbp", "hdi", "ongelijkheid", "vrijhandel", "internationale arbeidsverdeling",
+            "cultuur", "verstedelijking", "megastad", "bevolkingsgroei", "demografische transitie",
+        ],
+        "Aarde (Klimaat & Landschap)": [
+            "platentektoniek", "aardbeving", "vulkaan", "subductie", "erosie", "verwering",
+            "sedimentatie", "klimaat", "luchtcirculatie", "passaat", "moesson", "zeestroom",
+            "broeikaseffect", "klimaatverandering", "köppen", "neerslag", "temperatuur",
+        ],
+        "Gebieden (Zuid-Amerika / Zuidoost-Azië)": [
+            "zuid-amerika", "brazilië", "amazone", "andes", "favela", "zuidoost-azië",
+            "indonesië", "china", "india", "ontbossing", "plantage", "grondstoffen", "latijns-amerika",
+        ],
+        "Leefomgeving (Waterbeheer & Stedelijke Gebieden)": [
+            "rivier", "dijk", "ruimte voor de rivier", "polder", "kust", "duinen", "zeespiegel",
+            "verzilting", "bodemdaling", "wateroverlast", "droogte", "vinex", "gentrificatie",
+            "segregatie", "leefbaarheid", "stedelijke vernieuwing", "randstad",
+        ],
+    },
+    "Duits": {
+        "Hoofdgedachte & Conclusies": [
+            "hoofdgedachte", "conclusie", "titel", "samenvatting", "kern", "past het best",
+            "welke bewering", "wat blijkt", "hauptaussage", "fazit",
+        ],
+        "Detailvragen & Citeervragen": [
+            "citeer", "eerste twee woorden", "laatste woorden", "alinea", "regel", "noem",
+            "geef aan", "volgens de tekst", "welke twee", "uit alinea",
+        ],
+        "Toon, Houding & Doel": [
+            "toon", "houding", "doel", "bedoeling", "ironisch", "kritisch", "sarcastisch",
+            "positief", "negatief", "stijl", "auteur", "schrijver",
+        ],
+        "Tekstverbanden & Gatenteksten": [
+            "kies", "open plaats", "past in alinea", "verband", "functie van alinea",
+            "jedoch", "deshalb", "außerdem", "trotzdem", "obwohl", "allerdings",
+        ],
+    },
+    "Frans": {
+        "Hoofdgedachte & Conclusies": [
+            "hoofdgedachte", "conclusie", "titel", "samenvatting", "kern", "past het best",
+            "welke bewering", "wat blijkt", "idée principale",
+        ],
+        "Detailvragen & Citeervragen": [
+            "citeer", "eerste twee woorden", "laatste woorden", "alinea", "regel", "noem",
+            "geef aan", "volgens de tekst", "welke twee", "uit alinea",
+        ],
+        "Toon, Houding & Doel": [
+            "toon", "houding", "doel", "bedoeling", "ironisch", "kritisch", "sarcastisch",
+            "positief", "negatief", "stijl", "auteur", "schrijver",
+        ],
+        "Tekstverbanden & Gatenteksten": [
+            "kies", "open plaats", "past in alinea", "verband", "functie van alinea",
+            "cependant", "pourtant", "donc", "en effet", "toutefois", "néanmoins",
+        ],
+    },
+    "Maatschappijwetenschappen": {
+        "Vorming & Socialisatie": [
+            "socialisatie", "identiteit", "cultuur", "normen", "waarden", "subcultuur",
+            "internalisatie", "sociale controle", "rolgedrag", "institutie", "enculturatie",
+        ],
+        "Verhouding & Sociale Ongelijkheid": [
+            "ongelijkheid", "macht", "status", "klasse", "sociaal kapitaal", "cultureel kapitaal",
+            "economisch kapitaal", "meritocratie", "discriminatie", "stratificatie", "mobiliteit",
+        ],
+        "Binding & Sociale Cohesie": [
+            "sociale cohesie", "binding", "solidariteit", "gemeenschap", "integratie",
+            "segregatie", "polarisatie", "vertrouwen", "netwerk", "affectief", "cognitief",
+        ],
+        "Verandering & Globalisering": [
+            "modernisering", "individualisering", "secularisering", "globalisering", "rationalisering",
+            "digitalisering", "verandering", "ontzuiling", "democratisering",
+        ],
+        "Politiek, Macht & Democratie": [
+            "democratie", "rechtsstaat", "macht", "gezag", "legitimiteit", "politieke partij",
+            "populisme", "representatie", "beleid", "overheid", "grondrechten", "trias politica",
+        ],
+    },
+    "Filosofie": {
+        "Kennisleer & Wetenschapsfilosofie": [
+            "kennis", "waarheid", "empirisme", "rationalisme", "scepticisme", "falsificatie",
+            "paradigma", "inductie", "deductie", "descartes", "hume", "kant", "popper", "kuhn",
+        ],
+        "Ethiek & Moraal": [
+            "ethiek", "moraal", "utilisme", "deontologie", "deugdethiek", "plicht", "categorische",
+            "imperatief", "aristoteles", "mill", "bentham", "goed en kwaad", "verantwoordelijkheid",
+        ],
+        "Mensbeeld & Bewustzijn": [
+            "bewustzijn", "geest", "lichaam", "dualisme", "fysicalisme", "vrije wil", "determinisme",
+            "identiteit", "zelf", "subject", "fenomenologie", "existentialisme", "sartre", "nietzsche",
+        ],
+        "Politieke & Sociale Filosofie": [
+            "rechtvaardigheid", "vrijheid", "gelijkheid", "sociaal contract", "staat", "macht",
+            "rawls", "hobbes", "locke", "rousseau", "foucault", "arendt", "habermas", "democratie",
+        ],
+        "Techniek, Natuur & Taal": [
+            "techniek", "technologie", "natuur", "ecologie", "antropoceen", "taal", "betekenis",
+            "wittgenstein", "heidegger", "artificiële intelligentie", "algoritme", "mens-techniek",
         ],
     },
 }

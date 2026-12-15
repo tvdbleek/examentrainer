@@ -1,0 +1,969 @@
+{
+  "id": "vwo-wiskunde-c-2022-1",
+  "subject": "Wiskunde C",
+  "year": 2022,
+  "period": 1,
+  "title": "VWO Wiskunde C 2022 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 0.9,
+  "max_points": 76,
+  "source_url": "https://www.examenblad.nl/2022/vwo/vakken/exacte-vakken/wiskunde-c-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-c-2022-1-q01",
+      "exam_id": "vwo-wiskunde-c-2022-1",
+      "question_number": 1,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen",
+        "Fibonacci"
+      ],
+      "group_title": "Sjinkie",
+      "intro_text": "Begin 2015 werd Sjinkie Knegt\nin Dordrecht voor de tweede\nmaal in zijn carrière Europees\nkampioen shorttrack. Zo'n\nkampioenschap bestaat uit het\nschaatsen van de vier\nafstanden 500 m, 1000 m,\n1500 m en 3000 m. Per afstand\nkun je punten verdienen.\nDegene met de meeste punten\nna vier afstanden is de winnaar.\nDe beste acht deelnemers per afstand krijgen de volgende aantallen\npunten:\n- de eerste plaats krijgt 34 punten;\n- de tweede plaats krijgt 21 punten;\n- de derde plaats krijgt het aantal punten van de eerste plaats\nverminderd met het aantal punten van de tweede plaats, dus\n34 - 21 = 13 punten;\n- de vierde plaats krijgt het aantal punten van de tweede plaats\nverminderd met het aantal punten van de derde plaats, dus\n21 13 - = 8 punten;\n- zo gaat het verder, tot 1 punt voor de achtste plaats.\nOp die manier ontstaat een deel van de rij van Fibonacci.\nDeelnemers die op plaats 9 of lager eindigen, krijgen voor die afstand\ngeen punten.\nIn werkelijkheid kunnen er op sommige afstanden extra punten worden\nbehaald in tussensprints. Deze laten we voor deze opgave buiten\nbeschouwing.",
+      "question_text": "Bereken hoeveel punten de zesde plaats oplevert.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2022-1/fig-p02-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vijfde plaats krijgt (13 – 8 =) 5 punten",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De zesde plaats krijgt (8 – 5 =) 3 punten",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2022-1-q02",
+      "exam_id": "vwo-wiskunde-c-2022-1",
+      "question_number": 2,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Tegenvoorbeeld"
+      ],
+      "group_title": "Sjinkie",
+      "intro_text": "Een deelnemer staat na drie van de vier afstanden op de derde plaats met\n6 punten voorsprong op degene die op de vierde plaats staat, nummer\nvier dus. Nummer twee is niet meer in te halen. Nummer drie overweegt\ndaarom als tactiek voor de vierde afstand om precies achter de nummer\nvier te blijven en te finishen.",
+      "question_text": "Is dit een veilige tactiek om de derde plaats te behouden? Licht je\nantwoord toe.\nVW-1026-a-o\nDe organisatie overweegt om in een andere shorttrackwedstrijd dezelfde\nstructuur in de puntentelling toe te passen. Nu wil men echter aan de\neerste twaalf plaatsen per afstand punten toekennen, waarbij plaats\ntwaalf 1 punt krijgt en plaats elf 2 punten en elke volgende plaats de som\nvan de vorige twee puntenaantallen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Hij moet zorgen dat hij niet meer dan 6 punten voorsprong verliest",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dat lukt alleen als de andere rijder geen eerste of tweede wordt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De tactiek is dus niet veilig",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls een kandidaat een antwoord geeft op basis van een correct\nuitgewerkt/toegelicht tegenvoorbeeld, alle scorepunten voor deze vraag\ntoekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2022-1-q03",
+      "exam_id": "vwo-wiskunde-c-2022-1",
+      "question_number": 3,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Sjinkie",
+      "intro_text": "Dit is weergegeven in de volgende recursieve formule, die geldt\nvoor n  10 :\nu = u + u met u = 1 en u = 2\nn n + 1 n + 2 12 11\nHierin is u het aantal punten dat plaats n krijgt.\nn",
+      "question_text": "Bereken hoeveel punten de eerste plaats in deze puntentelling krijgt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "2",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "De eerste plaats levert (144 + 89 =) 233 punten",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "plaats punten\n10 3\n9 5\n8 8\n7 13\n6 21\n5 34\n4 55\n3 89\n2 144\nOpmerking\nVoor elke fout bij het eerste antwoordelement 1 scorepunt in mindering\nbrengen, met een maximum van 2 scorepunten.\nVW-1026-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2022-1-q04",
+      "exam_id": "vwo-wiskunde-c-2022-1",
+      "question_number": 4,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Gemiddelde",
+        "Procent"
+      ],
+      "group_title": "Sjinkie",
+      "intro_text": "Sjinkie Knegt won de 1500 m tijdens het toernooi in Dordrecht in een tijd\nvan 2 minuten en 14,065 seconden. Een jaar later reed Sjinkie een\nwereldrecord op deze afstand, met een tijd van 2 minuten en 7,943\nseconden.",
+      "question_text": "Bereken hoeveel procent zijn gemiddelde snelheid groter was toen hij het\nwereldrecord reed dan toen hij in Dordrecht reed. Geef je antwoord in één\ndecimaal.\nVW-1026-a-o\nVW-1026-a-o",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Zijn tijd tijdens het EK was 134,065 (s) en tijdens het WR 127,943 (s)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Zijn gemiddelde snelheid tijdens het EK was 134,065 = 11,18... (m/s)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Zijn gemiddelde snelheid tijdens het WR was 127,943 = 11,72... (m/s)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "= 0,0478... dus (zijn gemiddelde snelheid was) 4,8(%) 11,18... (groter)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "1500\n1500\n11,72... 11,18... -\nof\n- Zijn tijd tijdens het EK was 134,065 (s) en tijdens het WR 127,943 (s) (1p)\n- Zijn tijd tijdens het WR was 127,943 0,95... maal zo groot als tijdens\n134,065 =\nhet EK 1\n1\n- Zijn gemiddelde snelheid tijdens het WR was 0,95... = 1,0478... maal\nzo groot als tijdens het EK 1\n- Het antwoord: (zijn gemiddelde snelheid was) 4,8(%) (groter) (1p)\nVW-1026-a-c\nVraag Antwoord Scores\nVacuümgaren",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2022-1-q05",
+      "exam_id": "vwo-wiskunde-c-2022-1",
+      "question_number": 5,
+      "subject": "Wiskunde C",
+      "topic": "Vorm & Ruimte (Perspectief & Symmetrie)",
+      "subtopics": [
+        "Berekenen",
+        "Spiegel",
+        "Schaal"
+      ],
+      "group_title": "Vacuümgaren",
+      "intro_text": "In restaurants en bij hobbykoks is het zogeheten vacuümgaren, een\nmethode voor het gaar laten worden van voedsel, steeds meer in opmars.\nBij vacuümgaren wordt, bijvoorbeeld, vlees in een vacuümzak gegaard in\neen warmwaterbak, ook wel sous-vide genoemd.\nfoto 1: sous-vide foto 2: vlees in vacuümzak\nDe bak waarin het water zit, heeft bij benadering de vorm van een balk\nmet binnenafmetingen van 27,5 bij 19,5 bij 12,0 cm (respectievelijk lengte,\nbreedte en hoogte). In de bak zit 2,0 cm onder de rand een maatstreepje.\nAls het vlees in de vacuümzak in de waterbak ligt, mag de waterspiegel\nniet boven dit maatstreepje uitkomen.\nOp foto 2 is een entrecote in een vacuümzak afgebeeld die in de\nsous-vide van foto 1 gegaard wordt. Foto's 1 en 2 zijn niet op dezelfde\nschaal afgebeeld.\nDe entrecote op foto 2 is 3,5 cm dik. Het boven- en onderoppervlak van\nde entrecote zijn gelijk, met elk een oppervlakte van ongeveer 120 cm2.\nHet volume van de vacuümzak mag worden verwaarloosd.",
+      "question_text": "Bereken hoeveel liter water maximaal in de sous-vide gedaan mag\nworden. Geef je antwoord in één decimaal.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2022-1/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "In de sous-vide mag in totaal maximaal 27,5 19,5 10 ( 5362,5) × × = (cm3)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het volume van de entrecote is 120 3,5 ( 420) × = (cm3)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (5362,5 - 420 = 4942,5 cm3, dus maximaal) 4,9 (liter)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2022-1-q06",
+      "exam_id": "vwo-wiskunde-c-2022-1",
+      "question_number": 6,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Exponentieel",
+        "Groeifactor"
+      ],
+      "group_title": "Vacuümgaren",
+      "intro_text": "Hoelang vlees in een sous-vide gegaard moet worden, hangt af van het\nsoort vlees en van de dikte. Hoe dikker een stuk vlees, hoe langer dit\ngegaard zal moeten worden.\nIn de rest van de opgave bekijken we de gaartijd van een entrecote. Dat\nis de minimale tijd die nodig is om een entrecote in een sous-vide te\ngaren. Deze is gaar als de kern ervan een temperatuur van 56 °C bereikt\nheeft.\nDe Engelse fabrikant van een bepaald merk sous-vide heeft een tabel\ngemaakt voor het verband tussen de gaartijd van een entrecote en de\ndikte in inches (1 inch = 2,54 cm). In de volgende tabel is een deel\nhiervan weergegeven.\nVW-1026-a-o\ntabel\ndikte (inches) gaartijd (uren:minuten)\n0,25 0:23\n0,5 0:31\n1 1:00\n… …\nDe fabrikant heeft daarbij de volgende opmerking geplaatst:\nAls de dikte van het vlees toeneemt, neemt de gaartijd exponentieel toe.\nUit de waarden in de tabel volgt echter dat dit geen exponentieel verband\nis.",
+      "question_text": "Toon dit met een berekening aan.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2022-1/fig-p06-01.png",
+        "/exam-assets/vwo-wiskunde-c-2022-1/fig-p06-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "31 = 1,3... en 60 = 1,9...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "= 1,8...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De groeifactoren (per halve inch die uit de tabel volgen) zijn niet gelijk (dus er kan geen sprake zijn van een exponentieel verband)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\n23 31\n 31  2\n23\nOpmerking\nAls een kandidaat alleen op basis van het eerste antwoordelement\nconcludeert dat de groeifactoren niet gelijk zijn, voor deze vraag ten\nhoogste 1 scorepunt toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2022-1-q07",
+      "exam_id": "vwo-wiskunde-c-2022-1",
+      "question_number": 7,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Grafiek"
+      ],
+      "group_title": "Vacuümgaren",
+      "intro_text": "De fabrikant geeft naast de tabel ook een grafiek voor het verband tussen\nde dikte en de gaartijd. Zie de figuur.\nfiguur\nBij het maken van de tabel en de figuur blijkt de fabrikant uit te zijn\ngegaan van een kwadratisch verband tussen de dikte en de gaartijd. Dit\nverband wordt gegeven door de formule:\nT = 0,5916 d 2 + 0,0689 d + 0,3329 met d  0,5\nHierin is d de dikte van de entrecote in inches. T is de gaartijd in uren.\nEr zijn koks die als vuistregel hanteren dat een entrecote met een dikte\nvan een inch een gaartijd van een uur heeft en dat de gaartijd\nrecht evenredig is met de dikte. Een entrecote met een dikte van,\nbijvoorbeeld, 1,5 inch heeft dan dus een gaartijd van 1,5 uur.\nVoor een entrecote van 1,3 inch is de gaartijd volgens de vuistregel van\nde kok korter dan de gaartijd volgens de formule.\nVW-1026-a-o",
+      "question_text": "Bereken hoeveel minuten korter die gaartijd volgens de vuistregel is. Geef\nje antwoord in gehele minuten.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Volgens de vuistregel is de gaartijd 1,3 60 ( 78) × = (minuten)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gaartijd volgens de formule is (0,5916 1,3 × 2 + 0,0689 1,3 × + 0,3329 )1,4... = (uur)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (1,4… uur is 85,3… minuten, dus) 7 (minuten)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2022-1-q08",
+      "exam_id": "vwo-wiskunde-c-2022-1",
+      "question_number": 8,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Vacuümgaren",
+      "intro_text": "Nadat een entrecote in een sous-vide gegaard is, wordt die ook nog kort\nop een grill of in een pan aangebakken. Hierdoor zal de entrecote nog iets\nverder garen.\nDaarom is het bij het bereiden van niet al te dikke entrecotes geen\nprobleem dat de benadering van de gaartijd volgens de vuistregel meestal\niets te laag uitvalt. Bij het bereiden van dikkere entrecotes is dat wel een\nprobleem, omdat de kern dan nog te rauw kan blijven. Het verschil tussen\nde gaartijd volgens de formule en de gaartijd volgens de vuistregel loopt\nnamelijk snel op.",
+      "question_text": "Bereken vanaf welke dikte het verschil in gaartijd minstens een kwartier\nis. Geef je antwoord in inches in één decimaal.\nVW-1026-a-o",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een formule voor het verschil (in uren) is 0,5916 d 2 + 0,0689 d + 0,3329 - d",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De vergelijking 0,5916 d 2 + 0,0689 d + 0,3329 - d = 0,25",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 1,5 (inch)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "VW-1026-a-c\nVraag Antwoord Scores\nSupport",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2022-1-q09",
+      "exam_id": "vwo-wiskunde-c-2022-1",
+      "question_number": 9,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Procent"
+      ],
+      "group_title": "Support",
+      "intro_text": "Softwarebedrijven maken nieuwe software maar moeten ook aandacht\nbesteden aan het geven van support aan hun klanten. Het geven van\ndeze support kost bij veel softwarebedrijven steeds meer tijd. Als een\nsoftwarebedrijf vervolgens geen nieuw personeel wil aannemen, gaat de\ntoenemende tijd die besteed wordt aan support ten koste van de tijd voor\nhet ontwikkelen van nieuwe software.\nBij softwarebedrijf X-tent-O is geconstateerd dat men, als gevolg van deze\ntoenemende vraag naar support, elke maand minder tijd dan in de maand\ndaarvoor besteedt aan het ontwikkelen van nieuwe software.\nAlleen voor de volgende vraag gaan we ervan uit dat er door de\ntoenemende vraag naar support elke maand 2% minder tijd aan\nontwikkelen besteed wordt dan in de maand daarvoor. Ga er ook van uit\ndat er in de beginsituatie geen tijd besteed wordt aan support.",
+      "question_text": "Bereken hoeveel procent van de tijd er dan na drie jaar nog aan het\nontwikkelen van nieuwe software wordt besteed. Geef je antwoord in\ngehele procenten.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2022-1/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De maandelijkse groeifactor van de werktijd voor nieuwe software is 0,98",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De driejaarlijkse groeifactor van de werktijd voor nieuwe software is 0,98 36  = 0,483... ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het percentage werktijd voor nieuwe software is dan 0,483... 100 ×",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 48(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2022-1-q10",
+      "exam_id": "vwo-wiskunde-c-2022-1",
+      "question_number": 10,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Support",
+      "intro_text": "Vanaf nu veronderstellen we echter dat er door de toenemende vraag\nnaar support elke maand 3% minder tijd aan het ontwikkelen van nieuwe\nsoftware wordt besteed dan in de maand daarvoor. Zie de figuur.\nfiguur\nAls er elke maand 3% van de beschikbare werktijd afgaat voor support,\ndan kun je het percentage werktijd P dat aan support wordt besteed, met\nde volgende formule berekenen:\nP = 100 1 0,694t ×  - \nHierin is t de tijd in jaren vanaf de start van het bedrijf.\nVW-1026-a-o\nUit de figuur blijkt dat na twee jaar meer dan de helft van de tijd aan\nsupport wordt besteed en dat er na vijf jaar nog maar (ongeveer) 16% van\nde beschikbare werktijd aan nieuwe software besteed wordt.",
+      "question_text": "Bereken met behulp van de formule de procentuele toename van het\npercentage werktijd dat aan support wordt besteed tussen twee en vijf\njaar na de start van het bedrijf. Geef je antwoord in gehele procenten.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Op t = 2 is het percentage 51,8… en op t = 5 is het percentage 83,9…",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De procentuele toename is ×   (=61,8…(%))",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 62(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "83,9... 51,8... 100 % -\n51,8...",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2022-1-q11",
+      "exam_id": "vwo-wiskunde-c-2022-1",
+      "question_number": 11,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Formule"
+      ],
+      "group_title": "Support",
+      "intro_text": "Het percentage werktijd dat aan support wordt besteed heeft, zoals ook in\nde figuur te zien is, een grenswaarde (van 100%). Dat percentage stijgt\nafnemend naar die grenswaarde.",
+      "question_text": "Beredeneer aan de hand van de formule P = 100 1 0,694t ×  -  , zonder",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "0,694t wordt kleiner als t groter wordt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "0,694t wordt afnemend kleiner als t groter wordt (want 0,694t kan niet kleiner dan 0 worden)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "1 0,694t - wordt dan afnemend groter als t groter wordt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus ook ( P = )100 (1 0,694 ) × - t is afnemend stijgend",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2022-1-q12",
+      "exam_id": "vwo-wiskunde-c-2022-1",
+      "question_number": 12,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Support",
+      "intro_text": "getallen in te vullen of een schets te maken, dat het percentage werktijd\ndat aan support wordt besteed inderdaad afnemend stijgt.\nJe kunt het verband P = 100 1 0,694t ×  -  ook zó herschrijven, dat je bij\neen gegeven percentage dat aan support wordt besteed, kunt berekenen\nna hoeveel jaren dat percentage wordt bereikt. Dat verband is van de\nvorm t = a log( b +× c P ) .",
+      "question_text": "Bereken a, b en c.\nVW-1026-a-o",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "1 0,694 - t = 0,01 P",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "0,694 t =- 1 0,01 P",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "t = 0,694 log(1 0,01 ) - P (dus a = 0,694 , b = en 1 c =- 0,01 )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "VW-1026-a-c\nVraag Antwoord Scores\nWereldrecord kratten stapelen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2022-1-q13",
+      "exam_id": "vwo-wiskunde-c-2022-1",
+      "question_number": 13,
+      "subject": "Wiskunde C",
+      "topic": "Vorm & Ruimte (Perspectief & Symmetrie)",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Tekenen & Construeren",
+        "Ruimtemeetkunde & Vectoren"
+      ],
+      "group_title": "Wereldrecord kratten stapelen",
+      "intro_text": "Het wereldrecord kratten stapelen foto\nstond in 2005 op naam van het\ndorpje Limmen in Noord-\nHolland. De inwoners van\nLimmen stapelden een piramide\nvan 63 365 kratten.\nDe piramide was als volgt\nopgebouwd: de bovenste laag\nnoemen we de eerste laag en\nbevat één krat. De laag\ndaaronder is de tweede laag en\nbevat twee bij twee, dus vier kratten. figuur\nDe hoekpunten van de bovenste krat\nliggen steeds op de middens van de\nkratten eronder. De derde laag heeft\ndrie bij drie, dus negen kratten,\nenzovoort. Zie de foto\nen de schematische figuur.\nOp de uitwerkbijlage zie je een perspectieftekening van de tweede laag\nvan de piramide.",
+      "question_text": "Teken boven op deze tweede laag op de uitwerkbijlage de krat van de\neerste laag.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2022-1/fig-p10-02.png",
+        "/exam-assets/vwo-wiskunde-c-2022-1/fig-p10-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2022-1/worksheet-q13.png",
+      "rubric": [
+        {
+          "criterion": "Het tekenen van het verdwijnpunt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Met behulp van diagonalen in bovenvlak de middens bepalen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Met behulp van diagonalen in zijvlak de hoogte van de krat bepalen",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "De tekening afmaken",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\nVoorbeeld van een tekening:\nof\n- Het tekenen van het verdwijnpunt (1p)\n- Met behulp van diagonalen in bovenvlak de middens bepalen (1p)\n- Met behulp van de middens in het voorvlak van de ‘eerste laag’ de\nverbindingslijnen met het verdwijnpunt op de juiste hoogte tekenen 2\n- De tekening afmaken (1p)\nVoorbeeld van een tekening:\nOpmerking\nBij elk van beide bovenstaande oplossingsstrategieën bij het derde\nantwoordelement uitsluitend 0 of 2 scorepunten toekennen.\nVW-1026-a-c\nVraag Antwoord Scores\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 13 moeten altijd alle scorepunten worden toegekend, ongeacht of er wel of geen antwoord gegeven is, en ongeacht het gegeven antwoord. Toelichting: De figuur op de uitwerkbijlage is niet juist in perspectief getekend. en Op pagina 13 van het correctievoorschrift,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2022-1-q14",
+      "exam_id": "vwo-wiskunde-c-2022-1",
+      "question_number": 14,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Ruimtemeetkunde & Vectoren"
+      ],
+      "group_title": "Wereldrecord kratten stapelen",
+      "intro_text": "Voor het totale aantal kratten T van een dergelijke piramide geldt de\nn\nvolgende formule:\nn n ( + 1)(2 n + 1)\nT =\nn 6\nHierbij is n het aantal lagen.\nZoals je op de foto kunt zien, worden de lagen vanaf de onderkant\nopgebouwd.",
+      "question_text": "Bereken met welke laag, vanaf de onderkant geteld, men bezig was toen\nmen 20% van de 63 365 kratten geplaatst had.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "= 63 365 opgelost kan 6 worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft n = 57",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "0,2 63 365 × = 12 673 (kratten)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "57 2 + 56 2 + 55 2 + 54 2 = 12 326 en 57 2 + 56 2 + 55 2 + 54 2 + 53 2 = 15135",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Men was dus bezig met de 5e laag vanaf de onderkant",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Beschrijven hoe de vergelijking ( n n + 1)(2 n + 1)\nof\nBeschrijven hoe de vergelijking ( n n + 1)(2 n + 1)\n- = 63 365 opgelost kan\n6\nworden 1\n- Dit geeft n = 57 (1p)\n- 0,8 63365 × = 50 692 (kratten vanaf de bovenkant van de piramide) (1p)\n- T 52 = 48 230 en T 53 = 51039 (1p)\n- Men was dus bezig met de 5e laag vanaf de onderkant (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2022-1-q15",
+      "exam_id": "vwo-wiskunde-c-2022-1",
+      "question_number": 15,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Ruimtemeetkunde & Vectoren",
+        "Formule"
+      ],
+      "group_title": "Wereldrecord kratten stapelen",
+      "intro_text": "n n ( + 1)(2 n + 1)\nDe formule T = kan herleid worden tot de vorm\nn 6\nT = an 3 + bn 2 + cn .\nn",
+      "question_text": "Laat deze herleiding zien en laat a, b en c als breuk staan.\nVW-1026-a-o\nIn 2011 moest Nederland het wereldrecord afstaan aan Duitsland, waar\nmen met 105 995 kratten een piramide heeft gebouwd.\nElin beweert dat de Duitse piramide niet op dezelfde manier kan zijn\nopgebouwd als de Nederlandse piramide.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "n n ( + 1)(2 n + 1) herleiden tot 2 n 3 + 3 n 2 + n",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "= 2 n 3 + 3 n 2 + 1 n (of 1 n 3 + 1 n 2 + 1 n )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 n 3 + 3 n 2 + n\n6 6 6 6 3 2 6\nOpmerking\nVoor het eerste antwoordelement mag voor een niet volledig juist antwoord\n1 scorepunt worden toegekend.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2022-1-q16",
+      "exam_id": "vwo-wiskunde-c-2022-1",
+      "question_number": 16,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [],
+      "group_title": "Wereldrecord kratten stapelen",
+      "intro_text": null,
+      "question_text": "Onderzoek of Elin gelijk heeft.\nVW-1026-a-o",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "T 67 = 102 510",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "T 68 = 107134",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "105 995 zit hier tussenin",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Elin heeft dus gelijk",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\nBeschrijven hoe de vergelijking ( n n + 1)(2 n + 1)\n- = 105 995 opgelost kan\n6\nworden 1\n- Dit geeft n = 67,7... (1p)\n- Dit is geen geheel getal (1p)\n- Elin heeft dus gelijk (1p)\nVW-1026-a-c\nVraag Antwoord Scores\nSafari Hide & Seek",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2022-1-q17",
+      "exam_id": "vwo-wiskunde-c-2022-1",
+      "question_number": 17,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Berekenen"
+      ],
+      "group_title": "Safari Hide & Seek",
+      "intro_text": "Het spel Safari Hide & Seek wordt gespeeld op een bord met vier velden\nen vier aparte speelstukken.\nHet bord en de speelstukken staan afgebeeld op foto 1 en foto 2.\nfoto 1: bord foto 2: de vier speelstukken\nOp de uitwerkbijlage zie je dezelfde foto's nog eens, maar dan voorzien\nvan rasters en van letters bij de velden en nummers bij de speelstukken.\n- Elk van de vier velden A, B, C en D op het bord bestaat uit negen\nvakjes. Op elk van die vakjes kan een olifant, zebra, antilope, leeuw of\nneushoorn staan. Een vakje kan ook leeg zijn.\n- Van de speelstukken is er één dat zes vakjes van een veld op het\nspeelbord bedekt (speelstuk 1) en zijn er drie die elk zeven vakjes\nbedekken (speelstukken 2, 3 en 4).\nDe bedenkers van het spel hebben op vijf van de negen vakjes van veld D\neen dier geplaatst. Deze dieren zijn allemaal verschillend. Vijf\nverschillende dieren kun je op heel veel manieren over de negen vakjes\nvan veld D verdelen.",
+      "question_text": "Bereken op hoeveel manieren dat kan.\nVW-1026-a-o\nDoel van het spel is om de speelstukken zó op de vier velden te plaatsen\ndat een vooraf bepaald aantal olifanten, zebra's, antilopen, leeuwen en/of\nneushoorns zichtbaar is. Hierbij mogen de speelstukken ook gedraaid\nworden. Zie foto's 3 en 4 voor twee voorbeelden. In de foto's zijn de\nnummers van de speelstukken ook aangegeven.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2022-1/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voor het eerste dier zijn er 9 mogelijkheden, voor het tweede nog 8, enzovoort",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het aantal manieren is 9 8 7 6 5 ××××",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 15 120",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Er moeten 5 vakjes gekozen worden waarop een dier geplaatst wordt (of\n4 vakjes waarop geen dier geplaatst wordt): dat kan op 9  (of 9 \n  )\n 5  4\nmanieren 1\n- Er zijn 5! mogelijke volgordes voor een serie van 5 dieren (1p)\n× 9\n- Het antwoord: (  5! )15120 = (1p)\n 5",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2022-1-q18",
+      "exam_id": "vwo-wiskunde-c-2022-1",
+      "question_number": 18,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Safari Hide & Seek",
+      "intro_text": "foto 3 foto 4\nOp foto 3 zijn de speelstukken zó neergelegd dat alle zes antilopen\nzichtbaar zijn. Door de speelstukken 2 en 4 te verwisselen en speelstuk 1\neen kwartslag te draaien, ontstaat de situatie op foto 4 waarop één olifant,\ntwee antilopen, twee neushoorns en twee leeuwen zichtbaar zijn.\nDe afbeeldingen van het water en de planten op de speelstukken doen er\nvoor het spel niet toe. Deze afbeeldingen laten we in deze opgave dan\nook buiten beschouwing. Speelstuk 3 in de vorm van de letter 'H' kan\nmaar op twee manieren neergelegd worden: staand of liggend.\nGa ervan uit dat alle speelstukken gebruikt worden.",
+      "question_text": "Bereken op hoeveel verschillende manieren de vier speelstukken op het\nbord geplaatst kunnen worden.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2022-1/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De speelstukken kunnen op 4! (=24) manieren over de velden verdeeld worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De speelstukken 1, 2 en 4 kunnen elk op 4 manieren neergelegd worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus de speelstukken kunnen op 4! 2 4 ×× 3 manieren geplaatst worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: op 3072 manieren",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Speelstuk 1 kan op 4 plaatsen met 4 draaiingen geplaatst worden, dus\nop 16 manieren 1\n- Speelstuk 2 kan dan nog op 3 plaatsen met 4 draaiingen geplaatst\nworden, dus op 12 manieren 1\n- Speelstuk 3 kan dan nog op 2 plaatsen met 2 draaiingen geplaatst\nworden, dus op 4 manieren en speelstuk 4 op 1 plaats met 4 draaiingen,\ndus 4 manieren 1\n- Het totaal aantal manieren is 16 12 4 4 × ×× = 3072 manieren (1p)\nVW-1026-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2022-1-q19",
+      "exam_id": "vwo-wiskunde-c-2022-1",
+      "question_number": 19,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Argumentatie & Redeneren"
+      ],
+      "group_title": "Safari Hide & Seek",
+      "intro_text": "Let op: de laatste vragen van dit examen staan op de volgende pagina.\nVW-1026-a-o\nBij het spel zit ook een boekje waarin verschillende 'spelopdrachten'\nstaan. Het is bij het spelen van het spel de bedoeling deze\nspelopdrachten te maken.\nIn het vervolg van deze opgave gaan we een van deze spelopdrachten\noplossen met behulp van logisch redeneren.\nDaarvoor spreken we eerst een notatie af:\nB betekent \"speelstuk 2 moet op veld B worden geplaatst\".\n2\nVoor de overige speelstukken en velden gelden vergelijkbare notaties.\nSpelopdracht 19 uit het boekje is het plaatsen van de speelstukken\nzodanig dat er vijf zebra's en twee olifanten zichtbaar zijn en verder geen\nenkel ander dier.\nVolgens spelopdracht 19 moeten er dus vijf zebra's zichtbaar zijn.\nDaaruit volgt de conclusie dat speelstuk 3 op veld A moet liggen, dus\ngebruikmakend van bovenstaande notatie moet gelden: A .\n3",
+      "question_text": "Leg uit hoe je tot deze conclusie kunt komen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Als er 5 zebra’s zichtbaar moeten zijn, dan moeten alle zebra’s zichtbaar zijn",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De speelstukken 1, 2 en 4 bedekken, hoe je ze ook neerlegt, altijd één van de zebra’s op veld A",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Speelstuk 3 is daarmee het enige speelstuk dat op veld A geplaatst kan worden",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\nof\n- Als er 5 zebra’s zichtbaar moeten zijn, dan moeten alle zebra’s\nzichtbaar zijn 1\n- Speelstuk 3 bedekt de vier hoekvakjes en het middenvakje (1p)\n- Het enige veld waarbij speelstuk 3 neergelegd kan worden zonder een\nzebra te bedekken, is veld A 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2022-1-q20",
+      "exam_id": "vwo-wiskunde-c-2022-1",
+      "question_number": 20,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Argumentatie & Redeneren"
+      ],
+      "group_title": "Safari Hide & Seek",
+      "intro_text": "Op veld C staat de zebra in een hoek, dus speelstuk 4 kan daar niet\nliggen.\nDe volgende stappen in de redenering zijn:\n( A  C )  ( C  C )\n3 4 1 2\n C  C\n1 2",
+      "question_text": "Vertaal deze logische redenering in gewone Nederlandse zinnen en leg\nuit hoe  C  C uit spelopdracht 19 volgt.\n1 2",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Stap 1 luidt: als speelstuk 3 op veld A wordt geplaatst en speelstuk 4 niet op veld C, dan moet op veld C speelstuk 1 of speelstuk 2 worden geplaatst",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Stap 2 luidt: als speelstuk 1 niet op veld C wordt geplaatst, dan moet op veld C speelstuk 2 worden geplaatst",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Uit spelopdracht 19 blijkt dat er behalve olifanten en zebra’s geen andere dieren zichtbaar mogen zijn",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Als speelstuk 1 op veld C zou worden geplaatst, zó dat de zebra zichtbaar blijft, dan zouden er ook een leeuw en een antilope zichtbaar zijn (en dat mag niet volgens spelopdracht 19)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\nVW-1026-a-c\nVraag Antwoord Scores\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 20 moeten voor antwoordelementen 3 en 4 altijd alle scorepunten worden toegekend, ongeacht of er wel of geen antwoord gegeven is, en ongeacht het gegeven antwoord. Toelichting: Doordat de tweede stap in de redenering uit de tekst boven vraag 20 onjuist geformuleerd is, is het tweede deel van vraag 20 niet juist te beantwoorden. Een juiste redenering in de tekst zou zijn geweest: 3 4 1 2 1 2 ((( ) ( )) ) A C C C C C      Het tweede deel van vraag 20 zou moeten zijn: … leg uit hoe 1 C  uit spelopdracht 19 volgt.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2022-1-q21",
+      "exam_id": "vwo-wiskunde-c-2022-1",
+      "question_number": 21,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "Safari Hide & Seek",
+      "intro_text": "Op de uitwerkbijlage is in foto 5 al gearceerd hoe speelstuk 3 op veld A\nmoet liggen voor de juiste oplossing van spelopdracht 19.",
+      "question_text": "Beredeneer wat de oplossing van spelopdracht 19 moet zijn en geef op\nde uitwerkbijlage door middel van arcering aan hoe de andere\nspeelstukken geplaatst moeten worden voor de oplossing van de\nspelopdracht.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2022-1/fig-p14-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2022-1/worksheet-q21.png",
+      "rubric": [
+        {
+          "criterion": "Speelstuk 2 moet zodanig op veld C geplaatst worden dat alleen de zebra zichtbaar is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Speelstuk 1 kan alleen op veld D geplaatst worden omdat speelstuk 1 op veld B de zebra bedekt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Speelstuk 1 moet zodanig op veld D geplaatst worden dat alleen de zebra en de olifant zichtbaar zijn",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Speelstuk 4 kan nu alleen op veld B geplaatst worden (omdat er geen ander veld meer over is)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Speelstuk 4 moet zodanig op veld B geplaatst worden dat alleen de zebra en de olifant zichtbaar zijn",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oplossing met behulp van arceringen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\nOpmerkingen\n- Als de redenering opgeschreven is met behulp van de notatie zoals\nbeschreven in de opgave, hiervoor geen scorepunten in mindering\nbrengen.\n- Als alleen de arceringen in de foto als antwoord zijn gegeven zonder\nredenering, ten hoogste 3 scorepunten voor deze vraag toekennen.\n- Als de redenering begint of na het eerste antwoordelement verdergaat\nmet het plaatsen van speelstuk 4 op veld B en daarna via een correcte\nredenering met de juiste oplossing geëindigd wordt, hiervoor geen\nscorepunten in mindering brengen.\nVW-1026-a-c",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q13: bij vraag 13 moeten altijd alle scorepunten worden toegekend, ongeacht of er wel of geen antwoord gegeven is, en ongeacht het gegeven antwoo",
+    "aanvulling aanvulling.pdf q20: bij vraag 20 moeten voor antwoordelementen 3 en 4 altijd alle scorepunten worden toegekend, ongeacht of er wel of geen antwoord gegeven is, "
+  ]
+}

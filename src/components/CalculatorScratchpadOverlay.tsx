@@ -23,9 +23,13 @@ export type MathEvalResult =
 export const BETA_SUBJECTS: readonly Subject[] = [
   'Natuurkunde',
   'Scheikunde',
+  'Wiskunde A',
   'Wiskunde B',
+  'Wiskunde C',
   'Wiskunde D',
   'Biologie',
+  'Economie',
+  'Bedrijfseconomie',
 ];
 
 export interface ScratchpadSymbol {

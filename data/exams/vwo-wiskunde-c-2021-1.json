@@ -1,0 +1,1058 @@
+{
+  "id": "vwo-wiskunde-c-2021-1",
+  "subject": "Wiskunde C",
+  "year": 2021,
+  "period": 1,
+  "title": "VWO Wiskunde C 2021 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 1.2,
+  "max_points": 77,
+  "source_url": "https://www.examenblad.nl/2021/vwo/vakken/exacte-vakken/wiskunde-c-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-c-2021-1-q01",
+      "exam_id": "vwo-wiskunde-c-2021-1",
+      "question_number": 1,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "foto 1 foto 2",
+      "intro_text": "Het huis legt in 20 uur één ronde af, zodat je, als je de rotonde elke dag\nop hetzelfde tijdstip passeert, het huis geen twee opeenvolgende dagen\nop dezelfde plaats ziet.\nOp een maandag staat het huis om acht uur ‘s morgens (08.00 uur)\nprecies aan de oostkant van de rotonde. Voor het vervolg van de opgave\nis dit t = 0 . In figuur 1 is een overzicht van de situatie te zien. Het huis is\nin figuur 1 weergegeven als vierkantje en bevindt zich in punt O.\nfiguur 1\nHet huis draait met de rijrichting van het verkeer mee.",
+      "question_text": "Geef in de figuur op de uitwerkbijlage de plaats aan waar het huis zich op\ndiezelfde maandag om 20.30 uur bevindt. Licht je antwoord toe.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2021-1/fig-p02-01.png",
+        "/exam-assets/vwo-wiskunde-c-2021-1/fig-p02-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2021-1/worksheet-q01.png",
+      "rubric": [
+        {
+          "criterion": "Dat is 12,5 uur na t = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "10 uur is 1 2 cirkel en 2,5 uur is een 1 8 cirkel",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het getekende punt (zuidwest)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-1-q02",
+      "exam_id": "vwo-wiskunde-c-2021-1",
+      "question_number": 2,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "foto 1 foto 2",
+      "intro_text": null,
+      "question_text": "Bereken hoeveel hele weken na tijdstip t = het huis zich voor het eerst\nweer om 08.00 uur op maandag in punt O bevindt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Na 120 uur (6 ronden) is het huis weer op dezelfde plaats",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "120 uur komt overeen met 5 dagen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Na ( 7 5 × dagen =) 5 (weken)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Een week heeft 7 24 × = 168 uur (1p)\n- Na 840 uur staat het huis weer op dezelfde plaats (1p)\n- Na (840: 24:7 =) 5 (weken) (1p)\nof\n- Een week heeft 7 24 × = 168 uur (1p)\n- Het huis gaat 168: 20 = 8,4 keer rond in een week (1p)\n- (Het eerste veelvoud van 8,4 dat een geheel getal oplevert is 5, dus) na\n5 (weken) 1\nOpmerking\nAls de kandidaat concludeert dat het huis elke dag 4 uur vroeger punt O\npasseert, daarbij vergetende dat op woensdag het huis dan twee keer\npunt O passeert, en daarmee een cyclus van 6 dagen en als antwoord\n6 weken berekent, voor deze vraag 1 scorepunt toekennen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-1-q03",
+      "exam_id": "vwo-wiskunde-c-2021-1",
+      "question_number": 3,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "foto 1 foto 2",
+      "intro_text": "De straal van de cirkel waarover het huis beweegt, is 30 meter. De\nafstand tussen het huis en de weg is 2,5 meter. Het oorspronkelijke idee\nvan kunstenaar John Körmeling was om het huis in dezelfde tijd rond te\nlaten draaien als de tijd die het de auto’s kost om de rotonde rond te\nrijden. Omdat de auto’s op de rotonde een grotere afstand moeten\nafleggen dan de afstand die het huis aflegt, hebben de auto’s dan dus een\nhogere snelheid. In figuur 2 is het draaiende huis met H aangegeven en\neen auto op de rotonde met A.\nfiguur 2\nDe kunstenaar ging ervan uit dat de auto’s met een gemiddelde snelheid\nvan 25 km/uur op de rotonde zouden rijden.\nDe omtrek van een cirkel bereken je met de formule: omtrek =× 2 straal",
+      "question_text": "Bereken met welke snelheid in km/uur het huis dan had moeten\nronddraaien. Geef je antwoord in één decimaal.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2021-1/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De auto’s leggen in één ronde op de rotonde 2 × 32,5 = 204,2... (m) af",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De tijd die hiervoor nodig is, is 0,2042... = 0,008... (uur)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het huis legt in één ronde een afstand af van 2 × 30 188,49... = (m)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: ( 0,18849... 23,07... dus) 23,1 (km/uur)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "25\n0,008... =\nof\n- De afstand die het huis aflegt is 30\n32,5 keer de afstand die de auto’s\nafleggen 2\n- Het antwoord: ( 30 25 = 23,07... dus) 23,1 (km/uur) (2p)\n32,5 ×\nOpmerking\nBij het tweede antwoordalternatief mogen voor zowel het eerste als het\ntweede antwoordelement uitsluitend 0 of 2 scorepunten worden toegekend.\nVraag Antwoord Scores\nTweepiramidendak",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-1-q04",
+      "exam_id": "vwo-wiskunde-c-2021-1",
+      "question_number": 4,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Lijnen tekenen",
+        "Tekenen & Construeren"
+      ],
+      "group_title": "Tweepiramidendak",
+      "intro_text": "Op de foto zie je een bijzonder huis: foto\nals basis voor het grondvlak zijn twee even grote\noverlappende vierkanten gebruikt. Het dak\nbestaat uit twee piramidevormige delen die aan\nelkaar vastzitten.\nIn figuur 1 zie je een model van het dak van dit\nhuis. In het vervolg van deze opgave kijken we\nnaar dit model, waarbij de verbinding tussen de\ntoppen van beide dakdelen buiten beschouwing\nis gelaten.\nfiguur 1 figuur 2\nFiguur 2 laat zien hoe figuur 1 is ontstaan: ABCD.T en EFGH.S zijn twee\neven grote symmetrische vierzijdige piramiden. De top T ligt precies\nboven punt F. Verder is  APE = 90 .\nOp de uitwerkbijlage is het begin van een bovenaanzicht van figuur 1\ngetekend.",
+      "question_text": "Maak dit bovenaanzicht op de uitwerkbijlage af.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2021-1/fig-p04-01.png",
+        "/exam-assets/vwo-wiskunde-c-2021-1/fig-p04-02.png",
+        "/exam-assets/vwo-wiskunde-c-2021-1/fig-p04-03.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2021-1/worksheet-q04.png",
+      "rubric": [
+        {
+          "criterion": "Het tekenen van de twee elkaar gedeeltelijk overlappende vierkanten",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het tekenen van de diagonalen in deze twee vierkanten",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het tekenen van lijnstuk PR",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het correct afmaken van de tekening zonder het vierkant PTRS",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerkingen\n- Als de letters van de (hoek)punten niet of onjuist in de tekening zijn\naangegeven, hiervoor geen scorepunten in mindering brengen.\n- Als vierkant PTRS gestippeld in de tekening is aangegeven, hiervoor\ngeen scorepunten in mindering brengen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-1-q05",
+      "exam_id": "vwo-wiskunde-c-2021-1",
+      "question_number": 5,
+      "subject": "Wiskunde C",
+      "topic": "Vorm & Ruimte (Perspectief & Symmetrie)",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Lijnen tekenen",
+        "Tekenen & Construeren",
+        "Ruimtemeetkunde & Vectoren"
+      ],
+      "group_title": "Tweepiramidendak",
+      "intro_text": "Op de uitwerkbijlage is een perspectieftekening van grondvlak ABCD van\nde voorste piramide te zien.",
+      "question_text": "Teken het grondvlak EFGH van de achterste piramide in deze\nperspectieftekening op de uitwerkbijlage.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2021-1/worksheet-q05.png",
+      "rubric": [
+        {
+          "criterion": "AD en BC verlengen en het verdwijnpunt V tekenen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Punt F is het snijpunt van AC en BD",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een lijn door F evenwijdig aan AB geeft punt E (waarbij AD EF middendoor deelt)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het verlengde van BD snijden met VE geeft punt H",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Punt G en de tekening verder afmaken",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\nVraag Antwoord Scores\n- AD en BC verlengen en het verdwijnpunt V tekenen (1p)\n- Punt F is het snijpunt van AC en BD (1p)\n- Horizon door V tekenen, AC snijden met de horizon geeft verdwijnpunt\nW, WD verlengen en snijden met horizontale lijn door F geeft E 1\n- Het verlengde van BD snijden met VE geeft punt H (1p)\n- FV snijden met EW geeft G en de tekening verder afmaken (1p)\nOpmerking\nAls de letters van de (hoek)punten niet of onjuist in de tekening zijn\naangegeven, hiervoor geen scorepunten in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-1-q06",
+      "exam_id": "vwo-wiskunde-c-2021-1",
+      "question_number": 6,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Tweepiramidendak",
+      "intro_text": "Om in te schatten hoeveel dakpannen er nodig zijn voor het dak, is het\nnodig om de totale oppervlakte te berekenen van alle schuine\nbovenvlakken van het model van het tweepiramidendak. De volgende\nafmetingen zijn bekend: AB = 7 m, AP = 3,5 m, AT = 6,49 m en de\nafstand van T tot AB is (afgerond op twee decimalen) 5,47 m.",
+      "question_text": "Bereken de totale oppervlakte van alle schuine bovenvlakken van het\nmodel van het tweepiramidendak.\nGeef je antwoord in een geheel aantal m2.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De oppervlakte van driehoek ABT is 0,5 7 5,47 ×× = 19,145 (m²)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oppervlakte van driehoek PFQ is 0,5 3,5 0,5 5,47 × × × = 4,78... (m2)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oppervlakte van vierhoek EPQS is 19,145 - 4,78... = 14,3... (m2)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(De totale oppervlakte is 4 19,145 × + 4 14,3... × = 134,0... dus) het antwoord: 134 (m²)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- De oppervlakte van driehoek ABT is 0,5 7 5,47 ×× = 19,145 (m²) (1p)\n- De oppervlakte van driehoek PFQ is 1 4 × Opp ABT = 4,78... (m2) (1p)\n- De totale oppervlakte is 8 × Opp ABT - × 4 Opp PFQ (1p)\n- Het antwoord: 134 (m2) (1p)\nVraag Antwoord Scores\nHuurprijzen in New York",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-1-q07",
+      "exam_id": "vwo-wiskunde-c-2021-1",
+      "question_number": 7,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Gemiddelde",
+        "Procent"
+      ],
+      "group_title": "Huurprijzen in New York",
+      "intro_text": "New York is al decennialang een van de populairste steden ter wereld om\nte wonen met als gevolg dat de gemiddelde prijs van huurwoningen er\nexplosief gestegen is. In 1970 bedroeg de gemiddelde huur van een\nwoning in New York $ 125 per maand. In 2013 was dat gestegen tot $ 917\nper maand. Dat is een toename van ruim 600%.\nZo’n vergelijking is echter niet helemaal eerlijk, want de waarde van geld\nverandert ook. Dat heet inflatie. Sinds 1970 bedroeg de gemiddelde\ninflatie per jaar 3,95%. We gaan ervan uit dat sinds 1970 de huurprijzen,\nonafhankelijk van andere factoren, jaarlijks door de inflatie 3,95%\ngestegen zijn.\nDoor de $ 125 uit 1970 om te rekenen naar dollars uit 2013 kan je de\nreële gemiddelde huurstijging berekenen. De reële gemiddelde\nhuurstijging is de procentuele stijging van de gemiddelde huurprijzen\nboven op de stijging als gevolg van de inflatie.",
+      "question_text": "Bereken de reële gemiddelde huurstijging. Geef je antwoord in één\ndecimaal.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2021-1/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De groeifactor voor de inflatie sinds 1970 is gelijk aan 1,0395 43",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "125 (dollar) in 1970 komt dus overeen met 125 1,0395 × 43 = 661,... (dollar) in 2013",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "× = 38,67... dus het antwoord: 38,7(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "917 - 661,... 100\n661,...",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-1-q08",
+      "exam_id": "vwo-wiskunde-c-2021-1",
+      "question_number": 8,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Exponentieel",
+        "Groeifactor"
+      ],
+      "group_title": "Huurprijzen in New York",
+      "intro_text": "In het vervolg van deze opgave zijn alle genoemde bedragen, getallen en\npercentages berekend met de naar 2013-dollars omgerekende bedragen.\nJe hoeft dus zelf geen rekening te houden met inflatie.\nVerder spreken we in het vervolg van deze opgave over inkomen,\nhuurprijs en huurlast, terwijl daar gemiddeld inkomen, gemiddelde\nhuurprijs en gemiddelde huurlast bedoeld wordt.\nEen belangrijke maatstaf om de betaalbaarheid van huurwoningen te\nonderzoeken is het percentage van het inkomen dat besteed wordt aan\nhet betalen van de huur: de huurlast.\nIn 1960 bedroeg de huurprijs in New York $ 561 en was de huurlast 15%.\nIn de periode tussen 1960 en 2013 stegen de huurprijzen met 63,5%,\nterwijl het maandinkomen in dezelfde periode met slechts 17% steeg.\nUit deze gegevens volgt dat de huurlast in 2013 ongeveer gelijk was\naan 21%.",
+      "question_text": "Laat een berekening zien waaruit dit blijkt.\nDoordat de huurprijzen sneller stijgen dan de inkomens, neemt de\nhuurlast steeds verder toe: van 15% in 1960 tot 21% in 2013. Een\neconoom beweert dat er zich grote problemen zullen gaan voordoen als\nde huurlast boven de 25% uitkomt. De econoom gaat ervan uit dat de\nhuurlast exponentieel is toegenomen sinds 1960 en dat die exponentiële\nstijging zich ook na 2013 voortzet.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het maandinkomen in 1960 was 561 3740 (dollar)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het maandinkomen in 2013 was 3740 1,17 ( × = 4375,...) (dollar) en de huur in 2013 was 561 1,635 ( 917,...) × = (dollar)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "4375,... = 0,209... dus de huurlast in 2013 was 21(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "0,15 =\n917,...\nof\n- Bij een stijging met 63,5% hoort een groeifactor van 1,635 en bij een\nstijging met 17% hoort een groeifactor van 1,17 1\n- De huurlast stijgt dus met een factor 1,635 = 1,39... ) (1p)\n1,17 (\n- Dit geeft 1,39... 15 × = 20,9... dus de huurlast in 2013 was 21(%) (1p)\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 8, moet bij het eerste antwoordalternatief, bij het tweede antwoordelement het volgende geschrapt worden: en de huur in 2013 was 561×1,635 (= 917,...) (dollar) en Op pagina 11,\n- bij vraag 8, moet bij het eerste antwoordalternatief, bij het derde antwoordelement 917,... 0,209... 4375,... = vervangen worden door: Toelichting: Kandidaten hoeven geen berekening te geven van het getal 917, want dit getal wordt vermeld in de opgave. en 917 0,209... 4375,... = VW-1026-a-21-1-c-A Op pagina 16,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-1-q09",
+      "exam_id": "vwo-wiskunde-c-2021-1",
+      "question_number": 9,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Huurprijzen in New York",
+      "intro_text": null,
+      "question_text": "Bereken in welk jaar de huurlast volgens deze veronderstelling voor het\neerst groter is dan 25%.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De groeifactor tussen 1960 en 2013 is 21 15 ( 1,4) =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "53 1 = De groeifactor per jaar is dus 1,4 ( 1,00636...)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe de vergelijking 15 1,00636... × t = 25 kan worden opgelost (bijvoorbeeld met behulp van een tabel)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: t = 80,4... dus in het jaar 2041 (of 2040)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerkingen\n1\n- Als gerekend wordt met (21 15) - 53 , voor deze vraag maximaal\n2 scorepunten toekennen.\n- Als gerekend wordt met 21 :53 , voor deze vraag maximaal\n15\n2 scorepunten toekennen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-1-q10",
+      "exam_id": "vwo-wiskunde-c-2021-1",
+      "question_number": 10,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Redenering"
+      ],
+      "group_title": "Huurprijzen in New York",
+      "intro_text": "In figuur 1 is het werkelijke verloop van de huurprijs in New York en van\nhet inkomen van zijn inwoners als percentage van de bedragen in 1960\nuitgezet tegen de tijd.\nfiguur 1\nHieronder staan twee uitspraken die gaan over de gegevens in figuur 1:\n1 In de periode 1960–1980 steeg de huurprijs sneller dan in de periode\n1980–2000.\n2 In de periode 1990–2000 daalde de huurlast.",
+      "question_text": "Leg voor elk van deze uitspraken uit of deze waar is of niet.\nfiguur 2",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2021-1/fig-p07-01.png",
+        "/exam-assets/vwo-wiskunde-c-2021-1/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De punten van de grafiek horend bij 1960, 1980 en 2000 liggen op één lijn, dus de huren stegen in beide periodes even snel. Dus uitspraak 1 is niet waar",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Tussen 1990 en 2000 stijgen de huren nauwelijks, terwijl het inkomen flink toeneemt. De huurlast neemt dan af, dus uitspraak 2 is waar",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerkingen\n- Voor zowel het eerste als het tweede antwoordelement mag voor een\nniet volledig juist antwoord 1 scorepunt worden toegekend.\n- Als de kandidaat geen of een onjuiste redenering gebruikt, voor het\nbetreffende antwoordelement geen scorepunten toekennen.\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 10 moet • De punten van de grafiek horend bij 1960, 1980 en 2000 liggen op één lijn, dus de huren stegen in beide periodes even snel. Dus uitspraak 1 is niet waar 2 • Tussen 1990 en 2000 stijgen de huren nauwelijks, terwijl het inkomen flink toeneemt. De huurlast neemt dan af, dus uitspraak 2 is waar 2 vervangen worden door: • De punten van de grafiek horend bij 1960, 1980 en 2000 liggen op één lijn, dus de huren stegen (in absolute zin) in beide periodes even snel. Dus uitspraak 1 is niet waar 2 • Tussen 1990 en 2000 stijgen de huren nauwelijks, terwijl het inkomen flink toeneemt. D",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-1-q11",
+      "exam_id": "vwo-wiskunde-c-2021-1",
+      "question_number": 11,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Gemiddelde"
+      ],
+      "group_title": "Huurprijzen in New York",
+      "intro_text": "In figuur 2 is te zien dat de huurprijs schommelt om een trendlijn. De\nhuurprijs kan dus worden benaderd met behulp van deze trendlijn.\nIn 1960 bedroeg de huurprijs in New York $ 561 en was de huurlast 15%.\nHet gemiddelde maandinkomen van de inwoners van New York was op\nzijn hoogst in het jaar 2000 en was toen $ 4832. In een rapport van de\nBank of America uit 2013 stond dat het gemiddelde maandinkomen pas in\n2023 weer op het niveau van het jaar 2000 zou zijn.\nJe kunt nu, uitgaande van de getekende trendlijn voor de huurprijs en de\nveronderstelling uit het rapport van de Bank of America, berekenen wat in\n2023 de huurlast in New York zal zijn.",
+      "question_text": "Bereken met behulp van deze trendlijn en de genoemde veronderstelling\nde huurlast in New York in 2023. Geef je antwoord in één decimaal.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het aflezen van twee punten op de trendlijn, bijvoorbeeld de punten (1960, 100) en (2010, 163)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De helling van de trendlijn is 63 ( 1,26)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(In 2023 geldt volgens de trendlijn) 163 13 1,26 + × = 179,38 (%)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De huurprijs is in 2023 dus 1,79... 561 × = 1006,... (dollar)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "4832 = 0,2082... dus de gevraagde huurlast is 20,8(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "50 =\n1006,...\nOpmerking\nBij het aflezen van de huurprijs is een marge van 1% toegestaan.\nVraag Antwoord Scores\nDe Grand Prix van Monaco",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-1-q12",
+      "exam_id": "vwo-wiskunde-c-2021-1",
+      "question_number": 12,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "De Grand Prix van Monaco",
+      "intro_text": "Op 19 mei 1996 werd in Monaco de Grand Prix Formule 1 de Monaco\ngehouden. Deze race staat in de autosport bekend als de race met de\nmeeste uitvallers ooit. Aan deze race namen 22 coureurs deel, van wie er\nuiteindelijk slechts drie de finish haalden.",
+      "question_text": "Bereken hoeveel verschillende top 3’s er mogelijk zijn in een wedstrijd\nmet 22 deelnemers.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Dat kan op 22 21 20 × ×   3! ) manieren",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 9240 (verschillende top 3’s)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "(of 22  ×\n 3 \nof\n- Het antwoord is het aantal permutaties van 3 uit 22 (2p)\n- Het antwoord: 9240 (verschillende top 3’s) (1p)\nOpmerkingen\n- Voor het eerste antwoordelement in beide alternatieven mogen\nuitsluitend 0 of 2 scorepunten worden toegekend.\nAls een kandidaat gerekend heeft met 22  \n-   , voor deze vraag maximaal\n 3 \n1 scorepunt toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-1-q13",
+      "exam_id": "vwo-wiskunde-c-2021-1",
+      "question_number": 13,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Gemiddelde"
+      ],
+      "group_title": "De Grand Prix van Monaco",
+      "intro_text": "De race duurde 75 ronden van 3328 meter en werd gewonnen door de\nFransman Olivier Panis.\nPanis deed in totaal 2 uur en 45 seconden over de race.",
+      "question_text": "Bereken zijn gemiddelde snelheid. Geef je antwoord in hele kilometers\nper uur.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2021-1/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De totale te racen afstand was 75 3328 × ( = 249 600 m) (of 249,6 km)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De totale tijd van Panis was 2 + ( = 2,0125 ) uur",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Zijn gemiddelde snelheid was 249,6 124,0... dus 124 (km/u)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "45\n60 60 ×\n2,0125 =\nof\n- De totale te racen afstand was 75 3328 × ( = 249 600 m) (1p)\n- De totale tijd van Panis was 2 60 60 × × + 45 ( = 7245 ) s (1p)\n- Zijn gemiddelde snelheid was 249 600 = 34,4... m/s dus 124 (km/u) (1p)\n7245",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-1-q14",
+      "exam_id": "vwo-wiskunde-c-2021-1",
+      "question_number": 14,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Formule",
+        "Tabel"
+      ],
+      "group_title": "De Grand Prix van Monaco",
+      "intro_text": "De uitslag van de race staat in de tabel. Bij de uitgevallen coureurs staat\naangegeven of ze uitvielen door een ongeluk (O), door technische\nproblemen (T) of door een stuurfout (S).\ntabel\npositie naam positie naam\n1 O. Panis - - M. Brundle S\n2 D. Coulthard - - G. Berger T\n3 J. Herbert - - P. Diniz T\n4 H. Frentzen T - R. Rosset S\n5 M. Salo O - U. Katayama S\n6 M. Häkkinen O - R. Barrichello S\n7 E. Irvine O - M. Schumacher O\n- J. Villeneuve O - P. Lamy O\n- J. Alesi O - G. Fisichella O\n- L. Badoer O - J. Verstappen O\n- D. Hill T - A. Montermini T\nOndanks dat Frentzen, Salo, Häkkinen en Irvine uitgevallen zijn, hebben\nze toch een positie in de eindstand toebedeeld gekregen, omdat ze\ntenminste 90% van de te racen afstand hebben afgelegd. Deze posities\nzijn op volgorde van het aantal afgelegde ronden. Als dat aantal gelijk is,\nwordt gekeken naar wie als eerste over de finish kwam aan het einde van\ndie ronde.\nBij iedere race in een Formule 1-seizoen kunnen de coureurs punten\nverdienen voor het kampioenschap. Bij de race in 1996 gold de regel dat\nde eerste 6 coureurs punten kregen, de overige 16 coureurs niet. Het was\ndus mogelijk dat een uitgevallen coureur toch punten behaalde.\nIn het diagram in de figuur zijn alle mogelijkheden voor de coureurs\nschematisch weergegeven.\nfiguur\nIn dit diagram geldt:\n- A zijn de coureurs die punten hebben behaald.\n- B zijn de coureurs die zijn uitgevallen.\n- C zijn de coureurs die zijn uitgevallen door een ongeluk.\n- D zijn de coureurs die zijn uitgevallen door technische problemen.\nHet ingekleurde deel van het diagram kan maar één coureur bevatten.",
+      "question_text": "Leg uit welke coureur dat is.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2021-1/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het ingekleurde gebied is een coureur die is uitgevallen met technische problemen, maar die wel punten heeft behaald",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: H. Frentzen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-1-q15",
+      "exam_id": "vwo-wiskunde-c-2021-1",
+      "question_number": 15,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Uitwerkbijlage"
+      ],
+      "group_title": "De Grand Prix van Monaco",
+      "intro_text": "Er is ook één gebied in het diagram dat helemaal leeg blijft bij de race in\nMonaco.",
+      "question_text": "Geef op de uitwerkbijlage aan welk gebied dat is.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2021-1/worksheet-q15.png",
+      "rubric": [
+        {
+          "criterion": "Het aangeven van het juiste gebied",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Het aangeven van het juiste gebied\nOpmerking\nVoor deze vraag mogen uitsluitend 0 of 2 scorepunten worden toegekend.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-1-q16",
+      "exam_id": "vwo-wiskunde-c-2021-1",
+      "question_number": 16,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "De Grand Prix van Monaco",
+      "intro_text": "We kunnen de positie van een coureur in het diagram ook beschrijven met\nbehulp van logische symbolen. Er geldt:\n- a: ‘de coureur’ bevindt zich in gebied A.\n- b: ‘de coureur’ bevindt zich in gebied B.\n- c: ‘de coureur’ bevindt zich in gebied C.\n- d: ‘de coureur’ bevindt zich in gebied D.\nAls bijvoorbeeld ‘de coureur’ zou verwijzen naar een coureur in het\ningekleurde gebied, dan geldt a  d .",
+      "question_text": "Beredeneer naar welke coureurs ‘de coureur’ allemaal zou kunnen\nverwijzen als geldt b  ( c  d ) .",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het gaat om coureurs die uitgevallen zijn, maar niet na technische problemen of een ongeluk",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het zijn dus de coureurs die zijn uitgevallen na een stuurfout (of: het zijn M. Brundle, R. Rosset, U. Katayama en R. Barrichello)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-1-q17",
+      "exam_id": "vwo-wiskunde-c-2021-1",
+      "question_number": 17,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [],
+      "group_title": "De Grand Prix van Monaco",
+      "intro_text": null,
+      "question_text": "Geef in logische symbolen de situatie weer dat ‘de coureur’ verwijst naar\nM. Schumacher.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Schumacher is uitgevallen na een ongeluk, maar heeft geen punten behaald",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: c  (of b a  c ) (of b a  c a d )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores\nPadovantafels",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-1-q18",
+      "exam_id": "vwo-wiskunde-c-2021-1",
+      "question_number": 18,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen",
+        "Fibonacci"
+      ],
+      "group_title": "Padovantafels",
+      "intro_text": "Op de foto zie je een zogenoemde foto\nFibonaccitafel van de firma NautaBene\nDesign. Het patroon van het tafelblad is\ngeïnspireerd op de rij van Fibonacci:\n1, 1, 2, 3, 5, 8, 13, 21,….\nHet tafelblad bestaat uit vier vierkanten en\neen rechthoekig gat.\nDe zijden van de vierkanten verhouden\nzich als 5 : 8 : 13 : 21.\nDe tafel is 120 cm lang en 74 cm breed.",
+      "question_text": "Bereken de afmetingen van het rechthoekige gat. Je mag hierbij de\nranden om de vierkanten buiten beschouwing laten. Geef je antwoord in\neen geheel aantal cm.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2021-1/fig-p10-01.png",
+        "/exam-assets/vwo-wiskunde-c-2021-1/fig-p10-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De zijden van het rechthoekige gat verhouden zich als 5 : 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De lange zijde van het rechthoekige gat is 5 34 120 × ( = 17,6... ) dus 18 (cm)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De korte zijde is 3 21 74 × ( 10,5...) = dus 11 (cm)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- De zijden van de grootste drie vierkanten zijn respectievelijk 74 (cm),\n(120 - 74 =) 46 (cm) en ( 74 - 46 =) 28 (cm) 1\n- De lange zijde van het rechthoekige gat is ( 46 - 28 =) 18 (cm) (1p)\n- De korte zijde is ( 28 18 - =) 10 (cm) (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-1-q19",
+      "exam_id": "vwo-wiskunde-c-2021-1",
+      "question_number": 19,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen",
+        "Fibonacci"
+      ],
+      "group_title": "Padovantafels",
+      "intro_text": "Behalve de rij van Fibonacci bestaan er ook andere rijen, bijvoorbeeld de\nrij van Padovan. In figuur 1 zie je het ontwerp voor een Padovantafel.\nHet tafelblad bestaat uit zes gelijkzijdige driehoeken met zijden van 2, 2,\n3, 4, 5 en 7 dm. In het tafelblad zit een gat. Hier zijn drie gelijkzijdige\ndriehoekjes met een zijde van 1 dm weggelaten.\nfiguur 1\nHet patroon van het tafelblad is geïnspireerd op de rij van Padovan, een\nrij getallen die op de volgende manier beschreven kan worden:\n p = 1 , p = 1 , p = 1\n1 2 3\n\n p = p + p\nn n - 2 n - 3\nDe tweede regel zegt dat p = p + p , p = p + p , enzovoort.\n4 2 1 5 3 2\nZo ontstaat dus de rij getallen: 1, 1, 1, 2, 2, 3, 4, 5, 7,…\nDeze rij kan nog verder voortgezet worden.\nIn figuur 2 zie je nogmaals het ontwerp voor de Padovantafel, waarvan\np de lengte van de zijde van de n-de driehoek is. Bij een zijde van elke\nn\ndriehoek is de bijbehorende term p uit de rij van Padovan gezet. n\nfiguur 2\nIn figuur 2 is te zien dat vanaf p het volgende geldt:\n6\np = p + p (1)\n6 5 1\np = p + p (2)\n7 6 2\np = p + p (3)\n8 7 3\nenzovoort.\nBlijkbaar kunnen de Padovan-getallen vanaf p ook op deze manier\n6\nberekend worden.",
+      "question_text": "Geef een recursieve formule (inclusief startwaarden) die bij deze manier\nhoort.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2021-1/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een formule als p n = p n - 1 + p n - 5",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De startwaarden p 1 = p 2 = p 3 = en 1 p 4 = p 5 = 2",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-1-q20",
+      "exam_id": "vwo-wiskunde-c-2021-1",
+      "question_number": 20,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Formule"
+      ],
+      "group_title": "Padovantafels",
+      "intro_text": "Op grond van de formule p = p + p aan het begin van deze\nn n - 2 n - 3\nopgave geldt dus:\np = p + p (4)\n4 2 1\np = p + p (5)\n5 3 2\np = p + p (6)\n6 4 3",
+      "question_text": "Toon aan, door uit te gaan van de formules 4, 5 en 6, dat geldt:\np = p + p . Doe dit zonder een getallenvoorbeeld te gebruiken.\n6 5 1",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(Uit p 6 = p 4 + p 3 en p 4 = p 2 + p 1 volgt) p 6 = p 3 + p 2 + p 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Omdat p 3 + p 2 = p 5 volgt hieruit p 6 = p 5 + p 1",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- p 3 = p 5 - p 2 (en p 4 = p 2 + p 1 ) (1p)\n- p 6 = p 4 + p 3 geeft dan p 6 = p 2 + p 1 + p 5 - p 2 = p 1 + p 5 (1p)\nVraag Antwoord Scores\nDe Wisselslag",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-1-q21",
+      "exam_id": "vwo-wiskunde-c-2021-1",
+      "question_number": 21,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "De Wisselslag",
+      "intro_text": "Zwembad De Wisselslag in Blerick (Limburg) heeft drie binnenbaden,\nwaaronder een wedstrijdbad met een inhoud van 647 m3, en een\nbuitenbad.\nOm een zwembad te vullen kunnen er verschillende types pompen\ngebruikt worden. Hoe verder een pomp van het zwembad af staat, hoe\nmeer tijd het kost om het zwembad te vullen.\nIn onderstaande figuur is voor vier verschillende pompen de hoeveelheid\nwater die een pomp per uur kan vullen (Q) in m3 per uur uitgezet tegen de\nafstand van de pomp tot het zwembad (A) in meters.\nfiguur\nHet wedstrijdbad van De Wisselslag wordt gevuld met behulp van een\npomp van type SB15 op 8 meter afstand. Als de medewerkers op\ndiezelfde afstand een pomp van type SB20 zouden gebruiken, zou er\nminder tijd nodig zijn om het zwembad te vullen.",
+      "question_text": "Bereken met behulp van de figuur hoeveel tijd er dan minder nodig zou\nzijn om het zwembad te vullen. Geef je antwoord in een geheel aantal\nminuten.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Aflezen: bij een afstand van 8 m hoort bij SB15 een Q van 22 m3/uur en bij SB20 een Q van 28 m3/uur",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het bad vullen met SB15 duurt 647 29,4... uur en met SB20 duurt dit 22 = 647 28 = 23,1... uur",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "29,4... - 23,1... = 6,3... uur",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 378 (minuten) (of 6 uur en 18 minuten)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nBij het aflezen van Q is een afleesmarge van 0,5 toegestaan.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-1-q22",
+      "exam_id": "vwo-wiskunde-c-2021-1",
+      "question_number": 22,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Lijnen tekenen",
+        "Grafiek tekenen",
+        "Tekenen & Construeren",
+        "Grafiek aflezen",
+        "Raaklijn & Helling"
+      ],
+      "group_title": "De Wisselslag",
+      "intro_text": "De grafiek die hoort bij een pomp van type SB10 staat vergroot in de\nfiguur op de uitwerkbijlage. Ook hierin is A de afstand van de pomp tot het\nzwembad in meters en Q het aantal m3 per uur waarmee het zwembad\ngevuld kan worden.",
+      "question_text": "Schat met behulp van de figuur op de uitwerkbijlage de waarde van de\nhelling van de grafiek bij A = 10 en leg uit wat de betekenis is van deze\nwaarde. Geef de waarde van de helling in één decimaal.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2021-1/worksheet-q22.png",
+      "rubric": [
+        {
+          "criterion": "Het tekenen van de raaklijn aan de grafiek in het punt (10, 11)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe de richtingscoëfficiënt van deze raaklijn uit de getekende raaklijn gevonden kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De richtingscoëfficiënt is –1,5",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Betekenis: het aantal m3 per uur dat de pomp kan vullen (op een afstand van 10 meter) vermindert met 1,5 (m3 per uur) bij elke meter die de pomp verder van het zwembad af staat",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nVoor de richtingscoëfficiënt zijn waarden in het interval  - 1,7; - 1,3 \ntoegestaan.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-1-q23",
+      "exam_id": "vwo-wiskunde-c-2021-1",
+      "question_number": 23,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Exponentieel",
+        "Groeifactor",
+        "Tabel"
+      ],
+      "group_title": "x 1000",
+      "intro_text": "Je ziet in de tabel dat in de periode tussen 2003 en 2012 zowel het aantal\nbuitenzwembaden als het aantal bezoekers per buitenzwembad afneemt.\nOok het totale aantal bezoekers zal dus vanaf 2003 afnemen.",
+      "question_text": "Onderzoek of het totale aantal bezoekers van buitenzwembaden in de\nperiode tussen 2003 en 2012 exponentieel afneemt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2021-1/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Berekenen van minimaal drie van de totalen 13 000 000 (in 2003), 11 025 000 (in 2006), 9 675 000 (in 2009) en 6 600 000 (in 2012)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Berekenen van minimaal twee van de groeifactoren 11025 000 , 9 675 000 en 6 600 000 13 000 000 = 0,84... 11025 000 = 0,87... 9675 000 = 0,68...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De groeifactoren zijn niet gelijk, dus het totale aantal bezoekers neemt niet exponentieel af",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 23, moet bij het derde antwoordelement De groeifactoren zijn niet gelijk, dus het totale aantal bezoekers neemt niet exponentieel af vervangen worden door: (De groeifactoren zijn niet gelijk, dus) het totale aantal bezoekers neemt niet exponentieel af",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2021-1-q24",
+      "exam_id": "vwo-wiskunde-c-2021-1",
+      "question_number": 24,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Lineair"
+      ],
+      "group_title": "x 1000",
+      "intro_text": "Een deskundige beweerde in 2012 dat het zeer waarschijnlijk was dat het\naantal buitenzwembaden in de jaren na 2012 zou blijven dalen tot één\nbuitenzwembad per twee gemeenten. In 2019 telde Nederland 355\ngemeenten.",
+      "question_text": "Onderzoek met behulp van lineair extrapoleren of de deskundige in 2019\nal gelijk heeft gekregen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Bijvoorbeeld: tussen 2009 en 2012 daalde het aantal buitenzwembaden met 25 8,3... per jaar",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In 2019 waren er dan 200 - 7 8,3... × dus 142 zwembaden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een passende conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "3 =",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q8: bij vraag 8, moet bij het eerste antwoordalternatief, bij het tweede antwoordelement het volgende geschrapt worden: en de huur in 2013 was 5",
+    "aanvulling aanvulling.pdf q8: bij vraag 8, moet bij het eerste antwoordalternatief, bij het derde antwoordelement 917,... 0,209... 4375,... = vervangen worden door: Toeli",
+    "aanvulling aanvulling.pdf q23: bij vraag 23, moet bij het derde antwoordelement De groeifactoren zijn niet gelijk, dus het totale aantal bezoekers neemt niet exponentieel ",
+    "aanvulling aanvulling_2.pdf q10: bij vraag 10 moet • De punten van de grafiek horend bij 1960, 1980 en 2000 liggen op één lijn, dus de huren stegen in beide periodes even sn"
+  ]
+}

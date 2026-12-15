@@ -1,0 +1,1061 @@
+{
+  "id": "vwo-wiskunde-c-2025-1",
+  "subject": "Wiskunde C",
+  "year": 2025,
+  "period": 1,
+  "title": "VWO Wiskunde C 2025 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 1.4,
+  "max_points": 75,
+  "source_url": "https://www.examenblad.nl/2025/vwo/vakken/exacte-vakken/wiskunde-c-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-c-2025-1-q01",
+      "exam_id": "vwo-wiskunde-c-2025-1",
+      "question_number": 1,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen",
+        "Groeipercentage"
+      ],
+      "group_title": "Groeipercentages wereldbevolking",
+      "intro_text": "De wereldbevolking is gedefinieerd als het totaal aantal levende mensen\nop aarde op een bepaald moment. Het blijkt moeilijk te zijn om op een\nbepaald moment de wereldbevolking exact te bepalen, daarom wordt de\nwereldbevolking in werkelijkheid altijd geschat. Hierbij worden\nverschillende modellen gebruikt. Begin 2019 werd op basis van een van\ndie modellen de wereldbevolking op 7,67 miljard mensen geschat.\nVolgens hetzelfde model zou dat 7,1% zijn van het totaal aantal mensen\ndat tot dan toe ooit op aarde had geleefd.",
+      "question_text": "Bereken hoeveel mensen er volgens dit model tot 2019 ooit op aarde\nhebben geleefd. Geef je antwoord in gehele miljarden.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het gevraagde aantal is 7,67",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 108 (miljard)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "0,071",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-1-q02",
+      "exam_id": "vwo-wiskunde-c-2025-1",
+      "question_number": 2,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Lineair"
+      ],
+      "group_title": "Groeipercentages wereldbevolking",
+      "intro_text": "De wetenschapper Doug Boucher beweerde in 2018 dat de\nwereldbevolking al ruim een halve eeuw bij benadering lineair groeide. Hij\nbaseerde dit lineaire model op historische gegevens. Zie figuur 1.\nfiguur 1\nVoor zijn lineaire benadering gebruikte Boucher dat de wereldbevolking\ngroeide van 3,084 miljard halverwege 1961 tot 7,330 miljard halverwege\n2016.\nVeronderstel dat Bouchers lineaire benadering ook na 2016 bleef gelden,\ndan volgt hieruit een lagere schatting voor de wereldbevolking begin 2019\ndan de eerder genoemde schatting van 7,67 miljard.",
+      "question_text": "Bereken hoeveel lager de schatting volgens Bouchers lineaire benadering\nuitvalt. Geef je antwoord in gehele miljoenen.\nAls de wereldbevolking bij benadering lineair groeit, dan zal het jaarlijkse\ngroeipercentage afnemen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2025-1/fig-p02-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(In een periode van 55 jaar is de wereldbevolking met gemiddeld) 7,330 - 3,084 ( = 0,0772) (miljard per jaar gegroeid)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De wereldbevolking begin 2019 is dan (volgens de lineaire benadering) 7,33 + 0,0772 2,5( × = 7,523) (miljard)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 7,67 - 7,523 = 0,147 , dus 147 (miljoen lager)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "55",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-1-q03",
+      "exam_id": "vwo-wiskunde-c-2025-1",
+      "question_number": 3,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Groeipercentage"
+      ],
+      "group_title": "Groeipercentages wereldbevolking",
+      "intro_text": null,
+      "question_text": "Beredeneer dit zonder gebruik te maken van een getallenvoorbeeld.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Bij lineaire toename neemt de wereldbevolking elk jaar met evenveel mensen toe en wordt de totale wereldbevolking steeds groter",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Bij de berekening van het groeipercentage wordt dus hetzelfde getal (de toename) door een steeds groter getal (de totale wereldbevolking) gedeeld, waardoor het groeipercentage afneemt",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-1-q04",
+      "exam_id": "vwo-wiskunde-c-2025-1",
+      "question_number": 4,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Lineair"
+      ],
+      "group_title": "Groeipercentages wereldbevolking",
+      "intro_text": "In figuur 2 zijn de jaarlijkse groeipercentages voor de periode 1950-2050\nweergegeven. Hierbij zijn de percentages na 2013 voorspelde\npercentages. Bovendien is een trendlijn getekend.\nfiguur 2\nIn tegenstelling tot het model van Boucher waarin de wereldbevolking\nlineair zou toenemen, geeft de trend in figuur 2 aanleiding voor een ander\nmodel waarin de groeipercentages lineair afnemen.\nEen formule voor de trendlijn in figuur 2 is:\nP =- 0,0177 t + 2,2153\nHierin is P het jaarlijkse groeipercentage en t de tijd in jaren met t = 0 het\njaar 1950.\nIn de formule van de trendlijn kun je zien dat in 1950 de wereldbevolking\ntoenam met afgerond 2,2%.\nEr zijn wetenschappers die vermoeden dat aan het eind van deze eeuw\nde wereldbevolking nauwelijks nog zal groeien of op termijn misschien\nzelfs gaat afnemen. Stel dat de groeipercentages zich ook na 2050\nvolgens de formule van P zullen blijven ontwikkelen.",
+      "question_text": "Bereken in welk jaar de wereldbevolking dan voor het eerst zal afnemen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2025-1/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Beschrijven hoe de vergelijking 0,0177 - t + 2,2153 = 0 kan worden opgelost (bijvoorbeeld met behulp van een tabel)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft t = 125,1...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (1950 126 + = 2076 dus in het jaar) 2076",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores\nTurm",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-1-q05",
+      "exam_id": "vwo-wiskunde-c-2025-1",
+      "question_number": 5,
+      "subject": "Wiskunde C",
+      "topic": "Vorm & Ruimte (Perspectief & Symmetrie)",
+      "subtopics": [
+        "Ruimtemeetkunde & Vectoren",
+        "Schaal"
+      ],
+      "group_title": "Turm",
+      "intro_text": "De Duitse tekenaar en beeldhouwer Erwin Heerich (1922–2004) maakte\nin zijn werk vaak gebruik van eenvoudige ruimtelijke figuren. Later in zijn\ncarrière ontwierp hij ook gebouwen.\nOp foto 1 zie je zijn Turm (Duits voor 'toren'), foto 1\ndie hij bedacht voor het openluchtmuseum\nMuseum Insel Hombroich bij Neuss in\nDuitsland.\nTurm heeft de vorm van een kubus met een\nribbe van 10 meter. Op een hoogte van\n6 meter zijn diagonaal tegenover elkaar\ntwee kubussen met een ribbe van 4 meter\nweggelaten.",
+      "question_text": "Teken op schaal 1 : 200 het bovenaanzicht van Turm.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2025-1/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "( 10100 × = 5 en 4100 × = 2 , dus) in het gevraagde bovenaanzicht gaat het om 200 200 een vierkant met zijde 5 cm en twee vierkanten met zijde 2 cm",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een juiste tekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-1-q06",
+      "exam_id": "vwo-wiskunde-c-2025-1",
+      "question_number": 6,
+      "subject": "Wiskunde C",
+      "topic": "Vorm & Ruimte (Perspectief & Symmetrie)",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Lijnen tekenen",
+        "Tekenen & Construeren",
+        "Ruimtemeetkunde & Vectoren"
+      ],
+      "group_title": "Turm",
+      "intro_text": "Op de uitwerkbijlage staat een gestippelde perspectieftekening van een\nkubus.",
+      "question_text": "Teken in de figuur op de uitwerkbijlage de perspectieftekening van Turm,\nzonder deuren, vanuit het aanzicht van foto 1.\nOp foto 2 is Turm vanuit een bijzonder perspectief gefotografeerd waarbij\ntwee hoekpunten van een van de weggelaten kubussen samenvallen.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2025-1/fig-p05-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2025-1/worksheet-q06.png",
+      "rubric": [
+        {
+          "criterion": "Het doortrekken van de onderste en bovenste ribben om de twee verdwijnpunten te bepalen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het tekenen van twee verdwijnlijnen vanaf het punt op hoogte 3 cm op de voorste opstaande ribbe naar de verdwijnpunten",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het tekenen van de diagonalen vanaf het hoogste punt van de voorste opstaande ribbe",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het tekenen van de verticale lijnstukken vanuit de snijpunten van de diagonalen met de verdwijnlijnen vanaf het punt op hoogte 3 cm op de voorste opstaande ribbe tot aan de bovenste ribben",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Vanuit de snijpunten op de bovenste ribben met de verticale lijnstukken de twee (andere) verdwijnlijnen laten snijden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het verder afmaken van de tekening",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-1-q07",
+      "exam_id": "vwo-wiskunde-c-2025-1",
+      "question_number": 7,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Turm",
+      "intro_text": "foto 2 figuur\nFoto 2 is op anderhalve meter hoogte genomen, waarbij de camera van\nde fotograaf precies op het (denkbeeldige) verlengde van een diagonaal\nvan het grondvlak van Turm stond. In de figuur is schematisch de positie\nvan de fotocamera, in punt B, ten opzichte van Turm weergegeven. Uit de\ngegevens volgt dat EC een diagonaal van een vierkant met zijden van\n4 meter is.",
+      "question_text": "Bereken, zonder te meten, op welke afstand vanaf Turm foto 2 gemaakt\nis. Geef je antwoord in meters in één decimaal.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "( EC = 2 4 2 + 4 ( 32) 2 = , dus) EC = 4 2 + 4 2 = 5,65... (meter)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( 6 1,5 - = 4,5 , dus) driehoek ABC is een vergroting van driehoek ECD met vergrotingsfactor 4,5",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: ( 4,5 5,65... = 6,36... dus) 6,4 (meter)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "4\n4 ×\nMaakt geld gelukkig?",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-1-q08",
+      "exam_id": "vwo-wiskunde-c-2025-1",
+      "question_number": 8,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Berekenen",
+        "Argumentatie & Redeneren"
+      ],
+      "group_title": "Maakt geld gelukkig?",
+      "intro_text": "Een veelgehoorde bewering is dat geld niet gelukkig maakt. Een groep\nonderzoekers heeft deze bewering in het begin van deze eeuw\nonderzocht. Hiervoor hebben respondenten uit 132 landen een identieke\nvragenlijst ingevuld.\nBij een van de vragen uit deze vragenlijst moesten de respondenten hun\nleven een cijfer geven op een schaal van 0 tot 10. Dit werd het\nlevensvoldoeningscijfer genoemd.\nIn de figuur is van de 132 landen uit het onderzoek, die zijn weergegeven\nals cirkels, het gemiddelde levensvoldoeningscijfer uitgezet tegen het\ngemiddelde inkomen per inwoner in dollars van dat land.\nfiguur\nIn de figuur is ook een trendlijn getekend. Deze trendlijn volgt zo goed\nmogelijk de landencirkels. Een formule van deze trendlijn is:\nL = 0,6 × 2 log( ) 1,973 I -\nHierin is L het gemiddelde levensvoldoeningscijfer (met voor L een\nwaarde vanaf 0 tot en met 10) en I het gemiddelde inkomen per inwoner\nin dollars.\nOmdat de levensvoldoening alleen maar met een cijfer vanaf 0 tot en met\n10 beoordeeld kan worden, is de formule van de trendlijn enkel tussen\nbepaalde inkomensgrenzen geldig.",
+      "question_text": "Bereken deze grenzen. Geef je antwoord in gehele dollars.\nIn de figuur is te zien dat over het algemeen geldt dat hoe hoger het\ngemiddelde inkomen is, hoe hoger de levensvoldoening is. Dit is niet\noveral het geval. Zo geldt voor Denemarken en Hongkong dat het\ngemiddelde inkomen per inwoner bijna even hoog is, namelijk 28 000\ndollar. De levensvoldoening is in Denemarken echter aanzienlijk hoger\ndan in Hongkong. Bij beide landen wijkt het levensvoldoeningscijfer\nbehoorlijk af van wat je op basis van de formule van de trendlijn zou\nverwachten. De figuur staat vergroot op de uitwerkbijlage.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2025-1/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vergelijkingen 0,6 × 2 log( ) 1,973 I - = 0 en 0,6 × 2 log( ) 1,973 I - = 10 moeten worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijkingen kunnen worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De antwoorden: 10 en 1 016 374 (dollar)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 8 moet de volgende opmerking worden toegevoegd: Opmerking Als een kandidaat één van de twee vergelijkingen correct opstelt én correct oplost, voor deze vraag maximaal 1 scorepunt toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-1-q09",
+      "exam_id": "vwo-wiskunde-c-2025-1",
+      "question_number": 9,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Formule"
+      ],
+      "group_title": "Maakt geld gelukkig?",
+      "intro_text": null,
+      "question_text": "Onderzoek met behulp van de figuur op de uitwerkbijlage en de formule\nvan de trendlijn bij welk van deze twee landen de afwijking het grootst is.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2025-1/worksheet-q09.png",
+      "rubric": [
+        {
+          "criterion": "Aflezen: de levensvoldoeningscijfers van Denemarken en Hongkong zijn respectievelijk 8,0 en 5,5",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Volgens de trendlijn is het levensvoldoeningscijfer (bij een inkomen van 28 000 dollar) L = 0,6 × 2 log(28000) 1,973( - = 6,89...)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De afwijkingen zijn 8,0 - 6,89... = 1,10... en 6,89... - 5,5 = 1,39... dus (het levensvoldoeningscijfer van) Hongkong wijkt het meest af",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nDe toegestane afleesmarge van het levensvoldoeningscijfer is 0,1.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-1-q10",
+      "exam_id": "vwo-wiskunde-c-2025-1",
+      "question_number": 10,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Maakt geld gelukkig?",
+      "intro_text": "Op basis van de onderzoeksresultaten deden de onderzoekers de\nvolgende uitspraak:\nElke verdubbeling van het inkomen per inwoner gaat gepaard met een\nconstante toename van het levensvoldoeningscijfer.",
+      "question_text": "Bereken met behulp van de formule L = 0,6 × 2 log( ) 1,973 I - hoe groot de\ntoename is bij een verdubbeling van I. Geef je antwoord in één decimaal.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2025-1/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een passend getallenvoorbeeld, bijvoorbeeld I = 10000 en I = 20 000",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "I = 10000 geeft L = 5,99... en I = 20 000 geeft L = 6,59...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde toename is 0,6",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores\nLootjes trekken",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-1-q11",
+      "exam_id": "vwo-wiskunde-c-2025-1",
+      "question_number": 11,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [],
+      "group_title": "Lootjes trekken",
+      "intro_text": "Veel groepen en families trekken voor Sinterklaas of Kerstmis lootjes om\nte bepalen wie aan wie een cadeautje geeft.\nHet trekken van lootjes kan met behulp van papiertjes worden gedaan.\nDaarover gaat deze opgave. Dit lootjes trekken gaat als volgt:\n- Elke deelnemer schrijft de eigen naam op een papiertje.\n- Vervolgens worden deze zogenaamde lootjes in een zak gestopt.\n- Daarna trekt iedereen willekeurig blind één lootje uit de zak.\nAls iemand het eigen lootje trekt, moeten alle lootjes weer worden\ningeleverd en worden de lootjes opnieuw getrokken.\nWe noemen het trekken van lootjes anoniem als iedereen alleen de naam\nweet op het lootje dat hij/zij getrokken heeft en van geen enkel ander\nlootje kan beredeneren door wie het getrokken is. De verdeling van de\nlootjes over de verschillende personen noemen we goed als niemand het\neigen lootje heeft en als het lootjes trekken anoniem is.\nWe voeren de volgende notaties in:\nZ Minstens één persoon heeft het eigen lootje getrokken.\nA Het lootjes trekken is anoniem.\nG De verdeling van de lootjes is een goede verdeling.\nGegeven is de zin:\nAls niemand het eigen lootje getrokken heeft en het lootjes trekken is\nanoniem, dan is de verdeling van de lootjes een goede verdeling.",
+      "question_text": "Vertaal de gegeven zin in logische symbolen, gebruikmakend van\nbovenstaande notatie.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "“niemand het eigen lootje getrokken heeft en het lootjes trekken is anoniem” vertalen naar  Z  A",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord:   Z  A   G",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls in het antwoord geen haakjes gebruikt zijn, hiervoor geen scorepunten\nin mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-1-q12",
+      "exam_id": "vwo-wiskunde-c-2025-1",
+      "question_number": 12,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "Lootjes trekken",
+      "intro_text": "Als de verdeling van de lootjes niet goed is, dan heeft minstens één\npersoon het eigen lootje getrokken en/of is het lootjes trekken niet\nanoniem.\nMet twee personen is er geen goede verdeling van lootjes mogelijk.\nImmers:\n- Als je je eigen lootje trekt, dan is de verdeling niet goed. Bovendien\nweet je dan ook dat de ander zichzelf heeft en is het daarmee ook niet\nanoniem.\n- Als je het lootje van de ander trekt, dan weet je dat de ander jouw\nlootje heeft getrokken en is het lootjes trekken niet anoniem.\nOok voor drie personen is het niet mogelijk om een goede verdeling te\nkrijgen.\nSem, Finn en Rik gaan lootjes trekken.",
+      "question_text": "Beredeneer dat er bij deze drie personen geen goede verdeling van de\nlootjes mogelijk is.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2025-1/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er zijn zes mogelijke verdelingen van de lootjes over achtereenvolgens Sem (S), Finn (F) en Rik (R), te weten - 1: SFR - 2: SRF - 3: FRS - 4: FSR - 5: RSF - 6: RFS",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In vier van deze verdelingen is er sprake van het trekken van het eigen lootje (Z), bij mogelijkheid 1, 2, 4 en 6",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Als Sem het lootje van Finn heeft getrokken en niemand zichzelf heeft, dan weet Sem dat Finn het lootje van Rik heeft getrokken en Rik het lootje van Sem (mogelijkheid 3). De trekking is dan niet anoniem.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Evenzo als Sem het lootje van Rik heeft getrokken en niemand zichzelf heeft, dan moet Finn het lootje van Sem hebben getrokken en Rik het lootje van Finn (mogelijkheid 5). De trekking is dan niet anoniem (Er is dus geen goede verdeling mogelijk van de lootjes)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord:\nof\n- Als Sem zijn eigen lootje getrokken heeft, dan weet Sem dat de\nverdeling niet goed is 1\n- Als Sem het lootje van Finn getrokken heeft, dan weet Sem dat de\nlootjes van Sem en Rik verdeeld moeten zijn over Finn en Rik 1\n- Aangezien Rik niet het eigen lootje mag hebben bij een goede\nverdeling, moet Rik het lootje van Sem hebben (het lootjes trekken is\ndus niet anoniem, omdat Sem kan beredeneren hoe de twee andere\nlootjes verdeeld zijn) 1\n- Evenzo als Sem het lootje van Rik getrokken heeft, dan moet Finn het\nlootje van Sem hebben getrokken. (Er is dus bij drie personen geen\nverdeling mogelijk die én anoniem is én waar niemand het eigen lootje\nheeft getrokken) 1\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-1-q13",
+      "exam_id": "vwo-wiskunde-c-2025-1",
+      "question_number": 13,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Argumentatie & Redeneren"
+      ],
+      "group_title": "Lootjes trekken",
+      "intro_text": "Een groep van zes personen gaat lootjes trekken. Bij zes personen is\nlootjes trekken altijd anoniem, zolang mensen niet vertellen welk lootje zij\ngetrokken hebben. In het vervolg van deze opgave hoef je dus geen\nrekening meer te houden met de anonimiteit. Een mogelijke verdeling van\nde lootjes is in de tabel weergegeven.\ntabel\npersoon P Q R S T U\nheeft het lootje getrokken van R P Q T U S\nZonder het van elkaar te weten, vormen P, Q en R een subgroep binnen\nde groep van zes personen. De drie personen trekken in een soort\nkringetje elkaars lootje. Dit noemen we een kringetje van lengte 3. Ook\nS, T en U vormen een kringetje van lengte 3. Omdat niemand het eigen\nlootje heeft, is er sprake van een goede verdeling.\nMet de notatie K wordt bedoeld dat er ten minste één kringetje van\nn\nlengte n aanwezig is in de verdeling van de lootjes.\nDe volgende twee beweringen worden gedaan over het lootjes trekken\nmet zes personen:\n- K  G\n5\n-  K  G   K\n4 2",
+      "question_text": "Vertaal elk van de twee beweringen naar een zin en geef van elke zin aan\nof de bewering waar is of niet. Licht je antwoord toe.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Bewering 1: Als de verdeling een kringetje van lengte 5 bevat, dan is de verdeling goed",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Bewering 1 is niet waar, omdat bij een kringetje van vijf personen de persoon die niet in het kringetje zit, het eigen lootje heeft getrokken",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Bewering 2: Als de verdeling een kringetje van lengte 4 bevat en de verdeling is goed, dan bevat de verdeling een kringetje van lengte 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Bewering 2 is waar, omdat de twee personen die niet in het kringetje van lengte 4 zitten, elkaar getrokken moeten hebben (ze mogen immers niet zichzelf getrokken hebben) en dus een kringetje van lengte 2 vormen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Pokémon GO",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-1-q14",
+      "exam_id": "vwo-wiskunde-c-2025-1",
+      "question_number": 14,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Pokémon GO",
+      "intro_text": "Pokémon GO is een spel dat je via een app op een smartphone kunt\nspelen. Het spel werd op 6 juli 2016 uitgebracht door Nintendo en werd al\nsnel een van de populairste spellen op een smartphone.\nIn de eerste twee weken na de lancering van Pokémon GO nam het\naantal gebruikers spectaculair toe tot 45 miljoen wereldwijd.",
+      "question_text": "Bereken hoeveel gebruikers er gemiddeld per minuut bij kwamen in deze\nperiode. Geef je antwoord in tientallen nauwkeurig.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het aantal minuten in twee weken is 2 7 24 60( ×× × = 20160)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 45 000 000 = 2232,1... , dus 2230 (gebruikers per minuut)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "20160",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-1-q15",
+      "exam_id": "vwo-wiskunde-c-2025-1",
+      "question_number": 15,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Lineair"
+      ],
+      "group_title": "Pokémon GO",
+      "intro_text": "Pokémon GO was na de lancering veruit het populairst in de Verenigde\nStaten (VS). De volgende vragen gaan over het aantal gebruikers per dag\nvan Pokémon GO in de Verenigde Staten. In figuur 1 is dit aantal voor de\nperiode juli 2016 tot en met december 2016 weergegeven.\nfiguur 1\nIn de eerste week na de lancering van het spel op 6 juli 2016 nam het\naantal gebruikers per dag toe tot maximaal 28,5 miljoen op 13 juli 2016.\nNa 13 juli 2016 nam het aantal gebruikers per dag alweer af. De afname\nverliep in het begin bij benadering lineair tot 15,1 miljoen gebruikers op\n12 augustus 2016.",
+      "question_text": "Bereken met behulp van deze gegevens het aantal gebruikers per dag in\nde VS op 1 augustus 2016. Geef je antwoord in gehele miljoenen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2025-1/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "= 0,446...) (miljoen)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het (geschatte) aantal gebruikers per dag op 1 augustus 2016 is dan 28,5 - 0,446... 19 × (miljoen)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 20 (miljoen)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "De afname per dag is 28,5 15,1( -\n30\nOpmerking\nAls zowel in deze als in de volgende vraag gerekend wordt met een\nverkeerd aantal dagen in juli, hiervoor alleen bij deze vraag 1 scorepunt in\nmindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-1-q16",
+      "exam_id": "vwo-wiskunde-c-2025-1",
+      "question_number": 16,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Pokémon GO",
+      "intro_text": "Een formule waarmee het aantal gebruikers per dag vanaf\n12 augustus 2016 benaderd kan worden, is:\nN = 10,5 0,972 × t + 4,6\nHierin is N het aantal gebruikers per dag in de VS in miljoenen en t de tijd\nin dagen met t = 0 op 12 augustus 2016.",
+      "question_text": "Bereken hoeveel gehele dagen na de lancering van Pokémon GO op 6 juli\nhet aantal gebruikers per dag in de VS voor het eerst minder dan een\nkwart was van het maximale aantal gebruikers per dag in de VS.\nPokémon GO bestaat uit 40 levels. Een van de redenen dat flink wat\ngebruikers van Pokémon GO weer afhaken, is dat het steeds moeilijker\nwordt om een volgend level in het spel te bereiken.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(Een kwart van 28,5 is 7,125, dus de vergelijking die moet worden opgelost is) 10,5 0,972 × t + 4,6 = 7,125",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost (bijvoorbeeld met behulp van een tabel)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft t = 50,1...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (12 augustus is 37 dagen na de lancering, dus) (37 + 51 )88 = (dagen na de lancering)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls zowel in deze als in de vorige vraag gerekend wordt met een verkeerd\naantal dagen in juli, hiervoor alleen bij de vorige vraag 1 scorepunt in\nmindering brengen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-1-q17",
+      "exam_id": "vwo-wiskunde-c-2025-1",
+      "question_number": 17,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Exponentieel",
+        "Groeifactor"
+      ],
+      "group_title": "Pokémon GO",
+      "intro_text": "Om een volgend level te bereiken, moet je een bepaald totaal aantal\npunten behaald hebben. Dit worden XP (Experience Points) genoemd.\nZie figuur 2.\nfiguur 2\nVanaf level 22 blijkt er bij benadering een exponentieel verband te\nbestaan tussen het level en het totaal aantal behaalde XP. Bij level 22\nhoren 335 000 XP en bij level 40 wel 20 000 000 XP.\nUit de gegevens volgt dat afgerond op drie decimalen de groeifactor van\nhet totaal aantal behaalde XP per level gelijk is aan 1,255.",
+      "question_text": "Bereken met behulp van de gegevens deze groeifactor in vier decimalen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2025-1/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De (groei)factor 20 000 000 ( 59,701...) =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De groeifactor per level is 59,701...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 1,2551",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "335 000\n18 1\nOpmerkingen\n- - 18 1\nAls gerekend wordt met (20 000 000 335 000) , voor deze vraag\nmaximaal 1 scorepunt toekennen.\n- Als gerekend wordt met 59,701...:18, voor deze vraag maximaal\n1 scorepunt toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-1-q18",
+      "exam_id": "vwo-wiskunde-c-2025-1",
+      "question_number": 18,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Groeifactor"
+      ],
+      "group_title": "Pokémon GO",
+      "intro_text": "Youtuber Brandon Tan bereikte op een gegeven moment level 40. Naar\neigen zeggen behaalde hij tussen level 39 en level 40 gemiddeld\n300 000 XP per dag.",
+      "question_text": "Bereken hoeveel dagen hij volgens de gegevens bezig is geweest om van\nlevel 39 naar level 40 te komen. Maak gebruik van de groeifactor en geef\nje antwoord in gehele dagen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het totaal aantal XP bij level 39 is 20 000 000 = 15 936 254,...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor level 40 moet er nog bij behaald worden: 20 000 000 - 15 936 254,... = 4 063 745,... (of 0,255 15 936 254,... × = 4 063 745,... ) (XP)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hij had daarvoor nodig ( 4 063 745,... = 13,54... , dus) 14 (dagen)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "1,255\n300 000\nof\n- Het totaal aantal XP bij level 39 is 335 000 1,255 × 17 = 15 921652,... (1p)\n- Voor level 40 moet er nog bij behaald\nworden: 20 000 000 - 15 921652,... = 4 078 347,...\n(of 0,255 15 921652,... × = 4 060 021,... ) (XP) 1\n- Hij had daarvoor nodig ( 4 078 347,... = 13,59...\n300 000\n(of 4 060 021,... = 13,53... ), dus) 14 (dagen) 1\n300 000\nOpmerking\nAls een kandidaat een (nauwkeurigere) groeifactor uit de vorige vraag\ngebruikt, hiervoor geen scorepunten in mindering brengen.\nVraag Antwoord Scores\nDe slimste mens",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-1-q19",
+      "exam_id": "vwo-wiskunde-c-2025-1",
+      "question_number": 19,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "De slimste mens",
+      "intro_text": "'De slimste mens' is een televisiequiz. In elke aflevering van deze quiz\nstrijden drie kandidaten tegen elkaar. In verschillende rondes moet\ngeprobeerd worden zoveel mogelijk seconden te verdienen door juiste\nantwoorden te geven. De kandidaat die aan het einde de meeste\nseconden heeft, is 'De slimste van de dag'.\nVan deze quiz worden per jaar twee seizoenen uitgezonden, één in de\nzomer en één in de winter. Elk seizoen bevat 30 of 35 afleveringen. Alleen\nhet 11e seizoen bevatte slechts 5 afleveringen.\nIn de zomer van 2020 werd het 17e seizoen uitgezonden. De 30e\naflevering van dit seizoen was de 500e aflevering van deze quiz.",
+      "question_text": "Bereken hoeveel van de seizoenen vóór dit 17e seizoen uit\n35 afleveringen bestonden.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er zijn 15 seizoenen met in totaal  500 - 30 - 5 =  465 afleveringen geweest",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "15 seizoenen met elk 30 afleveringen levert  15 30 × =  450 afleveringen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": " =  3 (seizoenen met 35 afleveringen)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Het antwoord: 465  - 450 \n 5 \nof\n- Stel het aantal seizoenen met 35 afleveringen gelijk aan x, dan is het\naantal seizoenen met 30 afleveringen (tot en met het 16e seizoen) gelijk\naan 15 - x 1\n- De vergelijking 35 x + 30(15 - x ) + 5 = 470 moet worden opgelost (1p)\n- Het antwoord: 3 (seizoenen met 35 afleveringen) (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-1-q20",
+      "exam_id": "vwo-wiskunde-c-2025-1",
+      "question_number": 20,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "De slimste mens",
+      "intro_text": "Bij de eerste ronde van de quiz start iedere kandidaat met 60 seconden.\nIn deze ronde kunnen vijf keer 10 seconden worden verdiend. Een\nmogelijke stand na de eerste ronde is: kandidaat A heeft 70 seconden,\nkandidaat B heeft 80 seconden en kandidaat C heeft 70 seconden. In\ntotaal zijn er dan 40 seconden verdiend in deze ronde.",
+      "question_text": "Bereken hoeveel verschillende standen er na de eerste ronde mogelijk\nzijn als er in deze ronde in totaal 40 seconden worden verdiend.\nBij de laatste ronde worden drie filmfragmenten getoond. Bij ieder\nfragment moeten vijf trefwoorden worden genoemd. Hierbij gelden de\nvolgende regels:\n- Per fragment levert het trefwoord dat als eerste juist genoemd wordt\n10 seconden op, het tweede 20 seconden en zo verder tot 50\nseconden voor het vijfde juist genoemde trefwoord. Dit is onafhankelijk\nvan welke kandidaat het juiste antwoord geeft.\n- Als bij een fragment de eerste kandidaat niet alle juiste trefwoorden\nheeft gegeven, mogen de andere twee kandidaten proberen de\noverige juiste trefwoorden te noemen. De kandidaat die op dat\nmoment de minste seconden heeft, mag dit als eerste proberen.\n- Het aantal seconden dat een kandidaat nodig heeft om na te denken\nen trefwoorden te noemen wordt in mindering gebracht.\nDe kandidaat die aan het einde van deze ronde de meeste seconden\nheeft, is 'De slimste van de dag'.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Mogelijke verdelingen van de seconden na deze ronde zijn: 100/60/60, 90/70/60, 80/80/60 en 80/70/70",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor de verdeling 100/60/60 zijn (  )3 mogelijkheden  1 = 3 Voor de verdeling 80/80/60 zijn (  )3 mogelijkheden  1 = 3 Voor de verdeling 80/70/70 zijn (  )3 mogelijkheden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor de verdeling 90/70/60 zijn (3! )6 = mogelijkheden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(In totaal zijn er) (3 + 3 + 3 + 6 = )15 (verschillende standen mogelijk)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "= 3\n 1\nOpmerking\nAls bij het eerste en het tweede antwoordelement een van de verdelingen\n100/60/60, 80/80/60 of 80/70/70 ontbreekt, voor deze opgave maximaal\n3 scorepunten toekennen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-1-q21",
+      "exam_id": "vwo-wiskunde-c-2025-1",
+      "question_number": 21,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Berekenen"
+      ],
+      "group_title": "De slimste mens",
+      "intro_text": "Bij een aflevering was de stand voor aanvang van de laatste ronde:\n- kandidaat A: 254 seconden\n- kandidaat B: 273 seconden\n- kandidaat C: 222 seconden\nKandidaat C mocht bij de laatste ronde beginnen en wist vier juiste\ntrefwoorden te geven in 13 seconden. Vervolgens gaf kandidaat A geen\njuist trefwoord, maar gebruikte wel 6 seconden om na te denken.\nKandidaat B paste direct en verspeelde daardoor geen seconden.\nIn de tabel op de uitwerkbijlage is de tussenstand van de kandidaten na\nfragment 1 al ingevuld. Verder is voor de overige fragmenten\nweergegeven hoeveel trefwoorden een kandidaat goed had en hoeveel\nseconden de kandidaat daarvoor nodig had. Ook is te zien dat kandidaat\nA bij fragment 2 mocht beginnen en kandidaat B bij fragment 3.",
+      "question_text": "Bereken welke kandidaat deze aflevering 'De slimste van de dag' was. Je\nkunt hierbij gebruikmaken van de tabel op de uitwerkbijlage.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2025-1/worksheet-q21.png",
+      "rubric": [
+        {
+          "criterion": "De volgorde bij het 2e fragment: A, B, C",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het aantal seconden na het 2e fragment: A: 248 10 + + 20 - 31 = 247 B: 273 8 - = 265 C: 309 + 30 12 - = 327",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De volgorde bij het 3e fragment: B, A, C",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het aantal seconden na het 3e fragment: B: 265 10 + - 21 = 254 A: 247 + 20 + 30 - 4 = 293 C: 327 - 2 = 325",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Conclusie: kandidaat C was ‘De slimste van de dag’",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "fragment 1 fragment 2 fragment 3\ntussenstand tussenstand eindstand\nkandidaat C A B\njuiste aantal\n4 2 1\ntrefwoorden\n1e kandidaat C: 309 A: 247 B: 254\naantal\nbenodigde 13 31 21\nseconden\nkandidaat A B A\njuiste aantal\n0 0 2\ntrefwoorden\n2e kandidaat A: 248 B: 265 A: 293\naantal\nbenodigde 6 8 4\nseconden\nkandidaat B C C\njuiste aantal\n0 1 0\ntrefwoorden\n3e kandidaat B: 273 C: 327 C: 325\naantal\nbenodigde 0 12 2\nseconden\nVraag Antwoord Scores\nZonnebloemen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-1-q22",
+      "exam_id": "vwo-wiskunde-c-2025-1",
+      "question_number": 22,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Fibonacci"
+      ],
+      "group_title": "(55 , 89) (34 , 57) (42 , 68) (89 , 144) (57 , 89)",
+      "intro_text": null,
+      "question_text": "Onderzoek op welke van deze foto's zonnebloemen staan afgebeeld met\neen fibonacci-spiralenpaar.\nIn 2012 werd er door het Manchester Museum of Science and Industry\neen onderzoek gestart naar de aanwezigheid van fibonacci-spiralenparen\nin zonnebloemen. Voor het onderzoek waren veel zonnebloemen nodig en\ndaarom konden geïnteresseerde mensen zelf zonnebloemen kweken, het\naantal spiralen tellen en de gegevens insturen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2025-1/fig-p14-01.png",
+        "/exam-assets/vwo-wiskunde-c-2025-1/fig-p14-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het geven van de rij van Fibonacci (1,1,2,3,5,8,13,21,34,)55,89,144,…",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: foto A en foto D",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Beschrijven hoe met behulp van de recursieve formule van de rij van\nFibonacci de getallenparen gecontroleerd kunnen worden 1\n- Het antwoord: foto A en foto D (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-1-q23",
+      "exam_id": "vwo-wiskunde-c-2025-1",
+      "question_number": 23,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Procent"
+      ],
+      "group_title": "(55 , 89) (34 , 57) (42 , 68) (89 , 144) (57 , 89)",
+      "intro_text": "De onderzoekers leverden gegevens van 768 zonnebloemen aan en het\npubliek van 1281 zonnebloemen. Hiervan bleek afgerond respectievelijk\n74% en 64% van de zonnebloemen een fibonacci-spiralenpaar te hebben.",
+      "question_text": "Bereken hoeveel procent van het totaal aantal onderzochte\nzonnebloemen een fibonacci-spiralenpaar had. Geef je antwoord in\ngehelen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(In totaal waren er) 768 1281 + = 2049 zonnebloemen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "0,74 768 × = 568,3... dus bij de onderzoekers hadden 568 zonnebloemen een fibonacci-spiralenpaar en 0,64 1281 × = 819,8... dus bij het publiek hadden 820 zonnebloemen een fibonacci-spiralenpaar",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( × 100% geeft) 68(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "568 + 820\n2049\nof\n- (In totaal waren er) 768 1281 + = 2049 zonnebloemen (1p)\n768 1281\n- × 74 + × 64 (1p)\n2049 2049\n- Het antwoord: 68(%) (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-1-q24",
+      "exam_id": "vwo-wiskunde-c-2025-1",
+      "question_number": 24,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Fibonacci"
+      ],
+      "group_title": "(55 , 89) (34 , 57) (42 , 68) (89 , 144) (57 , 89)",
+      "intro_text": "Niet alle zonnebloemen blijken dus fibonacci-spiralenparen te hebben.\nToch is er bij de andere spiralenparen vaak wel iets bijzonders aan de\nhand, waardoor de andere zonnebloemen ook kunnen worden ingedeeld\nin zogeheten families.\nDe zonnebloem van foto 2 heeft het spiralenpaar (29 , 47) en behoort tot\neen andere familie dan de zonnebloemen met fibonacci-spiralenparen. Bij\nde familie van deze bloem zijn de spiralenparen twee opeenvolgende\ngetallen uit een andere rij. Deze rij is wel vergelijkbaar met de rij van\nFibonacci, want ook voor deze rij geldt dat elke term de som is van de\ntwee voorafgaande termen.\nfoto 2\n(29 , 47)\nVan de familie van zonnebloemen uit foto 2 is het kleinste aantal spiralen\n11 en het grootste aantal spiralen 123.",
+      "question_text": "Geef alle mogelijke spiralenparen uit deze familie. Licht je antwoord toe.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2025-1/fig-p15-02.png",
+        "/exam-assets/vwo-wiskunde-c-2025-1/fig-p15-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Laten zien hoe het getal 76 (bijvoorbeeld 29 + 47 ) gevonden kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Laten zien hoe het getal 18 (bijvoorbeeld 47 - 29 ) gevonden kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus de spiralenparen (11 , 18), (18 , 29), (29 , 47), (47 , 76) en (76 , 123)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nBij het derde antwoordelement voor het ontbreken van het spiralenpaar\n(29 , 47) geen scorepunten in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q8: bij vraag 8 moet de volgende opmerking worden toegevoegd: Opmerking Als een kandidaat één van de twee vergelijkingen correct opstelt én corr"
+  ]
+}

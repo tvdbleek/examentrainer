@@ -1,0 +1,1070 @@
+{
+  "id": "vwo-wiskunde-c-2024-1",
+  "subject": "Wiskunde C",
+  "year": 2024,
+  "period": 1,
+  "title": "VWO Wiskunde C 2024 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 0.8,
+  "max_points": 77,
+  "source_url": "https://www.examenblad.nl/2024/vwo/vakken/exacte-vakken/wiskunde-c-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-c-2024-1-q01",
+      "exam_id": "vwo-wiskunde-c-2024-1",
+      "question_number": 1,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Van A tot Z",
+      "intro_text": "Op de Oude Groenmarkt in Haarlem staat het beeld Van A tot Z van de\nNederlandse beeldhouwer en landschapskunstenaar Marinus Boezem, uit\n2007. Het is een monument voor de Haarlemse tekstdichter Lennaert\nNijgh (1945–2002). Het kunstwerk bestaat uit twee massief marmeren\nletters A en Z. Zie de foto.\nfoto\nDe marmeren letters A en Z symboliseren volgens Boezem de letters die\nschrijvers en dichters gebruiken om hun creaties te maken. In de A was\noorspronkelijk een klein fonteintje aangebracht en de liggende Z dient als\nzitbank. Hiermee krijgt het werk behalve een esthetisch karakter ook een\npraktisch nut.\nIn de figuur staat een bovenaanzicht van de letter Z met daarin ook\nenkele afmetingen (in cm). De zithoogte is 40 cm.\nfiguur",
+      "question_text": "Bereken hoeveel dm3 marmer er is gebruikt voor de letter Z.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2024-1/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het inzicht dat de oppervlakte van (de bovenkant van) de Z berekend kan worden door de oppervlakte van twee driehoeken van die van een rechthoek af te halen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oppervlakte is 100 142  -  2 1 50 (142  -  2 40) = 11100 (cm2)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het volume is 11100 40  = 444 000 (cm3)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 444 (dm3)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2\nof\n- Het inzicht dat de (bovenkant van de) Z gesplitst kan worden in twee\nrechthoeken van 40 cm bij 100 cm en twee rechthoekige driehoeken\n(met rechthoekszijden 50 cm en 62 cm) 1\n- De oppervlakte is 2 40 100   + 2 1 50 62  = 11100 (cm2) (1p)\n2\n- Het volume is 11100 40  = 444 000 (cm3) (1p)\n- Het antwoord: 444 (dm3) (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-1-q02",
+      "exam_id": "vwo-wiskunde-c-2024-1",
+      "question_number": 2,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Tekenen & Construeren"
+      ],
+      "group_title": "Van A tot Z",
+      "intro_text": "Op de uitwerkbijlage is een begin gemaakt van een zijaanzicht van het\nkunstwerk, gezien vanaf links. De letter Z is al in het zijaanzicht op de\nuitwerkbijlage getekend. De letters A en Z zijn even dik en ze staan\nloodrecht ten opzichte van elkaar (zie de foto).\nDe letter A is 120 cm hoog en de afstand tussen de A en de Z is 140 cm.",
+      "question_text": "Teken in het zijaanzicht op de uitwerkbijlage de letter A erbij.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2024-1/worksheet-q02.png",
+      "rubric": [
+        {
+          "criterion": "De afstand tussen de A en de Z (7 cm in de tekening)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De hoogte van de letter A (6 cm in de tekening)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het afmaken van de tekening met A 2 cm breed",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-1-q03",
+      "exam_id": "vwo-wiskunde-c-2024-1",
+      "question_number": 3,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Berekenen"
+      ],
+      "group_title": "Van A tot Z",
+      "intro_text": "De foto staat ook op de uitwerkbijlage.\nZoals eerder vermeld is de zithoogte van de letter Z 40 cm.",
+      "question_text": "Bereken op welke hoogte deze foto genomen is. Geef je antwoord in\ngehele centimeters.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2024-1/worksheet-q03.png",
+      "rubric": [
+        {
+          "criterion": "Het tekenen van een verdwijnpunt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het tekenen van de horizon met behulp van het verdwijnpunt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het meten van de hoogten: de Z 19 mm, het oog 73 mm",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "19  40 = 153,6... dus het antwoord: 154 cm",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "73\nOpmerking\nAls gevolg van onnauwkeurigheden bij het opmeten in de figuur kunnen\nredelijk grote afwijkingen in de gevonden hoogte voorkomen. Bij correctie\ndient daarmee rekening gehouden te worden.\nVraag Antwoord Scores\nVeldleeuweriken",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-1-q04",
+      "exam_id": "vwo-wiskunde-c-2024-1",
+      "question_number": 4,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Procent"
+      ],
+      "group_title": "Veldleeuweriken",
+      "intro_text": "De laatste tientallen jaren is het in Nederland voor veel weidevogels\nlastiger geworden om geschikte broedplaatsen te vinden. Dit komt doordat\nlandbouwgrond steeds intensiever en gevarieerder wordt gebruikt, en\ndoordat steden voortdurend verder uitbreiden.\nGrasland is het voornaamste broedgebied voor weidevogels. Uit een\nonderzoek van Sovon Vogelonderzoek Nederland blijkt dat in de jaren\nvanaf 1990 tot en met 2014 ruim 150 000 hectare grasland verloren is\ngegaan. Dat is een daling van 14 procent.",
+      "question_text": "Bereken hoeveel hectare grasland er nog was in Nederland in 2014. Geef\nje antwoord in duizenden hectares.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2024-1/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(Het aantal hectare grasland in 1990 was) 150 000 = 1071 428,... (of 0,14 150 0,14 = 1071,4... duizend)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 1071428,... 150 000 - = 921428,... , dus 921 000 (hectare) (of 1071,4... 150 - = 921,4... , dus 921 duizend (hectare))",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n86\n- 150 000 × = 921428,... , dus 921 000 (hectare)\n14\n86\n(of 150 × = 921,4... , dus 921 duizend (hectare)) 2\n14\nOpmerking\nVoor het tweede antwoordalternatief mag voor een niet volledig juist\nantwoord 1 scorepunt worden toegekend.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-1-q05",
+      "exam_id": "vwo-wiskunde-c-2024-1",
+      "question_number": 5,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Procent"
+      ],
+      "group_title": "Veldleeuweriken",
+      "intro_text": "Een van de weidevogelsoorten die het meest in aantal is afgenomen, is\nde veldleeuwerik. In de jaren vanaf 1990 tot en met 2000 bleef de\nprocentuele afname per jaar ten opzichte van het jaar ervoor nagenoeg\ngelijk. Dit gold ook voor de jaren vanaf 2001 tot en met 2005. In figuur 1\nzijn deze jaarlijkse procentuele afnames voor deze twee periodes\nweergegeven voor drie verschillende soorten gebieden: duingebieden,\nheidegebieden en agrarische gebieden.\nfiguur 1 - jaarlijkse afname aantal veldleeuweriken in %\nduingebieden\nheidegebieden\nagrarische gebieden\nIn de figuur is bijvoorbeeld te zien dat in de jaren vanaf 2001 tot en met\n2005 het aantal veldleeuweriken in duingebieden jaarlijks met 7,8% afnam.",
+      "question_text": "Bereken met behulp van figuur 1 hoeveel procent minder veldleeuweriken\ner in duingebieden waren in 2005 ten opzichte van het aantal in 1989.\nGeef je antwoord in gehele procenten.\nIn figuur 2 zie je voor heel Nederland hoe het percentage veldleeuweriken\nzich in de jaren vanaf 1990 tot en met 2014 ontwikkelde ten opzichte van\nhet totale aantal veldleeuweriken in 1990.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het aflezen van de percentages (–)9,6(%) in de periode 1990–2000 (en (–)7,8(%) in de periode 2001–2005)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De groeifactoren 0,904 in de periode 1990–2000 en 0,922 in de periode 2001–2005",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Over de periode 1990–2005 is de groeifactor 0,904 11 × 0,922 5",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: ( 0,904 11 × 0,922 5 = 0,219... , dus) 78(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nVoor het aflezen van de percentages mag een afleesmarge van 0,2%\ngehanteerd worden.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-1-q06",
+      "exam_id": "vwo-wiskunde-c-2024-1",
+      "question_number": 6,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Formule",
+        "Exponentieel"
+      ],
+      "group_title": "Veldleeuweriken",
+      "intro_text": "figuur 2\nWe voeren de variabelen P en t in. Hierin is P het percentage\nveldleeuweriken ten opzichte van het totale aantal veldleeuweriken in\n1990 in Nederland en is t de tijd in jaren met t = 0 in het jaar 1990.\nOndanks de schommelingen kan het verband tussen P en t in de jaren\nvanaf 1990 tot en met 2005 goed benaderd worden met een rij die hoort\nbij een exponentieel verband.\nUit figuur 2 valt af te lezen dat het totale aantal veldleeuweriken in\nNederland in 2005 nog maar 40% was van het totale aantal\nveldleeuweriken in 1990.",
+      "question_text": "Stel met behulp van dit gegeven een recursieve formule op voor de rij.\nGeef de getallen in je antwoord zo nodig in drie decimalen.\nSovon deed niet alleen onderzoek naar het aantal veldleeuweriken in\nNederland, maar ving ook regelmatig jonge veldleeuweriken om ze te\nmeten en te wegen. In figuur 3 is van 265 gevangen jonge\nveldleeuweriken het gewicht uitgezet tegen de zogeheten tarsuslengte1),\ndat is de lengte van het onderbeen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2024-1/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(Voor de factor r van de rij geldt) r 15 = 0,4",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft r = 0,9407...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De recursieve formule is P t ( ) = 0,941 × P t ( - 1)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De beginterm is P (0) = 100",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Per 15 jaar geldt een factor 0,4 (1p)\n- De recursieve formule is P T ( ) = 0,4 × P T ( - 1) (1p)\n- T is per 15 jaar (dus T = 0 in 1990 en T = in 2005) 1 (1p)\n- De beginterm is P (0) = 100 (1p)\nOpmerking\nAls de kandidaat alleen de directe formule opstelt, voor deze vraag\nmaximaal 2 scorepunten toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-1-q07",
+      "exam_id": "vwo-wiskunde-c-2024-1",
+      "question_number": 7,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Formule"
+      ],
+      "group_title": "Veldleeuweriken",
+      "intro_text": "figuur 3\nIn figuur 3 is ook een kromme weergegeven die het verband tussen het\ngewicht en de tarsuslengte benadert. Deze kromme kan worden\nbeschreven met de formule:\n22\nG = + 9\n1 1420 2,72 + × - 0,307 × T\nHierin is G het gewicht in grammen en T de tarsuslengte in millimeters.\nHet gewicht van een jonge veldleeuwerik heeft een grenswaarde.",
+      "question_text": "Beredeneer aan de hand van de formule voor G, dus zonder gebruik te\nmaken van getallenvoorbeelden, hoe groot deze grenswaarde is.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2024-1/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voor grote waarden van T (is 2,72 - 0,307 × ongeveer gelijk aan 0, dus) is T 1420 2,72 × - 0,307 × T ongeveer gelijk aan 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dan is 1 1420 2,72 + × - 0,307 × T ongeveer gelijk aan 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "- 0,307 × T is dan ongeveer gelijk aan 22",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde grenswaarde is (22 + 9 ) 31 = (gram)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "22\n1 1420 2,72 + ×",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-1-q08",
+      "exam_id": "vwo-wiskunde-c-2024-1",
+      "question_number": 8,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Lijnen tekenen",
+        "Verklaren & Uitleggen",
+        "Tekenen & Construeren"
+      ],
+      "group_title": "Veldleeuweriken",
+      "intro_text": "Het gewicht van jonge veldleeuweriken neemt in het begin steeds sneller\ntoe naarmate de tarsuslengte toeneemt. Op een bepaald moment is deze\ntoenamesnelheid maximaal.\nOp de uitwerkbijlage is de grafiek van G uit figuur 3 vergroot\nweergegeven.",
+      "question_text": "Bepaal met behulp van de figuur op de uitwerkbijlage de maximale\ntoenamesnelheid van het gewicht. Licht je antwoord toe en geef je\nantwoord in gehele grammen per mm.\nnoot 1 Men meet de tarsuslengte als een maat voor de leeftijd van de jonge veldleeuwerik\nomdat de leeftijd zelf moeilijk te bepalen valt.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2024-1/worksheet-q08.png",
+      "rubric": [
+        {
+          "criterion": "Het tekenen van de raaklijn in het steilste punt van de grafiek (tussen tarsuslengte 22 en tarsuslengte 25)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het aflezen van twee punten op deze raaklijn, bijvoorbeeld (15, 5) en (30, 30)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde maximale toename is 30 5 -",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 2 (gram per millimeter)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "30 15 -\nOpmerking\nAls gevolg van teken- dan wel afleesafwijkingen kunnen de afgelezen\npunten redelijk variëren. Bij correctie dient daarmee rekening gehouden te\nworden.\nVraag Antwoord Scores\nRechtspraak",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-1-q09",
+      "exam_id": "vwo-wiskunde-c-2024-1",
+      "question_number": 9,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Argumentatie & Redeneren"
+      ],
+      "group_title": "Rechtspraak",
+      "intro_text": "We kijken naar de volgende redenering: figuur\n- Rechters zijn eerlijk.\n- Maarten is rechter.\n- Dus Maarten is eerlijk.\nOm na te gaan of deze redenering correct is,\nkan een venndiagram zoals in de figuur\ngebruikt worden.\nNu bekijken we de volgende redenering:\n- Rechters zijn eerlijk.\n- Docenten zijn eerlijk.\n- Dus alle docenten zijn rechter.",
+      "question_text": "Leg uit met behulp van een venndiagram of deze redenering correct is.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2024-1/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een passend venndiagram",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Overige deelstappen / completeren van de uitwerking",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- De redenering is niet correct (1p)\nOpmerking\nVoor het eerste antwoordelement mag voor een niet volledig juist antwoord\n1 scorepunt worden toegekend.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-1-q10",
+      "exam_id": "vwo-wiskunde-c-2024-1",
+      "question_number": 10,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Logica"
+      ],
+      "group_title": "Rechtspraak",
+      "intro_text": "We voeren de volgende logische symbolen in:\n- R: je bent rechter\n- E: je bent eerlijk\nNu bekijken we de volgende uitspraak: ‘Als je rechter bent, dan ben je\neerlijk.’\nWe kunnen deze uitspraak met behulp van logische symbolen als volgt\nweergeven: R  E\nVolgens de logica kan hieruit nu de volgende uitspraak volgen:\n‘Als je niet eerlijk bent, dan …’",
+      "question_text": "Maak de zin hierboven volgens de logica af en schrijf de uitspraak in\nlogische symbolen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(Als je niet eerlijk bent, dan) ben je geen rechter",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": " E  R",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-1-q11",
+      "exam_id": "vwo-wiskunde-c-2024-1",
+      "question_number": 11,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Argumentatie & Redeneren",
+        "Bewering"
+      ],
+      "group_title": "Rechtspraak",
+      "intro_text": "Gegeven zijn de volgende twee beweringen:\nI E  R\nII E  R",
+      "question_text": "Beschrijf deze beide beweringen in gewoon Nederlands en geef bij elke\nbewering aan of deze volgt uit de bewering R  E .",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Bewering I: Als je eerlijk bent, dan ben je rechter; Bewering II: Als je eerlijk bent, dan ben je geen rechter",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beide beweringen volgen niet uit R  E",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-1-q12",
+      "exam_id": "vwo-wiskunde-c-2024-1",
+      "question_number": 12,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "DNA & Genetica"
+      ],
+      "group_title": "Rechtspraak",
+      "intro_text": "In een rechtszaak zijn drie zussen de verdachten: Alicia, Bahija en Cecile.\nUit DNA-onderzoek is gebleken dat slechts een van de drie zussen op de\nplaats van de misdaad is geweest. Het enige wat ze zeggen is het\nvolgende:\n- Alicia: Ik was daar niet aanwezig.\n- Bahija: Ik was daar niet aanwezig.\n- Cecile: Slechts een van ons drieën spreekt de waarheid.\nHieruit is te concluderen wie op de plaats van de misdaad is geweest.",
+      "question_text": "Leg uit wie er op de plaats van de misdaad is geweest.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Als Alicia aanwezig is geweest, liegt Alicia en dus spreekt Bahija de waarheid",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Als Bahija aanwezig is geweest, liegt Bahija en dus spreekt Alicia de waarheid",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In beide gevallen spreekt dus óf Alicia óf Bahija de waarheid; als Cecile dan de waarheid spreekt, zouden er twee de waarheid spreken en dat is in tegenspraak met de uitspraak van Cecile",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dan spreken dus Alicia en Bahija de waarheid en was Cecile dus aanwezig op de plaats van de misdaad",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een antwoord als:\nof\nEen antwoord als:\n- Stel dat Cecile de waarheid spreekt, dan moet (volgens de uitspraak van\nCecile) Cecile de enige zijn die de waarheid spreekt 1\n- Dan spreekt Alicia niet de waarheid en was zij dus aanwezig op de\nplaats van de misdaad 1\n- Dan spreekt ook Bahija niet de waarheid en was zij dus ook aanwezig\nop de plaats van de misdaad 1\n- Dat is in tegenspraak met het feit dat er maar een van de drie zussen\naanwezig was op de plaats van de misdaad, dus spreekt Cecile niet de\nwaarheid en was zij aanwezig op de plaats van de misdaad 1\nVetpercentage",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-1-q13",
+      "exam_id": "vwo-wiskunde-c-2024-1",
+      "question_number": 13,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "Vetpercentage",
+      "intro_text": "Om te bepalen of je een gezond gewicht hebt, kun je je vetpercentage\nberekenen. Het vetpercentage is de hoeveelheid lichaamsvet als\npercentage van het lichaamsgewicht.\nDe hoeveelheid lichaamsvet kan gemeten worden met speciale\napparatuur. Deze kostbare apparatuur is echter niet altijd voorhanden. De\nonderzoekster Dympna Gallagher stelde daarom een formule op om de\nvetvrije massa te benaderen. De vetvrije massa (VVM) is het\nlichaamsgewicht zonder het lichaamsvet.\nVoor mannen wordt de formule van Gallagher gegeven door:\nVVM = 0,446 × G - 0,00087 ×× j G + 9,438 × L 2 (formule 1)\nHierbij is G het lichaamsgewicht in kg, j de leeftijd in jaren en L de lengte\nin meters.\nVolgens Gallagher neemt bij gelijkblijvend gewicht en gelijkblijvende\nlengte het vetpercentage van een man toe naarmate hij ouder wordt.",
+      "question_text": "Beredeneer dit, zonder gebruik te maken van een getallenvoorbeeld, met\nbehulp van bovenstaande gegevens.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(G en L blijven constant, dus) 0,446 G × en 9,438 L × 2 blijven gelijk",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Als j toeneemt dan neemt 0,00087 j G ×× toe (want G blijft constant) en neemt de vetvrije massa af",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus neemt de hoeveelheid lichaamsvet en daarmee het vetpercentage toe",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 13 moet de derde deelscore • Dus neemt de hoeveelheid lichaamsvet en daarmee het vetpercentage toe 1 vervangen worden door: • Dus neemt de hoeveelheid lichaamsvet (en daarmee het vetpercentage) toe 1 en Op pagina 13,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-1-q14",
+      "exam_id": "vwo-wiskunde-c-2024-1",
+      "question_number": 14,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Formule"
+      ],
+      "group_title": "Vetpercentage",
+      "intro_text": "Voor het vetpercentage V geldt:\nG VVM -\nV = × 100 (formule 2)\nG\nMet behulp van formule 2 en formule 1 kan voor 33-jarige mannen een\nformule worden opgesteld waarin het vetpercentage V wordt uitgedrukt in\nde lengte L in meters en het lichaamsgewicht G in kg:\n2\nV = 58,271 943,8 L - × (formule 3)\nG",
+      "question_text": "Toon dit aan.\nCristiano Ronaldo wordt gezien als een van de meest fitte voetballers ter\nwereld ooit. Op 33-jarige leeftijd had de voetballer een gemeten\nvetpercentage van 7 met een hoeveelheid lichaamsvet van 5,88 kg bij een\nlengte van 1,87 m.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2024-1/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Substitutie in formule 2 van formule 1 en 33 voor j geeft G - (0,446 G - 0,00087 33 × × G + 9,438 × L 2 V = ) 100 ×",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft V = × 100",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft V = × 100 ( = 58,271 943,8 L - × )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "G\nG - 0,446 × G + 0,02871 × G - 9,438 × L 2\nG\n0,58271 × G - 9,438 × L 2 2\nG G\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-1-q15",
+      "exam_id": "vwo-wiskunde-c-2024-1",
+      "question_number": 15,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Vetpercentage",
+      "intro_text": "De formule van Gallagher, en dus ook formule 3, geeft voor topsporters\neen veel hoger berekend vetpercentage dan de werkelijke gemeten\nwaarde.",
+      "question_text": "Bereken met behulp van formule 3 het verschil tussen beide\nvetpercentages voor Ronaldo. Geef je antwoord als een geheel getal.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het lichaamsgewicht van Ronaldo is 5,88",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft V = 58,271 943,8 - × = 18,98...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het gevraagde verschil is 12",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "0,07 (=84 (kg))\n1,87 2\n84",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-1-q16",
+      "exam_id": "vwo-wiskunde-c-2024-1",
+      "question_number": 16,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Lijnen tekenen",
+        "Grafiek tekenen",
+        "Tekenen & Construeren"
+      ],
+      "group_title": "Vetpercentage",
+      "intro_text": "Zowel een te hoog als een te laag vetpercentage is niet gezond. Voor\ngezonde 33-jarige mannen geldt dat zij een vetpercentage hebben tussen\nde 8 en de 20. Het gezonde lichaamsgewicht bij een bepaalde lengte\nheeft dus een boven- en een ondergrens.\nVoor de bovengrens en ondergrens van het gezonde lichaamsgewicht van\nmannen kunnen formules worden opgesteld waarbij het lichaamsgewicht\nG in kg uitgedrukt wordt in de lengte L in meters.\nOp de uitwerkbijlage staat een assenstelsel met daarin op de horizontale\nas de lengte (in meters) van 33-jarige mannen en verticaal hun\nlichaamsgewicht (in kg). Hierin is met behulp van formule 3 de grafiek van\nde bovengrens van het gezonde lichaamsgewicht al getekend. Deze\ngrafiek is geen rechte lijn.",
+      "question_text": "Teken in de figuur op de uitwerkbijlage de grafiek van de ondergrens van\nhet gezonde lichaamsgewicht en arceer vervolgens het gebied van de\ngezonde lichaamsgewichten.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2024-1/worksheet-q16.png",
+      "rubric": [
+        {
+          "criterion": "Voor de ondergrens geldt: 58,271 943,8 - × = 8",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het voor de ondergrens berekenen van de waarde van G bij minimaal drie waardes van L",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het tekenen van de bijbehorende punten in de figuur en deze verbinden met een vloeiende lijn",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het arceren van het gebied tussen de twee grafieken",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "L 2\nG\nVraag Antwoord Scores\nRubiks kubussen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-1-q17",
+      "exam_id": "vwo-wiskunde-c-2024-1",
+      "question_number": 17,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Bewijzen & Afleiden",
+        "Ruimtemeetkunde & Vectoren"
+      ],
+      "group_title": "Rubiks kubussen",
+      "intro_text": "Rubiks kubussen zijn er in verschillende maten. De bekendste is de kubus\nwaar negen vierkantjes zichtbaar zijn op elk zijvlak (de middelste kubus in\nfoto 1). Dit is de klassieke Rubiks kubus, die in de jaren zeventig van de\nvorige eeuw door de Hongaar Ernő Rubik is ontwikkeld.\nfoto 1\nn = 2 n = 3 n = 4\nIn deze opgave wordt het getal n gebruikt voor het kubusnummer. Bij\nkubusnummer n bestaat een zijvlak van de Rubiks kubus uit n bij n\nvierkantjes, dus n2 in totaal.\nfoto 2\nHet oplossen van de Rubiks kubus is het terugbrengen van een door\nelkaar gedraaide kubus (zie foto 2) naar de opgeloste toestand. In de\nopgeloste toestand hebben alle vierkantjes op een zijvlak dezelfde kleur.\nIn totaal heeft de Rubiks kubus zes verschillende kleuren.\nEr worden regelmatig wedstrijden gehouden waarbij Rubiks kubussen zo\nsnel mogelijk moeten worden opgelost. In de tabel staan de\nwereldrecords1) voor het oplossen van Rubiks kubussen. Hierbij is n het\nkubusnummer en T de wereldrecordtijd in seconden behorende bij n\nkubusnummer n.\ntabel\nn T n\n2 0,49\n3 3,47\n4 18,42\n5 37,28\n6 73,82\n7 107,89\nIn de tabel is te zien dat hoe groter de n is, hoe langer de tijd is die nodig\nis om de Rubiks kubus op te lossen.",
+      "question_text": "Toon aan dat er in de tabel geen sprake is van een lineair of exponentieel\nverband tussen n en T . n",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2024-1/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "3,47 – 0,49 = 2,98 en 18,42 – 3,47 = 14,95 (en omdat de verschillen verschillen, is er geen sprake van een lineair verband)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "0,49 = 7,... 3,47 = 5,... (en omdat de factoren verschillen is er geen sprake van een exponentieel verband)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een uitwerking als:\n3,47 en 18,42",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-1-q18",
+      "exam_id": "vwo-wiskunde-c-2024-1",
+      "question_number": 18,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Tabel"
+      ],
+      "group_title": "Rubiks kubussen",
+      "intro_text": "De gegevens in de tabel worden redelijk benaderd door de formule\nT = 0,026 × n 4,4 . We nemen aan dat deze formule geldt voor alle waarden\nn\nvan n groter dan of gelijk aan 2.",
+      "question_text": "Bereken met behulp van de formule vanaf welk kubusnummer het\nwereldrecord boven het uur zal liggen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Beschrijven hoe de vergelijking 0,026 × n 4,4 = 3600 kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "n = 14,7...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 15",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-1-q19",
+      "exam_id": "vwo-wiskunde-c-2024-1",
+      "question_number": 19,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Ruimtemeetkunde & Vectoren"
+      ],
+      "group_title": "Rubiks kubussen",
+      "intro_text": "De grootste kubus die er is, is een kubus met kubusnummer 33.",
+      "question_text": "Bereken wat volgens de formule het wereldrecord is voor een kubus met\nkubusnummer 33. Geef je antwoord in hele dagen, uren en minuten.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "T = (0,026 33 × 4,4 = )124 863 (seconden)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Toelichten hoe het aantal seconden kan worden omgerekend naar dagen, uren en minuten",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 1 dag, 10 uur en 41 minuten",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "33",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-1-q20",
+      "exam_id": "vwo-wiskunde-c-2024-1",
+      "question_number": 20,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Formule",
+        "Tabel"
+      ],
+      "group_title": "Rubiks kubussen",
+      "intro_text": "Als n verdubbelt, dan wordt T met een factor vermenigvuldigd. n",
+      "question_text": "Bepaal die factor. Geef je antwoord in één decimaal.\nnoot 1 De gegeven wereldrecords zijn van maart 2019.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het kiezen van getallen voor n en 2n",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Berekenen van Tn en T2n",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(Delen van T2n door Tn geeft) het antwoord: 21,1",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- T = 0,026 (2 ) × n 4,4 (1p)\nn\n- Herleiden tot T = 0,026 × n 4,4 × 2 4,4 (1p)\nn\n- ( 2 4,4 = 21,1... ) dus het antwoord is 21,1 (1p)\nVraag Antwoord Scores\nMeerlingen\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 20 moeten altijd 3 scorepunten worden toegekend, ongeacht of er wel of geen antwoord gegeven is, en ongeacht het gegeven antwoord. Toelichting: De formulering van vraag 20 biedt de ruimte aan kandidaten om te werken met de formule of met de tabel. Omdat dit verschillende, niet met elkaar overeenstemmende antwoorden oplevert, is de keus gemaakt om alle kandidaten alle scorepunten voor deze vraag toe te kennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-1-q21",
+      "exam_id": "vwo-wiskunde-c-2024-1",
+      "question_number": 21,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "Meerlingen",
+      "intro_text": "Een vrouw bevalt na een zwangerschap meestal van één kind. Een\nmeerling, dat zijn twee of meer kinderen die uit één zwangerschap\ngeboren worden, komt van nature weinig voor.\nEen drieling is een meerling van drie kinderen. Een drieling kan op drie\nmanieren ontstaan:\n- uit één eitje: in dat geval zijn de drie kinderen van een drieling\ngenetisch identiek en dus van hetzelfde geslacht. We spreken dan van\neen eeneiige drieling.\n- uit twee eitjes: in dat geval zijn twee kinderen genetisch identiek en\ndus van hetzelfde geslacht, maar het derde kind is genetisch\nverschillend (en kan van hetzelfde of verschillend geslacht zijn). We\nspreken dan van een twee-eiige drieling.\n- uit drie eitjes: in dat geval zijn alle drie de kinderen onderling\ngenetisch verschillend. We spreken dan van een drie-eiige drieling.\nWe gaan er in deze opgave verder van uit dat een kind bij de geboorte\naltijd een jongen of een meisje is.",
+      "question_text": "Onderzoek hoeveel verschillende samenstellingen er voor een drieling\nbestaan als je let op geslacht en op de drie manieren waarop een drieling\nkan ontstaan. Licht je antwoord toe.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een eeneiige drieling bestaat uit drie genetisch identieke jongens of drie genetisch identieke meisjes, dus er zijn 2 samenstellingen voor een eeneiige drieling",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een twee-eiige drieling bestaat uit twee genetisch identieke jongens en één daarvan verschillende jongen of meisje, of bestaat uit twee genetisch identieke meisjes en één daarvan verschillende jongen of meisje, dus er zijn (2 2 )4 × = samenstellingen voor een twee-eiige drieling",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een drie-eiige drieling bestaat uit drie jongens, drie meisjes, twee jongens en een meisje of twee meisjes en een jongen, dus er zijn 4 samenstellingen voor een drie-eiige drieling",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (2 + 4 + 4 )10 = (samenstellingen)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Er zijn 3 samenstellingen met drie jongens, namelijk drie genetisch\nidentieke jongens, twee genetisch identieke jongens en één daarvan\nverschillende jongen of drie onderling verschillende jongens 1\n- Er zijn 2 samenstellingen met twee jongens en één meisje, namelijk\ntwee genetisch identieke jongens en een meisje of twee verschillende\njongens en een meisje 1\n- Het aantal samenstellingen voor drie meisjes is gelijk aan het aantal\nsamenstellingen voor drie jongens en het aantal samenstellingen voor\ntwee meisjes en één jongen is gelijk aan het aantal samenstellingen voor\ntwee jongens en één meisje 1\n- Het antwoord: 2 (3 × + 2) = 10 (samenstellingen) (1p)\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-1-q22",
+      "exam_id": "vwo-wiskunde-c-2024-1",
+      "question_number": 22,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Kans",
+        "Procent"
+      ],
+      "group_title": "Meerlingen",
+      "intro_text": "Bij de opkomst van de zogeheten IVF-techniek1) eind jaren tachtig van de\nvorige eeuw werden vaak meerdere bevruchte eicellen teruggeplaatst om\nde slagingskans van IVF te vergroten. Hierdoor nam in verhouding het\naantal drie(-plus)lingen (een meerling van drie of meer kinderen) ook toe.\nIn 1980 waren er in Nederland 180 517 geboorten, waarvan slechts 25\nvan een drie(-plus)ling. In 1991 waren er in Nederland van de 196 698\ngeboorten 124 drie(-plus)linggeboorten.",
+      "question_text": "Bereken met hoeveel procent het percentage drie(-plus)lingen in 1991 is\ntoegenomen ten opzichte van het percentage drie(-plus)lingen in 1980.\nGeef je antwoord in gehele procenten.\nnoot 1 Bij de IVF-techniek worden eicellen in het laboratorium bevrucht en vervolgens in de\nbaarmoeder teruggeplaatst.\nDe Duitse onderzoeker Hellin voorspelde al in 1895 het volgende voor\nmeerlingen bij natuurlijke zwangerschappen:\n- gemiddeld 1 op de 89 geboorten is de geboorte van een tweeling;\n- gemiddeld 1 op de 892 geboorten is de geboorte van een drieling;\n- gemiddeld 1 op de 893 geboorten is de geboorte van een vierling;\n- gemiddeld 1 op de 894 geboorten is de geboorte van een vijfling;\nDit werd later door andere wetenschappers de wet van Hellin genoemd.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2024-1/fig-p12-01.png",
+        "/exam-assets/vwo-wiskunde-c-2024-1/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "In 1980 was het percentage drie(-plus)lingen 25 180 517 × 100 ( = 0,01384...) (%) en in 1991 was dat 124 196 698 × 100 ( = 0,06304...) (%)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "× (%)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 355(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "De gevraagde toename is 0,06304... - 0,01384... 100\n0,01384...\nof\n- Het aantal drie(-plus)lingen is 124 ( = 4,96) keer zo groot en het aantal\n25\ngeboorten is 196 698 ( 1,089...) keer zo groot 1\n180 517 =\n4,96\n- De gevraagde toename is 1,089...× 100 100 - (%) (1p)\n- Het antwoord: 355(%) (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-1-q23",
+      "exam_id": "vwo-wiskunde-c-2024-1",
+      "question_number": 23,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Procent"
+      ],
+      "group_title": "Meerlingen",
+      "intro_text": "In 2002 waren in Nederland 199 205 geboorten, waarvan 3707\ntweelinggeboorten. Dat waren de meeste tweelinggeboorten ooit in\nNederland in een jaar. Van deze tweelingen was (afgerond) 22 procent\ndoor middel van IVF (of een verwante techniek) verwekt. In 2002 waren er\nin totaal 3270 geboorten na IVF (of een verwante techniek). Uit deze\ngegevens volgt dat er in 2002 in Nederland meer tweelingen na een\nnatuurlijke zwangerschap zijn geboren dan de wet van Hellin voorspelt.",
+      "question_text": "Bereken hoeveel meer.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2024-1/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "0,78 3707 × = 2891,46 , dus het aantal tweelingen na een natuurlijke zwangerschap was 2891",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "199 205 3270 - = 2201,5... , dus volgens de wet van Hellin zouden er 2202 89 (of 2201) tweelingen zijn",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 2891 - 2202 = 689 (of 2891 - 2201 = 690 )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-1-q24",
+      "exam_id": "vwo-wiskunde-c-2024-1",
+      "question_number": 24,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Meerlingen",
+      "intro_text": "Zoals eerder vermeld waren er in het jaar 1991 van de 196 698 geboorten\n124 drie(-plus)linggeboorten. Neem aan dat de drie(-plus)lingen in 1991\nhooguit uit vijf kinderen bestonden.\nHet percentage drie(-plus)linggeboorten ten opzichte van het totale aantal\ngeboorten was in dat jaar vele malen groter dan volgens de wet van\nHellin, waarbij we uitgaan van 196 698 natuurlijke zwangerschappen.",
+      "question_text": "Bereken op basis van bovenstaande informatie hoeveel keer zo groot.\nGeef je antwoord als een geheel getal.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2024-1/fig-p13-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het percentage drie(-plus)lingen volgens de wet van Hellin is 1 1 1 ( + + ) 100% × = 0,0127... (%)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het percentage drie(-plus)lingen in 1990 was 124 196 698× 100% = 0,0630... (%)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: ( 0,0630... 4,9... , dus) 5 (keer zo groot)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "89 2 89 3 89 4\n0,0127... =\nof\n1 1 1\n- De wet van Hellin geeft + + = 0,000127... (1p)\n89 2 89 3 89 4\n- Volgens de wet van Hellin zouden er dus 0,0 00127... × 196 698 = 25,1...\ndrie(-plus)lingen zijn 1\n- Het antwoord: ( 124 4,9... , dus) 5 (keer zo groot) (1p)\n25,1... =\nof\n196 698\n- Het aantal drielingen is (volgens de wet van Hellin) = 24,8... (1p)\n89 2\n- Het aantal vier- en vijflingen is (volgens de wet van Hellin)\n196 698 196 698\n+ = 0,2... 1\n89 3 89 4\n- Het antwoord: ( 124 4,9... , dus) 5 (keer zo groot) (1p)\n25,1... =",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q13: bij vraag 13 moet de derde deelscore • Dus neemt de hoeveelheid lichaamsvet en daarmee het vetpercentage toe 1 vervangen worden door: • Dus ",
+    "aanvulling aanvulling.pdf q20: bij vraag 20 moeten altijd 3 scorepunten worden toegekend, ongeacht of er wel of geen antwoord gegeven is, en ongeacht het gegeven antwoord.",
+    "aanvulling aanvulling.pdf: scoring/erratum adjustment detected"
+  ]
+}

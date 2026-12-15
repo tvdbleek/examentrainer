@@ -1,0 +1,1093 @@
+{
+  "id": "vwo-economie-2022-1",
+  "subject": "Economie",
+  "year": 2022,
+  "period": 1,
+  "title": "VWO Economie 2022 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 1.8,
+  "max_points": 61,
+  "source_url": "https://www.examenblad.nl/2022/vwo/vakken/maatschappijvakken/economie-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-economie-2022-1-q01",
+      "exam_id": "vwo-economie-2022-1",
+      "question_number": 1,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Vraag"
+      ],
+      "group_title": "Opgave 1  Sociaal gamen",
+      "intro_text": "Uitgeverij Amador gaat in januari 2020 de concurrentie aan met\nmonopolist Badlands op de markt voor computerspellen. Amador biedt het\nnieuwe, gelijknamige, computerspel Amador aan. Amador is een\ncomputerspel waarin spelers samenwerken om gebieden te veroveren.\nAmador wordt aangeboden in de vorm van een persoonsgebonden\nabonnement: een speler betaalt een maandbedrag en heeft hierdoor het\nrecht om het spel online te spelen. Badlands biedt het gelijknamige spel\nBadlands aan voor een abonnementsprijs van € 13 per maand. Uitgeverij\nAmador overweegt om een prijs vast te stellen van € 12 om een\nmarktaandeel van de afzet te bereiken van minstens 45%.\nMarktonderzoek van marketinganalist Kim Klösters resulteert in de\nvolgende vraagvergelijkingen van Amador en Badlands:\nqva = 400 – 30pa + 15pb\nqvb = 600 + 20pa – 40pb\nqva, qvb = de vraag in duizenden maandabonnementen Amador,\nrespectievelijk Badlands\npa, pb = de abonnementsprijs in euro’s van Amador, respectievelijk\nBadlands",
+      "question_text": "Bepaal met behulp van een berekening of het doel van uitgeverij Amador\nwordt bereikt.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Invullen van beide prijzen in de afzetfuncties geeft: qva = 400 – 30pa + 15pb = 400 – (30x12) + (15x13) = 235.000 qvb = 600 + 20pa – 40pb = 600 + (20x12) – (40x13) = 320.000",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De totale afzet is gelijk aan 555.000 (235.000 + 320.000) Marktaandeel Amador = 235.000 x 100% = 42,3% 555.000 De doelstelling wordt niet bereikt",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2022-1-q02",
+      "exam_id": "vwo-economie-2022-1",
+      "question_number": 2,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Vraag"
+      ],
+      "group_title": "Opgave 1  Sociaal gamen",
+      "intro_text": null,
+      "question_text": "Verklaar op basis van de vraagvergelijking(en) of beide spellen\ncomplementaire of substitueerbare goederen zijn.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2022-1/fig-p02-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste verklaring is:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste verklaring is:\nDe prijscoëfficiënt pb in de vraagfunctie van Amador is +15 en dat betekent\ndat een lagere prijs van Badlands leidt tot een (grotere vraag naar\nBadlands en een) lagere vraag naar Amador. Dit betekent dat er sprake is\nvan substitueerbare goederen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2022-1-q03",
+      "exam_id": "vwo-economie-2022-1",
+      "question_number": 3,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Bewijzen & Afleiden"
+      ],
+      "group_title": "Opgave 1  Sociaal gamen",
+      "intro_text": "Uitgeverij Amador overweegt (op basis van de cijfers van de analist) een\nagressievere aanpak door de introductieprijs met 10% te verlagen.\nBadlands dreigt te reageren met eenzelfde prijsverlaging. De analist\nbrengt de gevolgen in kaart (figuur 1).\nFiguur 1 Indexcijfers omzet (afgerond) van Amador en Badlands\nToelichting: een indexcijfer van 92,5 betekent een omzetdaling van 7,5%\nten opzichte van de uitgangssituatie zonder prijsverlagingen.",
+      "question_text": "Toon met een berekening aan dat het getal bij x in figuur 1 gelijk is aan\nafgerond 103,8.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Amador hanteert een prijs van 0,9 x € 12 = € 10,80 Badlands hanteert een prijs van € 13 qva = 400 – 30pa + 15pb = 400 – (30x10,8) + (15x13) = 271.000 TOa = pa x qa → 271.000 x 10,80 = € 2.926.800",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oude omzet was gelijk aan € 2.820.000 (235.000 x € 12). Verandering omzet Amador = 2.926.800 - 2.820.000 x 100% = 3,79% 2.820.000 Het indexcijfer is dan 100 + 3,79 = 103,79 en dat is afgerond 103,8",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2022-1-q04",
+      "exam_id": "vwo-economie-2022-1",
+      "question_number": 4,
+      "subject": "Economie",
+      "topic": "Speltheorie & Onderhandelen",
+      "subtopics": [
+        "Geloofwaardig"
+      ],
+      "group_title": "Opgave 1  Sociaal gamen",
+      "intro_text": "Volgens de analist is de uitgangssituatie (waarbij beide spelers geen\nprijsverlaging doorvoeren) niet realistisch en zij stelt op basis van figuur 1\nhet volgende: “De dreiging van Badlands is geloofwaardig, waardoor er\neen suboptimale situatie ontstaat en Amador dus hoe dan ook een lagere\nomzet kan verwachten dan in de uitgangssituatie.”",
+      "question_text": "Leg de stelling van de analist uit. Motiveer het antwoord met behulp van\nrelevante getallen uit figuur 1.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Badlands heeft een dominante strategie om de prijs te verlagen want 104,6 > 100 en 97,9 > 92,5. De dreiging om de prijs te verlagen is dus geloofwaardig",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Amador zal daardoor kiezen de prijs te verlagen, omdat 96,3 > 91,7. Hierdoor ontstaat een evenwicht met een suboptimale uitkomst want beide spelers hebben een lagere omzet dan verwacht in de uitgangssituatie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2022-1-q05",
+      "exam_id": "vwo-economie-2022-1",
+      "question_number": 5,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Binas / Gegevens opzoeken"
+      ],
+      "group_title": "Opgave 1  Sociaal gamen",
+      "intro_text": "De analist kijkt naar het toekomstig prijsbeleid van Amador en houdt\nBadlands verder buiten beschouwing. Zij adviseert een vorm van\nprijsdiscriminatie toe te passen: “Door het langdurig spelen verandert de\nbetalingsbereidheid voor het spel, waardoor ook de vraaglijnen en\nprijselasticiteiten bij een prijs van € 12 veranderen. Ik adviseer daarom,\nop basis van tabel 1, om de startprijs met 10% te verlagen en na een jaar\nspelen deze verlaging voor het vervolgabonnement af te schaffen.\nHierdoor zal de omzet van Amador toenemen”.\nTabel 1 Prijselasticiteit bij een prijs van € 12 naar maanden spelen\naantal maanden spelen prijselasticiteit van de vraag bij € 12 op de\nverschillende vraaglijnen van Amador\n0 -1,53\n2 -1,32\n6* -1,18\n12 -1,00\n24 -0,92\n36 -0,89\n* Voorbeeld: de groep spelers die 6 maanden het spel hebben gespeeld.",
+      "question_text": "Leg uit dat de waarden van de prijselasticiteiten uit tabel 1 het advies van\nde analist ondersteunen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2022-1/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Bij de eerste twaalf maanden is er sprake van een prijselastische vraag (Ev < –1) bij een prijs van € 12. Dit betekent dat het verlagen van de prijs ertoe leidt dat de afzet in verhouding meer stijgt dan de prijs daalt, waardoor de omzet toeneemt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Na een jaar spelen wordt de vraag bij een prijs van € 12 inelastischer (Ev > –1), waardoor het verhogen van de prijs / afschaffen van de korting leidt tot een toename van de omzet van Amador",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nVraag Antwoord Scores\nOpgave 2 Een eigen huis",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2022-1-q06",
+      "exam_id": "vwo-economie-2022-1",
+      "question_number": 6,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "Opgave 2  Een eigen huis",
+      "intro_text": "Beau is een afgestudeerd psycholoog en huurt sinds 1 januari 2017 een\nkamer. Per 1 januari 2019 heeft ze een vast arbeidscontract en wil ze een\neigen huis kopen. Ze kan een hypotheek krijgen van € 200.000 op basis\nvan haar inkomen.",
+      "question_text": "Leg uit dat er bij de aankoop van een eigen huis met een hypothecaire\nlening sprake is van ruilen over de tijd.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Door middel van het hypothecaire krediet wordt consumptie vervroegd, want ze kan nu al het huis kopen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "later zal ze minder bestedingsmogelijkheden hebben / kunnen consumeren door de aflossingen aan de hypotheekverstrekker",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2022-1-q07",
+      "exam_id": "vwo-economie-2022-1",
+      "question_number": 7,
+      "subject": "Economie",
+      "topic": "Geld, Banken & Inflatie",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Binas / Gegevens opzoeken"
+      ],
+      "group_title": "Opgave 2  Een eigen huis",
+      "intro_text": "Beau oriënteert zich op de kredietverstrekking van de banken BNA en\nGNI. Tabellen 1 en 2 tonen de gevonden informatie. Daarin staan de\nhypotheekrentes, gebaseerd op de H/A-verhouding:\nH/A-verhouding =het bedrag van de hypotheeklening x 100%\nde aankoopsom van de woning\nTabel 1 Rentepercentages bij verschillende H/A-verhoudingen en\neen rentevaste periode van 1 jaar\nbank H/A-verhouding H/A-verhouding H/A-verhouding\n= 60% = 80% = 100%\nBNA 1,05% 1,15% 1,60%\nGNI 1,25% 1,44% 1,64%\nTabel 2 Rentepercentages bij verschillende H/A verhoudingen en\neen rentevaste periode van 10 jaar\nbank H/A-verhouding H/A-verhouding H/A-verhouding\n= 60% = 80% = 100%\nBNA 1,45% 1,81% 2,17%\nGNI 1,70% 1,90% 2,22%\nToelichting: een rentevaste periode is een periode waarin de rente niet\nwordt gewijzigd.\nUit de tabellen blijkt dat de hypotheekrente stijgt naarmate de\nH/A-verhouding stijgt en naarmate de rentevaste periode langer is.",
+      "question_text": "Leg uit waarom de hypotheekrente stijgt bij een toenemende H/A-\nverhouding.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2022-1/fig-p04-02.png",
+        "/exam-assets/vwo-economie-2022-1/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Naarmate de H/A-verhouding hoger wordt, loopt de bank meer risico op een restschuld later (als de woningwaarde daalt dan kan de schuld groter worden dan de woningwaarde)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "hierdoor zal de bank meer rente eisen ter compensatie van het hogere risico (en dus is er een positief verband)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2022-1-q08",
+      "exam_id": "vwo-economie-2022-1",
+      "question_number": 8,
+      "subject": "Economie",
+      "topic": "Geld, Banken & Inflatie",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Inflatie",
+        "Rente"
+      ],
+      "group_title": "Opgave 2  Een eigen huis",
+      "intro_text": null,
+      "question_text": "Leg uit waarom het risico op inflatie leidt tot een positief verband tussen\nde rentevaste periode en de hypotheekrente.\nBeau twijfelt over de rentevaste periode die ze zal kiezen. In een\neconomische analyse eind 2019 leest ze over twee economische\nontwikkelingen die invloed hebben op de toekomstige hypotheekrente:\ni. de hoogconjunctuur in Nederland zal de komende jaren aanhouden.\nii. pensioenfondsen en buitenlandse banken zullen vanaf volgend jaar\nook hypotheken gaan aanbieden.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Naarmate de looptijd langer is, neemt de onzekerheid omtrent de inflatie toe en daarmee ook de onzekerheid voor de bank over de lagere reële waarde van de toekomstige aflossingen en rentebetalingen,",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "ter compensatie van dit risico op inflatie zal de hypotheekrente hoger zijn bij een langere looptijd",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:\nOpmerking\nAls ‘onzekerheid’ niet correct is verwoord, maximaal 1 scorepunt\ntoekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2022-1-q09",
+      "exam_id": "vwo-economie-2022-1",
+      "question_number": 9,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Vraag"
+      ],
+      "group_title": "Opgave 2  Een eigen huis",
+      "intro_text": null,
+      "question_text": "Leg bij elk van beide ontwikkelingen uit of daarbij een rentevaste periode\nvan 1 jaar verstandiger is dan een rentevaste periode van 10 jaar.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Door de aanhoudende stijging van het inkomen zal de vraag naar eigen huizen en daarmee de vraag naar hypothecaire leningen (verder) stijgen en zal de hypotheekrente in de toekomst stijgen, waardoor een looptijd van 1 jaar niet verstandig is (vanwege de duurdere herfinanciering)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Doordat het aanbod van hypothecaire leningen in Nederland volgend jaar toeneemt, zal de hypotheekrente in de toekomst dalen en dan is een korte looptijd van 1 jaar verstandig",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nVraag Antwoord Scores\nOpgave 3 Importheffing",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2022-1-q10",
+      "exam_id": "vwo-economie-2022-1",
+      "question_number": 10,
+      "subject": "Economie",
+      "topic": "Internationale Handel & Wisselkoersen",
+      "subtopics": [
+        "Binas / Gegevens opzoeken",
+        "Import",
+        "Export"
+      ],
+      "group_title": "Opgave 3  Importheffing",
+      "intro_text": "De overheid van de Verenigde Unie (VU) onderzoekt de positie van de VU\nten opzichte van het buitenland en kijkt daarbij naar de internationale\nhandelsstromen en in het bijzonder naar die met het land Cinai (zie tabel 1).\nDe VU en Cinai hebben hun valuta’s aan elkaar gekoppeld.\nTabel 1 Goederen- en dienstenstromen van de VU met het buitenland\nin miljarden VU dollars (VU$)\nvariabele 2000 2010 2020\nexportwaarde van goederen en diensten 900 944 1.013\n(waarvan naar Cinai) (90) (91) (96)\nimportwaarde van goederen en diensten 1.000 1.125 1.300\n(waarvan uit Cinai) (250) (399) (519)\nbbp VU 3.000 3.300 4.550\nAan de hand van de tabel stelt de overheid van de VU het volgende:\ni. Onze internationale concurrentiepositie ten opzichte van Cinai is in de\nperiode 2000–2020 verslechterd.\nii. De eigen economie is in 2000–2020 afhankelijker geworden van Cinai.",
+      "question_text": "Leg beide stellingen uit. Motiveer het antwoord met behulp van relevante\ngetallen uit tabel 1.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2022-1/fig-p06-01.png",
+        "/exam-assets/vwo-economie-2022-1/fig-p06-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Bij stelling i: Het saldo handelsbalans van de VU met Cinai loopt op van –160 in 2000 naar –423 in 2020. Dit is een aanwijzing voor de verslechtering van de internationale concurrentiepositie van de producenten van de VU ten opzichte van hun concurrenten uit Cinai",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Overige deelstappen / completeren van de uitwerking",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nof\nDe export naar Cinai als percentage van het bbp was in 2000 gelijk\naan 3% (90 / 3.000) en in 2020 is dit 2,1% (96 / 4.550). Er is sprake\nvan een daling van de exportquote en dat is een aanwijzing voor een\nverslechtering van de internationale concurrentiepositie 1\n- Bij stelling ii: In het tijdvak is de totale handel (import + export)\ngestegen van 340 in 2000 naar 615 in 2020. Dit is een stijging van\n81%. Het bbp is in dezelfde periode gestegen van 3.000 naar 4.550\n(52%). De totale handel is relatief veel meer gestegen dan het bbp van\nde VU. Hierdoor is de economie afhankelijker geworden van goederen\nuit Cinai 1\nOpmerking\nVoor het toekennen van het tweede scorepunt dienen zowel import als\nexport te zijn verwoord.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2022-1-q11",
+      "exam_id": "vwo-economie-2022-1",
+      "question_number": 11,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Binas / Gegevens opzoeken",
+        "Redox & Elektrochemie"
+      ],
+      "group_title": "Opgave 3  Importheffing",
+      "intro_text": "Momenteel importeert de VU 90% van het binnenlandse vraagoverschot\nnaar batterijen (in mobiele telefoons) uit Cinai. De overheid van de VU wil\nde eigen economie minder afhankelijk maken van Cinai en stelt een\nimportheffing voor op batterijen uit Cinai van VU$ 60 per batterij in 2021.\nOm de gevolgen van de protectionistische maatregel te kunnen\ndoorrekenen, maakt de overheid gebruik van een model (zie tabel 2). In\nhet model wordt aangenomen dat andere landen hun productie van\nbatterijen niet kunnen verhogen en de wereldmarktprijs onveranderd blijft.\nTabel 2 Binnenlandse markt van batterijen in de VU voor 2021.\nQv = –3P + 675 collectieve binnenlandse vraag naar\nbatterijen in miljoenen stuks\nQa = P – 125 collectief aanbod van batterijen door\nbinnenlandse producenten in miljoenen\nstuks\nP marktprijs per batterij op de binnenlandse\nmarkt in VU$\nP wereldmarkt = 150 wereldmarktprijs per batterij in VU$\nDe overheid van de VU verwacht door de invoering van de importheffing\nin 2021 dat de VU geen batterijen meer uit Cinai zal importeren en dat het\nsaldo lopende rekening van de VU met Cinai zal verbeteren.",
+      "question_text": "Toon met behulp van een berekening aan dat VU na invoering van de\nimportheffing geen batterijen uit Cinai zal importeren.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Qv = Qa geeft +4P = 800 dus P = VU$ 200. Door de invoerheffing van VU$ 60 wordt de prijs van batterijen uit Cinai:150 + 60 = VU$ 210",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Omdat de importprijs hoger wordt dan de binnenlandse prijs zal er helemaal geen import meer zijn uit Cinai",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2022-1-q12",
+      "exam_id": "vwo-economie-2022-1",
+      "question_number": 12,
+      "subject": "Economie",
+      "topic": "Internationale Handel & Wisselkoersen",
+      "subtopics": [
+        "Berekenen",
+        "Lopende rekening",
+        "Import"
+      ],
+      "group_title": "Opgave 3  Importheffing",
+      "intro_text": null,
+      "question_text": "Bereken met hoeveel miljard VU$ het saldo lopende rekening van de VU\nmet Cinai zal verbeteren als gevolg van de importheffing.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "P = 150 invullen: Qv = – 450 + 675 = 225 miljoen en Qa = 150 – 125 = 25 miljoen Het vraagoverschot is 225 – 25 = 200 miljoen stuks",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit wordt voor 90% uit Cinai opgevuld = 180 miljoen. De importwaarde van de batterijen uit Cinai daalt met 180 mln x 150 = VU$ 27 miljard (want de binnenlandse prijs van VU$ 200 ligt onder de importprijs na de importheffing van VU$ 210)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2022-1-q13",
+      "exam_id": "vwo-economie-2022-1",
+      "question_number": 13,
+      "subject": "Economie",
+      "topic": "Internationale Handel & Wisselkoersen",
+      "subtopics": [
+        "Lopende rekening",
+        "Import"
+      ],
+      "group_title": "Opgave 3  Importheffing",
+      "intro_text": "In hun reactie geven enkele economen twee beweringen over het saldo\nlopende rekening van de VU:\ni. “Cinai kan de importheffing op lange termijn door directe investeringen\nin de VU volledig gaan omzeilen.\nii. Deze directe investeringen leiden ertoe dat het saldo lopende rekening\nvan de VU met Cinai enerzijds kan verslechteren, anderzijds kan\nverbeteren.”",
+      "question_text": "Leg beide beweringen van de economen uit.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Cinai kan door directe investeringen in de VU daar bedrijven opzetten en daar produceren waardoor ze toetreden tot de binnenlandse markt. Hierdoor gelden de importheffingen niet meer",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De kapitaalinvoer maakt het mogelijk dat de import van batterijen kan worden verminderd / (dat de VU zelf kan gaan exporteren) en dat is gunstig voor de saldo lopende rekening",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De kapitaalinvoer zorgt ervoor dat, indien deze buitenlandse investeringen in de VU rendabel zijn, later (een deel van) de winst naar Cinai terugvloeit, waardoor de (primaire) inkomensrekening van de VU (als onderdeel van dezelfde lopende rekening) ongunstig wordt beïnvloed",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2022-1-q14",
+      "exam_id": "vwo-economie-2022-1",
+      "question_number": 14,
+      "subject": "Economie",
+      "topic": "Internationale Handel & Wisselkoersen",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Import"
+      ],
+      "group_title": "Opgave 3  Importheffing",
+      "intro_text": "De overheid van de VU heeft een financieringstekort en gaat ervan uit dat\ndoor de importheffing het financieringstekort kan afnemen. De economen\nmenen dat protectionistische maatregelen tussen landen kunnen worden\nopgevat als een sequentieel spel en dat het financieringstekort van de VU\njuist kan oplopen.",
+      "question_text": "Geef een verklaring voor de mening van de economen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Cinai zal reageren met protectionistische tegenmaatregelen op de importheffing van de VU (waardoor er sprake is van een sequentieel spel)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Door de toenemende protectie worden producten op alle goederenmarkten, dus ook op de binnenlandse markt van de VU (schaarser en) duurder. Hierdoor kunnen de (consumptieve) bestedingen en daarmee het bbp van de VU gaan dalen / hierdoor verslechtert de internationale concurrentiepositie ten opzichte van andere landen waardoor de export daalt en daarmee het bbp van de VU",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Als gevolg daarvan daalt de inkomstenbelasting / daalt de productie waardoor de werkloosheid toeneemt en stijgen de uitgaven aan sociale uitkeringen / subsidies. Hierdoor zal het financieringstekort juist oplopen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste verklaring is:\nOpgave 4 Loonquote onder de loep",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2022-1-q15",
+      "exam_id": "vwo-economie-2022-1",
+      "question_number": 15,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Krachten & Beweging"
+      ],
+      "group_title": "Opgave 4  Loonquote onder de loep",
+      "intro_text": "Een steeds kleiner deel van de economische groei is de afgelopen jaren\nten goede gekomen aan de productiefactor arbeid. Econoom Van Nassau\nonderzocht in 2018 mogelijke oorzaken van deze daling van de loonquote\n(het totale loon van alle werknemers in bedrijven als percentage van de\ntotale netto toegevoegde waarde van bedrijven). Hij gebruikt figuur 1.\nFiguur 1 Factoren van invloed op de loonquote\nToelichting: globalisering houdt in dat er sprake is van een groeiende\ninternationale handel en buitenlandse investeringen en een toegenomen\nbetekenis van multinationals.",
+      "question_text": "Verklaar met behulp van figuur 1 dat een lagere groei van de lonen kan\nleiden tot een lagere groei van de arbeidsproductiviteit.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2022-1/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Als de lonen slechts matig stijgen, wordt de productiefactor arbeid relatief goedkoper ten opzichte van kapitaal. Bedrijven kunnen er dan voor kiezen om geen / minder arbeidsbesparende investeringen te doen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De technologische ontwikkeling blijft achter waardoor de arbeidsproductiviteit minder toeneemt of (zelfs) afneemt",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste verklaring is:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2022-1-q16",
+      "exam_id": "vwo-economie-2022-1",
+      "question_number": 16,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "Opgave 4  Loonquote onder de loep",
+      "intro_text": null,
+      "question_text": "Verklaar met behulp van figuur 1 dat globalisering een negatieve invloed\nkan hebben op de loonquote.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste verklaring is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste verklaring is:\nGlobalisering leidt tot meer internationale concurrentie. Bedrijven kunnen\nmakkelijker diensten kopen uit landen waar de kosten lager zijn. Hierdoor\nstijgt het overige inkomen van bedrijven, waardoor het loon als onderdeel\nvan de totale netto toegevoegde waarde daalt (en de loonquote daalt).",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2022-1-q17",
+      "exam_id": "vwo-economie-2022-1",
+      "question_number": 17,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Berekenen",
+        "Binas / Gegevens opzoeken"
+      ],
+      "group_title": "Opgave 4  Loonquote onder de loep",
+      "intro_text": "Van Nassau verwacht echter dat krapte op de arbeidsmarkt tijdens de\nhoogconjunctuur in 2019 wel degelijk zal leiden tot een relatief sterkere\nontwikkeling van de lonen, waardoor de loonquote in 2019 wel zal stijgen.\nHij onderbouwt deze verwachting met gegevens uit tabel 1.\nTabel 1 macro-economische gegevens\nprocentuele ontwikkeling\n2019 t.o.v. 2018\nproductievolume in bedrijven 2,7\ninflatie 2,5\ngemiddeld loon per arbeidsuur in bedrijven 4,0\nwerkgelegenheid in arbeidsuren in bedrijven 1,5\narbeidsproductiviteit in bedrijven 1,2",
+      "question_text": "Bereken de procentuele stijging van de loonquote in 2019 ten opzichte\nvan 2018. Rond je antwoord af op een decimaal.\nUit wetenschappelijk onderzoek blijkt dat werknemers met een flexibel\ncontract gemiddeld een relatief laag loon hebben ten opzichte van\nwerknemers met een vast contract. Op basis van dit onderzoek stelt\neconoom Van Houtven dat de ontwikkeling van de loonquote afhangt van\nde conjunctuur en de flexibele schil. De flexibele schil is het aantal\nflexibele contracten in verhouding tot het aantal vaste arbeidscontracten.\nZij doet de volgende uitspraak: “De flexibele schil zorgt ervoor dat de\nloongroei minder afneemt in een laagconjunctuur en minder toeneemt in\neen hoogconjunctuur.” Dit is grafisch weergegeven in figuur 2.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2022-1/fig-p08-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het totale loon groeit met 100 x 1,015 x 1,04 = 105,56 De netto toegevoegde waarde groeit met (productievolume en inflatie): 100 x 1,027 x 1,025= 105,27",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Overige deelstappen / completeren van de uitwerking",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\nof met (inflatie, werkgelegenheid en arbeidsproductiviteit):\n100 x 1,012 x 1,015 x 1,025 = 105,27 1\n- Loonquote = (totale loon werknemers / totale netto toegevoegde\nwaarde) (105,56/105,27) x 100 = 100,28\nDe loonquote is gestegen met 0,3% 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2022-1-q18",
+      "exam_id": "vwo-economie-2022-1",
+      "question_number": 18,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Conjunctuur"
+      ],
+      "group_title": "Opgave 4  Loonquote onder de loep",
+      "intro_text": "Figuur 2 Effect flexibele schil op de loongroei\nToelichting: De loongroei is de ontwikkeling van het gemiddeld\nloonniveau. In de figuur wordt verondersteld dat de loongroei gelijk opgaat\nmet de conjunctuur",
+      "question_text": "Leg uit dat de flexibele schil ervoor zorgt dat de loongroei minder afneemt\nin een laagconjunctuur en minder toeneemt in een hoogconjunctuur.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2022-1/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Bij een laagconjunctuur zullen werkgevers eerst de werknemers met een flexibel contract ontslaan. Deze hebben een relatief laag loon wat een opwaarts effect heeft op de ontwikkeling van het gemiddelde loonniveau van (niet ontslagen) werknemers",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Bij een hoogconjunctuur zullen werkgevers eerst mensen aannemen met een flexibel contract (omdat nog niet zeker is of de economische opgang lang zal duren). Deze hebben een relatief laag loon wat een neerwaarts effect heeft op de ontwikkeling van het gemiddelde loonniveau van werknemers",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2022-1-q19",
+      "exam_id": "vwo-economie-2022-1",
+      "question_number": 19,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Vraag",
+        "Aanbod"
+      ],
+      "group_title": "Opgave 4  Loonquote onder de loep",
+      "intro_text": "Econoom Van Houtven meent bovendien dat tijdens een laagconjunctuur\nde verhouding tussen vraag en aanbod op de arbeidsmarkt verandert als\ngevolg van loonstarheid: hierdoor zullen de lonen ook minder hard stijgen\nals de conjunctuur weer aantrekt.",
+      "question_text": "Onderbouw de mening van econoom Van Houtven.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juist antwoord zijn:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- Als gevolg van loonstarheid zullen de lonen tijdens een\nlaagconjunctuur relatief weinig tot niet dalen. De vraag naar arbeid is\ndan kleiner dan het aanbod van arbeid met als gevolg een ruime\narbeidsmarkt. Hierdoor zullen de lonen bij een hoogconjunctuur minder\nsnel stijgen om voldoende arbeid aan te kunnen trekken.\n- Als gevolg van loonstarheid zal de werkloosheid (sterker) toenemen in\neen laagconjunctuur waardoor er een ruime arbeidsmarkt ontstaat. Als\nde economie zich vervolgens herstelt en in een hoogconjunctuur\nterecht komt, is de arbeidsmarkt nog relatief ruim waardoor de lonen\nminder snel stijgen (om aan de gevraagde arbeid te voldoen).\nVraag Antwoord Scores\nOpgave 5 Uitvaartverzekering",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2022-1-q20",
+      "exam_id": "vwo-economie-2022-1",
+      "question_number": 20,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Elektrische Schakeling"
+      ],
+      "group_title": "Opgave 5  Uitvaartverzekering",
+      "intro_text": "Uitvaartonderneming Funus biedt een verzekering aan waarbij Funus de\ncomplete uitvaart verzorgt en betaalt. Klanten kunnen kiezen om\nmaandelijks een premie te betalen of om eenmalig een bedrag te betalen\n(een afkoopsom). De hoogte van de premie of afkoopsom is mede\nafhankelijk van de leeftijd van de klant. Funus belegt de betaalde premies\nen afkoopsommen in aandelen en staatsobligaties. Funus adverteert met\neen kwalitatief goede verzorging van uitvaarten.\nIn 2019 is Funus in financiële problemen gekomen. Oorzaken hiervan\nwaren de aanhoudend lage rente en de sterker dan verwacht stijgende\nkosten van uitvaarten. Hierdoor heeft Funus te weinig vermogen om te\nvoldoen aan zijn verplichtingen. De Nederlandsche Bank (DNB) is\ntoezichthouder en maakt zich zorgen over de (toekomstige)\ndienstverlening door Funus, want de dekkingsgraad van Funus van 85%\nis lager dan de minimale eis van 130%.\nhuidig vermogen\ndekkingsgraad = x 100%\nhuidige waarde toekomstige verplichtingen\nEen van de redenen om toezicht te houden op de bedrijfsvoering van\nuitvaartverzekeraars is het bestaan van een principaal-agentprobleem\ntussen verzekeraar en verzekerden.",
+      "question_text": "Leg uit dat er een principaal-agent probleem is tussen verzekeraar en\nverzekerden bij de uitvaartverzekering en leg uit hoe toezicht hierop door\nDNB dit kan verminderen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De verzekerde is de principaal en de uitvaartverzekering is agent. De verzekerde wil zekerheid van complete verzorging / de organisatie van de uitvaart. De verzekeraar wil zoveel mogelijk winst maken",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De verzekerde weet niet zeker of de uitvaartverzekering de ingelegde premie/afkoopsom wel zodanig belegt dat de verzekeraar kan voldoen aan de kwalitatief goede / complete organisatie van de uitvaart",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Toezicht geeft de verzekerde (als principaal) vertrouwen dat DNB alle informatie heeft / de informatieasymmetrie wordt opgeheven, en indien nodig kan ingrijpen zodat de uitvaartverzekeraar in het belang van de verzekerde handelt",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2022-1-q21",
+      "exam_id": "vwo-economie-2022-1",
+      "question_number": 21,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Berekenen",
+        "Verzekering"
+      ],
+      "group_title": "Opgave 5  Uitvaartverzekering",
+      "intro_text": "Mevrouw Sardjoe is 64 jaar en heeft besloten een uitvaartverzekering af\nte sluiten bij Funus. Ze kiest voor een afkoopsom van € 6.000. De\ngemiddelde levensverwachting is 84 jaar. Naar verwachting kost een\nuitvaart over 20 jaar gemiddeld € 7.500. Funus moet van DNB rekenen\nmet een rente van 1,5% per jaar.",
+      "question_text": "Bereken met welk bedrag de afkoopsom verhoogd moet worden om te\nvoldoen aan de vereiste dekkingsgraad.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De contante waarde van de toekomstige verplichting is: 7.500 20 = 5.568,53",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Daarvoor is nodig: € 5.568,53 x 1,3 = € 7.239,09 De afkoopsom moet met € 1.239,09 verhoogd worden (€ 7.239,09 – € 6.000)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van juiste berekening is:\n1,015",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2022-1-q22",
+      "exam_id": "vwo-economie-2022-1",
+      "question_number": 22,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Verzekering",
+        "Premie"
+      ],
+      "group_title": "Opgave 5  Uitvaartverzekering",
+      "intro_text": "Funus stelt dat de rente van 1,5% in eerste instantie leidt tot een lage\ndekkingsgraad, maar op den duur weer voor een stijgende dekkingsgraad:\n“Die rente is gebaseerd op de rente op staatsobligaties. Als gevolg van de\naanhoudend lage rente zijn de koersen van staatsobligaties die wij al in\nbezit hebben, gestegen. Hierdoor kan de dekkingsgraad weer stijgen.”",
+      "question_text": "Leg uit dat de koersen van staatsobligaties stijgen als gevolg van een\ndalende rente.\nUit onderzoek blijkt dat de dekkingsgraad verhoogd kan worden door een\nverhoging van de premie. De bevolking vergrijst en van ouderen is bekend\ndat zij meer risico-avers zijn dan jongeren. DNB stelt: “De vraaglijn van\nuitvaartverzekeringen zal daarom geleidelijk verschuiven, waardoor\nFunus, zelfs bij een hogere premie, een hogere omzet kan behalen en zo\nde dekkingsgraad verbetert.”",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste uitleg is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:\nBij dalende rente stijgt de vraag naar (reeds uitgegeven) staatsobligaties\nmet een hogere rente, omdat ze in de toekomst een hogere\nrentevergoeding bieden dan de nieuwe uitgegeven staatsobligaties. De\nkoers van deze reeds uitgegeven staatsobligaties zal daardoor stijgen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2022-1-q23",
+      "exam_id": "vwo-economie-2022-1",
+      "question_number": 23,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Vraag"
+      ],
+      "group_title": "Opgave 5  Uitvaartverzekering",
+      "intro_text": null,
+      "question_text": "Beargumenteer de stelling van DNB.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Doordat er meer ouderen in de samenleving komen en ze meer risico- avers zijn, stijgt de vraag naar uitvaartverzekeringen bij dezelfde premie / verschuift de vraaglijn naar rechts",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hierdoor kan Funus dus zelfs de premie verhogen zonder klanten te verliezen (ten opzichte van de uitgangssituatie) en stijgen de inkomsten waardoor de vermogenspositie verbetert (en dus de dekkingsgraad stijgt)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste argumentatie is:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2022-1-q24",
+      "exam_id": "vwo-economie-2022-1",
+      "question_number": 24,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Elektrische Schakeling"
+      ],
+      "group_title": "Opgave 5  Uitvaartverzekering",
+      "intro_text": "Ondanks alle opties is het Funus niet gelukt om de financiële buffers te\nverhogen om zelfstandig te kunnen blijven. Concurrent LADE wil het\ntotale polissenbestand en de beleggingen van Funus overnemen. LADE\nheeft ruim voldoende vermogen om, inclusief de verzekeringspolissen van\nFunus, te voldoen aan de vereiste dekkingsgraad. Ondanks de kosten van\nde overname, kan dit een positief effect hebben op de winstgevendheid\nvan verzekeringspolissen van LADE na de overname.",
+      "question_text": "Verklaar dat een overname van Funus door LADE een positief effect kan\nhebben op de winstgevendheid van verzekeringspolissen van LADE na de\novername.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste verklaring is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste verklaring is:\nDe organisaties van beide bedrijven worden samengevoegd. De totale\norganisatiekosten zullen, door efficiencyverbeteringen, lager zijn dan de\ntotale organisatiekosten van Funus en LADE samen op dit moment.\nHierdoor kan de winstgevendheid op polissen van LADE (inclusief de\noorspronkelijke polissen van Funus) toenemen.\nOpgave 6 Leasefiets",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2022-1-q25",
+      "exam_id": "vwo-economie-2022-1",
+      "question_number": 25,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Binas / Gegevens opzoeken",
+        "Argumentatie & Redeneren"
+      ],
+      "group_title": "Opgave 6  Leasefiets",
+      "intro_text": "Ellen en Daphne willen in een grote stad starten met de onderneming Bike\nMobility. Klanten krijgen een fiets in bruikleen tegen betaling van een\nmaandelijks abonnementsbedrag. De klanten hebben een\nmobiliteitsgarantie: bij schade kan de fiets worden omgeruild tegen een\nandere fiets bij een van de vele aangesloten fietsenmakers. Een app geeft\naan waar er een fiets klaar staat. Bike Mobility zal de enige aanbieder van\nleasefietsen zijn in deze stad. Ellen en Daphne hebben een\nmarktonderzoek gedaan (zie tabel 1).\nTabel 1 Resultaten marktonderzoek Bike Mobility\naantal geschatte gemiddeld geschatte vraag-\npotentiële aantal reparaties per jaar vergelijking\nklanten in\nde groep\nbij fietsen bij gebruik\nin eigen van\nbezit leasefietsen\ngroep 1 80.000 2,5 4 Qv1= 60.000 – 1.500P\nstudenten\ngroep 2 35.000 2 4 Qv2= 27.500 – 250P\noverigen\nToelichting:\nQv1, Qv2 = de gevraagde hoeveelheid leasefietsen per maand van\ngroep 1, respectievelijk 2\nP = de prijs per maand in euro’s van een abonnement op een\nleasefiets.\nDe collectieve vraagfunctie luidt:\nQv= 87.500 – 1.750P (voor 17.500 < Qv ≤ 87.500)\nOverige gegevens van Bike Mobility:\n- De reparatiekosten bedragen gemiddeld € 20 per reparatie. De klanten\nbetalen Bike Mobility een eigen bijdrage van € 5 per reparatie.\n- Per maand bedragen de overige variabele kosten € 10 per geleasete\nfiets.\n- De vaste (constante) kosten bedragen € 150.000 per maand.\n- Het leasecontract duurt minstens 6 maanden, daarna kunnen\ndeelnemers de fiets op elk moment inleveren en hoeven zij vanaf dat\nmoment niet meer te betalen.\nDaphne beweert dat uit de tabel en uit de overige gegevens blijkt dat Bike\nMobility een maatregel heeft genomen tegen moral hazard, maar dat die\nmaatregel niet helemaal afdoende is.",
+      "question_text": "Leg de bewering van Daphne uit.\nEllen en Daphne discussiëren aan de hand van de gegevens of het\ntoepassen van prijsdiscriminatie mogelijk is. Daarin stellen zij het\nvolgende:\n- Ellen zegt op basis van tabel 1 dat prijsdiscriminatie mogelijk is. Ze\nwijst op het verschil in maximale betalingsbereidheid van de twee\ngroepen waardoor voor groep 2 een hogere prijs gerekend kan\nworden.\n- Daphne zegt dat prijsdiscriminatie niet mogelijk is omdat aan één van\nde voorwaarden van prijsdiscriminatie niet is voldaan.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2022-1/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er is een maatregel genomen tegen moral hazard, omdat uit de overige gegevens blijkt dat klanten een eigen bijdrage betalen van € 5 per reparatie waardoor ze (deels) zelf betalen als zij een schade veroorzaken",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De maatregel is niet afdoende aangezien uit de tabel blijkt dat het geschatte aantal reparaties bij deelname aan leasefietsen is toegenomen ten opzichte van de situatie in eigen bezit (4 > 2,5 en 4 > 2), wat aantoont dat mensen onvoorzichtiger met de leasefietsen omgaan",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2022-1-q26",
+      "exam_id": "vwo-economie-2022-1",
+      "question_number": 26,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [],
+      "group_title": "Opgave 6  Leasefiets",
+      "intro_text": null,
+      "question_text": "Geef voor beide stellingen een verklaring.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De maximale betalingsbereidheid voor groep 1 is € 40, en voor groep 2 € 110. Omdat bij groep 2 de betalingsbereidheid het hoogst is kan voor deze groep een hogere prijs gerekend worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Prijsdiscriminatie is echter niet mogelijk omdat onderlinge doorverkoop mogelijk is (een klant uit groep 1 zou een leasecontract kunnen tekenen voor iemand uit groep 2)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste verklaring is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2022-1-q27",
+      "exam_id": "vwo-economie-2022-1",
+      "question_number": 27,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Bewijzen & Afleiden"
+      ],
+      "group_title": "Opgave 6  Leasefiets",
+      "intro_text": "Ellen en Daphne zien af van prijsdiscriminatie en besluiten voor maximale\nwinst te gaan op basis van de collectieve vraag.",
+      "question_text": "Toon met een berekening aan dat Bike Mobility maximale winst behaalt bij\neen leasetarief van € 32,50 per maand.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Qv = 87.500 - 1.750P  P = 50 - Q 1.750 1 2 TO = PxQ  TO = 50Q - Q 1.750 1 MO = TO' = 50 - Q",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "MK =  (4 x (20 - 5) / 12) + 10 = 15 1 MO = MK  50 - Q = 15  Q = 30.625 per maand",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "30.625 = 87.500 – 1.750P → P = € 32,50 per maand",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\n1\n875\n875\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2022-1-q28",
+      "exam_id": "vwo-economie-2022-1",
+      "question_number": 28,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Opgave 6  Leasefiets",
+      "intro_text": "Ellen en Daphne discussiëren verder over de prijs die ze willen hanteren\nvoor groep 1. Ellen stelt voor om de prijs voor groep 1 lager vast te stellen\ndan de winstmaximaliserende prijs, om de kans te vergroten dat Bike\nMobility ook op de lange termijn winst kan behouden.",
+      "question_text": "Verklaar het voorstel van Ellen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste verklaring is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste verklaring is:\nEen lage prijs betekent dat meer fietsen zullen worden gehuurd bij Bike\nMobility, waardoor nieuwe aanbieders minder afzet kunnen realiseren en\ntoetreding niet winstgevend zal zijn / nieuwe toetreders op de\nmonopoliemarkt worden geweerd. Hiermee wordt de kans op het behalen\nvan winst op lange termijn groter.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2022-1-q29",
+      "exam_id": "vwo-economie-2022-1",
+      "question_number": 29,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [],
+      "group_title": "Opgave 6  Leasefiets",
+      "intro_text": "Een gemeenteraadslid beweert: “Burgers in de gemeente klagen over het\ngrote aantal verwaarloosde fietsen dat maanden in fietsenrekken staat\nzonder dat ze gebruikt worden. De gemeente moet daarom het initiatief\nvan Bike Mobility steunen.” Het gemeenteraadslid stelt dat de manier\nwaarop Bike Mobility werkt een prikkel inhoudt om negatieve externe\neffecten te verminderen en daarmee de maatschappelijke kosten verlaagt.",
+      "question_text": "Leg de stelling van het gemeenteraadslid uit.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2022-1/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Als een klant de fiets een periode niet gebruikt, zal deze de fiets inleveren bij Bike Mobility om zo de leaseprijs niet te hoeven betalen. Zo zullen er minder fietsen achterblijven in rekken",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hierdoor daalt de overlast, en de kosten van de overlast zitten niet in de prijs van fietsen, waardoor de negatieve externe effecten en dus de maatschappelijke kosten dalen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:\n5 Aanleveren scores\nVerwerk de scores van de alfabetisch eerste vijf kandidaten per examinator in de\napplicatie Wolf. Cito gebruikt deze gegevens voor de analyse van de examens.\nOm de gegevens voor dit doel met Cito uit te wisselen dient u ze uiterlijk op 31 mei te\naccorderen.\nOok na 31 mei kunt u nog tot en met 8 juni gegevens voor Cito accorderen. Deze\ngegevens worden niet meer meegenomen in de hierboven genoemde analyses, maar\nworden wel meegenomen bij het genereren van de groepsrapportage.\nNa accordering voor Cito kunt u in Wolf de gegevens nog wijzigen om ze vervolgens vrij\nte geven voor het overleg met de externe corrector. Deze optie is relevant als u Wolf\nook gebruikt voor uitwisseling van de gegevens met de externe corrector.\n6 Bronvermeldingen\nopgave 4 Loonquote onder de loep: Vertraagde loonontwikkeling in Nederland ontrafeld;\nYvonne Adema & Iris van Tilburg, CPB Policybrief 2018/12, p.2\neinde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": null
+}

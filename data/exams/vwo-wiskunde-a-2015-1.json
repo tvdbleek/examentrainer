@@ -1,0 +1,978 @@
+{
+  "id": "vwo-wiskunde-a-2015-1",
+  "subject": "Wiskunde A",
+  "year": 2015,
+  "period": 1,
+  "title": "VWO Wiskunde A 2015 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 0.8,
+  "max_points": 85,
+  "source_url": "https://archief28.sitearchief.nl/archives/sitearchief/20230828000000/https://www.examenblad.nl/examen/wiskunde-a-vwo/2015/vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-a-2015-1-q01",
+      "exam_id": "vwo-wiskunde-a-2015-1",
+      "question_number": 1,
+      "subject": "Wiskunde A",
+      "topic": "Kansrekening & Telproblemen",
+      "subtopics": [
+        "Berekenen",
+        "Binas / Gegevens opzoeken",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Diabetesrisicotest",
+      "intro_text": "In de apotheek is voor mensen ouder dan 45 jaar\neen test verkrijgbaar om het risico op diabetes\n(suikerziekte) te voorspellen. Dit is een vragenlijst\nmet zeven vragen, onder andere over gewicht en\nhoeveelheid beweging. Elk antwoord levert een\nbepaald aantal punten op. Het totale aantal punten\nis een voorspeller van het risico op diabetes. Zie\ntabel 1. Verborgen diabetes betekent dat iemand\nzonder het te weten al diabetes heeft of dit binnen\nvijf jaar krijgt. Voor de duidelijkheid: mensen die al\nweten dat ze diabetes hebben, doen deze test niet.\ntabel 1\naantal punten risico op verborgen diabetes\n6 of minder kans 0,02 op verborgen diabetes\n7, 8 of 9 kans 0,10 op verborgen diabetes\n10 of meer kans 0,20 op verborgen diabetes\nEen willekeurige groep mensen ouder dan 45 jaar heeft op zeker moment\nde test gedaan. Het blijkt dat 400 personen een score van 10 punten of\nmeer hebben.",
+      "question_text": "Bereken, uitgaande van tabel 1, de kans dat 100 of meer van deze\n400 mensen verborgen diabetes hebben.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2015-1/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het aantal personen met verborgen diabetes is binomiaal verdeeld met n = 400 en p = 0,20",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "P( X ≥ 100 ) = 1 − P( X ≤ 99 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe dit met de GR berekend wordt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde kans is 0,01 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2015-1-q02",
+      "exam_id": "vwo-wiskunde-a-2015-1",
+      "question_number": 2,
+      "subject": "Wiskunde A",
+      "topic": "Kansrekening & Telproblemen",
+      "subtopics": [
+        "Berekenen",
+        "Binas / Gegevens opzoeken",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Diabetesrisicotest",
+      "intro_text": "Iemand met een score van 7, 8 of 9 krijgt het advies goed te letten op\ngewicht en hoeveelheid beweging. Als iemand een score van 10 of hoger\nheeft, wordt hij doorverwezen naar de huisarts voor verder onderzoek\nnaar diabetes.\nVeronderstel dat in totaal 12 000 mensen ouder dan 45 jaar deze\ndiabetesrisicotest invullen en dat van deze groep 27% een score van\n10 of hoger heeft en 29% een score van 7, 8 of 9.\nVan die 12 000 mensen heeft, uitgaande van de kansen in tabel 1, naar\nverwachting een bepaald gedeelte ook echt verborgen diabetes. Van deze\ngroep met verborgen diabetes wordt slechts een gedeelte doorverwezen\nnaar de huisarts, namelijk alleen die mensen die in de test 10 of meer\npunten scoren.",
+      "question_text": "Bereken hoeveel procent van deze groep mensen met verborgen diabetes\ndoor deze diabetesrisicotest naar de huisarts doorverwezen wordt.\nIn 2006 is in Korea een onderzoek gedaan waarbij in totaal 8199 mensen\neen dergelijke diabetesrisicotest invulden. Er deden geen mensen mee\ndie al wisten dat ze diabetes hadden. Bij deze test waren er slechts twee\nuitslagen mogelijk: bij 7 punten of meer scoorde iemand positief op de\ntest (dat betekent dat de test aangeeft dat deze persoon diabetes heeft),\nbij 6 punten of minder scoorde iemand negatief op de test. Na het invullen\nvan de test werden alle 8199 mensen onderzocht op diabetes. De\nresultaten staan in tabel 2.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "44% heeft een score van 6 of lager",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er zijn 5280 mensen met score ≤ 6 , 3480 met een score van 7, 8 of 9 en 3240 met score ≥ 10",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Uitgaande van de tabel: 0,02 5280 ⋅ + 0,10 3480 ⋅ + 0,20 3240( 1102) ⋅ ≈ mensen met verborgen diabetes",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "(0,20 3240 ) ⋅ = 648 mensen hiervan hebben score ≥ 10 en zijn dus naar de huisarts verwezen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het gevraagde percentage is 648 100% ≈ 59(%) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "1102 ⋅",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2015-1-q03",
+      "exam_id": "vwo-wiskunde-a-2015-1",
+      "question_number": 3,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Binas / Gegevens opzoeken"
+      ],
+      "group_title": "Diabetesrisicotest",
+      "intro_text": "tabel 2\naantal personen diabetes geen diabetes\ntest positief (7 punten of meer) 125 790\ntest negatief (6 punten of minder) 474 6810\nZoals te zien is in tabel 2, is het mogelijk dat iemand met een positieve\ntest bij verder onderzoek geen diabetes blijkt te hebben. Ook is het\nmogelijk dat iemand met een negatieve test toch diabetes blijkt te hebben.\nMen wil natuurlijk graag dat een test zoveel mogelijk correcte\nvoorspellingen geeft.\nHet percentage van alle mensen met een bepaalde ziekte die door een\ntest ‘ontdekt’ wordt, heet de sensitiviteit van de test. De sensitiviteit is in\ndit geval dus het percentage van de mensen met diabetes waarbij de\ndiabetesrisicotest terecht een positieve uitslag geeft.\nHet percentage van alle mensen zonder de ziekte waarbij de\ndiabetesrisicotest terecht een negatieve uitslag geeft, heet de\nspecificiteit van de test.\nIn formulevorm:\nsensitiviteit = aantal mensen met diabetes en een positieve test 100% ⋅\naantal mensen met diabetes\nen\nspecificiteit = aantal mensen zonder diabetes en een negatieve test 100% ⋅\naantal mensen zonder diabetes",
+      "question_text": "Bereken de sensitiviteit en de specificiteit van deze diabetesrisicotest voor\ndit onderzoek in Korea.\nBij het onderzoek in Korea scoorde iemand positief op de test bij\n7 of meer punten en negatief bij 6 of minder punten. Stel dat men met\ndeze test meer mensen met diabetes zou willen ‘ontdekken’. Men zou dan\nkunnen besluiten dat bij deze test (met dezelfde 8199 mensen) de uitslag\nbij 6 of meer punten positief is en bij 5 of minder negatief. Je mag\naannemen dat er dan meer mensen met een positieve testuitslag zijn en\ndat hierbij zowel mensen met als mensen zonder diabetes zitten.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2015-1/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er zijn in totaal 599 mensen met en 7600 mensen zonder diabetes",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De sensitiviteit is 125 100% ≈ 21% (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De specificiteit is 6810 100% ≈ 90% (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "599 ⋅\n7600 ⋅",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2015-1-q04",
+      "exam_id": "vwo-wiskunde-a-2015-1",
+      "question_number": 4,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Bewijzen & Afleiden",
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "Diabetesrisicotest",
+      "intro_text": null,
+      "question_text": "Toon aan dat de sensitiviteit van de test nu groter is en beredeneer of in\ndeze situatie de specificiteit groter of kleiner geworden is.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het aantal mensen met diabetes dat positief scoort op de test is nu groter",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het totale aantal mensen met diabetes blijft gelijk, dus de sensitiviteit is groter",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het aantal mensen zonder diabetes dat positief scoort op de test wordt groter, dus het aantal mensen zonder diabetes dat negatief scoort op de test wordt kleiner",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het totale aantal mensen zonder diabetes blijft gelijk, dus de specificiteit wordt kleiner",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls een kandidaat alleen met getallenvoorbeelden gerekend heeft, hiervoor\ngeen scorepunten toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2015-1-q05",
+      "exam_id": "vwo-wiskunde-a-2015-1",
+      "question_number": 5,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Diabetesrisicotest",
+      "intro_text": "Het onderzoek in Korea maakte deel uit van een internationaal onderzoek.\nHierbij vulden mensen uit verschillende landen dezelfde diabetesrisicotest\nin.\nIn Denemarken deden 6271 mensen aan deze test mee. Ook deze\nmensen wisten niet of ze diabetes hadden. Na afloop werden ook daar\nalle deelnemers onderzocht op diabetes. Hieruit kon voor Denemarken\ngeconcludeerd worden dat de sensitiviteit 41,8% was en de specificiteit\n84,0%. Er bleken in totaal 263 van de 6271 personen diabetes te hebben.\nDat is een ander aantal dan het aantal mensen met een positieve uitslag\nop de diabetesrisicotest.",
+      "question_text": "Bereken voor het onderzoek in Denemarken hoeveel procent van de\nmensen met een positieve diabetesrisicotest uiteindelijk diabetes bleek te\nhebben.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Van de mensen met (nog niet ontdekte) diabetes scoorden 0,418 263 ⋅ ≈ 110 mensen positief op de test",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Van de onderzochte personen hadden er 6271 263 − = 6008 geen diabetes",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er waren 0,84 6008 ⋅ ≈ 5047 mensen zonder diabetes en met een negatieve test",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er waren 6008 – 5047 = 961 mensen zonder diabetes en met een positieve test",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord 961 110 ⋅ 100% ≈ 10(%) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "110\n+\nVraag Antwoord Scores\nKosten van betalingsverkeer",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2015-1-q06",
+      "exam_id": "vwo-wiskunde-a-2015-1",
+      "question_number": 6,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Grafiek aflezen",
+        "Berekenen"
+      ],
+      "group_title": "Kosten van betalingsverkeer",
+      "intro_text": "Winkeliers maken kosten bij elke betaling die een klant voor een aankoop\ndoet. Uit een onderzoek van het Hoofdbedrijfschap Detailhandel uit 2002\nblijkt dat deze kosten afhangen van de manier waarop de klant zijn\naankoop betaalt. Alle bedragen in deze opgave hebben betrekking op het\njaar 2002.\nOm de kosten voor de detailhandel bij contant betalen, pinnen en chippen\nmet elkaar te kunnen vergelijken, is de onderstaande figuur gemaakt.\nDaarin zie je de kosten voor deze drie betaalmiddelen in grafieken\nweergegeven. De figuur staat ook vergroot op de uitwerkbijlage.\nLangs de verticale as staan de transactiekosten per euro K voor elk type\nbetaling. Die transactiekosten K zijn in euro’s. Langs de horizontale as\nstaat het transactiebedrag B in euro’s.\nfiguur\nK, transactiekosten 0,050\nper euro 0,045\n0,040\n0,035\n0,030\n0,025\n0,020\n0,015\n0,010\n0,005\n0\n0 10 20 30 40 50 60 70 80 90 100110120130140150\ntransactiebedrag B in euro’s\nLegenda:\nKcont Kpin Kchip\nIn deze figuur kun je bijvoorbeeld aflezen dat bij een transactiebedrag van\n€ 20 chippen het voordeligst is, namelijk ongeveer € 0,006 per euro. Nu\nkunnen we de transactiekosten voor een transactie van € 20 chippen\nberekenen, namelijk (ongeveer) € 0,006 × 20 = € 0,12.",
+      "question_text": "Bereken met behulp van de figuur op de uitwerkbijlage het verschil in\ntransactiekosten bij contant betalen en chippen bij een transactiebedrag\nvan € 80.\nBij de grafieken in de figuur kunnen we formules opstellen. Voor contant\nbetalen geldt:\n0,0744\nK = 0,00488 +\ncont B\nHierin is Kcont de transactiekosten per euro bij contant betalen in euro’s.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2015-1/fig-p08-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-a-2015-1/worksheet-q06.png",
+      "rubric": [
+        {
+          "criterion": "Aflezen bij B = 80 geeft K chip = 0,0025 en K cont = 0,006",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "De kosten per transactie zijn 0,20 (euro) voor chippen en 0,48 (euro) voor contant betalen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het verschil is 0,28 (euro)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nVoor het aflezen van Kchip respectievelijk Kcont gelden marges van 0,002 tot\nen met 0,003 respectievelijk 0,0055 tot en met 0,0065.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2015-1-q07",
+      "exam_id": "vwo-wiskunde-a-2015-1",
+      "question_number": 7,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Formule"
+      ],
+      "group_title": "Kosten van betalingsverkeer",
+      "intro_text": "Uitgaande van de formule voor Kcont kunnen we een formule opstellen\nvoor de transactiekosten bij contant betalen. Deze kosten geven we aan\nmet TKcont. De formule heeft de vorm TKcont = aB + b.",
+      "question_text": "Laat dit zien en bepaal a en b.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voor de kosten per transactie TKcont geldt: TK cont = K cont ⋅ B",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "TK cont = (0,00488 + ) ⋅ B",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "TK cont = 0,00488 B + 0,0744 (dus a = 0,00488 en b = 0,0744)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "0,0744\nB",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2015-1-q08",
+      "exam_id": "vwo-wiskunde-a-2015-1",
+      "question_number": 8,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Grafiek"
+      ],
+      "group_title": "Kosten van betalingsverkeer",
+      "intro_text": "Bij de grafiek van transacties met pinnen kunnen we de volgende formule\nopstellen:\n0,193\nK = 0,00093 +\npin B\nHierin is Kpin de transactiekosten per euro bij pinnen in euro’s.\nOmdat de meeste betalingen contant of per pin uitgevoerd worden, is het\nsnijpunt van Kcont en Kpin belangrijk voor de detailhandel.",
+      "question_text": "Bereken met behulp van de formules voor Kcont en Kpin bij welke bedragen\nde transactiekosten per euro voor het pinnen lager zijn dan voor contant\nbetalen. Rond je antwoord af op centen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Beschrijven hoe (met de GR) het snijpunt berekend kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het snijpunt is bij B ≈ 30,025",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Bij bedragen vanaf € 30,03 (zijn de transactiekosten per euro voor het pinnen lager)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2015-1-q09",
+      "exam_id": "vwo-wiskunde-a-2015-1",
+      "question_number": 9,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "Kosten van betalingsverkeer",
+      "intro_text": "De formule voor de transactiekosten per euro bij chippen heeft ook de\nvorm K p + q met p en q constanten. We vergelijken nu deze\nchip =\nB\n0,0744\nformule met de formule K = 0,00488 + .\ncont B\nOp basis van de figuur is vast te stellen of p groter of kleiner is dan\n0,00488 en ook of q groter of kleiner is dan 0,0744.",
+      "question_text": "Beredeneer aan de hand van de figuur, zonder p of q te berekenen, of de\nwaarde van p groter of kleiner is dan 0,00488 en beredeneer vervolgens\nof de waarde van q groter of kleiner is dan 0,0744.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De waarde K = 0,00488 is grenswaarde van K cont (of de lijn K = 0,00488 is de horizontale asymptoot van de grafiek van K cont )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De grafiek van K chip ligt onder 0,00488 dus p is kleiner dan 0,00488",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Bij een waarde van B van ongeveer 5 snijden de grafieken van  Kcont en Kchip elkaar, dus daar geldt dat  Kcont en Kchip even groot zijn, dus 0,0744 + q 0,00488+ = p B",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Omdat p kleiner moet zijn dan 0,00488, zal q groter moeten zijn dan 0,0744",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "B\nVraag Antwoord Scores\nPiramiden",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2015-1-q10",
+      "exam_id": "vwo-wiskunde-a-2015-1",
+      "question_number": 10,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Elektrische Schakeling",
+        "Ruimtemeetkunde & Vectoren"
+      ],
+      "group_title": "Piramiden",
+      "intro_text": "Een kunstenaar ontwerpt een kunstwerk. Hij wil een serie piramiden\nmaken, elk met een vierkant grondvlak. Hij wil dat het grondvlak van de\nopeenvolgende piramiden steeds groter wordt en de hoogte steeds\nkleiner. In onderstaande figuur zie je de eerste drie piramiden van een\nmogelijk ontwerp.\nfiguur\nh\nx\nx\nDe kunstenaar gaat de piramiden uitvoeren in beton. Hij moet dus weten\nhoeveel beton hij nodig heeft. Daarom rekent hij met de formule voor de\ninhoud van een piramide. De zijde van het vierkante grondvlak, uitgedrukt\nin dm, noemt hij x. De hoogte van een piramide in dm noemt hij h. Zie de\nfiguur.\nDe kunstenaar kiest voor een lineair verband tussen h en x en daarvoor\ngebruikt hij de volgende formule: h = 9 − ax . Omdat hij nog niet wil\nvastleggen hoe snel de hoogte afneemt, gebruikt hij de letter a in deze\nformule.\nVoor de inhoud van een piramide geldt de volgende formule:\nI = 1 ⋅ oppervlakte grondvlak hoogte ⋅\n3\nIn eerste instantie neemt de kunstenaar a = 1.",
+      "question_text": "Bereken in die situatie de inhoud van zo’n piramide met een grondvlak\nvan 2,5 bij 2,5 dm.\nAls de waarde van a nog niet gekozen is, geldt voor de inhoud van zo’n\npiramide de volgende formule:\nI = 1 x 2 (9 − ax )\n3\nHierin is I de inhoud in dm3 en x de lengte van de zijde van het grondvlak\nin dm.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2015-1/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "a = 1 en x = 2,5 geeft h = 6,5 (dm)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oppervlakte van het grondvlak is 2,5 2,5 ⋅ = 6,25 (dm²)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De inhoud is 1 3 6,25 6,5 ⋅ ⋅ ≈ 14 (dm³) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2015-1-q11",
+      "exam_id": "vwo-wiskunde-a-2015-1",
+      "question_number": 11,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Ruimtemeetkunde & Vectoren"
+      ],
+      "group_title": "Piramiden",
+      "intro_text": "Als de kunstenaar eenmaal een waarde voor a gekozen heeft, liggen de\nafmetingen en dus de inhoud van de piramide nog niet vast. Als x\nverandert, verandert ook de inhoud I.\nNeem voor de volgende vraag weer a = 1.",
+      "question_text": "Toon met behulp van differentiëren aan dat de inhoud van zo’n piramide\ndan maximaal is voor x = 6.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "I = 1 x 2 (9 − x geeft ) I = 3 x 2 − 1 x 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "d = 6 x − x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "x = 6 d = 0",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "3 3\nd I 2\nx\ninvullen geeft d I\nx\nof\n- I = 1 x 2 (9 − x geeft ) I = 3 x 2 − 1 x 3 (1p)\n3 3\nd I 2\n- d = 6 x − x (1p)\nx\n- 6 x − x 2 = 0 (1p)\n- x = 6 (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2015-1-q12",
+      "exam_id": "vwo-wiskunde-a-2015-1",
+      "question_number": 12,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Ruimtemeetkunde & Vectoren",
+        "Formule"
+      ],
+      "group_title": "Piramiden",
+      "intro_text": "De kunstenaar maakt een nieuw ontwerp. Hij wil de breedte van het\ngrondvlak van de piramiden constant houden en zowel de lengte als de\nhoogte laten veranderen.\nIn zijn nieuwe ontwerp is de breedte van het grondvlak van een piramide\ngelijk aan 2 dm en de lengte van dat grondvlak gelijk aan x dm. Voor de\nhoogte in dm van een piramide neemt hij weer: h = 9 − ax .\nVoor de inhoud van een piramide in dit nieuwe ontwerp geldt dan de\nformule:\nI = 6 x − 2 ax 2\n3",
+      "question_text": "Toon dit aan door deze formule af te leiden uit de gegevens.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De oppervlakte van het grondvlak is 2x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "I = 1 ⋅ oppervlakte grondvlak hoogte geeft ⋅ I = 1 3 2 ⋅ x ⋅ (9 − ax )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft I = 6 x − 2 ax 2",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "3\n3",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2015-1-q13",
+      "exam_id": "vwo-wiskunde-a-2015-1",
+      "question_number": 13,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Ruimtemeetkunde & Vectoren"
+      ],
+      "group_title": "Piramiden",
+      "intro_text": "De kunstenaar wil nu die waarde van a berekenen waarbij de inhoud van\nzo’n nieuwe piramide maximaal is als x gelijk is aan 6.",
+      "question_text": "Bereken met behulp van differentiëren voor welke waarde van a geldt dat\neen piramide van het nieuwe ontwerp voor x = 6 de grootste inhoud heeft.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "x = 6 − ax (of x = 6 −⋅ 2 ax )",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "d = 0 voor x = 6 geeft 6 − a ⋅ 6 = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe de oplossing van deze vergelijking gevonden wordt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: a = 3 (of a = 0,75 )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "d I 4 d I 2\nd 3 d 3\nd I 4\nx 3\n4\nVraag Antwoord Scores\nBevingen in Japan",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2015-1-q14",
+      "exam_id": "vwo-wiskunde-a-2015-1",
+      "question_number": 14,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Straling & Kernfysica"
+      ],
+      "group_title": "Bevingen in Japan",
+      "intro_text": "De laatste jaren waren de zeebevingen in de buurt van Japan regelmatig\nin het nieuws.\nDe zeebeving van 11 maart 2011 met de daaropvolgende tsunami zorgde\nvoor grote problemen bij de kerncentrale Fukushima I. Om de reactoren te\nkoelen, werd zeewater in de reactoren gepompt. Dit water lekte,\nradioactief geworden, weer terug in zee. Hierdoor raakte vis besmet met\nradioactief jodium en moest de visvangst tijdelijk worden stopgezet.\nRadioactief jodium verdwijnt volgens een exponentieel proces. De\nhalveringstijd van radioactief jodium is 8 dagen. Op 6 april 2011 gaven\nmetingen aan dat er 4800 keer de maximaal toegestane hoeveelheid\nradioactief jodium in het zeewater aanwezig was. De maximaal\ntoegestane hoeveelheid radioactief jodium is 5 becquerel/liter.\nOp het moment dat de maximaal toegestane hoeveelheid werd bereikt,\nmocht er weer gevist worden. We gaan ervan uit dat er na 6 april 2011\ngeen nieuw radioactief jodium meer in zee lekte.",
+      "question_text": "Bereken na hoeveel dagen er weer gevist mocht worden.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2015-1/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "  (of 4800 ⋅   = 1 )",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "t ≈ 12,23",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: na 98 (dagen) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "t 1 1 t\nHet opstellen van de vergelijking 1  =  \n 2  4800  2 \nof\n1 8\n 1 ≈\n- De groeifactor per dag is   0,917 (of nauwkeuriger) (1p)\n 2 \nt = 1\n- Het opstellen van de vergelijking 0,917 (2p)\n4800\n- Beschrijven hoe deze vergelijking kan worden opgelost (1p)\n- Het antwoord: na 98 (dagen) (of nauwkeuriger) (1p)\nof\n- Een formule waarmee de hoeveelheid radioactief jodium J op\ntijdstip t (in dagen na 6 april) beschreven kan worden,\n1 1 8 t\nis J = 4800 5 ⋅⋅ ( ) 2\n2\n1 1 8 t\n- Het opstellen van de vergelijking 4800 5 ⋅⋅ ( ) = 5 (1p)\n2\n- Beschrijven hoe deze vergelijking kan worden opgelost (1p)\n- Het antwoord: na 98 (dagen) (of nauwkeuriger) (1p)\nof\n1 8\n 1 ≈\n- De groeifactor per dag is   0,917 (of nauwkeuriger) (1p)\n 2 \n- Het opstellen van de vergelijking 4800 5 ⋅⋅ ( 0,917 ) t = 5 (2p)\n- Beschrijven hoe deze vergelijking kan worden opgelost (1p)\n- Het antwoord: na 98 (dagen) (of nauwkeuriger) (1p)\nOpmerkingen\n− Als een kandidaat door middel van bijvoorbeeld herhaald halveren tot\nhet antwoord 104 dagen komt, hiervoor ten hoogste 2 scorepunten\ntoekennen.\n− Als een kandidaat door tussentijds afronden op een ander antwoord\nuitkomt, hiervoor geen scorepunten in mindering brengen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2015-1-q15",
+      "exam_id": "vwo-wiskunde-a-2015-1",
+      "question_number": 15,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Optica & Golven",
+        "Formule",
+        "Logaritme"
+      ],
+      "group_title": "Bevingen in Japan",
+      "intro_text": "De zeebeving van Sendai in 2011 en de aardbeving van 2004 die een\nenorme tsunami in de Indische Oceaan veroorzaakte, zijn allebei\nbevingen met een kracht van 9,0 of meer op de schaal van Richter.\nDe Amerikaan Charles Richter gebruikte seismogrammen om de\nmagnitude (kracht) van een beving te kunnen bepalen. In de figuur zie je\neen voorbeeld van een seismogram. In dit seismogram zie je de gemeten\ntrillingen van de aarde als uitwijkingen in mm. De grootste uitwijking in het\nseismogram heet de maximale amplitude.\nfiguur\n3\nuitwijking\n(in mm) 2 maximale\n1 amplitude\n0\n0 5 10 10 15\n-1 tijd (in sec)\n-2\n-3\nOm de magnitude van een beving te bepalen, gebruikt men de formule\nvan Richter. Hieronder staat een vereenvoudigde versie daarvan:\nM = log( ) A + 3\nIn deze formule is M de magnitude en A de maximale amplitude in mm.\nUit de formule blijkt, dat als de maximale amplitude A tien keer zo groot\nwordt, de magnitude met 1 eenheid toeneemt.",
+      "question_text": "Toon met behulp van de rekenregels voor logaritmen aan dat log(10 ) A + 3\naltijd 1 groter is dan log( ) A + 3 .",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "log(10 ) A + 3 = log(10) + log( ) A + 3",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "log(10) + log( ) A + 3 = + 1 log( ) A + 3",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls de vraag alleen wordt beantwoord door het geven van een of meer\ngetallenvoorbeelden, geen scorepunten voor deze vraag toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2015-1-q16",
+      "exam_id": "vwo-wiskunde-a-2015-1",
+      "question_number": 16,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Bevingen in Japan",
+      "intro_text": "Met de formule M = log(A) + 3 kan M berekend worden als A bekend is.\nMen kan echter ook A berekenen als M bekend is. Dat kan met de formule\nA = 0,001 10 . ⋅ M\nDeze laatste formule is af te leiden uit de formule M = log(A) + 3.",
+      "question_text": "Toon dit aan.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "log( ) A = M − 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "A = 10 M − 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit herleiden tot A = 0,001 10 ⋅ M",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2015-1-q17",
+      "exam_id": "vwo-wiskunde-a-2015-1",
+      "question_number": 17,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Bevingen in Japan",
+      "intro_text": "Bij een beving komt heel veel energie vrij. Hierbij wordt een andere\nformule van Richter gebruikt:\nM = 0,67 log( ) ⋅ E − 0,9\nHierin is E de energie die vrijkomt in kilojoule en M de magnitude op de\nschaal van Richter.\nEen van de naschokken van de aardbeving van 2004 had een maximale\namplitude van 120 mm.",
+      "question_text": "Bereken de hoeveelheid energie die bij deze naschok vrijkwam.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "M = log(120) + 3 ( ≈ 5,1 (of nauwkeuriger))",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "De vergelijking log(120) + 3 = 0,67 log( ) ⋅ E − 0,9 (of 5,1 = 0,67 log( ) ⋅ E − 0,9 ) moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oplossing E ≈⋅ 8 10 8 (kilojoule) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls een kandidaat door tussentijds afronden op een ander antwoord\nuitkomt, hiervoor geen scorepunten in mindering brengen.\nVraag Antwoord Scores\nStatistiek in de auto-industrie",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2015-1-q18",
+      "exam_id": "vwo-wiskunde-a-2015-1",
+      "question_number": 18,
+      "subject": "Wiskunde A",
+      "topic": "Statistiek & Normale Verdeling",
+      "subtopics": [
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Statistiek in de auto-industrie",
+      "intro_text": "Bij een productieproces worden voortdurend controlemetingen uitgevoerd.\nBijvoorbeeld bij de productie van slangen voor achterruitsproeiers mag de\nlengte van de slang niet al te veel afwijken van de streefwaarde. Die\nlengte van de slang moet binnen bepaalde specificatiegrenzen blijven.\nSlangen van achterruitsproeiers\nDe streefwaarde van de lengte van de slang voor de achterruitsproeier\nvan een bepaald type auto is 280 cm. In werkelijkheid zullen niet alle\nslangen precies 280 cm lang zijn. De lengte van de slang moet liggen\ntussen de specificatiegrenzen 276 en 284 cm. Als de lengte van de slang\nhierbuiten valt, dan wordt de slang afgekeurd.\nHet productieproces wordt zo figuur 1\ningericht, dat het percentage dat linker- rechter-\nspecificatiegrens streefwaarde specificatiegrens\nbuiten de specificatiegrenzen valt,\nerg klein is.\nIn figuur 1 zie je hier een voorbeeld\nvan: de lengte van de\ngeproduceerde slangen is\ngemiddeld 280 cm met een\nstandaardafwijking van 0,65 cm.\nHierbij is het gemiddelde dus de\n276 280 284\nstreefwaarde. Neem hierbij aan dat\nlengte (in cm)\nde lengte van de geproduceerde\nslangen normaal verdeeld is.",
+      "question_text": "Bereken hoeveel procent van de geproduceerde slangen een lengte heeft\ndie meer dan 2 cm afwijkt van de streefwaarde.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2015-1/fig-p14-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Beschrijven hoe het percentage met een lengte kleiner dan 278, uitgaande van µ = 280 en σ = 0,65 met de GR kan worden berekend",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "P( X < 278) ≈ 0,001 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het gevraagde percentage is 2 0,001 100% ⋅ ⋅ = 0,2(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Het gevraagde percentage kan berekend worden op basis van\n1 P(278 − ≤ X ≤ 282) 1\n- Beschrijven hoe P(278 ≤ X ≤ 282) met de GR kan worden berekend (1p)\n- Het gevraagde percentage is 0,2(%) (of nauwkeuriger) (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2015-1-q19",
+      "exam_id": "vwo-wiskunde-a-2015-1",
+      "question_number": 19,
+      "subject": "Wiskunde A",
+      "topic": "Statistiek & Normale Verdeling",
+      "subtopics": [
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Statistiek in de auto-industrie",
+      "intro_text": "Het is mogelijk dat er iets mis is figuur 2\nmet het productieproces. In\nfiguur 2 is de situatie weergegeven linker- rechter-\nspecificatiegrens streefwaarde specificatiegrens\ndat de gemiddelde lengte van de\ngeproduceerde slangen groter is\ndan de streefwaarde 280 cm.\nNeem aan dat de\nstandaardafwijking niet veranderd\nis.\nWe kijken nu naar het percentage\nvan de geproduceerde slangen\n276 280 284\nmet een lengte groter dan 284 cm. lengte (in cm)",
+      "question_text": "Bereken vanaf welk gemiddelde dit\npercentage groter is dan 5%. Rond je antwoord af op gehele cm.\nOm vast te stellen of het productieproces van slangen voor\nachterruitsproeiers nog goed verloopt, neemt men regelmatig een\nsteekproef uit de geproduceerde slangen. Hierbij bepaalt men het\nsteekproefgemiddelde g en berekent men de procescapaciteitsmaat C.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2015-1/fig-p14-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "P( X > 284 | µ = en ? σ = 0,65 ) = 0,05",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking opgelost wordt met de GR",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "µ = 283 (cm) (dus vanaf 283 cm)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2015-1-q20",
+      "exam_id": "vwo-wiskunde-a-2015-1",
+      "question_number": 20,
+      "subject": "Wiskunde A",
+      "topic": "Statistiek & Normale Verdeling",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Statistiek in de auto-industrie",
+      "intro_text": "Er geldt:\ng − linkerspecificatiegrens rechterspecificatiegrens − g\nC = en C =\nlinks 3 s rechts 3 s\nHierin is g het steekproefgemiddelde. We nemen aan dat s, de\nstandaardafwijking van het proces, constant is en steeds gelijk is aan\n0,65.\nDe procescapaciteitsmaat C is de kleinste van deze twee waarden Clinks\nen Crechts.\nAls bijvoorbeeld het steekproefgemiddelde g gelijk is aan 281 cm en\n284 − 281 281 − 276\ns = 0,65 , dan geldt: C = ≈ 1,5 en C = ≈ 2,6.\nrechts 3 0,65 links 3 0,65\n⋅ ⋅\nHieruit volgt dat in dit voorbeeld geldt: C = C ≈ 1,5.\nrechts\nWe nemen verder aan dat het steekproefgemiddelde g binnen de\nspecificatiegrenzen ligt. De standaardafwijking s verandert ook nu niet.\nHet productieproces verloopt slechter als het steekproefgemiddelde g\nverder van de streefwaarde af komt te liggen.",
+      "question_text": "Beredeneer aan de hand van de formules of de waarde van C in dit geval\ngroter wordt of juist kleiner.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "We moeten kijken naar de kleinste van de waarden van Clinks en Crechts, dus naar het verschil tussen het gemiddelde en de dichtstbijzijnde specificatiegrens",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Als het gemiddelde verder van de streefwaarde af ligt, is het verschil tussen het gemiddelde en de dichtstbijzijnde specificatiegrens kleiner",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Dus de waarde van C wordt kleiner",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Als het gemiddelde van de steekproef kleiner is dan de streefwaarde, is\nClinks het kleinst; is het gemiddelde van de steekproef groter dan de\nstreefwaarde, dan is Crechts het kleinst 1\n- Als het gemiddelde verder van de streefwaarde af ligt, wordt de teller in\nde breuk van de kleinste C-waarde kleiner 2\n- Dus de waarde van C wordt kleiner (1p)\nOpmerking\nAls een kandidaat alleen met getallenvoorbeelden gerekend heeft, hiervoor\nten hoogste 1 scorepunt toekennen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2015-1-q21",
+      "exam_id": "vwo-wiskunde-a-2015-1",
+      "question_number": 21,
+      "subject": "Wiskunde A",
+      "topic": "Statistiek & Normale Verdeling",
+      "subtopics": [
+        "Kansrekening & Statistiek",
+        "Standaardafwijking",
+        "Gemiddelde"
+      ],
+      "group_title": "Statistiek in de auto-industrie",
+      "intro_text": "Let op: de laatste vraag van dit examen staat op de volgende pagina.\nKoplampen\nOok de koplampen van een auto moeten aan strenge eisen voldoen. De\nkoplampen moeten tussen 0° en 2,5° naar beneden wijzen, zodat\ntegenliggers niet verblind worden. Neem aan dat de hoek van een\nkoplamp normaal verdeeld is met een gemiddelde van 1,25°.\nIn figuur 3 zie je het resultaat van een steekproef: een grafiek met de\nhoeken van 50 koplampen. De streefwaarde 1,25° is in de grafiek te zien\nals een horizontale lijn.\nfiguur 3\n2,5\nhoek koplamp\nin graden\n2,0\n1,5\n1,25\n1,0\n0,5\n00 5 10 15 20 25 30 35 40 45 50\nnummer koplamp\nDe standaardafwijking van de hoek van een koplamp in het\nproductieproces is gelijk aan 0,25°. We nemen aan dat de\nstandaardafwijking niet verandert als het proces verstoord wordt.\nDe gemiddelde hoek van de koplampen uit de steekproef in figuur 3 is\n1,32°.",
+      "question_text": "Onderzoek of op grond van de gemiddelde hoek uit de steekproef\ngeconcludeerd mag worden dat het gemiddelde van het proces niet gelijk\nis aan 1,25°. Neem als significantieniveau 10%.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2015-1/fig-p16-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De hypothese H : 0 µ = 1,25 moet getoetst worden tegen H : 1 µ ≠ 1,25",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De standaardafwijking is 0,25 ( 0,0354) ≈",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De kans P( X > 1,32 | µ = 1,25 en σ = )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze kans met de GR berekend kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De kans is 0,02 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "0,02 < 0,05 dus er mag op basis van deze steekproef geconcludeerd worden dat het gemiddelde niet gelijk is aan 1,25°",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "50\n0,25\n50\nOpmerking\nAls een kandidaat een eenzijdige toetsing met H : 1 µ > 1,25 heeft gebruikt,\nhiervoor ten hoogste 4 scorepunten toekennen.\n5 Inzenden scores\nVerwerk de scores van de alfabetisch eerste vijf kandidaten per examinator in het\nprogramma WOLF.\nZend de gegevens uiterlijk op 26 mei naar Cito.\nDe normering in het tweede tijdvak wordt mede gebaseerd op door kandidaten behaalde\nscores. Als het tweede tijdvak op uw school wordt afgenomen, zend dan ook van uw\ntweede-tijdvak-kandidaten de deelscores in met behulp van het programma WOLF.\neinde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": null
+}

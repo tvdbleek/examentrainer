@@ -1,0 +1,945 @@
+{
+  "id": "vwo-wiskunde-a-2022-1",
+  "subject": "Wiskunde A",
+  "year": 2022,
+  "period": 1,
+  "title": "VWO Wiskunde A 2022 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 1.4,
+  "max_points": 81,
+  "source_url": "https://www.examenblad.nl/2022/vwo/vakken/exacte-vakken/wiskunde-a-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-a-2022-1-q01",
+      "exam_id": "vwo-wiskunde-a-2022-1",
+      "question_number": 1,
+      "subject": "Wiskunde A",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [],
+      "group_title": "Blindsimultaandammen",
+      "intro_text": "Blindsimultaandammen is een tak van de damsport waarbij een dammer\nhet gelijktijdig opneemt tegen meerdere tegenstanders. De dammer in\nkwestie ziet de speelborden en tegenstanders niet en speelt dus alle\npartijen uit zijn hoofd. Deze opgave gaat over deze damsportvariant.\nDe puntentelling bij dammen is als volgt: de winnaar krijgt 2 punten, de\nverliezer 0. Bij gelijkspel (dat wordt remise genoemd) krijgen beide\nspelers 1 punt.\nEen dammer die het wereldrecord blindsimultaandammen wil verbreken,\nmoet tegen meer tegenstanders spelen dan de zittende\nwereldrecordhouder. Bovendien moet hij minstens 70% van het maximaal\nte behalen aantal punten scoren.\nIn 1950 scoorde de Nederlandse dammer Piet Roozenburg tegen in totaal\n5 tegenstanders precies 70%. Met deze score werd hij toen recordhouder.",
+      "question_text": "Onderzoek op welke manieren deze partijen van Piet Roozenburg\nverdeeld kunnen zijn in aantallen keren winst, verlies en remise.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Zijn score was 7 punten",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Eén mogelijkheid is 3 keer winst, 1 keer remise en 1 keer verlies",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Eén mogelijkheid is 2 keer winst, 3 keer remise (en 0 keer verlies)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2022-1-q02",
+      "exam_id": "vwo-wiskunde-a-2022-1",
+      "question_number": 2,
+      "subject": "Wiskunde A",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Argumentatie & Redeneren"
+      ],
+      "group_title": "Blindsimultaandammen",
+      "intro_text": "Bij een latere recordpoging in 2014 speelde de Nederlandse dammer\nTon Sijbrands tegen 32 dammers. Hij won 14 partijen en verloor er geen.\nEen sportjournalist beweerde: “Gelukkig heeft hij geen wedstrijd verloren,\nwant anders had hij geen 70%-score gehaald”.",
+      "question_text": "Onderzoek of deze bewering juist is.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2022-1/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Als een van de remisepartijen vervangen zou worden door een verloren partij dan zou zijn score 14 2 ×+ 17 1 ×= 45 zijn",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Dit levert 45 64 100(%) × = 70,3...(%) dus de bewering is onjuist",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Om een 70%-score te halen, moeten er 45 punten behaald worden en in\n14 gewonnen partijen worden al 28 punten behaald 1\n- De resterende (45 - 28 )17 = punten moeten in (32 14 )18 - = partijen\nbehaald worden 1\n- Dat kan met 17 keer remise en 1 verliespartij dus de bewering is onjuist (1p)\nOpmerking\nBij het eerste antwoordalternatief mag voor het eerste antwoordelement\nvoor een niet volledig juist antwoord 1 scorepunt worden toegekend.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2022-1-q03",
+      "exam_id": "vwo-wiskunde-a-2022-1",
+      "question_number": 3,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Blindsimultaandammen",
+      "intro_text": "Sinds 1982 heeft Ton Sijbrands het wereldrecord behoorlijk stevig in\nhanden. De tabel geeft een overzicht van zijn wereldrecords.\ntabel\njaar partijen winst remise verlies score(%)\n1982 10 9 1 0 95,00\n1986 12 11 1 0 95,83\n1987 14 12 1 1 89,29\n1991 15 13 2 0 93,33\n1993 18 14 4 0 88,89\n1999 20 17 3 0 92,50\n2002 22 17 5 0 88,64\n2004 24 20 4 0 91,67\n2007 25 21 4 0 92,00\n2009 28 18 7 3 76,79\n2014 32 14 18 0 71,88\nVW-1024-a-o\nIn de rest van deze opgave bekijken we deze ontwikkeling nader.\nWe letten daarbij eerst op het verloop van het aantal partijen p in de tijd.\nWe noteren de tijd t in jaren, waarbij t = 0 overeenkomt met het jaar 1982.\nHiermee maken we figuur 1.\nfiguur 1\nDe punten in figuur 1 liggen bij benadering op een lijn. Deze lijn is in\nfiguur 1 ook getekend. De lijn suggereert dat Sijbrands in de toekomst een\nrecord van 38 partijen kan behalen.",
+      "question_text": "Bereken in welk jaar dit, uitgaande van deze lijn, het geval zou zijn.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2022-1/fig-p04-01.png",
+        "/exam-assets/vwo-wiskunde-a-2022-1/fig-p04-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een vergelijking van de lijn is p = 2 t + 10",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De vergelijking 2 t + 10 = 38 moet opgelost worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oplossing t = 42",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 2024",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\n3\n3\nVW-1024-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2022-1-q04",
+      "exam_id": "vwo-wiskunde-a-2022-1",
+      "question_number": 4,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Grafiek tekenen",
+        "Grafiek aflezen",
+        "Tekenen & Construeren"
+      ],
+      "group_title": "Blindsimultaandammen",
+      "intro_text": "Vervolgens kijken we naar de duur van de recordpogingen. In figuur 2 is\ndeze duur d in uren uitgezet tegen de tijd t in jaren. Ook hier komt\nt = 0 overeen met het jaar 1982.\nfiguur 2\nVW-1024-a-o\nIn figuur 2 kun je onder andere aflezen dat de duur van de recordpoging\nvan Sijbrands in 1987 en 1991 ongeveer 11 uur was en in 2014 ongeveer\n48 uur.\nWe noemen figuur 1 een p-t-diagram en figuur 2 een d-t-diagram.\nDoor deze figuren te combineren, kunnen we een d-p-diagram maken.\nIn figuur 3 is hiermee een begin gemaakt. Figuur 3 staat ook vergroot op\nde uitwerkbijlage.\nfiguur 3",
+      "question_text": "Maak het d-p-diagram op de uitwerkbijlage af.\nVW-1024-a-o\nVW-1024-a-o",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2022-1/fig-p05-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-a-2022-1/worksheet-q04.png",
+      "rubric": [
+        {
+          "criterion": "Een correct ingevuld diagram:",
+          "points": 4,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een correct ingevuld diagram:\nOpmerkingen\n- Voor elk foutief getekend of niet-getekend punt 1 scorepunt in\nmindering brengen.\n- De relevante waarden van d mogen met een marge van 1 uur worden\nafgelezen.\nVW-1024-a-c\nVraag Antwoord Scores\nLevensverwachting",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2022-1-q05",
+      "exam_id": "vwo-wiskunde-a-2022-1",
+      "question_number": 5,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Grafiek",
+        "Lineair"
+      ],
+      "group_title": "Levensverwachting",
+      "intro_text": "De levensverwachting is het aantal jaren dat mensen naar verwachting\ngemiddeld zullen leven vanaf hun geboorte. In 2013 was de\nlevensverwachting in Nederland 81,04 jaar. Dat betekent dus dat mensen\ndie in 2013 in Nederland geboren zijn, gemiddeld 81 jaar en 15 dagen oud\nzullen worden.\nIn Nederland stijgt de levensverwachting al geruime tijd. In figuur 1 is de\nontwikkeling van de levensverwachting in Nederland sinds 1950\nweergegeven. Deze figuur staat ook vergroot op de uitwerkbijlage.\nfiguur 1\nIn figuur 1 is te zien dat de levensverwachting vrijwel lineair stijgt.\nVolgens een recente schatting zal in 2099 de levensverwachting van\nNederlanders 90,78 jaar zijn.",
+      "question_text": "Onderzoek met behulp van de figuur op de uitwerkbijlage of deze\nschatting overeenkomt met een schatting die uitgaat van een lineaire\ntoename van de levensverwachting.\nVW-1024-a-o\nUit onderzoek is bekend dat mensen met een hoog inkomen gemiddeld\nlanger leven dan mensen met een laag inkomen. Het is dan ook niet\nverwonderlijk dat de levensverwachting in landen met een hoog\ngemiddeld inkomen per persoon doorgaans hoger is dan in landen met\neen laag gemiddeld inkomen per persoon. In figuur 2 is voor een groot\naantal landen de levensverwachting uitgezet tegen het gemiddelde\ninkomen per persoon. Hierbij stelt iedere stip een land voor. Op de\nhorizontale as staat het gemiddelde inkomen per persoon P (in dollars) en\nop de verticale as de levensverwachting L (in jaren). Alle gegevens gaan\nover 2012.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2022-1/fig-p07-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-a-2022-1/worksheet-q05.png",
+      "rubric": [
+        {
+          "criterion": "Het schatten van de richtingscoëfficiënt van de grafiek door middel van het aflezen van twee punten",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Die richtingscoëfficiënt is 0,15 (of, afhankelijk van de afgelezen punten, een ander getal in het interval  0,13;0,17 ) ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Volgens een lineair model zal de levensverwachting in 2099 81,04 + 86 0,15 × = 93,94 (jaar) zijn",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een passende conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\nof\n- Het schatten van de richtingscoëfficiënt van de grafiek door middel van\nhet aflezen van twee punten 1\n- Die richtingscoëfficiënt is 0,15 (of, afhankelijk van de afgelezen\npunten, een ander getal in het interval  0,13;0,17 )  1\n- De richtingscoëfficiënt volgens de schatting van 2013 tot 2099 is\n90,78 - 81,04\n 0,11 1\n2099 - 2013\n- Een passende conclusie (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2022-1-q06",
+      "exam_id": "vwo-wiskunde-a-2022-1",
+      "question_number": 6,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Grafiek",
+        "Lineair"
+      ],
+      "group_title": "Levensverwachting",
+      "intro_text": "figuur 2\nIn figuur 2 heeft zowel de horizontale als de verticale as een logaritmische\nschaalverdeling. Ook is er een trendlijn toegevoegd die het verband\ntussen gemiddeld inkomen per persoon en levensverwachting benadert.\nMet een gemiddeld inkomen per persoon van $128 722 is Qatar het land\nmet het hoogste gemiddelde inkomen per persoon ter wereld. Toch was\nde levensverwachting daar in 2012 lager dan je volgens de trendlijn mag\nverwachten.",
+      "question_text": "Bereken met behulp van schattingen in de grafiek hoeveel procent lager\ndit is. Geef je antwoord als een geheel getal.\nVW-1024-a-o\nDe trendlijn in figuur 2 is een rechte lijn, dus er bestaat een lineair\nverband tussen log( ) L en log( ) P . Dit verband ziet er als volgt uit:\nlog( ) L = 0,084 log( ) × P + 1,509",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2022-1/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De werkelijke levensverwachting is 78,5 (jaar) en de levensverwachting volgens de trendlijn is 87,5 (jaar)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus de werkelijke levensverwachting is    lager",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 10(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\n87,5 - 78,5 100 %\n87,5\nOpmerking\nDe levensverwachtingen mogen met een marge van 1,5 jaar worden\nafgelezen.\nVW-1024-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2022-1-q07",
+      "exam_id": "vwo-wiskunde-a-2022-1",
+      "question_number": 7,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Formule",
+        "Macht"
+      ],
+      "group_title": "Levensverwachting",
+      "intro_text": "Je kunt deze formule ook schrijven als een machtsverband. Dat verband\nziet er dan als volgt uit:\nL = 32,28 × P 0,084",
+      "question_text": "Laat zien hoe de tweede formule uit de eerste formule is af te leiden.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "( log( ) L = 0,084 log( ) 1,509 × P + geeft) L = 10 0,084 log( ) 1,509 × P +",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "L = 10 0,084 log( ) × P × 10 1,509",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "L = 10 × 10 (of L =  10  × 10 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt: L = 32,28 × P 0,084",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "log( P 0,084 ) 1,509 log( ) P 0,084 1,509\nof\n- ( log( ) L = 0,084 log( ) 1,509 × P + geeft) log  L = log  P 0,084  + 1,509 (1p)\n- log  L = log  P 0,084  + log 10  1,509  (1p)\n- log  L = log  P 0,084 × 10 1,509  (1p)\n- Hieruit volgt: L = 32,28 × P 0,084 (1p)\nOpmerking\nBij beide antwoordalternatieven: als het vierde antwoordelement vermeld is\nzonder voorafgegaan te worden door het tweede én het derde\nantwoordelement (of daarmee gelijkwaardige beweringen), geen scorepunt\nvoor dit vierde antwoordelement toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2022-1-q08",
+      "exam_id": "vwo-wiskunde-a-2022-1",
+      "question_number": 8,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Grafiek tekenen",
+        "Tekenen & Construeren",
+        "Raaklijn & Helling"
+      ],
+      "group_title": "Levensverwachting",
+      "intro_text": "In figuur 2 is duidelijk te zien dat wanneer het gemiddelde inkomen per\npersoon stijgt, de levensverwachting volgens de trendlijn dat ook doet.\nDoor de logaritmische schaal is echter niet te zien of dit een toenemende\nof een afnemende stijging is.",
+      "question_text": "Onderzoek met behulp van de afgeleide van L of er sprake is van\ntoenemende of afnemende stijging.\nVW-1024-a-o",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "L' = 32,28 0,084 × × P - 0,916 ( 2,71... = × P - 0,916 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Als P toeneemt, dan wordt P- 0,916 steeds kleiner",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus L' neemt af",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er is dus sprake van afnemende stijging",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- L' = 32,28 0,084 × × P - 0,916 ( 2,71... = × P - 0,916 ) (1p)\n- Een schets van de grafiek van L' (1p)\n- De grafiek van L' is dalend (1p)\n- Er is dus sprake van afnemende stijging (1p)\nVW-1024-a-c\nVraag Antwoord Scores\nFormule van Camp",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2022-1-q09",
+      "exam_id": "vwo-wiskunde-a-2022-1",
+      "question_number": 9,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Formule"
+      ],
+      "group_title": "Formule van Camp",
+      "intro_text": "Voor een winkelier zijn zowel aan het bestellen van producten als aan het\nin voorraad houden van producten kosten verbonden. Daarom doen\neconomen onderzoek naar een juiste balans tussen het aantal\nbestellingen per jaar en het aantal producten per bestelling.\nVeronderstel dat een winkelier jaarlijks 100 stuks van een bepaald\nproduct verkoopt. Hij wil dat er per jaar in totaal 100 exemplaren besteld\nworden in n even grote bestellingen, bijvoorbeeld 4 bestellingen van elk\n25 stuks.",
+      "question_text": "Bepaal welke andere aantallen bestellingen in deze situatie mogelijk zijn.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "de aantallen 1, 2, 5, 10, 20, 25, 50 en 100",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "de aantallen 1, 2, 5, 10, 20, 25, 50 en 100\nOpmerkingen\n- Bij minder dan 4 juiste aantallen bestellingen, geen scorepunten\ntoekennen.\n- Bij 4 tot 7 juiste aantallen bestellingen, maximaal 1 scorepunt\ntoekennen.\n- Voor elk verkeerd aantal bestellingen, 1 scorepunt in mindering\nbrengen.\n- Het al dan niet vermelden van het aantal bestellingen 4 is niet relevant\nvoor de beoordeling van de vraag.\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 9 moet de tweede opmerking - Bij 4 tot 7 juiste aantallen bestellingen, maximaal 1 scorepunt toekennen. vervangen worden door: - Bij 4 tot en met 7 juiste aantallen bestellingen, maximaal 1 scorepunt toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2022-1-q10",
+      "exam_id": "vwo-wiskunde-a-2022-1",
+      "question_number": 10,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Formule van Camp",
+      "intro_text": "Bij een veel gebruikt algemeen model nemen economen aan dat de\nwinkelier voor elke bestelling en voor elk in voorraad gehouden product\neen vast bedrag rekent. De formule bij dit model is:\nA B ×\nK = + 1 ×× n V (1)\nn 2\nHierin is:\n- K de totale jaarlijkse kosten in euro’s;\n- A het aantal producten dat jaarlijks besteld wordt;\n- B de bestelkosten per bestelling in euro’s;\n- n het aantal producten per bestelling;\n- V de voorraadkosten per product per jaar in euro’s.\nVoor een bepaald product hanteert een winkelier € 8,- bestelkosten per\nbestelling. De voorraadkosten zijn € 0,60 per product per jaar. Per jaar\nverkoopt de winkelier 1000 stuks van dit product en hij wil dus ook dat er\n1000 producten per jaar besteld worden.\nDe winkelier wil dat de totale jaarlijkse kosten maximaal € 110,- zijn.",
+      "question_text": "Bereken welk aantal bestellingen per jaar minimaal mogelijk is.\nVW-1024-a-o\nIn het vervolg van deze opgave gaan we uit van het algemene model\nwaarbij we geen rekening meer houden met het feit dat n eigenlijk een\ngeheel getal moet zijn. Dat n positief moet zijn, blijft wel een eis.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De ongelijkheid 1000 8 ×+ 0,5 ×× n 0,60  110 of de vergelijking n 1000 8 ×+ 0,5 ×× n 0,60 = 110 moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe de (bijbehorende) vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oplossing: (100 en) 266,…",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het aantal producten per bestelling is 250",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (het aantal bestellingen is minimaal 1000",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "n\n250 =) 4",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2022-1-q11",
+      "exam_id": "vwo-wiskunde-a-2022-1",
+      "question_number": 11,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Bewijzen & Afleiden"
+      ],
+      "group_title": "Formule van Camp",
+      "intro_text": "De optimale bestelgrootte is het aantal producten per bestelling waarbij\nde totale jaarlijkse kosten minimaal zijn.\nIn formule (1) zijn A, B en V getallen die bij een bepaald product bekend\nzijn. Daarom kan de optimale bestelgrootte worden berekend door de\nvergelijking d K\nn = 0 op te lossen.\nd\nHieruit volgt de zogeheten formule van Camp:\n2 A B × ×\nn = (2)\nV\nMet deze formule van Camp kun je de optimale bestelgrootte direct\nberekenen als je A, B en V weet.\nLaat zien dat de formule van Camp inderdaad volgt uit d K",
+      "question_text": "n = 0 .\nd",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "=- + V (of een vergelijkbare uitdrukking)",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "n = 0 volgt = V",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt n = (dus n = )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "d K A B × 1\nd n n 2 2\nUit d K A B × 1\nd n 2 2\n2 2 A B × × 2 A B × ×\nV V\nOpmerking\nVoor het eerste antwoordelement mag voor een niet volledig juist antwoord\n1 scorepunt worden toegekend.\nVW-1024-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2022-1-q12",
+      "exam_id": "vwo-wiskunde-a-2022-1",
+      "question_number": 12,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Evenredig"
+      ],
+      "group_title": "Formule van Camp",
+      "intro_text": "Door formule (2) en formule (1) te combineren, kan een uitdrukking\ngevonden worden voor de minimale kosten. Er blijkt dat deze minimale\nkosten evenredig zijn met de wortel uit A B V × × .\nEr geldt dus:\nK = c × A B V × × (3)\nmin\nHierin is c de evenredigheidsconstante.\nDe waarde van c kan onder andere berekend worden door de waarden\nA = 1000, B = 8 en V = 0,60 (zie eerder in deze opgave) te gebruiken. Die\nwaarden moeten dan zowel in formule (3) als in formule (2) ingevuld\nworden. Daarna kan met deze resultaten en gebruikmakend van\nformule (1) de waarde van c berekend worden.",
+      "question_text": "Bereken de waarde van c. Geef je antwoord in twee decimalen.\nVW-1024-a-o\nBloeddruk",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Invullen in (3): K min =× c 1000 8 0,60 ( ×× =× c 4800 = 69,2... × c )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Invullen in (2): n = =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Deze waarde van n invullen in (1) geeft 8 1000 × 1 K = + × 163,2... 0,60 × = 97,9...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Deze K gelijk stellen aan Kmin geeft 97,9... = 69,2... c ×",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: ( c = )1,41",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 1000 8 ( 163,2...) × ×\n0,60\n163,2... 2\nVW-1024-a-c\nVraag Antwoord Scores\nBloeddruk",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2022-1-q13",
+      "exam_id": "vwo-wiskunde-a-2022-1",
+      "question_number": 13,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Formule"
+      ],
+      "group_title": "Formule van Camp",
+      "intro_text": "Het hart pompt bloed door het menselijk lichaam. Als het hart samentrekt,\nwordt bloed in de bloedvaten gepompt, met als gevolg dat deze onder\ndruk komen te staan. Als het hart zich weer ontspant, neemt de druk in de\nbloedvaten weer af.\nDit proces herhaalt zich voortdurend en het aantal keren per minuut dat\ndit gebeurt, noemen we de hartslag. Tijdens dit proces neemt de druk in\nde bloedvaten dus steeds toe en weer af. De hoogste druk wordt de\nbovendruk genoemd en de laagste druk noemt men de onderdruk. Van\neen bepaalde persoon is in figuur 1 de bloeddruk uitgezet tegen de tijd.\nfiguur 1",
+      "question_text": "Bepaal met behulp van figuur 1 de hartslag van deze persoon.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2022-1/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De periode van de grafiek is 0,8 (seconde) (of een andere waarde uit het interval [0,75; 0,85])",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 60 ( )75 (slagen per minuut)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\n0,8 =\nof\n- Er zijn 5 hartslagen in 4 seconden (of een andere waarde uit het\ninterval [3,7; 4,3]) 1\n- Het antwoord: 60 ( 5 )75 (slagen per minuut) (1p)\n4 ×=",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2022-1-q14",
+      "exam_id": "vwo-wiskunde-a-2022-1",
+      "question_number": 14,
+      "subject": "Wiskunde A",
+      "topic": "Veranderingen & Differentiëren",
+      "subtopics": [
+        "Maximum",
+        "Minimum"
+      ],
+      "group_title": "Formule van Camp",
+      "intro_text": "Als model van de bloeddruk wordt vaak een sinusoïde van de vorm\nP = a + b sin( c t × ) gebruikt. Hierin is P de bloeddruk, t de tijd in seconden\nen zijn , a b en c constanten. Deze constanten zijn afhankelijk van de\nhartslag en worden zo gekozen dat maximum en minimum van de\nsinusoïde overeenkomen met bovendruk en onderdruk.\nEen tweede persoon heeft een hartslag van 66 slagen per minuut. Zijn\nbovendruk is 124 en zijn onderdruk is 82.",
+      "question_text": "Stel een formule voor P op van de bloeddruk van deze persoon, horend\nbij het model van de sinusoïde.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "= 103 (dus a = 103 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De amplitude is 124 103 - = 21 (dus b = 21 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De periode is 60 66 seconde",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "c = 2 1  (of c = 6,9... ) dus P = 103 + 21sin(2 1  t ) (of 5 5 P = 103 - 21sin(2 1  t ) )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "De evenwichtsstand is 124 + 82\n2\n5",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2022-1-q15",
+      "exam_id": "vwo-wiskunde-a-2022-1",
+      "question_number": 15,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Formule",
+        "Evenredig"
+      ],
+      "group_title": "Formule van Camp",
+      "intro_text": "De eenheid van bloeddruk is ‘millimeter kwikdruk’, afgekort mmHg. Een\nmodernere maat voor bloeddruk is kilopascal (kPa). Het is vrij eenvoudig\nom mmHg om te rekenen naar kPa. Daarvoor gebruiken we dat het\nverband tussen kPa en mmHg recht evenredig is en dat de gemiddelde\nluchtdruk op aarde gelijk is aan 760 mmHg, maar ook gelijk is aan\n101,325 kPa.\nVW-1024-a-o",
+      "question_text": "Stel een formule op voor het verband tussen K, de bloeddruk in kilopascal\nen H, de bloeddruk in mmHg. Rond daarbij zonodig af op twee decimalen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het verband is recht evenredig, dus de formule is van de vorm K = a H ×",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "1 mmHg komt overeen met 101,325 ( 0,133...) = kPa, dus een mogelijke 760 formule: K = 0,13 H",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\nof\n- Het verband is recht evenredig, dus de formule is van de vorm\nH = a K × 1\n760\n- 1 kPa komt overeen met 101,325 = ( 7,500...) mmHg, dus een mogelijke\nformule: H = 7,50 K 2\nOpmerking\nVoor het tweede antwoordelement van elk van beide antwoordalternatieven\nmogen uitsluitend 0 of 2 scorepunten worden toegekend.\nVW-1024-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2022-1-q16",
+      "exam_id": "vwo-wiskunde-a-2022-1",
+      "question_number": 16,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Functie"
+      ],
+      "group_title": "Formule van Camp",
+      "intro_text": "Bloeddruk meten wordt meestal gedaan met de methode van Riva-Rocci,\ngenoemd naar de Italiaanse uitvinder ervan.\nDie werkt als volgt: met een opblaasbare band om de bovenarm wordt de\npolsslagader afgekneld, zodat er geen bloed meer doorheen stroomt.\nDaarna laat men langzaam de lucht uit de band lopen, totdat er voor het\neerst weer een bloedstroming waarneembaar is. De bijbehorende druk is\nde bovendruk. Daarna laat men de band nog verder leeglopen, totdat de\nbloedstroming niet meer waarneembaar is. De druk die daarbij hoort is de\nonderdruk.\nIn figuur 2 staat een schets die bij deze methode past.\nfiguur 2\nIn figuur 2 gaat de lijn van de bloeddrukmeter precies door twee toppen\nvan de bloeddruk. In werkelijkheid is dit meestal niet zo, omdat het\nverloop van deze lijn afhangt van hoe ver de band opgeblazen wordt en\nhoe snel deze leegloopt. Daarom is een dergelijke bloeddrukmeting nooit\nhelemaal nauwkeurig. Boven- en onderdruk (of eigenlijk benaderingen\ndaarvan) worden gevonden door te bepalen waar de twee grafieken\nelkaar voor het eerst en voor het laatst snijden.\nVan een patiënt kan de bloeddruk benaderd worden met de formule:\nP = 110 + 23sin(2  t ) (met P in mmHg en t in seconden)\nBij een bloeddrukmeting volgens de methode van Riva-Rocci pompt een\nverpleegkundige een bloeddrukmeter op tot een waarde van 170 mmHg.\nDaarna laat hij, vanaf t = 0 , de druk gelijkmatig afnemen met 10 mmHg\nper seconde.",
+      "question_text": "Bereken welke bovendruk en onderdruk de verpleegkundige rapporteert.\nGeef je antwoord in gehele getallen.\nVW-1024-a-o",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2022-1/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De formule voor de bloeddrukmeter is P = 170 10 - t (met P de druk in mmHg en t de tijd in seconden)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het inzicht dat het eerste en het laatste snijpunt van de grafieken van P = 170 10 - t en P = 110 + 23sin(2  t ) gevonden moeten worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe de vergelijking 170 10 - t = 110 + 23sin(2  t ) kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het eerste snijpunt geeft P = 128,5... en het laatste snijpunt geeft P = 91,4...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: bovendruk 129 (mmHg), onderdruk 91 (mmHg)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerkingen\n- Als een kandidaat niet de snijpunten van de twee grafieken berekend\nheeft, maar maximum en minimum van de sinusfunctie bepaald heeft,\nmaximaal 1 scorepunt voor deze vraag toekennen.\n- Als een kandidaat voor het laatste snijpunt de waarde P = 91,5 heeft\nafgelezen en hierdoor op een onderdruk van 92 (mmHG) komt, hiervoor\ngeen scorepunten in mindering brengen.\nVW-1024-a-c\nVraag Antwoord Scores\nSupport",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2022-1-q17",
+      "exam_id": "vwo-wiskunde-a-2022-1",
+      "question_number": 17,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Support",
+      "intro_text": "Softwarebedrijven maken nieuwe software maar moeten ook aandacht\nbesteden aan het geven van support aan hun klanten. Het geven van\ndeze support kost bij veel softwarebedrijven steeds meer tijd. Als een\nsoftwarebedrijf vervolgens geen nieuw personeel wil aannemen, gaat de\ntoenemende tijd die besteed wordt aan support ten koste van de tijd voor\nhet ontwikkelen van nieuwe software.\nBij softwarebedrijf X-tent-O is geconstateerd dat men, als gevolg van deze\ntoenemende vraag naar support, elke maand 3% minder tijd dan in de\nmaand daarvoor besteedt aan het ontwikkelen van nieuwe software. Zie\nde figuur.\nfiguur\nNa twee jaar moet al meer dan de helft van de beschikbare werktijd\nbesteed worden aan support. En na vijf jaar kan nog maar 16% van de\nbeschikbare werktijd aan het ontwikkelen van nieuwe software besteed\nworden.\nAls er door de toename van de support elke maand 3% minder tijd\nbesteed kan worden aan het ontwikkelen van nieuwe software dan in de\nmaand daarvoor, dan kun je het percentage werktijd P dat aan support\nwordt besteed, met de volgende formule berekenen:\nP = 100 ×  1 - 0,97 12 t \nHierin is t de tijd in jaren vanaf de lancering van de nieuwe software.\nVW-1024-a-o\nUit de figuur blijkt dus dat na twee jaar meer dan de helft van de tijd aan\nsupport wordt besteed en dat er na vijf jaar (ongeveer) 16% van de\nbeschikbare werktijd aan nieuwe software besteed wordt.",
+      "question_text": "Bereken met behulp van de formule de procentuele toename van het\npercentage werktijd dat aan support wordt besteed tussen twee en vijf\njaar na de lancering van de nieuwe software. Geef je antwoord in gehele\nprocenten.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Op t = 2 is het percentage 51,8… en op t = 5 is het percentage 83,9…",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "× (=61,8…(%))",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 62(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "De procentuele toename is 83,9... - 51,8... 100(%)\n51,8...",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2022-1-q18",
+      "exam_id": "vwo-wiskunde-a-2022-1",
+      "question_number": 18,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Support",
+      "intro_text": "Veel beginnende softwarebedrijven houden er binnen een paar jaar mee\nop, omdat ze zich verkijken op de tijd die in support moet worden\ngestoken.",
+      "question_text": "Bereken met behulp van de formule hoelang het duurt totdat 90% van het\npercentage werktijd bij X-tent-O aan support wordt besteed. Geef je\nantwoord in hele maanden.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Beschrijven hoe de vergelijking 100 (1 0,97 × - 12 t ) = 90 kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "t = 6,299… (jaar)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (het duurt) 6 jaar en 4 maanden (of 76 (maanden))",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2022-1-q19",
+      "exam_id": "vwo-wiskunde-a-2022-1",
+      "question_number": 19,
+      "subject": "Wiskunde A",
+      "topic": "Veranderingen & Differentiëren",
+      "subtopics": [
+        "Berekenen",
+        "Raaklijn & Helling"
+      ],
+      "group_title": "Support",
+      "intro_text": "Met behulp van de afgeleide van P kan de verandering van het\npercentage dat aan support wordt besteed, worden bepaald. Die afgeleide\nis van de vorm P' = k × 0,97 12 t . Afgerond op één decimaal geldt: k = 36,6 .",
+      "question_text": "Bereken k met behulp van differentiëren. Geef je antwoord in twee\ndecimalen.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "P = (100 (1 0,97 × - 12 t ) )100 100 0,97 = - × 12 t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "P' = - 100 0,97 × 12 t × 12 ln(0,97) ×",
+          "points": 3,
+          "notes": null
+        },
+        {
+          "criterion": "k =  - 100 12 ln(0,97) × ×   36,55",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\nd P d(1 0,97 - 12 t )\n- = 100 × (1p)\nd t d t\n- P' = - 100 0,97 × 12 t × 12 ln(0,97) × (3p)\n- k =  - 100 12 ln(0,97) × ×   36,55 (1p)\nOpmerking\nElk van de factoren - 100 0,97 × 12 t , 12 en ln(0,97) in het tweede score-\nelement is, bij elk van beide antwoordalternatieven, voldoende voor\n1 scorepunt.\nVW-1024-a-c\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2022-1-q20",
+      "exam_id": "vwo-wiskunde-a-2022-1",
+      "question_number": 20,
+      "subject": "Wiskunde A",
+      "topic": "Veranderingen & Differentiëren",
+      "subtopics": [
+        "Grafiek tekenen",
+        "Verklaren & Uitleggen",
+        "Tekenen & Construeren",
+        "Raaklijn & Helling"
+      ],
+      "group_title": "Support",
+      "intro_text": "Het percentage werktijd dat aan support wordt besteed heeft, zoals ook in\nde figuur te zien is, een grenswaarde (van 100%). Dat percentage stijgt\nafnemend naar die grenswaarde.",
+      "question_text": "Beredeneer aan de hand van de afgeleide van P dat het percentage\nwerktijd dat aan support wordt besteed inderdaad steeds minder sterk\ntoeneemt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De afgeleide van P is positief, dus P stijgt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor toenemende t daalt 0,97 12 t (dus P neemt steeds minder sterk toe)",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Een schets van de afgeleide van P (1p)\n- De grafiek van de afgeleide ligt overal boven de horizontale as dus P\nneemt toe 1\n- De grafiek van de afgeleide is dalend (dus P neemt steeds minder sterk\ntoe) 1\nOpmerking\nBij het eerste antwoordalternatief mogen voor het tweede antwoordelement\nuitsluitend 0 of 2 scorepunten worden toegekend.\nVW-1024-a-c\nVraag Antwoord Scores\nSjinkie",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2022-1-q21",
+      "exam_id": "vwo-wiskunde-a-2022-1",
+      "question_number": 21,
+      "subject": "Wiskunde A",
+      "topic": "Veranderingen & Differentiëren",
+      "subtopics": [
+        "Maximum"
+      ],
+      "group_title": "Sjinkie",
+      "intro_text": "Begin 2015 werd Sjinkie Knegt\nin Dordrecht voor de tweede maal\nin zijn carrière Europees\nkampioen shorttrack. Zo’n\nkampioenschap bestaat uit het\nschaatsen van de vier afstanden\n500 m, 1000 m, 1500 m en\n3000 m. Per afstand kun je\npunten verdienen. Degene met\nde meeste punten na vier\nafstanden is de winnaar.\nDe beste acht deelnemers per afstand krijgen punten volgens de\nonderstaande tabel:\nplaats punten plaats punten\n1 34 5 5\n2 21 6 3\n3 13 7 2\n4 8 8 1\nDeelnemers die op plaats 9 of lager eindigen, krijgen voor die afstand\ngeen punten.\nIn werkelijkheid kunnen er op sommige afstanden extra punten worden\nbehaald in tussensprints. Deze laten we voor deze opgave buiten\nbeschouwing.\nTijdens het toernooi werd Sjinkie eerste op de 500 meter en op de\n1000 meter, tweede op de 1500 meter en vierde op de 3000 meter. Hij\nbehaalde daarmee 34 + 34 + 21 + 8 = 97 punten.\nSjinkie’s classificering is niet de enige manier om 97 punten te behalen.\nHij had bijvoorbeeld ook eerste kunnen worden op de 500 en op de\n1500 meter, tweede op de 3000 meter en vierde op de 1000 meter.\nJe kunt, na een toernooi met vier afstanden, ook eindigen met een totaal\nvan 55 punten. Dan ben je waarschijnlijk geen kampioen, maar dan heb je\nmisschien wel een keer een afstand gewonnen en een keer een tweede\nplaats gehaald. Het aantal van 55 punten is echter op veel meer manieren\nte behalen.",
+      "question_text": "Onderzoek op hoeveel manieren je op de vier afstanden een totaal van\n55 punten kunt behalen.",
+      "max_points": 8,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2022-1/fig-p16-03.png",
+        "/exam-assets/vwo-wiskunde-a-2022-1/fig-p16-01.png",
+        "/exam-assets/vwo-wiskunde-a-2022-1/fig-p16-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het vinden van de 7 juiste classificaties (zonder de afstanden te benoemen) (zie onderstaand schema)",
+          "points": 4,
+          "notes": null
+        },
+        {
+          "criterion": "Het inzicht dat elke classificatie (zie bovenstaand schema) op verschillende manieren verdeeld kan worden over de vier afstanden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Bovenstaande mogelijkheden 2 en 3 kunnen elk op 4! = 24 manieren verdeeld worden over de vier afstanden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Bovenstaande mogelijkheden 1, 4, 5, 6 en 7 kunnen elk op 4 3 ×= 12 manieren verdeeld worden over de vier afstanden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In totaal 2 24 × +× 5 12 = 108 manieren",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\nmogelijkheid afstand 1 afstand 2 afstand 3 afstand 4\n1 1e (34) 2e (21) geen punten geen punten\n2 1e (34) 3e (13) 4e (8) geen punten\n3 1e (34) 3e (13) 5e (5) 6e (3)\n4 1e (34) 4e (8) 4e (8) 5e (5)\n5 2e (21) 2e (21) 3e (13) geen punten\n6 2e (21) 2e (21) 4e (8) 5e (5)\n7 2e (21) 3e (13) 3e (13) 4e (8)\nOpmerking\nVoor elke vergeten of verkeerde classificatie (zie eerste antwoordelement)\n1 scorepunt in mindering brengen, met een maximum van 4 scorepunten.\nVW-1024-a-c",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q9: bij vraag 9 moet de tweede opmerking - Bij 4 tot 7 juiste aantallen bestellingen, maximaal 1 scorepunt toekennen. vervangen worden door: - B"
+  ]
+}

@@ -1,0 +1,945 @@
+{
+  "id": "vwo-wiskunde-c-2017-1",
+  "subject": "Wiskunde C",
+  "year": 2017,
+  "period": 1,
+  "title": "VWO Wiskunde C 2017 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 0.7,
+  "max_points": 77,
+  "source_url": "https://archief28.sitearchief.nl/archives/sitearchief/20230828000000/https://www.examenblad.nl/examen/wiskunde-c-vwo/2017/vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-c-2017-1-q01",
+      "exam_id": "vwo-wiskunde-c-2017-1",
+      "question_number": 1,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Berekenen",
+        "Geldig"
+      ],
+      "group_title": "De formule van Riegel en kilometertijden",
+      "intro_text": "De marathonloper Pete Riegel ontwikkelde een eenvoudige formule om te\nvoorspellen welke tijd een hardloper nodig zou hebben om een bepaalde\nafstand af te leggen, op basis van zijn tijden op eerder gelopen afstanden.\nDie formule luidt als volgt:\n1,07\n d \nT = T ⋅ 2 \n2 1 d\n 1 \n1T is de tijd, uitgedrukt in seconden, die gelopen is op de afstand 1d en 2T\nis de voorspelde tijd in seconden op de afstand d . De formule is geldig\n2\nvoor afstanden vanaf 1500 meter tot en met 42 195 meter, de marathon.\nDe formule is onafhankelijk van de gebruikte eenheden, dus 1d en d\n2\nmogen bijvoorbeeld allebei in km worden ingevuld of allebei in m.\nHarald loopt de 1500 meter in 4 minuten en 52 seconden.",
+      "question_text": "Bereken in minuten en seconden Haralds te verwachten tijd op de\n10 000 meter.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "4 minuten en 52 seconden komt overeen met 292 seconden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "T 2 = 292 ⋅   ≈ 2223 (seconden) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dat is 37 minuten en 3 seconden",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "10000 1,07\n \n 1500 ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2017-1-q02",
+      "exam_id": "vwo-wiskunde-c-2017-1",
+      "question_number": 2,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Gemiddelde",
+        "Procent"
+      ],
+      "group_title": "De formule van Riegel en kilometertijden",
+      "intro_text": "Het ligt voor de hand dat de gemiddelde snelheid lager wordt als de te\nlopen afstand groter wordt. Olaf loopt de 3000 meter in 8 minuten en\n29 seconden. Dat is 509 seconden.",
+      "question_text": "Bereken met behulp van het bovenstaande en de formule van Riegel met\nhoeveel procent de gemiddelde snelheid van Olaf afneemt als de te lopen\nafstand verdubbelt.\nEen andere maat voor de snelheid is de kilometertijd K, het aantal\nseconden dat een loper gemiddeld per kilometer nodig heeft. In\nformulevorm:\nT\nK =\nd\nHierbij is T de totale tijd in seconden en d de afstand in kilometers.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "d 1 = 3000 (m) en 1 T = 509 (s) en d 2 = 6000 (m) invullen in de formule 6000 1,07   geeft: T 2 = 509 ⋅   ( 1068,61) ≈ (s)",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "De gemiddelde snelheden zijn: 3000 ( 5,894) ≈ (m/s) en 509 6000 ( 5,615) (m/s)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "5,615 ( 0,953)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (een afname van) 5(%) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": " 3000 \n1068,61 ≈\n5,894 ≈\nOpmerking\nAls een kandidaat heeft gerekend met 1069 seconden, hiervoor geen\nscorepunten in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2017-1-q03",
+      "exam_id": "vwo-wiskunde-c-2017-1",
+      "question_number": 3,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Grafiek"
+      ],
+      "group_title": "De formule van Riegel en kilometertijden",
+      "intro_text": "In de figuur hieronder zijn de kilometertijden weergegeven van de\nwereldrecords hardlopen zoals ze waren in november 2013.\nfiguur\n190\nkm-tijd\nin sec\n170\n150\n130\n0 10 20 30 40 50\nafstand in km\nDe formule van de hier getekende grafiek die zo goed mogelijk bij de\nverschillende punten past, is van de vorm K = a d ⋅ 0,07 . Hierbij is K de\nkilometertijd in seconden en d de afstand in kilometers.\nHet wereldrecord op de 1,5 km (1500 meter) is precies 3 minuten en\n26 seconden1). Het bijbehorende punt ligt op de grafiek. Op basis hiervan\nkan berekend worden dat a ongeveer 133 is.",
+      "question_text": "Bereken de waarde van a in twee decimalen nauwkeurig.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2017-1/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "T = 206 en d = 1,5",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( K = ) =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( K = ) a ⋅ 1,5 =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "a in twee decimalen: 133,49",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "T 206\nd 1,5\n0,07 206\n1,5\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2017-1-q04",
+      "exam_id": "vwo-wiskunde-c-2017-1",
+      "question_number": 4,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Grafiek"
+      ],
+      "group_title": "De formule van Riegel en kilometertijden",
+      "intro_text": "De kilometertijd van het wereldrecord op de 30 km ligt boven de kromme.",
+      "question_text": "Bereken hoeveel procent de kilometertijd op deze afstand hoger is dan de\nformule voorspelt.\nnoot 1 Dit record geldt sinds 1998. In deze opgave gaan we ervan uit dat dit record nog\nsteeds geldt.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2017-1/fig-p05-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Volgens de grafiek is de kilometertijd 175 (seconden)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De kilometertijd bij 30 km is volgens de formule: 133 30 ⋅ 0,07 ≈ 169 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "⋅",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 4(%) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "175 169 100% −\n169\nOpmerkingen\n− Voor het aflezen van de kilometertijd uit de grafiek geldt een marge van\n1 seconde.\n− Als een kandidaat de bij de vorige vraag berekende waarde van a\ngebruikt, hiervoor geen scorepunten in mindering brengen.\n− Als een kandidaat de voorspelde kilometertijd van 168 of 169 heeft\nafgelezen uit de grafiek, hiervoor geen scorepunten in mindering\nbrengen.\nVraag Antwoord Scores\nDe sociale ladder",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2017-1-q05",
+      "exam_id": "vwo-wiskunde-c-2017-1",
+      "question_number": 5,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Grafiek aflezen",
+        "Berekenen",
+        "Argumentatie & Redeneren",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "De sociale ladder",
+      "intro_text": "In het najaar van 2012 publiceerde NRC Handelsblad een artikel over de\ninkomensverdeling in de Verenigde Staten.\nIn dit artikel wordt een model beschreven waarin per inkomensklasse\naangegeven wordt hoe groot de kans is dat je, als je geboren bent in een\ngezin in die inkomensklasse, zelf terechtkomt in een bepaalde\ninkomensklasse. Zie onderstaande figuur. Er worden vijf even grote\ninkomensklassen onderscheiden. Dit model gebruiken we in de rest van\nde opgave.\nfiguur\nINDELING INKOMENSGROEPEN VAN DE OUDERS\nlaagste hoogste\n20% 20% 20% 20% 20% 20% 20% 20% 20% 20%\nkansen van kinderen\n4% 4%\n9% 9% 14% 14%\n19% 19%\n24% 24%\n17% 17%\n20% 20%\n40% 40%\n24% 24%\n24% 24%\n18% 18%\n27% 27%\n23% 23%\n23% 23%\n23% 23%\n24% 24%\n19% 19%\n20% 20%\n20% 20% 10% 10%\n43% 43% 25% 25% 14% 14% 9% 9% 8% 8%\nJe kunt bijvoorbeeld aflezen dat van de kinderen met ouders in de laagste\ninkomensklasse 4% in de hoogste inkomensklasse terecht zal komen.\nDus: als je in de laagste inkomensklasse geboren wordt, heb je 4% kans\nom zelf in de hoogste inkomensklasse terecht te komen.\nDe bewering \"Amerikanen zitten vast op de sociale ladder\" die in het\nartikel gedaan wordt, wekt de suggestie dat de kans heel groot is dat\niemand in dezelfde inkomensklasse terechtkomt als zijn ouders.",
+      "question_text": "Bereken hoeveel procent van de mensen in de VS volgens de figuur in\ndezelfde inkomensklasse als hun ouders zal komen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Van de laagste inkomensklasse zal 43% van de kinderen in de laagste klasse blijven, dat is 8,6% van alle inwoners",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Zo ook voor de overige klassen: 4,8%; 4,6%; 4,8% en 8%",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 31(%) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Alle inkomensklassen zijn even groot, dus de percentages mogen\ngemiddeld worden 1\nDat gemiddelde is 43 + 24 + 23 + 24 + 40\n- 1 (1p)\n5\n- Het antwoord: 31(%) (of nauwkeuriger) (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2017-1-q06",
+      "exam_id": "vwo-wiskunde-c-2017-1",
+      "question_number": 6,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "De sociale ladder",
+      "intro_text": "Iemand die in de laagste inkomensklasse geboren is, heeft (zie figuur)\neen kans van 0,57 om zelf in een hogere inkomensklasse terecht te\nkomen. We kijken nu naar een groep van 200 mensen die allemaal in de\nlaagste inkomensklasse geboren zijn.",
+      "question_text": "Bereken de kans dat meer dan de helft van deze mensen in een hogere\ninkomensklasse terechtkomt.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het aantal personen (X) dat in een hogere inkomensklasse terechtkomt, is binomiaal verdeeld met n = 200 en p = 0,57",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "P(X ≥ 101 ) = 1 – P(X ≤ 100)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze kans berekend kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord 0,97 (of 97%) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2017-1-q07",
+      "exam_id": "vwo-wiskunde-c-2017-1",
+      "question_number": 7,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "De sociale ladder",
+      "intro_text": "De kans dat iemand die in de laagste inkomensklasse geboren is, in de\nhoogste of één na hoogste inkomensklasse komt, is veel kleiner dan 0,57.",
+      "question_text": "Bereken de kans dat van 3 willekeurig gekozen Amerikanen die in de\nlaagste inkomensklasse geboren zijn, er 1 in de hoogste en 2 in de één\nna hoogste inkomensklasse terechtkomen. Geef je antwoord in drie\ndecimalen nauwkeurig.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Aflezen van de kansen 0,04 en 0,09",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De kans dat van 3 mensen de 1e in de hoogste inkomensklasse komt en de 2e en 3e in de één na hoogste is 0,04 0,09 ⋅ 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 0,001",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Het aantal mogelijke volgordes is 3 \n 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2017-1-q08",
+      "exam_id": "vwo-wiskunde-c-2017-1",
+      "question_number": 8,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Bewijzen & Afleiden",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "De sociale ladder",
+      "intro_text": "In het krantenartikel stond bij de figuur rechtsonder naast de 8%:\n\"8% kans dat je in de hoogste inkomensklasse geboren wordt en in de\nlaagste inkomensklasse terechtkomt.\" Volgens Nico is die tekst niet juist:\nde kans dat een willekeurig iemand in de VS in de hoogste\ninkomensklasse geboren wordt en later in de laagste inkomensklasse\nterechtkomt, is niet 8%.",
+      "question_text": "Laat zien dat Nico gelijk heeft door te berekenen hoe groot deze kans dan\nwel is.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De kans dat je in de hoogste inkomensklasse geboren wordt, is 20% (of 0,2)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De kans dat je in de hoogste inkomensklasse geboren wordt en in de laagste inkomensklasse terechtkomt, is 0,20 0,08 ⋅ = 0,016 (of 1,6%) (en dit is ongelijk aan 8%, dus Nico heeft gelijk)",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores\nZonnepanelen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2017-1-q09",
+      "exam_id": "vwo-wiskunde-c-2017-1",
+      "question_number": 9,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Bewijzen & Afleiden",
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "Zonnepanelen1)",
+      "intro_text": "Veel mensen denken erover om zonnepanelen aan te schaffen. Bedrijven\nspelen daarop in en geven daar allerlei informatie over op hun websites.\nOp een dergelijke website tref je de volgende tekst aan:\nOmdat de elektriciteitsprijs voortdurend stijgt, kan investeren in\nzonnepanelen interessant zijn. Laten we om te beginnen eens uitgaan van\neen stijging van de elektriciteitsprijs van 5% per jaar. Verder gaan we uit\nvan een zonnepanelen-installatie met een opbrengst van 1750 kWh\n(kilowattuur) elektriciteit per jaar en een aanschafprijs van € 2995.\nOp de website wordt uitgegaan van een zonnepanelen-installatie met een\naanschafprijs van € 2995 en een opbrengst van 1750 kWh elektriciteit per\njaar. Om de opbrengst in euro's te berekenen, wordt op diezelfde website\ngerekend met de prijs die de eigenaar van de zonnepanelen zou moeten\nbetalen als hij de elektriciteit van een elektriciteitsbedrijf zou moeten\nkopen. Er is gerekend met een prijs van € 0,225 per kWh elektriciteit voor\nhet eerste jaar na aanschaf van de zonnepanelen en een jaarlijkse\ntoename van de elektriciteitsprijs van 5%.\nVoor de jaarlijkse opbrengst Z in euro's van de zonnepanelen in jaar t\ngeldt nu de formule Z 393,75 1,05t − 1 . Hierbij is t de tijd in jaren met\n= ⋅\nt = 0 op het moment van aanschaf van de zonnepanelen.",
+      "question_text": "Leg uit hoe je deze formule kunt afleiden uit de gegevens.\nnoot 1 Deze gehele opgave is gebaseerd op gegevens zoals die in 2013 bekend waren.\nOm de jaarlijkse stijging van de elektriciteitsprijs van 5% te onderbouwen\ngeeft de website elektriciteitsprijzen uit het verleden. Zo was in 1999 de\nprijs € 0,11 per kWh en in 2011 al € 0,22 per kWh. Als je aanneemt dat de\nelektriciteitsprijs in deze periode exponentieel gegroeid is, kom je echter\nniet op een (afgerond) jaarlijks groeipercentage van 5.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2017-1/fig-p08-01.png",
+        "/exam-assets/vwo-wiskunde-c-2017-1/fig-p08-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Bij een stijging (van de elektriciteitsprijs) van 5% hoort een groeifactor van 1,05",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De opbrengst in jaar 1 is 1750 0,225 ⋅ = 393,75 (euro)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Omdat de opbrengst in jaar 1 (en niet in jaar 0) 393,75 (euro) is, moet in de exponent t − worden gebruikt 1",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Bij een stijging (van de elektriciteitsprijs) van 5% hoort een groeifactor\nvan 1,05 1\n- Omdat de prijs in jaar 1 (en niet jaar 0) 0,225 (euro) is, is de prijs in\njaar t 0,225 1,05t− ⋅ 1 (euro) 1\n- De opbrengst in jaar t is dan 1750 0,225 1,05 ⋅ ⋅ t − 1 = 393,75 1,05 ⋅ t − 1 (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2017-1-q10",
+      "exam_id": "vwo-wiskunde-c-2017-1",
+      "question_number": 10,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen",
+        "Groeipercentage"
+      ],
+      "group_title": "Zonnepanelen1)",
+      "intro_text": null,
+      "question_text": "Bereken het jaarlijks groeipercentage voor de periode 1999-2011. Rond je\nantwoord af op één decimaal.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De groeifactor per jaar is  ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "  ≈ 1,059 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit komt overeen met een groeipercentage van 5,9 (%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "1\n 0,22  12\n 0,11 \n1\n 0,22  12\n 0,11 ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2017-1-q11",
+      "exam_id": "vwo-wiskunde-c-2017-1",
+      "question_number": 11,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Zonnepanelen1)",
+      "intro_text": "Omdat het percentage waarmee de elektriciteitsprijs verandert, niet\nsteeds hetzelfde is, staat er op de website een tool waarmee je dit\npercentage kunt wijzigen. Bij een lagere stijging van de elektriciteitsprijs\nzal de opbrengst in euro's per jaar van de zonnepanelen-installatie ook\nlager zijn.",
+      "question_text": "Bereken met welk percentage per jaar de elektriciteitsprijs minstens moet\ntoenemen om in jaar 20 een opbrengst van de zonnepanelen-installatie\nvan € 500 of meer te krijgen. Geef je antwoord in één decimaal\nnauwkeurig.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "393,75 ⋅ g 19 = 500",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "g ≈ 1,0127 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 1,3(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls een kandidaat dezelfde fout maakt als bij vraag 9 en als gevolg daarvan\ng 20 gebruikt, hiervoor bij deze vraag geen scorepunten in mindering\nbrengen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2017-1-q12",
+      "exam_id": "vwo-wiskunde-c-2017-1",
+      "question_number": 12,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Tabel"
+      ],
+      "group_title": "verwachte elektriciteitsopbrengst (kWh per jaar) 1667 2500 3750",
+      "intro_text": "De overheidssubsidie2) van 15% van de aanschafprijs is nog niet verwerkt\nin de prijzen in de tabel. De overheidssubsidie bedraagt maximaal € 650.\nDe terugverdientijd is de periode die het duurt tot het aankoopbedrag\nvan het systeem is terugverdiend via besparing op de elektriciteitskosten.\nIn het begin van 2013 schafte iemand het systeem van 12 zonnepanelen\naan met overheidssubsidie.",
+      "question_text": "Bereken, uitgaande van de verwachte elektriciteitsopbrengst, in welk jaar\nhet aankoopbedrag volledig is terugverdiend.\nnoot 2 In 2013 werd er door de overheid subsidie verstrekt bij het aanschaffen van\nzonnepanelen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2017-1/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De opbrengst per jaar is 0,225 2500 ⋅ = 562,50 (euro)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "6299 0,15 ⋅ = 944,85 ; dit is meer dan 650 (euro) dus 650 (euro) subsidie",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het aankoopbedrag is 6299 − 650 = 5649 (euro)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De terugverdientijd is 5649 10,04 (jaar) dus in 2023 is het volledig 562,50 ≈ terugverdiend",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls een kandidaat als antwoord geeft ‘in het elfde jaar’, hiervoor geen\nscorepunten in mindering brengen.\nVraag Antwoord Scores\nSeine",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2017-1-q13",
+      "exam_id": "vwo-wiskunde-c-2017-1",
+      "question_number": 13,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Seine",
+      "intro_text": "In figuur 1 zie je het kunstwerk 'Seine' van Ellsworth Kelly, waarin de\nschittering op het water van de rivier de Seine verbeeld is door middel van\nzwarte en witte vakjes die allemaal even groot zijn.\nfiguur 1\nHet paneel is ingedeeld in 83 (verticale) kolommen en 41 (horizontale)\nrijen. De meest linkse kolom is helemaal wit. In de kolom direct rechts\ndaarvan bevindt zich 1 zwart vakje, de kolom daarnaast bevat één zwart\nvakje meer, enzovoort, totdat in de middelste kolom alle 41 vakjes zwart\nzijn. Er is maar één kolom met allemaal zwarte vakjes. Daarna bevat elke\nvolgende kolom steeds één zwart vakje minder.\nOm te berekenen hoeveel zwarte figuur 2\nvakjes er in totaal zijn, kun je in\ngedachten alle zwarte vakjes in de\nkolommen naar beneden schuiven.\nZie figuur 2.\nIn een dergelijke figuur kun je het\ntotale aantal zwarte vakjes\nbijvoorbeeld berekenen door de\nfiguur op te delen in rechthoeken. In figuur 3 is in een figuur van slechts\n9 vakjes breed en 4 vakjes hoog een rechthoek van 5 bij 4 getekend\nwaarvan precies de helft van de vakjes donker is.\nfiguur 3",
+      "question_text": "Bereken het totale aantal zwarte vakjes in het kunstwerk 'Seine'.\nKelly heeft de plaats van de zwarte vakjes in een kolom bepaald door\nmiddel van een kansproces: voor elke kolom werd geloot uit de 41 vakjes.\nBij deze procedure zijn er zeer veel verschillende eindresultaten mogelijk.\nZelfs voor een 'kunstwerk' bestaande uit 9 kolommen en 4 rijen, dus met\nde afmetingen van figuur 3, zijn er al veel verschillende mogelijkheden\nvoor de plaats van de donkere vakjes.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2017-1/fig-p10-03.png",
+        "/exam-assets/vwo-wiskunde-c-2017-1/fig-p10-01.png",
+        "/exam-assets/vwo-wiskunde-c-2017-1/fig-p10-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Kolom 1 tot en met 42 vormen een rechthoek waarin precies de helft van de vakjes zwart is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het aantal zwarte vakjes in deze rechthoek is 1 2 (42 41) ⋅ = 861",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Kolom 42 tot en met 83 vormen ook een rechthoek waarin precies de helft van de vakjes zwart is, maar in totaal is dan kolom 42 dubbel geteld",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het totale aantal zwarte vakjes is 861 861 41 + − = 1681",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\nof\n- In figuur 2 vormen de zwarte vakjes in kolom 43 tot en met 82 een\ngeheel dat precies dezelfde vorm heeft als de witte vakjes in kolom 2\ntot en met 41 1\n- Als je deze witte vakjes omruilt met de zwarte vakjes van kolom 43 tot\nen met 82, krijg je als eindresultaat een vierkant van 41 bij 41 zwarte\nvakjes 2\n- Het totale aantal zwarte vakjes is 41 2 = 1681 (1p)\nof\n- De eerste 41 kolommen geven 0 1 + + 2 + +⋅⋅⋅+ 3 40 (1p)\n- Dat is opgeteld 820 (1p)\n- Dat tweemaal, dus 2 820 ⋅ = 1640 (1p)\n- De middelste kolom van 41 hierbij optellen geeft 1681 zwarte vakjes (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2017-1-q14",
+      "exam_id": "vwo-wiskunde-c-2017-1",
+      "question_number": 14,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Seine",
+      "intro_text": null,
+      "question_text": "Bereken hoeveel verschillende 'kunstwerken' bestaande uit 9 kolommen\nen 4 rijen met deze procedure te maken zijn.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voor de 1e kolom is er 1 mogelijkheid",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": " ) mogelijkheden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In totaal zijn er 1 4 ⋅⋅  ⋅ ⋅ ⋅ ⋅ ⋅⋅ 4 1 (of  2 3 4 3 2  4 4 4 4 4 ⋅  ⋅ ⋅ ⋅ ⋅ 4 ) mogelijkheden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dat levert 9216 (mogelijkheden)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voor de 2e kolom zijn er 4 (of 4 \n 1\n 4 4 4 4 4\n 2 3 3 2\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2017-1-q15",
+      "exam_id": "vwo-wiskunde-c-2017-1",
+      "question_number": 15,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Seine",
+      "intro_text": "We kijken nu weer naar het kunstwerk 'Seine' van Kelly. Aan de linkerkant\nzie je dat één zwart vakje uit de 5e kolom (met 4 zwarte vakjes) aan ligt\ntegen een zwart vakje van de 6e kolom die hier rechts naast ligt, met\nandere woorden een zwart vakje als horizontale buur heeft.\nNeem nu eens aan dat de 4 zwarte vakjes in de 5e kolom al getekend zijn\nen de 5 zwarte vakjes in de 6e kolom nog niet. De 5 zwarte vakjes worden\nnu willekeurig ergens in de 6e kolom geplaatst.",
+      "question_text": "Bereken de kans dat precies één van die 5 zwarte vakjes tegen een zwart\nvakje uit de vorige kolom aan komt te liggen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het gaat hier om een vaasmodel zonder terugleggen met 41 knikkers: 4 zwarte en 37 witte",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "P de 1e knikker is zwart en de volgende 4 zijn wit = ( ) 4 ⋅ 37 ⋅ 36 ⋅ 35 ⋅ 37 ( 0,0705) 34 ≈",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er zijn in totaal 5 mogelijke volgordes dus P(in 5 maal pakken precies 1 zwarte) = 5 P de 1e knikker is zwart en de volgende 4 zijn wit ⋅ ( )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde kans is 0,35 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "41 40 39 38\nof\n- Het gaat hier om een vaasmodel zonder terugleggen met 41 knikkers:\n4 zwarte en 37 witte 1\n 4 37 \n ⋅ \n 1 4 \n- P(in 5 maal pakken precies 1 zwarte) = (2p)\n 41 \n \n 5 \n- De gevraagde kans is 0,35 (of nauwkeuriger) (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2017-1-q16",
+      "exam_id": "vwo-wiskunde-c-2017-1",
+      "question_number": 16,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Formule"
+      ],
+      "group_title": "Seine",
+      "intro_text": "Rechthoeken waarvan de zijden een gulden-snede-verhouding hebben,\nworden vaak mooi gevonden. In figuur 4 zie je een rechthoek met korte\nzijde k en lange zijde l.\nVoor een rechthoek met een figuur 4\ngulden-snede-verhouding geldt altijd het\nvolgende: de verhouding van de korte zijde k tot\nde lange zijde l is gelijk aan de verhouding van\nk\nde lange zijde tot de korte en de lange zijde\nsamen. In formulevorm: k l : = l : ( k + l ) .\nHet kunstwerk 'Seine' heeft als afmetingen l\n41,9 cm bij 114,9 cm. Kelly heeft de zwarte en witte vakjes waaruit 'Seine'\nis opgebouwd niet vierkant maar rechthoekig gemaakt. In de volgende\nvraag gaat het erom of de afmetingen van zo'n vakje voldoen aan de\ngulden-snede-verhouding.",
+      "question_text": "Onderzoek of zo'n vakje van het kunstwerk 'Seine' een\ngulden-snede-verhouding heeft.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2017-1/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De korte zijde van een rechthoekje in ‘Seine’ is 41,9 1,0 (cm) (of 41 ≈ nauwkeuriger) en de lange zijde is 114,9 ≈ 1,4 (cm) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De verhouding k l = : 1:1,4 ( 0,7) ≈",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De verhouding :( l k + l ) = 1,4: 2,4 ( 0,6) ≈",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Deze verhoudingen zijn niet gelijk",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een vakje heeft dus niet de gulden-snede-verhouding",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\n83\nVraag Antwoord Scores\nInternationaal rekenonderzoek",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2017-1-q17",
+      "exam_id": "vwo-wiskunde-c-2017-1",
+      "question_number": 17,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Berekenen",
+        "Conclusie"
+      ],
+      "group_title": "Internationaal rekenonderzoek",
+      "intro_text": "Sinds 1995 vindt er elke vier jaar een internationaal reken- en\nwiskundeonderzoek plaats onder leerlingen uit groep 6 van de\nbasisschool. Dit onderzoek heet TIMSS. De gemiddelde score van alle\ndeelnemende landen in 1995 is op 500 gesteld. Leerlingen krijgen een\ngeheel getal als score. De gemiddelde scores van elk land worden ook\nafgerond op gehele waarden.\nNederland had in 1995 een score van 549, in 2003 een score van 540 en\nin 2007 een score van 535. Het lijkt erop dat de Nederlandse scores in\ndeze periode lineair gedaald zijn. Neem eens aan dat deze daling\ninderdaad lineair is en zich na 2007 zo zou voortzetten. Neem bovendien\naan dat het TIMSS-rekenonderzoek na 2007 elke vier jaar plaatsvindt.",
+      "question_text": "Bereken in welk jaar de Nederlandse score bij het onderzoek dan voor het\neerst beneden de 500 zou liggen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De score daalt met 14 in 12 jaar, dus met 4 2 (of 4,7) scorepunt per 3 4 jaar",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor een daling van 35 scorepunten is nodig = 7,5 (perioden van 4 2 3 4 jaar)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er zijn dus 8 perioden van 4 jaar nodig",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus (in het jaar) 2039 (zou de score dan voor het eerst lager dan 500 zijn)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "35\nOpmerkingen\n− Als een kandidaat rekent met een scoredaling van 5 punten per 4 jaar\nop basis van de gegevens van 2003 en 2007 met als conclusie: in 2039\nvoor het eerst lager dan 500, hiervoor geen scorepunten in mindering\nbrengen.\n− Als een kandidaat met een jaarlijkse daling gerekend heeft leidend tot\nhet antwoord 2037 of 2038, maximaal 3 scorepunten toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2017-1-q18",
+      "exam_id": "vwo-wiskunde-c-2017-1",
+      "question_number": 18,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Internationaal rekenonderzoek",
+      "intro_text": "De VS hadden in 2011 een score van 541. We gaan ervan uit dat de\ngemiddelde score van alle leerlingen die in de VS meededen 541 is.\nNeem aan dat de score van de leerlingen in de VS in 2011 bij benadering\nnormaal verdeeld is met een standaardafwijking van 76.",
+      "question_text": "Bereken hoeveel procent van de leerlingen die in de VS in 2011 aan het\nonderzoek meededen een score van 550 of hoger had.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "P( X ≥ 549,5 µ = 541; σ = 76) moet berekend worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze kans berekend kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 46(%) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls een kandidaat geen gebruik maakt van de continuïteitscorrectie, ten\nhoogste 2 scorepunten voor deze vraag toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2017-1-q19",
+      "exam_id": "vwo-wiskunde-c-2017-1",
+      "question_number": 19,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Grafiek aflezen",
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Internationaal rekenonderzoek",
+      "intro_text": "Neem aan dat de score van de leerlingen in België in 2011 bij benadering\nnormaal verdeeld was met een gemiddelde van 549 en dat 75% van de\nleerlingen die in België aan het onderzoek meededen, een score had van\n590 of lager.",
+      "question_text": "Bereken met behulp van deze gegevens de standaardafwijking van de\nscores in België in 2011.\nIn onderstaande tabel zijn de percentielscores voor het onderzoek in\n2011 weergegeven voor Nederland, Engeland en Duitsland. Een\npercentielscore is een score waar een bepaald percentage van de\nwaarnemingen op of onder zit: als in Nederland 10% van de leerlingen\n470 punten of lager heeft, noemen we deze score 470 het 10e percentiel.\nZo kun je bijvoorbeeld ook in de tabel aflezen dat 25% van de\nNederlandse leerlingen die deelnamen aan het onderzoek een score van\n505 of lager had.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vergelijking P( X < 590,5 µ = 549; σ = ?) = 0,75 moet opgelost worden",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking opgelost kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: σ ≈ 62 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls een kandidaat ook bij deze vraag (in lijn met zijn aanpak bij de vorige\nvraag) geen gebruik maakt van de continuïteitscorrectie, hiervoor geen\nscorepunten in mindering brengen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2017-1-q20",
+      "exam_id": "vwo-wiskunde-c-2017-1",
+      "question_number": 20,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Duitsland 420 446 488 530 570 606 626",
+      "intro_text": "De Nederlandse scoreverdeling is niet precies symmetrisch. Toch is de\nnormale verdeling een redelijke benadering.\nOm de verdeling van de resultaten in de verschillende landen te\nvergelijken, wordt in het TIMSS-rapport onder andere gekeken naar het\npercentage leerlingen in een land dat een score van 475 of meer haalt.",
+      "question_text": "Laat met behulp van het normaal waarschijnlijkheidspapier op de\nuitwerkbijlage zien dat de scores in Nederland in 2011 bij benadering\nnormaal verdeeld zijn en maak met behulp van die uitwerkbijlage een\nschatting van het percentage Nederlandse leerlingen in 2011 dat een\nscore van meer dan 475 heeft.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2017-1/fig-p13-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2017-1/worksheet-q20.png",
+      "rubric": [
+        {
+          "criterion": "Het uitzetten van de punten (449, 5), (470, 10), (505, 25), (543, 50), (577, 75), (605, 90) en (623, 95) op normaal waarschijnlijkheidspapier",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "De punten liggen vrijwel op een rechte lijn, dus de scores zijn (bij benadering) normaal verdeeld",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Met behulp van de getekende lijn aflezen dat 11% een score van 475 of minder heeft",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus 89% heeft een score van meer dan 475",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerkingen\n− Voor het aflezen van het percentage geldt een marge van 2%.\n− Als een kandidaat de punten (449,5; 5), (470,5; 10), (505,5; 25),\n(543,5; 50), (577,5; 75), (605,5; 90) en (623,5; 95) uitzet, hiervoor\ngeen scorepunten in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf: parsed (582 chars)"
+  ]
+}

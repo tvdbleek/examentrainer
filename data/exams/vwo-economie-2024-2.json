@@ -1,0 +1,1106 @@
+{
+  "id": "vwo-economie-2024-2",
+  "subject": "Economie",
+  "year": 2024,
+  "period": 2,
+  "title": "VWO Economie 2024 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 1.7,
+  "max_points": 59,
+  "source_url": "https://www.examenblad.nl/2024/vwo/vakken/maatschappijvakken/economie-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-economie-2024-2-q01",
+      "exam_id": "vwo-economie-2024-2",
+      "question_number": 1,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Vraag"
+      ],
+      "group_title": "Opgave 1  Duopolis",
+      "intro_text": "In het afgelegen stadje Duopolis zijn twee supermarkten gevestigd:\nLucrum en Civitas. Beiden verkopen hun boodschappen alleen door\nmiddel van boodschappenpakketten. De twee bedrijven bieden allebei\nidentieke boodschappenpakketten aan. Lucrum streeft naar maximale\nwinst. Civitas hanteert als bedrijfsdoel een sociale norm: ten minste 80%\nvan de huishoudens moet hun boodschappen doen in Duopolis, zodat\nmensen niet ver hoeven te reizen. Ze bieden elk het aantal pakketten aan\nzodat zij aan hun bedrijfsdoel voldoen. Marktonderzoek heeft het\nvolgende model opgeleverd:\naantal huishoudens 30.000\nvraag naar boodschappen Qv = 30.000 – 100P\nomzet Lucrum TOLucrum = P x qLucrum\nomzet Civitas TOCivitas = P x qCivitas\nafzet boodschappen Duopolis Qv = qLucrum + qCivitas\nkosten Lucrum TKLucrum = 30qLucrum + 100.000\nkosten Civitas TKCivitas = 30qCivitas + 100.000\n- Qv = wekelijkse afzet boodschappenpakketten in Duopolis;\n- P = prijs van een boodschappenpakket in euro’s;\n- Huishoudens kopen 0 of 1 pakket per week;\n- De betalingsbereidheid van een huishouden is afhankelijk van het\ninkomen.",
+      "question_text": "Bereken de prijs van een boodschappenpakket als Civitas monopolist is\nen de sociale norm hanteert.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2024-2/fig-p02-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste berekening is:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\n(Als Civitas monopolist is, wil ze 80% van de huishoudens bedienen.)\nQv = 80% van 30.000 = 24.000\n24.000 = 30.000 – 100P  P = € 60",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2024-2-q02",
+      "exam_id": "vwo-economie-2024-2",
+      "question_number": 2,
+      "subject": "Economie",
+      "topic": "Speltheorie & Onderhandelen",
+      "subtopics": [
+        "Berekenen",
+        "Bewijzen & Afleiden",
+        "Complexe Getallen & Matrices"
+      ],
+      "group_title": "Opgave 1  Duopolis",
+      "intro_text": "De manager van Lucrum maakt een analyse op basis van matrix 1.\nMatrix 1 Winsten Lucrum en Civitas (x € 1.000) in een herhaald spel\nqCivitas = 12.000 qCivitas = 15.000 qCivitas = 18.000\nqLucrum = 6.000 440 ; 980 260 ; 800 80 ; 440\nqLucrum = 10.000 400 ; 500 100 ; 200 -200 ; -280\nqLucrum = 12.000 260 ; 260 -100 ; -100 -460 ; -640",
+      "question_text": "Toon met een berekening aan dat de winst van Lucrum in de cel\nlinksboven € 440.000 bedraagt.\nIn de uitgangssituatie (nog voor het onderzoek) bieden zowel Lucrum als\nCivitas 12.000 boodschappenpakketten aan. De manager van Lucrum\nconcludeert: “Als we op basis van de matrix onze dominante strategie\nvolgen, zijn we vanwege de sociale norm van Civitas, op termijn slechter\naf dan in de uitgangssituatie.”",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2024-2/fig-p02-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De totale productie (Q) is 6.000 + 12.000 = 18.000. De marktprijs is daarmee: 18.000 = 30.000 – 100P (100P = 12.000 ) P = € 120.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "TOLucrum = € 120 x 6.000 = € 720.000 TKLucrum = € 30 x 6.000 + 100.000 = € 280.000 TWLucrum = € 720.000 – € 280.000 = € 440.000",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2024-2-q03",
+      "exam_id": "vwo-economie-2024-2",
+      "question_number": 3,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Argumentatie & Redeneren",
+        "Vraag"
+      ],
+      "group_title": "Opgave 1  Duopolis",
+      "intro_text": null,
+      "question_text": "Leg de conclusie van de manager van Lucrum uit.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De dominante strategie van Lucrum is om de productie te verlagen tot 6.000 producten (want 440 > 400 > 260; 260 > 100 > -100 en 80 > -200 > -460).",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Civitas zal streven naar minimaal (80% van 30.000 =) 24.000 pakketten en zal daardoor (in de volgende week) het aanbod verhogen naar 18.000.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De winst van Lucrum daalt daardoor naar € 80.000 per week, dus zijn ze slechter af dan met een winst van € 260.000.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2024-2-q04",
+      "exam_id": "vwo-economie-2024-2",
+      "question_number": 4,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [],
+      "group_title": "Opgave 1  Duopolis",
+      "intro_text": "De directeur van Civitas wil prijsdiscriminatie toepassen voor mensen met\neen betalingsbereidheid onder de huidige verkoopprijs. De gemeente kan\nde huishoudens opdelen in vijf even grote inkomensgroepen, en geeft per\nweek een kortingscode op naam aan uitsluitend de armste groep.",
+      "question_text": "Beargumenteer of het plan van de directeur voldoet aan de twee\nvoorwaarden van prijsdiscriminatie.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "een uitleg dat er wordt voldaan aan het scheiden van deelmarkten.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "een uitleg of er wordt voldaan aan het vermijden van onderlinge doorverkoop.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord bevat:\nEen voorbeeld van een juist antwoord is:\nof\n- Door de kortingscode op naam te verschaffen, worden deelmarkten\nonderscheiden. 1\n- Een boodschappenpakket wordt na aankoop niet doorverkocht, omdat\nhuishoudens hiervan afhankelijk zijn en elders niet / lastig aan\nboodschappen kunnen komen. 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2024-2-q05",
+      "exam_id": "vwo-economie-2024-2",
+      "question_number": 5,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Vraag",
+        "Subsidie"
+      ],
+      "group_title": "Opgave 1  Duopolis",
+      "intro_text": "Civitas denkt alle huishoudens te kunnen voorzien van boodschappen, als\ner een subsidie komt vanuit de gemeente. Civitas overweegt om een van\nde drie prijsvoorstellen te doen. Deze zijn weergegeven in spelboom 1.\nDe gemeente kan met Civitas een deal sluiten of zelf de\nvoedselvoorziening regelen voor de armste groep. In alle voorstellen heeft\niedereen te eten. De gemeente streeft naar zo laag mogelijke kosten, en\nCivitas wil ook winst maken.\nSpelboom 1 Winsten Civitas en kosten van de gemeente\ndeal sluiten\ngemeente\nzelf regelen\nmarktprijs\ndeal sluiten\nkleine marge\nCivitas gemeente\nzelf regelen\nkostprijs\ndeal sluiten\ngemeente\nzelf regelen\nToelichting: alle prijzen van Civitas zijn inclusief een (eventuele) subsidie.",
+      "question_text": "Leg uit welke uitkomst tot stand zal komen. Noem daarbij getallen uit de\nspelboom.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2024-2/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Bij de marktprijs zal de gemeente het zelf regelen, want € 150.000 < € 180.000. Bij een kleine marge en de kostprijs zal de gemeente de deal accepteren, want € 135.000 < € 150.000 en € 90.000 < € 150.000.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Civitas heeft dus de keuze tussen € 0 winst bij de marktprijs, € 45.000 bij een kleine marge en € 0 bij aanbieden tegen kostprijs. De uitkomst is: kleine marge, deal sluiten / € 45.000 ; € 135.000.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nof\nCivitas krijgt bij de marktprijs een winst van € 0 omdat de gemeente het\nzelf zal regelen, want € 150.000 < € 180.000. Bij de kleine marge krijgt\nCivitas € 45.000, want voor de gemeente is € 135.000 < € 150.000. Bij de\nkostprijs krijgt Civitas € 0, dus is het voor Civitas het voordeligst om een\nkleine marge te rekenen. De uitkomst is: kleine marge, deal sluiten /\n€ 45.000 ; € 135.000.\nVraag Antwoord Scores\nOpgave 2 Schuiven met schuld",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2024-2-q06",
+      "exam_id": "vwo-economie-2024-2",
+      "question_number": 6,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Berekenen",
+        "Conjunctuur",
+        "Werkloosheid"
+      ],
+      "group_title": "Opgave 2  Schuiven met schuld",
+      "intro_text": "Anderland heeft alleen een handelsrelatie met het buurland, Betaland.\nAnderland verkeert in 2018 in een laagconjunctuur onder invloed van de\nsterk inzakkende economie van Betaland. De overheid van Anderland wil\nde conjuncturele werkloosheid verminderen en overweegt stimulerend\nbegrotingsbeleid. Een econoom gebruikt figuur 1 om de effectiviteit van\nhet overheidsbeleid te onderzoeken. Anderland heeft een progressief\nbelastingstelsel. De aanname is dat hogere inkomens gemiddeld een\nlagere marginale consumptiequote hebben dan lagere inkomens.\nFiguur 1 Economische kringloop Anderland 2018\nLegenda:\nY = arbeidsinkomen I = investeringen\nB = belastingen M = import\nC = consumptie S = besparingen\nE = export\nO = totale overheidsuitgaven aan gezinshuishoudens en producenten\nHet overheidstekort van Anderland mag maximaal 3% van het bbp\nbedragen.",
+      "question_text": "Bereken of het overheidssaldo aan deze eis voldoet.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2024-2/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het overheidstekort is (B – O) = 100 – 40 – 80 = -20. Het inkomen is C + B + S = 110 + 100 + 110 = 320.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het overheidstekort als percentage van het bbp = (-20 / 320) x 100% = 6,25%. Het overheidssaldo voldoet niet aan de eis (van maximaal 3%).",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2024-2-q07",
+      "exam_id": "vwo-economie-2024-2",
+      "question_number": 7,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Vraag"
+      ],
+      "group_title": "Opgave 2  Schuiven met schuld",
+      "intro_text": null,
+      "question_text": "Leg uit dat bij progressieve inkomstenbelastingen de effectieve vraag in\neen economische neergang minder hard daalt dan bij proportionele\ninkomstenbelastingen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Door het progressieve belastingstelsel zal een daling van het bbp leiden tot een relatief minder sterke daling van het (totale) besteedbaar inkomen,",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "waardoor consumptie / bestedingen relatief minder daalt/dalen (en daarmee dus de geaggregeerde vraag).",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2024-2-q08",
+      "exam_id": "vwo-economie-2024-2",
+      "question_number": 8,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Binas / Gegevens opzoeken",
+        "Werkloosheid"
+      ],
+      "group_title": "Opgave 2  Schuiven met schuld",
+      "intro_text": "De econoom stelt: “Vanwege de open aard van de economie zal\nstimulerend begrotingsbeleid een beperkt effect hebben op de afname\nvan de werkloosheid.”",
+      "question_text": "Leg de stelling van de econoom uit.\nDe econoom gebruikt tabel 1 om de toekomstige effecten van het beleid\nvan de overheid van Anderland te analyseren. De econoom neemt aan\ndat de overheid in 2020 en 2021 geen aanvullende anticyclische\nmaatregelen neemt.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Stimulerend begrotingsbeleid leidt tot meer bestedingen en tot meer inkomen. Hierdoor zal de import toenemen, waardoor bestedingen weglekken naar Betaland (importlek).",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit leidt tot een beperktere stijging van de productie en van de vraag naar arbeid. Hierdoor zal de werkloosheid (in Anderland) beperkt afnemen.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2024-2-q09",
+      "exam_id": "vwo-economie-2024-2",
+      "question_number": 9,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Berekenen",
+        "Binas / Gegevens opzoeken"
+      ],
+      "group_title": "Opgave 2  Schuiven met schuld",
+      "intro_text": "Tabel 1 Nominale groei bbp en ontwikkeling staatsschuldquote\njaartal nominale groei bbp in staatsschuldquote in %\n% (t.o.v. vorig jaar)\n2016 0,3 55\n2017 2,2 52\n2018 0,2 53\n2019 2,0 50\n2020 -4,0 60\n2021 -5,0 70",
+      "question_text": "Bereken aan de hand van tabel 1 de procentuele toename van de\nnominale waarde van de staatsschuld tussen 2019 en 2021. Neem 2019\nals basisjaar.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2024-2/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "een berekening van het indexcijfer van het bbp in 2021.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "een berekening van de indexcijfers van de staatsschuld in 2019 en 2021 en de procentuele toename van de staatsschuld in die periode.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord bevat:\nEen voorbeeld van een juiste berekening is:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2024-2-q10",
+      "exam_id": "vwo-economie-2024-2",
+      "question_number": 10,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Argumentatie & Redeneren",
+        "Werkloosheid",
+        "Staatsschuld"
+      ],
+      "group_title": "Opgave 2  Schuiven met schuld",
+      "intro_text": "De econoom beweert: “Anticyclisch begrotingsbeleid leidt tot een\nstaatsschuld en gegeven de doelstelling van de overheid zullen de lasten\ndaarvan bij de toekomstige belastingbetalers terechtkomen.”",
+      "question_text": "Leg de bewering van de econoom uit.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juist antwoord is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nDe overheid heeft als doelstelling om de conjuncturele werkloosheid te\nverminderen. Bij anticyclisch begrotingsbeleid zullen de overheidsuitgaven\ntoenemen, waardoor er een tekort ontstaat. Het verminderen van het\noverheidstekort zal leiden tot bezuinigingen / belastingverhogingen,\nwaardoor de werkloosheid zal toenemen. De overheid zal dan de\nstaatsschuld laten oplopen en de aflossingen / rentebetalingen\ndoorschuiven naar een toekomstige generatie.\nOpgave 3 Beleidsdilemma",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2024-2-q11",
+      "exam_id": "vwo-economie-2024-2",
+      "question_number": 11,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Conjunctuur",
+        "Werkloosheid"
+      ],
+      "group_title": "Opgave 3  Beleidsdilemma",
+      "intro_text": "De economie van de eurozone is vanuit een situatie met een output gap\nvan nul (Y0=Y*) terechtgekomen in een laagconjunctuur (Y1). Een\neconoom gebruikt het IS-MB-GA-model om de regeringsleiders van de\neurozone van economisch advies te voorzien. De econoom gaat ervan uit\ndat de landen naast een gezamenlijk monetair beleid ook een gezamenlijk\nbegrotingsbeleid gaan voeren.\nFiguur 1 Het IS-MB-GA-model van de eurozone in een laagconjunctuur",
+      "question_text": "Geef een verklaring dat er in de uitgangssituatie (Y0) sprake is van\nnatuurlijke werkloosheid.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juist antwoord is:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nNatuurlijke werkloosheid kan ontstaan omdat er te weinig arbeidsplaatsen\nin de economie zijn / vanwege te grote macht van vakbonden / een\nminimumloon / naar het buitenland verplaatste arbeid.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2024-2-q12",
+      "exam_id": "vwo-economie-2024-2",
+      "question_number": 12,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Conjunctuur"
+      ],
+      "group_title": "Opgave 3  Beleidsdilemma",
+      "intro_text": "Door de laagconjunctuur verschuift de IS-curve van IS0 naar IS1.",
+      "question_text": "Leg uit dat de laagconjunctuur leidt tot een lagere inflatie en een lagere\nproductie.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Door de laagconjunctuur ontstaat er een lager inkomen en dus een negatieve output gap. Omdat de (geaggregeerde) vraag lager is dan het (geaggregeerde) aanbod, zal de inflatie dalen.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Omdat de inflatie lager is dan de verwachte inflatie, stijgen de reële productiekosten en zullen bedrijven hun productie verlagen.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2024-2-q13",
+      "exam_id": "vwo-economie-2024-2",
+      "question_number": 13,
+      "subject": "Economie",
+      "topic": "Internationale Handel & Wisselkoersen",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Eurozone"
+      ],
+      "group_title": "Opgave 3  Beleidsdilemma",
+      "intro_text": "De regeringsleiders van de eurozone komen in crisisberaad bij elkaar om\neen gezamenlijk begrotingsbeleid te voeren. Een regeringsleider behoort\ntot de klassieke economen en beweert: “De productie zal niet reageren op\nstimulerend begrotingsbeleid. Er moet een curve in het IS-MB-GA-model\nanders worden getekend om dit duidelijk te maken.”",
+      "question_text": "Geef aan welke curve anders had moeten worden getekend en leg uit hoe\ndeze curve zal verlopen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Als de productie niet reageert op (stimulerend) begrotingsbeleid zal de GA-curve anders verlopen.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De GA-curve zal verticaal verlopen, omdat er bij toenemende bestedingen een perfecte prijsaanpassing is (en er dus geen effect is op Y).",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2024-2-q14",
+      "exam_id": "vwo-economie-2024-2",
+      "question_number": 14,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Vraag"
+      ],
+      "group_title": "Opgave 3  Beleidsdilemma",
+      "intro_text": "De gemiddelde staatsschuldquote van de eurozone is nu 84%. Beleggers\nschatten het risico van beleggen in staatsobligaties hoog in. De\nregeringsleiders stellen: “Door deze inschatting zal het voeren van\nstimulerend begrotingsbeleid niet haalbaar zijn.”",
+      "question_text": "Leg de stelling van de regeringsleiders uit.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Door het voeren van stimulerend begrotingsbeleid zullen de staatsschulden oplopen, waardoor het risico op wanbetaling toeneemt. Beleggers zullen een hogere rente op staatsobligaties eisen.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Als landen hierdoor hogere rentelasten krijgen (die ze mogelijk niet kunnen betalen), zullen de overheidsuitgaven moeten verminderen, waardoor stimulerend beleid niet haalbaar is.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2024-2-q15",
+      "exam_id": "vwo-economie-2024-2",
+      "question_number": 15,
+      "subject": "Economie",
+      "topic": "Geld, Banken & Inflatie",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Inflatie",
+        "Rente"
+      ],
+      "group_title": "Opgave 3  Beleidsdilemma",
+      "intro_text": "De econoom laat met het IS-MB-GA-model zien dat de inflatie en de rente\nzullen veranderen over de tijd, zodat er weer een output gap van nul\nontstaat. Neem aan dat de centrale bank de nominale rente zo aanpast\ndat de reële rente (r) stapsgewijs met 1 procentpunt daalt. De centrale\nbank en de overheid voeren geen stimulerend beleid.",
+      "question_text": "Geef de aanpassing van de economie weer over de tijd. Doe het als volgt:\n- Teken in de uitwerkbijlage de verschuivingen van de relevante curven\ntot en met het moment dat de output gap weer nul wordt.\n- Vul in de tabel in de uitwerkbijlage de reële rente (r) en de inflatie (π)\nin bij een output gap van nul.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "GA1 en MB1 zijn correct getekend. (De GA-curve verschuift met het verschil tussen de inflatieverwachting (5%) en de inflatie (4%). De MB- curve verschuift met 1 procentpunt).",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "GA2 en MB2 zijn correct getekend. (De GA-curve verschuift met het verschil tussen de inflatieverwachting (4%) en de inflatie (3,4%). De MB-curve verschuift met 1 procentpunt).",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het correct aangeven van r = 2% en π≈3,4% bij Y0.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nVoor het toekennen van het derde scorepunt geldt dat de inflatie boven de\n3,1% en onder de 3,7% moet zijn geschat .\nVraag Antwoord Scores\nOpgave 4 Stikstofheffing",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2024-2-q16",
+      "exam_id": "vwo-economie-2024-2",
+      "question_number": 16,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Ecologie & Kringlopen"
+      ],
+      "group_title": "Opgave 4  Stikstofheffing",
+      "intro_text": "De overheid wil in de periode tot 2030 de binnenlandse uitstoot van\nstikstof door producenten beperken via een heffing, onder andere voor de\nvervuilende staalindustrie. Econoom Piethaan analyseert de effecten van\neen eventuele stikstofheffing.",
+      "question_text": "Geef een verklaring dat een stikstofheffing via de producenten kan leiden\ntot een afname van de stikstofuitstoot door producenten.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juist antwoord zijn:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- Producenten kunnen, om de heffing te voorkomen, investeren in\nschonere technieken, waardoor de stikstofuitstoot daalt.\n- Producenten kunnen een deel van de heffing afwentelen op de\nconsumenten, waardoor de vraag daalt en dus de productie daalt.\nHierdoor daalt de stikstofuitstoot.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2024-2-q17",
+      "exam_id": "vwo-economie-2024-2",
+      "question_number": 17,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Ecologie & Kringlopen"
+      ],
+      "group_title": "Opgave 4  Stikstofheffing",
+      "intro_text": "Op de binnenlandse staalmarkt concurreert de enige binnenlandse\nstaalproducent, Archy, met buitenlandse producenten. De\nstaalverwerkende industrie is de vrager op de binnenlandse staalmarkt.\nPiethaan onderzoekt met behulp van de Armington-elasticiteit de\ngevolgen van een stikstofheffing op de afzet van Archy.\nprocentuele verandering importvolume\nArmington-elasticiteit = procentuele verandering prijs binnenlands product",
+      "question_text": "Leg uit dat een grotere Armington-elasticiteit leidt tot een hogere\nbinnenlandse effectiviteit van de stikstofheffing.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2024-2/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "een juiste uitleg via de Armington-elasticiteit dat er substitutie plaatsvindt.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "een juiste uitleg dat de stikstofheffing leidt tot hogere binnenlandse prijzen en dat de productie afneemt, waardoor de heffing effectiever is.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord in relatie tot de context bevat:\nEen voorbeeld van een juist antwoord is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2024-2-q18",
+      "exam_id": "vwo-economie-2024-2",
+      "question_number": 18,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Bewijzen & Afleiden",
+        "Ecologie & Kringlopen"
+      ],
+      "group_title": "Opgave 4  Stikstofheffing",
+      "intro_text": "De staalverwerkende industrie vraagt om 9 miljoen ton staal. Archy levert\nin de uitgangssituatie 7,333 miljoen ton staal. De rest wordt geïmporteerd.\nNa invoering van de stikstofheffing blijft de totale binnenlandse vraag naar\nstaal 9 miljoen ton.\nFiguur 1 Opbrengsten en kosten Archy\nArchy streeft naar maximale totale winst.\nVoor Archy geldt in de uitgangssituatie:\nGO = –60Q + 980\nMK1 = 100\nEen stikstofheffing zal leiden tot een stijging van de marginale kosten met\n40%.",
+      "question_text": "Toon met een berekening aan dat de binnenlandse prijs van Archy na de\nstikstofheffing € 560 per ton is.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De marginale kosten (MK1 = 100) stijgen met 40% naar 140 (= MK2). GO = –60Q + 980 TO = (GO x Q) = –60Q² + 980Q MO = –120Q + 980",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "MO = MK2  –120Q + 980 = 140  Q = 7 miljoen ton GO = –60 x 7 + 980 = € 560 per ton.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2024-2-q19",
+      "exam_id": "vwo-economie-2024-2",
+      "question_number": 19,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Ecologie & Kringlopen"
+      ],
+      "group_title": "Opgave 4  Stikstofheffing",
+      "intro_text": "Gebruik figuur 1, de tekst boven figuur 1 en de formule van de Armington-\nelasticiteit.",
+      "question_text": "Bereken de hoogte van de Armington-elasticiteit.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "een berekening van de procentuele verandering van de binnenlandse prijs en de procentuele verandering van de geïmporteerde hoeveelheid staal.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "een berekening van de Armington-elasticiteit.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord bevat:\nEen voorbeeld van een juiste berekening is:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2024-2-q20",
+      "exam_id": "vwo-economie-2024-2",
+      "question_number": 20,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Tekenen & Construeren",
+        "Verklaren & Uitleggen",
+        "Ecologie & Kringlopen"
+      ],
+      "group_title": "Opgave 4  Stikstofheffing",
+      "intro_text": "Piethaan: “Een stikstofheffing zal effect hebben op het\nproducentensurplus van de binnenlandse staalmarkt, waardoor de\ndoelmatigheid van de staalmarkt verder zal afnemen. Onze buurlanden\nhebben echter minder milieuregels, waardoor de mondiale\nmaatschappelijke kosten juist kunnen toenemen.”",
+      "question_text": "Analyseer het effect van de stikstofheffing op het producentensurplus in\nde binnenlandse staalmarkt. Doe het als volgt:\n- Arceer in de figuur in de uitwerkbijlage de veranderingen van het\nproducentensurplus als gevolg van de stikstofheffing.\n- Geef een verklaring voor de daling van het producentensurplus.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "drie arceringen van de veranderingen van het producentensurplus.",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "een verklaring van de totale verandering van het producentensurplus.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord bevat:\nEen voorbeeld van juiste arcering is:\nindien drie arceringen juist 2\nindien twee arceringen juist 1\nindien een of geen arceringen juist 0\nEen voorbeeld van een juiste verklaring is: 1\nHet producentensurplus daalt (per saldo), omdat de productie daalt en de\nmarginale kosten (als gevolg van de heffing) meer stijgen (+40) dan de\nverkoopprijs (+20).",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2024-2-q21",
+      "exam_id": "vwo-economie-2024-2",
+      "question_number": 21,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Ecologie & Kringlopen"
+      ],
+      "group_title": "Opgave 4  Stikstofheffing",
+      "intro_text": null,
+      "question_text": "Leg uit dat de mondiale maatschappelijke kosten door de stikstofheffing\nkunnen stijgen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Door de stikstofheffing zal (een deel van) de productie verplaatst worden naar de buurlanden (de binnenlandse vraag blijft gelijk) en daar zal de vervuiling per saldo juist toenemen (omdat er minder milieuregels zijn).",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De toenemende vervuiling komt ten laste van alle landen, omdat de vervuiling niet wordt doorberekend in de prijs van geïmporteerd staal. Hierdoor zullen de mondiale maatschappelijke kosten stijgen.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nVraag Antwoord Scores\nOpgave 5 Cyberrisicoverzekering",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2024-2-q22",
+      "exam_id": "vwo-economie-2024-2",
+      "question_number": 22,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Binas / Gegevens opzoeken",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Opgave 5  Cyberrisicoverzekering",
+      "intro_text": "De laatste jaren worden steeds meer ondernemingen getroffen door\nhackers. Een onderneming ervaart dan financiële schade, bijvoorbeeld als\nde toegang tot de webshop is geblokkeerd. Een verzekeraar biedt per\n1-1-2023 een cyberrisicoverzekering aan die alle financiële schade als\ngevolg van een hack dekt. Ook biedt de verzekering juridische hulp aan\nen zullen cyberspecialisten de hack verhelpen. De verzekering wordt\naangeboden aan zelfstandige ondernemers zonder personeel (zzp’ers) en\noverige ondernemingen (zie tabel 1).\nTabel 1 Financiële gegevens verzekeraar in 2023\nzzp’ers overige\nondernemingen\naantal ondernemingen 3.500 500\ngemiddelde schade bij een € 250.000 € 1.250.000\nhack\nkans op een hack 0,05 0,02\nadministratiekosten per € 100 € 200\nverzekerde (variabele kosten)\ntotale constante kosten per € 280.000 € 200.000\nklantengroep",
+      "question_text": "Bij welke van de twee klantengroepen is het risico voor de verzekeraar\nhet hoogst? Verklaar je antwoord.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2024-2/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juist antwoord zijn:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n- Het risico (verwachte schadekosten) is bij overige ondernemingen het\nhoogst, omdat deze kosten bij deze bedrijven 5x zo hoog zijn en de\nkans op een hack maar 2,5x zo klein is vergeleken met de zzp’ers.\n- Het risico bij zzp’ers is 250.000 x 0,05 = € 12.500. Het risico bij overige\nondernemingen is 1.250.000 x 0,02 = € 25.000. Het risico is het hoogst\nbij overige ondernemingen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2024-2-q23",
+      "exam_id": "vwo-economie-2024-2",
+      "question_number": 23,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Opgave 5  Cyberrisicoverzekering",
+      "intro_text": "Een expert stelt: “Bij werknemers in loondienst is de kans op een hack\nvanwege onvoorzichtig handelen groter dan bij zzp’ers. Dat komt doordat\ner bij overige ondernemingen sprake is van een principaal-agentprobleem\nen bij zzp’ers niet.”",
+      "question_text": "Leg uit dat er bij overige ondernemingen sprake is van een principaal-\nagentprobleem en bij zzp’ers niet.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er is sprake van een principaal-agentprobleem bij overige ondernemingen, omdat de agent (de werknemer) moet handelen in het belang van de principaal (de werkgever). Er is sprake van tegengestelde belangen: bij een hack draagt de werknemer in loondienst niet het risico van de hack / de werknemer loopt geen risico op inkomstenderving (maar de principaal).",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er is sprake van asymmetrische informatie, omdat de werkgever niet kan controleren of de werknemers de voorschriften volgen / serieus nemen.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Bij zzp’ers is er geen principaal-agentprobleem, omdat zzp’ers zowel principaal als agent zijn (bij nalatig handelen door de zzp’er draagt de zzp’er ook de gevolgen van een lager inkomen).",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2024-2-q24",
+      "exam_id": "vwo-economie-2024-2",
+      "question_number": 24,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Verzekering",
+        "Premie"
+      ],
+      "group_title": "Opgave 5  Cyberrisicoverzekering",
+      "intro_text": "De verzekeraar stelt bij het aanbieden van de cyberrisicoverzekering een\naantal preventie-eisen, waaronder het zorgen voor up-to-date\nbeveiligingssoftware. Als ondernemingen daar niet aan voldoen, krijgen\nze maar de helft van de schade uitgekeerd.",
+      "question_text": "Leg uit dat de preventie-eisen het risico op averechtse selectie\nverminderen.\nDe verzekeraar wil een zo laag mogelijke premie hanteren. Daarom\noverweegt de verzekeraar per 1-1-2024 een eigen risico van € 50.000\nvoor zzp’ers en € 250.000 voor overige ondernemingen in te voeren.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Door de preventie-eisen zullen slechte risico’s (bedrijven zonder beveiligd systeem) een lagere schade-uitkering krijgen. Hierdoor dalen de kosten van de verzekeraar.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Daarmee kan de premie voor de verzekerde dalen, waardoor goede risico’s kunnen besluiten om (toch) te verzekeren. Hierdoor daalt het risico op averechtse selectie.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2024-2-q25",
+      "exam_id": "vwo-economie-2024-2",
+      "question_number": 25,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Verzekering",
+        "Eigen risico"
+      ],
+      "group_title": "Opgave 5  Cyberrisicoverzekering",
+      "intro_text": null,
+      "question_text": "Leg uit dat een eigen risico leidt tot zowel een verschuiving van de\nvraaglijn als een verschuiving langs de vraaglijn van de\ncyberrisicoverzekering.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een eigen risico leidt tot een lagere vraag naar verzekeringen (bij elke premie) omdat de uitbetaling bij schade lager wordt en het dus minder rendeert om de verzekering af te sluiten. Hierdoor verschuift de vraaglijn van verzekeringen naar links.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Door het eigen risico zal de premie verlaagd kunnen worden. Een lagere prijs betekent een hoger gevraagd aantal verzekeringen (dit is een verschuiving langs de vraaglijn).",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2024-2-q26",
+      "exam_id": "vwo-economie-2024-2",
+      "question_number": 26,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Berekenen",
+        "Binas / Gegevens opzoeken"
+      ],
+      "group_title": "Opgave 5  Cyberrisicoverzekering",
+      "intro_text": "De verzekeraar ziet een winstmogelijkheid bij de genoemde eigen risico’s\nen stelt de jaarlijkse premie vast op € 10.500 voor zzp’ers en\n€ 20.500 voor overige ondernemingen. De expert van de verzekeraar\nneemt aan dat de gegevens in tabel 1 niet veranderen.",
+      "question_text": "Bereken de hoogte van de winst.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Zzp’ers: de gemiddelde schade per hack (voor de verzekeraar na het invoeren van een eigen risico) is 250.000 – 50.000 = 200.000. Overige ondernemingen: de gemiddelde schade per hack is 1.250.000 – 250.000 = 1.000.000.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Totale kosten = totale schadekosten + totale administratiekosten + totale constante kosten TK = 3.500 x (200.000 x 0,05) + 500 x (1.000.000 x 0,02) + (3.500 x 100 + 500 x 200) + 280.000 + 200.000 = € 45.930.000.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Totale omzet = premie x afzet TO = 10.500 x 3.500 + 20.500 x 500 = € 47.000.000 TW = TO – TK = € 47.000.000 – € 45.930.000 = € 1.070.000.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\nOpgave 6 Trilemma",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2024-2-q27",
+      "exam_id": "vwo-economie-2024-2",
+      "question_number": 27,
+      "subject": "Economie",
+      "topic": "Geld, Banken & Inflatie",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Evenwicht & Reactiesnelheid"
+      ],
+      "group_title": "Opgave 6  Trilemma",
+      "intro_text": "Westland en Oostland vormen elkaars belangrijkste handelspartners. De\neconomie van Westland verkeert in een laagconjunctuur met een ruime\narbeidsmarkt. De economie van Oostland verkeert in een hoogconjunctuur\nmet een krappe arbeidsmarkt. Figuur 1 toont het trilemma dat kan worden\ngebruikt om te analyseren welke drie beleidsopties er zijn om beide\neconomieën in een evenwichtige situatie te krijgen.\nFiguur 1 Het trilemma van monetair beleid\nvaste wisselkoersen\nvrij verkeer van kapitaal onafhankelijk rentebeleid\ncentrale bank",
+      "question_text": "Leg uit dat bij beleidsoptie B internationaal kapitaalverkeer moet worden\nbeperkt.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2024-2/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "een uitleg dat een renteaanpassing leidt tot een appreciatie/depreciatie van de wisselkoers.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "een uitleg dat daardoor de vraag naar / het aanbod van de munt moet worden gecontroleerd.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een juist antwoord bevat:\nEen voorbeeld van een juist antwoord is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2024-2-q28",
+      "exam_id": "vwo-economie-2024-2",
+      "question_number": 28,
+      "subject": "Economie",
+      "topic": "Geld, Banken & Inflatie",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Rente",
+        "Centrale bank"
+      ],
+      "group_title": "Opgave 6  Trilemma",
+      "intro_text": "Bij beleidsoptie A kunnen de Westlandse en Oostlandse centrale banken\ngeen eigen rentebeleid voeren. Ze voeren dan dezelfde rente die voor\nWestland te hoog is en voor Oostland te laag is.",
+      "question_text": "Leg uit dat het voeren van dezelfde rente tot verdere conjuncturele\nproblemen in beide landen leidt.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Westland zit in een laagconjunctuur en heeft behoefte aan een lage rente. De (te) hoge rente voor Westland zorgt ervoor dat bestedingen verder dalen en dat de werkloosheid relatief hoog blijft.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In Oostland zorgt de (te) lage rente voor meer bestedingen. De (bestedings)inflatie in de hoogconjunctuur wordt dan niet bestreden en daardoor blijft de inflatie op een relatief hoog peil / blijft de arbeidsmarkt krap.",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2024-2-q29",
+      "exam_id": "vwo-economie-2024-2",
+      "question_number": 29,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Evenwicht & Reactiesnelheid"
+      ],
+      "group_title": "Opgave 6  Trilemma",
+      "intro_text": "De introductie van vaste wisselkoersen moet in beide landen leiden tot\neen evenwichtige arbeidsmarkt. Dan moet er worden voldaan aan twee\nvoorwaarden:\n1 onbeperkte arbeidsmobiliteit tussen landen en sectoren\n2 relatief weinig loonrigiditeit / prijsrigiditeit",
+      "question_text": "Kies een van de twee voorwaarden en leg uit dat deze voorwaarde tot een\nevenwichtige arbeidsmarkt kan leiden in beide landen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2024-2/fig-p12-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juist antwoord voor de eerste voorwaarde is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord voor de eerste voorwaarde is:\nAls arbeidsmobiliteit onbeperkt mogelijk is, kunnen werklozen uit Westland\nmakkelijker gaan werken in Oostland. Hierdoor zal de ruime arbeidsmarkt\nin het ene land krapper worden en de krappe arbeidsmarkt in het andere\nland ruimer (waardoor de markten evenwichtiger worden).\nEen voorbeeld van een juist antwoord voor de tweede voorwaarde is:\nIn een laagconjunctuur zal een relatief lage loonrigiditeit / hoge flexibiliteit\nervoor zorgen dat lonen zich sneller (naar beneden) aanpassen. In een\nhoogconjunctuur passen de lonen zich sneller aan naar boven, waardoor\nde arbeidsmarkt in beide landen sneller in evenwicht komt.\n5 Aanleveren scores\nVerwerk de scores van alle kandidaten per examinator in de applicatie Wolf.\nAccordeer deze gegevens voor Cito uiterlijk op 24 juni.\n6 Bronvermeldingen\nAlle tabellen, grafieken en teksten: Stichting Cito Instituut voor Toetsontwikkeling, 2024\neinde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": null
+}

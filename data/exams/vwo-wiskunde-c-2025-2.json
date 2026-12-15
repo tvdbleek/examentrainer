@@ -1,0 +1,955 @@
+{
+  "id": "vwo-wiskunde-c-2025-2",
+  "subject": "Wiskunde C",
+  "year": 2025,
+  "period": 2,
+  "title": "VWO Wiskunde C 2025 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 1.3,
+  "max_points": 74,
+  "source_url": "https://www.examenblad.nl/2025/vwo/vakken/exacte-vakken/wiskunde-c-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-c-2025-2-q01",
+      "exam_id": "vwo-wiskunde-c-2025-2",
+      "question_number": 1,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Gemiddelde",
+        "Procent"
+      ],
+      "group_title": "Eten buiten de deur",
+      "intro_text": "Prijzen van producten, waaronder die van voedsel, stijgen elk jaar met\neen bepaald percentage. We noemen dat percentage inflatie.\nIn 2020 werd een onderzoek naar de kosten van voedsel in de Verenigde\nStaten gepubliceerd. Volgens het onderzoek gaf in 1988 een gemiddelde\nAmerikaan $ 1143 per jaar uit aan eten thuis en steeg dit bedrag door\ninflatie tot $ 2079 in 2008. Neem aan dat tussen 1988 en 2008 de inflatie\nieder jaar hetzelfde was.",
+      "question_text": "Bereken deze inflatie. Geef je antwoord in procenten in twee decimalen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De (groei)factor per 20 jaar is 2079 ( 1,81...)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De (groei)factor per jaar is 1,81... ( 1,03036...)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 3,04 (%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "1143 =\n20 1 =",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-2-q02",
+      "exam_id": "vwo-wiskunde-c-2025-2",
+      "question_number": 2,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Eten buiten de deur",
+      "intro_text": "In het onderzoek werd onderscheid gemaakt tussen eten thuis: voedsel\ndat thuis gegeten wordt, en eten buiten de deur: voedsel dat elders\nwordt gegeten (bijvoorbeeld in restaurants, onderweg of op het werk).\nWe gaan er verder van uit dat vanaf 2010 de inflatie jaarlijks 2% was.\nUit het onderzoek bleek dat vanaf 2010 de kosten voor eten buiten de\ndeur inclusief de jaarlijkse inflatie ook nog stegen met een extra\npercentage van 0,84% per jaar.\nOp 1 januari 2010 betaalde je voor een Bacon Cheeseburger bij een\nbepaalde Amerikaanse fastfoodketen $ 4,25.",
+      "question_text": "Bereken in welk jaar de prijs van dezelfde Bacon Cheeseburger volgens\ndeze aannamen $ 7,00 zal zijn.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De jaarlijkse (groei)factor van de prijs is 1,02 1,0084 × = 1,0285...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De vergelijking 4,25 1,0285... × t = 7,00 moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (na 17,7... jaar, dus) in 2027",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls de kandidaat rekent met 1,02 + 1,0084, voor deze vraag maximaal\n3 scorepunten toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-2-q03",
+      "exam_id": "vwo-wiskunde-c-2025-2",
+      "question_number": 3,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Lineair",
+        "Tabel"
+      ],
+      "group_title": "Eten buiten de deur",
+      "intro_text": "In het onderzoek werd ook gekeken naar de totale uitgaven voor voedsel\n(eten thuis plus eten buiten de deur). Om deze uitgaven uit verschillende\njaren met elkaar te kunnen vergelijken, werden alle bedragen omgerekend\nnaar bedragen in 1988. Hierdoor hoeft er geen rekening gehouden te\nworden met inflatie.\nDe (naar 1988 omgerekende) uitgaven voor eten thuis blijken ieder jaar\nhetzelfde te zijn, namelijk $ 1143. We nemen aan dat dit de komende\njaren zo zal blijven. De totale uitgaven voor voedsel per persoon,\nomgerekend naar de bedragen in 1988, namen lineair toe van $ 1600 in\n1953 tot $ 2250 in 2014.",
+      "question_text": "Bereken in welk jaar een gemiddelde Amerikaan voor het eerst meer\nuitgaf voor eten buiten de deur dan voor eten thuis.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het inzicht dat de totale kosten dan (meer dan) ($)2286 moeten zijn",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "= 10,65... (dollar)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "= jaar",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: in 2018",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "De jaarlijkse toename is 2250 1600 -\n2014 1953 -\nHet duurt dus nog 2286 - 2250 ( 3,37...)\n10,65...\nof\n- De kosten van voedsel buiten de deur stijgen van ($)457 naar ($)1107 (1p)\nDat is een toename van 1107 - 457\n- = 10,65... (dollar per jaar) (1p)\n2014 1953 -\n- Beschrijven hoe de vergelijking 1107 + 10,65... ×= t 1143 (met t het aantal\njaar na 2014) kan worden opgelost (bijvoorbeeld met behulp van een\ntabel) 1\n- (Dat geeft t = 3,37... dus) in 2018 (1p)\nVraag Antwoord Scores\nGoals in de Eredivisie",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-2-q04",
+      "exam_id": "vwo-wiskunde-c-2025-2",
+      "question_number": 4,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Argumentatie & Redeneren"
+      ],
+      "group_title": "Goals in de Eredivisie",
+      "intro_text": "De Eredivisie is de hoogste voetbalafdeling in Nederland in de betaalde\nmannencompetitie. Aan het einde van seizoen 2021/22 stond op een\nvoetbalwebsite de volgende uitspraak:\n“Zorgelijke trend: steeds minder goals in de Eredivisie.”\nHet gemiddelde aantal goals per wedstrijd lag in het seizoen 2021/22 op\n2,8595. De competitie telde toen 306 wedstrijden.\nIn het seizoen 1965/66 werden er 779 goals gescoord. Er werden toen\n240 wedstrijden gespeeld.\nOp basis van deze gegevens is er een argument te geven waarbij je het\neens bent met de uitspraak op de website en is er ook een argument te\ngeven waarbij je het oneens bent met de uitspraak.",
+      "question_text": "Geef bij beide argumenten een berekening die het argument ondersteunt.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Eens, want het gemiddeld aantal goals in seizoen 1965/66 is 779 240 = 3,2... , en dit is meer dan (2,8595) in seizoen 2021/22",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Oneens, want het aantal goals in seizoen 2021/22 is 306 2,8595 × dus (ongeveer) 875 en dit zijn er meer dan (779) in seizoen 1965/66",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-2-q05",
+      "exam_id": "vwo-wiskunde-c-2025-2",
+      "question_number": 5,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Formule",
+        "Tabel"
+      ],
+      "group_title": "Goals in de Eredivisie",
+      "intro_text": "In de Eredivisie wordt een volledige competitie gespeeld. Dit betekent dat\nelk team twee keer tegen elk ander team speelt – één keer thuis en één\nkeer uit. Het totaal aantal wedstrijden in de volledige competitie noemen\nwe W en het aantal teams in de competitie T.\nUit deze gegevens is af te leiden dat: W = T 2 - T\nIn de seizoenen 1962/63 tot en met 1965/66 waren er minder teams en\nminder gespeelde wedstrijden dan tegenwoordig. Ook in het seizoen\n2019/20 werden er minder wedstrijden gespeeld, namelijk 232. Dit kwam\nomdat de competitie eerder stilgelegd werd vanwege COVID-19.",
+      "question_text": "Toon met behulp van de formule van W aan dat er met 232 wedstrijden\ngeen volledige competitie gespeeld kan zijn.\nIn de tabel staan van de seizoenen 2011/12 tot en met 2021/22 de\ntoenames (positieve getallen) of afnames (negatieve getallen) van het\naantal goals per seizoen ten opzichte van het seizoen ervoor.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2025-2/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "W (15) = (15 2 - 15 ) 210 =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "W (16) = (16 2 - 16 ) 240 =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus voor W = 232 kan er geen volledige competitie gespeeld zijn",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- De vergelijking T 2 - T = 232 moet worden opgelost (1p)\n- Oplossen van deze vergelijking geeft T = 15,7... (1p)\n- De gevonden waarde van T is geen geheel getal, dus er kan geen\nvolledige competitie gespeeld zijn 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-2-q06",
+      "exam_id": "vwo-wiskunde-c-2025-2",
+      "question_number": 6,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Tabel"
+      ],
+      "group_title": "Goals in de Eredivisie",
+      "intro_text": "tabel\nseizoen 2011/12 2012/13 2013/14 2014/15 2015/16 2016/17\ntoename/afname 10 –33 14 –36 –30 –28\nseizoen 2017/18 2018/19 2019/20 2020/21 2021/22\ntoename/afname 76 101 –346 205 –45\nIn het seizoen 2018/19 werden er 1061 goals gescoord.\nBij het seizoen 2019/20 staat: –346. Dit betekent dat er in dit seizoen\n346 goals minder gescoord werden dan in 2018/19. Dit lijkt een enorme\ndaling. In werkelijkheid valt dit wel mee, omdat er in het seizoen 2019/20\nmaar 232 wedstrijden gespeeld werden, ten opzichte van 306 in de\nandere jaren.\nDe uitspraak “Zorgelijke trend: steeds minder goals in de Eredivisie” zegt\ndat er een afname is in het aantal goals, maar niet of deze afname\ntoenemend, constant of afnemend is. Om het aantal goals in de\nverschillende seizoenen eerlijk met elkaar te kunnen vergelijken,\nberekenen we hoeveel goals er in het seizoen 2019/20 gescoord zouden\nzijn als er in dat seizoen niet 232 maar 306 wedstrijden gespeeld zouden\nzijn. We nemen daarbij aan dat in dat seizoen het aantal goals recht\nevenredig is met het aantal gespeelde wedstrijden. Hierdoor zullen de\nwaardes in de tabel bij de seizoenen 2019/20 en 2020/21 veranderen.",
+      "question_text": "Onderzoek of er op basis van deze veranderde waarden sprake was van\neen toenemende, constante of afnemende daling van het aantal goals in\nde seizoenen 2020/21 tot en met 2021/22.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2025-2/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "In werkelijkheid werden er in 2019/20 (1061–346=) 715, in 2020/21 (715+205=) 920 goals en in 2021/22 (920–45=) 875 goals gescoord",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Volgens de aanname werden er in 2019/20 715 306 ofwel 943 goals 232 × gescoord",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De afname bij 2020/21 wordt (920–943=) –23",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(In 2021/22 was de daling –45 dus) er is sprake van toenemende daling (in de seizoenen 2020/21 tot en met 2021/22)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- In werkelijkheid werden er in 2019/20 (1061–346=) 715, in 2020/21\n(715+205=) 920 goals en in 2021/22 (920–45=) 875 goals gescoord 1\n- In 2019/20 worden er gemiddeld 715 3,08... goals per wedstrijd\n232 =\ngescoord in (306–232=) 74 wedstrijden minder; dit komt (volgens de\naanname) overeen met 74 3,08... × = 228 goals 1\n- De nieuwe waarde wordt dus bij 2020/21 (205–228=) –23 (1p)\n- (In 2021/22 was de daling –45 dus) er is sprake van toenemende daling\n(in de seizoenen 2020/21 tot en met 2021/22) 1\nOpmerking\nAls de kandidaat de aantallen goals tussentijds niet op helen afrond,\nhiervoor geen scorepunten in mindering brengen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-2-q07",
+      "exam_id": "vwo-wiskunde-c-2025-2",
+      "question_number": 7,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Goals in de Eredivisie",
+      "intro_text": "In het seizoen 2018/19 was de wedstrijd Heracles Almelo - Excelsior de\nwedstrijd met de meeste goals: de einduitslag was 4-5 na een ruststand\nvan 1-2.",
+      "question_text": "Bereken hoeveel verschillende scoreverlopen er mogelijk zijn voor een\nwedstrijd met als einduitslag 4-5 en een ruststand van 1-2.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een ruststand van 1-2 kan via 3 verschillende scoreverlopen worden bereikt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Na 1-2 wordt er nog 3 keer gescoord door de thuisclub en 3 keer door de uitclub",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit kan op 6 = 20 manieren",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus in totaal zijn er 60 verschillende scoreverlopen mogelijk",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "\n 3\nVraag Antwoord Scores\nTrappen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-2-q08",
+      "exam_id": "vwo-wiskunde-c-2025-2",
+      "question_number": 8,
+      "subject": "Wiskunde C",
+      "topic": "Vorm & Ruimte (Perspectief & Symmetrie)",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "Trappen",
+      "intro_text": "In Landgraaf (Zuid-Limburg) bevindt zich de langste foto 1\nopenluchttrap van Nederland: de Wilhelminatrap.\nZie foto 1. De 508 treden tellende trap is 248 meter\nlang. De treden beneden zijn breder dan boven:\nbeneden zijn ze 12 meter breed en boven 2 meter.\nOp deze manier wordt de illusie gewekt dat de trap\noneindig lang is.\nOp de uitwerkbijlage staan drie vereenvoudigde\nperspectieftekeningen van de bovenste en onderste\ntrede van een trap. Ook is de ‘horizon’ aangegeven.",
+      "question_text": "Beredeneer met behulp van de figuur op de\nuitwerkbijlage welke perspectieftekening (A, B of C)\nhet beste bij de Wilhelminatrap past.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2025-2/fig-p05-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2025-2/worksheet-q08.png",
+      "rubric": [
+        {
+          "criterion": "Het verdwijnpunt moet bij de Wilhelminatrap lager liggen dan de getekende ‘horizon’ (omdat de bovenste trede smaller is dan de onderste)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het verdwijnpunt tekenen bij B",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De conclusie dat trap B het beste bij de Wilhelminatrap past",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een antwoord als:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-2-q09",
+      "exam_id": "vwo-wiskunde-c-2025-2",
+      "question_number": 9,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Raaklijn & Helling"
+      ],
+      "group_title": "Trappen",
+      "intro_text": "Er bestaan verschillende trappen en niet alle trappen lopen even\ngemakkelijk. Dit heeft onder andere te maken met:\n- de optrede o: dit is de verticale lengte van een traptrede in cm;\n- de aantrede a: dit is de horizontale lengte van een traptrede in cm;\n- de helling h: de richtingscoëfficiënt van de ‘raaklijn’ aan de trap.\no\nZie figuur 1. Er geldt h = en dan volgt: h a × = o (formule 1)\na\nfiguur 1\nEr zijn drie typen trappen, afhankelijk van de helling. Zie de tabel.\ntabel\nsteile trap helling groter of gelijk aan 1\nnormale trap helling tussen 0,58 en 1\nluie trap helling kleiner of gelijk aan 0,58",
+      "question_text": "Bereken de mogelijke aantreden van een normale trap met een optrede\nvan 20 cm. Geef je antwoord in gehelen.\nDe Wilhelminatrap bestaat uit 22 trapdelen, verbonden door\n21 horizontale plateaus. Zie foto 2 en (schematisch) figuur 2.\nDe trap is 248 meter lang. In figuur 2 is dit weergegeven met een\nstippellijn. De trap overbrugt een hoogte van 95 meter.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2025-2/fig-p05-03.png",
+        "/exam-assets/vwo-wiskunde-c-2025-2/fig-p06-01.png",
+        "/exam-assets/vwo-wiskunde-c-2025-2/fig-p05-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Helling 1 geeft een aantrede van 20 (cm)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Helling 0,58 geeft een aantrede van 20 = 34,4... (cm)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde aantreden zijn minimaal 21 en maximaal 34 (cm)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "0,58",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-2-q10",
+      "exam_id": "vwo-wiskunde-c-2025-2",
+      "question_number": 10,
+      "subject": "Wiskunde C",
+      "topic": "Vorm & Ruimte (Perspectief & Symmetrie)",
+      "subtopics": [
+        "Berekenen",
+        "Horizon"
+      ],
+      "group_title": "foto 2 figuur 2",
+      "intro_text": "Een architect wil een trap maken die net als de Wilhelminatrap 248 meter\nlang is en 95 meter hoog. De architect wil alle 22 trapdelen even lang en\neven steil maken. Ook alle plateaus worden onderling even lang.",
+      "question_text": "Bereken wat de maximale lengte van één horizontaal plateau zou moeten\nzijn, zodat alle trapdelen nog net in de categorie luie trap vallen. Geef je\nantwoord in gehele cm.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2025-2/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het horizontale gedeelte is 248 2 - 95 2 = 229,08... (m)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De optrede van één deel is 95 4,31... (m)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er moet gelden helling = h = = 0,58 (of 0,58 a × = o ), dus de aantrede a van één deel mag (minimaal) 4,31... 7,44... (m) zijn",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Alle 22 aantreden samen zijn dan 22 7,44... × = 163,79... (m)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Alle 21 horizontale plateaus zijn dan 229,08... 163,79... - = 65,28... (m), dus één plateau is 65,28... = 3,109... dus maximaal 310 (cm)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "22 =\no\n0,58 =\n21",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-2-q11",
+      "exam_id": "vwo-wiskunde-c-2025-2",
+      "question_number": 11,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Raaklijn & Helling"
+      ],
+      "group_title": "foto 2 figuur 2",
+      "intro_text": "Voor trappen binnenshuis geldt dat deze vaak steiler zijn dan trappen\nbuiten (zoals bijvoorbeeld de Wilhelminatrap). Voor een trap binnenshuis\ngeldt meestal een helling van 0,76. Om een trap met zo weinig mogelijk\nenergie te betreden bedacht de Franse architect François Blondel (al in\nde 17e eeuw) de volgende formule:\n2 o + a = 63 (formule 2)\nHierin is o de optrede in cm en a de aantrede in cm.\nMet behulp van formule 1 en formule 2 én een helling van 0,76 kunnen de\noptrede en aantrede van een zo efficiënt mogelijk te betreden trap\nberekend worden.",
+      "question_text": "Bereken de optrede en de aantrede van deze trap.\nNiet alle trappen lopen recht omhoog. Binnenshuis loopt een trap soms\nmet een draai, zoals de trap op foto 3. In figuur 3 staat een vooraanzicht\nvan deze trap, getekend vanuit de positie recht voor de paal waar de trap\nomheen draait. In figuur 4 is een bovenaanzicht van deze trap te zien,\nwaarin de treden elkaar niet overlappen. In figuur 5 is een losse trede van\nde trap te zien.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "o = 0,76 × a",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "2 ×+ o a = 63 geeft de vergelijking 2 0,76 × × a + a = 63",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Oplossen van deze vergelijking geeft a = 25 (dus de aantrede is 25 (cm))",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "o = (0,76 25 × = )19 of o =  =  19 (dus de optrede is 19 (cm))",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": " 63 - 25 \n 2 \nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-2-q12",
+      "exam_id": "vwo-wiskunde-c-2025-2",
+      "question_number": 12,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "foto 2 figuur 2",
+      "intro_text": "foto 3 figuur 3\nfiguur 4 figuur 5\nVerder geldt:\n- De trap is 2,47 meter hoog.\n- De trap maakt een draai van 190 graden.\n- De buitendiameter van de trap is 1,82 meter en de binnendiameter is\n12 cm.\n- De 12 treden van de trap hebben allemaal precies dezelfde vorm en\nafmetingen.\n- De 12 optreden van deze trap zijn allemaal even groot.\nWe nemen voor de aantrede de lengte van de cirkelboog die precies door\nhet midden van een trede loopt. Zie figuur 5. Met behulp van de formule\nvan de omtrek van een cirkel (omtrek cirkel = 2π straal × ) is deze aantrede\nte berekenen.",
+      "question_text": "Bereken of hier sprake is van een steile, normale of luie trap.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2025-2/fig-p07-01.png",
+        "/exam-assets/vwo-wiskunde-c-2025-2/fig-p07-02.png",
+        "/exam-assets/vwo-wiskunde-c-2025-2/fig-p07-03.png",
+        "/exam-assets/vwo-wiskunde-c-2025-2/fig-p07-04.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De lengte van de optrede is 247 20,58... (cm)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "+ 6 = 48,5 (cm)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De omtrek van de hele cirkel is 48,5 2 π ×× (=304,73… cm)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft voor de lengte van de aantrede 304,73... × :12 = 13,40... 360 (cm)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De helling van de trap is 20,58... 1,53...  , dus er is sprake van een 1 13,40... = steile trap",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "12 =\nDe aantrede is een deel van de cirkel met straal 91 - 6\n2\n190\nDr. Nim",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-2-q13",
+      "exam_id": "vwo-wiskunde-c-2025-2",
+      "question_number": 13,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [],
+      "group_title": "Dr. Nim",
+      "intro_text": "The Amazing Dr. Nim is een bordspel uit de\njaren 60 van de vorige eeuw. Het is een spel\nvoor één speler, waarbij het spel zelf (Dr. Nim)\nde tegenstander is.\nHet spel werkt met een ingenieus systeem van\nschakelaartjes die ervoor zorgen dat Dr. Nim\neen bepaalde strategie kan uitvoeren.\nDe spelregels zijn eenvoudig: het spel begint met 12 knikkers. De speler\nis altijd eerst aan de beurt en mag in zijn beurt 1, 2 of 3 knikkers pakken.\nDaarna mag Dr. Nim op zijn beurt 1, 2 of 3 knikkers pakken. Dit gaat zo\ndoor tot er geen knikkers meer over zijn. Degene die de laatste knikker\npakt wint.\nAls je het spel met slechts 4 knikkers zou spelen in plaats van 12, kan\nDr. Nim altijd winnen.",
+      "question_text": "Licht dat toe.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2025-2/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De speler moet altijd ten minste 1 knikker pakken, maar kan niet alle vier de knikkers pakken",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Nadat de speler zijn knikker(s) heeft gepakt, zijn er maximaal 3 knikkers over, dus Dr. Nim kan altijd de laatste knikker pakken",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een antwoord als:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-2-q14",
+      "exam_id": "vwo-wiskunde-c-2025-2",
+      "question_number": 14,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Dr. Nim",
+      "intro_text": "Voor het vervolg van de opgave voeren we de volgende notaties in:\n- S betekent ‘de speler pakt n knikkers’\nn\n- D betekent ‘Dr. Nim pakt n knikkers’\nn\n- W betekent ‘de speler kan winnen’\nBij dit spel met 12 knikkers is de strategie van Dr. Nim als volgt:\nAls de speler 1 knikker pakt, dan pakt Dr. Nim 3 knikkers;\nals de speler 2 knikkers pakt, dan pakt Dr. Nim 2 knikkers;\nals de speler 3 knikkers pakt, dan pakt Dr. Nim 1 knikker.",
+      "question_text": "Vertaal elk van de drie stappen van deze strategie, gebruikmakend van de\nbovenstaande notaties, in logische symbolen en leg uit waarom deze\nstrategie altijd tot winst voor Dr. Nim zal leiden.\nHet spel is niet zo leuk als je altijd verliest, dus daarom is het ook mogelijk\nom Dr. Nim een foutje te laten maken. Een speler kan het spel zó instellen\ndat Dr. Nim niet volgens de eerder genoemde strategie speelt, waardoor\nde speler een kans heeft om te winnen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2025-2/fig-p08-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het vertalen van de eerste stap in S 1  D 3 , de tweede stap in S 2  D",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Het inzicht dat er na de eerste beurt van Dr. Nim 8 knikkers over blijven",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het inzicht dat na een volgende beurt van beide spelers er nog 4 knikkers over blijven",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "en de derde stap in S 3  D 1 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-2-q15",
+      "exam_id": "vwo-wiskunde-c-2025-2",
+      "question_number": 15,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Argumentatie & Redeneren",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Dr. Nim",
+      "intro_text": "Bij deze nieuwe spel-instelling zal Dr. Nim alleen in zijn eerste beurt een\nfoutje maken. Dat geeft de speler één kans om het spel te winnen door in\nzijn tweede beurt precies het juiste aantal knikkers te pakken. Als de\nspeler het verkeerde aantal knikkers pakt, zal Dr. Nim een slimme\ntegenzet doen en daardoor het spel winnen.\nWe voeren de volgende extra notaties in:\n- E betekent ‘de speler pakt in de eerste beurt n knikkers’\nn\n- T betekent ‘de speler pakt in de tweede beurt n knikkers’\nn\nHieronder staan twee logische beweringen die gaan over de variant\nwaarin Dr. Nim in zijn eerste beurt een foutje maakt.\n1 ( E  D  T )  W\n2 3 3\n2 ( E  ( D  D ))  W\n3 2 3",
+      "question_text": "Vertaal deze beweringen in een gewone Nederlandse zin en leg van elke\nbewering uit of deze juist is.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De eerste bewering: Als de speler in de eerste beurt 2 knikkers pakt en Dr. Nim pakt 3 knikkers en de speler pakt in de tweede beurt niet 3 knikkers, dan kan de speler niet winnen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Deze bewering is juist. Als de speler niet 3 knikkers pakt, blijven er 5",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Overige deelstappen / completeren van de uitwerking",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "of 6 knikkers over. Dr. Nim kan dit aantal tot 4 knikkers terugbrengen,\ndus verliest de speler 1\n- De tweede bewering: Als de speler in de eerste beurt 3 knikkers pakt en\nDr. Nim pakt 2 knikkers of 3 knikkers, dan kan de speler winnen 1\n- Deze bewering is juist. Als de speler 3 knikkers pakt en Dr. Nim pakt 2\nof 3 knikkers, dan komt het aantal knikkers op 6 of 7. De speler kan dit\naantal tot 4 knikkers terugbrengen dus verliest Dr. Nim 1\nVraag Antwoord Scores\nProcenten en zwemtijden",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-2-q16",
+      "exam_id": "vwo-wiskunde-c-2025-2",
+      "question_number": 16,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Procenten en zwemtijden",
+      "intro_text": "Bij wedstrijdzwemmen kunnen verschillende afstanden en slagen\ngezwommen worden. Er kan bijvoorbeeld de 25 meter vlinderslag, de\n50 meter rugslag of de 100 meter schoolslag gezwommen worden.\nOp de website www.swimrankings.net wordt van veel zwemwedstrijden de\nuitslag gepubliceerd. Op deze website worden ook ranglijsten en\npersoonlijke records van zwemmers bijgehouden. Een persoonlijk\nrecord is de snelste tijd die een persoon ooit gezwommen heeft op een\nbepaalde afstand en met een bepaalde slag.\nIn de uitslagen van wedstrijden worden onder andere de gezwommen tijd,\nhet oude persoonlijke record en een percentage genoemd. Dit percentage\ngeeft aan hoe goed de gezwommen tijd is ten opzichte van het oude\npersoonlijke record. Het percentage wordt op een heel andere manier\nberekend dan de standaardberekening met procentuele toenames.\nDaarom noemen we dat percentage in deze opgave de\nSwimrankingsscore en niet een percentage.\nDe Swimrankingsscore wordt berekend met de formule:\n2\n o \nS =   × 100 (formule 1)\nsw n\n \nHierin is S de Swimrankingsscore, o het oude persoonlijke record in\nsw\nseconden en n de gezwommen tijd in seconden.\nAls een zwemmer een persoonlijk record verbetert, dan is meestal de\nSwimrankingsscore tussen de 100 en 120. Er zijn echter uitzonderingen,\nzo zwom Myrthe in november 2022 op de 25 meter vlinderslag een\nSwimrankingsscore van 287,7. Haar oude persoonlijke record was\n29,77 seconden.",
+      "question_text": "Bereken de tijd die Myrthe in november 2022 zwom. Geef je antwoord in\nseconden in twee decimalen.\nIn formule 1 worden o en n als losse variabelen gebruikt, maar vooral de\nn\nverhouding r = is van belang. Er geldt:\no\n- Als 0  r , dan is er sprake van een verbetering van het persoonlijk 1\nrecord.\n- Als r  1 , dan is er geen verbetering van het persoonlijk record.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vergelijking × 100 = 287,7 moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 17,55 (seconden)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": " 29,77 2\n \n n ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-2-q17",
+      "exam_id": "vwo-wiskunde-c-2025-2",
+      "question_number": 17,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Formule"
+      ],
+      "group_title": "Procenten en zwemtijden",
+      "intro_text": "100\nFormule 1 kan worden herschreven tot S = (formule 2).\nsw 2\nr\nEr kan ook een alternatieve Swimrankingsscore worden bepaald. Daarbij\nhoort de volgende formule:\nS = 200 - 100 r (formule 3)\nalt\nn\nHierin is S de alternatieve Swimrankingsscore en r = (met o het oude\nalt o\npersoonlijke record in seconden en n de gezwommen tijd in seconden).",
+      "question_text": "Onderzoek of het mogelijk is dat formule 2 en formule 3 dezelfde uitkomst\ngeven, als een zwemmer zijn persoonlijk record niet verbeterd heeft.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Beschrijven hoe de vergelijking = 200 100r - kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het noemen van minimaal een van de twee oplossingen: r = of 1 r = 1,6...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus het is mogelijk dat formule 2 en formule 3 dezelfde uitkomst geven als een zwemmer zijn persoonlijk record niet verbeterd heeft",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "100\nr 2\nof\n- Het inzicht dat bij niet verbeteren kan gelden o = n en dus r = 1 (1p)\n- Dit geeft voor beide formules de uitkomst 100 (%) (1p)\n- Dus het is mogelijk dat formule 2 en formule 3 dezelfde uitkomst geven\nals een zwemmer zijn persoonlijk record niet verbeterd heeft 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-2-q18",
+      "exam_id": "vwo-wiskunde-c-2025-2",
+      "question_number": 18,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Bewering",
+        "Redenering"
+      ],
+      "group_title": "Procenten en zwemtijden",
+      "intro_text": "Gegeven zijn de volgende twee beweringen:\n1 De uitkomsten van S en Salt zijn altijd positief.\nsw\n2 Als er gerekend wordt met Salt in plaats van S dan kun je nooit een\nsw\nSwimrankingsscore van 287,7 halen.",
+      "question_text": "Geef van beide beweringen aan of ze wel of niet waar zijn. Licht je\nantwoord toe.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Bewering 1 is niet waar, omdat Salt een negatieve uitkomst kan hebben (als r > 2)",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Bewering 2 is waar, omdat de vergelijking 200 - 100 r = 287,7 geen uitkomst heeft omdat r > 0 moet zijn (omdat o en n positief zijn)",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een antwoord als:\nOpmerkingen\n- Als de kandidaat geen of een onjuiste redenering gebruikt, voor het\nbetreffende antwoordelement geen scorepunten toekennen.\n- Voor beide antwoordelementen mag voor een niet volledig juist\nantwoord 1 scorepunt worden toegekend.\nVraag Antwoord Scores\nCO in de atmosfeer\n2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-2-q19",
+      "exam_id": "vwo-wiskunde-c-2025-2",
+      "question_number": 19,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Exponentieel"
+      ],
+      "group_title": "CO in de atmosfeer",
+      "intro_text": "2\nIn deze opgave kijken we naar het verloop van de concentratie CO2 in de\natmosfeer. Onderzoekers hebben geconstateerd dat de natuurlijke\nconcentratie CO2 eeuwenlang stabiel is gebleven rond de 280 ppm (parts\nper million). De toename van de concentratie CO2 sinds de industriële\nrevolutie wordt met name veroorzaakt door massaproductie van goederen\nen voedsel.\nIn de figuur zie je het verloop van de concentratie CO2 in de periode\n1800–2009.\nfiguur\nDe toename verloopt exponentieel. Het verloop van de concentratie CO2\nkan worden benaderd met het model:\nC = 280 + g t\nHierbij is C de concentratie CO2 in ppm en t de tijd in jaren met t = 0 op\n1 januari 1800. De waarde 280 staat in dit model voor de constante\nnatuurlijke concentratie CO2.\nOp 1 januari 2002 was de concentratie CO2 370 ppm. Met dit gegeven en\nmet behulp van bovenstaande gegevens is te berekenen dat de waarde\nvan g, afgerond op vier decimalen, gelijk is aan 1,0225.",
+      "question_text": "Bereken de waarde van g in vijf decimalen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2025-2/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vergelijking 280 + g 202 = 370 moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft g = 1,02253",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-2-q20",
+      "exam_id": "vwo-wiskunde-c-2025-2",
+      "question_number": 20,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "CO in de atmosfeer",
+      "intro_text": null,
+      "question_text": "Bereken in welk jaar de concentratie CO2 verdubbeld zal zijn ten opzichte\nvan de natuurlijke concentratie.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vergelijking 1,0225 t = 280 moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft t = 253,... dus in 2053",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls met een nauwkeurigere waarde van g wordt gerekend, hiervoor geen\nscorepunten in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2025-2-q21",
+      "exam_id": "vwo-wiskunde-c-2025-2",
+      "question_number": 21,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Grafiek"
+      ],
+      "group_title": "CO in de atmosfeer",
+      "intro_text": "Zoals je in de figuur kunt zien is de grafiek toenemend stijgend. De\nformule C = 280 1,0225t + benadert deze stijging.\nVanaf 1800 duurde het 150 jaar totdat de concentratie CO2 met\n(ongeveer) 10% was toegenomen. Vanaf 1950 duurde het veel korter\ntotdat de volgende 10% stijging van de concentratie CO2 werd gemeten.",
+      "question_text": "Bereken hoeveel gehele jaren hiervoor nodig waren.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2025-2/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "t = 150 geeft C = 308,15...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Na 10% toename is de concentratie 308,15... 1,1 × = 338,96...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe de vergelijking 280 1,0225 + t = 338,96... kan worden opgelost, dit geeft t = 183,22...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord (183,22... 150 - = 33, 22... , dus) 34 (jaar)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Twee keer een stijging van 10% geeft factor 1,1 2 (1p)\n- Dus C = (280 1,1 × 2 = ) 338,8 (1p)\n- Beschrijven hoe de vergelijking 280 + 1,0225 t = 338,8 kan worden\nopgelost, dit geeft t = 183,1... 1\n- Het antwoord (183,1... 150 - = 33,1... , dus) 34 (jaar) (1p)\nOpmerkingen\n- Als met een nauwkeurigere waarde van g wordt gerekend, hiervoor\ngeen scorepunten in mindering brengen.\n- Als gerekend wordt met C = 281 in 1800 (t = 0), hiervoor geen\nscorepunten in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": null
+}

@@ -1,0 +1,974 @@
+{
+  "id": "vwo-wiskunde-c-2016-2",
+  "subject": "Wiskunde C",
+  "year": 2016,
+  "period": 2,
+  "title": "VWO Wiskunde C 2016 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 1.0,
+  "max_points": 76,
+  "source_url": "https://archief28.sitearchief.nl/archives/sitearchief/20230828000000/https://www.examenblad.nl/examen/wiskunde-c-vwo/2016/vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-c-2016-2-q01",
+      "exam_id": "vwo-wiskunde-c-2016-2",
+      "question_number": 1,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Grafiek"
+      ],
+      "group_title": "Vlinders",
+      "intro_text": "De zomer van 2013 was een topzomer voor vlinders. Toch gaat het aantal\nvlinders in Nederland volgens de Vlinderstichting langzaam achteruit. In\ndagblad Trouw stond in augustus 2013 de grafiek van figuur 1.\nfiguur 1\n180\naantal\n(x1000)\n160 Gemiddeld aantal vlinders per drie beste zomerweken\n140\n120\nTrend Trend Trend\n100\n80\n60\n0\n1990 1991 1992 1993 1994 1995 1996 1997 1998 1999 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013\nIn figuur 1 is te zien dat het gemiddeld aantal vlinders in de drie beste\nzomerweken (dit zijn de drie weken met de meeste vlinders) een dalende\ntrend vertoont. Deze trend wordt weergegeven door de gestippelde lijn. In\nfiguur 1 is te zien dat 1995 zowel als 2013 goede vlinderjaren waren.",
+      "question_text": "Onderzoek of in 1995 het gemiddeld aantal vlinders in de drie beste\nzomerweken in procenten meer verschilde van het door de trendlijn\nvoorspelde aantal dan in 2013.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2016-2/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Aflezen uit de figuur: het gemiddeld aantal in de drie beste zomerweken in 1995 is 165 000 en in 2013 is dit 130 000",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het aantal volgens de trendlijn in 1995 is 111 000 en in 2013 is dit 86 000",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In 1995 is het gemiddeld aantal in de drie beste zomerweken 49% (of nauwkeuriger) meer dan het door de trendlijn voorspelde aantal, in 2013 is het gemiddeld aantal in de drie beste zomerweken 51% (of nauwkeuriger) meer dan het voorspelde aantal",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een passende conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nBij het aflezen uit de figuur mag een marge van 2000 ten opzichte van de\nhierboven genoemde aantallen gehanteerd worden.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2016-2-q02",
+      "exam_id": "vwo-wiskunde-c-2016-2",
+      "question_number": 2,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Grafiek aflezen",
+        "Berekenen"
+      ],
+      "group_title": "Vlinders",
+      "intro_text": null,
+      "question_text": "Stel een formule op voor de trendlijn van figuur 1 met t in jaren en t = 0 in\n1995. Bereken daarmee in welk jaar er volgens deze trendlijn voor het\neerst minder dan gemiddeld 60 000 vlinders in de drie beste zomerweken\nzullen zijn.\nHet Centraal Bureau voor de Statistiek (CBS) publiceert regelmatig\ngegevens over de stand van zaken van de natuur in Nederland. In figuur 2\nzie je een diagram waarin de mate van bedreiging is aangegeven van\nvlindersoorten in 2010. Uitgangspunt daarbij is het jaar 1950. Men\nbeperkt zich daarbij tot soorten die in 1950 voorkwamen. Er is\nonderscheid gemaakt tussen soorten dagvlinders en soorten\nnachtvlinders. Je kunt in figuur 2 bijvoorbeeld aflezen dat 24% van het\ntotale aantal soorten dagvlinders sinds 1950 uit Nederland verdwenen is.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Twee punten op de lijn aflezen, bijvoorbeeld bij t = 0 (in 1995) hoort 111 000 en bij t = 18 hoort 86 000",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "≈− 1389 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een juiste formule, bijvoorbeeld A = − 1389 t + 111000 (met t = 0 in 1995)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "− 1389 t + 111000 = 60 000 geeft t ≈ 36,7",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus in het jaar 2032 (of 2031)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "86 000 111000 −\n18\nOpmerking\nBij het aflezen uit de figuur mag een marge van 2000 ten opzichte van de\nhierboven genoemde aantallen gehanteerd worden.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2016-2-q03",
+      "exam_id": "vwo-wiskunde-c-2016-2",
+      "question_number": 3,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Conclusie"
+      ],
+      "group_title": "Vlinders",
+      "intro_text": "figuur 2 bedreiging van vlindersoorten in 2010\nLegenda:\ndagvlinders ten opzichte van 1950\nverdwenen\nernstig bedreigd\nbedreigd\nnachtvlinders\nkwetsbaar\ngevoelig\n0 10 20 30 40 50 60 70 80 90 100 niet-bedreigd\n%\nHieronder staan twee mogelijke conclusies:\nI Er zijn in 2010 meer niet-bedreigde soorten bij de nachtvlinders dan bij\nde dagvlinders.\nII Het percentage ernstig bedreigde, bedreigde en kwetsbare soorten\nsamen is in 2010 bij de dagvlinders groter dan bij de nachtvlinders.",
+      "question_text": "Geef van elk van de twee bovenstaande conclusies aan of deze volgt uit\nfiguur 2. Licht je antwoorden toe.\nOm de bedreiging van soorten dagvlinders in Nederland te meten,\ngebruikt het CBS de volgende rekenmethode:",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2016-2/fig-p05-01.png",
+        "/exam-assets/vwo-wiskunde-c-2016-2/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Conclusie I volgt niet uit figuur 2 want in figuur 2 staan alleen percentages, geen aantallen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Aflezen uit de figuur dat het percentage ernstig bedreigde, bedreigde en kwetsbare soorten samen voor de dagvlinders (ongeveer) 37 bedraagt en voor de nachtvlinders (ongeveer) 40",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus conclusie II volgt niet uit figuur 2",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2016-2-q04",
+      "exam_id": "vwo-wiskunde-c-2016-2",
+      "question_number": 4,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Procent"
+      ],
+      "group_title": "jaar nen bedreigd bedreigd baar lig bedreigd totaal",
+      "intro_text": "1995 17 5 11 7 2 29 71\n2006 17 14 9 3 5 23 71\nVoor soorten dagvlinders in 1995 resulteert de berekening van het CBS in\neen totale bedreiging van 154.",
+      "question_text": "Bereken met hoeveel procent de totale bedreiging voor soorten\ndagvlinders in 2006 is toegenomen ten opzichte van 1995.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2016-2/fig-p05-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De totale bedreiging in 2006 is 17 5 14 4 ⋅+ ⋅+ ⋅+ ⋅+ ⋅= 9 3 3 2 5 1 179",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "⋅ ≈ 16(%) (of nauwkeuriger) meer dan in 1995",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Dit is 179 154 100(%) −\n154",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2016-2-q05",
+      "exam_id": "vwo-wiskunde-c-2016-2",
+      "question_number": 5,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Tabel"
+      ],
+      "group_title": "jaar nen bedreigd bedreigd baar lig bedreigd totaal",
+      "intro_text": "De overheid wil dat de totale bedreiging teruggedrongen wordt. Men\nstreeft ernaar dat voor dagvlinders de totale bedreiging 20% lager wordt\ndan in 1995.",
+      "question_text": "Geef een mogelijke verdeling waarbij afgerond de totale bedreiging 20%\nlager is dan in 1995 van de 71 dagvlindersoorten over de zes categorieën\nvan de tabel. Ga er daarbij van uit dat het aantal verdwenen soorten gelijk\ngebleven is.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De totale bedreiging is dan 0,80 154 ⋅ ≈ 123",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De categorie verdwenen levert een bijdrage van 17 5 ⋅= 85",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De overige 54 soorten moeten in totaal een bijdrage van 123 85 − = 38 leveren",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een verdeling over de vijf overige categorieën waarbij dit het geval is, bijvoorbeeld in ernstig bedreigd 3, in bedreigd 3, in kwetsbaar 5, in gevoelig 7 en in niet-bedreigd 36 soorten",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores\nBuisfolie",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2016-2-q06",
+      "exam_id": "vwo-wiskunde-c-2016-2",
+      "question_number": 6,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Gemiddelde"
+      ],
+      "group_title": "Buisfolie",
+      "intro_text": "Een bedrijf produceert plastic verpakkingsmateriaal. Men maakt er onder\nandere buisfolie. Buisfolie wordt verwerkt tot plastic zakken. Bij de\nproductie van de buisfoliezakken moet de breedte binnen nauwe grenzen\nblijven. De streefwaarde is 715 mm.\nOm het risico te beperken dat de zakken te smal zijn, wordt de\ngemiddelde breedte ingesteld op 715,6 mm. Neem aan dat de breedte\nnormaal verdeeld is met σ = 0,5 mm.\nBij de productie van buisfoliezakken voor een bepaalde afnemer is\nvastgelegd dat het tolerantiegebied het gebied is waar de breedte van de\nzakken maximaal 1 mm van de streefwaarde van 715 mm afwijkt.",
+      "question_text": "Bereken het percentage van de partij zakken dat buiten dit\ntolerantiegebied ligt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2016-2/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De kans dat de breedte in het tolerantiegebied ligt, is P(714 < g < 716 μ = 715,6 en σ = 0,5)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze kans berekend kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "1 P(714 − < g < 716) ≈ 0,21 dus 21(%) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2016-2-q07",
+      "exam_id": "vwo-wiskunde-c-2016-2",
+      "question_number": 7,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Buisfolie",
+      "intro_text": "Men vindt het productieproces voor een andere afnemer van\nbuisfoliezakken acceptabel als hoogstens 2,5% van de zakken breder is\ndan 716 mm. Hiervoor moet de standaardafwijking wel veranderen. Het is\nmogelijk de machine zo in te stellen dat de gemiddelde breedte niet\nverandert maar de standaardafwijking wel.",
+      "question_text": "Beredeneer of de standaardafwijking dan kleiner of groter dan 0,5 moet\nzijn.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Beargumenteren waarom de normale verdelingskromme smaller (en hoger) moet worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De standaardafwijking moet dus kleiner worden",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- 2 standaardafwijking ⋅ < 0,4 (1p)\n- De standaardafwijking < 0,2 dus de standaardafwijking is dan kleiner\ndan de oude standaardafwijking 1\nof\n- Beschrijven hoe P X ( > 716 | µ = 715,6 en σ = ?) = 0,025 opgelost moet\nworden 1\n- σ = 0,2 dus de standaardafwijking moet kleiner worden (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2016-2-q08",
+      "exam_id": "vwo-wiskunde-c-2016-2",
+      "question_number": 8,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Buisfolie",
+      "intro_text": "De bedrijfsleiding streeft naar een weekproductie van 26 000 kg buisfolie.\nVoorafgaand aan de productie van het jaar 2013 beweerden de technici\ndat voor elke gewone werkweek de kans 75% was dat die weekproductie\nvan 26 000 kg of meer gerealiseerd kon worden. Voor de volgende vraag\ngaan we ervan uit dat die technici gelijk hebben.",
+      "question_text": "Bereken de kans dat een productie van 26 000 kg of meer in minstens\n21 van de 48 gewone werkweken niet gehaald wordt.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "X, het aantal weken met een productie van minstens 26 000 kg, is binomiaal verdeeld met n = 48 en p = 0,75",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "P(in minstens 21 van de 48 weken productie niet gehaald)= P( X ≤ 27)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe P( X ≤ 27) berekend kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 0,004 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Y, het aantal weken met een productie van minder dan 26 000 kg, is\nbinomiaal verdeeld met n = 48 en p = 0,25 1\n- P( Y ≥ 21) = − 1 P( Y ≤ 20) (1p)\n- Beschrijven hoe deze kans berekend kan worden (1p)\n- Het antwoord: 0,004 (of nauwkeuriger) (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2016-2-q09",
+      "exam_id": "vwo-wiskunde-c-2016-2",
+      "question_number": 9,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Kansrekening & Statistiek",
+        "Kans"
+      ],
+      "group_title": "Buisfolie",
+      "intro_text": "Bij het bedrijf komt het verzoek binnen om een spoedorder te verwerken\nvan 23 750 kg buisfolie. Deze bestelling moet binnen een week geleverd\nworden.\nOp basis van eerdere gegevens gaat de leiding ervan uit dat het gewicht\nin kg van de buisfolie die per week geproduceerd wordt normaal verdeeld\nis met μ = 28 000 en σ = 3300 .",
+      "question_text": "Toon hiermee aan dat de kans dat het bedrijf de weekproductie van\n23 750 kg niet haalt ongeveer 9,9% is.\nEr bestaat dus een kans van 9,9% dat het bedrijf de weekproductie niet\nhaalt. Het bedrijf kan zodoende met 90,1% zekerheid de spoedorder\nuitvoeren.\nVoor die spoedorder van 23 750 kg buisfolie wordt een prijs van € 2,15\nper kg gerekend als deze binnen die week geleverd wordt. Als dit echter\nniet lukt dan haakt de klant af en kan het bedrijf een boete van € 50 000,-\nverwachten. De partij buisfolie kan dan nog wel te zijner tijd afgemaakt\nworden en aan een andere klant worden verkocht voor € 0,50 per kg.\nHet is nu de taak van het management om de risico’s af te wegen en een\nkeuze te maken of men deze spoedorder al dan niet zal accepteren.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Berekend moet worden P( g < 23 750 μ = 28 000 en σ = 3300)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze kans berekend kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "P( g < 23 750) ≈ 0,099 (dus 9,9%) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2016-2-q10",
+      "exam_id": "vwo-wiskunde-c-2016-2",
+      "question_number": 10,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Buisfolie",
+      "intro_text": null,
+      "question_text": "Bereken de verwachtingswaarde van de opbrengst voor het bedrijf als\nmen deze spoedorder accepteert.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Als aan de spoedorder is voldaan, is de opbrengst 23 750 2,15 ⋅ = 51062,50 (euro)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Als niet aan de spoedorder is voldaan, is de opbrengst 23 750 0,50 ⋅ − 50 000 = − 38125 (euro)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De verwachte opbrengst is 0,901 51062,50 ⋅ − 0,099 38125 ⋅ (euro)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 42 233 (euro) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Prille groei",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2016-2-q11",
+      "exam_id": "vwo-wiskunde-c-2016-2",
+      "question_number": 11,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Binas / Gegevens opzoeken"
+      ],
+      "group_title": "Prille groei",
+      "intro_text": "Gemiddeld duurt een zwangerschap bij de mens 38 weken. Een\nongeboren kind van 8 weken of ouder wordt een foetus genoemd.\nIn tabel 1 staat het (gemiddelde) lichaamsgewicht G in gram van een\nfoetus bij een leeftijd van t weken.\ntabel 1\nLeeftijd t in weken Lichaamsgewicht G in gram\n8 4,7\n10 21\n15 160\n20 480\n25 990\n30 1700\n35 2700\n38 3500\nIn deze opgave willen we onderzoeken welk model er bij tabel 1 zou\nkunnen passen.\nHet eerste model dat we bekijken is dat van exponentiële groei:\nG = b a ⋅ t met a en b constanten.\nVeronderstel dat de groei tussen week 8 en week 10 inderdaad\nexponentieel verloopt.",
+      "question_text": "Bereken met hoeveel procent per week het gewicht van de foetus dan\ntoeneemt in die periode.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2016-2/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De groeifactor voor 2 weken is 21 4,468",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Per week is dat 4,468 ≈ 2,11",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dat is een toename van (2,11 100 100 )111(%) ⋅ − ≈ (of nauwkeuriger) (per week)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "4,7 ≈",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2016-2-q12",
+      "exam_id": "vwo-wiskunde-c-2016-2",
+      "question_number": 12,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Bewijzen & Afleiden",
+        "Binas / Gegevens opzoeken"
+      ],
+      "group_title": "Prille groei",
+      "intro_text": "Exponentiële groei is echter geen goed model voor de groei van de foetus\nin de gehele periode van 8 tot 38 weken. Dit kun je afleiden uit de tabel.",
+      "question_text": "Laat dat met een berekening zien.\nOm een beter model voor de groei van de foetus te maken, berekenen we\nde logaritmes van de getallen in tabel 1.\nWe bekijken dus de waarden van M = log( ) G ten opzichte van L = log( ) t .\nZie tabel 2 en de bijbehorende punten in de figuur.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het inzicht dat (minstens) twee verhoudingen van G voor telkens twee tijdstippen die even ver uit elkaar liggen berekend dienen te worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Bijvoorbeeld: 160 7,6 en 2700 1,6",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De groeifactoren verschillen (veel) (dus er is geen sprake van exponentiële groei)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\n21 ≈ 1700 ≈\nof\n- De groeifactor per week is, uitgaande van de vorige vraag, 2,11 (1p)\n- Een formule is G = 4,7 2,11 ⋅ t − 8 ( 0,012 2,11 ) ≈ ⋅ t (1p)\n- Bijvoorbeeld t = 38 invullen geeft G ≈ 2,5.10 10 (gram) (en dat wijkt af\nvan de waarde in de tabel) 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2016-2-q13",
+      "exam_id": "vwo-wiskunde-c-2016-2",
+      "question_number": 13,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Binas / Gegevens opzoeken"
+      ],
+      "group_title": "Prille groei",
+      "intro_text": "tabel 2 figuur\nL = log( ) t M = log( ) G 4,0\nM\n0,90 0,67\n3,5\n1,00 1,32\n1,18 2,20 3,0\n1,30 2,68\n1,40 3,00 2,5\n1,48 3,23\n1,54 3,43 2,0\n1,58 3,54\n1,5\n1,0\n0,5\n0 0 0,2 0,4 0,6 0,8 1,0 1,2 1,4 1,6 1,8\nL\nDe punten in de figuur liggen bij benadering op een bergparabool. Deze\nparabool is in de figuur getekend. Bij deze parabool hoort de volgende\nformule:\nM = − 7,131 11,305 + ⋅ L − 2,892 ⋅ L 2\nHet gewicht van een foetus van 30 weken kan met deze formule worden\nberekend: bij t = 30 hoort L = log(30) ≈ 1,48 . Met de formule kun je de\nwaarde van M en daarna de bijbehorende waarde van G berekenen. Die\nwaarde wijkt af van de waarde volgens tabel 1.",
+      "question_text": "Bereken hoeveel deze afwijking bedraagt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2016-2/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "L = log(30) ≈ 1,48 invullen in de formule geeft M = 3,27 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "G = 10 3,27 ≈ 1862 (gram)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Deze waarde wijkt 162 af van de waarde in de tabel",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAndere antwoorden, mits consistent op basis van de verstrekte gegevens,\nzijn mogelijk en leiden niet tot het in mindering brengen van scorepunten.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2016-2-q14",
+      "exam_id": "vwo-wiskunde-c-2016-2",
+      "question_number": 14,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "Prille groei",
+      "intro_text": "Als de parabool van de figuur de groei goed beschrijft, dan zou de grafiek\nmoeten stijgen gedurende de hele zwangerschap.",
+      "question_text": "Bereken de waarde van t waar de grafiek van M weer gaat dalen en leg\nuit dat dit voor het model geen bezwaar is.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Beschrijven hoe het maximum gevonden wordt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "M is maximaal als L ≈ 1,95",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dan is t ≈ 89",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een zwangerschap duurt nooit 89 weken",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores\nHalli Galli",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2016-2-q15",
+      "exam_id": "vwo-wiskunde-c-2016-2",
+      "question_number": 15,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "aantal kaarten 5 3 3 2 1",
+      "intro_text": "In deze opgave wordt het spel gespeeld met twee spelers, A en B.\nHet spel kaarten wordt goed geschud. Vervolgens krijgt eerst speler A\n28 kaarten. Daarna krijgt speler B de overige kaarten.",
+      "question_text": "Bereken de kans dat de eerste vier kaarten van speler A allemaal\nbananenkaarten zijn.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2016-2/fig-p10-01.png",
+        "/exam-assets/vwo-wiskunde-c-2016-2/fig-p10-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "P(eerste kaart is een bananenkaart) = 14",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "P(eerste vier kaarten bananenkaarten) = 14 13 12 11 ⋅ ⋅ ⋅",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 0,003 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "56\n56 55 54 53\nof\n 14  42 \n  \n 4  0 \n- P(eerste vier kaarten bananenkaarten) = (2p)\n 56 \n \n 4 \n- Het antwoord: 0,003 (of nauwkeuriger) (1p)\nOpmerking\nVoor een antwoord gebaseerd op trekking met teruglegging, ten hoogste\n1 scorepunt toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2016-2-q16",
+      "exam_id": "vwo-wiskunde-c-2016-2",
+      "question_number": 16,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "aantal kaarten 5 3 3 2 1",
+      "intro_text": "In werkelijkheid ziet de speler zijn kaarten niet: de speler legt ze dicht\n(dat wil zeggen: met de afbeelding naar beneden) voor zich neer op een\nstapel.\nHet spel gaat dan als volgt: beide spelers pakken tegelijk de bovenste\nkaart van hun dichte stapel en leggen die op hun open stapel. Zie foto.\nfoto\nIn het midden staat een bel. Zodra er van een vruchtensoort precies\n5 vruchten op de twee open kaarten samen zichtbaar zijn, slaat iedere\nspeler zo snel mogelijk op de bel. Zie bijvoorbeeld de situatie op de foto.\nOf er dan ook nog andere vruchten met andere aantallen te zien zijn, is\ndaarbij niet van belang. Dus ook bij, bijvoorbeeld, het zichtbaar zijn van\neen kaart met 5 citroenen en een andere kaart met 2 pruimen moet er op\nde bel geslagen worden.\nDe speler die het eerst op de bel slaat, krijgt de open stapel van zijn\ntegenstander. Deze legt hij met de afbeelding naar beneden onder zijn\neigen dichte stapel. Het doel van het spel is om zo alle kaarten te winnen.\nBij het begin van het spel heeft iedere speler een dichte stapel van\n28 kaarten voor zich. Beide spelers draaien hun eerste kaart om. Omdat\nde kaarten willekeurig verdeeld zijn, mag je voor het berekenen van de\nkansen uitgaan van één goed geschudde stapel van 56 kaarten waarvan\nje de twee bovenste omdraait. Je ziet dan een aantal vruchten.",
+      "question_text": "Bereken de kans dat daar precies 5 pruimen bij zijn.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "P(in totaal 5 pruimen zichtbaar) = P(5 en 0) + P(4 en 1) + P(3 en 2)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "P(5 en 0 pruimen zichtbaar) = 2 56 55 ⋅ ⋅ (of )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "P(4 en 1 pruimen zichtbaar) = 2 56 55 ⋅ ⋅ (of )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "P(3 en 2 pruimen zichtbaar) = 2 56 55 ⋅ ⋅ (of )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde kans is 61",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": " 1 42 \n \n1 42  1 1 \n 56 \n \n 2 \n 2 5\n\n2 5  1 1\n 56 \n \n 2 \n 3 3\n\n3 3  1 1\n 56 \n \n 2 \n1540 of 0,04 (of nauwkeuriger)\nOpmerkingen\n− Voor een antwoord gebaseerd op trekking met teruglegging, ten\nhoogste 3 scorepunten toekennen.\n− Als de factor 2 consequent vergeten is, dan ten hoogste 3 scorepunten\ntoekennen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2016-2-q17",
+      "exam_id": "vwo-wiskunde-c-2016-2",
+      "question_number": 17,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "aantal kaarten 5 3 3 2 1",
+      "intro_text": "Heel soms gebeurt het dat speler A een kaart met 5 citroenen boven op\nzijn eigen stapel legt en speler B een kaart met 5 aardbeien. En het\ngebeurt ook wel eens precies andersom.",
+      "question_text": "Bereken op hoeveel manieren er in totaal 10 vruchten tegelijk zichtbaar\nkunnen zijn tijdens het spel.\nA en B spelen dit spel vaker en het is opgevallen dat speler A vaak net\nwat trager reageert dan speler B. Neem aan dat speler A steeds een kans\nvan 0,4 heeft om als eerste op de bel te drukken.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voor speler A zijn er 4 verschillende kaarten met 5 vruchten",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor speler B zijn er dan nog 3 kaarten over",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dat levert 4 3 ⋅= 12 manieren",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Er zijn 4 verschillende kaarten met 5 vruchten (1p)\nDat levert 6 (of 4 \n-  ) combinaties op met twee soorten vruchten (1p)\n 2\n- Er moet onderscheid gemaakt worden tussen de kaarten van speler A en\nspeler B dus er zijn 2 6 ⋅ = 12 manieren 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2016-2-q18",
+      "exam_id": "vwo-wiskunde-c-2016-2",
+      "question_number": 18,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "aantal kaarten 5 3 3 2 1",
+      "intro_text": null,
+      "question_text": "Bereken de kans dat als er in een spelletje 20 keer op de bel gedrukt\nwordt, speler A hierbij hoogstens 6 keer de eerste is.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het aantal keer X dat speler A als eerste op de bel drukt, is binomiaal verdeeld met n = 20 en p = 0,4",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde kans is P( X ≤ 6)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze kans berekend wordt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde kans is 0,25 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores\nLampen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2016-2-q19",
+      "exam_id": "vwo-wiskunde-c-2016-2",
+      "question_number": 19,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Tabel"
+      ],
+      "group_title": "Lampen",
+      "intro_text": "Sinds enkele jaren is de handel in gloeilampen verboden. Het is de\nbedoeling dat iedereen overstapt op spaarlampen of LED-lampen. In deze\nopgave houden we ons met gloei-, spaar- en LED-lampen bezig.\nSpaarlampen bestaan al sinds 1982, maar hebben nooit de populariteit\nvan de gloeilamp kunnen bedreigen. Toch is een gloeilamp op de lange\ntermijn een stuk minder voordelig dan een spaarlamp: de levensduur van\neen gloeilamp is veel korter dan die van een spaarlamp én een gloeilamp\ngebruikt vijf keer zoveel energie als een spaarlamp om dezelfde\nlichtsterkte te produceren.\nHet energieverbruik per tijdseenheid van lampen (het wattage) wordt\nuitgedrukt in watt (W). Er geldt dus dat een gloeilamp een vijf keer zo\nhoog wattage heeft als een spaarlamp die evenveel licht geeft. Zie ook\nde tabel.\ntabel vergelijking gloei- en spaarlamp van dezelfde lichtsterkte\nlevensduur wattage aanschafprijs\ngloeilamp 1300 uur 75 W € 0,50\nspaarlamp 7800 uur 15 W € 6,50\nDe prijs van elektriciteit is € 0,23 per kWh (kilowattuur). Dat wil zeggen\ndat het gebruik van 1 kW (= 1000 W) gedurende 1 uur € 0,23 kost.\nBijvoorbeeld: een lamp met een wattage van 100 W die drie uur brandt,\nzal 100 3 0,23 ≈ €0,07 aan elektriciteit kosten.\n1000 ⋅⋅\nDe gebruikskosten van lampen bestaan uit de aanschafkosten en de\nkosten om ze te laten branden. Een spaarlamp van 15 watt zal tijdens zijn\ngehele levensduur van 7800 uur een stuk goedkoper zijn dan het gebruik\nvan meerdere gloeilampen met dezelfde lichtsterkte die samen\n7800 branduren hebben.",
+      "question_text": "Bereken hoeveel goedkoper de spaarlamp is. Geef je antwoord in centen\nnauwkeurig.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2016-2/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er zijn 6 gloeilampen nodig",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De kosten voor een gloeilamp: 0,50 + ⋅ 1300 0,23 ( ⋅ = € 22,925) (of 1000 ≈ €22,93)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De kosten voor de 6 gloeilampen: €137,55",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De kosten voor de spaarlamp: 6,50 + ⋅ 7800 0,23 ⋅ = €33,41",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De spaarlamp is €137,55 − €33,41 = €104,14 goedkoper",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "75\n15\n1000\nof\n- Er zijn 6 gloeilampen nodig dus de aanschafkosten voor de gloeilampen\nzijn 6 0,50 ⋅ = €3,00 1\nDe gloeilampen kosten aan elektriciteit 7800 75 0,23 ⋅\n- ⋅ = €134,55 (1p)\n1000\nDe spaarlamp kost aan elektriciteit 7800 15 0,23 ⋅\n- ⋅ = € 26,91 (1p)\n1000\n- Gebruikskosten gloeilampen: € 137,55 en gebruikskosten spaarlamp:\n€ 33,41 1\n- De spaarlamp is €137,55 − €33,41 = €104,14 goedkoper (1p)\nOpmerking\nAls een kandidaat de geldeenheid niet vermeld heeft, hiervoor geen\nscorepunten in mindering brengen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2016-2-q20",
+      "exam_id": "vwo-wiskunde-c-2016-2",
+      "question_number": 20,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [],
+      "group_title": "Lampen",
+      "intro_text": "Stella heeft een spaarlamp gekocht van 12 W. Deze lamp kostte € 8,40.\nEen gloeilamp van 60 W, dus met dezelfde lichtsterkte, kost € 0,60. De\nspaarlamp is al goedkoper bij een aantal branduren dat kleiner is dan de\nlevensduur van één gloeilamp met dezelfde lichtsterkte.",
+      "question_text": "Onderzoek na hoeveel branduren de gebruikskosten van de spaarlamp\nlager zijn dan die van één gloeilamp.\nDe laatste jaren is de LED-lamp steeds populairder aan het worden. Deze\nlampen zijn nóg zuiniger dan spaarlampen en gaan bovendien nog veel\nlanger mee.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De gloeilamp kost per uur 60 0,23 = €0,0138",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De spaarlamp kost per uur 12 0,23 = €0,00276",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het prijsverschil is na uur goedgemaakt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Vanaf 707 branduren (of nauwkeuriger) is de spaarlamp voordeliger",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "1000 ⋅\n1000 ⋅\n8,40 − 0,60\n0,0138 − 0,00276\nof\n60\n- De kosten van de gloeilamp zijn 0,60 + × 0,23 aantal branduren × (1p)\n1000\n12\n- De kosten van de spaarlamp zijn 8,40 + × 0,23 aantal branduren × (1p)\n1000\n- Beschrijven hoe de vergelijking\n60 12\n0,60 + × 0,23 aantal branduren=8,40 × + × 0,23 aantal branduren ×\n1000 1000\nkan worden opgelost 1\n- Vanaf 707 branduren (of nauwkeuriger) is de spaarlamp goedkoper (1p)\nOpmerking\nAls een kandidaat de geldeenheid niet vermeld heeft, hiervoor geen\nscorepunten in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2016-2-q21",
+      "exam_id": "vwo-wiskunde-c-2016-2",
+      "question_number": 21,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Grafiek tekenen",
+        "Berekenen",
+        "Tekenen & Construeren"
+      ],
+      "group_title": "Lampen",
+      "intro_text": "In de grafiek is het verband getekend tussen het wattage van gloeilampen\nen het wattage van LED-lampen met dezelfde lichtsterkte.\ngrafiek\nWattage 4,8\nLED-lamp (W) 4,4\n4\n3,6\n3,2\n2,8\n2,4\n2\n1,6\n1,2\n0,8\n0,4\n0\n0 2 4 6 8 10 12 14 16 18 20 22 24 26 28 30 32 34 36\nWattage gloeilamp (W)\nHet is duidelijk dat een LED-lamp een veel lager wattage heeft dan een\ngloeilamp die dezelfde hoeveelheid licht geeft. Het verschil is zo groot dat\nje kunt inzien dat een LED-lamp een lager wattage heeft dan een\nspaarlamp die dezelfde hoeveelheid licht geeft.",
+      "question_text": "Bereken hoeveel procent meer wattage een spaarlamp nodig heeft,\nvergeleken met een LED-lamp die dezelfde hoeveelheid licht geeft.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2016-2/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het aflezen van een geschikt punt op de grafiek, bijvoorbeeld (32; 3,8)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het wattage van een spaarlamp die dezelfde hoeveelheid licht geeft als een gloeilamp van 32 W is ( 32 = )6,4",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een spaarlamp van 6,4 W heeft ( 6,4 ≈ )1,68 maal zoveel wattage nodig 3,8 als een LED-lamp die dezelfde hoeveelheid licht geeft",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 68(%) (meer)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\n5\nOpmerking\nBij deze vraag een afleesmarge op de verticale as van 0,1 W hanteren.\n5 Inzenden scores\nVerwerk de scores van alle kandidaten per examinator in het programma WOLF.\nZend de gegevens uiterlijk op 28 juni naar Cito.\neinde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": null
+}

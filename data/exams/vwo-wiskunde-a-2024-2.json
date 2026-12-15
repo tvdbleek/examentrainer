@@ -1,0 +1,981 @@
+{
+  "id": "vwo-wiskunde-a-2024-2",
+  "subject": "Wiskunde A",
+  "year": 2024,
+  "period": 2,
+  "title": "VWO Wiskunde A 2024 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 2.2,
+  "max_points": 77,
+  "source_url": "https://www.examenblad.nl/2024/vwo/vakken/exacte-vakken/wiskunde-a-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-a-2024-2-q01",
+      "exam_id": "vwo-wiskunde-a-2024-2",
+      "question_number": 1,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Duurzamer douchen",
+      "intro_text": "De laatste tientallen jaren wordt er door de overheid aandacht besteed\naan duurzamer leven.\nOp de website milieucentraal.nl zijn onder andere de volgende tips over\nduurzamer douchen te vinden:\n- Gebruik een waterbesparende douchekop, die laat 7,2 liter water per\nminuut door in plaats van 10 liter water per minuut bij een gewone\ndouchekop.\n- Douch korter, 5 minuten in plaats van 7,4 minuten.\n- Douch minder vaak, niet dagelijks, maar vijf keer per week en was je\nde andere twee keer bij de wastafel. Bij wassen bij de wastafel wordt\ngemiddeld maar 3 liter water per keer verbruikt.\nWe bekijken een Nederlander die dagelijks 7,4 minuten met een gewone\ndouchekop doucht. Deze persoon besluit alle hierboven genoemde tips op\nte volgen. Hierdoor neemt het waterverbruik per week flink af.",
+      "question_text": "Bereken met hoeveel procent het waterverbruik afneemt. Geef je\nantwoord in een geheel aantal procenten.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Vóór het opvolgen van de tips was het waterverbruik voor het douchen 7,4 10 7 × × = 518 (liter per week)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Na het opvolgen van de tips is het waterverbruik voor het douchen en wassen bij de wastafel 5 7,2 5 × ×+ 2 3 ×= 186 (liter per week)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "=- 0,640... , dus) 64 (%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Het antwoord: (186 - 518\n518",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2024-2-q02",
+      "exam_id": "vwo-wiskunde-a-2024-2",
+      "question_number": 2,
+      "subject": "Wiskunde A",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Duurzamer douchen",
+      "intro_text": "Het water dat uit een douchekop komt, noemen we douchewater. In het\nvervolg van deze opgave nemen we het volgende aan:\n- De temperatuur van douchewater is gelijk aan 38 °C.\n- Tijdens een douchebeurt wordt 7,2 liter douchewater per minuut\ngebruikt.\nIn de meeste huishoudens wordt voor douchewater koud water met warm\nwater vermengd. De verhouding tussen de hoeveelheid koud en warm\nwater bepaalt de temperatuur van het douchewater.\nAls er 3,2 liter koud water van 10 °C met 4 liter warm water van 60 °C\nvermengd wordt, ontstaat er 7,2 liter douchewater van afgerond 38 °C.",
+      "question_text": "Bereken in één decimaal nauwkeurig de temperatuur in °C van dit\ndouchewater.\nWater verwarmen kost energie. Door gebruik te maken van douche\nwarmteterugwinning kan er duurzamer worden gedoucht. Bij deze\ntechniek wordt er uit het water dat het riool instroomt warmte gehaald,\nwaardoor er minder energie nodig is om douchewater (van 38 °C) te\nverkrijgen. Het apparaat waarmee dit gebeurt, wordt een douche-wtw\ngenoemd.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "3,2 10 × + 4 60( × = 272)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De temperatuur van het douchewater is dan 272",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 37,8 (°C)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "7,2\nof\n- De verhouding koud water : warm water is 3,2 : 4 (1p)\n- De temperatuur van het douchewater is dan 3,2 × 10 + 4 × 60 (1p)\n7,2 7,2\n- Het antwoord: 37,8 (°C) (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2024-2-q03",
+      "exam_id": "vwo-wiskunde-a-2024-2",
+      "question_number": 3,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Vergelijking"
+      ],
+      "group_title": "Duurzamer douchen",
+      "intro_text": "Als er geen douche-wtw geïnstalleerd is, zijn de energiekosten tijdens een\ndouchebeurt gemiddeld 5,8 cent per minuut.\nAls er wel een douche-wtw geïnstalleerd is, zijn de energiekosten voor\neen douchebeurt te berekenen met de formule\nK = 5,75 + 2,92 t\nHierin is K de energiekosten per douchebeurt in centen en t de tijd in\nminuten die een douchebeurt duurt, met t groter dan 0.\nEen vierpersoonshuishouden laat bij de verbouwing van de badkamer\nvoor 650 euro een douche-wtw installeren. De energiekosten om\ndouchewater te verkrijgen gaan hierdoor omlaag in vergelijking met de\nsituatie zonder douche-wtw. We nemen aan dat alle vier de personen vijf\ndagen per week douchen en dat elke douchebeurt vijf minuten duurt.\nOp een bepaald moment zal dit huishouden met de douche-wtw in totaal\nnet zoveel aan energiekosten voor het douchen bespaard hebben als dat\nde installatie van de douche-wtw gekost heeft.",
+      "question_text": "Bereken na hoeveel jaar dit het geval is. Geef je antwoord in één\ndecimaal.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Per douchebeurt zijn de kosten ( K = )5,75 + 2,92 5( × = 20,35) (cent)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De besparing per douchebeurt is dus 5,8 5 ×- 20,35 ( 8,65) = (cent)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Na ( 0,0865 = )7514,... douchebeurten is de douche-wtw terugverdiend",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: ( 7514,... 7,22... , dus na) 7,2 (jaar)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "650\n52 4 5 = ××\nof\nVraag Antwoord Scores\n- Per douchebeurt zijn de kosten D = 5,75 + 2,92 5( × = 20,35) (cent) (1p)\n- Een jaar douchen met douche-wtw (voor het hele huishouden) kost\n52 4 5 20,35( ××× = 21164) (cent) 1\n- Zonder douche-wtw zouden de kosten voor een jaar douchen (voor het\nhele huishouden) gelijk zijn aan 52 4 5 5 5,8( ×××× = 30160) (cent) 1\n650\n- Het antwoord: ( 211,64 = 7,22... , dus na) 7,2 (jaar) (1p)\n301,60 -\nOpmerking\nAls gewerkt is met 365/7 (of 365,25/7) weken hiervoor geen scorepunten in\nmindering brengen.\nVraag Antwoord Scores\nWonen in New York",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2024-2-q04",
+      "exam_id": "vwo-wiskunde-a-2024-2",
+      "question_number": 4,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Exponentieel"
+      ],
+      "group_title": "Wonen in New York",
+      "intro_text": "Wonen in het centrum van een grote stad is in het algemeen duurder dan\nwonen buiten het centrum. In figuur 1 staan de huurprijzen per maand in\n2016 van 1- en 3-kamerappartementen in New York, uitgezet tegen de\nreistijd met het openbaar vervoer tot 42nd Street, een van de\nbelangrijkste straten in het commerciële centrum. Figuur 1 staat ook\nvergroot op de uitwerkbijlage.\nfiguur 1\nEen punt in figuur 1 stelt niet de huurprijs van één appartement voor,\nmaar de gemiddelde huurprijs van alle appartementen met dezelfde\nreistijd.\nVerhuurders van appartementen gebruiken soms de volgende vuistregel:\nVoor elke kamer meer in een appartement stijgt de huurprijs met\nongeveer 25%.\nWe bekijken appartementen met een reistijd van 25 minuten.",
+      "question_text": "Onderzoek met behulp van figuur 1 op de uitwerkbijlage of de gemiddelde\nhuurprijs van deze appartementen aan bovenstaande vuistregel voldoet.\nIn figuur 2 op de uitwerkbijlage zijn aan figuur 1 twee trendlijnen\ntoegevoegd. In het vervolg van deze opgave gaan we uit van deze\ntrendlijnen en niet meer van de individuele datapunten.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2024-2/fig-p06-02.png",
+        "/exam-assets/vwo-wiskunde-a-2024-2/fig-p06-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-a-2024-2/worksheet-q04.png",
+      "rubric": [
+        {
+          "criterion": "Bij een reistijd van 25 minuten hoort een huurprijs van $ 2250 voor een 1-kamerappartement en een huurprijs van $ 3400 voor een 3-kamerappartement",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "2250 1,25 × 2 = 3515,... (of 3400:1,25 2 = 2176 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een passende conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Bij een reistijd van 25 minuten hoort een huurprijs van $ 2250 voor een\n1-kamerappartement en een huurprijs van $ 3400 voor een\n3-kamerappartement 1\n3400 1\n- 2250 = 1,51... en 1,51... 2 = 1,229... (dus de toename is 22,9…% per\nkamer) 1\n- Een passende conclusie (1p)\nOpmerkingen\n- De toegestane marge bij het aflezen van de huurprijzen is $ 100.\n- Als er niet exponentieel gerekend is maximaal 1 scorepunt aan deze\nvraag toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2024-2-q05",
+      "exam_id": "vwo-wiskunde-a-2024-2",
+      "question_number": 5,
+      "subject": "Wiskunde A",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Lijnen tekenen",
+        "Verklaren & Uitleggen",
+        "Tekenen & Construeren"
+      ],
+      "group_title": "Wonen in New York",
+      "intro_text": "We bekijken een 1-kamerappartement met een reistijd van 15 minuten tot\n42nd Street. Voor de huurprijs van dit appartement kun je ook een\n3-kamerappartement huren. De reistijd tot 42nd Street vanaf dat\n3-kamerappartement is wel langer dan de reistijd vanaf het\n1-kamerappartement.",
+      "question_text": "Bepaal met behulp van figuur 2 op de uitwerkbijlage hoeveel langer de\nreistijd vanaf dat 3-kamerappartement is. Licht je antwoord toe en geef je\nantwoord in hele minuten.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-a-2024-2/worksheet-q05.png",
+      "rubric": [
+        {
+          "criterion": "Het tekenen van een horizontale lijn door het punt op de trendlijn van de 1-kamerappartementen bij een reistijd van 15 (minuten)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Die horizontale lijn snijdt de trendlijn van de 3-kamerappartementen bij een reistijd van 33 (minuten)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (33 15 )18 - = (minuten)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nDe toegestane marge bij het bepalen van de reistijd voor het\n3-kamerappartement is 2 minuten.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2024-2-q06",
+      "exam_id": "vwo-wiskunde-a-2024-2",
+      "question_number": 6,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Formule"
+      ],
+      "group_title": "Wonen in New York",
+      "intro_text": "De formule die past bij de trendlijn van de 3-kamerappartementen is:\nH = 20 367 × r- 0,571\nHierin is H de huurprijs per maand van een 3-kamerappartement in dollars\nen r de reistijd tot 42nd Street in minuten.",
+      "question_text": "Beredeneer aan de hand van de formule, zonder getallen in te vullen of\neen schets/tekening te maken, dat de huurprijs H hoger wordt als de\nreistijd r korter wordt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De formule herschrijven tot H =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Als r kleiner wordt, wordt r 0,571 kleiner",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Als r kleiner wordt, wordt er in de formule door een kleiner getal gedeeld dus wordt H groter",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "20 367\nr 0,571\nof\nVraag Antwoord Scores\n- Door de negatieve exponent wordt r- 0,571 groter als r kleiner wordt (2p)\n- Als r kleiner wordt, wordt er in de formule met een groter getal\nvermenigvuldigd dus wordt H groter 1\nOpmerking\nIn het tweede antwoordalternatief voor het eerste antwoordelement\nuitsluitend 0 of 2 scorepunten toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2024-2-q07",
+      "exam_id": "vwo-wiskunde-a-2024-2",
+      "question_number": 7,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Formule",
+        "Vergelijking"
+      ],
+      "group_title": "Wonen in New York",
+      "intro_text": "Voor 1-kamerappartementen is de formule van de trendlijn:\nP = 5800 - 2572 log( ) × r\nHierin is P de huurprijs per maand van een 1-kamerappartement in dollars\nen r de reistijd tot 42nd Street in minuten.\nEr zijn in New York bewoners van een 1-kamerappartement met een\nbepaalde reistijd tot 42nd Street die theoretisch minstens $ 75 huur\nzouden kunnen besparen door één minuut verder weg van 42nd Street in\neen ander 1-kamerappartement te gaan wonen.\nOfwel, voor deze bewoners geldt: als de reistijd tot 42nd Street met één\nminuut toeneemt, dan daalt de huurprijs met minstens $ 75.",
+      "question_text": "Onderzoek met behulp van de formule voor P hoelang de reistijd van deze\nbewoners maximaal is. Geef je antwoord in hele minuten.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(Een tabel met in ieder geval) P (14) = 2852,... , P (15) = 2775,... en P (16) = 2703,...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De verschillen ( (15) P - P (14) = 2775,... - 2852,... ) =- 77,... en ( (16) P - P (15) = 2703,... - 2775,... ) =- 72,...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (maximaal) 14 (minuten)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- De vergelijking P r ( + 1) - P r ( ) =- 75 moet worden opgelost (1p)\n- Beschrijven hoe deze vergelijking kan worden opgelost (1p)\n- Het antwoord: (dit geeft r = 14,3... , dus maximaal) 14 (minuten) (1p)\nOpmerking\nAls het antwoord (maximaal) 14 (minuten) met behulp van de afgeleide is\ngevonden, hiervoor geen scorepunten in mindering brengen.\nVraag Antwoord Scores\nDaglengte",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2024-2-q08",
+      "exam_id": "vwo-wiskunde-a-2024-2",
+      "question_number": 8,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Grafiek"
+      ],
+      "group_title": "Daglengte",
+      "intro_text": "Gedurende het hele jaar veranderen het tijdstip van zonsopkomst en het\ntijdstip van zonsondergang van dag tot dag. In de figuur zie je periodieke\ngrafieken van de tijdstippen van de zonsopkomst en de zonsondergang in\nDe Bilt voor een jaar met 365 dagen. In de figuur is geen rekening\ngehouden met de zomertijd.\nfiguur\nHet meest vroege tijdstip waarop de zon onder gaat is op 12 december\nom 16:30 uur. Het meest late tijdstip dat de zon onder gaat is in de zomer\nom 21:00 uur. Met behulp van deze gegevens kan voor het tijdstip van de\nzonsondergang een model opgesteld worden van de vorm\nT = a + b × sin( ( c t - d ))\nonder\nHierin is T het tijdstip van de zonsondergang in uren en t de tijd in\nonder\ngehele dagen met t = 0 op 1 januari. Bijvoorbeeld bij 12 december hoort\nt = 345 . Dit geeft T = 16,5 dus de zon gaat dan onder om 16:30 uur.\nonder\nNa afronding van c en d geldt: T = 18,75 + 2,25sin(0,0172( t - 71)) .\nonder",
+      "question_text": "Laat zien hoe de waarden van a, b, c en d uit de gegevens volgen.\nHet model voor het tijdstip van de zonsopkomst is:\nT = 6,58 + 2,25sin(0,0172( t - 272))\nop\nHierin is T het tijdstip van de zonsopkomst in uren en t de tijd in gehele\nop\ndagen met t = 0 op 1 januari.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2024-2/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(De evenwichtsstand is) a = = 18,75 en (de amplitude is) 2 b = 18,75 16,5 - = 2,25",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "c = = 0,01721... (dus na afronding geldt c = 0,0172 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "d = 345 - × 3 365 = 71,25 (dus na afronding geldt d = 71 )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "16,5 + 21\n2π\n365\n4",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2024-2-q09",
+      "exam_id": "vwo-wiskunde-a-2024-2",
+      "question_number": 9,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Vergelijking"
+      ],
+      "group_title": "Daglengte",
+      "intro_text": null,
+      "question_text": "Bereken hoeveel dagen van het jaar de zonsopkomst in De Bilt vóór\n06:30 uur plaatsvindt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "T op(91) = 6,5...( 6,5)  , T op(92) = 6,4...( 6,5)  , T op(269) = 6,4...( 6,5)  en T op(270) = 6,5...( 6,5) ",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Dus vanaf t = 92 tot en met t = 269 (vindt de zonsopkomst in De Bilt vóór 06:30 uur plaats,) dit zijn (269 - 91 )178 = dagen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Beschrijven hoe de vergelijking 6,58 + 2,25sin 0,0172(  t - 272)  = 6,5\nkan worden opgelost 1\n- Dit geeft t = 91,4... en t = 269,9... (1p)\n- Dus vanaf t = 92 tot en met t = 269 (vindt de zonsopkomst in De Bilt\nvóór 06:30 uur plaats,) dit zijn (269 - 91 )178 = dagen 1\nOpmerking\nIn het eerste antwoordalternatief voor het eerste antwoordelement voor\nelke ontbrekende of verkeerde waarde 1 scorepunt in mindering brengen tot\neen maximum van 2 scorepunten.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2024-2-q10",
+      "exam_id": "vwo-wiskunde-a-2024-2",
+      "question_number": 10,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Daglengte",
+      "intro_text": "Het meest vroege tijdstip van zonsopkomst valt later in het jaar dan het\nmeest late tijdstip van de zonsondergang.",
+      "question_text": "Bereken hoeveel dagen later.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Beschrijven hoe de t-waarde van het maximum van T onder en de t-waarde van het minimum van T op gevonden kunnen worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft t = 162,3... en t = 180,67...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (op t = 162 is T onder maximaal en op t = 181 is T op minimaal, dus) (181 162 - = )19 (dagen later)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\nVraag Antwoord Scores\n- T onder(161) = 20,9994... , T onder(162) = 20,9999... en\nT onder(163) = 20,9998... 1\n- T op(180) = 4,3301... , T op(181) = 4,3300... en T op(182) = 4,3305... (1p)\n- Het antwoord: (op t = 162 is T onder maximaal en op t = 181 is T op\nminimaal, dus) (181 162 - = )19 (dagen later) 1\nof\n- Uit de formule voor T onder volgt dat T onder maximaal is voor\nt = 71 + 1 × 365 = 162,25 1\n4\n- Uit de formule voor T op volgt dat T op minimaal is voor\nt = 272 - × 1 365 = 180,75 1\n4\n- Het antwoord: (op t = 162 is T onder maximaal en op t = 181 is T op\nminimaal, dus) (181 162 - = )19 (dagen later) 1\nOpmerkingen\n- Bij het tweede antwoordalternatief moeten in zowel het eerste als in het\ntweede antwoordelement alle drie de waarden gegeven zijn.\n- Als in het derde antwoordalternatief in het eerste antwoordelement\ngerekend wordt met t = 345 - × 1 365 = 162,5 resulterend in\n2\neindantwoord 18 (dagen later), hiervoor geen scorepunten in mindering\nbrengen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2024-2-q11",
+      "exam_id": "vwo-wiskunde-a-2024-2",
+      "question_number": 11,
+      "subject": "Wiskunde A",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Daglengte",
+      "intro_text": "Doordat het tijdstip van zonsopkomst en het tijdstip van zonsondergang\ngedurende het hele jaar veranderen, verandert gedurende het jaar ook de\ndaglengte, dat is de tijd tussen zonsopkomst en zonsondergang.\nOp 21 maart begint op het noordelijk halfrond de lente. De daglengte\nneemt dan het meest toe.",
+      "question_text": "Bereken met hoeveel minuten per dag de daglengte in De Bilt toeneemt\nals de lente begint. Geef je antwoord in één decimaal.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Bij 21 maart hoort t = 79",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De daglengte wordt gegeven door ( L = )18,75 + 2,25sin(0,0172( t - 71)) - (6,58 + 2,25sin(0,0172( t - 272)))",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het berekenen van de daglengtes ( (79) )12,080... L = en ( (80) )12,156... L = (uur)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (op 21 maart is) de toename 12,156... 12,080... - = 0,076... (uren per dag) (en 0,076... 60 × = 4,58... , dus) 4,6 (minuten per dag)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Bij 21 maart hoort t = 79 (1p)\n- De daglengte wordt gegeven door\n( L = )18,75 + 2,25sin(0,0172( t - 71)) - (6,58 + 2,25sin(0,0172( t - 272))) 1\n d L \n- Beschrijven hoe   berekend kan worden (1p)\n d t  t = 79\n- Het antwoord: (op 21 maart is) de toename 0,076… (uren per dag) (en\n0,076... 60 × = 4,58... , dus) 4,6 (minuten per dag) 1\nVraag Antwoord Scores\nMinder werken",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2024-2-q12",
+      "exam_id": "vwo-wiskunde-a-2024-2",
+      "question_number": 12,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Minder werken",
+      "intro_text": "In 2020 publiceerde de onderzoeker Charlie Giattino de resultaten van\neen onderzoek naar de welvaart in een land. Welvaart is een maat voor\nhoe goed mensen het financieel hebben en wordt (vaak) uitgedrukt in\ndollars.\nVolgens zijn onderzoek was de verdubbelingstijd van de welvaart in\nDuitsland in de periode 1850-1940 gelijk aan 47 jaar.\nVerder volgde uit het onderzoek dat de welvaart in Duitsland vanaf 1950\nbij benadering toeneemt volgens de formule:\nW = 6742e 0,0315 t (formule 1)\nD\nHierin is W de welvaart in Duitsland in dollars en t de tijd in gehele jaren\nD\nmet t = 0 het jaar 1950.\nDe welvaart nam in de periode 1850-1940 langzamer toe dan dat hij sinds\n1950 toeneemt.",
+      "question_text": "Bereken het verschil tussen de verdubbelingstijd van de welvaart in\nDuitsland in de periode 1850-1940 en de verdubbelingstijd sinds 1950.\nGeef je antwoord in gehele jaren.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vergelijking e 0,0315 t = 2 moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft een verdubbelingstijd van 22 (jaar)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: het verschil is (47 - 22 )25 = (jaar)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2024-2-q13",
+      "exam_id": "vwo-wiskunde-a-2024-2",
+      "question_number": 13,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Argumentatie & Redeneren"
+      ],
+      "group_title": "Minder werken",
+      "intro_text": "Giattino deed ook onderzoek naar het verband tussen de welvaart in een\nland en het aantal uren dat een werknemer in dat land gemiddeld per jaar\nwerkt. Voor Duitsland wordt dit verband gegeven door de formule:\nU =- 529,4ln( W ) + 6983 (formule 2)\nD D\nHierin is U het aantal uren dat een werknemer in Duitsland gemiddeld\nD\nper jaar werkt en W de welvaart in Duitsland in dollars. Op basis van\nD\nformule 2 concludeerde Giattino dat naarmate de welvaart toeneemt, het\naantal gewerkte uren afneemt.\nAls de welvaart in Duitsland met 50% toeneemt, dan neemt het gemiddeld\naantal gewerkte uren per werknemer per jaar met een vast aantal af.",
+      "question_text": "Bereken hoeveel uur dit volgens de formule voor U is. Geef je antwoord\nD\nin gehele uren.\nIemand doet de volgende bewering:",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2024-2/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het invullen van twee waarden voor W waarbij de één anderhalf keer D zo groot is als de ander, bijvoorbeeld W D = 1000 en W D = 1500",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft U D(1000) = 3326,0... en U D(1500) = 3111,3...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(3326,0 - 3111,3... = 214,6... , dus) 215 (uur minder)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Het inzicht dat in de formule W vervangen moet worden door D 1,5W D (1p)\n- ln(1,5 W D ) = ln(1,5) + ln( W D ) (1p)\n- - 529,4 ln(1,5) × =- 214,65... , dus 215 (uur minder) (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2024-2-q14",
+      "exam_id": "vwo-wiskunde-a-2024-2",
+      "question_number": 14,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Argumentatie & Redeneren",
+        "Raaklijn & Helling"
+      ],
+      "group_title": "Minder werken",
+      "intro_text": "Als in Duitsland de welvaart toeneemt dan neemt het gemiddeld aantal\ngewerkte uren per werknemer per jaar sneller af bij een hogere welvaart\ndan bij een lagere welvaart.",
+      "question_text": "Beredeneer aan de hand van een formule van de afgeleide van U ,\nD\nzonder getallen in te vullen of een schets/tekening te maken, of deze\nbewering juist is.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2024-2/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De afgeleide =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( is negatief en) als W toeneemt, neemt D toe (of wordt d W D d W D d W D steeds minder negatief)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus U is afnemend dalend D",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(Volgens de bewering is U toenemend dalend, dus) de bewering is D onjuist",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "d U D - 529,4\nd W D W D\nd U D d U D d U D",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2024-2-q15",
+      "exam_id": "vwo-wiskunde-a-2024-2",
+      "question_number": 15,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Formule"
+      ],
+      "group_title": "Minder werken",
+      "intro_text": "Door formule 1 en formule 2 te combineren, kan een formule opgesteld\nworden die het verband benadert tussen het gemiddeld aantal gewerkte\nuren per werknemer per jaar in Duitsland en het jaar. Deze formule is van\nde vorm U = pt + q .\nD",
+      "question_text": "Stel deze formule op. Geef p in drie decimalen en q als een geheel getal.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2024-2/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Substitutie van W = 6742e 0,0315 t geeft D U =- 529,4ln(6742e 0,0315 t ) + 6983",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "ln(6742e 0,0315 t ) = ln(6742) + ln(e 0,0315 t )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "ln(e 0,0315 t ) = 0,0315 t (en ln(6742) = 8,81... )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "U D =- 529,4(0,0315 t + 8,81...) + 6983",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "U D =- 16,676 t + 2316",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "D\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2024-2-q16",
+      "exam_id": "vwo-wiskunde-a-2024-2",
+      "question_number": 16,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Exponentieel"
+      ],
+      "group_title": "Minder werken",
+      "intro_text": "In Nederland groeit de welvaart bij benadering ook exponentieel sinds\n1950. In 1960 was de welvaart in Nederland $ 11 529 en in 2000 was dat\n$ 34 497. Uit de gegevens volgt dat de welvaart in Nederland kan worden\nbeschreven met de formule:\nW = 8766 1,028t × (formule 3)\nN\nHierin is W de welvaart in Nederland in dollars en t de tijd in gehele\nN\njaren met t = 0 het jaar 1950.\nIn formule 3 is de beginhoeveelheid afgerond op helen tot 8766 en de\njaarlijkse groeifactor is afgerond op drie decimalen tot 1,028.",
+      "question_text": "Bereken de beginhoeveelheid in één decimaal en de jaarlijkse groeifactor\nin vier decimalen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De (groei)factor per 40 jaar is 34 497 ( 2,99219...)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus de (groei)factor per jaar is 2,99219... ( 1,02777...)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De beginhoeveelheid is (of )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde beginhoeveelheid en groeifactor zijn 8765,9 en 1,0278",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "11529 =\n40 1 =\n11529 34 497\n1,02777... 10 1,02777... 50",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2024-2-q17",
+      "exam_id": "vwo-wiskunde-a-2024-2",
+      "question_number": 17,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Vergelijking"
+      ],
+      "group_title": "Minder werken",
+      "intro_text": "In 1950 was de welvaart in Nederland groter dan in Duitsland. Bovendien\nnam de welvaart in Nederland toen sneller toe dan die in Duitsland.\nDecennia later haalde de welvaart in Duitsland die in Nederland in. Hieruit\nvolgt dat vanaf een bepaald moment de welvaart in Duitsland sneller\ntoenam dan die in Nederland.\nd W d W",
+      "question_text": "Bereken met behulp van de afgeleiden D en N vanaf welk jaar dit\nd t d t\nhet geval was.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "= 6742e × 0,0315",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "= 8766 1,028 ln(1,028) × ×",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "t = 33 geeft = 600,... en = 602,... , t = 34 geeft d t d t d W D d W N = 619,7... en = 619,0...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (dus vanaf) 1984",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "d W D 0,0315 t\nd t\nd W N t\nd t\nd W D d W N\nd t d t\nof\nd W D 0,0315 t\n- = 6742e × 0,0315 (1p)\nd t\nd W N t\n- = 8766 1,028 ln(1,028) × × (1p)\nd t\nd W D d W N\n- Het oplossen van de vergelijking = (1p)\nd t d t\n- Het antwoord: (dit geeft t = 33,69... , dus vanaf) 1984 (1p)\nOpmerking\nAls gewerkt is met (nauwkeurigere) waarden uit de vorige vraag, hiervoor\ngeen scorepunten in mindering brengen.\nVraag Antwoord Scores\nKrattenbrug",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2024-2-q18",
+      "exam_id": "vwo-wiskunde-a-2024-2",
+      "question_number": 18,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [],
+      "group_title": "foto afbeelding",
+      "intro_text": "De krattenbrug bestaat uit twee even grote torens met daartussen een\noverspanning.\nElke toren bestaat uit 29 lagen gestapelde kratten. De bovenste laag\ngeven we nummer 1, de laag direct daaronder nummer 2, enzovoorts.\nVoor de bovenste 11 lagen geldt voor het aantal kratten per laag:\nA n ( ) = 3,5 n + 3,5 voor lagen met een oneven nummer\nA n ( ) = 3,5 n + 3 voor lagen met een even nummer\nHierin is A n het aantal kratten en n het nummer van de laag. ( )\nElke laag (behalve de bovenste laag natuurlijk) met een oneven nummer\nheeft eenzelfde aantal kratten meer dan de direct daarboven gelegen laag\nmet een even nummer.",
+      "question_text": "Toon dit, zonder gebruik te maken van een getallenvoorbeeld, aan.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2024-2/fig-p12-01.png",
+        "/exam-assets/vwo-wiskunde-a-2024-2/fig-p12-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het inzicht dat A n ( ) - A n ( - 1) met n een oneven nummer berekend moet worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "A n ( ) - A n ( - 1) = 3,5 n + 3,5 - (3,5( n - 1) + 3)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft: A n ( ) - A n ( - 1) = 4 (dus een laag met een oneven nummer heeft telkens 4 kratten meer dan de daarboven gelegen laag met een even nummer)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls een kandidaat A n ( ) - A n ( - 1) heeft berekend met n een even nummer en\nuitkomt op 3 kratten meer, maximaal 2 scorepunten voor deze vraag\ntoekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2024-2-q19",
+      "exam_id": "vwo-wiskunde-a-2024-2",
+      "question_number": 19,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "foto afbeelding",
+      "intro_text": "Neem aan dat voor de overspanning in totaal 4950 kratten zijn gebruikt.\nVoor beide torens geldt dat laag 12 tot en met laag 29 elk evenveel\nkratten bevatte als laag 11.",
+      "question_text": "Bereken het totaal aantal kratten in de hele krattenbrug.\nOp de foto is te zien dat de krattenbrug over een rivier is gebouwd. Deze\nrivier, de Dommel, stroomt midden onder de brug door. In de figuur is de\nsituatie schematisch weergegeven in een assenstelsel. In deze figuur zijn\nvan de brug alleen de torens en de onderkant van de overspanning\nweergegeven. Deze onderkant noemen we de boog.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(Een tabel met) de aantallen 7, 10, 14, 17, 21, 24, 28, 31, 35, 38, 42 in laag 1, 2, …, 11",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het aantal kratten in laag 11 tot en met 29 is (19 42 × = )798",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het aantal kratten in de bovenste 10 lagen is (7 + 10 14 17 + + + 21 + 24 + 28 + 31 + 35 + 38 )225 =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (4950 + 2 (798 × + 225) = )6996 (kratten)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- A (11) = 42 , dus het aantal kratten in laag 11 tot en met 29 is\n 19 42 × =  798 1\n- Het aantal kratten in de eerste 10 lagen is de som van\n5 5\n (3,5(2 n - 1) + 3,5) en  (3,5(2 ) n + 3) 1\nn = 1 n = 1\n- Dat geeft (105 120 + = )225 (kratten) (1p)\n- Het antwoord: (4950 + 2 (798 × + 225) = )6996 (kratten) (1p)\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2024-2-q20",
+      "exam_id": "vwo-wiskunde-a-2024-2",
+      "question_number": 20,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Formule",
+        "Snijpunt",
+        "Vergelijking"
+      ],
+      "group_title": "foto afbeelding",
+      "intro_text": "figuur\nIn de figuur is de grond als x-as genomen en gaat de y-as door het\nhoogste punt van de boog.\nVerder zijn de volgende gegevens bekend, zie de figuur:\n- De boog is 26,7 meter breed.\n- De maximale hoogte van de boog is 5,3 meter ten opzichte van de\ngrond.\n- De Dommel is 9,0 meter breed.\nVoor de boog kan een formule worden opgesteld van de vorm\ny = a x × 2 + b .\nEen persoon met een lengte van 1,90 meter loopt op een afstand van\n6 meter van de waterkant onder de brug door.",
+      "question_text": "Onderzoek of deze persoon rechtop onder de brug door kan lopen.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2024-2/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(Uitgaande van het snijpunt met de y-as (0 ; 5,3) volgt:) b = 5,3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( 26,7 = 13,35 , dus) het punt  13,35; 0 (of ( 13,35; 0)  - ) ligt op de boog",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Invullen in y = a x × + 5,3 geeft: a = =- 0,0297... 13,35 2 (en dus y =- 0,0297... × x 2 + 5,3 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "6 meter vanaf de waterkant geldt: x = ( 9 + 6 = )10,5 (of x =- 10,5 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Invullen van x = 10,5 (of x =- 10,5 ) in de formule geeft y = 2,02...( 1,90)  (meter), dus deze persoon kan rechtop onder de brug doorlopen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2\n2 - 5,3\n2\nof\n- (Uitgaande van het snijpunt met de y-as (0 ; 5,3) volgt:) b = 5,3 (1p)\n- ( 26,7 = 13,35 , dus) het punt  13,35; 0 (of ( 13,35; 0)  - ) ligt op de boog (1p)\n2\n2 - 5,3\n- Invullen in y = a x × + 5,3 geeft: a = =- 0,0297...\n13,35 2\n(en dus y =- 0,0297... × x 2 + 5,3 ) 1\n- 6 meter vanaf de waterkant geldt: x = ( 9 + 6 = )10,5 (of x =- 10,5 ) (1p)\n2\n- Oplossen van de vergelijking - 0,0297... x 2 + 5,3 = 1,90 geeft\nx = 10,6...( 10,5)  (of x =- 10,6...( - 10,5) ), dus deze persoon kan\nrechtop onder de brug doorlopen 1\nVraag Antwoord Scores\nQuoridor",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2024-2-q21",
+      "exam_id": "vwo-wiskunde-a-2024-2",
+      "question_number": 21,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Quoridor",
+      "intro_text": "In deze opgave bekijken we de foto 1\ntweepersoonsvariant van het spel\nQuoridor dat gespeeld wordt met een\nwitte en een zwarte pion en meerdere\nmuurtjes op een speelbord van negen\nbij negen velden. Zie foto 1.\nHet doel van het spel is om met je pion zo snel mogelijk de overkant van\nhet speelbord te bereiken. Om beurten doen de spelers een zet. Een zet\nbestaat uit het verplaatsen van de eigen pion of het neerzetten van een\nnieuw muurtje. In deze opgave kijken we alleen naar het neerzetten van\nde eerste twee muurtjes waarbij de pionnen niet verplaatst worden.\nDe velden zijn vierkantjes en de muurtjes worden in foto 2\ngleuven tussen de velden neergezet. De muurtjes zijn\nidentiek en even lang als twee velden en één gleuf.\nDe muurtjes worden zo neergezet dat zich aan elke zijde\nvan het muurtje precies twee velden en een gleuf\nbevinden. Zie foto 2. De letters in foto 2 staan niet echt\nop het speelbord, maar die zijn toegevoegd om\nde velden een naam te geven.\nMuurtjes kunnen niet geheel of gedeeltelijk over elkaar\nheen neergezet worden, daarom zijn er met elk\nneergezet muurtje minder mogelijkheden om een\nvolgend muurtje neer te zetten.\nHet muurtje op foto 2 staat ergens midden op het speelbord. Het volgende\nmuurtje kan niet op een van de volgende vier plaatsen neergezet worden:\nrechts van A en B, rechts van B en C, rechts van C en D, onder B en F.\nAls het eerste muurtje ergens midden op het bord neergezet is, dan zijn er\ndus vier plaatsen minder om het tweede muurtje neer te zetten. Grenst\nhet eerste muurtje met een uiteinde aan de rand van het speelbord, dan\nzijn er drie plaatsen minder om het tweede muurtje neer te zetten.\nOp foto 1 zie je een mogelijke situatie waarin beide spelers een muurtje\nhebben neergezet en de witte en zwarte pion nog op hun startpositie\nstaan.",
+      "question_text": "Bereken op hoeveel manieren de eerste twee muurtjes neergezet hadden\nkunnen worden.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2024-2/fig-p14-03.png",
+        "/exam-assets/vwo-wiskunde-a-2024-2/fig-p14-01.png",
+        "/exam-assets/vwo-wiskunde-a-2024-2/fig-p14-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(De muurtjes kunnen horizontaal en verticaal neergezet worden. Er zijn 8 horizontale en 8 verticale gleuven.) Er zijn 16 gleuven waarin muurtjes neergezet kunnen worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(Per gleuf kan een muurtje op 8 plaatsen neergezet worden.) Het eerste muurtje kan op (16 8 )128 ×= plaatsen op het speelbord neergezet worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De startspeler kan op 32 plaatsen een muurtje neerzetten waarvan een uiteinde aan de rand grenst (of de startspeler kan op 96 plaatsen een muurtje neerzetten dat niet met een uiteinde aan de rand grenst)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Als de startspeler het eerste muurtje neerzet zodanig dat een uiteinde van het muurtje aan de rand grenst, dan zijn er (128 - 3 )125 = plaatsen voor het tweede muurtje; als de startspeler het eerste muurtje neerzet zodanig dat niet een uiteinde van het muurtje aan de rand grenst, dan zijn er (128 - 4 = )124 plaatsen voor het tweede muurtje",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De berekening 32 125 × + 96 124 ×",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(Omdat niet te zien is welk muurtje als eerste neergezet is, moet er door 2 gedeeld worden, dus) het eindantwoord: 32 125 × + 96 124 × ( = )7952 (manieren)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2\nof\n- (De muurtjes kunnen horizontaal en verticaal neergezet worden. Er zijn\n8 horizontale en 8 verticale gleuven.) Er zijn 16 gleuven waarin\nmuurtjes neergezet kunnen worden 1\n- (Per gleuf kan een muurtje op 8 plaatsen neergezet worden.) Het eerste\nmuurtje kan op (16 8 )128 ×= plaatsen op het speelbord neergezet\nworden 1\n- Als er geen beperkingen zijn voor het tweede muurtje, dan is het aantal\nmanieren 128 128 × 1\n- De startspeler kan op 32 plaatsen een muurtje neerzetten waarvan een\nuiteinde aan de rand grenst (of de startspeler kan op 96 plaatsen een\nmuurtje neerzetten dat niet met een uiteinde aan de rand grenst) 1\n- Het aantal beperkingen is 32 3 96 4 ×+ × (1p)\n- (Omdat niet te zien is welk muurtje als eerste neergezet is, moet er door\n2 gedeeld worden, dus) het eindantwoord:\n128 × 128 - (32 3 ×+ 96 × 4)\n( = )7952 (manieren) 1\n2\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 21 moet de volgende Opmerking worden toegevoegd: Opmerking Wanneer een kandidaat in het laatste antwoordelement niet door 2 deelt en daarmee uitkomt op het eindantwoord 15 904 (manieren), hiervoor geen scorepunten in mindering brengen. Toelichting: Uit de vraagzin blijkt niet duidelijk genoeg dat er geen rekening gehouden hoeft te worden met de volgorde waarin de eerste twee muurtjes worden neergezet.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q21: bij vraag 21 moet de volgende Opmerking worden toegevoegd: Opmerking Wanneer een kandidaat in het laatste antwoordelement niet door 2 deelt "
+  ]
+}

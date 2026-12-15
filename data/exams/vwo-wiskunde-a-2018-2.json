@@ -1,0 +1,1024 @@
+{
+  "id": "vwo-wiskunde-a-2018-2",
+  "subject": "Wiskunde A",
+  "year": 2018,
+  "period": 2,
+  "title": "VWO Wiskunde A 2018 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 0.6,
+  "max_points": 80,
+  "source_url": "https://www.examenblad.nl/2018/vwo/vakken/exacte-vakken/wiskunde-a-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-a-2018-2-q01",
+      "exam_id": "vwo-wiskunde-a-2018-2",
+      "question_number": 1,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Grafiek tekenen",
+        "Berekenen",
+        "Tekenen & Construeren"
+      ],
+      "group_title": "Knab",
+      "intro_text": "Knab is een tamelijk nieuwe bank, gestart in 2012 als onderdeel van\nAegon. In het begin groeide Knab maar langzaam: eind 2013 had de bank\nnog maar 4500 klanten. Daarom besloot de bank in 2014 de zaken anders\naan te pakken. Dit leverde direct resultaat op, want het aantal klanten is in\n2014 tien keer zo groot geworden.\nZie de figuur. Deze figuur staat ook op de uitwerkbijlage.\nfiguur\naantal 50000\nklanten\n45000\n40000\n35000\n30000\n25000\n20000\n15000\n10000\n5000\n0\n1 4 7 10 13 16 19 22 25 28 31 34 37 40 43 46 49 52\nweeknummer\nIn de figuur zijn door middel van staven de aantallen klanten om de drie\nweken weergegeven. Bovendien is de grafiek getekend van een\nexponentieel model dat de werkelijke aantallen goed benadert.\nHet exponentiële model wordt gegeven door de formule:\nN = 4500 e × 0,0463 × t\nHierin is t de tijd in weken sinds het begin van 2014 met t = 0 in week 1\nen N het aantal klanten.\nIn week 43 lijkt het verschil tussen het aantal klanten volgens het model\nen het werkelijke aantal klanten het grootst.",
+      "question_text": "Bereken dit verschil in week 43. Je kunt hierbij gebruikmaken van de\nfiguur op de uitwerkbijlage. Rond je antwoord af op honderdtallen.\nZoals gezegd is het aantal klanten in het jaar 2014 vertienvoudigd. Dat\nlijkt inderdaad precies een jaar geduurd te hebben.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2018-2/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het werkelijke aantal in week 43 is 33 750",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het berekende aantal op t = 42 is 31 459 (of: het uit de grafiek afgelezen aantal is 31 500)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het gevraagde verschil is 2300",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nBij elke afgelezen waarde is een afleesmarge van 500 toegestaan.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2018-2-q02",
+      "exam_id": "vwo-wiskunde-a-2018-2",
+      "question_number": 2,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Knab",
+      "intro_text": null,
+      "question_text": "Bereken met behulp van de formule het gehele aantal weken dat in het\nmodel nodig is voor een vertienvoudiging.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Beschrijven hoe de vergelijking e 0,0463 t⋅= 10 kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft t = 49,7...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 50 (weken)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2018-2-q03",
+      "exam_id": "vwo-wiskunde-a-2018-2",
+      "question_number": 3,
+      "subject": "Wiskunde A",
+      "topic": "Veranderingen & Differentiëren",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Lijnen tekenen",
+        "Grafiek tekenen",
+        "Tekenen & Construeren",
+        "Grafiek aflezen",
+        "Raaklijn & Helling"
+      ],
+      "group_title": "Knab",
+      "intro_text": "De snelheid waarmee het aantal klanten per week groeit, kun je\nbenaderen door de helling van de grafiek op het betreffende tijdstip te\nbepalen.",
+      "question_text": "Benader met behulp van de grafiek in de figuur op de uitwerkbijlage de\nsnelheid waarmee het aantal klanten per week groeit in week 31 van\n2014. Rond je antwoord af op honderdtallen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het tekenen van de raaklijn aan de grafiek bij weeknummer 31",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het aflezen van twee punten op de raaklijn, bijvoorbeeld (40, 25 500) en (16, 5500)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "= 833,...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde benadering is 800 (klanten per week)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "De richtingscoëfficiënt van de raaklijn is 25 500 − 5500\n40 16 −\nOpmerkingen\n− Ten gevolge van tekenen en aflezen mag de gevraagde benadering\nmaximaal 200 afwijken van de hierboven gegeven waarde.\n− Als bij de beantwoording van deze vraag geen gebruik is gemaakt van\nde grafiek in de figuur (op de uitwerkbijlage), voor deze vraag geen\nscorepunten toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2018-2-q04",
+      "exam_id": "vwo-wiskunde-a-2018-2",
+      "question_number": 4,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Knab",
+      "intro_text": "N = 4500 e × 0,0463 × t\nJe kunt de formule zó herschrijven, dat bij een gegeven\naantal klanten berekend wordt in welke week dat aantal bereikt wordt.\nDat verband is van de vorm:\nt = a × ln( b N × )",
+      "question_text": "Bereken a en b. Rond de waarde van a af op twee decimalen en de\nwaarde van b op vijf decimalen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "e 0,0463 ⋅= t 1 ⋅ N ( = 0,00022... N ⋅ )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "0,0463 ⋅ t = ln( 1 ⋅ N )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "t = 1 ⋅ ln( 1 ⋅ N ) = 21,60... ln(0,00022... ⋅ ⋅ N ) dus de gevraagde 0,0463 4500 waarde van a is 21,60 en de gevraagde waarde van b is 0,00022",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "4500\n4500\nVraag Antwoord Scores\nBlikstapelingen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2018-2-q05",
+      "exam_id": "vwo-wiskunde-a-2018-2",
+      "question_number": 5,
+      "subject": "Wiskunde A",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [],
+      "group_title": "Blikstapelingen",
+      "intro_text": "foto\nBij het spel blikgooien krijgt de speler één of meer ballen\nwaarmee hij of zij moet proberen zoveel mogelijk blikken 1\nvan een toren af te gooien. Zo’n toren is altijd op\ndezelfde manier opgebouwd: op de onderste laag staat 2 3\neen aantal blikken en op de lagen erboven steeds één\nminder. Op de foto zie je een toren met zes blikken. 4 5 6\nWe nemen in deze opgave aan dat, als een bal de toren raakt, de\nonderste laag in zijn geheel blijft staan. Neem aan dat een geraakt blik\nook werkelijk van de toren afvalt en nooit “mooi” op een lager gelegen\nlaag terechtkomt en ook dat blikken niet blijven staan als één of meer\nblikken eronder wegvallen.\nLars gooit één bal naar een toren met zes blikken, zoals op de foto.\nNa zijn worp blijft de onderste laag van drie blikken staan. Er zijn nu vijf\nmogelijkheden voor de overgebleven toren. Drie van deze mogelijkheden\nzijn in figuur 1a, 1b en 1c schematisch getekend.\nfiguur 1a figuur 1b figuur 1c",
+      "question_text": "Teken de andere twee mogelijkheden.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2018-2/fig-p06-02.png",
+        "/exam-assets/vwo-wiskunde-a-2018-2/fig-p06-03.png",
+        "/exam-assets/vwo-wiskunde-a-2018-2/fig-p06-04.png",
+        "/exam-assets/vwo-wiskunde-a-2018-2/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het tekenen van de twee mogelijkheden",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Het tekenen van de twee mogelijkheden\nen\nOpmerking\nPer vergeten of foutieve mogelijkheid 1 scorepunt in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2018-2-q06",
+      "exam_id": "vwo-wiskunde-a-2018-2",
+      "question_number": 6,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Argumentatie & Redeneren"
+      ],
+      "group_title": "Blikstapelingen",
+      "intro_text": "We gaan in deze opgave deze situatie wat theoretischer bekijken. We\ntellen het aantal mogelijke stapelingen van blikken op een onderste laag\nvan n blikken. Hierbij staat vanaf de tweede laag ieder blik steeds boven\nop twee onderliggende blikken. We nemen steeds aan dat er één keer\ngegooid is en dat de hele onderste laag is blijven staan.\nVoor n = is er maar één blik, dus is er ook één mogelijke stapeling. 1\nVoor n = 2 zijn er twee mogelijke stapelingen. Zie figuur 2.\nfiguur 2\nJe kunt nu met een redenering nagaan dat het aantal mogelijke\nstapelingen voor n = 3 gelijk is aan 5. Deze redenering gaat als volgt:\n- Er is één manier met 3 blikken op de onderste laag en 0 blikken op de\ntweede laag.\n- Er zijn twee manieren met 3 blikken op de onderste laag en 1 blik op\nde tweede laag.\n- Er is één manier met 3 blikken op de onderste laag en 2 blikken op de\ntweede laag (figuur 1b).\n- Er is één manier met 3 blikken op de onderste laag, 2 blikken op de\ntweede laag en 1 blik op de derde laag (figuur 1a).\nDat is samen 1 + 2 + 1 + 1 = 5 mogelijkheden.\nVoor n = 4 is het aantal mogelijke stapelingen gelijk aan 14.",
+      "question_text": "Toon dit aan.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2018-2/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er is één mogelijke stapeling met 4 blikken op de onderste laag en 0 blikken op de tweede laag en drie mogelijke stapelingen met 4 blikken op de onderste laag en 1 blik op de tweede laag",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er zijn drie mogelijke stapelingen met 4 blikken op de onderste laag en 2 blikken op de tweede laag",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er zijn drie mogelijke stapelingen met 4 blikken op de onderste laag en 3 blikken op de tweede en/of derde laag",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er zijn twee mogelijke stapelingen met 4 blikken op de onderste laag, 3 blikken op de tweede laag en 1 blik op de derde laag; één mogelijke stapeling met 4 blikken op de onderste laag, 3 blikken op de tweede laag en 2 blikken op de derde laag; één mogelijke stapeling met 4 blikken op de onderste laag, 3 blikken op de tweede laag, 2 blikken op de derde laag en 1 blik op de vierde laag (dus in totaal 1 3 + + + + 3 3 2 1 1 + + = 14 mogelijke stapelingen)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Er is één mogelijke stapeling met 4 blikken op de onderste laag en 0\nblikken op de tweede laag en drie mogelijke stapelingen met 4 blikken\nop de onderste laag en 1 blik op de tweede laag 1\n- Er zijn drie mogelijke stapelingen met 4 blikken op de onderste laag en\n2 blikken op de tweede laag 1\n- Er zijn twee mogelijke stapelingen met 4 blikken op de onderste laag,\n2 blikken op de tweede laag en 1 blik op de derde laag 1\n- Er zijn vijf mogelijke stapelingen met 4 blikken op de onderste laag,\n3 blikken op de tweede laag en 0 of meer blikken op de derde en/of\nvierde laag (dus in totaal 1 3 + + + 3 2 + 5 = 14 mogelijke stapelingen) 1\nof\nVraag Antwoord Scores\n- Het vermelden of tekenen van de stapeling met alleen 4 blikken op de\nonderste laag en het vermelden of tekenen van de drie mogelijke\nstapelingen met in totaal 5 blikken 1\n- Het vermelden of tekenen van de drie mogelijke stapelingen met in\ntotaal 6 blikken 1\n- Het vermelden of tekenen van de drie mogelijke stapelingen met in\ntotaal 7 blikken 1\n- Het vermelden of tekenen van de twee mogelijke stapelingen met in\ntotaal 8 blikken, het vermelden of tekenen van de mogelijke stapeling\nmet in totaal 9 blikken en het vermelden of tekenen van de mogelijke\nstapeling met in totaal 10 blikken (dus in totaal 1 3 + + + + 3 3 2 1 1 + + = 14\nmogelijke stapelingen) 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2018-2-q07",
+      "exam_id": "vwo-wiskunde-a-2018-2",
+      "question_number": 7,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Blikstapelingen",
+      "intro_text": "De Belgische wiskundige Charles Catalan ontdekte in de 19e eeuw de\nvolgende formule:\nC = C × C + C C × + C × C + ... + C × C + C × C met C = 1\nn 0 n - 1 1 n - 2 2 n - 3 n - 2 1 n - 1 0 0\nHierin is C het aantal mogelijke stapelingen met n blikken op de\nn\nonderste laag.",
+      "question_text": "Bereken met behulp van bovenstaande formule C .\n5",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er geldt: C 5 = C 0 ⋅ C 4 + C C 1 ⋅ 3 + C 2 ⋅ C 2 + C 3 ⋅ C 1 + C 4 ⋅ C 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "C = ⋅ 5 1 14 1 5 + ⋅+ ⋅+ ⋅+ 2 2 5 1 14 1 ⋅",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: C = 5 42",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2018-2-q08",
+      "exam_id": "vwo-wiskunde-a-2018-2",
+      "question_number": 8,
+      "subject": "Wiskunde A",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen",
+        "Raaklijn & Helling"
+      ],
+      "group_title": "Blikstapelingen",
+      "intro_text": "Voor deze rij getallen, de zogenaamde Catalan-getallen, bestaat geen\ndirecte formule. Wel bestaat er een formule die voor grote waarden van n\nB = 0,564 e × 1,386 × n × n - 1,5\nde Catalan-getallen benadert. Deze formule is n ,\nwaarbij B een benadering is van het n Catalan-getal ( e C ).\nn n\nDe getallen voor B worden snel groter. Hoe snel dit gaat, is te\nn\nberekenen met behulp van de afgeleide van B . Er geldt (bij benadering):\nn\nB ' = 0,782 e × 1,386 × n × n - 1,5 - 0,846 e × 1,386 × n × n - 2,5\nn",
+      "question_text": "Toon dit aan.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De afgeleide van 1,386 e n⋅ is 1,386 e ⋅ 1,386 n⋅",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De afgeleide van n− 1,5 is − 1,5 n− ⋅ 2,5",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "B ' = 0,564(1,386 e ⋅ 1,386 ⋅ n ⋅ n − 1,5 + e 1,386 ⋅ n ⋅− 1,5 n − 2,5 ) (of een n gelijkwaardige uitdrukking)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit herleiden tot B ' = 0,782 e ⋅ 1,386 ⋅ n ⋅ n − 1,5 − 0,846 e ⋅ 1,386 ⋅ n ⋅ n − 2,5",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "n\nOpmerking\nAls de kandidaat de productregel niet of niet juist heeft toegepast, voor\ndeze vraag maximaal 2 scorepunten toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2018-2-q09",
+      "exam_id": "vwo-wiskunde-a-2018-2",
+      "question_number": 9,
+      "subject": "Wiskunde A",
+      "topic": "Veranderingen & Differentiëren",
+      "subtopics": [
+        "Raaklijn & Helling",
+        "Afgeleide"
+      ],
+      "group_title": "Blikstapelingen",
+      "intro_text": "Vanaf een bepaald aantal blikken zal het aantal mogelijke stapelingen met\nmeer dan 500 000 toenemen als de onderste laag met één blik toeneemt.",
+      "question_text": "Onderzoek met behulp van de afgeleide van B vanaf welk aantal blikken\nn\nop de onderste laag dit is.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Beschrijven hoe de vergelijking 0,782 e ⋅ 1,386 ⋅ n ⋅ n − 1,5 − 0,846 e ⋅ 1,386 ⋅ n ⋅ n − 2,5 = 500 000 kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft n = 12, ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus (vanaf) 13 (blikken)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores\nKaarten schudden",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2018-2-q10",
+      "exam_id": "vwo-wiskunde-a-2018-2",
+      "question_number": 10,
+      "subject": "Wiskunde A",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Kaarten schudden",
+      "intro_text": "Na het schudden begint een kaartspel meestal met het gelijk verdelen van\nde kaarten onder een aantal spelers. Neem aan dat bij een bepaald spel\n16 verschillende kaarten gelijk verdeeld worden onder vier spelers A, B, C\nen D. Spelers A, B, C en D krijgen ieder dus vier kaarten.\nWe bekijken een stapel kaarten bestaand uit 16 verschillende kaarten.\nDeze kaarten kunnen op circa 2,1 10 × 13 verschillende volgordes liggen.\nHet aantal volgordes waarin de kaarten kunnen liggen, is veel groter dan\nhet aantal mogelijkheden om de kaarten onder de vier spelers A, B, C en\nD te verdelen.",
+      "question_text": "Bereken hoeveel keer zo groot dit aantal is. Rond af op tienduizendtallen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2018-2/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "  mogelijkheden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "    ) mogelijkheden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "  ⋅  ⋅ ( ⋅ ) = 63 063 000 mogelijkheden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus het antwoord is 2,1 10 :63 063 000 ⋅ 13 en dat is 330 000 (keer zo groot)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voor de eerste speler zijn 16  \n 4 \nVoor de overige spelers zijn dan nog 12   , 8  (en 4 \n 4   4  4\nIn totaal zijn er dus 16   12  8 4\n 4  4  4 4\nof\n- Iedere mogelijke volgorde van de kaarten die elke speler krijgt resulteert\nin dezelfde verdeling van kaarten 1\n- Voor elke speler bestaan er 4! van zulke volgordes (1p)\n- Er zijn dus voor iedere verdeling (4!) verschillende mogelijkheden 4 (1p)\n- (4!) 4 = 331776 , dus het antwoord is 330 000 (keer zo groot) (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2018-2-q11",
+      "exam_id": "vwo-wiskunde-a-2018-2",
+      "question_number": 11,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Argumentatie & Redeneren"
+      ],
+      "group_title": "Kaarten schudden",
+      "intro_text": "In 1992 publiceerden de Amerikaanse foto\nwiskundigen Bayer en Diaconis een\nartikel over het schudden van kaarten.\nVoor dit artikel hadden zij de meest\ngebruikte manier van schudden\nonderzocht, de zogeheten Riffle Shuffle\n(zie de foto).\nZij kwamen tot de conclusie dat het met deze schudtechniek niet mogelijk\nis een stapel kaarten écht willekeurig te maken, zoals bijvoorbeeld een\ncomputer dat wel kan.\nVoor het spelen van een kaartspel is het goed genoeg als de kaarten\n“voldoende willekeurig” geschud zijn.\nBayer en Diaconis ontdekten tijdens hun onderzoek dat het aantal keren\ndat een stapel kaarten minstens geschud moet worden om als “voldoende\nwillekeurig” bestempeld te worden, kan worden benaderd met de formule:\nA = 1,5 × 2 log( ) n\nIn deze formule is A het aantal keren dat een stapel van n kaarten\nminstens geschud moet worden om als “voldoende willekeurig”\nbestempeld te worden. A wordt naar boven afgerond op een geheel getal.\nHet kaartspel jokeren wordt gespeeld met twee sets van 52 speelkaarten,\naangevuld met in totaal 4 zogeheten jokers.",
+      "question_text": "Bereken hoe vaak de kaarten bij jokeren minstens geschud moeten\nworden volgens de formule van Bayer en Diaconis.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "A = 1,5 ⋅ 2 log(108) = 10,1...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(Er moet dus) 11 keer (worden geschud)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2018-2-q12",
+      "exam_id": "vwo-wiskunde-a-2018-2",
+      "question_number": 12,
+      "subject": "Wiskunde A",
+      "topic": "Veranderingen & Differentiëren",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Raaklijn & Helling"
+      ],
+      "group_title": "Kaarten schudden",
+      "intro_text": "Als het aantal te schudden kaarten toeneemt, neemt ook het aantal keren\ndat er minstens geschud moet worden toe. Dit aantal neemt echter steeds\nlangzamer toe. Je kunt dit zien aan de afgeleide d A\n.\nd n\nStel de formule op van de afgeleide d A",
+      "question_text": "en beredeneer aan de hand van\nd n\ndeze formule, dus zonder getallen in te vullen of een schets te maken, dat\nA afnemend stijgend is.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "n is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "= (of een gelijkwaardige uitdrukking)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "n positief en dus is A stijgend",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "n af en dus is d A afnemend stijgend",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "De afgeleide van 2 log( ) 1\nn ln(2)\nd A 1,5\nd n n ln(2)\nn is positief, dus is d A\nd\nn staat in de noemer, dus als n groter wordt neemt d A",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2018-2-q13",
+      "exam_id": "vwo-wiskunde-a-2018-2",
+      "question_number": 13,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Formule",
+        "Logaritme"
+      ],
+      "group_title": "Kaarten schudden",
+      "intro_text": "In de meeste casino’s kun je het spel blackjack spelen. Dat wordt over\nhet algemeen gespeeld met vier spellen kaarten (totaal 208 kaarten).\nHet aantal keer dat zo’n groot aantal kaarten minstens geschud moet\nworden is helemaal niet zo groot: volgens de formule van Bayer en\nDiaconis slechts 12 keer. Dat is maar drie keer schudden meer dan bij\néén spel kaarten.\nVolgens de formule van Bayer en Diaconis geldt in het algemeen:\nals het aantal kaarten vier keer zo groot wordt, hoeft er maar drie keer\nextra geschud te worden.",
+      "question_text": "Toon dit aan met behulp van de formule voor A en de rekenregels voor\nlogaritmen zonder gebruik te maken van getallenvoorbeelden.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Als x het aantal kaarten in eerste instantie is, dan is het nieuwe aantal 4x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "1,5 ⋅ 2 log(4 ) x = 1,5 ( log(4) ⋅ 2 + 2 log( )) x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "1,5 ( log(4) ⋅ 2 + 2 log( )) x = 1,5 (2 ⋅ + 2 log( )) x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "1,5 (2 ⋅ + 2 log( )) x = 3 1,5 + ⋅ 2 log( ) x (en dat is inderdaad 3 meer dan bij x)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores\nZeepbellen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2018-2-q14",
+      "exam_id": "vwo-wiskunde-a-2018-2",
+      "question_number": 14,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Ruimtemeetkunde & Vectoren"
+      ],
+      "group_title": "Zeepbellen",
+      "intro_text": "Op de foto zie je een dubbele zeepbel: twee bolvormige zeepbellen die\naan elkaar vastzitten. Beide zeepbellen zijn een deel van een bol.\nHet scheidingsvlies tussen deze zeepbellen is ook een deel van een bol.\nMen heeft ontdekt dat voor elke dubbele zeepbel de volgende\nformule geldt:\n1 1 1\n= -\nc b a\nIn deze formule is a de straal van de grootste zeepbel, b de straal van de\nkleinste zeepbel en c de straal van het bolvormige scheidingsvlies.\nIn de figuur is dit schematisch weergegeven.\nfoto figuur\na\nb\nc\nDe dubbele zeepbel op de foto bestaat uit een zeepbel met een straal van\n2,5 cm en een zeepbel met een straal van 4 cm.",
+      "question_text": "Bereken met behulp van bovenstaande formule de straal van het\nscheidingsvlies. Rond je antwoord af op hele millimeters.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2018-2/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "c = − =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt c = 0,15 ( 6,66...) 1 = (of beschrijven hoe de vergelijking kan worden opgelost)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde straal is 67 (mm) (of 6,7 cm)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Invullen in de formule geeft 1 1 1 ( 0,15)\n2,5 4",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2018-2-q15",
+      "exam_id": "vwo-wiskunde-a-2018-2",
+      "question_number": 15,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "Zeepbellen",
+      "intro_text": "Neem nu aan dat de grootste zeepbel een vaste straal heeft van 3 cm\n(dus a = 3 ). We vragen ons af wat er gebeurt als de straal van de kleinste\nzeepbel steeds kleiner wordt: wordt het scheidingsvlies dan steeds platter\nof steeds boller?\nMet andere woorden: neemt c toe of af?",
+      "question_text": "Beredeneer aan de hand van bovenstaande formule of c toeneemt of\nafneemt als de straal van de kleinste zeepbel steeds kleiner wordt.\nAls de stralen a en b bekend zijn, kun je c snel en rechtstreeks berekenen\ndoor de formule 1 1 1 ab\n= - te herleiden tot c = .\nc b a a - b",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "= −",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Als b afneemt, neemt 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "b − c neemt toe",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Als 1",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "De formule 1 1 1\nc b 3\nb toe\n(Dan neemt ook 1 1 toe,) dus 1\n3\nc toeneemt, neemt c af",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2018-2-q16",
+      "exam_id": "vwo-wiskunde-a-2018-2",
+      "question_number": 16,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [],
+      "group_title": "Zeepbellen",
+      "intro_text": null,
+      "question_text": "Geef deze herleiding.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "=  − =  −",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "=",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft 1 = (of ( c a − b ) = ab ), dus c =",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "1  1 1  a b\nc  b a  ab ab\n1 a − b\nc ab\nc ab ab\na − b a − b\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2018-2-q17",
+      "exam_id": "vwo-wiskunde-a-2018-2",
+      "question_number": 17,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Grafiek tekenen",
+        "Verklaren & Uitleggen",
+        "Tekenen & Construeren",
+        "Raaklijn & Helling"
+      ],
+      "group_title": "Zeepbellen",
+      "intro_text": "Het antwoord op de vraag of het scheidingsvlies steeds platter of boller\nwordt als de kleinste zeepbel steeds kleiner wordt, kunnen we ook vinden\nmet behulp van de afgeleide van c.\nWe nemen opnieuw een grootste zeepbel met een vaste straal van 3 cm.\nab 3 b\nDe formule c = wordt dan c = met 0  b  3 .\na - b 3 - b\nStel de afgeleide d c 3 b",
+      "question_text": "van c = op en beredeneer aan de hand van de\nd b 3 - b\nformule van deze afgeleide of c toeneemt of afneemt als de straal van de\nkleinste zeepbel kleiner wordt.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "=",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "=",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In = is de teller positief en de noemer ook, dus de afgeleide d b (3 − b ) 2 is positief, dus c is stijgend",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dat betekent dat c afneemt als de straal van de kleinste zeepbel b kleiner wordt",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "d c 3 (3 ⋅ − b ) − 3 b ⋅− 1\nd b (3 − b ) 2\nd c 9\nd b (3 − b ) 2\nd c 9\nof\nd c 3 (3 ⋅ − b ) − 3 b ⋅− 1\n- = (2p)\nd b (3 − b ) 2\n- Een schets van de grafiek van de afgeleide (1p)\n- Een toelichting waaruit blijkt dat de afgeleide (voor elke relevante\nwaarde van b) positief is en c dus stijgend is 1\n- Dat betekent dat c afneemt als de straal van de kleinste zeepbel b\nkleiner wordt 1\nVraag Antwoord Scores\nSchildpadden",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2018-2-q18",
+      "exam_id": "vwo-wiskunde-a-2018-2",
+      "question_number": 18,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Schildpadden",
+      "intro_text": "Sommige mensen hebben een schildpad als huisdier. Bepaalde soorten\nhouden onder natuurlijke omstandigheden een winterslaap. De eigenaar\nkan ervoor kiezen om zijn schildpad ook in winterslaap te laten gaan,\nomdat hij anders de hele winter extra licht en warmte moet geven aan zijn\nhuisdier. Een schildpad moet een gezond gewicht hebben bij het begin\nvan zijn winterslaap, anders is er een kans dat hij het niet overleeft. Om\nvast te stellen of de schildpad een gezond gewicht heeft, wordt vaak de\nJackson Ratio gebruikt.\nG\nDe Jackson Ratio R wordt berekend met de formule R = .\nL 3\nHierin is G het gewicht van de schildpad in gram en L de lengte van\nhet schild van de schildpad in cm.\nVoor de Griekse landschildpad geldt de volgende vuistregel: een\nschildpad kan veilig aan een winterslaap beginnen als zijn Jackson Ratio\ntussen 0,18 en 0,22 ligt.\nJesse heeft een Griekse landschildpad met een schildlengte van 15 cm en\nwil hem een winterslaap laten houden.",
+      "question_text": "Bereken in hele grammen nauwkeurig tussen welke waarden zijn gewicht\ndan mag liggen volgens de vuistregel.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "0,18 < < 0,22",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze ongelijkheid kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: G moet liggen tussen 607 en 743 (of: vanaf 608 tot en met 742) (gram)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "G\n15 3",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2018-2-q19",
+      "exam_id": "vwo-wiskunde-a-2018-2",
+      "question_number": 19,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "Schildpadden",
+      "intro_text": "De lengte van het schild moet recht gemeten worden, bijvoorbeeld door\nde schildpad met ingetrokken kop tussen een schuifmaat te zetten (zie\nfoto 1). Veronderstel dat iemand toch de lengte over het schild heen meet\n(zie foto 2).\nfoto 1 foto 2",
+      "question_text": "Beredeneer of een schildpad door op die manier te meten een grotere of\neen kleinere Jackson Ratio krijgt dan hij in werkelijkheid heeft.\nOp een Engelse website staat het volgende: als je het gewicht meet in\nEngelse ponden (lbs) en de schildlengte in inches, kun je de Jackson\nW\nRatio berekenen met de formule R =× .\nc l 3",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2018-2/fig-p12-01.png",
+        "/exam-assets/vwo-wiskunde-a-2018-2/fig-p12-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De lengte wordt groter (dan bij een correcte meting)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(Het gewicht verandert niet, dus de teller in de formule voor R blijft gelijk en) de noemer wordt groter",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus de schildpad krijgt een kleinere Jackson Ratio (dan hij in werkelijkheid heeft)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2018-2-q20",
+      "exam_id": "vwo-wiskunde-a-2018-2",
+      "question_number": 20,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Schildpadden",
+      "intro_text": "Hierin is W het gewicht in Engelse ponden en l de schildlengte in inches.\n1 Engels pond (lb)  454 gram en 1 inch = 2,54 cm.\nDe Jackson Ratio moet dan ook weer dezelfde waarde opleveren.",
+      "question_text": "Bereken de waarde van c in deze formule. Rond je antwoord af op één\ndecimaal.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "G = W ⋅ 454 en L = ⋅ l 2,54",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "R = herleiden tot R = ⋅ (of R = )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde waarde van c is 27,7",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "W ⋅ 454 454 W 454 W\n( l ⋅ 2,54) 3 2,54 3 l 3 2,54 3 3 l\nof\nEen oplossing met voorbeeldwaarden, zoals\n- G = 675 wordt W = 675 ( 1,48...) = en L = 15 wordt l = 15 ( 5,90...) = (1p)\n454 2,54\n675 1,48...\n- = 0,20 geeft 0,20 = ⋅ c (1p)\n15 3 5,90... 3\n- De gevraagde waarde van c is 27,7 (1p)\nof\n- Als W = en 1 l = , dan geldt R 1 = c (1p)\n454\n- G = 454 en L = 2,54 geeft R = c = (1p)\n2,54 3\n- Het antwoord: 27,7 (1p)\nOpmerking\n2,54 3\nAls de kandidaat gerekend heeft met c = voor deze vraag geen\n454\nscorepunten toekennen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2018-2-q21",
+      "exam_id": "vwo-wiskunde-a-2018-2",
+      "question_number": 21,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Lijnen tekenen",
+        "Grafiek tekenen",
+        "Tekenen & Construeren"
+      ],
+      "group_title": "Schildpadden",
+      "intro_text": "Een andere manier om te bepalen of een Griekse landschildpad veilig aan\neen winterslaap kan beginnen, is met behulp van de grafiek in\nonderstaande figuur. De grafiek geeft het gewicht van gezonde\nschildpadden als functie van de schildlengte. Als een schildpad met zijn\nlengte en gewicht in de buurt van deze grafiek zit, is het veilig om hem in\nwinterslaap te laten gaan.\nfiguur\n4000\nG\n(in grammen)\n3500\n3000\n2500\n2000\n1500\n1000\n500\n0\n10 12 14 16 18 20 22 24 26\nL (in cm)\nWe vragen ons af of de grafiek van de figuur bij benadering overeenstemt\nmet de eerder genoemde vuistregel. Om dit te onderzoeken kunnen we in\nde figuur de grafieken tekenen van de onder- en de bovengrens die horen\nbij de eerder genoemde vuistregel en vervolgens het gebied dat hoort bij\ndie vuistregel in de figuur aangeven. De figuur staat ook op de\nuitwerkbijlage.",
+      "question_text": "Geef in de figuur op de uitwerkbijlage het gebied aan waarin een\nschildpad zich volgens de vuistregel met zijn schildlengte en gewicht moet\nbevinden om veilig aan een winterslaap te kunnen beginnen.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2018-2/fig-p13-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-a-2018-2/worksheet-q21.png",
+      "rubric": [
+        {
+          "criterion": "Voor de ondergrens geldt = 0,18",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor de bovengrens geldt = 0,22",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft G = 0,18 L 3 en G = 0,22 L 3 voor de onder- respectievelijk de bovengrens",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het tekenen van de grafiek die hoort bij de ondergrens in de figuur",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het tekenen van de grafiek die hoort bij de bovengrens in de figuur",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het arceren van het bedoelde gebied (zie de figuur hieronder)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "G\nL 3\nG\nL 3\nof\nG\n- Voor de ondergrens geldt = 0,18 (1p)\nL 3\nG\n- Voor de bovengrens geldt = 0,22 (1p)\nL 3\n- Het berekenen van minstens drie bij elkaar behorende waarden van G\nG\nen L bij = 0,18 waarvan minstens één voor een waarde van L ≥ 24 1\nL 3\n- Het berekenen van minstens drie bij elkaar behorende waarden van G\nG\nen L bij = 0,22 waarvan minstens één voor een waarde van L ≥ 24 1\nL 3\n- Het tekenen van de bijbehorende punten voor onder- en bovengrens in\nde figuur en deze verbinden met een vloeiende lijn 1\n- Het arceren van het bedoelde gebied (zie de figuur hieronder) (1p)\nVraag Antwoord Scores\nGrotere windmolens",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2018-2-q22",
+      "exam_id": "vwo-wiskunde-a-2018-2",
+      "question_number": 22,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Lijnen tekenen",
+        "Berekenen",
+        "Tekenen & Construeren",
+        "Elektrische Schakeling"
+      ],
+      "group_title": "Grotere windmolens",
+      "intro_text": "Met behulp van windmolens wordt windenergie omgezet in elektriciteit.\nDe afgelopen tientallen jaren zijn steeds grotere windmolens geplaatst,\nwant hoe groter een windmolen, hoe groter de elektriciteitproductie door\ndie windmolen. In deze opgave kijken we naar de toenemende opbrengst\nvan windmolens bij toenemende grootte.\nfiguur\nIn de figuur zie je een schematische tekening van\neen windmolen met hierin aangegeven de\nashoogte h en de ‘rotordiameter’ D. D\nDe maximale hoeveelheid elektriciteit die men met\neen windmolen kan produceren, noemt men het\nvermogen van de windmolen. Dit vermogen P\nwordt uitgedrukt in MW (megawatt).\nh\nHet vermogen van een windmolen hangt onder\nandere af van de ashoogte. Doordat er op grotere\nhoogte meer wind is en doordat de wind daar\nconstanter is, neemt het vermogen voor elke meter\nextra ashoogte met een bepaald percentage toe.\nEr geldt: bij gelijkblijvende rotordiameter neemt voor elke meter extra\nashoogte het vermogen met 0,68% toe.\nHet vermogen van een windmolen hangt naast de ashoogte ook af van de\nrotordiameter. Deze twee factoren spelen tegelijkertijd een rol. Dat komt\ntot uiting in de formule voor het vermogen:\nP = 2,21 10 × - 4 × g h × D 2\nHierin is P het vermogen in MW, g de groeifactor per extra meter\nashoogte, h de ashoogte in meter en D de rotordiameter in meter.\nIn een windmolenpark staan 40 windmolens met elk een vermogen van\n0,75 MW. De molens hebben een rotordiameter van 50 meter en een\nashoogte van 45 meter. De windmolens in dit park zijn aan vervanging\ntoe. Men wil deze windmolens vervangen door tien gelijke windmolens\nvan een groter type. Men hanteert als vuistregel dat een windmolen van\ndit type € 25 000,- per meter ashoogte kost. Bij de huidige windmolens is\nde verhouding tussen ashoogte en rotordiameter gelijk aan 45 = 0,9 .\n50\nDeze verhouding zal ook gelden voor het grotere type windmolen, dus\nvoor dit type geldt: h = 0,9 D .\nHet totale vermogen van het park moet met de nieuwe windmolens\nminstens even groot worden als het met de huidige windmolens is.",
+      "question_text": "Bereken de minimale investering die gedaan zal moeten worden voor de\nbouw van de nieuwe windmolens. Rond je antwoord af op miljoenen\neuro’s.",
+      "max_points": 7,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2018-2/fig-p14-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het totale vermogen van het windpark is 40 0,75 ⋅ = 30 (MW) dus een nieuwe windmolen moet een vermogen van (minstens) 3 (MW) hebben",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De formule P = 2,21 10 ⋅ − 4 ⋅ 1,0068h ⋅ D 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De formule P = 2,21 10 ⋅ − 4 ⋅ 1,0068 0,9 D ⋅ D 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De vergelijking 2,21 10 ⋅ − 4 ⋅ 1,0068 0,9 D D ⋅ 2 = 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Oplossen van deze vergelijking geeft D = 88,8...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De minimale ashoogte is (0,9 88,8... ) 79,9... ⋅ = (meter)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(10 79,9... 25000 ⋅ ⋅ = 19992347,... , dus) de gevraagde investering is 20 miljoen (of 20 000 000) (euro)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- De formule P = 2,21 10 ⋅ − 4 ⋅ 1,0068h ⋅ D 2 (1p)\n- De formule P = 2,21 10 ⋅ − 4 ⋅ 1,0068 0,9 D ⋅ D 2 (1p)\n- Het aantal nieuwe windmolens is 40 ( ) 4 keer zo klein als het huidige\n10 =\naantal windmolens, dus een nieuwe windmolen moet (minstens) 4 keer\nzo veel vermogen hebben als het vermogen van een huidige windmolen 1\n- Dus 1,0068 0,9 D D ⋅ 2 moet (minstens) 4 keer zo groot zijn als\n1,0068 45 ⋅ 50 ( 3391,4...) 2 = , dit geeft 1,0068 0,9 D D ⋅ 2 = 4 3391,4... ⋅ 1\n- Oplossen van deze vergelijking geeft D = 88,8... (1p)\n- De minimale ashoogte is (0,9 88,8... ) 79,9... ⋅ = (meter) (1p)\n- (10 79,9... 25000 ⋅ ⋅ = 19987192,... , dus) de gevraagde investering is\n20 miljoen (of 20 000 000) (euro) 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": null
+}

@@ -22,11 +22,14 @@ const BYPASS_HOST_PATTERNS = [
   'firestore.googleapis.com',
   'identitytoolkit.googleapis.com',
   'securetoken.googleapis.com',
+  'workers.dev',
 ];
 
 function resolveCacheName(pathname) {
   if (
     pathname === `${BASE_PATH}/exams-bundle.json` ||
+    pathname.startsWith(`${BASE_PATH}/exam-bundles/`) ||
+    pathname.startsWith('/exam-bundles/') ||
     pathname === `${BASE_PATH}/api/exams` ||
     pathname === '/api/exams'
   ) {
@@ -53,6 +56,8 @@ function isBypassPath(pathname) {
 function isExamDataPath(pathname) {
   return (
     pathname === `${BASE_PATH}/exams-bundle.json` ||
+    pathname.startsWith(`${BASE_PATH}/exam-bundles/`) ||
+    pathname.startsWith('/exam-bundles/') ||
     pathname === `${BASE_PATH}/api/exams` ||
     pathname === '/api/exams'
   );

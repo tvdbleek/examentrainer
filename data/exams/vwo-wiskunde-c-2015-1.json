@@ -1,0 +1,987 @@
+{
+  "id": "vwo-wiskunde-c-2015-1",
+  "subject": "Wiskunde C",
+  "year": 2015,
+  "period": 1,
+  "title": "VWO Wiskunde C 2015 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 0.7,
+  "max_points": 81,
+  "source_url": "https://archief28.sitearchief.nl/archives/sitearchief/20230828000000/https://www.examenblad.nl/examen/wiskunde-c-vwo/2015/vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-c-2015-1-q01",
+      "exam_id": "vwo-wiskunde-c-2015-1",
+      "question_number": 1,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Berekenen"
+      ],
+      "group_title": "Succesvogels en pechvogels",
+      "intro_text": "In 2010 heeft Chris van Turnhout onderzoek gedaan naar de ontwikkeling\nvan de aantallen broedvogels in Nederland gedurende de periode\n1990 − 2005. Hij onderzocht welke eigenschappen bepalen of een\nvogelsoort in aantal toeneemt (‘succesvogels’) of afneemt (‘pechvogels’).\nfiguur 1\n120\npercentage\nt.o.v. 1990\n100\n80\n60\n40\n20\n0\n1990 1995 2000 2005\njaar\nFiguur 1 gaat over een ‘pechvogel’: de grutto. Langs de verticale as staan\nde aantallen als percentage van het aantal grutto’s dat er in 1990 was.\nFiguur 1 staat ook vergroot op de uitwerkbijlage.\nIn 2004 waren er 60 000 grutto’s. Met behulp van dit gegeven en\ngegevens uit figuur 1 kun je nu het aantal grutto’s in 1994 berekenen.",
+      "question_text": "Bereken het aantal grutto’s in 1994.\nIn de periode 1990 − 2005 nam het aantal kuifleeuweriken dramatisch af,\nzoals in figuur 2 goed te zien is.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2015-1/fig-p04-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2015-1/worksheet-q01.png",
+      "rubric": [
+        {
+          "criterion": "Aflezen uit de figuur: het aantal in 2004 komt overeen met 65% en het aantal in 1994 met 95%",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In 1990 waren er 60 000 ⋅ ≈ 92 300 (grutto’s) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In 1994 waren er 92 300 ⋅ ≈ 88 000 (grutto’s) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "100\n65\n95\n100\nof\n- Aflezen uit de figuur: het aantal in 2004 komt overeen met 65% en het\naantal in 1994 met 95% 1\n95\n- In 1994 waren er 60 000 ⋅ ≈ 88 000 (grutto’s) (of nauwkeuriger) (2p)\n65\nOpmerking\nBij het aflezen uit de figuur mag een marge van 2% gehanteerd worden.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2015-1-q02",
+      "exam_id": "vwo-wiskunde-c-2015-1",
+      "question_number": 2,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Exponentieel",
+        "Groeifactor"
+      ],
+      "group_title": "Succesvogels en pechvogels",
+      "intro_text": "figuur 2\n120\npercentage\nt.o.v. 1990\n100\n80\n60\n40\n20\n0\n1990 1995 2000 2005\njaar\nIn 2005 was er nog slechts 5% over van het aantal in 1990. Ga ervan uit\ndat het aantal exponentieel afnam in deze periode.",
+      "question_text": "Bereken de groeifactor per jaar voor de kuifleeuwerik. Ga uit van de\ngegevens van 1990 en 2005.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2015-1/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het inzicht dat er in 1990 met 100 en in 2005 met 5 gewerkt mag worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "0,05",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 0,8 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "1\nDe groeifactor per jaar is ( ) 15",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2015-1-q03",
+      "exam_id": "vwo-wiskunde-c-2015-1",
+      "question_number": 3,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Exponentieel",
+        "Groeifactor"
+      ],
+      "group_title": "Succesvogels en pechvogels",
+      "intro_text": "Uit het onderzoek is gebleken dat de plaats van het nest belangrijk is voor\nde mate van succes van een vogelsoort. Een soort A die zijn nest in\nstruiken maakt, groeit exponentieel met groeifactor 1,042 per jaar. En een\nsoort B die in bomen nestelt, groeit exponentieel met groeifactor\n1,016 per jaar.\nNeem aan dat de aantallen van deze twee broedvogelsoorten op een\nbepaald moment gelijk zijn.",
+      "question_text": "Bereken na hoeveel gehele jaren het aantal vogels van soort A voor het\neerst meer dan twee keer zo groot is als dat van soort B.\nEen eigenschap die belangrijk is voor het succes van trekvogels is de\ndatum van aankomst in Nederland.\nIn figuur 3 zie je het verband tussen de groeifactor per jaar en de dag van\naankomst in Nederland. Deze dag is aangegeven met een dagnummer:\ndag 33 is 2 februari, dag 34 is 3 februari, enzovoort.\nDe 41 onderzochte vogelsoorten zijn met punten aangegeven. In figuur 3\nis de best passende lijn bij deze 41 punten getekend. Deze lijn geeft aan\ndat in het algemeen geldt: hoe later een soort aankomt in Nederland, hoe\nkleiner de groeifactor van die soort.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het maken (op de GR) van twee tabellen van zowel de groei van soort A als soort B",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Soort B is voor het eerst twee keer zo groot als soort A na 28 (jaar)",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- b ⋅ 1,042 t = 2 ⋅⋅ b 1,016 t (1p)\n- 1,042 t = 2 1,016 ⋅ t (1p)\n- Beschrijven hoe deze vergelijking wordt opgelost met de GR (1p)\n- Het antwoord: na 28 (jaar) (1p)\nOpmerking\nAls gewerkt wordt met een getallenvoorbeeld als beginwaarde, hiervoor\ngeen scorepunten in mindering brengen.\nVraag Antwoord Scores\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 3, tweede scorebolletje, moet de zin Soort B is voor het eerst twee keer zo groot als soort A na 28 (jaar) vervangen worden door: Soort A is voor het eerst twee keer zo groot als soort B na 28 (jaar)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2015-1-q04",
+      "exam_id": "vwo-wiskunde-c-2015-1",
+      "question_number": 4,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen",
+        "Straling & Kernfysica"
+      ],
+      "group_title": "Succesvogels en pechvogels",
+      "intro_text": "figuur 3\n1,20\ngroeifactor\nper jaar 1,15\n1,10\n1,05\n1\n0,95\n0,90\n0,85\n0,80\n0\n0 40 50 60 70 80 90 100 110 120 130 140\ndagnummer\nVergelijk drie denkbeeldige soorten die precies op de lijn van figuur 3\nliggen. Soort X komt op dag 120 aan, soort Y op dag 130 en soort Z op\ndag 140. Omdat ze steeds met 10 dagen verschil aankomen, is het\nverschil in groeifactor ook constant: ze liggen immers op een rechte lijn.\nAankomen op dag 120 levert, zo is vast te stellen, een groeifactor van\n0,975. En aankomen op dag 130 levert een groeifactor van 0,965.\nDe vraag is of het verschil in halveringstijd (dat is de tijd die het duurt tot\ner nog 50% van het aantal over is) bij deze drie soorten ook constant is.",
+      "question_text": "Onderzoek door het berekenen van de halveringstijden van de soorten X,\nY en Z of de halveringstijd ook met een vast aantal jaren afneemt.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2015-1/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voor de berekening van de halveringstijd moet de vergelijking tg = 0,5 worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De halveringstijd die hoort bij een groeifactor 0,975, is 27 jaar (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Bij dag 130 (groeifactor 0,965) hoort een halveringstijd van 19 jaar (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Bij dag 140 hoort een groeifactor 0,955 en daarbij hoort een halveringstijd van 15 jaar (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De conclusie: de halveringstijd neemt niet met een vast aantal jaren af",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Statistiek in de auto-industrie",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2015-1-q05",
+      "exam_id": "vwo-wiskunde-c-2015-1",
+      "question_number": 5,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Statistiek in de auto-industrie",
+      "intro_text": "Bij een productieproces worden voortdurend controlemetingen uitgevoerd.\nBijvoorbeeld bij de productie van slangen voor achterruitsproeiers mag de\nlengte van de slang niet al te veel afwijken van de streefwaarde. Die\nlengte van de slang moet binnen bepaalde specificatiegrenzen blijven.\nSlangen van achterruitsproeiers\nDe streefwaarde van de lengte van de slang voor de achterruitsproeier\nvan een bepaald type auto is 280 cm. In werkelijkheid zullen niet alle\nslangen precies 280 cm lang zijn. De lengte van de slang moet liggen\ntussen de specificatiegrenzen 276 en 284 cm. Als de lengte van de slang\nhierbuiten valt, dan wordt de slang afgekeurd.\nHet productieproces wordt zo figuur 1\ningericht, dat het percentage dat linker- rechter-\nbuiten de specificatiegrenzen valt, specificatiegrens streefwaarde specificatiegrens\nerg klein is.\nIn figuur 1 zie je hier een\nvoorbeeld van: de lengte van de\ngeproduceerde slangen is\ngemiddeld 280 cm met een\nstandaardafwijking van 0,65 cm.\nHierbij is het gemiddelde dus de\nstreefwaarde. Neem hierbij aan dat 276 280 284\nde lengte van de geproduceerde lengte (in cm)\nslangen normaal verdeeld is.",
+      "question_text": "Bereken hoeveel procent van de geproduceerde slangen een lengte heeft\ndie meer dan 2 cm afwijkt van de streefwaarde.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2015-1/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Beschrijven hoe het percentage met een lengte kleiner dan 278, uitgaande van µ = 280 en σ = 0,65 met de GR kan worden berekend",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "P( X < 278) ≈ 0,001 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het gevraagde percentage is 2 0,001 100% ⋅ ⋅ = 0,2(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Het gevraagde percentage kan berekend worden op basis van\n1 P(278 − ≤ X ≤ 282) 1\n- Beschrijven hoe P(278 ≤ X ≤ 282) met de GR kan worden berekend (1p)\n- Het gevraagde percentage is 0,2(%) (of nauwkeuriger) (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2015-1-q06",
+      "exam_id": "vwo-wiskunde-c-2015-1",
+      "question_number": 6,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Statistiek in de auto-industrie",
+      "intro_text": "Het is mogelijk dat er iets mis is figuur 2\nmet het productieproces. In\nfiguur 2 is de situatie weergegeven linker- rechter-\nspecificatiegrens streefwaarde specificatiegrens\ndat de gemiddelde lengte van de\ngeproduceerde slangen groter is\ndan de streefwaarde 280 cm.\nNeem aan dat de\nstandaardafwijking niet veranderd\nis.\nWe kijken nu naar het percentage\nvan de geproduceerde slangen\n276 280 284\nmet een lengte groter dan 284 cm. lengte (in cm)",
+      "question_text": "Bereken vanaf welk gemiddelde dit\npercentage groter is dan 5%. Rond je antwoord af op gehele cm.\nOm vast te stellen of het productieproces van slangen voor\nachterruitsproeiers nog goed verloopt, neemt men regelmatig een\nsteekproef uit de geproduceerde slangen. Hierbij bepaalt men het\nsteekproefgemiddelde g en berekent men de procescapaciteitsmaat C.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2015-1/fig-p07-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "P( X > 284 | µ = en ? σ = 0,65 ) = 0,05",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking opgelost wordt met de GR",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "µ = 283 (cm) (dus vanaf 283 cm)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2015-1-q07",
+      "exam_id": "vwo-wiskunde-c-2015-1",
+      "question_number": 7,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Statistiek in de auto-industrie",
+      "intro_text": "Er geldt:\ng - linkerspecificatiegrens rechterspecificatiegrens - g\nC = en C =\nlinks 3 s rechts 3 s\nHierin is g het steekproefgemiddelde. We nemen aan dat s, de\nstandaardafwijking van het proces, constant is en steeds gelijk is aan\n0,65.\nDe procescapaciteitsmaat C is de kleinste van deze twee waarden Clinks\nen Crechts.\nAls bijvoorbeeld het steekproefgemiddelde g gelijk is aan 281 cm en\n284 - 281 281 - 276\ns = 0,65 , dan geldt: C =  1,5 en C =  2,6.\nrechts 3 0,65 × links 3 0,65 ×\nHieruit volgt dat in dit voorbeeld geldt: C = C  1,5.\nrechts\nWe nemen verder aan dat het steekproefgemiddelde g binnen de\nspecificatiegrenzen ligt. De standaardafwijking s verandert ook nu niet.\nHet productieproces verloopt slechter als het steekproefgemiddelde g\nverder van de streefwaarde af komt te liggen.",
+      "question_text": "Beredeneer aan de hand van de formules of de waarde van C in dit geval\ngroter wordt of juist kleiner.\nKoplampen\nOok de koplampen van een auto moeten aan strenge eisen voldoen. De\nkoplampen moeten tussen 0 en 2,5 naar beneden wijzen, zodat\ntegenliggers niet verblind worden.\nNeem voor de volgende vraag aan dat er niets mis is met het\nproductieproces en dat de hoek van een koplamp normaal verdeeld is met\ngemiddelde 1,25 en standaardafwijking 0,25. Men neemt een steekproef\nvan 50 koplampen en men meet hierbij de hoeken op.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "We moeten kijken naar de kleinste van de waarden van Clinks en Crechts, dus naar het verschil tussen het gemiddelde en de dichtstbijzijnde specificatiegrens",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Als het gemiddelde verder van de streefwaarde af ligt, is het verschil tussen het gemiddelde en de dichtstbijzijnde specificatiegrens kleiner",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Dus de waarde van C wordt kleiner",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Als het gemiddelde van de steekproef kleiner is dan de streefwaarde, is\nClinks het kleinst; is het gemiddelde van de steekproef groter dan de\nstreefwaarde, dan is Crechts het kleinst 1\n- Als het gemiddelde verder van de streefwaarde af ligt, wordt de teller in\nde breuk van de kleinste C-waarde kleiner 2\n- Dus de waarde van C wordt kleiner (1p)\nOpmerking\nAls een kandidaat alleen met getallenvoorbeelden gerekend heeft, hiervoor\nten hoogste 1 scorepunt toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2015-1-q08",
+      "exam_id": "vwo-wiskunde-c-2015-1",
+      "question_number": 8,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Statistiek in de auto-industrie",
+      "intro_text": null,
+      "question_text": "Bereken de kans dat van de hoeken van deze 50 koplampen er één of\nmeer niet tussen 0,5 en 2,0 liggen.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "P(koplamp tussen 0,5° en 2,0°) = P(0,5 < X < 2 | µ = 1,25 en σ = 0,25) ≈ 0,9973 (of nauwkeuriger) (of 0,997)",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "P(1 of meer lampen van 50 niet tussen 0,5° en 2,0°) = 1 − (0,9973)50",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 0,13 (of 0,14) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2015-1-q09",
+      "exam_id": "vwo-wiskunde-c-2015-1",
+      "question_number": 9,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Statistiek in de auto-industrie",
+      "intro_text": "In figuur 3 zie je de grafiek met de hoeken van 50 koplampen uit een\nandere steekproef. De streefwaarde 1,25 is in de grafiek te zien als een\nhorizontale lijn.\nfiguur 3\n2,5\nhoek koplamp\nin graden\n2,0\n1,5\n1,25\n1,0\n0,5\n00 5 10 15 20 25 30 35 40 45 50\nnummer koplamp\nAlle koplampen in figuur 3 voldoen aan de eisen. Toch is er een\naanwijzing dat er iets niet helemaal in orde is met het productieproces: in\nde grafiek liggen meer waarden boven, namelijk 34, dan onder de 1,25.\nNeem aan dat de gemiddelde hoek in het productieproces 1,25 is. Elke\nkoplamp heeft dan evenveel kans om boven of onder de waarde 1,25 te\nliggen.",
+      "question_text": "Bereken in dat geval de kans dat bij 34 of meer van de 50 koplampen de\nhoek groter is dan 1,25.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2015-1/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er is sprake van een binomiale verdeling met n = 50 en p = 0,5",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde kans is 1−P(X ≤ 33)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze kans met de GR kan worden berekend",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde kans is 0,01 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores\nReistijden",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2015-1-q10",
+      "exam_id": "vwo-wiskunde-c-2015-1",
+      "question_number": 10,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Berekenen"
+      ],
+      "group_title": "Reistijden",
+      "intro_text": "In 2010 stond in NRC Handelsblad een artikel waarin de prestaties van\nvliegtuig, hogesnelheidstrein (hst) en gewone trein met elkaar vergeleken\nwerden. Bij het artikel stond onderstaande figuur. In deze figuur staat\nhorizontaal de reisafstand in kilometers en verticaal de totale reistijd van-\ndeur-tot-deur in uren. De reistijd van-deur-tot-deur is de totale tijd die\nnodig is voor de trein- of vliegreis zelf en voor de verplaatsingen van en\nnaar het station of vliegveld.\nDeze figuur staat vergroot op de uitwerkbijlage.\nfiguur\ngewone trein sneller\ndan vliegtuig\n8\nreistijd gewone trein gewone trein\ndeur-tot-deur\n(in uren) 6 hogesnelheidstrein (HST) hogesnelheidstrein (hst)\n4 vliegtuig vliegtuig\n2\n0\n0 200 400 600 800 1000\nafstand in km\nUit de figuur blijkt dat men voor reizen met een afstand van meer dan\n100 km bij elk vervoermiddel uitgaat van een constante snelheid.",
+      "question_text": "Bereken deze snelheid voor de hogesnelheidstrein in km/u.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2015-1/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Aflezen van twee punten uit de grafiek, bijvoorbeeld: een reis van 1000 km duurt 5,5 uur, een reis van 100 km duurt 2,2 uur",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "km/u",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 273 (km/u) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "De snelheid is 1000 100 −\n5,5 − 2,2\nOpmerking\nBij het aflezen in de grafiek mag een afleesmarge van 0,1 uur danwel 10 km\ngehanteerd worden.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2015-1-q11",
+      "exam_id": "vwo-wiskunde-c-2015-1",
+      "question_number": 11,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Grafiek"
+      ],
+      "group_title": "Reistijden",
+      "intro_text": "Boven de grafiek in de figuur staat bij de bovenste pijl: ‘gewone trein\nsneller dan vliegtuig’. Ook bij de onderste pijl hoort een dergelijke\nuitspraak te staan. Hier volgt een drietal mogelijkheden:\n1 De gewone trein is sneller dan de hst\n2 De hst is sneller dan de gewone trein\n3 De hst is sneller dan het vliegtuig en sneller dan de gewone trein",
+      "question_text": "Beredeneer voor elk van de drie uitspraken met behulp van de figuur of\nde uitspraak juist is.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Als een voertuig sneller is, betekent dit een kortere reistijd, dus de grafiek ligt dan onder de andere grafiek(en)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Uitspraak 1 is niet juist",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Uitspraak 2 is wel juist (maar niet volledig)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Uitspraak 3 is wel juist",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2015-1-q12",
+      "exam_id": "vwo-wiskunde-c-2015-1",
+      "question_number": 12,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Lijnen tekenen",
+        "Grafiek tekenen",
+        "Tekenen & Construeren"
+      ],
+      "group_title": "Reistijden",
+      "intro_text": "Voor een reis met de auto is er geen reistijd van en naar een station of\nvliegveld. Neem daarom aan dat we bij autoreizen ook bij afstanden\nbeneden de 50 km uit mogen gaan van een constante snelheid.",
+      "question_text": "Teken in de figuur op de uitwerkbijlage de grafiek van het reizen met de\nauto met een snelheid van 100 km/u en bepaal daarmee tot welke afstand\nde auto sneller is dan het vliegtuig.\nNaar aanleiding van de figuur heeft men de volgende formules opgesteld.\nHierbij is a de afstand in km en r de reistijd in uren:\nVliegtuig: r = 0,00137a + 3,43\nGewone trein: r = 0,00793a + 1,10",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het tekenen van de grafiek door bijvoorbeeld (0, 0) en (800, 8)",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Het snijpunt aflezen: 400 (km)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2015-1-q13",
+      "exam_id": "vwo-wiskunde-c-2015-1",
+      "question_number": 13,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Formule"
+      ],
+      "group_title": "Reistijden",
+      "intro_text": null,
+      "question_text": "Onderzoek met behulp van deze formules vanaf welke afstand de reistijd\nmet het vliegtuig kleiner is dan de reistijd met de gewone trein.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vergelijking 0,00137 a + 3,43 = 0,00793 a + 1,10 moet opgelost worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking opgelost kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 356 (of 355) (km) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores\nBevingen in Japan",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2015-1-q14",
+      "exam_id": "vwo-wiskunde-c-2015-1",
+      "question_number": 14,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Optica & Golven",
+        "Formule",
+        "Logaritme"
+      ],
+      "group_title": "Bevingen in Japan",
+      "intro_text": "De laatste jaren waren de zeebevingen in de buurt van Japan regelmatig\nin het nieuws. De zeebeving van Sendai in 2011 en de aardbeving van\n2004 die een enorme tsunami in de Indische Oceaan veroorzaakte, zijn\nallebei bevingen met een kracht van 9,0 of meer op de schaal van\nRichter.\nDe Amerikaan Charles Richter gebruikte seismogrammen om de\nmagnitude (kracht) van een beving te kunnen bepalen. In de figuur zie je\neen voorbeeld van een seismogram. In dit seismogram zie je de gemeten\ntrillingen van de aarde als uitwijkingen in mm. De grootste uitwijking in het\nseismogram heet de maximale amplitude.\nfiguur\n3\nuitwijking\n(in mm) 2 maximale\n1 amplitude\n0\n0 5 10 10 15\n-1 tijd (in sec)\n-2\n-3\nOm de magnitude van een beving te bepalen, gebruikt men de formule\nvan Richter. Hieronder staat een vereenvoudigde versie daarvan:\nM = log( ) A + 3\nIn deze formule is M de magnitude en A de maximale amplitude in mm.\nUit de formule blijkt, dat als de maximale amplitude A tien keer zo groot\nwordt, de magnitude met 1 eenheid toeneemt.",
+      "question_text": "Toon met behulp van de rekenregels van logaritmen aan dat log(10 ) A + 3\naltijd 1 groter is dan log( ) A + 3 .",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2015-1/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "log(10 ) A + 3 = log(10) + log( ) A + 3",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "log(10) + log( ) A + 3 = + 1 log( ) A + 3",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls de vraag alleen wordt beantwoord door het geven van een of meer\ngetallenvoorbeelden, geen scorepunten voor deze vraag toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2015-1-q15",
+      "exam_id": "vwo-wiskunde-c-2015-1",
+      "question_number": 15,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Bevingen in Japan",
+      "intro_text": "Met de formule M = log(A) + 3 kan M berekend worden als A bekend is.\nMen kan echter ook A berekenen als M bekend is. Dat kan met de formule\nA = 0,001 10 . × M\nDeze laatste formule is af te leiden uit de formule M = log(A) + 3.",
+      "question_text": "Toon dit aan.\nEen van de naschokken van de beving van 2004 had een magnitude van\n5,3 op de schaal van Richter. En bij de beving van 2011 was er een\nnaschok met een magnitude van 5,0. In een wetenschappelijk tijdschrift\nstond dat de maximale amplitude op het seismogram bij de naschok van\n2011 gelijk was aan 102,0. De maximale amplitude tijdens de naschok van\n2004 was groter dan die van 2011.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "log( ) A = M − 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "A = 10M − 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit herleiden tot A = 0,001 10M ⋅",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2015-1-q16",
+      "exam_id": "vwo-wiskunde-c-2015-1",
+      "question_number": 16,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Bevingen in Japan",
+      "intro_text": null,
+      "question_text": "Bereken hoeveel keer zo groot.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "A = 0,001 10 ⋅ 5,3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "A ≈ 200 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De maximale amplitude van de naschok van 2004 is dus ( ≈ )2 keer 10 2,0 (of nauwkeuriger) zo groot als die van de naschok van 2011",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "200\nof\n- De vergelijking log( A 2004 ) + 3 = 5,3 moet worden opgelost (1p)\n- A = 10 2,3 (of A ≈ 200 (of nauwkeuriger)) (1p)\n2004 2004\n10 2,3\n- De maximale amplitude van de naschok van 2004 is dus ( ≈ )2 keer\n10 2,0\n(of nauwkeuriger) zo groot als die van de naschok van 2011 1\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2015-1-q17",
+      "exam_id": "vwo-wiskunde-c-2015-1",
+      "question_number": 17,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Straling & Kernfysica"
+      ],
+      "group_title": "Bevingen in Japan",
+      "intro_text": "De zeebeving van 11 maart 2011 met de daaropvolgende tsunami zorgde\nvoor grote problemen bij de kerncentrale Fukushima I. Om de reactoren te\nkoelen, werd zeewater in de reactoren gepompt. Dit water lekte,\nradioactief geworden, weer terug in zee. Hierdoor raakte vis besmet met\nradioactief jodium en moest de visvangst tijdelijk worden stopgezet.\nRadioactief jodium verdwijnt volgens een exponentieel proces. De\nhalveringstijd van radioactief jodium is 8 dagen. Op 6 april 2011 gaven\nmetingen aan dat er 4800 keer de maximaal toegestane hoeveelheid\nradioactief jodium in het zeewater aanwezig was. De maximaal\ntoegestane hoeveelheid radioactief jodium is 5 becquerel/liter.\nOp het moment dat de maximaal toegestane hoeveelheid werd bereikt,\nmocht er weer gevist worden. We gaan ervan uit dat er na 6 april 2011\ngeen nieuw radioactief jodium meer in zee lekte.",
+      "question_text": "Bereken na hoeveel dagen er weer gevist mocht worden.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "  (of 4800 ⋅   = 1 )",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "t ≈ 12,23",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: na 98 (dagen) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "t 1 1 t\nHet opstellen van de vergelijking 1  =  \n 2  4800  2 \nof\n1 8\n 1 ≈\n- De groeifactor per dag is   0,917 (of nauwkeuriger) (1p)\n 2 \nt = 1\n- Het opstellen van de vergelijking 0,917 (2p)\n4800\n- Beschrijven hoe deze vergelijking kan worden opgelost (1p)\n- Het antwoord: na 98 (dagen) (of nauwkeuriger) (1p)\nof\n- Een formule waarmee de hoeveelheid radioactief jodium J op\ntijdstip t (in dagen na 6 april) beschreven kan worden,\n1 1 8 t\nis J = 4800 5 ⋅⋅ ( ) 2\n2\n1 1 8 t\n- Het opstellen van de vergelijking 4800 5 ⋅⋅ ( ) = 5 (1p)\n2\n- Beschrijven hoe deze vergelijking kan worden opgelost (1p)\n- Het antwoord: na 98 (dagen) (of nauwkeuriger) (1p)\nof\n1 8\n 1 ≈\n- De groeifactor per dag is   0,917 (of nauwkeuriger) (1p)\n 2 \n- Het opstellen van de vergelijking 4800 5 ⋅⋅ ( 0,917 ) t = 5 (2p)\n- Beschrijven hoe deze vergelijking kan worden opgelost (1p)\n- Het antwoord: na 98 (dagen) (of nauwkeuriger) (1p)\nOpmerkingen\n− Als een kandidaat door middel van bijvoorbeeld herhaald halveren tot\nhet antwoord 104 dagen komt, hiervoor ten hoogste 2 scorepunten\ntoekennen.\n− Als een kandidaat door tussentijds afronden op een ander antwoord\nuitkomt, hiervoor geen scorepunten in mindering brengen.\nVraag Antwoord Scores\nDe Manchester kleurencirkel",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2015-1-q18",
+      "exam_id": "vwo-wiskunde-c-2015-1",
+      "question_number": 18,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Combinatie"
+      ],
+      "group_title": "De Manchester kleurencirkel",
+      "intro_text": "Onderzoekers van de Universiteit van Manchester hebben onderzocht of\ner verschillen zijn in kleurvoorkeuren tussen gezonde en depressieve\nproefpersonen.\nProefpersonen kregen een cirkel met daarin verschillende kleuren te zien.\nDe onderzoekers vroegen aan hen welke kleuren ze positief beoordeelden\nen welke kleur het beste paste bij hun stemming van de laatste paar\nmaanden.\nOm de kleuren te registreren, had men kunnen kiezen voor het\nRGB-kleursysteem. Dat is een manier om een kleur uit te drukken met\nbehulp van een combinatie van de drie hoofdkleuren Rood-Groen-Blauw.\nDe hoeveelheid van elk van deze hoofdkleuren die nodig is om de\nmengkleur te verkrijgen, wordt uitgedrukt in een geheel getal dat kan\nvariëren van 0 tot en met 255. Elke verschillende combinatie van die drie\ngetallen geeft een andere kleur. Zo geeft (255,255,0) een bepaalde kleur\ngeel.",
+      "question_text": "Bereken hoeveel verschillende kleuren er op deze manier aangeduid\nkunnen worden.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er zijn voor elk van de drie hoofdkleuren 256 mogelijkheden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dat zijn in totaal 2563 = 16 777 216 (kleuren)",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2015-1-q19",
+      "exam_id": "vwo-wiskunde-c-2015-1",
+      "question_number": 19,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Grafiek aflezen",
+        "Berekenen",
+        "Binas / Gegevens opzoeken",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "De Manchester kleurencirkel",
+      "intro_text": "De onderzoekers gebruikten een ander systeem. Ze kozen negen\nhoofdkleuren: rood, groen, bruin, geel, paars, roze, blauw, oranje en grijs.\nVan elke hoofdkleur gebruikten ze vier tinten: zeer donker, donker, licht\nen zeer licht. Bovendien gebruikten ze zwart en wit. In totaal gebruikten\nze dus 38 kleuren, die ze de nummers 1 tot en met 38 gaven.\nIn het eerste deel van het onderzoek vroeg men gezonde proefpersonen\ndeze kleuren te beoordelen, waarbij ze per kleur konden kiezen uit\npositief, neutraal of negatief. De resultaten staan in tabel 1. Hierin kun je\nbijvoorbeeld aflezen dat kleur nummer 1 (zeer donkerrood) door 3% van\nde proefpersonen als positief werd aangemerkt en door 24% van de\nproefpersonen als negatief.\ntabel 1\nzeer donker donker licht zeer licht\nnr P N nr P N nr P N nr P N\n(pos) (neg) (pos) (neg) (pos) (neg) (pos) (neg)\n% % % % % % % %\nrood 1 3 24 2 9 14 3 36 19 4 25 13\ngroen 5 8 22 6 31 7 7 29 6 8 33 4\nbruin 9 0,5 54 10 0,5 44 11 0,5 29 12 2 9\ngeel 13 47 0,5 14 72 0,5 15 52 0 16 26 3\npaars 17 3 30 18 14 6 19 28 1 20 32 2\nroze 21 29 5 22 28 2 23 22 1 24 20 4\nblauw 25 3 49 26 6 27 27 11 17 28 30 10\noranje 29 35 3 30 43 2 31 42 2 32 57 1\nzwart 33 1 74\ngrijs 34 0 67 35 0 72 36 0 62 37 1 50\nwit 38 11 12\nDonkergeel (kleur nummer 14) is een kleur die door heel veel mensen in\ndeze steekproef als positief beoordeeld werd. Voor de volgende vraag\ngaan we ervan uit dat de percentages van de proefpersonen in de tabel\nook gelden voor een aselecte steekproef uit de bevolking.",
+      "question_text": "Bereken de kans dat in een willekeurige groep van 500 personen\n360 personen of meer donkergeel als positief beoordelen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2015-1/fig-p15-01.png",
+        "/exam-assets/vwo-wiskunde-c-2015-1/fig-p15-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er is sprake van een binomiale verdeling met n = 500 en p = 0,72",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde kans is 1 P( − X ≤ 359)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze kans met de GR kan worden berekend",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde kans is 0,52 (of nauwkeuriger) (of 52%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2015-1-q20",
+      "exam_id": "vwo-wiskunde-c-2015-1",
+      "question_number": 20,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Binas / Gegevens opzoeken",
+        "Negatie"
+      ],
+      "group_title": "De Manchester kleurencirkel",
+      "intro_text": "Er zijn nu verschillende mogelijkheden om een indeling te maken in\npositieve, neutrale en negatieve kleuren. In tabel 2 zie je twee indelingen\ndie de onderzoekers gebruikten. P is het percentage proefpersonen dat\neen kleur positief beoordeelde en N het percentage dat een kleur negatief\nbeoordeelde.\ntabel 2\npositieve kleur negatieve kleur\nindeling 1 P ≥ 20 en N ≤ 5 N ≥ 20 en P ≤ 5\nindeling 2 P ≥ 30 en N ≤ 10 N ≥ 30 en P ≤ 10\nBij indeling 1 is een kleur dus een positieve kleur als ten minste 20% van\nde proefpersonen de kleur positief beoordeelde en maximaal 5% de kleur\nnegatief noemde. Een voorbeeld daarvan is kleur nummer 29.\nLet op: de laatste vragen van dit examen staan op de volgende pagina.\nBij indeling 1 zijn er 15 kleuren die positief genoemd worden, terwijl er bij\nindeling 2 maar 11 positieve kleuren zijn. Toch zijn er kleuren die bij\nindeling 2 wél en bij indeling 1 niet positief genoemd worden.",
+      "question_text": "Onderzoek welke twee kleuren volgens indeling 2 wel tot de positieve\nkleuren behoren maar volgens indeling 1 niet.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De kleuren zijn niet positief bij indeling 1 dus P < 20 of N > 5 (of beide)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Rekening houdend met het wel positief zijn bij indeling 2 resteren de kleuren met P ≥ 30 en 6 ≤ N ≤ 10",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dat zijn de kleuren 6 en 28",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls een kandidaat alleen de kleuren 6 en 28 vermeldt zonder toelichting,\nhiervoor 2 scorepunten toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2015-1-q21",
+      "exam_id": "vwo-wiskunde-c-2015-1",
+      "question_number": 21,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Berekenen",
+        "Binas / Gegevens opzoeken",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "De Manchester kleurencirkel",
+      "intro_text": "In tabel 3 zie je de resultaten van het tweede deel van het onderzoek\nwaaraan 41 gezonde en 87 depressieve proefpersonen deelnamen. Elke\nproefpersoon werd gevraagd aan te geven welke kleur het meest\novereenstemde met zijn huidige toestand. Tabel 3 laat zien hoeveel\nproefpersonen uit elke groep kozen voor een positieve, neutrale of\nnegatieve kleur.\ntabel 3\nkleur gezond depressief totaal\npositief 11 2 13\nneutraal 26 31 57\nnegatief 4 54 58\ntotaal 41 87 128\nOp basis van deze gegevens kan de kans bepaald worden dat een\nproefpersoon die een negatieve kleur koos, daadwerkelijk depressief is.",
+      "question_text": "Bereken deze kans.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2015-1/fig-p16-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er waren 58 proefpersonen die een negatieve kleur aangaven",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Daarvan waren er 54 depressief",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde kans is dus 54 0,93 (of nauwkeuriger) (of 93%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "58 ≈",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2015-1-q22",
+      "exam_id": "vwo-wiskunde-c-2015-1",
+      "question_number": 22,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Berekenen",
+        "Binas / Gegevens opzoeken",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "De Manchester kleurencirkel",
+      "intro_text": "Uit het onderzoek van tabel 3 kwam naar voren dat 62,1% van de\ndepressieve proefpersonen een negatieve kleur uitkoos. Van de gezonde\nproefpersonen koos 9,8% een negatieve kleur uit.\nOnderstaande tabel 4 is een soortgelijke tabel als tabel 3, maar nu niet\nvoor de proefpersonen uit het onderzoek, maar voor 1000 willekeurige\npersonen uit de bevolking. In deze situatie komt depressiviteit bij\ngemiddeld 60 van de 1000 personen voor.\ntabel 4\nkleur gezond depressief totaal\npositief of\nneutraal\nnegatief\ntotaal 60 1000\nVeronderstel dat de genoemde percentages van 62,1% en 9,8% ook in\nhet algemeen gelden. Dan kunnen we met behulp van tabel 4 de kans\nberekenen dat een willekeurige deelnemer aan zo’n bevolkingsonderzoek\ndie een negatieve kleur kiest, inderdaad depressief is.",
+      "question_text": "Bereken deze kans.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2015-1/fig-p16-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Bij 1000 willekeurige personen zijn 940 gezonden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Van de 940 gezonden kiezen er naar verwachting (0,098 940 ) 92 ⋅ ≈ (of nauwkeuriger) een negatieve kleur",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Van de 60 depressieven kiezen er naar verwachting (0,621 60 ) 37 ⋅ ≈ (of nauwkeuriger) een negatieve kleur",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde kans is ( 92 ≈ )0,29 (of nauwkeuriger) (of 29%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "37\n37 +\n5 Inzenden scores\nVerwerk de scores van de alfabetisch eerste vijf kandidaten per examinator in het\nprogramma WOLF.\nZend de gegevens uiterlijk op 26 mei naar Cito.\nDe normering in het tweede tijdvak wordt mede gebaseerd op door kandidaten behaalde\nscores. Als het tweede tijdvak op uw school wordt afgenomen, zend dan ook van uw\ntweede-tijdvak-kandidaten de deelscores in met behulp van het programma WOLF.\neinde \naanvulling op het correctievoorschrift 2015-1\nwiskunde C vwo\nCentraal examen vwo\nTijdvak 1\nCorrectievoorschrift\nAan de secretarissen van het eindexamen van de scholen voor vwo\nBij het centraal examen wiskunde C vwo:\nOp pagina 5, bij vraag 3, tweede scorebolletje, moet de zin\nSoort B is voor het eerst twee keer zo groot als soort A na 28 (jaar)\nvervangen worden door:\nSoort A is voor het eerst twee keer zo groot als soort B na 28 (jaar)\nIk verzoek u dit bericht door te geven aan de correctoren wiskunde C vwo.\nHet College voor Toetsen en Examens,\nNamens deze, de voorzitter,\ndrs. P.J.J. Hendrikse",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q3: bij vraag 3, tweede scorebolletje, moet de zin Soort B is voor het eerst twee keer zo groot als soort A na 28 (jaar) vervangen worden door: "
+  ]
+}

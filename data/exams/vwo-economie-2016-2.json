@@ -1,0 +1,893 @@
+{
+  "id": "vwo-economie-2016-2",
+  "subject": "Economie",
+  "year": 2016,
+  "period": 2,
+  "title": "VWO Economie 2016 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 0.6,
+  "max_points": 46,
+  "source_url": "https://archief28.sitearchief.nl/archives/sitearchief/20230828000000/https://www.examenblad.nl/examen/economie-vwo-2/2016/vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-economie-2016-2-q01",
+      "exam_id": "vwo-economie-2016-2",
+      "question_number": 1,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Vraag",
+        "Aanbod",
+        "Evenwichtsprijs"
+      ],
+      "group_title": "Opgave 1",
+      "intro_text": "Eieren voor je geld\nIn het land Ovaria is de uitvoer van eieren volledig weggevallen door een\ninternationaal conflict. De afzet van eieren is daardoor sterk gekrompen.\nDe overheid verwacht dat deze situatie nog jaren zal duren.\nEconomen hebben de ontstane situatie op de eiermarkt in dit land\nweergegeven met onderstaande vergelijkingen van vraag en aanbod per\nmaand. Eieren worden hier als een homogeen product beschouwd.\nQa = 4P − 120 Qa = aangeboden hoeveelheid eieren in miljoenen kilo’s\nQv = −2P + 240 Qv = gevraagde hoeveelheid eieren in miljoenen kilo’s\nP = prijs per kilo eieren in coins (de\nmunteenheid van het land)\nIn de ontstane situatie is de marktprijs 60 coin per kilo. Deze marktsituatie\nis in figuur 1 weergegeven met de lijnen A en V1. De lijn V0 is de\noorspronkelijke vraaglijn voordat de export wegviel. De aanbodlijn is niet\nveranderd. Het gedrag van de vragers in het binnenland is niet veranderd.",
+      "question_text": "Hoeveel miljoen kilo eieren werden er per maand geëxporteerd voor de\nexport wegviel? Geef de afleiding aan de hand van figuur 1.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2016-2/fig-p02-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juist antwoord is:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nVoordat de export wegviel was er evenwicht op de markt bij een totale\nvraag van 240. De binnenlandse vraag (bij de evenwichtsprijs van 90 coin)\nbedroeg 60, zodat de export 180 (miljoen kilo) bedroeg.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2016-2-q02",
+      "exam_id": "vwo-economie-2016-2",
+      "question_number": 2,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Productiecapaciteit"
+      ],
+      "group_title": "Opgave 1",
+      "intro_text": "Een eierboer in dit land, de heer De Haan, heeft 140.000 coin constante\nkosten per maand. De variabele kosten zijn proportioneel en bedragen\n40 coin per kilo eieren. Zijn productiecapaciteit bedraagt 4.000 kilo eieren\nper maand. De Haan streeft naar maximale totale winst. Bij de marktprijs\nvan 60 coin lijdt hij echter verlies.",
+      "question_text": "Zal De Haan in de gegeven situatie op korte termijn stoppen met zijn\nbedrijf? Licht je antwoord toe, met gebruik van de gegevens.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "nee",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "nee\nEen voorbeeld van een juiste toelichting is:\nDe constante kosten worden nog ten dele gedekt, aangezien de\nverkoopprijs (van 60 coin) hoger is dan de gemiddelde variabele kosten.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2016-2-q03",
+      "exam_id": "vwo-economie-2016-2",
+      "question_number": 3,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Producentensurplus",
+        "Marginale"
+      ],
+      "group_title": "Opgave 1",
+      "intro_text": "Met het wegvallen van de export overweegt de overheid om een\nminimumprijs in te stellen, met de garantie aan de boeren dat ze het\nontstane overschot aan eieren zal aankopen. Aangekochte eieren zullen\nworden vernietigd.",
+      "question_text": "Bereken hoe hoog de minimumprijs minstens moet zijn om te zorgen dat\nDe Haan geen verlies hoeft te lijden.\nDe overheid besluit tot een minimumprijs van 80 coin per kilo eieren.\nDit zal het totale consumenten- en producentensurplus veranderen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste berekening is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\n(De marginale kosten zijn gelijk aan de gemiddelde variabele kosten. Wil\nde boer geen verlies lijden, dan moet de marktprijs hoger zijn dan de\nmarginale kosten. De boer zal zijn capaciteit dan volledig benutten.)\nBij een productie van 4.000 kilo geldt: GTK = 40 + 140.000\n4.000 = 75.\nDe minimumprijs moet dus minstens 75 coin per kilo bedragen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2016-2-q04",
+      "exam_id": "vwo-economie-2016-2",
+      "question_number": 4,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Producentensurplus"
+      ],
+      "group_title": "Opgave 1",
+      "intro_text": null,
+      "question_text": "Welk vlak of combinatie van vlakken in figuur 1 geeft de verandering weer\nvan het totale consumenten- en producentensurplus? Noteer de letter(s).",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(vlak) E",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "(vlak) E",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2016-2-q05",
+      "exam_id": "vwo-economie-2016-2",
+      "question_number": 5,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Vraag",
+        "Aanbod"
+      ],
+      "group_title": "Opgave 1",
+      "intro_text": "figuur 1 Markt van eieren in Ovaria\nV1 V1 V1 V0 V0 V0\n120\nP\nin coins\n110\n100 A\nD\n90\nG Pmin Pmin Pmin\n80\nC E\n70\nF\n60\n50 B\n40\n30\n20\n10\n0\n0 20 40 60 80 100 120 140 160 180 200 220 240 260 280 300\nQa en Qv in miljoenen kilo’s\nA = aanbod van eieren\nV0 = vraag naar eieren in de oorspronkelijke situatie\nV1 = vraag naar eieren na het wegvallen van de export\nPmin = minimumprijs, ingesteld door de overheid\nDe kosten die de overheid moet maken zullen volgens de economen de\ntoename van het totale consumenten- en producentensurplus echter\novertreffen.",
+      "question_text": "Bereken de kosten voor de overheid van het aankopen van de eieren.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2016-2/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste berekening is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\nP = 80 invullen in de vraagfunctie: Qv = −160 + 240 = 80 mln. kilo\nP = 80 invullen in de aanbodfunctie: Qa = 320 − 120 = 200 mln. kilo\nDe vraag moet dus verhoogd worden met 200 − 80 = 120 mln. kilo.\nHet aankopen kost 120 mln. × 80 coin = 9.600 (mln. coin).\nOpmerking\nVoor antwoorden gebaseerd op uit de figuur afgelezen waarden kunnen\nook scorepunten worden toegekend.\nVraag Antwoord Scores\nOpgave 2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2016-2-q06",
+      "exam_id": "vwo-economie-2016-2",
+      "question_number": 6,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Bewijzen & Afleiden"
+      ],
+      "group_title": "bron 1 Actuele gegevens en verwachtingen met Mission Zero",
+      "intro_text": "gegevens over 2011:\n− de gemiddelde totale kosten bestaan voor 50% uit gemiddelde\nconstante kosten\n− de gemiddelde variabele kosten bestaan voor 10% uit kosten die te\nmaken hebben met het restafval\nverwachte veranderingen voor 2022 ten opzichte van 2011:\n− een toename van de totale constante kosten van 15%\n− een toename van de gemiddelde variabele kosten die niet te maken\nhebben met restafval met 21%, als gevolg van het gebruik van\nduurzame, recyclebare materialen\n− een afname van de gemiddelde variabele kosten die wél te maken\nhebben met het restafval, evenredig met de afname van het restafval\n− een groei van de afzet van auto´s van 19%\nOp basis van deze informatie concludeert het management dat met stap 1\nde kosten per auto naar verwachting toch zullen toenemen. Het\nmanagement beschouwt het daarom als essentieel dat ook stap 2 wordt\nuitgevoerd.",
+      "question_text": "Toon met een berekening aan dat de kosten per auto in 2022 ten opzichte\nvan 2011 zullen toenemen. Gebruik zowel figuur 1 als de gegevens en\nverwachtingen in bron 1.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2016-2/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Stel voor het jaar 2011 GTK en Q op 100 GTK = 100; GCK = 50; GVK = 50 waarvan kosten restafval 5; In 2022 worden GVK, GCK en GTK dan als volgt berekend: GVK = 45 × 1,21 = 54,45 (exclusief kosten restafval) daling restafval = 1,8 − 62 ,8 × 100 = −97,13% 62, 8 kosten restafval = 5 × 0,0287 = 0,1435 GVK (inclusief kosten restafval) = 54,45 + 0,1435 = 54,59",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Q in 2022 = 119 GCK in 2022 = 50 × 100 119 × 1,15 = 48,32 GTK in 2022 = 54,59 + 48,32 = 102,91 De kosten per auto zullen naar verwachting toenemen (met 3%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\nOpmerking\nEen juiste berekening met andere afronding ook goed rekenen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2016-2-q07",
+      "exam_id": "vwo-economie-2016-2",
+      "question_number": 7,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "bron 1 Actuele gegevens en verwachtingen met Mission Zero",
+      "intro_text": "Abec verzoekt afvalverwerkingsbedrijf The Recycling Factory (TRF) om\neen offerte op te stellen voor het kopen en recycleren van het restafval in\nde periode tot het jaar 2022. TRF ziet hier wel winstmogelijkheden, maar\nzal hiervoor een omvangrijke investering moeten doen in een aangepaste\nverwerkingsinstallatie en is daarom toch huiverig om deze stap te zetten.",
+      "question_text": "Verklaar deze huiver bij TRF voor het doen van deze investering.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste verklaring is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste verklaring is:\nTRF kan bang zijn voor een berovingsprobleem: Abec kan nadat TRF de\ninvestering heeft gedaan alsnog de prijs(afspraken) in het eigen voordeel\nproberen te veranderen, met de dreiging over te stappen naar een ander\nrecyclingbedrijf. De door TRF gedane investering wordt in dat geval\nmogelijk niet (helemaal) terugverdiend.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2016-2-q08",
+      "exam_id": "vwo-economie-2016-2",
+      "question_number": 8,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [],
+      "group_title": "bron 1 Actuele gegevens en verwachtingen met Mission Zero",
+      "intro_text": "Om TRF het nodige vertrouwen te geven, doet de directie van Abec het\nvoorstel om kapitaal voor deze investering beschikbaar te stellen door\naandelen in TRF te kopen.",
+      "question_text": "Geef aan dat het kopen van aandelen in TRF door Abec ertoe kan\nbijdragen dat TRF meer vertrouwen krijgt om te besluiten tot de\ninvestering.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juist antwoord is:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nMet het bezit van aandelen in TRF zal Abec er belang bij hebben dat TRF\ngoede financiële resultaten blijft houden. (TRF hoeft dan minder bang te\nzijn dat Abec zal dreigen over te stappen naar een ander recyclingbedrijf.)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2016-2-q09",
+      "exam_id": "vwo-economie-2016-2",
+      "question_number": 9,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Vraag",
+        "Externe effecten"
+      ],
+      "group_title": "bron 1 Actuele gegevens en verwachtingen met Mission Zero",
+      "intro_text": "Milieuorganisatie De Groene Planeet verwacht dat het initiatief van Abec\nsnel gevolgd zal worden door concurrerende autoproducenten. De\norganisatie is bezorgd dat deze trend van ‘vergroening’ ook zal leiden tot\neen toename van negatieve externe effecten, in de verwachting dat\nmensen juist meer auto’s zullen aanschaffen, aangelokt door het imago\nvan milieuvriendelijkheid.",
+      "question_text": "Leg de bezorgdheid van De Groene Planeet uit, gebruikmakend van het\nbegrip ‘externe effecten’.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De extra vraag naar auto’s  / de extra productie zal leiden tot extra milieuhinder",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De negatieve effecten hiervan op de samenleving worden in de praktijk slechts ten dele meegenomen in de verkoopprijs van auto’s",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:\nVraag Antwoord Scores\nOpgave 3",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2016-2-q10",
+      "exam_id": "vwo-economie-2016-2",
+      "question_number": 10,
+      "subject": "Economie",
+      "topic": "Speltheorie & Onderhandelen",
+      "subtopics": [
+        "Gevangenendilemma"
+      ],
+      "group_title": "Opgave 3",
+      "intro_text": "Belastingopbrengsten op de tocht\nMultinationale ondernemingen moeten in principe in alle landen waar ze\ngevestigd zijn winstbelasting betalen. Overheden kunnen geneigd zijn om\ndergelijke bedrijven te lokken met lagere tarieven voor de winstbelasting,\nom de eigen economie te stimuleren. Een econoom beargumenteert de\nstelling dat bij deze vorm van ‘belastingconcurrentie’ overheden in een\npositie komen die kan worden beschouwd als een gevangenendilemma,\nervan uitgaande dat deze hun totale belastingopbrengsten op peil willen\nhouden.",
+      "question_text": "Licht de stelling van de econoom toe.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Overheden van landen willen graag multinationals lokken, in de verwachting hiermee extra (productie en) belastingopbrengsten te realiseren. Voor elke nationale overheid geldt daarom als dominante strategie om voor multinationals de tarieven van winstbelasting te verlagen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Als meerdere landen dit beleid uitvoeren (vindt er per saldo weinig verschuiving van productie plaats en) ontstaat er een suboptimaal Nash evenwicht, aangezien de opbrengsten van winstbelasting voor elke nationale overheid lager zullen uitvallen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste toelichting is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2016-2-q11",
+      "exam_id": "vwo-economie-2016-2",
+      "question_number": 11,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Binas / Gegevens opzoeken",
+        "Argumentatie & Redeneren"
+      ],
+      "group_title": "Opgave 3",
+      "intro_text": "Multinationale ondernemingen hebben, naast het hoofdkantoor in hun\n‘thuisland’, productiebedrijven in andere landen. Met de dreiging om deze\nvestigingen te verplaatsen naar een ander land kunnen zij overheden\nonder druk zetten om voor hen apart lagere tarieven voor de\nwinstbelasting te rekenen. Met name in ontwikkelingslanden hebben deze\n‘multinationals’ een sterke positie ten opzichte van de nationale\noverheden.\nIn tabel 1 is Alagne een sterk industrieland. Belanië kan gezien worden\nals een land met een opkomende economie en Cervoland als een\nontwikkelingsland.\ntabel 1 Kerngegevens over productie en belasting in drie landen\nwaar multinationals zijn gevestigd\n(1) (2) (3)\nbruto totale productiewaarde van de tarief van\nbinnenlands voornaamste lokaal winstbelasting\nproduct in gevestigde multinationals in\neuro’s euro’s\nAlagne 625 mld. 10 mld. 22%\nBelanië 1.200 mld. 6 mld. 25%\nCervoland 200 mld. 5 mld. 24%",
+      "question_text": "Verklaar aan de hand van kolommen (1) en (2) dat multinationals vooral in\neen ontwikkelingsland een sterke positie hebben bij onderhandelingen\nmet de lokale overheid over de winstbelasting.\nNiet alleen vanuit het belang van overheden maar ook vanuit het oogpunt\nvan multinationals zijn er argumenten die pleiten voor het instellen van\nwinstbelastingverdragen. Multinationals zijn bijvoorbeeld gebaat bij een\nverdrag ter voorkoming van dubbele belastingheffing in situaties waarbij\nvanuit de productiebedrijven winsten worden overgeboekt naar het\nhoofdkantoor.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2016-2/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste verklaring is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste verklaring is:\nIn Cervoland (als ontwikkelingsland) is de gemiddelde productiewaarde\nvan multinationals in verhouding tot het bbp hoog (2,5%). In de andere\nlanden is die in verhouding veel lager (Alagne 1,6% en Belanië 0,5%). Als\neen multinational dreigt met vertrek uit Cervoland geeft dat het vooruitzicht\nvan een relatief sterke daling van het bbp. (Dit geeft de multinational een\nrelatief sterke positie bij onderhandelingen met de lokale overheid over de\nwinstbelasting.)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2016-2-q12",
+      "exam_id": "vwo-economie-2016-2",
+      "question_number": 12,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Belasting"
+      ],
+      "group_title": "Opgave 3",
+      "intro_text": "De overheden van Alagne, Belanië en Cervoland hebben een\nwinstbelastingverdrag met elkaar afgesloten. Hierin is afgesproken dat\nwinsten alleen worden belast in het land waar deze zijn verdiend, tegen\nhet laagste tarief dat in de verdragslanden geldt. De multinationale\nonderneming EMNO heeft het hoofdkantoor gevestigd in Alagne en een\nwinstgevend productiebedrijf in Cervoland. Dankzij het verdrag behoeft\nEMNO over de winst van deze vestiging alleen aan de overheid van\nCervoland winstbelasting te betalen, tegen een tarief van slechts 22%.",
+      "question_text": "Leg uit dat dit verdrag aan de overheid van Cervoland (ondanks het\nlagere tariefpercentage) meer zekerheid biedt over toekomstige\nbelastingontvangsten.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste uitleg is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:\nAangezien EMNO voor zijn vestiging in Cervoland nu te maken heeft met\nhet lagere tarief van Alagne, is het bedrijf niet meer in de positie om de\noverheid van Cervoland onder druk te zetten om tariefconcessies te doen.\nDe overheid van Cervoland heeft zo meer zekerheid wat betreft (productie\nen werkgelegenheid bij het productiebedrijf van EMNO en van de)\ntoekomstige belastingontvangsten.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2016-2-q13",
+      "exam_id": "vwo-economie-2016-2",
+      "question_number": 13,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Vraag"
+      ],
+      "group_title": "Opgave 3",
+      "intro_text": "Nieuwe ontwikkelingen, zoals op het gebied van informatietechnologie,\nhebben het denkbaar gemaakt dat multinationals kunnen overwegen om\nook (delen van) het hoofdkantoor naar een ander land te verplaatsen.",
+      "question_text": "Kan het winstbelastingverdrag van de hierboven genoemde landen ook\neen oplossing bieden voor het boven vraag 10 genoemde\ngevangenendilemma? Licht het antwoord toe.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "nee",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "nee\nEen voorbeeld van een juiste toelichting is:\nDe overheid van Alagne houdt nog steeds een prikkel om een lager tarief\nvoor de winstbelasting te rekenen dan (met name) Belanië, om veilig te\nstellen dat EMNO het hoofdkantoor in Alagne gevestigd zal houden. Het\nverdrag zal dus geen oplossing bieden voor het gevangenendilemma.\nVraag Antwoord Scores\nOpgave 4",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2016-2-q14",
+      "exam_id": "vwo-economie-2016-2",
+      "question_number": 14,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Belasting",
+        "Bestedingen"
+      ],
+      "group_title": "Opgave 4",
+      "intro_text": "Tunnelvisie\nDe Deense overheid overweegt de aanleg en exploitatie van een toltunnel\ntussen een Deens eiland en het noorden van Duitsland. Hiermee zou de\nreis- en transporttijd over de weg van bijvoorbeeld Hamburg (Duitsland)\nnaar de Deense hoofdstad Kopenhagen en verder naar Göteborg\n(Zweden) en Oslo (Noorwegen) gemiddeld een uur korter worden. Ten\nbehoeve van de besluitvorming laat de Deense overheid een financiële\nhaalbaarheidsstudie uitvoeren. De gegevens in onderstaande tabel zijn in\nmiljoenen Deense kroon (DK), tenzij anders aangegeven.\n(1) TK = AK + FK + OK TK = totale kosten per jaar\n(2) AK = 0,01Oi AK = afschrijvingskosten per jaar\n(3) FK = 0,03Oi FK = financieringskosten op de kapitaalmarkt\nper jaar\n(4) OK = 7 OK = overige kosten per jaar\n(5) Oi = 6.000 Oi = overheidsinvestering voor de tunnel\n(6) Qv = −0,5P + 19 Qv = aantal passages door de toltunnel per\njaar in miljoen\n(7) P = 18 P = toltarief in DK per passage inclusief\nomzetbelasting\n(8) TT = P × Q TT = totale tolopbrengst per jaar\n(9) OB = 3Q OB = overige\nbelastingopbrengsten per jaar\n(10) TO = TT + OB TO = totale opbrengsten per jaar\n(11) TR = TO − TK TR = totale resultaat per jaar\nDe overheid stelt als voorwaarde voor de aanleg en exploitatie van de\ntoltunnel dat het totale resultaat per jaar (TR) positief moet zijn.",
+      "question_text": "Geef een voorbeeld van een type belastingopbrengsten (OB) waarvan de\nDeense overheid een toename kan verwachten wanneer de tunnel in\ngebruik is. Licht het antwoord toe.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2016-2/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Uit de toelichting bij het gegeven voorbeeld moet blijken dat de betreffende",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Uit de toelichting bij het gegeven voorbeeld moet blijken dat de betreffende\nbelastingopbrengsten stijgen door toename van economische activiteit in\nDenemarken als resultaat van het in gebruik komen van de tunnel.\nVoorbeelden van belastingopbrengsten met een juiste toelichting zijn:\n− Inkomstenbelasting / Vennootschapsbelasting\nWinsten van transportondernemingen / exportbedrijven zullen stijgen,\ndoordat zij sneller en goedkoper kunnen werken.\nof\n− Omzetbelasting / Accijnzen\nBinnenlandse bestedingen nemen toe.\nof\n− Toeristenbelasting\nDenemarken wordt beter bereikbaar voor toeristen uit het buitenland.\nOpmerking\nDe scorepunten alleen toekennen als een juist voorbeeld en een juiste\ntoelichting is gegeven.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2016-2-q15",
+      "exam_id": "vwo-economie-2016-2",
+      "question_number": 15,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Bewijzen & Afleiden",
+        "Argumentatie & Redeneren"
+      ],
+      "group_title": "Opgave 4",
+      "intro_text": null,
+      "question_text": "Laat met een berekening zien dat op basis van bovenstaande informatie\nde Deense overheid zal besluiten om de toltunnel niet aan te leggen.\nDe Deense minister van Verkeer onderzoekt mogelijkheden om de aanleg\nen exploitatie van de tunnel toch haalbaar te maken. Hij komt tot de\nconclusie dat een verhoging van het toltarief met DK 0,50 per passage de\njaarlijkse tolopbrengst uit passages door deze tunnel kan doen toenemen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Qv =  −  0,5 × 18 + 19 = 10 miljoen passages TO = TT + OB = 180 + 30 = 210 miljoen DK",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "TK = (0,01 + 0,03) × 6.000 + 7 = 247 miljoen DK TR = − 37 miljoen DK (Dit is een negatief resultaat, dus aan de voorwaarde is niet voldaan)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2016-2-q16",
+      "exam_id": "vwo-economie-2016-2",
+      "question_number": 16,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Argumentatie & Redeneren"
+      ],
+      "group_title": "Opgave 4",
+      "intro_text": null,
+      "question_text": "Bereken de prijselasticiteit van de vraag naar tunnelpassages en laat\ndaarmee zien dat de conclusie van de minister juist is.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De tol stijgt met 2,78% van DK 18,00 naar DK 18,50 De vraag daalt met 2,5% van 10 naar 9,75 (miljoen passages)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Ev = = −0,9 + 2,78% De vraag is inelastisch en de tolopbrengst zal daarmee toenemen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\n− 2,5%\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2016-2-q17",
+      "exam_id": "vwo-economie-2016-2",
+      "question_number": 17,
+      "subject": "Economie",
+      "topic": "Internationale Handel & Wisselkoersen",
+      "subtopics": [
+        "Kansrekening & Statistiek",
+        "Import",
+        "Export"
+      ],
+      "group_title": "Opgave 4",
+      "intro_text": "De minister wijst er ook op dat verschillende belanghebbende partijen in\nbinnen- en buitenland in belangrijke mate zullen profiteren van het project.\n“Ik zie kansen om deze partijen te overtuigen van het belang om\nfinancieel deel te nemen.”",
+      "question_text": "Noem een belanghebbende partij die de minister op het oog kan hebben.\nLicht het antwoord toe.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 2,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juist antwoord zijn:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juist antwoord zijn:\n− De Duitse overheid: de tunnel zal een stimulans zijn voor de Duitse\neconomie (door het vergemakkelijken van export en import), en de\nDuitse overheid kan hierdoor extra belastingopbrengsten\ntegemoetzien.\n− Het bedrijfsleven: bedrijven in Denemarken en omliggende landen\nzullen profiteren in de vorm van extra omzet / lagere kosten / hogere\nwinsten.\nOpgave 5",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2016-2-q18",
+      "exam_id": "vwo-economie-2016-2",
+      "question_number": 18,
+      "subject": "Economie",
+      "topic": "Geld, Banken & Inflatie",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Inflatie",
+        "Rente"
+      ],
+      "group_title": "Opgave 5",
+      "intro_text": "Scoren op twee doelen\nIn een land is sprake van geringe groei van het reële bruto binnenlands\nproduct (bbp) in combinatie met een lichte inflatie. De overheid van dit\nland overweegt een stimulerend beleid door met name\noverheidsinvesteringen in onderwijs, waarvoor geld geleend zal worden\nop de kapitaalmarkt. De overheid heeft als doelstelling een zo hoog\nmogelijke toename van het reële bbp.\nDe centrale bank (CB) van dit land heeft als doelstelling een stabiel\nprijspeil: er is voor gekozen dat de inflatie zo weinig mogelijk van 1,8%\nmag afwijken. In dit land is de CB onafhankelijk van de overheid. De CB\nkan de rente op de vermogensmarkt beïnvloeden door aanpassingen van\nhet rentetarief waartegen banken bij de CB kunnen lenen.\nEconoom Bartels vraagt zich af welke koers de overheid en de CB zullen\nvaren. Aangezien investeringsbeslissingen voor langere tijd vastliggen en\nde CB haar beslissingen tussentijds kan wijzigen, heeft Bartels de situatie\nals volgt in een spelboom weergegeven:\nstijging\nreële bbp inflatie\nrente hoger 0,5% 0,4%\nwel extra overheids- Centrale rente gelijk\ninvesteringen 1,6% 1,4%\nbank\nrente lager 2,2% 2,4%\nOverheid\nrente hoger -0,9% -0,3%\ngeen extra overheids- Centrale rente gelijk\n0,2% 0,7%\ninvesteringen bank\nrente lager 1,3% 1,7%\nIn de spelboom staan diverse keuzes van de overheid en de CB, met\ndaarbij de gevolgen van die keuzes. Stel dat in de uitgangssituatie de\noverheid geen extra investeringen doet. Op basis van de spelboom kan\nworden geconcludeerd dat de CB de rente dan zal verlagen.",
+      "question_text": "Verklaar waarom in die uitgangssituatie bij renteverlaging zowel de\nstijging van het reële bbp als de inflatie hoger is dan bij gelijke rente.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2016-2/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vraag op de vermogensmarkt zal toenemen, en daaraan gekoppeld zal de vraag naar investeringen aantrekken / Er zal minder worden gespaard, waardoor de consumptieve bestedingen toenemen. Op korte termijn betekent dit een toename van het reële bbp",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het beslag op de productiecapaciteit zal toenemen, met als mogelijk gevolg een toename van de (bestedings)inflatie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste verklaring is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2016-2-q19",
+      "exam_id": "vwo-economie-2016-2",
+      "question_number": 19,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [],
+      "group_title": "Opgave 5",
+      "intro_text": "Bartels stelt op basis van de spelboom dat de overheid met het doen van\nextra investeringen slechts een gering effect kan verwachten op de\nnagestreefde toename van het reële bbp.",
+      "question_text": "Bepaal aan de hand van de spelboom hoeveel procentpunt het reële bbp\nméér zal stijgen als de overheid besluit tot extra investeringen, uitgaande\nvan de doelstelling van de CB.\nCollega-econoom Schiffer veronderstelt dat de overheid zich vooral laat\nleiden door kortetermijnreacties van de kiezer. Met de verkiezingen voor\nde deur wil de overheid het nominale bbp zoveel mogelijk laten stijgen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juist antwoord is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\nAls de overheid geen extra investeringen doet, zal de CB de rente\nverlagen en zal het reële bbp met 1,3 procent stijgen. Als de overheid wel\nextra investeringen doet, zal de CB de rente gelijk houden en zal het reële\nbbp met 1,6 procent stijgen. Het reële bbp zal dus slechts met\n0,3 procent(punt) extra stijgen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2016-2-q20",
+      "exam_id": "vwo-economie-2016-2",
+      "question_number": 20,
+      "subject": "Economie",
+      "topic": "Geld, Banken & Inflatie",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Inflatie",
+        "Rente"
+      ],
+      "group_title": "Opgave 5",
+      "intro_text": null,
+      "question_text": "Leg uit bij welke keuzecombinatie in de spelboom dit het geval is.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste uitleg is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:\nHet nominale bbp is het product van het reële bbp en het gemiddelde\nprijsniveau. Zowel de toename van het reële bbp op korte termijn als de\ninflatie is het grootst bij de keuzecombinatie: ‘wel extra\noverheidsinvesteringen - rente lager’.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2016-2-q21",
+      "exam_id": "vwo-economie-2016-2",
+      "question_number": 21,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Argumentatie & Redeneren"
+      ],
+      "group_title": "Opgave 5",
+      "intro_text": "De economen raken in debat over de effecten van overheidsinvesteringen\nop de langere termijn. Bartels heeft vooral oog voor structurele effecten\nen verwacht dat deze investeringen in de toekomst tot hogere inkomens\nzullen leiden. Schiffer benadrukt dat er bij overheidsinvesteringen sprake\nis van ‘ruilen over de tijd’. Volgens hem zal de burger dit in de toekomst in\nzijn portemonnee merken.",
+      "question_text": "Verklaar het standpunt van Bartels.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste verklaring is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste verklaring is:\nDe investeringen hebben tot gevolg dat de productiecapaciteit wordt\nuitgebreid / de (arbeids)productiviteit toeneemt, waardoor het reële bbp in\nde toekomst meer kan stijgen, en hogere (bruto-)inkomens kunnen worden\nbereikt.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2016-2-q22",
+      "exam_id": "vwo-economie-2016-2",
+      "question_number": 22,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Belasting"
+      ],
+      "group_title": "Opgave 5",
+      "intro_text": null,
+      "question_text": "Verklaar de bezorgdheid van Schiffer.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste verklaring is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste verklaring is:\nVerhoging van de investeringsuitgaven leidt tot een hoger overheidstekort,\neen hogere overheidsschuld en tot hogere rente-uitgaven in de toekomst.\nDeze rente-uitgaven zullen gedekt moeten worden door hogere\nbelastingopbrengsten. (Dit zal een negatief effect hebben op de netto-\ninkomens.)\nOpgave 6",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2016-2-q23",
+      "exam_id": "vwo-economie-2016-2",
+      "question_number": 23,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "*Aantal vakantiehuizen dat op de site van een bepaalde aanbieder te vinden is als percentage van",
+      "intro_text": "het totaal aantal aangeboden vakantiehuizen\nDe markt voor onderlinge verhuur vertoont de volgende kenmerken:\n− Aanbieders van vakantiehuizen en toeristen kijken bij hun keuze voor\neen bepaalde matchingsite naar de grootste kans op een geslaagde\ntransactie en naar de laagste kosten.\n− De laatste jaren heeft Sunhouse een steeds groter marktaandeel\nveroverd.\n− De matchingsites verschillen in de ogen van toeristen niet in\nzoekgemak, snelheid en kwaliteit van het assortiment.\n− De kosten die de matchingsites maken, bestaan voor het grootste deel\nuit constante kosten.\n− Aanbieders kunnen zich bij meer dan één site inschrijven.\nTonio stelt dat het afhangt van de hoogte van de huursom welke\nmatchingsite het laagste totale bemiddelingstarief rekent.",
+      "question_text": "Bereken tussen welke hoogtes van de totale huursom per jaar het totale\nbemiddelingstarief bij aanbieder Prontocasa het laagst is.\nTonio voorspelt dat het marktaandeel van Sunhouse verder zal gaan\nstijgen. Hij redeneert dat hoe groter de naamsbekendheid van Sunhouse\nbij toeristen wordt, des te meer toeristen de website bezoeken. Dit leidt tot\nnog meer naamsbekendheid, waarmee Sunhouse nog aantrekkelijker\nwordt voor aanbieders van vakantiehuizen. Tonio ziet hierin een oorzaak\ndat Sunhouse een monopoliepositie kan gaan innemen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2016-2/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste berekening is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\n€ 6 0\nSunhouse is goedkoper dan Prontocasa tot 0,01 = € 7.500.\n0,01 8 −\n€ 80 − € 6 0\nApartrent is goedkoper dan Prontocasa vanaf 0, = € 10.000.\n01 − 0,0 8 0\nTussen € 7.500 en € 10.000 is Prontocasa de goedkoopste bemiddelaar.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2016-2-q24",
+      "exam_id": "vwo-economie-2016-2",
+      "question_number": 24,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "*Aantal vakantiehuizen dat op de site van een bepaalde aanbieder te vinden is als percentage van",
+      "intro_text": null,
+      "question_text": "Verklaar hoe ook de gekozen tariefstelling van Sunhouse kan bijdragen\naan verdere stijging van het aandeel van Sunhouse op de markt van\nvakantiehuizen.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste verklaring is:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste verklaring is:\nDe drempel om zich in te schrijven bij Sunhouse is heel laag, aangezien er\ngeen tarief wordt gerekend zolang er geen transactie tot stand komt.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2016-2-q25",
+      "exam_id": "vwo-economie-2016-2",
+      "question_number": 25,
+      "subject": "Economie",
+      "topic": "Geld, Banken & Inflatie",
+      "subtopics": [
+        "Rente"
+      ],
+      "group_title": "*Aantal vakantiehuizen dat op de site van een bepaalde aanbieder te vinden is als percentage van",
+      "intro_text": "Doordat Sunhouse veruit de grootste partij is op de markt, verwacht\nTonio dat dit bedrijf de beide concurrenten binnen afzienbare tijd uit de\nmarkt kan prijzen.",
+      "question_text": "Licht deze verwachting van Tonio toe.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Sunhouse bedient een veel groter aantal transacties dan de concurrenten. Stijging van dit aantal kan plaatsvinden zonder noemenswaardige toename van de constante kosten",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hierdoor kunnen de gemiddelde constante kosten bij Sunhouse nog verder dalen onder die van de concurrenten, wat Sunhouse de gelegenheid geeft hen uit de markt te prijzen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste toelichting is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2016-2-q26",
+      "exam_id": "vwo-economie-2016-2",
+      "question_number": 26,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "*Aantal vakantiehuizen dat op de site van een bepaalde aanbieder te vinden is als percentage van",
+      "intro_text": "Econoom Sonia meent dat zodra Apartrent en Prontocasa uit de markt\nzijn verdreven, Sunhouse de kans zal aangrijpen om de prijzen snel weer\nte verhogen.\nTonio: “Dat zal zo’n vaart niet lopen. De manier waarop deze bedrijven\nwerken, met alle mogelijkheden van internet, maken toetreding van\neventuele nieuwe concurrenten op de markt relatief makkelijk.”",
+      "question_text": "Verklaar waarom Tonio verwacht dat Sunhouse de prijzen niet snel zal\nverhogen.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste verklaring is:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste verklaring is:\nDoor de lage toetredingsdrempel zal Sunhouse in een monopoliepositie de\nprijzen toch zo laag willen houden, dat bedrijven met plannen om toe te\ntreden worden ontmoedigd.\n5 Inzenden scores\nVerwerk de scores van alle kandidaten per examinator in het programma WOLF.\nZend de gegevens uiterlijk op 28 juni naar Cito.\neinde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": null
+}

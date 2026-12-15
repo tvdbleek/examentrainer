@@ -1,0 +1,990 @@
+{
+  "id": "vwo-wiskunde-c-2019-1",
+  "subject": "Wiskunde C",
+  "year": 2019,
+  "period": 1,
+  "title": "VWO Wiskunde C 2019 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 0.9,
+  "max_points": 80,
+  "source_url": "https://www.examenblad.nl/2019/vwo/vakken/exacte-vakken/wiskunde-c-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-c-2019-1-q01",
+      "exam_id": "vwo-wiskunde-c-2019-1",
+      "question_number": 1,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Mondriaan",
+      "intro_text": "Piet Mondriaan (1872-1944) was een Nederlandse kunstschilder die\nalgemeen wordt gezien als één van de grondleggers van de abstracte\nkunst.\nVooral zijn latere werk, schilderijen bestaand uit zwarte lijnen en rode,\ngele, blauwe en witte vlakken, is wereldberoemd.\nEen kunstenaar wil een schilderij\nmaken dat lijkt op een schilderij van\nPiet Mondriaan. Hij wil daarbij voor de\nvlakken de drie kleuren rood, blauw en\nwit gebruiken. De kunstenaar vindt het\nniet erg als twee naast elkaar liggende\nvlakken dezelfde kleur hebben.\nHet aantal manieren waarop hij zijn schilderij in kan kleuren, het aantal\nmogelijke kleuringen dus, hangt af van het aantal vlakken waaruit het\nschilderij bestaat. Het verband tussen het aantal mogelijke kleuringen M\nen het aantal vlakken V is: M = 3V .\nDe kunstenaar wil minimaal vijf miljoen mogelijkheden hebben om het\nschilderij in te kleuren.",
+      "question_text": "Bereken hoeveel vlakken het schilderij dan minstens moet hebben.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2019-1/fig-p02-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er moet dan gelden 3 V > 5000000 (met V een geheel getal)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze ongelijkheid kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (minstens) 15 (vlakken)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2019-1-q02",
+      "exam_id": "vwo-wiskunde-c-2019-1",
+      "question_number": 2,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Formule",
+        "Exponentieel"
+      ],
+      "group_title": "Mondriaan",
+      "intro_text": "Een vriend van de kunstenaar beweert dat, als je in het algemeen het\naantal mogelijke kleuringen wilt verdubbelen, je gewoon het aantal\nvlakken moet verdubbelen.",
+      "question_text": "Onderzoek of dat het geval is.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2019-1/fig-p02-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het kiezen van twee waarden voor V, bijvoorbeeld 3 en 6",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het uitrekenen van de bijbehorende waarden van M, bijvoorbeeld 27 en 729",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dat is (veel) meer dan een verdubbeling, dus de bewering is niet juist",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Het kiezen van twee waarden voor M, bijvoorbeeld 500 en 1000 (1p)\n- Het uitrekenen van de bijbehorende (gehele) waarden van V,\nbijvoorbeeld 6 en 7 1\n- Dat is (veel) minder dan een verdubbeling, dus de bewering is niet juist (1p)\nof\n- Als de bewering waar zou zijn, dan zou de formule voor M een\nrecht evenredig verband zijn (en dus van de vorm M = a V ⋅ ) 2\n- De formule voor M is geen recht evenredig verband (want\nexponentieel), dus de bewering is niet juist 1\nof\n- V nieuw = 2 ⋅ V oud met Vnieuw is het aantal vlakken na verdubbeling en Voud\nhet oorspronkelijke aantal vlakken 1\n- Vanwege M = 3V geldt: M = 3 V nieuw = 3 2 ⋅ V oud = (3 V oud ) 2 = ( M ) 2 (1p)\nnieuw oud\n- In het algemeen geldt niet dat ( M ) 2 en 2 M ⋅ aan elkaar gelijk zijn,\noud oud\ndus de bewering is niet juist 1\nOpmerking\nBij het derde antwoordalternatief mag voor het eerste antwoordelement\nvoor een niet volledig juist antwoord 1 scorepunt worden toegekend.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2019-1-q03",
+      "exam_id": "vwo-wiskunde-c-2019-1",
+      "question_number": 3,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Uitwerkbijlage"
+      ],
+      "group_title": "Mondriaan",
+      "intro_text": "Uiteindelijk kiest de kunstenaar voor een schilderij met 17 vlakken, zoals\nweergegeven in de figuur. De figuur staat ook, vergroot, op de\nuitwerkbijlage.\nfiguur\nDe kunstenaar wil het schilderij van de 1 4 7 11 15\nfiguur inkleuren met de drie eerder\ngenoemde kleuren: rood, blauw en wit. 8\nDaarnaast besluit hij, bij nader inzien, 12\ntoch dat twee aan elkaar grenzende 16\n2 3 5 9\nvlakken niet dezelfde kleur mogen 13\nhebben.\n14\n10\n6 17\nWe kunnen de kleuring van de verschillende vlakken weergeven met de\nvolgende notatie: W betekent “vlak nummer 5 is wit gekleurd” en 5 B 12\nbetekent “vlak nummer 12 is blauw gekleurd”.\nDe kunstenaar begint met vlak nummer 1 rood te kleuren. Tegen zijn\nvriend zegt hij “Vlak nummer 1 is rood, dus vlak nummer 4 is blauw of\nwit”.",
+      "question_text": "Vertaal de uitspraak van de kunstenaar in logische symbolen, gebruik\nmakend van bovenstaande notatie.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het gebruik van de implicatiepijl",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: R 1 ⇒ ( B 4 ∨ W 4 )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls bij het antwoord geen haakjes geplaatst zijn om B 4 ∨ W 4 , hiervoor geen\nscorepunten in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2019-1-q04",
+      "exam_id": "vwo-wiskunde-c-2019-1",
+      "question_number": 4,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Argumentatie & Redeneren",
+        "Redenering"
+      ],
+      "group_title": "Mondriaan",
+      "intro_text": "De kunstenaar kiest ervoor om vlak nummer 4 wit te kleuren. Het gevolg\ndaarvan voor een deel van de rest van het schilderij kan worden\nweergegeven met de volgende logische redenering, bestaande uit vier\nredeneerstappen:\n• ( R  W )  B\n1 4 3\n• B  ( B  B )\n3 5 2\n• ( R  B )  W\n1 2 2\n• ( W  B )  R\n2 3 6",
+      "question_text": "Geef de vier stappen van deze redenering in gewone zinnen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Vlak nummer 1 is rood en vlak nummer 4 is wit, dus vlak nummer 3 is blauw",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Vlak nummer 3 is blauw, dus vlak nummer 5 is niet blauw en vlak nummer 2 is niet blauw",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Vlak nummer 1 is rood en vlak nummer 2 is niet blauw, dus vlak nummer 2 is wit.",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Vlak nummer 2 is wit en vlak nummer 3 is blauw, dus vlak nummer 6 is rood",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een antwoord als:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2019-1-q05",
+      "exam_id": "vwo-wiskunde-c-2019-1",
+      "question_number": 5,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Argumentatie & Redeneren",
+        "Redenering"
+      ],
+      "group_title": "Mondriaan",
+      "intro_text": "Voor de rest van de opgave gaan we ervan uit dat kunstenaar blijft bij\nbovenstaande keuze.",
+      "question_text": "Geef een redenering, weergegeven met de hierboven beschreven notatie\nen logische symbolen, bestaande uit een aantal redeneerstappen, voor\nvlak nummer 5 en leg daarmee uit waarom de kunstenaar er niet in zal\nslagen vlak nummer 5 een kleur te geven.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "( B 3 ∧ W 4 ) ⇒ R 5",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "R 6 ⇒¬ R 5",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit is een tegenspraak (dus is er geen kleur mogelijk voor vlak nummer 5)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een antwoord als:\nof\n- B 3 ⇒¬ B 5 en W 4 ⇒¬ W 5 en R 6 ⇒¬ R 5 (2p)\n- Vlak nummer 5 kan niet blauw, niet wit en niet rood zijn (dus er is geen\nkleur mogelijk voor vlak nummer 5) 1\nOpmerkingen\n− Als geen gebruik gemaakt is van de afgesproken notatie en/of logische\nsymbolen, geen scorepunten voor deze vraag toekennen.\n− Bij het tweede antwoordalternatief mag voor het eerste\nantwoordelement voor een niet volledig juist antwoord 1 scorepunt\nworden toegekend.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2019-1-q06",
+      "exam_id": "vwo-wiskunde-c-2019-1",
+      "question_number": 6,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Uitwerkbijlage"
+      ],
+      "group_title": "Mondriaan",
+      "intro_text": "De kunstenaar heeft dus een vierde kleur nodig en kiest ervoor om vlak\nnummer 5 geel te kleuren. Het is mogelijk om de rest van het kunstwerk in\nte kleuren zonder een tweede keer de kleur geel in te hoeven zetten. De\nfiguur staat ook, vergroot, op de uitwerkbijlage.",
+      "question_text": "Geef op de uitwerkbijlage aan hoe het kunstwerk ingekleurd moet worden,\nuitgaande van het bovenstaande.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2019-1/worksheet-q06.png",
+      "rubric": [
+        {
+          "criterion": "Het geven van de juiste kleuren van de vlakken 1 tot en met 6",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het voltooien van de kleuring (zie onderstaande afbeelding)",
+          "points": 3,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nVoor het tweede antwoordelement mogen uitsluitend 0 of 3 scorepunten\nworden toegekend.\nVraag Antwoord Scores\nGroningse aardbevingen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2019-1-q07",
+      "exam_id": "vwo-wiskunde-c-2019-1",
+      "question_number": 7,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Argumentatie & Redeneren"
+      ],
+      "group_title": "Groningse aardbevingen",
+      "intro_text": "In de provincie Groningen vinden, als gevolg van gasproductie, regelmatig\naardbevingen plaats. In 2013 is daar grootschalig onderzoek naar\ngedaan. Zo werd er gekeken naar het verband tussen de gasproductie en\naardbevingen. Enkele resultaten daarvan staan in figuur 1. Deze figuur\nstaat ook, vergroot, op de uitwerkbijlage. Hier zie je bijvoorbeeld dat er in\n1993 zeven aardbevingen zijn geweest en er in datzelfde jaar 42 miljard\nkubieke meter gas is geproduceerd.\nfiguur 1\n60 60 gasproductie\njaarlijks aantal\nin miljarden m3\naardbevingen\n50 50 per jaar\n40 40\n30 30\n20 20\n10 10\n0 0\n’89 ’91 ’93 ’95 ’97 ’99 ’01 ’03 ’05 ’07 ’09 ’11\njaar\nLegenda:\njaarlijks aantal aardbevingen\njaarlijkse gasproductie\nWe bekijken de volgende drie beweringen:\n1 De gasproductie en het aantal aardbevingen zijn over de gehele\nperiode 2000-2011 procentueel evenveel gestegen.\n2 Als na 2000 de gasproductie daalt, dan heeft dat altijd een jaar later\nook een daling van het aantal aardbevingen tot gevolg.\n3 In de periode 2005-2011 is de gemiddelde stijging per jaar van het\naantal aardbevingen groter dan in de periode 1998-2004.",
+      "question_text": "Geef van elke bewering aan of deze waar is of niet. Gebruik in je\ntoelichting gegevens uit figuur 1 en gebruik daarbij eventueel de figuur op\nde uitwerkbijlage.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2019-1/fig-p04-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2019-1/worksheet-q07.png",
+      "rubric": [
+        {
+          "criterion": "× ≈ 114%",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het aantal aardbevingen stijgt met (ongeveer) 31 3 100% −× ≈ 933% dus 3 bewering 1 is niet waar",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Na 2000 daalt de gasproductie in 2003 maar het aantal aardbevingen stijgt in 2004 dus bewering 2 is niet waar",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het aantal aardbevingen in de periode 2005-2011 is gemiddeld per jaar met 2 (of nauwkeuriger) gestegen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het aantal aardbevingen in de periode 1998-2004 is gemiddeld per jaar met 1 (of nauwkeuriger) gestegen dus bewering 3 is waar",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\nDe gaswinning stijgt met (ongeveer) 47 − 22 100%\n22\nOpmerking\nAls bewering 3 geverifieerd worden op basis van een toelichting met behulp\nvan de helling van twee lijnstukjes in de figuur, hiervoor geen scorepunten\nin mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2019-1-q08",
+      "exam_id": "vwo-wiskunde-c-2019-1",
+      "question_number": 8,
+      "subject": "Wiskunde C",
+      "topic": "Vorm & Ruimte (Perspectief & Symmetrie)",
+      "subtopics": [
+        "Berekenen",
+        "Schaal",
+        "Patroon"
+      ],
+      "group_title": "Groningse aardbevingen",
+      "intro_text": "De magnitude, de kracht van een aardbeving, wordt uitgedrukt in een\ngetal op de schaal van Richter.\nIn figuur 2 zijn de Groningse aardbevingen vanaf 1994 verzameld en\ningedeeld naar sterkte. Dat geeft bij een logaritmische schaalverdeling\nlangs de verticale as een opvallend patroon: alle grafieken zijn bij\nbenadering evenwijdige rechte lijnen.\nElke stip in deze figuur stelt een aardbeving van een zekere magnitude\nvoor: zo kun je zien dat er vlak voor juli 2009 een aardbeving van\nmagnitude > 3,0 heeft plaatsgevonden: die aardbeving zie je dus ook\nterug bij de aardbevingen van de klassen > 2,5; > 2,0 en > 1,5.\nfiguur 2\n1000\ntotaal aantal\naardbevingen ≥\nmagnitude\n≥ 1,5 ≥ 1,5 ≥ 1,5\n100\n≥ 2,0 ≥ 2,0 ≥ 2,0\n≥ 2,5 ≥ 2,5 ≥ 2,5\n10\n≥ 3,0 ≥ 3,0 ≥ 3,0\n≥ 3,5 ≥ 3,5 ≥ 3,5\n1\ntijd in maanden\nn = 0 n = 117 n = 220\n(april 1994) (januari 2004) (augustus 2012)\nn = 51 n = 183\n(juli 1998) (juli 2009)\nIn het onderzoek werden alleen aardbevingen bekeken die schade\nzouden kunnen veroorzaken. Omdat aardbevingen met een magnitude\nvan minder dan 1,5 geen schade aanrichten, zijn deze niet in figuur 2\nopgenomen.",
+      "question_text": "Bereken voor augustus 2012 hoeveel procent van het aantal\naardbevingen van magnitude > 2,0 een magnitude van 2,5 of hoger heeft.\nGeef je antwoord in gehele procenten.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2019-1/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het aantal aardbevingen van magnitude ≥ 2,0 is 66 (of een ander geheel getal in het interval [64,68])",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het aantal aardbevingen van magnitude ≥ 2,5 is 22 (of een ander geheel getal in het interval [21,24])",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 33(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 8 moet bij de eerste deelscore • Het aantal aardbevingen van magnitude > 2,0 is 66 (of een ander geheel getal in het interval [64,68]) 1 vervangen worden door: • Het aantal aardbevingen van magnitude > 2,0 is 66 (of een ander geheel getal in het interval [63,69]) 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2019-1-q09",
+      "exam_id": "vwo-wiskunde-c-2019-1",
+      "question_number": 9,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Grafiek aflezen",
+        "Formule",
+        "Grafiek"
+      ],
+      "group_title": "Groningse aardbevingen",
+      "intro_text": "Het feit dat de grafieken in figuur 2 evenwijdige rechte lijnen zijn, betekent\ndat het aantal aardbevingen van elke klasse exponentieel toeneemt met\ndezelfde groeifactor. Het totaal aantal aardbevingen A voor n\nmagnitudes > 1,5 tot en met maand n is daardoor te beschrijven als een\nmeetkundige rij. Uit figuur 2 kunnen we dan aflezen: A = 12 en\n0\nA = 200 .\n220",
+      "question_text": "Stel de recursieve formule voor A op. n\nIn een rapport van het Staatstoezicht op de Mijnen wordt geconstateerd\ndat er een duidelijk verband is tussen de magnitude en het percentage\naardbevingen boven die magnitude. In figuur 3 is dat verband\nweergegeven.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het inzicht dat de algemene formule voor een recursieve formule van een rij behorend bij een exponentieel verband is, bijvoorbeeld: A n = r A − ⋅ n 1 (of A n + = 1 r A ⋅ n ) (met gegeven A ) 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De groeifactor is r =  ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Daaruit volgt: r = 1,012...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "A n = 1,01 ⋅ A − n 1 (of nauwkeuriger) (of A n + = 1 1,01 ⋅ A n ) met A = 0 12",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "220 1\n 200 \n 12 \nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2019-1-q10",
+      "exam_id": "vwo-wiskunde-c-2019-1",
+      "question_number": 10,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Bewijzen & Afleiden"
+      ],
+      "group_title": "Groningse aardbevingen",
+      "intro_text": "figuur 3\n100\npercentage 90\naardbevingen\n80\nboven bepaalde\nmagnitude (N) 70\n60\n50\n40\n30\n20\n10\n00 0,5 1,0 1,5 2,0 2,5\nmagnitude aardbeving op de schaal van Richter (M)\nZo is bijvoorbeeld af te lezen dat 10% van de aardbevingen een\nmagnitude boven de 1,0 heeft.\nBij deze grafiek hoort de volgende formule:\nN = 10a M -\nHierbij is M de magnitude en N het percentage van de aardbevingen\nboven magnitude M.",
+      "question_text": "Laat met een berekening zien dat geldt: a = 2 .",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2019-1/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voor M  = 1 geldt N = 10",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er geldt dus 10 = 10a− 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "1 = a − dus 1 a = 2",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Voor M = 0 geldt N = 100 (1p)\n- Er geldt dus 100 = 10a− 0 (1p)\n- 2 = a − dus 0 a = 2 (1p)\nof\n- a = 2 invullen leidt tot N = 10 2 − M (1p)\n- M = hierin invullen leidt tot 1 N ( 10 = 2 1 − ) = 10 (1p)\n- Dit komt overeen met het gegeven dat de grafiek door (1,0;10) gaat (1p)\nVraag Antwoord Scores\nGoudplevieren",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2019-1-q11",
+      "exam_id": "vwo-wiskunde-c-2019-1",
+      "question_number": 11,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Goudplevieren",
+      "intro_text": "Een goudplevier (zie foto) is een vogel die niet in foto\nNederland broedt, maar tijdens zijn trektochten wel in\nNederland te vinden is. Er zijn grote verschillen in\naantallen goudplevieren tussen de verschillende jaren.\nIn figuur 1 zijn de aantallen goudplevieren in\nNederland in de jaren 1975 tot en met 2012\nweergegeven als zwarte stippen.\nfiguur 1\nGoudplevier\n50 000\naantal\n40 000\n30 000\n20 000\n10 000\n0\n’75 ’80 ’85 ’90 ’95 ’00 ’05 ’10\njaar\nIn figuur 1 is ook een kromme getekend die de trend aangeeft. We nemen\naan dat vanaf 2003 deze trend een rechte lijn is en dat dit ook na 2012 zo\nblijft.",
+      "question_text": "Bereken hoeveel goudplevieren er volgens de trendlijn zijn in 2020. Geef\nje antwoord in gehele duizendtallen.\nTijdens hun verblijf in Nederland bouwen de goudplevieren een reserve\nop voor de komende trektochten. Hierdoor nemen ze toe in gewicht.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2019-1/fig-p07-01.png",
+        "/exam-assets/vwo-wiskunde-c-2019-1/fig-p07-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Aflezen van twee punten in de figuur: bijvoorbeeld (2005, 30 000) en (2012, 27 000)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft een afname van 3000 per jaar",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een berekening als 27 000 − ⋅ 8",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 24 000 (goudplevieren)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "7\n3000\n7\nOpmerking\nBij het aflezen mag een marge van 1000 gehanteerd worden.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2019-1-q12",
+      "exam_id": "vwo-wiskunde-c-2019-1",
+      "question_number": 12,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Gemiddelde"
+      ],
+      "group_title": "Goudplevieren",
+      "intro_text": "In figuur 2 zie je het resultaat van een onderzoek naar deze\ngewichtstoename: van een aantal op verschillende tijdstippen gevangen\ngoudplevieren is het gewicht en/of de hoeveelheid vet bepaald. De open\nstippen horen bij waarnemingen in het najaar en de dichte stippen bij\nwaarnemingen in het voorjaar. Ook zijn de trendlijnen getekend.\nfiguur 2\n260\nlichaamsgewicht (g) trend voorjaar trend voorjaar\n240\n0,6 g/dag 0,6 g/dag\n220\ntrend najaar trend najaar\n200\n180\n80\nhoeveelheid vet (g)\n70\n60 trend najaar trend najaar\n50\n0,6 g/dag 0,6 g/dag\n40\n30\n20 trend voorjaar trend voorjaar\n10\n0\n0 10 20 30 40 50 60\ndagen na het begin van gewichtstoename\nOp grond van specifieke biologische kenmerken kunnen de onderzoekers\nbepalen wanneer de gewichtstoename van een goudplevier begint.\nAan de hand van de trendlijnen in figuur 2 kun je onderzoeken of de\nvolgende stellingen waar zijn.\nI In het voorjaar is de gemiddelde gewichtstoename per dag van een\ngoudplevier ongeveer 2 keer zo groot als in het najaar.\nII De gewichtstoename in het voorjaar bestaat niet uit vet.",
+      "question_text": "Onderzoek voor elk van beide stellingen of deze waar is.\nHet vetpercentage van een vogel is de hoeveelheid lichaamsvet als\npercentage van het totale gewicht van de vogel. Er geldt dus:\nhoeveelheid vet (in gram)\nvetpercentage =  100\ntotale gewicht (in gram)",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2019-1/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Uit de bovenste grafiek ‘lichaamsgewicht’ blijkt dat de helling van de trendlijn voorjaar veel meer dan 2 keer zo groot is (zelfs ongeveer 4 keer zo groot) dan de helling van de trendlijn najaar dus stelling I is niet waar",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Uit de onderste grafiek ‘hoeveelheid vet’ blijkt dat de trendlijn voorjaar horizontaal loopt en dus niet toeneemt, (maar in het bovenste plaatje zie je dat het lichaamsgewicht wel toeneemt,) dus stelling II is waar",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\nOpmerking\nVoor zowel het eerste als het tweede antwoordelement mag voor een niet\nvolledig juist antwoord 1 scorepunt worden toegekend.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2019-1-q13",
+      "exam_id": "vwo-wiskunde-c-2019-1",
+      "question_number": 13,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Formule",
+        "Grafiek"
+      ],
+      "group_title": "Goudplevieren",
+      "intro_text": "Met behulp van de trendlijnen (in figuur 2) is een formule op te stellen\nvoor P voorjaar , het vetpercentage in het voorjaar. Als je dat doet met de\npunten (0, 198) en (20, 244) uit de grafiek voor het totale\n1600\nlichaamsgewicht, dan ontstaat de formule P = met t de tijd\nvoorjaar 2,3 ×+ t 198\nin dagen na het begin van de gewichtstoename.",
+      "question_text": "Laat zien, gebruikmakend van de grafieken in figuur 2 en de punten\n(0, 198) en (20, 244), dat deze formule inderdaad uit de gegevens volgt.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De richtingscoëfficiënt van de rechte die door de punten (0, 198) en (20, 244) gaat, is 2,3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor het lichaamsgewicht geldt, uitgaande van (0, 198) en (20, 244), G = 2,3 ⋅+ t 198 (met t is het aantal dagen na het begin van de gewichtstoename)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De hoeveelheid vet in het voorjaar blijft de hele tijd gelijk aan 16 (g)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De formule voor het vetpercentage is 16 1600 P voorjaar = ⋅ 100 =",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "2,3 ⋅+ t 198 2,3 ⋅+ t 198\nOpmerking\nVoor het vierde antwoordelement mag voor een niet volledig juist antwoord\n1 scorepunt worden toegekend.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2019-1-q14",
+      "exam_id": "vwo-wiskunde-c-2019-1",
+      "question_number": 14,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Formule"
+      ],
+      "group_title": "Goudplevieren",
+      "intro_text": null,
+      "question_text": "Beredeneer uitsluitend met behulp van de formule voor P voorjaar , zonder\ngetallen in te vullen of een schets te maken, of het vetpercentage in het\nvoorjaar toeneemt of juist afneemt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "In deze formule is de teller constant (en positief)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De noemer wordt steeds groter bij toenemende t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus de waarde van P wordt kleiner (dus het vetpercentage neemt af)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2019-1-q15",
+      "exam_id": "vwo-wiskunde-c-2019-1",
+      "question_number": 15,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Grafiek tekenen",
+        "Berekenen",
+        "Tekenen & Construeren"
+      ],
+      "group_title": "Goudplevieren",
+      "intro_text": "Voor het vetpercentage in het najaar gaan we uit van de volgende\nformule:\n2300 + 60 t\nP =\nnajaar 207 + 0,6 t\nHierin is P het vetpercentage van de vogel in het najaar en t de tijd in\nnajaar\ndagen na het begin van de gewichtstoename.\nAls je de grafiek van P najaar zou tekenen, zou je zien dat deze stijgt. Het is\nechter vrij moeilijk te zien of dit een toenemende of afnemende stijging is.\nMet berekeningen is dit wel te onderzoeken. Je mag er hierbij van uitgaan\ndat de grafiek of voortdurend toenemend stijgend is of voortdurend\nafnemend stijgend.",
+      "question_text": "Onderzoek of de grafiek van P najaar toenemend stijgend of afnemend\nstijgend is.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het bepalen van (ten minste) 3 punten op de grafiek van P najaar , bijvoorbeeld (0; 11,1); (5; 12,4) en (20; 16,0) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het uitrekenen van gemiddelde veranderingen op (ten minste) twee intervallen, bijvoorbeeld op het interval [0, 5] is de gemiddelde verandering 0,26 en op het interval [5, 20] is de gemiddelde verandering 0,24",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "De gemiddelde verandering wordt kleiner voor grotere t, dus de grafiek van P najaar is afnemend stijgend",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\nof\n- Het bepalen van (ten minste) 3 punten op de grafiek van P najaar ,\nbijvoorbeeld (0; 11,1); (10; 13,6) en (20; 16,0) (of nauwkeuriger) 1\n- Het uitrekenen van veranderingen op (ten minste) twee intervallen van\ndezelfde breedte, bijvoorbeeld op het interval [0, 10] is de verandering\n(afgerond op een decimaal) 2,5 en op het interval [10, 20] is de\nverandering (afgerond op een decimaal) 2,4 2\n- De verandering wordt kleiner voor grotere t, dus de grafiek van P najaar is\nafnemend stijgend 1\nOpmerking\nBij het eerste zowel als het tweede antwoordalternatief mag voor het\ntweede antwoordelement voor een niet volledig juist antwoord 1 scorepunt\nworden toegekend.\nVraag Antwoord Scores\nGangnam Style",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2019-1-q16",
+      "exam_id": "vwo-wiskunde-c-2019-1",
+      "question_number": 16,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Gangnam Style",
+      "intro_text": "Het nummer Gangnam Style van de Zuid-Koreaanse zanger Psy is de\neerste YouTube-video die vaker dan 1 miljard keer bekeken is; die grens\nwerd bereikt op 21 december 2012.\nOp de foto staat rechts onderaan de teller van 12 januari 2015, rond vier\nuur ’s middags: toen was de video ruim 2,2 miljard maal bekeken.\nfoto\nEr wordt veel tijd besteed aan het kijken naar de 4 minuten en\n12 seconden durende video. Ga er bij de volgende vraag van uit dat\niedereen de video van begin tot einde bekeek.",
+      "question_text": "Bereken hoeveel tijd in jaren er in totaal tot 12 januari 2015, vier uur\n’s middags, al was besteed aan het kijken naar de video. Geef je\nantwoord in gehele honderdtallen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2019-1/fig-p10-01.png",
+        "/exam-assets/vwo-wiskunde-c-2019-1/fig-p10-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Totale tijd: 2 205 961750 252 × ≈ 5,55... 10 × 11 seconden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Aantal seconden in een jaar: 60 60 24 365 × × × = 31536 000 seconden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dat is ≈ 17 600 (jaar)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "5,55... 10 × 11\n31536 000\nOpmerkingen\n− Als een kandidaat het antwoord berekent op basis van het getal 2,2\nmiljard, hiervoor geen scorepunten in mindering brengen.\n− Als er gerekend wordt met 365,25 dagen, hiervoor geen scorepunten in\nmindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2019-1-q17",
+      "exam_id": "vwo-wiskunde-c-2019-1",
+      "question_number": 17,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Grafiek",
+        "Verandering"
+      ],
+      "group_title": "Gangnam Style",
+      "intro_text": "Je kunt op YouTube statistieken opvragen over de video. Zie figuur 1.\nfiguur 1\n15.000.000\n10.000.000\n5.000.000\n0\nJan 2013 Jul 2013 Jan 2014 Jul 2014 Jan 2015\nDe grafiek in figuur 1 geeft het aantal views per dag weer. Dat aantal is\ndus ook de dagelijkse verandering van het totale aantal views van\nGangnam Style.\nMet behulp van de gegevens uit figuur 1 zou je ook een totaalgrafiek, een\ngrafiek van het totale aantal views, kunnen maken. De pieken laten we\ndan voor het gemak buiten beschouwing. Over het stijgen en dalen van de\ntotaalgrafiek worden de volgende beweringen gedaan:\nI de totaalgrafiek is eerst toenemend stijgend en daarna afnemend\ndalend;\nII de totaalgrafiek is eerst afnemend stijgend en daarna toenemend\nstijgend;\nIII de totaalgrafiek is eerst toenemend stijgend en daarna afnemend\nstijgend.",
+      "question_text": "Leg uit welke van de drie beweringen de juiste is.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Eerst komen er dagelijks meer views bij dus toenemend stijgend",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Daarna komen er dagelijks steeds minder views bij dus afnemend stijgend",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt dat bewering III klopt",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2019-1-q18",
+      "exam_id": "vwo-wiskunde-c-2019-1",
+      "question_number": 18,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Grafiek"
+      ],
+      "group_title": "Gangnam Style",
+      "intro_text": "In figuur 2 staat de grafiek van het dagelijkse aantal views opnieuw. Er is\nnu ook een trendkromme getekend.\nfiguur 2\n10,4 miljoen 770.000\n15.000.000\n10.000.000\n5.000.000\n0\nJan 2013 Jul 2013 Jan 2014 Jul 2014 Jan 2015\n10 oktober 2012 1 januari 2014\nAan de trendkromme in figuur 2 is te zien dat op 10 oktober 2012 een\ndalende trend werd ingezet. Op die datum was het aantal views nog groot,\nmet 10,4 miljoen views per dag. Op 1 januari 2014, 64 weken later, was\nhet dagelijkse aantal views nog maar 770 000.\nAls we aannemen dat deze afname exponentieel is, dan geldt:\nV = 10,4 0,96t ×\nIn deze formule is V het dagelijkse aantal views in miljoenen en t het\naantal weken sinds 10 oktober 2012. De groeifactor is hierbij afgerond op\ntwee decimalen.",
+      "question_text": "Bereken de groeifactor per week in drie decimalen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2019-1/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De groeifactor (voor 64 weken) is 0,77 10,4 ( 0,074...) =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De groeifactor voor 1 week is 0,074... 64 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 0,960",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2019-1-q19",
+      "exam_id": "vwo-wiskunde-c-2019-1",
+      "question_number": 19,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Gangnam Style",
+      "intro_text": null,
+      "question_text": "Bereken met de formule in welke maand van welk jaar het aantal views\nper dag onder de 100 000 zakte.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vergelijking 10,4 0,96 ⋅ t = 0,1 moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking opgelost kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De uitkomst t =113,7…",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: december 2014",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls een kandidaat voor V niet 0,1 maar 100 000 invult en daarmee verder\nrekent, voor deze vraag ten hoogste 1 scorepunt toekennen.\nVraag Antwoord Scores\nTriangular Lodge",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2019-1-q20",
+      "exam_id": "vwo-wiskunde-c-2019-1",
+      "question_number": 20,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Triangular Lodge",
+      "intro_text": "Nabij Rushton in Engeland staat een bijzonder gebouw: Triangular Lodge.\nVoor de ontwerper van het gebouw had het getal 3 zoveel betekenis dat\nalles van dit gebouw in het teken staat van 3.\nfoto\nHet grondvlak van het gebouw is een gelijkzijdige driehoek waarvan de\nzijden 33 feet lang zijn. Eén foot is gelijk aan 30,48 cm.\nDe oppervlakte van dat grondvlak is 471,55 square feet. Dat is ongeveer\n44 m2.",
+      "question_text": "Bereken, uitgaande van een oppervlakte van 471,55 square feet, de\noppervlakte in m2. Geef je antwoord in één decimaal.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2019-1/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voor de oppervlakte in cm2 moet er gerekend worden met een factor 30,482",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "De oppervlakte is (471,55 30,48 ⋅ 2 = 438 084,… (cm2) )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 43,8 (m2)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nVoor het eerste antwoordelement mogen uitsluitend 0 of 2 twee scorepunten\nworden toegekend.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2019-1-q21",
+      "exam_id": "vwo-wiskunde-c-2019-1",
+      "question_number": 21,
+      "subject": "Wiskunde C",
+      "topic": "Vorm & Ruimte (Perspectief & Symmetrie)",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Berekenen"
+      ],
+      "group_title": "Triangular Lodge",
+      "intro_text": "Bovenstaande foto staat ook vergroot op de uitwerkbijlage. De hoogte aan\nde buitenkant tot aan de dakrand is 8,22 meter.",
+      "question_text": "Bereken met behulp van de foto op de uitwerkbijlage op welke hoogte de\nfotograaf de foto heeft genomen. Geef je antwoord in gehele cm.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2019-1/fig-p12-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het tekenen van de horizon",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "De horizon ligt ter hoogte van de ingang, dat is (ongeveer) 0,22 van de hoogte van het gebouw tot aan de dakrand aan de buitenkant",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 180 (cm)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\nVoorbeeld van een horizonconstructie\nOpmerkingen\n− Als gevolg van onnauwkeurigheden bij het opmeten in de figuur kunnen\nredelijk grote afwijkingen in de gevonden hoogte vóórkomen.\n− Voor het eerste antwoordelement mag voor een niet volledig juist\nantwoord 1 scorepunt worden toegekend.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2019-1-q22",
+      "exam_id": "vwo-wiskunde-c-2019-1",
+      "question_number": 22,
+      "subject": "Wiskunde C",
+      "topic": "Vorm & Ruimte (Perspectief & Symmetrie)",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Lijnen tekenen",
+        "Tekenen & Construeren"
+      ],
+      "group_title": "Triangular Lodge",
+      "intro_text": "De buitenmuren zijn erg dik. Daardoor is de binnenruimte een gelijkzijdige\ndriehoek met zijden van 8,22 m. Deze ruimte wordt door drie dunnere\nmuren verdeeld in een regelmatige zeshoek en drie gelijkzijdige\ndriehoeken. Zie de figuur.\nfiguur\nOp de uitwerkbijlage is het grondvlak van het gebouw, de gelijkzijdige\ndriehoek dus, in perspectief getekend. Je ziet ook de horizon in de\ntekening.\nEen van de zijden is, zoals je ziet, evenwijdig met de horizon getekend.\nWat nog niet getekend is, is de regelmatige zeshoek (de zeshoekige\nkamer waarvan hierboven sprake was).",
+      "question_text": "Teken de regelmatige zeshoek in de driehoek. Je mag daarbij de dikte\nvan de muren verwaarlozen. Licht je werkwijze toe.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het verdelen van de ‘achterste’ zijde van de driehoek in drie gelijke delen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het tekenen van de twee verdwijnpunten door het verlengen van de twee niet-horizontale zijden van de driehoek",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het tekenen van de vier andere punten van de zeshoek met behulp van de verdwijnpunten op twee niet-horizontale zijden van de driehoek",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Het verder afmaken van de tekening van de zeshoek",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\nVoorbeeld van een bijbehorende tekening\nof\n- Het verdelen van de ‘achterste’ zijde van de driehoek in zes gelijke\ndelen 1\n- Het tekenen van het verdwijnpunt met behulp van het midden van de\n‘achterste’ zijde en het tegenoverliggende hoekpunt van de driehoek 1\n- Het tekenen van de vier andere lijnen op basis van de vier overblijvende\npunten op de ‘achterste’ zijde en het verdwijnpunt 2\n- Het verder afmaken van de tekening van de zeshoek (1p)\nVoorbeeld van een bijbehorende tekening\nOpmerking\nBij het eerste zowel als het tweede antwoordalternatief mag voor het derde\nantwoordelement voor een niet volledig juist antwoord 1 scorepunt worden\ntoegekend.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q8: bij vraag 8 moet bij de eerste deelscore • Het aantal aardbevingen van magnitude > 2,0 is 66 (of een ander geheel getal in het interval [64,"
+  ]
+}

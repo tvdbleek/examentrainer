@@ -1,0 +1,1071 @@
+{
+  "id": "vwo-economie-2018-2",
+  "subject": "Economie",
+  "year": 2018,
+  "period": 2,
+  "title": "VWO Economie 2018 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 0.9,
+  "max_points": 57,
+  "source_url": "https://www.examenblad.nl/2018/vwo/vakken/maatschappijvakken/economie-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-economie-2018-2-q01",
+      "exam_id": "vwo-economie-2018-2",
+      "question_number": 1,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Berekenen",
+        "Pensioen"
+      ],
+      "group_title": "Opgave 1 Hoe verdelen we de zorgkosten?",
+      "intro_text": "In een land rapporteert een onderzoeksbureau in 2016 over de\ntoenemende kosten van de zorg. Het bureau voorziet een groei van de\nzorgkosten die aanzienlijk hoger is dan de groei van het bruto\nbinnenlands product (bbp):\n- De zorgkosten, die in 2016 9% van het bbp bedragen, zullen met 3,5%\nper jaar stijgen bij een jaarlijkse groei van het bbp van 1,32%.\n- Hieruit valt te berekenen dat de zorgkosten zullen oplopen tot meer\ndan 14% van het bbp in 2040.\n- Voor mensen die ouder zijn dan de pensioengerechtigde leeftijd van\nzeventig jaar zijn de zorgkosten per persoon in 2016 gemiddeld ruim\ndrie keer zo hoog als van mensen onder die leeftijd. Deze verhouding\nzal de komende decennia nog verder toenemen.\nVerder constateert het bureau dat vanaf een leeftijd van rond zeventig\njaar mensen sowieso gemiddeld te maken krijgen met hogere zorgkosten.",
+      "question_text": "Toon met een berekening op basis van de gegevens van het\nonderzoeksbureau aan dat de totale zorgkosten in 2040 meer dan 14%\nvan het bbp zullen bedragen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Stel het bbp op 100 en het totaal van de zorgkosten op 9 9 × 1,03524 = 9 × 2,283328 = 20,55",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "100 × 1,013224 = 136,99 20,55 136,99 × 100% = 15% (en dat is meer dan 14%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\nOpmerking\nEen berekening op basis van 25 perioden levert geen puntenaftrek op.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-2-q02",
+      "exam_id": "vwo-economie-2018-2",
+      "question_number": 2,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Verzekering",
+        "Premie"
+      ],
+      "group_title": "Opgave 1 Hoe verdelen we de zorgkosten?",
+      "intro_text": "Voor een artikel over de gezondheidszorg bestudeert een journaliste het\nrapport. Ze vat het systeem van de zorg en de wijze waarop dit is\ngefinancierd schematisch samen zoals weergegeven in figuur 1.\nFiguur 1 Systeem van financiering van de zorg\nverzekeraars\npremies vergoedingen\nverzekerden zorg zorgaanbieders\nDe journaliste introduceert het begrip nettozorgprofijt met als definitie:\nkosten van genoten zorg - betaalde bijdragen aan de zorg.\nZij stelt dat het handhaven van een systeem met een uniforme premie\nneerkomt op verplichte solidariteit van relatief jonge verzekerden ten\nopzichte van oudere. Als de zorgkosten blijven stijgen zal deze\nverplichting zwaarder worden en kan dit leiden tot onvrede bij jongere\nverzekerden. De journaliste wijst er op dat het systeem voor hen op\ntermijn ook voordelig kan zijn. Zij verwacht dat de jongere verzekerden\nvan nu, gezien de aanhoudende stijging van de zorgkosten, over hun hele\nlevensloop toch nog een positief nettozorgprofijt kunnen verwachten.",
+      "question_text": "Leg deze veronderstelling van de journaliste uit.\nEen manier om rekening te houden met verschillen tussen generaties is\nhet instellen van twee verzekeringen: één voor mensen jonger dan de\npensioengerechtigde leeftijd, en één voor ouderen, die dan gemiddeld\nhogere premies betalen. Dan wordt minder beroep gedaan op de\nsolidariteit tussen de generaties, wat de onvrede bij de jongere\nverzekerden ten aanzien van de zorgverzekering zou kunnen\nverminderen. De journaliste stelt dat verzekerden uit deze groep bij de\nfinanciële planning over hun levensloop dan wel rekening dienen te\nhouden met de vraag wat het bestaan van twee verschillende\nverzekeringen voor hen betekent wanneer zij zelf eens de\npensioengerechtigde leeftijd zullen hebben bereikt.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2018-2/fig-p02-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste uitleg is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:\nWanneer de huidige jonge verzekerden in de toekomst op leeftijd gekomen\nzijn, zal een nieuwe generatie jongere verzekerden voor hen meebetalen\naan hun hogere zorgkosten. Hun huidige negatieve nettozorgprofijt als\njongere is, gemiddeld genomen, kleiner dan hun toekomstige positieve\nnettozorgprofijt als oudere.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-2-q03",
+      "exam_id": "vwo-economie-2018-2",
+      "question_number": 3,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Verzekering",
+        "Premie"
+      ],
+      "group_title": "Opgave 1 Hoe verdelen we de zorgkosten?",
+      "intro_text": null,
+      "question_text": "Leg deze stelling van de journaliste uit.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste uitleg is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:\nDe verzekeringspremies voor de verzekering van ouderen zullen veel\nhoger moeten liggen (om de hogere kosten te kunnen dekken) waardoor\njongeren wellicht moeten sparen (en daarmee afzien van huidige\nconsumptie) om na hun pensioengerechtigde leeftijd de benodigde hoge\npremies te kunnen betalen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-2-q04",
+      "exam_id": "vwo-economie-2018-2",
+      "question_number": 4,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Premie",
+        "Eigen risico"
+      ],
+      "group_title": "Opgave 1 Hoe verdelen we de zorgkosten?",
+      "intro_text": "Volgens het rapport kan de verwachte stijging van de zorgkosten worden\naangepakt met een nieuw zorgsysteem waarbij de overheid een\nbasispakket gezondheidszorg verplicht stelt met een vast eigen risico.\nMensen kunnen in dat systeem zelf kiezen bij welke verzekeraar zij zich\nwillen verzekeren. Verzekeraars mogen niemand weigeren, maar mogen\nwel zelf de hoogte van hun premie vaststellen. Volgens het rapport kan dit\nsysteem via de marktrelaties tussen verzekerden, verzekeraars en\nzorgaanbieders, zoals weergegeven in figuur 1, een matigende invloed\nhebben op de stijging van de zorgkosten.",
+      "question_text": "Leg deze stelling uit. Betrek alle drie de partijen uit figuur 1 in het\nantwoord.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De verzekerden zullen letten op de hoogte van de premie, waardoor de verzekeraars extra op de kosten zullen willen letten",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De verzekeraars zullen dan scherper onderhandelen met zorgaanbieders / ook zoeken naar de goedkoopste zorgaanbieders waardoor zorgaanbieders mogelijk hun prijzen zullen matigen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-2-q05",
+      "exam_id": "vwo-economie-2018-2",
+      "question_number": 5,
+      "subject": "Economie",
+      "topic": "Risico, Informatie & Verzekeren",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Eigen risico"
+      ],
+      "group_title": "Opgave 1 Hoe verdelen we de zorgkosten?",
+      "intro_text": "De journaliste voorziet echter een effect waaraan in het rapport geen\naandacht is geschonken: “Een systeem met een eigen risico kan leiden tot\ndenivellering van de beschikbare inkomens van gezinshuishoudingen na\naftrek van betaalde bijdragen aan de zorg.”",
+      "question_text": "Leg deze stelling van de journaliste uit.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van een juiste uitleg zijn:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste uitleg zijn:\n− De betalingen voor het eigen risico vormen voor mensen met lage\ninkomens een groter percentage van hun inkomen dan voor mensen\nmet hoge inkomens. Zij gaan er dus procentueel meer op achteruit dan\nmensen met hoge inkomens.\n− Mensen met lage inkomens leven vaak relatief ongezond (vergeleken\nmet mensen met hogere inkomens) en zijn meer op gezondheidszorg\naangewezen. Zij zullen vaker betalingen moeten doen die onder het\neigen risico vallen en gaan er dus procentueel meer op achteruit dan\nmensen met hoge inkomens.\nOpgave 2 Arbeidsproductiviteit in de lift",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-2-q06",
+      "exam_id": "vwo-economie-2018-2",
+      "question_number": 6,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Binas / Gegevens opzoeken",
+        "Krachten & Beweging"
+      ],
+      "group_title": "Opgave 2 Arbeidsproductiviteit in de lift",
+      "intro_text": "In een land publiceert een onderzoeksbureau gegevens over de\ngemiddelde arbeidsproductiviteit, de beloning van arbeid en de situatie op\nde arbeidsmarkt in de periode 2003-2014 (figuur 1 en tabellen 1 en 2). Als\nveroorzakende factoren voor de verandering van de arbeidsproductiviteit\nwordt alleen gekeken naar de ontwikkeling van de informatie- en\ncommunicatietechnologie (ICT) en van de scholing van de\nberoepsbevolking. Andere factoren blijven hier onbenoemd. Het bureau\nstelt: “In de periode van 2009-2013 heeft de stijging van de\narbeidsproductiviteit niet geleid tot hogere reële loonkosten per uur.” Een\neconoom concludeert op basis van de figuur dat de reële loonkosten per\neenheid product zijn gedaald, waardoor de winstgevendheid van bedrijven\nmoet zijn gestegen.\nFiguur 1 Arbeidsproductiviteit en loonkosten,\nontwikkelingen 2003-2014 (indexcijfers, 2003 = 100)\n112\n110,4\n110 109,6 109,3 109,6\n108,7 108,6\n108,1\n108\n106,7 105,9\n106\n104,9\n104 105,0\n104,4 104,5\n102,1 103,9 103,8 103,6\n103,2 103,3\n102\n100 101,5\n100 101,8 101,1\n100\n98\n96\n94\n2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014\nLegenda:\narbeidsproductiviteit per uur reële loonkosten per uur\nTabel 1 verandering arbeidsproductiviteit (%) per verklarende factor1)\n2003-20082) 2009 2010-20142)\nICT +1,26 +0,27 +1,00\nscholing van de beroepsbevolking +3,03 +0,80 +2,53\n1) Percentages, toe te rekenen aan de genoemde factoren. Andere\nfactoren die de arbeidsproductiviteit bepalen, blijven onbenoemd.\n2) De percentages gelden voor het geheel van de periode, niet per jaar.\nTabel 2 jaarlijkse verandering van het aantal gewerkte uren (%)\n2003-2008 2009 2010-2014\njaarlijkse verandering gewerkte uren + 0,7 -1,4 -0,2",
+      "question_text": "Bereken de procentuele verandering van de reële loonkosten per eenheid\nproduct in 2014 ten opzichte van 2009.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2018-2/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste berekening is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\n105,0\n105,9 × 100 = 99,2\n104,5 × 100 = 94,7\n110,4\n94,7 − 99,2\n× 100% = -4,5% (een daling van 4,5%)\n99,2\nOpmerking\nBij onjuiste afronding(en) maximaal 1 scorepunt aftrekken.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-2-q07",
+      "exam_id": "vwo-economie-2018-2",
+      "question_number": 7,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "Opgave 2 Arbeidsproductiviteit in de lift",
+      "intro_text": null,
+      "question_text": "Leg uit onder welke voorwaarde een daling van de reële loonkosten per\neenheid product kan leiden tot vergroting van de reële winst per eenheid\nproduct. Neem hierbij aan dat de overige kosten gelijk blijven.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2018-2/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste uitleg is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:\nDe reële winst per eenheid product stijgt als gevolg van een daling van de\nreële loonkosten per product zolang de verkoopprijzen niet even sterk /\nsterker dalen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-2-q08",
+      "exam_id": "vwo-economie-2018-2",
+      "question_number": 8,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Vraag"
+      ],
+      "group_title": "Opgave 2 Arbeidsproductiviteit in de lift",
+      "intro_text": null,
+      "question_text": "Bereken voor welk deel de stijging van de arbeidsproductiviteit in 2014\nten opzichte van 2003 werd veroorzaakt door ICT. Druk het antwoord uit\nin een percentage.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2018-2/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste berekening is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\n1,0126 × 1,0027 × 1,01 = 1,0255 → 2,55% stijging\n2,55\n100 × 100% = 24,5%\n110,4 −\nOpmerking\nVoor een andere correcte wijze van afronden ook scorepunten toekennen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-2-q09",
+      "exam_id": "vwo-economie-2018-2",
+      "question_number": 9,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Binas / Gegevens opzoeken",
+        "Argumentatie & Redeneren"
+      ],
+      "group_title": "Opgave 2 Arbeidsproductiviteit in de lift",
+      "intro_text": "In 2009 hebben werkgevers veel mensen ontslagen, met als gevolg een\ntoename van de werkloosheid. De econoom concludeert op basis van\nfiguur 1 en tabel 2: “Het totale aantal gewerkte uren is in 2009 toch\nminder sterk gedaald dan de productie.”",
+      "question_text": "Noem de gegevens uit figuur 1 en tabel 2 waarop de econoom zich\nbaseert en leg uit hoe hij daarmee tot zijn conclusie is gekomen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De daling van het aantal gewerkte uren (met 1,4%; zie tabel 2) in 2009, alsmede de daling van (het indexcijfer van) de arbeidsproductiviteit per uur in 2009 ten opzichte van 2008 (van 108,7 naar 105,9; zie tabel 1)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een voorbeeld van een juiste uitleg is: Doordat behalve het aantal uren ook de arbeidsproductiviteit per uur is gedaald, is de daling van de productie in 2009 sterker dan de daling van het aantal gewerkte uren in dat jaar",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-2-q10",
+      "exam_id": "vwo-economie-2018-2",
+      "question_number": 10,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Krachten & Beweging"
+      ],
+      "group_title": "Opgave 2 Arbeidsproductiviteit in de lift",
+      "intro_text": null,
+      "question_text": "Noem twee motieven die werkgevers kunnen hebben gehad om de inzet\nvan arbeid minder te verlagen dan de daling van de productie.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voorbeelden van juiste motieven zijn (twee van de volgende):",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van juiste motieven zijn (twee van de volgende):\n− Het is kostbaar om personeel te ontslaan voor de afloop van het\narbeidscontract / voor de opzeggingstermijn.\n− Werkgevers denken het personeel later weer nodig te hebben, en\nvoorzien veel kosten als ze dan nieuw personeel moeten aantrekken.\n− Werkgevers zullen als gevolg van de daling van de\narbeidsproductiviteit het aantal arbeidskrachten minder dan evenredig\nlaten afnemen dan de daling van de productie.\n− Werkgevers hebben geïnvesteerd in menselijk kapitaal en vrezen deze\ninvesteringen te verliezen.\n− Werkgevers willen hun reputatie als goede werkgever (waardoor het\npersoneel gemotiveerd blijft) niet verliezen.\nper juist motief 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-2-q11",
+      "exam_id": "vwo-economie-2018-2",
+      "question_number": 11,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Binas / Gegevens opzoeken",
+        "Krachten & Beweging"
+      ],
+      "group_title": "Opgave 2 Arbeidsproductiviteit in de lift",
+      "intro_text": "Een verbeterd scholingsniveau van werkenden kan voor werkgevers\naanleiding zijn geweest om veranderingen door te voeren in de inzet van\nkapitaal en arbeid, met als gevolg een daling van de werkgelegenheid.\nDe econoom veronderstelt daarom dat in de periode 2009-2013 scholing\nvan de beroepsbevolking juist een oorzaak kan zijn geweest dat de\narbeidsbeloning per uur niet is gestegen.",
+      "question_text": "Leg uit dat deze veronderstelling kan worden gebaseerd op gegevens in\ntabel 1.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Scholing draagt bij aan een stijging van de arbeidsproductiviteit. Productie kan hierdoor plaatsvinden met minder inzet van arbeid, als gevolg waarvan de werkloosheid kan toenemen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit maakt de onderhandelingspositie van werknemers bij loononderhandelingen zwakker en kan een oorzaak zijn geweest dat de arbeidsbeloning niet is gestegen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:\nVraag Antwoord Scores\nOpgave 3 Huizenmarkt als financiële zeepbel",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-2-q12",
+      "exam_id": "vwo-economie-2018-2",
+      "question_number": 12,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Binas / Gegevens opzoeken",
+        "Conjunctuur",
+        "Bestedingen"
+      ],
+      "group_title": "Opgave 3 Huizenmarkt als financiële zeepbel",
+      "intro_text": "Het land Mantano kende in 2015 en 2016 een neergaande conjunctuur.\nOpmerkelijk is dat desondanks steeds meer mensen een eigen huis\nbleken te kopen, gefinancierd met een hypothecaire lening. De regering\nvraagt aan econoom Ron Estate om te onderzoeken of dit mogelijk\nprocyclisch kan uitwerken. Estate verzamelt gegevens over de\nhuizenmarkt en de hypothecaire leningen in Mantano en presenteert de\nonderstaande tabellen.\nTabel 1 verdeling eigen huizen en huurhuizen in het land Mantano\njaar (per 31 december) 2004 2009 2014 2016\naantal woonhuizen 5.400.000 5.700.000 5.925.000 6.000.000\n% eigen huizen 35 40 42 44\n% huurhuizen 65 60 58 56\nTabel 2 gebruik van hypothecaire lening bij aankoop eigen huis\njaar (per 31 december) 2004 2009 2014 2016\npercentage bezitters van een eigen huis 70 81 90 92\nmet een uitstaande hypothecaire lening\nTabel 3 omvang van hypothecaire lening en aankoopprijs van\neen eigen huis (gemiddelden omgerekend in euro’s)\njaar (per 31 december) 2004 2009 2014 2016\nomvang hypothecaire lening 110.000 130.000 169.000 190.000\naankoopprijs eigen huis 150.000 165.000 180.000 200.000\nEstate komt tot de volgende bevindingen:\na In een neergaande conjunctuur daalt gewoonlijk het percentage\n‘eigen huizen’ binnen het totale aantal woonhuizen.\nb Mogelijk veroorzaakte de neergaande conjunctuur een verandering op\nde vermogensmarkt waardoor het percentage ‘eigen huizen’ per saldo\ntoch steeg.\nc De totale hypothecaire schuld van bezitters van een eigen huis was\naan het eind van 2016 hoger dan het bruto binnenlands product (bbp),\ndat in datzelfde jaar € 450 miljard bedroeg.\nd Een te grote verhouding tussen de totale hypothecaire leenschuld van\neigen huizenbezitters en het bbp kan procyclisch uitwerken.",
+      "question_text": "Leg bevinding b van Estate uit.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2018-2/fig-p06-01.png",
+        "/exam-assets/vwo-economie-2018-2/fig-p06-02.png",
+        "/exam-assets/vwo-economie-2018-2/fig-p06-03.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "In een neergaande conjunctuur (daalt de groei van het reële bbp en) neemt de vraag naar leningen door gezinnen en bedrijven (voor consumptieve bestedingen respectievelijk investeringen) af",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De daling van de rente die hier het gevolg van is kan ertoe leiden dat de vraag naar eigen huizen (met hypothecaire leningen) stijgt",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeelden van een juiste uitleg zijn:\n− een uitleg via de bestedingen:\n− een uitleg via de besparingen:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-2-q13",
+      "exam_id": "vwo-economie-2018-2",
+      "question_number": 13,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Berekenen",
+        "Bewijzen & Afleiden"
+      ],
+      "group_title": "Opgave 3 Huizenmarkt als financiële zeepbel",
+      "intro_text": null,
+      "question_text": "Toon met een berekening aan dat bevinding c juist is.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste berekening is:",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\nDe totale hypothecaire leenschuld per 1 januari 2017 bedraagt\n6 mln. × 0,44 × 0,92 × 190.000 = 461 mld. euro’s (afgerond).\n(Dit is meer dan het bbp van 450 mld. euro)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-2-q14",
+      "exam_id": "vwo-economie-2018-2",
+      "question_number": 14,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Werkloosheid"
+      ],
+      "group_title": "Opgave 3 Huizenmarkt als financiële zeepbel",
+      "intro_text": null,
+      "question_text": "Verklaar waarom een te grote verhouding tussen de totale hypothecaire\nleenschuld van eigen huizenbezitters en het bbp in geval van een\nconjuncturele neergang procyclisch kan uitwerken.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste verklaring is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste verklaring is:\nConjuncturele neergang betekent daling van (de groei van) het (reëel) bbp.\nDit gaat samen met stijging van de werkloosheid. Naarmate de waarde van\nuitstaande hypothecaire leningen groter is in verhouding tot het bbp wordt\nde kans op het ontstaan van betalingsproblemen groter / kan het\nconsumentenvertrouwen verder afnemen. De vraag naar goederen en\ndiensten en daarmee het (reële) bbp zal hierdoor nog minder groeien /\nsterker krimpen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-2-q15",
+      "exam_id": "vwo-economie-2018-2",
+      "question_number": 15,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen",
+        "Bewijzen & Afleiden",
+        "Binas / Gegevens opzoeken"
+      ],
+      "group_title": "Opgave 3 Huizenmarkt als financiële zeepbel",
+      "intro_text": "Estate ziet in tabel 3 een aanwijzing dat huizenbezitters met een\nhypotheekschuld in de periode 2004-2016 zich minder zorgen zijn gaan\nmaken om financiële risico’s.",
+      "question_text": "Laat met een berekening zien dat gegevens uit tabel 3 deze bevinding\nondersteunen. Licht het antwoord toe.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De gemiddelde verhouding tussen uitstaande schuld en waarde van het huis is gestegen van 110.000 150.000 × 100% = 73,33% tot 190.000",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit kan worden gezien als een aanwijzing dat huiseigenaren met een uitstaande hypotheekschuld zich minder zorgen maken dat voor hen bij financiële tegenvallers een relatief hoge restschuld ontstaat / zij om hun woonlasten te verminderen moeten gaan verhuizen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juist antwoord is:\n200.000 × 100% = 95,0%\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-2-q16",
+      "exam_id": "vwo-economie-2018-2",
+      "question_number": 16,
+      "subject": "Economie",
+      "topic": "Geld, Banken & Inflatie",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Rente",
+        "Krediet"
+      ],
+      "group_title": "Opgave 3 Huizenmarkt als financiële zeepbel",
+      "intro_text": "In Mantano kunnen huizenbezitters de door hen betaalde hypotheekrente\nvolledig aftrekken voor de bepaling van hun belastbaar inkomen. Op basis\nvan zijn eerdere bevindingen adviseert Estate de regering om (potentiële)\nhuizenkopers minder gebruik te laten maken van hypothecair krediet door\naan de hypotheekrenteaftrek een maximum te stellen van omgerekend\ntienduizend euro per jaar.",
+      "question_text": "Leg uit dat door deze maatregel mensen ertoe worden aangezet om\nminder hypothecair krediet aan te gaan bij aankoop van een huis.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste uitleg is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:\nDoordat een maximum wordt gesteld aan de hypotheekrente als aftrekpost\nzal voor een groep mensen het fiscaal rentevoordeel bij het aangaan van\neen lening minder worden. Deze groep krijgt (vergeleken met de\nvoorgaande situatie) te maken met hogere nettorentelasten bij het kopen\nvan een huis (hetgeen voor hen een prikkel vormt om te kiezen voor\nminder gebruik van hypothecair krediet).\nOpgave 4 Armer door muntunie",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-2-q17",
+      "exam_id": "vwo-economie-2018-2",
+      "question_number": 17,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Berekenen",
+        "Bewijzen & Afleiden"
+      ],
+      "group_title": "Opgave 4 Armer door muntunie",
+      "intro_text": "In 2016 ontstaat er discussie over de gevolgen van de muntunie voor de\nlanden van de eurozone. De Economische en Monetaire Unie (EMU) is\nopgericht in de verwachting dat een gemeenschappelijke munt zou leiden\ntot verkleining van de verschillen in groeitempo van de deelnemende\neconomieën. De econoom Joseph Stiglitz stelt daarentegen dat de\nmuntunie en de afspraken binnen de EMU juist leiden tot vergroting van\nde ongelijkheid tussen de landen. Figuur 1 laat zien dat in de periode\n2007-2015 het reële bruto binnenlands product (bbp) in Nederland en\nDuitsland (‘het Noorden’) is gegroeid, en in Griekenland, Portugal en\nSpanje (‘het Zuiden’) is gedaald.\nFiguur 1 cumulatieve procentuele groei reële bbp, 2007-2015\n15\n10\n5\n6,5 6,5 6,5 5 Spanje Spanje Spanje Griekenland Griekenland Griekenland Portugal Portugal Portugal\n0\nDuitsland Nederland -3 -3 -3 -6,5\n-5\n-10\n-15 -25,5 -25,5 -25,5\n-20\n-25\n-30",
+      "question_text": "Bereken de procentuele toename van de verhouding tussen het reële bbp\nvan Duitsland en het reële bbp van Griekenland in de periode 2007-2015.",
+      "max_points": 1,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2018-2/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "( 106,5",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "( 106,5\n74,5 − 1) × 100% = 43,0%",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-2-q18",
+      "exam_id": "vwo-economie-2018-2",
+      "question_number": 18,
+      "subject": "Economie",
+      "topic": "Internationale Handel & Wisselkoersen",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Wisselkoers",
+        "Concurrentiepositie"
+      ],
+      "group_title": "Opgave 4 Armer door muntunie",
+      "intro_text": "Een journalist vat de analyse van Stiglitz samen: Voor de invoering van de\neuro kende het Zuiden gemiddeld genomen een lagere groei van de\narbeidsproductiviteit dan het Noorden, met als gevolg een verslechtering\nvan de concurrentiepositie van het Zuiden. Dit effect kon op korte termijn\nworden verminderd door een aantal aanpassingsmechanismen. Na\ninvoering van de euro zijn deze niet meer beschikbaar:\n- Er is geen onderlinge wisselkoers meer, zodat aanpassing van de\nwisselkoers niet meer mogelijk is.\n- Door het gezamenlijk rentebeleid is het voor landen niet meer mogelijk\nom een eigen rentebeleid te voeren.\n- Door het Groei- en Stabiliteitspact is het nog maar beperkt mogelijk\nom begrotingsbeleid te voeren.",
+      "question_text": "Verklaar waarom een achterblijvende groei van de arbeidsproductiviteit in\nhet Zuiden kan leiden tot een verslechtering van de internationale\nconcurrentiepositie ten opzichte van het Noorden.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een lagere (groei van de) arbeidsproductiviteit leidt tot relatief hoge loonkosten per eenheid product en daarmee tot relatief hoge productiekosten",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Wanneer dit wordt doorberekend in de verkoopprijzen verslechtert de concurrentiepositie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste verklaring is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-2-q19",
+      "exam_id": "vwo-economie-2018-2",
+      "question_number": 19,
+      "subject": "Economie",
+      "topic": "Internationale Handel & Wisselkoersen",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Wisselkoers",
+        "Concurrentiepositie"
+      ],
+      "group_title": "Opgave 4 Armer door muntunie",
+      "intro_text": null,
+      "question_text": "Verklaar dat, vóórdat de muntunie werd ingesteld, een verslechtering van\nde concurrentiepositie in het Zuiden, via een verandering van de\nwisselkoers, in zekere mate kon worden tegengegaan.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Als gevolg van verslechtering van de concurrentiepositie neemt de export af. Dit leidt tot daling van de vraag naar de eigen valuta en van de wisselkoers daarvan",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hierdoor wordt de export (gemeten in vreemde valuta) goedkoper / wordt de import (gemeten in eigen valuta) duurder, en kan de concurrentiepositie weer verbeteren",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste verklaring is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-2-q20",
+      "exam_id": "vwo-economie-2018-2",
+      "question_number": 20,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Vraag"
+      ],
+      "group_title": "Opgave 4 Armer door muntunie",
+      "intro_text": "Na invoering van de euro moet aanpassing bij achterblijvende groei van\nde arbeidsproductiviteit plaatsvinden door een aanpassingsproces op de\narbeidsmarkt die de internationale concurrentiepositie doet verbeteren.\nDat is echter een langdurig en pijnlijk proces, dat tot maatschappelijke\nonrust kan leiden.",
+      "question_text": "Leg uit dat in een land, bij achterblijvende groei van de\narbeidsproductiviteit, een langdurig aanpassingsproces via de\narbeidsmarkt tot hogere groei van het bbp kan leiden.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Bij lage arbeidsproductiviteit zal de concurrentiepositie relatief slecht zijn, als gevolg waarvan de export en het bbp achterblijven, met werkloosheid als gevolg",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit kan op termijn leiden tot loonsverlaging, met een neerwaarts effect op de ontwikkeling van het prijsniveau (en tot een verbetering van de concurrentiepositie). Dit kan leiden tot hogere groei van het bbp",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-2-q21",
+      "exam_id": "vwo-economie-2018-2",
+      "question_number": 21,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Conjunctuur",
+        "Werkloosheid"
+      ],
+      "group_title": "Opgave 4 Armer door muntunie",
+      "intro_text": "De journalist licht verder toe:\n- Het Groei- en Stabiliteitspact houdt in dat de speelruimte voor het\nbegrotingsbeleid van de lidstaten wordt beperkt doordat het\noverheidstekort maximaal 3% van het bbp mag bedragen. Dat\nbetekent dat landen met een krimpend bbp nauwelijks maatregelen\nkunnen nemen om de ontwikkeling van de conjunctuur of van de\nstructuur te stimuleren.\n- Lidstaten hebben hun rentebeleid uit handen gegeven aan de\nEuropese Centrale Bank (ECB). De ECB moet daarbij rekening\nhouden met een belangentegenstelling tussen lidstaten met een sterke\ngroei van het bbp en lidstaten die te maken hebben met een krimpend\nreëel bbp.",
+      "question_text": "Leg uit dat door het Groei- en Stabiliteitspact landen met een krimpend\nbbp nauwelijks mogelijkheden hebben om de structuurontwikkeling te\nstimuleren.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste uitleg is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:\nOmdat het inkomen en de opbrengst van de (inkomsten)belasting laag zijn /\nOmdat de uitgaven in verband met de werkloosheid hoog zijn, kan de\noverheid weinig financiële middelen inzetten voor uitgaven aan\nbijvoorbeeld infrastructuur zonder dat het tekort oploopt tot boven de grens\nvan 3%. (Hierdoor kunnen de arbeidsproductiviteit en de kwaliteit van de\nproductie niet of nauwelijks worden verbeterd.)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-2-q22",
+      "exam_id": "vwo-economie-2018-2",
+      "question_number": 22,
+      "subject": "Economie",
+      "topic": "Geld, Banken & Inflatie",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Inflatie",
+        "Rente"
+      ],
+      "group_title": "Opgave 4 Armer door muntunie",
+      "intro_text": null,
+      "question_text": "Leg uit dat als de ECB het rentebeleid vooral richt op het belang van het\nNoorden met een relatief hoge inflatie en sterke groei, dit kan leiden tot\neen nog sterkere daling van de groeipercentages in het Zuiden.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De ECB zal de rente verhogen om de inflatie te bestrijden, waardoor het sparen wordt gestimuleerd / het lenen wordt ontmoedigd",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De daling van de bestedingen die hier het gevolg van is kan in het Zuiden leiden tot een sterkere neergang van de groei",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-2-q23",
+      "exam_id": "vwo-economie-2018-2",
+      "question_number": 23,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Economische groei"
+      ],
+      "group_title": "Opgave 4 Armer door muntunie",
+      "intro_text": "In landen waar de economische groei langdurig laag blijft omdat op korte\ntermijn aanpassingsmechanismen niet of onvoldoende werkzaam zijn, zal\narbeidsmigratie optreden, vooral van hoger opgeleiden. Stiglitz\nwaarschuwt dat dit kan leiden tot een verder uiteenlopen van de\neconomische ontwikkeling tussen lidstaten binnen de Eurozone.",
+      "question_text": "Leg uit dat er arbeidsmigratie binnen de Eurozone kan optreden en dat\ndie ertoe zou kunnen leiden dat de economische groeipercentages tussen\nde lidstaten nog meer uiteen zullen lopen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Met name hooggekwalificeerde arbeid zal vanuit de economisch zwakkere landen migreren naar de rijkere landen om werkloosheid te vermijden / goede banen te vinden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Daardoor daalt de (gemiddelde) arbeidsproductiviteit van de achterblijvende beroepsbevolking waardoor de concurrentiepositie in de economisch zwakkere landen verslechtert en het groeitempo daar verder achterblijft / het groeitempo in de rijkere landen versnelt, waardoor de voorsprong wat betreft economische groei stijgt",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:\nOpgave 5 Inperken van de uitstoot",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-2-q24",
+      "exam_id": "vwo-economie-2018-2",
+      "question_number": 24,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "Opgave 5 Inperken van de uitstoot",
+      "intro_text": "De overheid van een groot industrieland wil bedrijven er toe aanzetten om\nover te stappen naar productietechnieken met minder uitstoot (emissie)\nvan kooldioxide (CO2). Om dit doel te bereiken is een heffing van kracht\nop deze emissie. Een econoom meent dat voor de overheid het bepalen\nvan de juiste hoogte van de heffing voor de gewenste reductie van de\nemissie wordt bemoeilijkt, doordat zij een informatieachterstand heeft ten\nopzichte van bedrijven ten aanzien van hun kostenstructuur.",
+      "question_text": "Leg uit dat als gevolg van een dergelijke informatieachterstand het effect\nvan een bepaalde heffing op de CO2-uitstoot onzeker is.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2018-2/fig-p10-01.png",
+        "/exam-assets/vwo-economie-2018-2/fig-p10-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste uitleg is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:\nDe overheid (heeft slechts beperkt zicht op de kosten en opbrengsten van\nbedrijven en) weet niet precies of bedrijven bij een bepaalde hoogte van de\nheffing zullen investeren in uitstootbesparende technieken of bijvoorbeeld\nzullen kiezen voor productievermindering. Daardoor is het effect op de\nuitstoot van CO2 moeilijk te voorspellen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-2-q25",
+      "exam_id": "vwo-economie-2018-2",
+      "question_number": 25,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Vraag",
+        "Aanbod"
+      ],
+      "group_title": "Opgave 5 Inperken van de uitstoot",
+      "intro_text": "Als alternatief heeft de overheid een systeem ingesteld waarbij zij elk jaar\nemissierechten aanbiedt. Elk emissierecht geeft aan een bedrijf het recht\nom gedurende een jaar één ton CO2 uit te stoten. Bedrijven kunnen\nbieden op deze emissierechten, en kunnen deze opsparen voor een later\njaar. Zij kunnen ook eerder uitgegeven emissierechten kopen van andere\nbedrijven. Bedrijven die meer CO2 uitstoten dan hun rechten toelaten,\nworden zwaar beboet. De overheid wil het aanbod van nieuwe\nemissierechten (emissieplafond) jaarlijks met 1,7% verlagen ten opzichte\nvan het voorgaande jaar. Een econoom signaleert enkele factoren die het\nverloop van de prijs bepalen en schetst de verbanden in figuur 1. Figuur 2\ntoont het verloop van de prijs van een emissierecht omgerekend in euro’s.\nFiguur 1 prijs van een emissierecht; bepalende factoren en gevolgen\nconjunctuur investeringen in\nuitstootbesparende\ntechnieken\nprijs van een B\nemissierecht\naanbod/ A kosten van uitstootloze\nemissieplafond energieopwekking\nFiguur 2 prijs van een emissierecht in euro per ton CO2-uitstoot\n7,00\n6,00\n5,00\n4,00\n3,00\n8 sep 5 jan 11 mei 7 sep 11 jan 9 mei\n2014 2015 2016\nDe econoom veronderstelt dat de prijs van een emissierecht in 2015 sterk\nwas beïnvloed door de conjuncturele opgang in dat jaar.",
+      "question_text": "Beargumenteer de veronderstelling van de econoom.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een opgaande conjunctuur betekent een sterkere groei van de productie, met extra uitstoot van CO2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "waardoor de vraag naar emissierechten toeneemt en de prijs gaat stijgen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste argumentatie is:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-2-q26",
+      "exam_id": "vwo-economie-2018-2",
+      "question_number": 26,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Argumentatie & Redeneren"
+      ],
+      "group_title": "Opgave 5 Inperken van de uitstoot",
+      "intro_text": "Een politicus beweert op basis van figuur 2 dat de afname van het\nemissieplafond door de overheid in 2016 te bescheiden is geweest. Met\neen lager emissieplafond was er een nog groter effect geweest op de\nvermindering van de uitstoot van CO2.",
+      "question_text": "Leg de bewering van de politicus uit.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De daling van de prijs van emissierechten in 2016 duidt op een lage vraag ten opzichte van het aanbod",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Bij een lager emissieplafond / aanbod van emissierechten zou de prijs hoger zijn geweest en zouden bedrijven eerder zijn overgaan tot uitstootbesparende alternatieven",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-2-q27",
+      "exam_id": "vwo-economie-2018-2",
+      "question_number": 27,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Vraag"
+      ],
+      "group_title": "Opgave 5 Inperken van de uitstoot",
+      "intro_text": null,
+      "question_text": "Geeft pijl A in figuur 1 een positief of een negatief verband weer? Licht je\nkeuze toe.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "een positief verband",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "een positief verband\nEen voorbeeld van een juiste toelichting is:\nAls de kosten van uitstootloze energieopwekking dalen, zullen meer\nbedrijven hierop overstappen. Er zal minder behoefte zijn aan\nemissierechten en de vraag daarnaar zal afnemen, waardoor de prijs zal\ndalen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-2-q28",
+      "exam_id": "vwo-economie-2018-2",
+      "question_number": 28,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "Opgave 5 Inperken van de uitstoot",
+      "intro_text": "De econoom stelt dat ondernemingen bij pijl B meer kijken naar de\nverwachte prijsontwikkeling van een emissierecht dan naar de huidige\nprijs.",
+      "question_text": "Leg deze stelling uit.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste uitleg is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:\nInvesteringen in technieken ter besparing van uitstoot van CO2 leveren\nvoor lange tijd besparing op aanschaf van emissierechten. Als verwacht\nwordt dat de prijs van emissierechten in de toekomst niet gaat stijgen of\nzelfs daalt, maakt dat de keuze voor het doen van dergelijke investeringen\nminder aantrekkelijk.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-2-q29",
+      "exam_id": "vwo-economie-2018-2",
+      "question_number": 29,
+      "subject": "Economie",
+      "topic": "Welvaart, Groei & Conjunctuur",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Conjunctuur"
+      ],
+      "group_title": "Opgave 5 Inperken van de uitstoot",
+      "intro_text": "Op grond van zijn veronderstelling dat de conjunctuur van invloed is op de\nprijs van emissierechten, adviseert de econoom de overheid om een\nfonds op te richten, dat emissierechten bij laagconjunctuur opkoopt. Na\neen conjunctureel herstel kan het fonds deze emissierechten weer op de\nmarkt aanbieden. Het saldo van het fonds wordt in zijn voorstel verrekend\nmet de schatkist.",
+      "question_text": "Leg uit dat deze werkwijze de overheid financieel voordeel kan bieden.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Bij laagconjunctuur, wanneer de vraag vanuit het bedrijfsleven naar emissierechten laag is, kan het fonds emissierechten voor een relatief lage prijs opkopen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Bij conjunctureel herstel, wanneer de vraag vanuit de bedrijven toeneemt, kan het fonds de ingekochte emissierechten voor een hogere prijs verkopen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste uitleg is:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-economie-2018-2-q30",
+      "exam_id": "vwo-economie-2018-2",
+      "question_number": 30,
+      "subject": "Economie",
+      "topic": "Marktwerking & Prijsvorming",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Opgave 5 Inperken van de uitstoot",
+      "intro_text": "De econoom illustreert het effect van de prijs van een emissierecht op de\nkeuze van productietechnieken met een voorbeeld. Een onderneming\nproduceert 400.000 producten. De verwachting is dat deze productie niet\nzal veranderen. De onderneming kan kiezen uit twee productiewijzen:\nproductiewijze in alternatieve\n2016 (bestaand) productiewijze\nconstante kosten in euro’s 1,2 mln. 1,6 mln.\nvariabele kosten in euro’s per product 0,6 0,7\n(exclusief kosten van emissierechten)\nemissie van CO2 per product 0,1 ton 0,02 ton",
+      "question_text": "Bereken vanaf welke hoogte van de prijs van een emissierecht de\nonderneming zal overstappen op de alternatieve productiewijze.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-economie-2018-2/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een voorbeeld van een juiste berekening is:",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een juiste berekening is:\n1,2 mln + 0,6 × 400.000 + 0,1P × 400.000\n= 1,6 mln + 0,7 × 400.000 + 0,02P × 400.000\n€ 1.440.000 + 40.000 P = € 1.880.000 + 8.000 P\n32.000 P = € 440.000 → P = € 13,75\n5 Aanleveren scores\nVerwerk de scores van alle kandidaten per examinator in de applicatie Wolf.\nAccordeer deze gegevens voor Cito uiterlijk op 25 juni.\neinde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": null
+}

@@ -6,7 +6,8 @@ const ROOT = process.cwd();
 const BASE_PATH = '/examentrainer';
 const DATA_DIR = path.join(ROOT, 'data', 'exams');
 const PUBLIC_DIR = path.join(ROOT, 'public');
-const BUNDLE_PATH = path.join(PUBLIC_DIR, 'exams-bundle.json');
+const BUNDLES_DIR = path.join(PUBLIC_DIR, 'exam-bundles');
+const LEGACY_BUNDLE_PATH = path.join(PUBLIC_DIR, 'exams-bundle.json');
 const TEMP_STASH = path.join(ROOT, '.gh-pages-stash');
 
 const DYNAMIC_DIRS = [
@@ -52,7 +53,11 @@ function compareExamsCanonical(a, b) {
   );
 }
 
-function generateExamsBundle() {
+function subjectToSlug(subject) {
+  return String(subject).toLowerCase().replace(/\s+/g, '-');
+}
+
+function generateExamsBundles() {
   const files = fs
     .readdirSync(DATA_DIR)
     .filter((f) => f.endsWith('.json'))
@@ -65,12 +70,59 @@ function generateExamsBundle() {
     })
     .sort(compareExamsCanonical);
 
+  if (fs.existsSync(BUNDLES_DIR)) {
+    fs.rmSync(BUNDLES_DIR, { recursive: true, force: true });
+  }
+  fs.mkdirSync(BUNDLES_DIR, { recursive: true });
+
+  // Remove legacy monolithic bundle so GitHub Pages stays fast & lean
+  if (fs.existsSync(LEGACY_BUNDLE_PATH)) {
+    fs.rmSync(LEGACY_BUNDLE_PATH, { force: true });
+  }
+
+  const bySubject = new Map();
+  for (const exam of exams) {
+    const list = bySubject.get(exam.subject) ?? [];
+    list.push(exam);
+    bySubject.set(exam.subject, list);
+  }
+
+  const manifestSubjects = [];
+  for (const [subject, subjectExams] of bySubject.entries()) {
+    const slug = subjectToSlug(subject);
+    const filename = `${slug}.json`;
+    const filePath = path.join(BUNDLES_DIR, filename);
+    fs.writeFileSync(
+      filePath,
+      JSON.stringify({ subject, exams: subjectExams }),
+      'utf8'
+    );
+    const questionCount = subjectExams.reduce(
+      (sum, ex) => sum + (Array.isArray(ex.questions) ? ex.questions.length : 0),
+      0
+    );
+    manifestSubjects.push({
+      subject,
+      slug,
+      examCount: subjectExams.length,
+      questionCount,
+      path: `/exam-bundles/${filename}`,
+    });
+  }
+
+  manifestSubjects.sort((a, b) => a.subject.localeCompare(b.subject, 'nl'));
   fs.writeFileSync(
-    BUNDLE_PATH,
-    JSON.stringify({ exams }),
+    path.join(BUNDLES_DIR, 'index.json'),
+    JSON.stringify({
+      totalExams: exams.length,
+      subjects: manifestSubjects,
+    }),
     'utf8'
   );
-  console.log(`Bundled ${exams.length} exams into public/exams-bundle.json`);
+
+  console.log(
+    `Bundled ${exams.length} exams across ${manifestSubjects.length} per-subject bundles in public/exam-bundles/`
+  );
 }
 
 function stashDynamicRoutes() {
@@ -128,7 +180,7 @@ function rewriteOutManifest(outDir) {
 }
 
 function main() {
-  generateExamsBundle();
+  generateExamsBundles();
 
   const moved = stashDynamicRoutes();
   let exitCode = 0;

@@ -1,0 +1,1057 @@
+{
+  "id": "vwo-wiskunde-c-2024-2",
+  "subject": "Wiskunde C",
+  "year": 2024,
+  "period": 2,
+  "title": "VWO Wiskunde C 2024 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 0.8,
+  "max_points": 75,
+  "source_url": "https://www.examenblad.nl/2024/vwo/vakken/exacte-vakken/wiskunde-c-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-c-2024-2-q01",
+      "exam_id": "vwo-wiskunde-c-2024-2",
+      "question_number": 1,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Tekenen & Construeren"
+      ],
+      "group_title": "Meer werklozen?",
+      "intro_text": "Het Centraal Bureau voor de Statistiek (CBS) presenteert ieder kwartaal\ncijfers over de beroepsbevolking van Nederland. Hierbij wordt onder\nandere het aantal werklozen vermeld.\nVolgens de overheid is iemand werkloos als die persoon aan de volgende\ndrie criteria voldoet:\nI De persoon heeft geen betaald werk.\nII De persoon heeft in de afgelopen vier weken naar betaald werk\ngezocht.\nIII De persoon kan binnen twee weken starten met werken.\nWe voeren de volgende notaties in:\nB Een persoon heeft betaald werk\nZ Een persoon heeft in de afgelopen vier weken naar betaald werk\ngezocht\nS Een persoon kan binnen twee weken starten met werken\nW Een persoon is volgens de overheid werkloos\nIn de figuur hieronder is een Venndiagram weergegeven.\nDit Venndiagram staat ook vergroot op de uitwerkbijlage.\nfiguur",
+      "question_text": "Arceer in het Venndiagram op de uitwerkbijlage het gebied waarin zich\neen persoon bevindt die volgens de drie criteria van de overheid werkloos\nis.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2024-2/fig-p02-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2024-2/worksheet-q01.png",
+      "rubric": [
+        {
+          "criterion": "Het arceren van het juiste gebied: 2",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Het arceren van het juiste gebied: 2\nOpmerking\nVoor deze vraag mogen uitsluitend 0 of 2 scorepunten worden toegekend.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-2-q02",
+      "exam_id": "vwo-wiskunde-c-2024-2",
+      "question_number": 2,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Argumentatie & Redeneren"
+      ],
+      "group_title": "Meer werklozen?",
+      "intro_text": null,
+      "question_text": "Leg uit of S een voldoende voorwaarde is voor W en leg uit of S een\nnodige voorwaarde is voor W.\nGegeven is de bewering ( S  Z )  W .",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "S is geen voldoende voorwaarde voor W, want een persoon moet aan drie voorwaarden tegelijk voldoen om (volgens de criteria van de overheid) werkloos te zijn",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Als een persoon niet binnen twee weken kan starten met werken, dan is die persoon (volgens de criteria van de overheid) niet werkloos, dus S is een nodige voorwaarde voor W",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-2-q03",
+      "exam_id": "vwo-wiskunde-c-2024-2",
+      "question_number": 3,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Argumentatie & Redeneren",
+        "Bewering"
+      ],
+      "group_title": "Meer werklozen?",
+      "intro_text": null,
+      "question_text": "Vertaal deze bewering in een gewone zin en bepaal of de bewering in\novereenstemming is met de drie criteria van de overheid.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vertaling van het deel tussen de haakjes: een persoon kan binnen twee weken starten met werken en heeft de afgelopen vier weken niet naar betaald werk gezocht",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De volledige vertaling: als een persoon binnen twee weken kan starten met werken en de afgelopen vier weken niet naar betaald werk heeft gezocht, dan is die persoon (volgens de criteria van de overheid) niet werkloos",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(Deze persoon voldoet niet aan criterium II (of voldoet niet aan alle criteria) en is daarom niet werkloos,) dus) de bewering is in overeenstemming met de drie criteria van de overheid",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-2-q04",
+      "exam_id": "vwo-wiskunde-c-2024-2",
+      "question_number": 4,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Argumentatie & Redeneren",
+        "Redenering"
+      ],
+      "group_title": "Meer werklozen?",
+      "intro_text": "Of iemand wel of niet werkloos is, wordt bepaald aan de hand van een\ningevulde vragenlijst. In de vragenlijst die tot en met 2021 werd gebruikt,\nwerden onderstaande drie meerkeuzevragen gesteld. Bij de drie vragen is\nmet ● aangegeven wat een bepaalde persoon op deze vragen heeft\ngeantwoord.\n1) Heeft u op dit moment betaald werk?\n○ ja\n● nee\n2) Heeft u de afgelopen 4 weken naar betaald werk gezocht?\n● ja\n○ nee\n3) Op welke termijn kunt u beginnen met werken?\n○ Binnen 2 weken\n● 2 weken tot 3 maanden\n○ 3 maanden tot 6 maanden\n○ 6 maanden of langer",
+      "question_text": "Geef met een redenering in logische symbolen weer, of deze persoon wel\nof niet volgens de drie criteria van de overheid tot de werklozen wordt\ngerekend. Gebruik in je antwoord alle vier de symbolen B, Z, S en W.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2024-2/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Vertaling van de gegeven antwoorden:  B Z  S",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De volledige redenering: (  B  Z  S )  W",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls in het antwoord in het tweede antwoordelement de haakjes ontbreken,\nhiervoor geen scorepunt in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-2-q05",
+      "exam_id": "vwo-wiskunde-c-2024-2",
+      "question_number": 5,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Meer werklozen?",
+      "intro_text": "Het CBS is inmiddels overgegaan op een nieuwe methode voor het\nbepalen van het aantal werklozen. In oktober 2021 is het aantal werklozen\nzowel met de oude als met de nieuwe methode bepaald. Hierbij bleek dat\nde nieuwe methode een hoger aantal werklozen opleverde.\nIn oktober 2021 had Nederland volgens de oude methode 277 duizend\nwerklozen. Dit kwam neer op 2,9% van de beroepsbevolking. Met de\nnieuwe methode was het 4,02%.",
+      "question_text": "Bereken hoeveel werklozen er met de nieuwe methode meer werden\nbepaald dan met de oude methode. Geef je antwoord in duizendtallen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "In oktober 2021 bestond de beroepsbevolking uit 277 ( 9551,7...) (duizend personen)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Volgens de nieuwe methode was het aantal werklozen 9551,7... 0,0402( × = 383,9...) (duizend)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (383,9... - 277 )106,9... = dus 107 duizend (of 107 000) (werklozen meer)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "0,029 =\nVraag Antwoord Scores\nWonen in New York",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-2-q06",
+      "exam_id": "vwo-wiskunde-c-2024-2",
+      "question_number": 6,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Conclusie"
+      ],
+      "group_title": "Wonen in New York",
+      "intro_text": "Wonen in het centrum van een grote stad is in het algemeen duurder dan\nwonen buiten het centrum. In figuur 1 staan de huurprijzen per maand in\n2016 van 1- en 3-kamerappartementen in New York, uitgezet tegen de\nreistijd met het openbaar vervoer tot 42nd Street, een van de\nbelangrijkste straten in het commerciële centrum. Figuur 1 staat ook\nvergroot op de uitwerkbijlage.\nfiguur 1\nEen punt in figuur 1 stelt niet de huurprijs van één appartement voor,\nmaar de gemiddelde huurprijs van alle appartementen met dezelfde\nreistijd.\nVerhuurders van appartementen gebruiken soms de volgende vuistregel:\nVoor elke kamer meer in een appartement stijgt de huurprijs met\nongeveer 25%.\nWe bekijken appartementen met een reistijd van 25 minuten.",
+      "question_text": "Onderzoek met behulp van figuur 1 op de uitwerkbijlage of de gemiddelde\nhuurprijs van deze appartementen aan bovenstaande vuistregel voldoet.\nIn figuur 2 op de uitwerkbijlage zijn aan figuur 1 twee trendlijnen\ntoegevoegd. In het vervolg van deze opgave gaan we uit van deze\ntrendlijnen en niet meer van de individuele datapunten.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2024-2/fig-p04-02.png",
+        "/exam-assets/vwo-wiskunde-c-2024-2/fig-p04-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2024-2/worksheet-q06.png",
+      "rubric": [
+        {
+          "criterion": "Bij een reistijd van 25 minuten hoort een huurprijs van $ 2250 voor een 1-kamerappartement en een huurprijs van $ 3400 voor een 3-kamerappartement",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "2250 1,25 × 2 = 3515,... (of 3400 :1,25 2 = 2176 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een passende conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Bij een reistijd van 25 minuten hoort een huurprijs van $ 2250 voor een\n1-kamerappartement en een huurprijs van $ 3400 voor een\n3-kamerappartement 1\n3400 1\n- 2250 = 1,51... en 1,51... 2 = 1,229... (dus de toename is 22,9…% per\nkamer) 1\n- Een passende conclusie (1p)\nOpmerkingen\n- De toegestane marge bij het aflezen van de huurprijzen is $ 100;\n- Als er niet exponentieel gerekend is maximaal 1 scorepunt aan deze\nvraag toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-2-q07",
+      "exam_id": "vwo-wiskunde-c-2024-2",
+      "question_number": 7,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Lijnen tekenen",
+        "Verklaren & Uitleggen",
+        "Tekenen & Construeren"
+      ],
+      "group_title": "Wonen in New York",
+      "intro_text": "We bekijken een 1-kamerappartement met een reistijd van 15 minuten tot\n42nd Street. Voor de huurprijs van dit appartement kun je ook een\n3-kamerappartement huren. De reistijd tot 42nd Street vanaf dat\n3-kamerappartement is wel langer dan de reistijd vanaf het\n1-kamerappartement.",
+      "question_text": "Bepaal met behulp van figuur 2 op de uitwerkbijlage hoeveel langer de\nreistijd vanaf dat 3-kamerappartement is. Licht je antwoord toe en geef je\nantwoord in hele minuten.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2024-2/worksheet-q07.png",
+      "rubric": [
+        {
+          "criterion": "Het tekenen van een horizontale lijn door het punt op de trendlijn van de 1-kamerappartementen bij een reistijd van 15 (minuten)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Die horizontale lijn snijdt de trendlijn van de 3-kamerappartementen bij een reistijd van 33 (minuten)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (33 −15 =)18 (minuten)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nDe toegestane marge bij het bepalen van de reistijd voor het\n3-kamerappartement is 2 minuten.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-2-q08",
+      "exam_id": "vwo-wiskunde-c-2024-2",
+      "question_number": 8,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Formule"
+      ],
+      "group_title": "Wonen in New York",
+      "intro_text": "De formule die past bij de trendlijn van de 3-kamerappartementen is:\n20 367\nH =\nr 0,571\nHierin is H de huurprijs per maand van een 3-kamerappartement in dollars\nen r de reistijd tot 42nd Street in minuten.",
+      "question_text": "Beredeneer aan de hand van de formule, zonder getallen in te vullen of\neen schets/tekening te maken, dat de huurprijs H hoger wordt als de\nreistijd r korter wordt.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Als r kleiner wordt, wordt r 0,571 kleiner",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Als r kleiner wordt, wordt er in de formule door een kleiner getal gedeeld dus wordt H groter",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores\nKrattenbrug",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-2-q09",
+      "exam_id": "vwo-wiskunde-c-2024-2",
+      "question_number": 9,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "foto afbeelding",
+      "intro_text": "Elke toren bestaat uit 29 lagen gestapelde kratten. De bovenste laag\ngeven we nummer 1, de laag direct daaronder nummer 2, enzovoorts.\nVoor de bovenste 11 lagen geldt voor het aantal kratten per laag:\nA n ( ) = 3,5 n + 3,5 voor lagen met een oneven nummer\nA n ( ) = 3,5 n + 3 voor lagen met een even nummer\nHierin is A n het aantal kratten en n het nummer van de laag. ( )\nNeem aan dat voor de overspanning in totaal 4950 kratten zijn gebruikt.\nVoor beide torens geldt dat laag 12 tot en met laag 29 elk evenveel\nkratten bevatte als laag 11.",
+      "question_text": "Bereken het totaal aantal kratten in de hele krattenbrug.\nOp de foto is te zien dat de krattenbrug over een rivier is gebouwd. Deze\nrivier, de Dommel, stroomt midden onder de brug door. In de figuur is de\nsituatie schematisch weergegeven in een assenstelsel. In deze figuur zijn\nvan de brug alleen de torens en de onderkant van de overspanning\nweergegeven. Deze onderkant noemen we de boog.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2024-2/fig-p06-01.png",
+        "/exam-assets/vwo-wiskunde-c-2024-2/fig-p06-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(Een tabel met) de aantallen 7, 10, 14, 17, 21, 24, 28, 31, 35, 38, 42 in laag 1, 2, …, 11",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het aantal kratten in laag 11 tot en met 29 is  19 42 × =  798",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het aantal kratten in de bovenste 10 lagen is (7 + 10 + 14 + 17 + 21 + 24 + 28 + 31 + 35 + 38 )225 =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord:  4950 +× 2 (798 + 225) =  6996 (kratten)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-2-q10",
+      "exam_id": "vwo-wiskunde-c-2024-2",
+      "question_number": 10,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "foto afbeelding",
+      "intro_text": "figuur\nIn de figuur is de grond als x-as genomen en gaat de y-as door het\nhoogste punt van de boog.\nVerder zijn de volgende gegevens bekend, zie de figuur:\n- De boog is 26,7 meter breed.\n- De maximale hoogte van de boog is 5,3 meter ten opzichte van de\ngrond.\n- De Dommel is 9,0 meter breed.\nVoor de boog kan een formule worden opgesteld van de vorm\ny = a x × 2 + 5,3 .\nNa afronding geldt a =- 0,030 .",
+      "question_text": "Bereken met behulp van de gegevens a in vier decimalen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2024-2/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "( 26,7 = 13,35 , dus) het punt  13,35; 0 (of ( 13,35; 0)  - ) ligt op de boog",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Invullen in y = a x × 2 + 5,3 geeft a ×- ( 13,35) 2 + 5,3 = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(Oplossen van deze vergelijking geeft a =- 0,02973... , dus na afronding geldt) a =- 0,0297",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-2-q11",
+      "exam_id": "vwo-wiskunde-c-2024-2",
+      "question_number": 11,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [],
+      "group_title": "foto afbeelding",
+      "intro_text": "Een persoon met een lengte van 1,90 meter loopt op een afstand van\n6 meter van de waterkant onder de brug door.",
+      "question_text": "Onderzoek of deze persoon rechtop onder de brug door kan lopen.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "6 meter vanaf de waterkant geldt: x = 2( 9 + 6 )10,5 = (of x =- 10,5 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Invullen van x = 10,5 (of x =- 10,5 ) in de formule geeft y = 1,99...( 1,90)  (meter), dus deze persoon kan rechtop onder de brug doorlopen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- 6 meter vanaf de waterkant geldt: x = 2( 9 + 6 )10,5 = (of x =- 10,5 ) (1p)\n- Oplossen van de vergelijking - 0,030 x 2 + 5,3 = 1,90 geeft\nx = 10,6...( 10,5)  (of x =- 10,6...( - 10,5) ), dus deze persoon kan\nrechtop onder de brug doorlopen 1\nOpmerking\nAls gewerkt is met de (nauwkeurigere) waarde van a uit de vorige vraag,\nhiervoor geen scorepunten in mindering brengen.\nVraag Antwoord Scores\nIncomplete open kubussen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-2-q12",
+      "exam_id": "vwo-wiskunde-c-2024-2",
+      "question_number": 12,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Berekenen",
+        "Elektrische Schakeling",
+        "Ruimtemeetkunde & Vectoren"
+      ],
+      "group_title": "Incomplete open kubussen",
+      "intro_text": "Op foto 1 is een kunstwerk te zien van de foto 1\nAmerikaanse kunstenaar Sol LeWitt.\nDit kunstwerk is onderdeel van een serie\nkunstwerken. Elk kunstwerk in de serie is een\nzogeheten frame. Een frame bestaat uit een\naantal ribben van een kubus.\nAlle frames zijn 106,7 cm hoog.\nFoto 1 staat ook op de uitwerkbijlage.",
+      "question_text": "Bereken op welke hoogte de foto is genomen.\nGeef je antwoord in een geheel aantal centimeters.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2024-2/fig-p08-01.png",
+        "/exam-assets/vwo-wiskunde-c-2024-2/fig-p08-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2024-2/worksheet-q12.png",
+      "rubric": [
+        {
+          "criterion": "Het tekenen van ten minste een verdwijnpunt en de horizon",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De hoogte van de onderkant van het frame tot de horizon is 5,1 cm en de hoogte van het frame is daar 3,3 cm",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De foto is genomen op een hoogte van 5,1 106,7( 164,9) = (cm)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 165 (cm)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "3,3 ×\nOpmerking\nAls gevolg van onnauwkeurigheden bij het opmeten in de foto kunnen\nredelijk grote afwijkingen in de gevonden hoogte voorkomen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-2-q13",
+      "exam_id": "vwo-wiskunde-c-2024-2",
+      "question_number": 13,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Elektrische Schakeling",
+        "Ruimtemeetkunde & Vectoren"
+      ],
+      "group_title": "Incomplete open kubussen",
+      "intro_text": "Bij de ribben van een frame onderscheiden we drie verschillende\nrichtingen zoals in foto 2 met de dubbele pijlen is aangegeven.\nfoto 2\nLeWitt stelde een aantal voorwaarden aan de frames in zijn serie:\nI In elk frame ontbreken één of meerdere van de twaalf ribben die\neen\nkubus heeft, waardoor er een incomplete kubus ontstaat.\nII Een frame mag niet uit verschillende delen bestaan.\nIII Een frame bevat in elk van de drie richtingen ten minste één ribbe.\nOp foto 3 is een frame te zien dat bestaat uit vijf ribben. Figuur 1 is het\nvooraanzicht van dit frame.\nfoto 3 figuur 1\nEr bestaan meerdere frames die ook een vooraanzicht hebben zoals\nfiguur 1. Deze frames hebben niet allemaal vijf ribben.",
+      "question_text": "Beredeneer hoeveel ribben een frame met een vooraanzicht als in figuur 1\nminimaal heeft.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2024-2/fig-p09-01.png",
+        "/exam-assets/vwo-wiskunde-c-2024-2/fig-p09-02.png",
+        "/exam-assets/vwo-wiskunde-c-2024-2/fig-p09-03.png",
+        "/exam-assets/vwo-wiskunde-c-2024-2/fig-p09-04.png",
+        "/exam-assets/vwo-wiskunde-c-2024-2/fig-p09-05.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(In figuur 1 zijn ribben zichtbaar in twee richtingen.) Om het aanzicht te krijgen zoals in figuur 1 zijn minimaal drie ribben nodig",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het frame moet in drie richtingen een ribbe hebben, (er moet dus minimaal één ribbe naar achteren of naar voren toegevoegd worden,) dus het minimale aantal ribben is vier",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-2-q14",
+      "exam_id": "vwo-wiskunde-c-2024-2",
+      "question_number": 14,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Tekenen & Construeren"
+      ],
+      "group_title": "Incomplete open kubussen",
+      "intro_text": "In het vervolg van de opgave kijken we naar frames waarvan de drie\naanzichten zijn zoals weergegeven in figuur 2.\nfiguur 2\nvooraanzicht bovenaanzicht zijaanzicht\nEr kan geconcludeerd worden dat zo’n frame in alle drie de richtingen ten\nminste twee ribben heeft, dus dat zo’n frame minimaal zes ribben heeft.\nHet is mogelijk om verschillende frames te maken die bestaan uit zes\nribben waarvan de drie aanzichten zijn zoals in figuur 2. Een aantal van\ndie frames voldoet aan alle voorwaarden van LeWitt en een aantal van die\nframes voldoet niet aan alle voorwaarden van LeWitt.\nIn de figuur op de uitwerkbijlage zijn met behulp van stippellijnen de\nribben van twee kubussen getekend. Hierin kan je een frame tekenen\ndoor stippellijnen te vervangen door doorgetrokken lijnen. Hierbij betekent\neen doorgetrokken lijn dat het frame daar een ribbe heeft en een\nstippellijn dat het frame daar geen ribbe heeft.",
+      "question_text": "Teken op de uitwerkbijlage twee frames, die bestaan uit zes ribben en\nwaarvan de aanzichten zijn zoals in figuur 2, waarbij het eerste frame wél\nvoldoet aan alle voorwaarden van LeWitt en het tweede frame niet.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2024-2/worksheet-q14.png",
+      "rubric": [
+        {
+          "criterion": "Een frame met de juiste aanzichten dat aan alle voorwaarden voldoet",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Een frame met de juiste aanzichten dat niet aan alle voorwaarden voldoet",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeeld van een frame met de Voorbeeld van een frame met de\njuiste aanzichten dat wél aan alle juiste aanzichten dat niet aan alle\nvoorwaarden voldoet: voorwaarden voldoet:\nOpmerkingen\n- Voor beide antwoordelementen uitsluitend 0 of 2 scorepunten\ntoekennen.\n- Als een kandidaat correcte frames getekend heeft, maar dit niet op de\njuiste plek gedaan heeft (dus eerst een frame dat niet aan alle\nvoorwaarden voldoet en daarna een die wel aan alle voorwaarden\nvoldoet), dan maximaal 3 scorepunten toekennen voor deze opgave.\nVraag Antwoord Scores\nBabynamen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-2-q15",
+      "exam_id": "vwo-wiskunde-c-2024-2",
+      "question_number": 15,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "Babynamen",
+      "intro_text": "In april 2022 verwelkomde een Belgisch koppel hun twaalfde kindje. Deze\ndochter kreeg een voornaam die bestaat uit dezelfde letters als die van de\nnamen van de elf andere kinderen. De broertjes en zusjes van de\npasgeboren dochter Laex heten Alex, Axel, Xela, Lexa, Xael, Xeal, Exla,\nLeax, Xale, Elax en Alxe.\nAlle voornamen van de kinderen bestaan uit vier letters: een A, een E,\neen L en een X.\nOmdat de namen uitspreekbaar moeten zijn, nemen we aan dat een naam\nniet mag beginnen of eindigen met LX of XL.",
+      "question_text": "Bepaal hoeveel verschillende namen met deze vier letters er nog mogelijk\nzijn voor dit koppel als ze nog meer kinderen zouden krijgen. Licht je\nantwoord toe.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Totaal aantal mogelijkheden 4 3 2 1 ×××= 24",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er zijn (1 1 2 1 ) 2 ×××= namen die beginnen met LX, 2 namen die beginnen met XL, 2 namen die eindigen met LX en 2 namen die eindigen met XL",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus er zijn nog (24 - 2 - 2 - 2 - 2 12 - = )4 namen mogelijk",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Totaal aantal mogelijkheden 4 3 2 1 ×××= 24 (1p)\n- De namen LXAE, LXEA, XLAE, XLEA, AELX, EALX, AEXL en\nEAXL, mogen niet gebruikt worden 1\n- Dus er zijn nog (24 - - 8 12 = )4 namen mogelijk (1p)\nof\n- De nog mogelijke namen zijn AXLE, ELXA, EXAL en LAXE, dus er\nzijn nog 4 namen mogelijk 3\nOpmerking\nIn het derde antwoordalternatief voor elke ontbrekende of foutieve naam\n1 scorepunt in mindering brengen, met een maximum van 3 scorepunten.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-2-q16",
+      "exam_id": "vwo-wiskunde-c-2024-2",
+      "question_number": 16,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Verklaren & Uitleggen",
+        "Binas / Gegevens opzoeken"
+      ],
+      "group_title": "Babynamen",
+      "intro_text": "In de Nederlandse Voornamenbank is vanaf het jaar 1880 bijgehouden\nhoe vaak een voornaam per jaar in Nederland gegeven wordt.\nIn de tabel staan voor de voornaam Axel van jongens in Nederland een\naantal gegevens voor het jaar 2000 en voor het jaar 2005.\ntabel\n2000 2005\naantal jongens dat de naam Axel kreeg 62 61\npercentage ten opzichte van het totaal 0,0598% 0,0654%\naantal jongens dat in hetzelfde jaar\ngeboren is",
+      "question_text": "Beredeneer, zonder een berekening te maken, of er in het jaar 2005 in\ntotaal meer of minder jongens geboren werden dan in het jaar 2000.\nDe voornaam Kevin kwam tot 1970 nauwelijks voor in Nederland, maar\ntussen 1970 en 1992 groeide het aantal baby’s met deze voornaam\nexplosief. Na 1992 nam de populariteit van de voornaam Kevin weer af.\nZie figuur 1.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2024-2/fig-p10-01.png",
+        "/exam-assets/vwo-wiskunde-c-2024-2/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "In 2005 werden er minder (of bijna evenveel) jongens met de voornaam Axel geboren dan in 2000 terwijl in 2005 het percentage jongens met de voornaam Axel (juist) groter was dan in 2000",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Dus er werden in 2005 in totaal minder jongens geboren (dan er in 2000 in totaal geboren werden)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAan het eerste antwoordelement mogen uitsluitend 0 of 2 scorepunten\nworden toegekend.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-2-q17",
+      "exam_id": "vwo-wiskunde-c-2024-2",
+      "question_number": 17,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Exponentieel"
+      ],
+      "group_title": "Babynamen",
+      "intro_text": "figuur 1\nHet totaal aantal Kevins dat ooit in Nederland geboren is, kan vanaf 1950\nworden benaderd met de formule:\n23162\nN =\n1 10 301 0,8025t + ×\nHierin is N het totaal aantal Kevins dat ooit in Nederland geboren is en t\nde tijd in jaren met t = 0 het einde van het jaar 1950.\nVolgens de formule groeide in de jaren 1971 tot en met 1974 het aantal\ngeboren Kevins per jaar bij benadering exponentieel.",
+      "question_text": "Toon dit met behulp van een berekening aan.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "( N (20) tot en met N (24) geven) de (afgeronde) aantallen 182, 226, 281, 349 en 434",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het aantal geboren Kevins per jaar (in 1971 tot en met 1974 is achtereenvolgens) 44, 55, 68 en 85",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De groeifactoren 55 1,25 ; 68 1,236... en 85 1,25",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De groeifactoren zijn (nagenoeg) gelijk(, dus het aantal geboren Kevins per jaar nam in de periode 1971-1974 bij benadering exponentieel toe)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "44 = 55 = 68 =\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-2-q18",
+      "exam_id": "vwo-wiskunde-c-2024-2",
+      "question_number": 18,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Berekenen"
+      ],
+      "group_title": "Babynamen",
+      "intro_text": "De formule nadert naar een grenswaarde. Deze grenswaarde is het totaal\naantal Kevins dat ooit in Nederland geboren zal worden.",
+      "question_text": "Bereken met behulp van de formule in welk jaar de helft van het totaal\naantal Kevins dat ooit geboren zal worden, al geboren was.\nDe verspreiding van de voornaam Ingrid verloopt op vergelijkbare wijze\nals die van de voornaam Kevin. Het totaal aantal Ingrids dat ooit geboren\nis, is voor de jaren 1910-2018 in figuur 2 weergegeven. Figuur 2 staat\nvergroot op de uitwerkbijlage.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(Voor grote waarden van t nadert 10 301 0,8025t × naar 0, dus) de grenswaarde is 23162 ( = )23162",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De helft van 23 162 is 11 581",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( N (41) en N (42) geven) de (afgeronde) aantallen 10 318( 11581)  en 11587( 11581) ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (dus in het jaar) 1992",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "1\nof\n- (Voor grote waarden van t nadert 10 301 0,8025t × naar 0, dus) de\ngrenswaarde is 23162 ( = )23162 1\n1\n23162\n- De vergelijking 1 10 301 0,8025t = 0,5 23162 × moet opgelost worden (1p)\n+ ×\n- Beschrijven hoe deze vergelijking kan worden opgelost (1p)\n- Het antwoord: (dit geeft t = 41,9... , dus in het jaar) 1992 (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-2-q19",
+      "exam_id": "vwo-wiskunde-c-2024-2",
+      "question_number": 19,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Lijnen tekenen",
+        "Grafiek tekenen",
+        "Tekenen & Construeren",
+        "Grafiek aflezen",
+        "Raaklijn & Helling"
+      ],
+      "group_title": "Babynamen",
+      "intro_text": "figuur 2\nAan de helling van de grafiek in figuur 2 is te zien dat vanaf 1950 de\npopulariteit van de naam Ingrid echt begon toe te nemen, maar dat die\nlater weer afnam.\nEr was een jaar waarin er net zoveel baby’s met de naam Ingrid\nbijkwamen als in 1950.",
+      "question_text": "Bepaal met behulp van de figuur op de uitwerkbijlage in welk jaar dat was.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2024-2/fig-p12-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2024-2/worksheet-q19.png",
+      "rubric": [
+        {
+          "criterion": "Het tekenen van een raaklijn aan de grafiek voor het jaar 1950",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het tekenen van een raaklijn aan de grafiek die evenwijdig is aan de raaklijn voor het jaar 1950",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het aflezen van het bijbehorende jaartal 1978",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nHet antwoord moet in het interval [1975, 1981] liggen.\nVraag Antwoord Scores\nZevenheuvelenloop",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-2-q20",
+      "exam_id": "vwo-wiskunde-c-2024-2",
+      "question_number": 20,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Zevenheuvelenloop",
+      "intro_text": "De Zevenheuvelenloop is een jaarlijks terugkerend hardloopevenement in\nNijmegen. Deelnemers kunnen kiezen tussen de korte afstand van 7 km\nen de lange afstand van 15 km.\nIn 2019 waren er voor de korte afstand 8000 deelnemers en voor de lange\nafstand 24 000. Bij de korte afstand waren de vrouwen met 57% in de\nmeerderheid. Bij de lange afstand waren de mannen met 69% in de\nmeerderheid.",
+      "question_text": "Bereken het percentage vrouwen dat in 2019 deelnam aan de\nZevenheuvelenloop. Geef je antwoord in één decimaal.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het aantal vrouwen op de korte afstand is 0,57 8000( × = 4560)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het aantal vrouwen op de lange afstand is 0,31 24 000( × = 7440)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "×",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 37,5 (%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Het gevraagde percentage is 4560 + 7440 100%\n8000 + 24 000",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-2-q21",
+      "exam_id": "vwo-wiskunde-c-2024-2",
+      "question_number": 21,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Gemiddelde"
+      ],
+      "group_title": "Zevenheuvelenloop",
+      "intro_text": "Zoals de naam doet vermoeden, is het parcours van de\nZevenheuvelenloop heuvelachtig. In het jaar 2019 werd de New Balance\nKilometer (NBK) geïntroduceerd. Dat is de 11e kilometer van de lange\nafstand. In deze kilometer wordt omhoog gelopen. Voor deze kilometer\nwordt op de volgende manier een winnaar bepaald:\n- Na afloop wordt op basis van de eindtijd voor elke deelnemer de\ngemiddelde kilometertijd op de lange afstand berekend.\n- De deelnemer die op de NBK een tijd heeft gelopen die relatief het\nverst onder zijn berekende gemiddelde kilometertijd zit, wint de NBK.\nrekenvoorbeeld\nRogier finisht op de lange afstand van 15 km in een tijd van 1:30:00, dus\nin 1 uur, 30 minuten en 0 seconden.\nZijn berekende gemiddelde kilometertijd is dus 360 seconden.\nOver de NBK deed Rogier 5 minuten en 40 seconden. Dit is 20 seconden\nsneller dan zijn gemiddelde kilometertijd.\nRogier had 20 360 100% ×  5,6% minder tijd nodig voor de NBK dan zijn\ngemiddelde kilometertijd.\nPieter van der Ark liep in 2019 de lange afstand van 15 km in een tijd van\n2:03:38 (dus in 2 uur, 3 minuten en 38 seconden). Hij eindigde daarmee\nin de achterhoede van de lange afstand. Van der Ark had 56,3% minder\ntijd nodig voor de NBK dan zijn gemiddelde kilometertijd en won daarmee\nwel de NBK.",
+      "question_text": "Bereken hoelang van der Ark over de NBK deed. Geef je antwoord in\ngehele seconden.\nWe bekijken nu een model met drie factoren die de prestatie tijdens het\nhardlopen beïnvloeden: de leeftijd, het lichaamsgewicht en de afstand.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2024-2/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De tijd van Van der Ark in seconden was 2 3600 × +× 3 60 + 38( = 7418)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Van der Ark liep gemiddeld 7418 = 494,5... (seconden per km)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hij had voor de NBK 43,7% van die tijd nodig",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( 0,437 494,5... × = 216,1... ,) dus hij liep de NBK in 216 (seconden)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "15\nof\n- De tijd van Van der Ark in seconden was 2 3600 × +× 3 60 + 38( = 7418) (1p)\n- Van der Ark liep gemiddeld 7418 = 494,5... (seconden per km) (1p)\n15\n- Het verschil met de NBK is 0,563 494,5... × = 278,4... (seconden) (1p)\n- ( 494,5... - 278,4... = 216,1... , dus) hij liep de NBK in 216 (seconden) (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-2-q22",
+      "exam_id": "vwo-wiskunde-c-2024-2",
+      "question_number": 22,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Binas / Gegevens opzoeken"
+      ],
+      "group_title": "Zevenheuvelenloop",
+      "intro_text": "invloed van de leeftijd\nVanaf het 35e levensjaar gaat het fysieke prestatievermogen achteruit.\nHierdoor zal een hardloper elk jaar gemiddeld 0,8% langer over dezelfde\nafstand doen dan het jaar ervoor.\nHenk Stevens (bedenker van de Zevenheuvelenloop) doet jaarlijks mee\naan de Zevenheuvelenloop. In tabel 1 zie je zijn eindtijden op de 15 km in\n2016 op 64-jarige leeftijd en in 2019 op 67-jarige leeftijd.\ntabel 1\nleeftijd eindtijd\n(in jaren) (in seconden)\n64 3842\n67 3937\nStevens deed er in 2019 iets langer over dan je zou verwachten op basis\nvan zijn tijd in 2016 en de invloed van de leeftijd.",
+      "question_text": "Bereken hoeveel seconden langer. Geef je antwoord in gehele seconden.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2024-2/fig-p14-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De (groei)factor per jaar is 1,008",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Onder invloed van de leeftijd zou de nieuwe tijd gelijk zijn aan 1,008 3 × 3842( = 3934,94...) (seconden)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( 3937 - 3934,94... = 2,05... , dus) hij deed er 2 (seconden) langer over",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-2-q23",
+      "exam_id": "vwo-wiskunde-c-2024-2",
+      "question_number": 23,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Verandering"
+      ],
+      "group_title": "Zevenheuvelenloop",
+      "intro_text": "invloed van de verandering in lichaamsgewicht\nHoe zwaarder je bent, des te langzamer je gaat. Er geldt:\nG\nS = (1,9 - 0,9 2 ) × S (formule 1)\n2 G 1\n1\nHierin is:\nG het gewicht in kilogram op moment 1;\n1\nS de (gemiddelde) snelheid in kilometer per uur die gelopen is bij\n1\ngewicht G ;\n1\nG het gewicht in kilogram op moment 2;\n2\nS de voorspelde (gemiddelde) snelheid in kilometer per uur die\n2\ngelopen wordt bij gewicht G .\n2\nEen hardloper met gewicht G loopt met een gemiddelde snelheid S . Stel\n1 1\ndat deze hardloper 5% zwaarder wordt.",
+      "question_text": "Bereken met hoeveel procent zijn gemiddelde snelheid dan afneemt\nvolgens formule 1. Geef je antwoord in één decimaal.\ninvloed van de afstand\nOp een korte afstand kun je een hogere gemiddelde snelheid lopen dan\nop een langere afstand.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het gebruik van een eigen gekozen getallenvoorbeeld, bijvoorbeeld S = 1 10 (kilometer per uur), G = 1 60 (kg) en G = 2 63 (kg)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft S = 2 (1,9 - 0,9 × ) 10 × = 9,55 (kilometer per uur)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (10 - 9,55 = 0,45 en 0,45 100% = 4,5% , dus) 4,5(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "63\n60\n10 ×\nof\nVraag Antwoord Scores\nG 2\n- Het inzicht dat G = 1,05 (1p)\n1\n- Dit geeft ( S 2 = (1,9 - 0,9 1,05) × × S 1 , dus) S 2 = 0,955 × S 1 (1p)\n- Het antwoord: 4,5(%) (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2024-2-q24",
+      "exam_id": "vwo-wiskunde-c-2024-2",
+      "question_number": 24,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Binas / Gegevens opzoeken"
+      ],
+      "group_title": "Zevenheuvelenloop",
+      "intro_text": "Hardlooptrainer Jan Willem Nieboer bracht de drie invloeden samen in\nonderstaande formule:\n0,06\n A  G -\nS = 1 × (1,9 - 0,9 2 ) 1,008L × 1 L 2 × S (formule 2)\n2   1\n A  G\n2 1\nNieuw in formule 2 ten opzichte van formule 1 zijn:\nL de leeftijd in jaren op moment 1;\n1\nL de leeftijd in jaren op moment 2;\n2\nA de afstand in kilometer op moment 1;\n1\nA de afstand in kilometer op moment 2.\n2\nFormule 2 geldt voor leeftijden vanaf 35 jaar.\nErben Wennemars liep toen hij 40 jaar was een tijd van 56 minuten en\n49 seconden op de lange afstand van de Zevenheuvelenloop. In het\ntv-programma Jinek vertelde Wennemars dat hij de marathon van\nRotterdam in een tijd van minder dan 2 uur en 50 minuten zou willen\nafleggen. Wennemars was 44 jaar toen hij de marathon van Rotterdam\nliep. In tabel 2 staan de afstanden en afgeronde tijden van Wennemars.\ntabel 2\nafstand (in km) behaalde eindtijd (in uren)\nZevenheuvelenloop 15 0,947\nafstand (in km) gewenste eindtijd (in uren)\nMarathon van Rotterdam 42,195 2,833\nNeem aan dat Wennemars tijdens de Zevenheuvelenloop een gewicht van\n78 kg had en dat hij alleen invloed op zijn gewicht had om zijn streeftijd op\nde marathon van Rotterdam te kunnen behalen.",
+      "question_text": "Bereken met behulp van formule 2 in één decimaal hoeveel procent\nWennemars minimaal af had moeten afvallen om zijn streeftijd op de\nmarathon te behalen.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2024-2/fig-p15-01.png",
+        "/exam-assets/vwo-wiskunde-c-2024-2/fig-p15-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De (gewenste gemiddelde) snelheid op de marathon van Rotterdam is (meer dan) 42,195 14,89... (km/uur) en op de Zevenheuvelenloop was 2,833 = 15 zijn (gemiddelde) snelheid 0,947 = 15,83... (km/uur)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De vergelijking   × (1,9 - 0,9 ) 1,008 × × 15,83... = 14,89...  42,195  78 moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft G = 2 75,1...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( 75,1... = 0,9634... , dus) Wennemars had minstens 3,7(%) moeten 78 afvallen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "  0,06 G\n15 2 - 4\nOpmerking\nAls een kandidaat met de niet-afgeronde waarden van de tijden rekent,\nhiervoor geen scorepunten in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": null
+}

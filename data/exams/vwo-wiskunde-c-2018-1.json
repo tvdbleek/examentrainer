@@ -1,0 +1,1000 @@
+{
+  "id": "vwo-wiskunde-c-2018-1",
+  "subject": "Wiskunde C",
+  "year": 2018,
+  "period": 1,
+  "title": "VWO Wiskunde C 2018 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 0.6,
+  "max_points": 78,
+  "source_url": "https://www.examenblad.nl/2018/vwo/vakken/exacte-vakken/wiskunde-c-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-c-2018-1-q01",
+      "exam_id": "vwo-wiskunde-c-2018-1",
+      "question_number": 1,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Zuur-base & pH"
+      ],
+      "group_title": "Windenergie",
+      "intro_text": "In een krant stond eind 2013 bij een artikel over de toekomst van\nwindenergie de onderstaande figuur. In de figuur wordt de kostprijs voor\nhet produceren van windenergie vergeleken met de kosten voor het\nproduceren van energie in een traditionele kolencentrale (de marktprijs).\nfiguur\n20 Legenda:\nkostprijs windenergie\nen marktprijs wind op zee\n18 wind op land\nin cent per kWh\nmarktprijs\n16\nkz\n14\n12\n10\nkl\n8\n6\nkm\n4\n2\n0\n1-1-’09 1-1-’11 1-1-’13 1-1-’15 1-1-’17 1-1-’19 1-1-’21\nDe grafieken zijn gebaseerd op een model van de werkelijkheid. Met\nbehulp van dit model is het mogelijk om op ieder willekeurig tijdstip de\nkostprijs van energie uit te rekenen.\nDe formule voor de marktprijs k m luidt:\nk = 0,28 ×+ t 4,3\nm\nDe formule voor de kostprijs van windenergie lk van windmolens op land\nluidt:\nlk =- 0,31 ×+ t 10,0\nVoor beide formules geldt: k is de prijs in cent per kWh (kilowattuur) en t\nis de tijd in jaren met t = 0 op 1 januari 2009.\nWe nemen in deze opgave aan dat de prijzen zich ook na 2020 volgens\ndeze lineaire verbanden blijven ontwikkelen.\nDoor de duurdere windmolens op zee is de kostprijs van windenergie van\ndie windmolens op dit moment nog steeds hoger dan die van windmolens\nop land. Maar door de voortdurende innovaties gaat dat veranderen.",
+      "question_text": "Stel met behulp van de figuur een formule op voor de kostprijs zk van\nwindenergie van windmolens op zee en bereken daarmee in welk jaar de\nwindenergie van land en die van zee evenveel kosten.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het aflezen van twee punten, bijvoorbeeld (0,18) en (12,8)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "= − 0,83...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De formule zk = − 0,83... ⋅+ t 18",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe de vergelijking 0,83... − ⋅+ t 18 = − 0,31 ⋅+ t 10,0 opgelost kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oplossing t = 15,2… dus (in het jaar) 2024",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "De richtingscoëfficiënt is 8 18 −\n12 − 0\nOpmerkingen\n− Als in de formule van kz als richtingscoëfficiënt –0,83 gebruikt wordt,\nhiervoor geen scorepunten in mindering brengen.\n− Als op basis van andere gekozen punten een andere richtingscoëfficiënt\nberekend wordt met een waarde in het interval [–0,86; –0,8] hiervoor\ngeen scorepunten in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2018-1-q02",
+      "exam_id": "vwo-wiskunde-c-2018-1",
+      "question_number": 2,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Tabel"
+      ],
+      "group_title": "Windenergie",
+      "intro_text": "Rond 2011 was de kostprijs van windenergie van windmolens op land nog\ntweemaal zo hoog als de marktprijs.",
+      "question_text": "Bereken in welk jaar de marktprijs tweemaal zo hoog zal zijn als de\nkostprijs van windenergie van windmolens op land.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er moet gelden k m = 2 ⋅ k l",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus 0,28 ⋅+ t 4,3 = 2( 0,31 − ⋅+ t 10,0)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking opgelost kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oplossing t = 17,4… dus (in het jaar) 2026",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Het maken van een tabel met daarin minstens twee waarden van k m\nhorend bij jaren na 2021 1\n- Het aan die tabel toevoegen van een kolom met minstens twee waarden\nvan 2 ⋅ lk 1\n- Constateren dat op 1 januari 2026 de waarde van k minder dan m\ntweemaal zo groot was als de waarde van lk en dat op 1 januari 2027 de\nwaarde van k meer dan tweemaal zo groot was als de waarde van m lk 1\n- Het antwoord: (in het jaar) 2026 (1p)\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2018-1-q03",
+      "exam_id": "vwo-wiskunde-c-2018-1",
+      "question_number": 3,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Windenergie",
+      "intro_text": "In de provincie Flevoland staan veel windmolens en er zijn daar veel\nhuishoudens die voorzien worden van windenergie van windmolens op\nland. Er wordt in deze provincie daarom vaak gebruikgemaakt van de\ngemiddelde prijs van windenergie en 'traditionele' energie, dus het\ngemiddelde van lk en k m . Voor deze gemiddelde prijs k kan een formule\ng\nworden opgesteld van de vorm k = at + b .\ng",
+      "question_text": "Bereken de waarden van a en b in twee decimalen nauwkeurig.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "k = 1 2 ( k + k )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "k = 1 2 ( 0,31 − ⋅+ t 10,0 + 0,28 ⋅+ t 4,3)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "k g = − 0,02 ⋅+ t 7,15 (dus a = –0,02 en b = 7,15)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "g l m\ng",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2018-1-q04",
+      "exam_id": "vwo-wiskunde-c-2018-1",
+      "question_number": 4,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Windenergie",
+      "intro_text": "In 2013 werd door alle windmolens op zee in totaal gemiddeld\n228 000 kWh per uur opgewekt. De windmolens zijn per dag maar\ngemiddeld 5 uur in bedrijf.\nNeem aan dat een huishouden in Nederland jaarlijks ongeveer 3500 kWh\nverbruikt.",
+      "question_text": "Bereken hoeveel huishoudens in Nederland er geheel 2013 van energie\nkonden worden voorzien met energie van windmolens op zee. Rond je\nantwoord af op honderdtallen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "In 2013 wordt 228 000 365 5 ⋅ ⋅ (kWh) opgewekt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 118 900 (huishoudens)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Het aantal huishoudens: 228 000 36 ⋅ 5 ⋅ 5\n35 0 0",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2018-1-q05",
+      "exam_id": "vwo-wiskunde-c-2018-1",
+      "question_number": 5,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Procent"
+      ],
+      "group_title": "Windenergie",
+      "intro_text": "In 2013 was de totale productie van energie door alle windmolens (op\nland en op zee) in Nederland gelijk aan 5,95 miljard kWh. Hiermee kon in\n5% van de landelijke energiebehoefte worden voorzien. Er werd toen\nvoorspeld dat tien jaar later windmolens, met een totale energieproductie\nvan 23 miljard kWh, in 15% van de landelijke energiebehoefte zouden\nvoorzien.",
+      "question_text": "Bereken met hoeveel procent de totale landelijke energiebehoefte volgens\ndeze voorspelling tussen 2013 en 2023 zou toenemen. Rond je antwoord\naf op gehele procenten.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "In 2013 was de totale energiebehoefte 5,95 119 (miljard kWh)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In 2023 is de totale energiebehoefte 23 153,3... (miljard kWh)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "⋅",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (met) 29(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "0,05 =\n0,15 =\nDe procentuele toename bedraagt 153,3... 119 100% −\n119\nVraag Antwoord Scores\nFrancis Bacon",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2018-1-q06",
+      "exam_id": "vwo-wiskunde-c-2018-1",
+      "question_number": 6,
+      "subject": "Wiskunde C",
+      "topic": "Vorm & Ruimte (Perspectief & Symmetrie)",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Perspectief"
+      ],
+      "group_title": "Francis Bacon",
+      "intro_text": "Op de foto zie je een schilderij van Francis foto\nBacon. Deze foto staat ook vergroot op de\nuitwerkbijlage. Een man bevindt zich voor een\nruimte met donkere wanden. Het plafond en\nde vloer zijn in iets lichtere kleuren afgebeeld.\nAls je aanneemt dat deze ruimte balkvormig is,\nkun je zien dat de kunstenaar deze ruimte niet\nprecies volgens de regels van het perspectief\nheeft getekend.",
+      "question_text": "Leg met behulp van de foto op de\nuitwerkbijlage uit hoe je dit kunt zien.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2018-1/fig-p04-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2018-1/worksheet-q06.png",
+      "rubric": [
+        {
+          "criterion": "Het tekenen van het verdwijnpunt van de linker- en rechterkant van het plafond en het verdwijnpunt van de linker- en rechterkant van de vloer",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De constatering dat het hier om twee verschillende verdwijnpunten gaat (bij een balk zou dit volgens de regels van het perspectief één en hetzelfde verdwijnpunt moeten zijn omdat het om evenwijdige lijnen gaat)",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een uitleg als:\nOpmerking\nVoor het tweede antwoordelement uitsluitend 0 of 2 scorepunten toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2018-1-q07",
+      "exam_id": "vwo-wiskunde-c-2018-1",
+      "question_number": 7,
+      "subject": "Wiskunde C",
+      "topic": "Vorm & Ruimte (Perspectief & Symmetrie)",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Perspectief"
+      ],
+      "group_title": "Francis Bacon",
+      "intro_text": "Op de uitwerkbijlage zie je het begin van een juiste perspectieftekening\nvan een model van de balkvormige ruimte op het schilderij. Alleen de\nachterwand en de vloer zijn aangegeven.",
+      "question_text": "Maak deze perspectieftekening correct af.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2018-1/worksheet-q07.png",
+      "rubric": [
+        {
+          "criterion": "Het verlengen van de linker- en rechterkant van de vloer en het tekenen van het verdwijnpunt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Met behulp van dit verdwijnpunt de linker- en rechterkant van het plafond tekenen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De tekening afmaken",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2018-1-q08",
+      "exam_id": "vwo-wiskunde-c-2018-1",
+      "question_number": 8,
+      "subject": "Wiskunde C",
+      "topic": "Vorm & Ruimte (Perspectief & Symmetrie)",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Lijnen tekenen",
+        "Tekenen & Construeren"
+      ],
+      "group_title": "Francis Bacon",
+      "intro_text": "De man op het schilderij staat voor de balkvormige figuur\nruimte. Stel dat het Bacons bedoeling was om de man\nmidden voor de balkvormige ruimte te plaatsen op een bovenaanzicht\nafstand die de helft is van de diepte van de ruimte. In A B\nde figuur zie je een bovenaanzicht van de balkvormige\nruimte waarin een punt P is getekend. De afstand van\nP tot de voorkant van de ruimte is de helft van de\ndiepte van deze ruimte, dus MP = 0,5 × AC .",
+      "question_text": "Teken dit punt P in de perspectieftekening op de\nC M D\nuitwerkbijlage.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2018-1/fig-p04-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2018-1/worksheet-q08.png",
+      "rubric": [
+        {
+          "criterion": "De diagonalen AD en BC tekenen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De middens van AC en BD aangeven",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Lijnen tekenen vanuit deze middens door punt M",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Met behulp van deze lijnen en het verlengde AC en BD punt P tekenen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\nVoorbeeld van een juiste tekening\nVraag Antwoord Scores\nVermenigvuldigen op de handen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2018-1-q09",
+      "exam_id": "vwo-wiskunde-c-2018-1",
+      "question_number": 9,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [],
+      "group_title": "Vermenigvuldigen op de handen",
+      "intro_text": "In Rusland en Polen gebruikten boeren vroeger soms hun handen om\ntwee getallen tussen 5 en 10 met elkaar te vermenigvuldigen.\nDe methode werkt als volgt: figuur\nJe wilt bijvoorbeeld 8 maal 9 uitrekenen.\n- Steek aan beide handen vijf vingers\nop;\n- 8 - 5 = 3 , buig aan de ene hand\ndrie vingers om: zie de figuur;\n- 9 - 5 = 4 , buig aan de andere hand\nvier vingers om;\n- tel de omgebogen vingers op en\nvermenigvuldig het antwoord met 10, dus (3 + 4) 10 × = 70 ;\n- vermenigvuldig de opgestoken vingers, 2 op de ene hand en 1 op de\nandere hand, met elkaar: 2 1 ×= 2 ;\n- tel nu de antwoorden van de vorige twee stappen bij elkaar op:\n70 + 2 = 72 .\nBij deze methode hoef je alleen maar de tafels van vermenigvuldiging van\nde getallen van 1 tot en met 5 en van 10 uit het hoofd te kennen.",
+      "question_text": "Ga na of deze methode ook het goede antwoord oplevert bij de\nvermenigvuldiging 5 maal 5.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2018-1/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er moeten aan beide handen 0 vingers omgebogen worden; de som van de omgebogen vingers maal 10 geeft 0 10 ⋅ = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er zijn 5 opgestoken vingers aan de ene hand en 5 aan de andere, dit geeft 5 5 ⋅= 25",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord is 0 + 25 = 25 (dus de methode levert het goede antwoord)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2018-1-q10",
+      "exam_id": "vwo-wiskunde-c-2018-1",
+      "question_number": 10,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Geldig"
+      ],
+      "group_title": "Vermenigvuldigen op de handen",
+      "intro_text": "De methode is geldig voor alle gehele getallen tussen 5 en 10. Om dit aan\nte tonen noemen we de getallen die we met elkaar willen\nvermenigvuldigen x en y. Het aantal omgebogen vingers op de linkerhand\nis nu x - 5 . In het voorbeeld van de figuur: 8 - 5 = 3 . Omdat het aantal\nomgebogen en opgestoken vingers op één hand samen 5 is, is het aantal\nopgestoken vingers op de linkerhand in het voorbeeld\n5 - (8 - 5) = 5 - 3 = 2 .",
+      "question_text": "Leg, zonder getallenvoorbeelden te gebruiken, uit waarom als er x - 5\nvingers aan de linkerhand omgebogen zijn het aantal opgestoken vingers\nop deze hand gelijk is aan 10 - x .",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het aantal opgestoken vingers is '5 – het aantal omgebogen vingers'",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het aantal omgebogen vingers is x – 5 (dus het aantal opgestoken vingers is 5 – (x – 5))",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "5 − ( x − 5) = 5 − x + 5 = 10 − x",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Het aantal omgebogen vingers is x – 5 (1p)\n- Het aantal omgebogen vingers en het aantal opgestoken vingers zijn\nsamen 5 1\n- Het aantal opgestoken vingers is 5 − ( x − 5) = 5 − x + 5 = 10 − x (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2018-1-q11",
+      "exam_id": "vwo-wiskunde-c-2018-1",
+      "question_number": 11,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Vermenigvuldigen op de handen",
+      "intro_text": "Op dezelfde manier is het aantal opgestoken vingers op de rechterhand\ngelijk aan 10 - y .\nUit deze methode van vermenigvuldigen op de handen volgt dat een\nuitkomst op de volgende manier berekend kan worden:\nomgebogen vingers × 10 + opgestoken vingers ene hand × opgestoken\nvingers andere hand\nOftewel: ( x - + 5 y - 5) 10 × + (10 - x )(10 - y ) .",
+      "question_text": "Werk de haakjes weg en laat door verder herleiden zien dat dit gelijk is\naan x y × .",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "( x −+ 5 y − 5) 10 ⋅ = ( x + y − 10) 10 ⋅",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( x + y − 10) 10 ⋅ = 10 x + 10 y − 100",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(10 − x )(10 − y ) = 100 10 − x − 10 y + x y ⋅",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "10 x + 10 y − 100 100 10 + − x − 10 y + x y ⋅ = x y ⋅",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores\nGrauwe ganzen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2018-1-q12",
+      "exam_id": "vwo-wiskunde-c-2018-1",
+      "question_number": 12,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Berekenen"
+      ],
+      "group_title": "Grauwe ganzen",
+      "intro_text": "Grauwe ganzen eten gras en kunnen daardoor schade aan weilanden\nveroorzaken. Om die reden wordt er veel onderzoek gedaan naar de\ntoename van het aantal grauwe ganzen in Nederland en de\nmogelijkheden om die toename te beperken.\nfiguur\n10 000\naantal\nbroedparen\n1000\n100\n10\n1970 1980 1990 2000\njaar\nIn de figuur, die ook op de uitwerkbijlage staat, is het aantal broedparen\nvan de grauwe gans in Nederland weergegeven voor de jaren 1971 tot en\nmet 1998. Je ziet dat het aantal broedparen snel gegroeid is in deze\nperiode. De verticale as in de figuur heeft een logaritmische\nschaalverdeling. Het derde punt van de grafiek, horend bij het jaar 1973,\nligt tussen 10 en 100.",
+      "question_text": "Bereken met behulp van de figuur het aantal broedparen in 1973.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2018-1/fig-p06-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2018-1/worksheet-q12.png",
+      "rubric": [
+        {
+          "criterion": "Het punt ligt (ongeveer) halverwege 10 en 100",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De waarde van dit punt is 101,5 (of een andere waarde in het interval [101,45; 101,55])",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het aantal broedparen is 32",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls bij het aflezen geen gebruik gemaakt wordt van het logaritmische-\nschaalaspect en dit tot een antwoord als 55 leidt, hiervoor geen\nscorepunten toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2018-1-q13",
+      "exam_id": "vwo-wiskunde-c-2018-1",
+      "question_number": 13,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Grafiek",
+        "Exponentieel",
+        "Groeifactor"
+      ],
+      "group_title": "Grauwe ganzen",
+      "intro_text": "Voor de periode 1983-1998 kan de grafiek benaderd worden met een\nrechte lijn. Omdat de verticale as een logaritmische schaalverdeling heeft,\nbetekent dit dat het aantal broedparen in die periode in werkelijkheid bij\nbenadering exponentieel groeide. Het aantal broedparen van de grauwe\ngans nam toe van 220 broedparen in 1983 tot 5000 in 1998. Na 1998 nam\nhet aantal verder toe: in 2012 waren er 83 000 broedparen. We vragen\nons af of de exponentiële groei in de periode 1983-1998 zich na 1998 op\ndezelfde wijze voortgezet heeft.",
+      "question_text": "Onderzoek of het aantal van 83 000 in 2012 past bij een gelijkblijvende\nexponentiële groei.\nIn het vervolg van de opgave gaat het niet meer over alleen de\nbroedparen van de grauwe gans, maar over alle grauwe ganzen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De groeifactor voor de eerste periode is 5000",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft een groeifactor van   ( = 1,23... ) per jaar",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het aantal in 2012 is dan 5000 1,23... ⋅ 14 ≈ 92000",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het berekende aantal van 2012 vergelijken met het waargenomen aantal 83 000 en een passende conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "220\n1\n 5000  15\n 220 \nof\n- De groeifactor voor de eerste periode is 5000 (1p)\n220\n1\n 5000  15\n- Dit geeft een groeifactor van   ( = 1,23... ) per jaar (1p)\n 220 \n1\n 83000  14\n- De groeifactor voor de tweede periode is   ( 1,22...) = per jaar (1p)\n 5000 \n- Een passende conclusie (1p)\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2018-1-q14",
+      "exam_id": "vwo-wiskunde-c-2018-1",
+      "question_number": 14,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Grauwe ganzen",
+      "intro_text": "Onderzoekers hebben een aantal jaren geleden een model gemaakt om\nde kosten van de schade te berekenen die door grauwe ganzen wordt\nveroorzaakt. Ze zijn hierbij uitgegaan van het aantal van 190 000 grauwe\nganzen in de zomer van 2009: de zomerganzen.\nIn de winter zijn er in Nederland twee soorten grauwe ganzen. Van de\nzomerganzen blijft 85% ook in de winter erna. Daar komen de grauwe\nganzen bij die alleen in de winter in Nederland verblijven: de\nwinterganzen.\nHet aantal zomerganzen groeit volgens dit model met 19% per jaar en het\naantal winterganzen met 4% per jaar. In de winter van 2009/2010 waren\ner 301 800 winterganzen.\nDe totale schade in de winter van 2009/2010 bedroeg € 2 690 000. We\nnemen aan dat de schade in een winter recht evenredig is met het totale\naantal grauwe ganzen in die winter.",
+      "question_text": "Bereken het totale schadebedrag in de winter van 2017/2018 volgens dit\nmodel. Rond je antwoord af op duizenden euro's.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "In de winter van 2009/2010 zijn er 0,85 190000 ⋅ = 161500 zomerganzen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In de winter van 2017/2018 zijn er 161500 1,19 ⋅ 8 = 649453 (of 649 454) zomerganzen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In de winter van 2017/2018 zijn er 301800 1,04 ⋅ 8 = 413034 winterganzen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In de winter van 2009/2010 zijn er in totaal ( 161500 + 301800 = ) 463 300 ganzen en in de winter van 2017/2018 zijn er in totaal ( 649 453 + 413 034 = ) 1062 487 ganzen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De schade in de winter van 2017/2018 is  1062487 2690000   ⋅ ≈  6169000 (euro)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": " 463300 ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2018-1-q15",
+      "exam_id": "vwo-wiskunde-c-2018-1",
+      "question_number": 15,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Grauwe ganzen",
+      "intro_text": "In verband met de hoge kosten van de schade werden met ingang van het\njaar 2013 maatregelen getroffen om het aantal grauwe ganzen te\nbeperken, vooral de zomerganzen. Door deze maatregelen nam ná 2013\nhet aantal zomerganzen met 14% per jaar af. Het streven was om het\naantal zomerganzen terug te brengen tot 100 000.",
+      "question_text": "Bereken in de zomer van welk jaar er voor het eerst minder dan 100 000\nzomerganzen zullen zijn.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "In 2013 waren er 190000 1,19 ⋅ 4 = 381014 zomerganzen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het aantal zomerganzen kan berekend worden met N = 381014 0,86t ⋅ met t = 0 in 2013 (t in jaren)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe de vergelijking 381014 0,86 ⋅ t = 100000 opgelost kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "t = 8,8... , dus (voor het eerst minder dan 100 000) in (de zomer van) 2022",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores\nHet Cyrillische alfabet",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2018-1-q16",
+      "exam_id": "vwo-wiskunde-c-2018-1",
+      "question_number": 16,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [],
+      "group_title": "Het Cyrillische alfabet",
+      "intro_text": "Het Cyrillische alfabet is het alfabet van diverse Oost-Europese landen.\nHet wordt onder andere gebruikt in Servië, Bulgarije en Rusland.\nHoewel er officieel maar één Cyrillisch alfabet is, hebben deze drie landen\nelk hun eigen variant. Er geldt:\n- In deze drie landen samen worden 39 verschillende letters gebruikt.\n- Van deze 39 letters komen er 24 voor in alle drie de landen.\n- Er zijn 3 letters die alleen in Rusland voorkomen.\n- Het Bulgaarse alfabet heeft 30 letters.\n- Alle letters in het Bulgaarse alfabet komen ook voor in het Russische\nalfabet.\n- Het Servische alfabet heeft 6 unieke letters, die dus niet in het\nRussische of Bulgaarse alfabet voorkomen.",
+      "question_text": "Onderzoek hoeveel letters het Servische alfabet heeft.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2018-1/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een Venn-diagram met 24 (letters) in de doorsnede van Rusland-Servië- Bulgarije en 3 (letters) in Rusland buiten Servië en buiten Bulgarije",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "0 (letters) in Bulgarije buiten Rusland en buiten Servië en 0 (letters) in de doorsnede van Bulgarije en Servië buiten Rusland",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "6 (letters) in de doorsnede van Bulgarije en Rusland buiten Servië en 6 (unieke letters) in Servië dus buiten Rusland en buiten Bulgarije",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "0 (letters) in Servië en Rusland buiten Bulgarije dus in totaal in Servië: 6 + 0 + 24 + 0 = 30",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\nof\n- Er moeten nog 39 – 24 = 15 letters verdeeld worden en daarvan zijn er 3\nletters uniek voor Rusland dus blijven er nog 15 – 3 = 12 letters over 1\n- Omdat Bulgarije 30 letters heeft en er 24 in alle drie de landen\nvoorkomen, zijn er nog 30 – 24 = 6 letters van Bulgarije over die niet in\nalle drie zitten en die 6 letters zitten ook in Rusland en dus niet in\nServië 1\n- Dan zijn er nog 12 – 6 = 6 letters die niet in Bulgarije zitten maar wel in\nServië en dat moeten dan precies de 6 letters zijn die uitsluitend in\nServië (dus niet in Bulgarije en ook niet in Rusland) zitten 1\n- Dus zitten er 0 letters in Servië en Rusland zonder Bulgarije dus in\ntotaal in Servië: 6 + 0 + 24 + 0 = 30 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2018-1-q17",
+      "exam_id": "vwo-wiskunde-c-2018-1",
+      "question_number": 17,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "Het Cyrillische alfabet",
+      "intro_text": "Net als ons eigen alfabet (het Latijnse alfabet) is ook het Russische\nalfabet afgeleid van het Griekse alfabet. Het is dan ook niet verwonderlijk\ndat er veel letters zijn die in meerdere alfabetten voorkomen. In\nonderstaande figuur zijn alle letters uit het Latijnse, Griekse en Russische\nalfabet weergegeven in een Venn-diagram.\nfiguur\nMet behulp van logische symbolen kunnen we beschrijven in welke\nalfabetten de letters voorkomen. We gebruiken daarvoor de volgende\nafkortingen:\n- G: de letter komt voor in het Griekse alfabet.\n- R: de letter komt voor in het Russische alfabet.\n- L: de letter komt voor in het Latijnse alfabet.\n- A: de letter komt voor in alle drie de alfabetten.\nDe letter  behoort tot de letters waarvoor geldt: R  G\nVoor een aantal letters geldt: G  L  A",
+      "question_text": "Geef aan voor welke letters dit geldt. Licht je antwoord toe.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 3,
+      "difficulty_category": "makkelijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het gaat om de letters die in het Griekse én Latijnse alfabet zitten, maar niet in alle alfabetten voorkomen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dat zijn de letters N, Z en I",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2018-1-q18",
+      "exam_id": "vwo-wiskunde-c-2018-1",
+      "question_number": 18,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Argumentatie & Redeneren",
+        "Bewering"
+      ],
+      "group_title": "Het Cyrillische alfabet",
+      "intro_text": "Iemand schrijft de volgende bewering op: ( R  G  A )  L",
+      "question_text": "Vertaal deze logische symbolen naar een Nederlandse zin en onderzoek\nof de bewering waar is.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De implicatiepijl vertalen naar een 'als…. dan-redenering’",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een zin als 'Als een letter in het Russische en het Griekse alfabet voorkomt, en niet in alle alfabetten voorkomt, dan komt die letter voor in het Latijnse alfabet'",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Toelichten (bijvoorbeeld met een tegenvoorbeeld) dat deze bewering niet waar is",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores\nToren van achtvlakken",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2018-1-q19",
+      "exam_id": "vwo-wiskunde-c-2018-1",
+      "question_number": 19,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Ruimtemeetkunde & Vectoren"
+      ],
+      "group_title": "Toren van achtvlakken",
+      "intro_text": "Op de afbeelding zie je een kunstwerk van afbeelding\nElt de Boer: een toren van regelmatige\nachtvlakken op een voet. Het bovenste deel\nvan de voet is de helft van een regelmatig\nachtvlak met daaronder een kubus waarvan de\nribbe dezelfde lengte heeft als die van het\nhalve achtvlak. Daarboven zie je negen hele\nachtvlakken die naar boven toe steeds kleiner\nworden.\nEen regelmatig achtvlak, zie de figuur, heeft figuur\n12 ribben die allemaal even lang zijn. De ribbe\nvan de voet is 20 cm en die van het bovenste\nribbe\nachtvlak is 4 cm.\nDe achtvlakken worden naar boven toe steeds hoogte\nkleiner. De kunstenaar kan ervoor kiezen de\nribbe van de achtvlakken steeds met een vaste\nfactor r te vermenigvuldigen. Afgerond op twee\ndecimalen geldt dan:\nr = 0,84",
+      "question_text": "Bereken de waarde van r in drie decimalen nauwkeurig.\nDe kunstenaar had er ook voor kunnen kiezen om de ribbe met een vaste\nlengte te laten afnemen. De lengten van de ribben van de opeenvolgende\nachtvlakken vormen dan een rij die hoort bij een lineair verband. Deze rij\nkan benaderd worden met de directe formule:\nu = 20 1,78 - n\nn\nHierin is n het nummer van het achtvlak. In de formule is u de lengte in\nn\ncm van de ribbe van het n-de achtvlak. Bij n = 0 hoort de lengte van de\nribbe van de voet.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2018-1/fig-p10-02.png",
+        "/exam-assets/vwo-wiskunde-c-2018-1/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vergrotingsfactor van het bovenste achtvlak ten opzichte van het onderste is 4",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "r =  ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 0,836",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "20\n1\n 4  9\n 20 ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2018-1-q20",
+      "exam_id": "vwo-wiskunde-c-2018-1",
+      "question_number": 20,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Formule"
+      ],
+      "group_title": "Toren van achtvlakken",
+      "intro_text": null,
+      "question_text": "Laat zien hoe de formule u = 20 1,78 - n afgeleid kan worden uit de\nn\ngegevens.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er geldt: u = 0 20",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De lengte van de ribbe neemt in 9 gelijke stappen af van 20 (cm) tot 4 (cm)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het verschil van twee opeenvolgende waarden van de rij is 20 − 4 (cm) (of 4 − 20 ≈ 1,78 ≈− 1,78 (cm)) (dus de formule is 9 9 u n = 20 1,78 − n )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2018-1-q21",
+      "exam_id": "vwo-wiskunde-c-2018-1",
+      "question_number": 21,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Elektrische Schakeling",
+        "Formule",
+        "Tabel"
+      ],
+      "group_title": "Toren van achtvlakken",
+      "intro_text": "De twee methoden zullen in het algemeen verschillende lengtes geven\nvoor de ribben van de achtvlakken uit de serie.",
+      "question_text": "Onderzoek bij welk achtvlak uit de serie dit verschil maximaal is en geef\nook aan hoe groot dat verschil is. Rond je antwoord af op gehele\nmillimeters.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De formule u = n 20 0,84n ⋅ voor de rij bij een exponentieel verband",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Bovenstaande formule en de formule u n = 20 1,78 − n invoeren in de GR om tabellen of grafieken te maken",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het maximale verschil treedt op bij het achtvlak met n = 4 met een toelichting gebaseerd op de tabellen of grafieken",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit maximale verschil is 29 (mm)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerkingen\n− Als een kandidaat twee tabellen maakt zonder de formules in de GR in\nte vullen, hiervoor geen scorepunten in mindering brengen.\n− Als een kandidaat doorgerekend heeft met nauwkeuriger waarden dan\n0,84 en 1,78, hiervoor geen scorepunten in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2018-1-q22",
+      "exam_id": "vwo-wiskunde-c-2018-1",
+      "question_number": 22,
+      "subject": "Wiskunde C",
+      "topic": "Vorm & Ruimte (Perspectief & Symmetrie)",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Schaal"
+      ],
+      "group_title": "Toren van achtvlakken",
+      "intro_text": "In de figuur op de vorige bladzijde zie je de hoogte van een achtvlak\naangegeven. Deze hoogte is (bij benadering) gelijk aan 1,4142 maal de\nribbe. Dit gegeven kun je gebruiken bij de volgende vraag.\nOp de foto zie je de voet van het kunstwerk, met een foto\nribbe van 20 cm. In de figuur op de uitwerkbijlage is\neen begin gemaakt van een aanzicht van de voet van\nhet kunstwerk op schaal 1:4. Als kijkrichting is de\nrichting van de pijl op de foto genomen.",
+      "question_text": "Maak het aanzicht op de uitwerkbijlage af. Licht je\nwerkwijze toe.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2018-1/fig-p11-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2018-1/worksheet-q22.png",
+      "rubric": [
+        {
+          "criterion": "De hoogte van het halve achtvlak is 0,5 × 1,4142 × 20 (= 14,142) (cm)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dat is op de schaaltekening (ongeveer) (14,142 ≈) 3,5 (cm)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het tekenen van de hoogste punt op 3,5 cm boven het midden van de bovenkant van het voorvlak",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het tekenen van de rest van het aanzicht",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "4",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": null
+}

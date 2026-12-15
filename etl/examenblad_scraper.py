@@ -27,21 +27,41 @@ DEFAULT_REQUEST_DELAY = 0.25
 SUBJECT_PAGE_PATHS: Dict[Subject, str] = {
     "Natuurkunde": "exacte-vakken/natuurkunde-vwo",
     "Scheikunde": "exacte-vakken/scheikunde-vwo",
+    "Wiskunde A": "exacte-vakken/wiskunde-a-vwo",
     "Wiskunde B": "exacte-vakken/wiskunde-b-vwo",
+    "Wiskunde C": "exacte-vakken/wiskunde-c-vwo",
     "Wiskunde D": "exacte-vakken/wiskunde-d-vwo",
     "Biologie": "exacte-vakken/biologie-vwo",
+    "Economie": "maatschappijvakken/economie-vwo",
+    "Bedrijfseconomie": "maatschappijvakken/bedrijfseconomie-vwo",
+    "Geschiedenis": "maatschappijvakken/geschiedenis-vwo",
+    "Aardrijkskunde": "maatschappijvakken/aardrijkskunde-vwo",
+    "Maatschappijwetenschappen": "maatschappijvakken/maatschappij-wetenschappen-vwo",
+    "Filosofie": "maatschappijvakken/filosofie-vwo",
     "Nederlands": "talen/nederlands-vwo",
     "Engels": "talen/engels-vwo",
+    "Duits": "talen/duits-vwo",
+    "Frans": "talen/frans-vwo",
     "BSM": "kunstvakken-lo/bewegen-sport-maatschappij-vwo",
 }
 
 CSE_SUBJECTS: List[Subject] = [
     "Natuurkunde",
     "Scheikunde",
+    "Wiskunde A",
     "Wiskunde B",
+    "Wiskunde C",
     "Biologie",
+    "Economie",
+    "Bedrijfseconomie",
+    "Geschiedenis",
+    "Aardrijkskunde",
+    "Maatschappijwetenschappen",
+    "Filosofie",
     "Nederlands",
     "Engels",
+    "Duits",
+    "Frans",
 ]
 
 NON_CSE_SUBJECTS: List[Subject] = [
@@ -56,11 +76,21 @@ BSM_EXAMENPROGRAMMA_URL = (
 _ARCHIVE_SUBJECT_LABELS: Dict[Subject, str] = {
     "Natuurkunde": "natuurkunde vwo",
     "Scheikunde": "scheikunde vwo",
+    "Wiskunde A": "wiskunde a vwo",
     "Wiskunde B": "wiskunde b vwo",
+    "Wiskunde C": "wiskunde c vwo",
     "Wiskunde D": "wiskunde d vwo",
     "Biologie": "biologie vwo",
+    "Economie": "economie vwo",
+    "Bedrijfseconomie": "bedrijfseconomie vwo",
+    "Geschiedenis": "geschiedenis vwo",
+    "Aardrijkskunde": "aardrijkskunde vwo",
+    "Maatschappijwetenschappen": "maatschappijwetenschappen vwo",
+    "Filosofie": "filosofie vwo",
     "Nederlands": "nederlands vwo",
     "Engels": "engels vwo",
+    "Duits": "duits vwo",
+    "Frans": "frans vwo",
     "BSM": "bewegen, sport en maatschappij vwo",
 }
 
@@ -848,7 +878,7 @@ def fetch_best_bundles_for_all_cse_subjects(
         subj_diag: List[str] = []
         chosen: Optional[ExamDocumentBundle] = None
 
-        if subject in ("Nederlands", "Engels"):
+        if subject in ("Nederlands", "Engels", "Duits", "Frans"):
             best_score = -1
             for year in years:
                 for period in (1, 2):

@@ -1,0 +1,963 @@
+{
+  "id": "vwo-wiskunde-c-2019-2",
+  "subject": "Wiskunde C",
+  "year": 2019,
+  "period": 2,
+  "title": "VWO Wiskunde C 2019 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 1.5,
+  "max_points": 76,
+  "source_url": "https://www.examenblad.nl/2019/vwo/vakken/exacte-vakken/wiskunde-c-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-c-2019-2-q01",
+      "exam_id": "vwo-wiskunde-c-2019-2",
+      "question_number": 1,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Berekenen",
+        "Optica & Golven"
+      ],
+      "group_title": "De piano",
+      "intro_text": "figuur 1\n1 2 3 4 5 1 2 3 4 5\nC D E F G A B C D E F G A B C\nIn figuur 1 staat een gedeelte van het toetsenbord van een piano\nafgebeeld. De witte en de zwarte toetsen stellen allemaal verschillende\ntonen voor. Op de witte toetsen staat ook de naam van de bijbehorende\ntoon. Voor tonen die bij de zwarte toetsen horen, bestaan meerdere\nnamen. In figuur 1 zijn ze daarom genummerd.\nAls je een toets aanslaat op de piano, dan zorgt dat ervoor dat er een\nsnaar gaat trillen. De snelheid van die trilling bepaalt de toon die je hoort.\nDe snelheid waarmee een snaar trilt, noemen we de frequentie. De\nfrequentie is het aantal trillingen per seconde en heeft Hertz (Hz) als\neenheid.\nBijvoorbeeld: de linker toon F in figuur 1 heeft een frequentie van 352 Hz.\nDat betekent dus dat de snaar die deze toon F voortbrengt 352 keer per\nseconde trilt.\nBij de linker toon A in figuur 1 hoort een frequentie van 440 Hz.",
+      "question_text": "Bereken hoeveel seconden één trilling die bij deze toon A hoort, duurt.\nGeef je antwoord in vier decimalen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2019-2/fig-p02-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De snaar trilt 440 keer per seconde",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De duur van één trilling is 440 (seconde) 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 0,0023 (seconde)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2019-2-q02",
+      "exam_id": "vwo-wiskunde-c-2019-2",
+      "question_number": 2,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen",
+        "Optica & Golven"
+      ],
+      "group_title": "De piano",
+      "intro_text": "Als de frequentie van een toon twee keer zo groot is als die van een\nandere toon, dan vormen deze twee tonen samen een octaaf. Dus: de\ntoon A met een frequentie van 440 Hz en een toon met een frequentie van\n880 Hz vormen samen een octaaf van A. Deze tonen krijgen dezelfde\nnaam, dus ook de toon met een frequentie van 880 Hz noemen we A: dat\nis de rechter A in figuur 1.\nOp de meeste moderne piano’s is de laagste toon een A met een\nfrequentie van 27,5 Hz. De hoogste A heeft een frequentie van 3520 Hz.",
+      "question_text": "Bereken hoeveel octaven van A zo’n piano omvat.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het inzicht dat er steeds verdubbeld moet worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het geven van (een reeks of tabel met) verdubbelde waarden: (27,5;) 55; 110; 220; 440; 880; 1760; (3520)",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 7 (octaven)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- De toonhoogtes van alle A’s vormen een meetkundige rij met factor 2 (1p)\n- Er moet gelden 27,5 2 ⋅ n = 3520 (met n het aantal octaven) (1p)\n- Beschrijven hoe deze vergelijking opgelost kan worden (1p)\n- Het antwoord: 7 (octaven) (1p)\nOpmerking\nVoor het tweede antwoordelement bij het eerste antwoordalternatief mag\nvoor een niet volledig juist antwoord 1 scorepunt worden toegekend.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2019-2-q03",
+      "exam_id": "vwo-wiskunde-c-2019-2",
+      "question_number": 3,
+      "subject": "Wiskunde C",
+      "topic": "Vorm & Ruimte (Perspectief & Symmetrie)",
+      "subtopics": [
+        "Berekenen",
+        "Bewijzen & Afleiden",
+        "Elektrische Schakeling",
+        "Optica & Golven"
+      ],
+      "group_title": "De piano",
+      "intro_text": "Twee opeenvolgende C's in figuur 1 vormen samen een octaaf van C.\nVoor twee opeenvolgende C's geldt dat de frequentie van de rechter C\ntwee keer zo groot is als die van de linker C, oftewel: de verhouding van\nhun frequenties is 2 :1.\nBij het stemmen van een piano wordt ervoor gezorgd dat de verhouding\nvan de frequenties van twee opeenvolgende tonen in een serie als\nC-1-D-2-E-F-3-G-4-A-5-B-C precies gelijk is. Zie figuur 1.\nZo geldt bijvoorbeeld: frequentie toon F frequentie toon E\n=\nfrequentie toon E frequentie toon 2\nElk van deze verhoudingen is (ongeveer) 1,0595:1.",
+      "question_text": "Laat met een berekening zien dat deze verhouding juist is.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er zitten 12 stappen tussen de twee C’s",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De verhouding tussen twee opeenvolgende toetsen is dus 2 12 :1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "2 12 ≈ 1,0595",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "1\n1\nof\n- Er zitten 12 stappen tussen de twee C’s (1p)\n- Beschrijven hoe de vergelijking p 12 = 2 kan worden opgelost (1p)\n- Het antwoord: p ≈ 1,0595 (1p)\nof\n- Er zitten 12 stappen tussen de twee C’s (1p)\n- Als de verhouding 1,0595:1 klopt, dan moet gelden dat de verhouding\nvan de twee opeenvolgende C’s gelijk is aan 1,0595 12 :1 1\n- Omdat 1,0595 12 ≈ 2 is de verhouding van die twee C’s 2:1 (en dat klopt\ndus) 1\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2019-2-q04",
+      "exam_id": "vwo-wiskunde-c-2019-2",
+      "question_number": 4,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "De piano",
+      "intro_text": "In de praktijk is het werken met deze frequentieverhoudingen niet zo\nhandig. Daarom wordt meestal de zogenaamde toonafstand (TA)\ngebruikt. De eenheid van de toonafstand is cent.\n f \nEr geldt: TA = a × log  2 \n f \n1\nf\nIn deze formule is 2 de frequentieverhouding van twee tonen.\nf\n1\nDe waarde van a in de formule is zó gekozen dat de toonafstand tussen\ntwee opeenvolgende tonen precies gelijk is aan 100 cent.\nAls je uitgaat van het hierboven genoemde getal 1,0595 en daarmee a\nberekent, dan moet, afgerond op één decimaal, gelden: a = 3983,9 .",
+      "question_text": "Bereken op deze wijze de waarde van a in drie decimalen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er geldt: 100 = a ⋅ log 1,0595 ( )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking opgelost kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 3983,911",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2019-2-q05",
+      "exam_id": "vwo-wiskunde-c-2019-2",
+      "question_number": 5,
+      "subject": "Wiskunde C",
+      "topic": "Vorm & Ruimte (Perspectief & Symmetrie)",
+      "subtopics": [
+        "Berekenen",
+        "Verhouding"
+      ],
+      "group_title": "De piano",
+      "intro_text": "De toonafstand tussen twee tonen waar één toon tussen zit, is bij een\ngestemde piano 200 cent. Zitten er twee tonen tussen, dan is de\ntoonafstand 300 cent, enzovoort.\nAls je op een piano meer figuur 2\ntoetsen tegelijk aanslaat, krijg\nje een samengestelde klank.\nZo kun je een F en de rechts 1 2 3 4 5\nervan gelegen A tegelijk\naanslaan: zie figuur 2. De\nC D E F G A B C\nfrequentieverhouding van de\ntonen in deze samengestelde\nklank is volgens de\nmuziektheorie gelijk aan 5: 4 . Met deze verhouding kun je een\ntoonafstand berekenen volgens de muziektheorie. Je kunt de toonafstand\nook berekenen door uit te gaan van het idee dat bij een gestemde piano\ntussen elke twee opeenvolgende tonen 100 cent zit.\nOp een gestemde piano wijkt de toonafstand (TA) van de bovenvermelde\n(uit F en A) samengestelde klank iets af van de toonafstand die volgens\nde muziektheorie moet gelden.",
+      "question_text": "Bereken hoeveel cent deze afwijking bedraagt. Geef je antwoord als een\ngeheel getal.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2019-2/fig-p03-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De toonafstand van de samengestelde klank op een gestemde piano is 400 (cent)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Volgens de muziektheorie geldt: TA = 3983,9 log 4 ⋅  ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dat is gelijk aan 386,07... (cent)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (de afwijking is 400 − 386,07... = 13,9... dus afgerond) 14 (cent)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": " 5 \n \nOpmerking\nAls een kandidaat voor a de waarde gebruikt die in de vorige vraag\nberekend is, hiervoor geen scorepunten in mindering brengen.\nVraag Antwoord Scores\nDakopbouw",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2019-2-q06",
+      "exam_id": "vwo-wiskunde-c-2019-2",
+      "question_number": 6,
+      "subject": "Wiskunde C",
+      "topic": "Vorm & Ruimte (Perspectief & Symmetrie)",
+      "subtopics": [
+        "Berekenen",
+        "Perspectief"
+      ],
+      "group_title": "Dakopbouw",
+      "intro_text": "Een architectenbureau heeft voor volle steden een mogelijkheid bedacht\nom huizen met een plat dak uit te breiden: een dakopbouw die relatief\nweinig kost, snel te plaatsen is en gemakkelijk is aan te passen aan de\nindividuele wensen van een klant. Aan de hand van deze wensen wordt\ndoor middel van een computerprogramma voor elke klant een ontwerp\ngemaakt, uitgaande van een aantal basismodellen.\nBij een van de modellen kan een klant kiezen voor een kleine dakopbouw\ndie, als er nog ruimte is op het platte dak, later eventueel uit te breiden is.\nIn figuur 1 zie je de plattegrond van deze dakopbouw met een\nbuitenterras vóór de uitbreiding. In figuur 2 zie je de plattegrond met een\nbuitenterras ná de uitbreiding. In deze figuren staan ook oppervlaktes\nvermeld. De dakopbouw heeft overal een binnenhoogte van 2,60 meter,\nzowel voor als na de uitbreiding.\nfiguur 1 figuur 2\nslaapkamer\nslaapkamer 11 m2 slaapkamer 9 m2 8,5 m2\nterras\n16 m2 terras\n14,5 m2\ntuinkamer tuinkamer\n8,5 m2 17 m2\ndouche douche\n1,3 m2 1,3 m2\nDoor de uitbreiding veranderen de oppervlaktes van douche en trapgat\nniet.",
+      "question_text": "Bereken met hoeveel m3 de inhoud van het binnengedeelte van de\ndakopbouw toeneemt bij de uitbreiding.\nIn figuur 3 zie je een perspectieftekening van een ander basismodel. In\nfiguur 3 zie je dat de lengte van de staande balk van dit basismodel\n2,90 meter is.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2019-2/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voor de uitbreiding is de totale oppervlakte van slaapkamer en tuinkamer (11 8,5 )19,5 + = (m2) en na de uitbreiding is de totale oppervlakte van slaapkamers en tuinkamer (9 + 8,5 17 ) 34,5 + = (m2)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(De oppervlaktes van de douche en van het trapgat blijven gelijk, dus) de oppervlakte van het binnengedeelte is met (34,5 19,5 )15 − = (m2) toegenomen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De inhoud is met (15 2,6 ) 39 ⋅ = (m3) toegenomen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- De oppervlakte van de tuinkamer is (17 − 8,5 ) 8,5 = (m2) groter\ngeworden en de oppervlakte van de slaapkamers is\n(9 + 8,5 11 ) 6,5 − = (m2) groter geworden 1\n- De totale oppervlakte is dus (8,5 + 6,5 )15 = (m2) groter geworden (1p)\n- De inhoud is met (15 2,6 ) 39 ⋅ = (m3) toegenomen (1p)\nOpmerking\nAls een kandidaat in de berekening de terrassen meerekent, ten hoogste\n1 scorepunt voor deze vraag toekennen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2019-2-q07",
+      "exam_id": "vwo-wiskunde-c-2019-2",
+      "question_number": 7,
+      "subject": "Wiskunde C",
+      "topic": "Vorm & Ruimte (Perspectief & Symmetrie)",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Lijnen tekenen",
+        "Berekenen",
+        "Tekenen & Construeren"
+      ],
+      "group_title": "Dakopbouw",
+      "intro_text": "figuur 3\nVoor het in figuur 3 gekozen perspectief – waarbij de horizon horizontaal\nloopt – heeft men in het computerprogramma een denkbeeldig punt aan\nmoeten geven van waaruit het perspectief getekend moest worden.",
+      "question_text": "Bereken met behulp van de figuur op de uitwerkbijlage op welke hoogte\ndit denkbeeldige punt gekozen is. Geef je antwoord in gehele meters.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2019-2/fig-p05-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2019-2/worksheet-q07.png",
+      "rubric": [
+        {
+          "criterion": "Het tekenen van minstens één verdwijnpunt en het tekenen van de horizon",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het tekenen van een verticale lijn langs één van de grijze staanders en het meten van de lengte van de staander en de hoogte van de horizon",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Staander en horizonhoogte verhouden zich als (ongeveer) 26 : 77",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (die hoogte is 77 2,9 = 8,5... , dus afgerond) 9 (meter)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\n26 ⋅\nVoorbeeld van een tekening:\nOpmerking\nDe gemeten horizon- en dakopbouwhoogte kunnen, als gevolg van teken-\ndan wel afleesafwijkingen, redelijk variëren. Bij correctie dient daarmee\ncoulant te worden omgegaan.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2019-2-q08",
+      "exam_id": "vwo-wiskunde-c-2019-2",
+      "question_number": 8,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Lijnen tekenen",
+        "Tekenen & Construeren"
+      ],
+      "group_title": "Dakopbouw",
+      "intro_text": "De dakopbouw is dus naar wens aan te passen. Een potentiële klant wil\neen beeld krijgen hoe de dakopbouw eruit zou zien als het basismodel\nvan figuur 3 wordt uitgebreid met een piramidevormig dak. Dit\npiramidevormige dak wordt op de donkergrijze dakrand boven de kamer\ngeplaatst waardoor de hele dakopbouw anderhalf keer zo hoog wordt. De\ntop T van het piramidevormige dak komt precies boven het midden van\nhet huidige dak van de opbouw. Figuur 3 staat nogmaals op de\nuitwerkbijlage.",
+      "question_text": "Teken de top T en daarna de rest van het piramidevormige dak in de\nfiguur op de uitwerkbijlage. Licht je werkwijze toe.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2019-2/worksheet-q08.png",
+      "rubric": [
+        {
+          "criterion": "Het verdubbelen van een staander aan de voorkant, tot punt Q",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het snijpunt S van de diagonalen AC en BD van het (platte) dak tekenen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het tekenen van een lijn vanaf het verhoogde hoekpunt Q naar hoekpunt D van het (platte) dak aan de andere kant van de diagonaal",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De verticale lijn door het middelpunt S van het (platte) dak laten snijden in punt T met de lijn DQ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het voltooien van de tekening van de piramide",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\nVoorbeeld van een tekening:\nof\nVraag Antwoord Scores\n- Het snijpunt P van de diagonalen in het vloervlak tekenen (1p)\n- Het snijpunt S van de diagonalen AC en BD van het (platte) dak tekenen (1p)\n- Het lijnstuk PS tekenen (1p)\n- Top T tekenen door het lijnstuk PS naar boven te verlengen met de\nhalve lengte van PS 1\n- Het voltooien van de tekening van de piramide (1p)\nVoorbeeld van een tekening:\nOpmerking\nDe piramideribbe die niet zichtbaar is en de hulplijnen mogen als\ndoorgetrokken lijnen getekend zijn.\nVraag Antwoord Scores\nBoom van Pythagoras",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2019-2-q09",
+      "exam_id": "vwo-wiskunde-c-2019-2",
+      "question_number": 9,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [],
+      "group_title": "Boom van Pythagoras",
+      "intro_text": "Veel mensen hebben weleens de boom van Pythagoras gezien. Deze\nboom bestaat uit vierkanten en gelijkbenige rechthoekige driehoeken. In\nfiguur 1 staat het begin van zo’n boom en in figuur 2 een door (twee)\nleerlingen verder uitgewerkte tekening van die boom.\nfiguur 1\nstap 0 stap 1\nfiguur 2\nDe boom in figuur 2 begint onderaan in het midden van de lange zijde van\nhet papier met een vierkant en daarop een passende gelijkbenige\nrechthoekige driehoek. Het vierkant en de driehoek samen noemen we\nstap 0. Bij iedere volgende stap komt er op elke rechthoekszijde van de\ndriehoek steeds een vierkant met daarop weer een passende driehoek bij.\nHet vierkant past steeds precies op de rechthoekszijde. Zie ook figuur 1.\nJe kunt aantonen dat de oppervlaktes van de vierkanten in elke volgende\nstap half zo groot worden. Anders gezegd: je kunt aantonen dat, als we de\noppervlakte van een vierkant a 2 noemen, de oppervlakte van het vierkant\nin de volgende stap 1 2\n2 a is.",
+      "question_text": "Toon dit aan.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Als a de oppervlakte van een vierkant is, dan geldt: de zijde van het 2 vierkant is a",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor de erop staande gelijkbenige rechthoekige driehoek geldt x 2 + x 2 = a 2 (waarbij x de zijde is van het volgende vierkant)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt: ( 2x 2 = a 2 dus) x 2 = 1 a 2 (dus de oppervlakte halveert)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2\nof\n- De oppervlakte van een driehoek tussen twee vierkanten is een kwart\nvan de oppervlakte van het grootste vierkant 1\n- De oppervlakte van die driehoek is de helft van de oppervlakte van het\nkleinere vierkant 1\n- De oppervlakte van het kleinere vierkant is dus de helft van die van het\ngrootste vierkant 1\nof\n- Volgens de stelling van Pythagoras is de oppervlakte van het grote\nvierkant gelijk aan de som van de oppervlakten van de twee kleinere\nvierkanten 1\n- De twee kleinere vierkanten zijn even groot (1p)\n- De oppervlakte van elk van de twee kleinere vierkanten is dus de helft\nvan de oppervlakte van het grote vierkant 1\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2019-2-q10",
+      "exam_id": "vwo-wiskunde-c-2019-2",
+      "question_number": 10,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Boom van Pythagoras",
+      "intro_text": "Een gevolg hiervan is dat de lengte d van de figuur 3\ndiagonaal in het vierkant in de volgende stap\nprecies gelijk is aan de hoogte a van het\nvierkant in de vorige stap. Zie figuur 3. d\nHans wil ook een boom van Pythagoras\ntekenen en begint in het midden van de\na\nonderkant van zijn papier met een onderste\nvierkant van 10 cm bij 10 cm. Hij heeft een vel\npapier met afmetingen 420 mm bij 594 mm tot\nzijn beschikking. Hij vraagt zich af of hij wel tot en met stap 5 kan komen\nmet zijn boom. Hij zorgt ervoor dat de zijde van 594 mm de onderkant van\nzijn tekenpapier is.",
+      "question_text": "Onderzoek met een berekening of de hoogte van deze boom van\nPythagoras tot en met stap 5 op dit vel past.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2019-2/fig-p07-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het inzicht dat je de lengtes van de zijden van vierkant 0, vierkant 2 en vierkant 4 en de halve diagonaallengtes van vierkanten 1, 3 en 5 moet gebruiken",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De cumulatieve hoogtes:",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: het past (want 350 mm < 420 mm)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\nstap n 0 1 2 3 4 5\ntotale hoogte (bij stap n) 15 20 27,5 30 33,75 35\nin cm\nof\n- De hoogte van de volledige boom in figuur 2 is 7,8 (cm) (met een\nmarge van 2 mm) 1\n- De zijde van het grootste vierkant in de tekening is 2,2 (cm) (met een\nmarge van 2 mm) 1\n- In de tekening van Hans is de hoogte: 7,8 10 = 35,4... (cm) (1p)\n2,2 ⋅\n- Het antwoord: het past (want 354,… mm < 420 mm) (1p)\nof\n- Het inzicht dat je de lengtes van de zijdes van vierkant 0, vierkant 2 en\nvierkant 4 plus de diagonaallengtes van vierkanten 1, 3 en 5 moet\nsommeren 1\n- De opeenvolgende relevante lengtes: (1p)\nvierkant n 0 1 2 3 4 5\nlengte (bij vierkant n) 10 10 5 5 2,5 2,5\nin cm\n- De totale hoogte:10+10+5+5+2,5+2,5 = 35 (cm) (1p)\n- Het antwoord: het past (want 350 mm < 420 mm) (1p)\nOpmerking\nVoor het tweede antwoordelement bij het eerste antwoordalternatief mag\nvoor een niet volledig juist antwoord 1 scorepunt worden toegekend.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2019-2-q11",
+      "exam_id": "vwo-wiskunde-c-2019-2",
+      "question_number": 11,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Boom van Pythagoras",
+      "intro_text": "De lengtes van de zijden van de opeenvolgende vierkanten vormen een rij\nwaarin elk volgend getal met een vaste factor vermenigvuldigd wordt.\nFleur gaat een boom van Pythagoras tekenen. Haar tekenpapier is groot\ngenoeg voor heel veel stappen. Ze begint met een vierkant van 13 cm bij\n13 cm. Ze kan geen vierkantje tekenen met een zijde die kleiner dan\n1 mm is.",
+      "question_text": "Bereken na welke stap Fleur stopt met tekenen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vaste factor is 0,5 (of )( 0,707...) =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De rij a n + = 1 0,5 ⋅ a n met a0 = 13",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "a14 = 0,10… en a15 = 0,07…",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (Fleur stopt na het tekenen van het vierkant van) stap 14",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\n84,5\n13\nof\n84,5\n- De vaste factor is 0,5 ( )( 0,707...) = (1p)\n13\nn\n- Beschrijven hoe de vergelijking 13 ⋅ ( 0,5 ) = 0,1 (of de ongelijkheid\nn\n13 ⋅ ( 0,5 ) > 0,1 ) kan worden opgelost 1\n- De oplossing van de vergelijking: n = 14,0… (1p)\n- Het antwoord: (Fleur stopt na het tekenen van het vierkant van) stap 14 (1p)\nOpmerking\nAls een kandidaat bij het eerste antwoordalternatief a15 niet heeft berekend,\nten hoogste 2 scorepunten voor deze vraag toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2019-2-q12",
+      "exam_id": "vwo-wiskunde-c-2019-2",
+      "question_number": 12,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Exponentieel"
+      ],
+      "group_title": "Boom van Pythagoras",
+      "intro_text": "Bij het tekenen van een boom van Pythagoras wordt het aantal nieuwe\nvierkanten A bij elke volgende stap verdubbeld. Vandaar dat geldt:\nA = 2n met A = waarbij n het stapnummer is. 1\nn 0\nOm te bepalen wat het totale aantal getekende vierkantjes tot en met een\nbepaalde stap n is, kun je een somformule S gebruiken.\nn\nAls je de getallen uit de rij b , br , br , 2 br ,…, 3 br op wilt tellen, geldt de n\nb (1 - r n + 1 )\nsomformule die hoort bij een exponentieel verband: S =\nn 1 - r",
+      "question_text": "Bereken bij welke stap het totale aantal vierkantjes voor het eerst meer\ndan 2000 is.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "r = 2 en b = 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Gekeken moet worden voor welke n geldt dat > 2000",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In de bijbehorende tabel opzoeken geeft S = 9 1023 en S 10 = 2047",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: bij stap 10",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\n1(1 2 − n+ 1 )\n1 2 −\nof\n- r = 2 en b = 1 (1p)\n- Beschrijven hoe met de GR de som van de rij berekend kan worden (1p)\n- In de bijbehorende tabel opzoeken geeft S = 9 1023 en S 10 = 2047 (1p)\n- Het antwoord: bij stap 10 (1p)\nVraag Antwoord Scores\nWelke van de tien?",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2019-2-q13",
+      "exam_id": "vwo-wiskunde-c-2019-2",
+      "question_number": 13,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [],
+      "group_title": "Welke van de tien?",
+      "intro_text": "In april 2015 zette een tv-presentator uit Singapore een puzzel op het\ninternet die afkomstig was uit een toets voor basisschoolkinderen van een\nschool voor hoogbegaafde kinderen. De puzzel ging vervolgens de hele\nwereld over, want iedereen vroeg zich af hoe je hem eigenlijk op moest\nlossen.\nEen variant van die puzzel is de volgende:\nAmir en Bob hebben net Carina leren kennen en ze willen graag weten\nwanneer ze jarig is. Carina geeft ze een lijst met 10 mogelijke data:\nseptember 20 21 24\noktober 22 23\nnovember 19 21\ndecember 19 20 22\nDaarna vertelt ze aan Amir in welke maand ze jarig is en aan Bob op\nwelke dag van de maand ze jarig is. Amir zegt vervolgens: “Ik weet niet\nwanneer Carina jarig is, maar ik weet zeker dat Bob het op dit moment\nook niet weet.”\nBob reageert hierop: “Eerst wist ik inderdaad niet wanneer Carina jarig is,\nmaar dankzij Amirs opmerking weet ik het nu wel”, waarop Amir\nconcludeert: “Oh, maar dan weet ik het nu ook!”\nDeze lastige puzzel is op te lossen met behulp van logisch redeneren. We\nspreken daarvoor de volgende notaties af:\n- A (oktober) betekent ‘Carina heeft tegen Amir gezegd dat ze in de\nmaand oktober jarig is’.\n- B (22) betekent: ‘Carina heeft tegen Bob gezegd dat ze op de 22e\njarig is’.\n- C (20 december) betekent ‘Carina is jarig op 20 december’.\nVoor andere dagen en maanden gelden dan vergelijkbare notaties.\nIn deze notatie kun je bijvoorbeeld schrijven:\nC (20 september)   A (september)  B (20) ",
+      "question_text": "Vertaal bovenstaande logische uitdrukking in een gewone zin.\nVanzelfsprekend kan Amir nooit weten wanneer Carina jarig is. Voor\niedere maand zijn immers meerdere dagen mogelijk. Voor Bob ligt dat\nanders, maar toch zegt Amir zeker te weten dat Bob ook niet weet\nwanneer Carina jarig is.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2019-2/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een zin als: “Als Carina op 20 september jarig is, dan zegt ze tegen Amir",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een zin als: “Als Carina op 20 september jarig is, dan zegt ze tegen Amir\ndat ze in september jarig is en tegen Bob dat ze op de 20e jarig is” 2\nOpmerking\nVoor het antwoord op deze vraag mogen uitsluitend 0 of 2 scorepunten\nworden toegekend.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2019-2-q14",
+      "exam_id": "vwo-wiskunde-c-2019-2",
+      "question_number": 14,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Argumentatie & Redeneren"
+      ],
+      "group_title": "Welke van de tien?",
+      "intro_text": "Hieruit kun je concluderen dat Carina in november of december jarig is.",
+      "question_text": "Leg uit hoe je tot deze conclusie komt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Als Carina aan Bob had verteld dat ze op de 23e of op de 24e jarig is, dan zou Bob direct weten wanneer ze jarig is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Amir weet niet welk getal Carina tegen Bob gezegd heeft, maar weet dus wel zeker dat het niet 23 of 24 kan zijn",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Carina heeft dus niet ‘september’ of ‘oktober’ tegen Amir gezegd (en ze is dus in november of december jarig)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een voorbeeld van een goed antwoord is:\nof\n- Als Carina ‘september’ of ‘oktober’ tegen Amir gezegd zou hebben,\ndan was er (vanuit het perspectief van Amir) de mogelijkheid geweest\ndat ze tegen Bob 23 of 24 gezegd had 1\n- In elk van deze beide gevallen had Bob meteen geweten in welke\nmaand Carina jarig is 1\n- Omdat Amir zeker weet dat Bob het niet weet, moet Carina tegen Amir\neen van de maanden ‘november’ of ‘december’ gezegd hebben 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2019-2-q15",
+      "exam_id": "vwo-wiskunde-c-2019-2",
+      "question_number": 15,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Argumentatie & Redeneren"
+      ],
+      "group_title": "Welke van de tien?",
+      "intro_text": "Bob weet dus in eerste instantie niet wanneer Carina jarig is. Je kunt alle\nmogelijkheden die er voor hem zijn, weergeven in de afgesproken notatie.\nOmdat inmiddels bekend is dat Carina in november of december jarig is,\nkunnen we ons beperken tot de dagen die in november en december\nvóórkomen. Het lijstje met data ziet er nu dus als volgt uit:\nnovember 19 21\ndecember 19 20 22\nVoor elk van de dagen 19, 20, 21 en 22 kan, uitgaande van wat Carina\ntegen Bob gezegd kan hebben, een logische uitdrukking gemaakt worden.\nDoor deze vier logische uitdrukkingen te combineren met het gegeven dat\nCarina in november of december jarig is én het feit dat Bob haar\nverjaardag weet dankzij dit gegeven, kun je concluderen dat Carina niet\nop de 19e jarig is.\nEén van die logische uitdrukkingen is: B (20)  C (20 december)",
+      "question_text": "Schrijf voor de andere drie dagen die vóórkomen in de maanden\nnovember en december ook zo’n logische uitdrukking op en leg uit hoe je\naan de conclusie komt dat Carina niet op de 19e jarig is.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2019-2/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "B (19) ⇒ ( C (19 november) ∨ C (19 december) ) en B (21) ⇒ C (21 november) en B (22) ⇒ C (22 december)",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Alleen bij B (19) is er meer dan één mogelijkheid",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Uitgaande van B (19) zou Bob dus niet kunnen weten wanneer Carina jarig is, maar hij weet het wel dus kan Carina niet op de 19e jarig zijn",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nVoor het eerste antwoordelement mag voor een niet volledig juist antwoord\n1 scorepunt worden toegekend.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2019-2-q16",
+      "exam_id": "vwo-wiskunde-c-2019-2",
+      "question_number": 16,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Argumentatie & Redeneren"
+      ],
+      "group_title": "Welke van de tien?",
+      "intro_text": "We weten dus nu twee dingen:\n1 Carina is in november of in december jarig;\n2 Carina is niet op de 19e jarig.\nBlijkbaar is dit genoeg informatie voor Amir om erachter te komen\nwanneer Carina jarig is.",
+      "question_text": "Wanneer is Carina jarig? Licht je antwoord toe met een redenering.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Als Amir december doorgekregen heeft van Carina, dan kan hij het nog niet weten omdat er dan nog twee mogelijkheden (20 en 22) zijn",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Carina heeft Amir dus verteld dat ze in november jarig is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Omdat 19 november afvalt, is Carina dus jarig op 21 november",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een redenering als:\nBodemdaling",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2019-2-q17",
+      "exam_id": "vwo-wiskunde-c-2019-2",
+      "question_number": 17,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Berekenen"
+      ],
+      "group_title": "Bodemdaling",
+      "intro_text": "Bodemdaling kan ontstaan door natuurlijke processen maar ook door\nmenselijk handelen. Bij de gaswinning uit het Groningen-gasveld is er\nsprake van bodemdaling veroorzaakt door menselijk handelen. In deze\nopgave gaan we uit van de gegevens zoals die tot en met 2017 bekend\nwaren. We nemen verder aan dat ontwikkelingen die tot op dat moment\ngeconstateerd zijn, zich in de periode daarna op dezelfde wijze\nvoortzetten.\nMetingen van deze bodemdaling worden onder andere gedaan door\nzogeheten GPS-monitoring-stations, die zeer nauwkeurig posities\nbepalen. Een van deze stations staat boven op een gebouw bij het\nEemskanaal. Elk uur wordt de hoogte van de GPS-antenne (ten opzichte\nvan zeeniveau) van dit station gemeten.\nIn figuur 1 zijn alle metingen vanaf 1 januari 2015 om 0:00 uur tot en met\n31 mei 2017 om 23:00 uur weergegeven. Deze figuur is vergroot op de\nuitwerkbijlage afgebeeld.\nfiguur 1\n47,093\nhoogte 47,092\n(m) 47,091\n47,090\n47,089\n47,088\n47,087\n47,086\n47,085\n47,084\n47,083\n47,082\n47,081\n47,080\n47,079\n0\n01-01-15 29-01-15 26-02-15 26-03-15 23-04-15 21-05-15 18-06-15 16-07-15 13-08-15 10-09-15 08-10-15 05-11-15 03-12-15 31-12-15 28-01-16 25-02-16 24-03-16 21-04-16 19-05-16 16-06-16 14-07-16 11-08-16 08-09-16 06-10-16 03-11-16 01-12-16 29-12-16 26-01-17 23-02-17 23-03-17 20-04-17 18-05-17\ndatum\nHet jaar 2016 was een schrikkeljaar.",
+      "question_text": "Bereken om hoeveel metingen het in figuur 1 gaat.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2019-2/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het aantal dagen waarop gemeten is, is 365 + 366 + 31 + 28 + 31 30 + + 31 = 882",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het gevraagde aantal metingen is 882 24 ⋅ = 21168",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2019-2-q18",
+      "exam_id": "vwo-wiskunde-c-2019-2",
+      "question_number": 18,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Berekenen"
+      ],
+      "group_title": "Bodemdaling",
+      "intro_text": "In figuur 1 is ook de trendlijn van de hoogte van de GPS-antenne\nweergegeven. Zoals je kunt zien, is de eenheid op de horizontale as vier\nweken.\nAls de bodemdaling onveranderd doorgaat, zal de hoogte van de GPS-\nantenne in de toekomst lager dan 47 meter zijn.",
+      "question_text": "Bereken in welk jaar dat volgens de gegeven trendlijn voor het eerst zal\nzijn. Gebruik daarbij de figuur op de uitwerkbijlage.\nHet gebied waar sprake is van bodemdaling wordt het dalingsgebied\ngenoemd. In het midden van het dalingsgebied, nabij Ten Post, is de\nbodemdaling het grootst. Tot 2013 was de bodem daar al 32 centimeter\ngedaald. De bodemdaling is niet overal even groot. Het gebied waar de\nbodem ten minste 30 centimeter is gedaald, is bij benadering cirkelvormig.\nZie figuur 2. In figuur 3 is bovendien de dwarsdoorsnede van de bodem\ndoor het laagste punt geschetst. Rondom het laagste punt heeft deze\ndwarsdoorsnede bij benadering de vorm van de grafiek van een\nkwadratisch verband, met andere woorden de vorm van een parabool.\nfiguur 2 bodemdaling in cm figuur 3 dwarsdoorsnede bodem",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2019-2/fig-p11-01.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2019-2/worksheet-q18.png",
+      "rubric": [
+        {
+          "criterion": "Het aflezen van twee geschikte (rooster)punten, bijvoorbeeld op 01-01-15 (om 0:00 uur) was de hoogte volgens de trendlijn 47,092 (m) en op 29-12-16 (om 0:00 uur) was dat 47,083 (m)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus in 4 26 ⋅ = 104 weken een daling van 0,009 (m)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een verdere daling van 0,083 meter duurt dan 0,083 104 weken",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dat is 959,1… weken",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "959,1… weken komt overeen met 959,1... ( = )18,4... jaar, dus in 2035",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "0,009 ⋅\n52\nOpmerkingen\n− Er is bij het aflezen van de verticale coördinaat een afleesmarge van\n0,0002 toegestaan.\n− Als een kandidaat bij de berekening van de tijdsduur rekening houdt\nmet schrikkeljaren, hiervoor geen scorepunten in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2019-2-q19",
+      "exam_id": "vwo-wiskunde-c-2019-2",
+      "question_number": 19,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Formule"
+      ],
+      "group_title": "Bodemdaling",
+      "intro_text": "We nemen nu aan dat het gebied waar de bodem ten minste\n30 centimeter is gedaald cirkelvormig is. Verder nemen we aan dat de\ndwarsdoorsnede van de bodem rondom het midden van het dalingsgebied\nde vorm van een parabool heeft. De top van deze parabool komt overeen\nmet het laagste punt van het dalingsgebied.\nIn 2013 was de straal van het cirkelvormige figuur 4\ngebied gelijk aan 4 km en in het laagste\npunt was de bodem dus 32 centimeter h\ngedaald. In figuur 4 is de parabool\ngeschetst bij het model van de\ndwarsdoorsnede dat bij deze gegevens −4 O 4 x\nhoort. −24\nDe parabool bij het model voor 2013 kan −26\nbeschreven worden met een formule van de\n−28\nvorm h = ax 2 + b . Hierin is x de afstand tot\nhet midden van het dalingsgebied in −30\nkilometers en h is de daling van de bodem\n−32 −32 −32\nin centimeters.",
+      "question_text": "Bepaal de niet-afgeronde waarden van a en b.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2019-2/fig-p11-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "(De top van de parabool is het punt (0,–32), dus) b = − 32",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een ander punt op de parabool is (4,–30)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(Voor a geldt dus) de vergelijking a⋅ 4 2 − 32 = − 30",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft a = 0,125 (of a = ) 1",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "8\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2019-2-q20",
+      "exam_id": "vwo-wiskunde-c-2019-2",
+      "question_number": 20,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Bodemdaling",
+      "intro_text": "Let op: de laatste vragen van dit examen staan op de volgende pagina.\nRondom Ten Post blijft de bodem dalen. Daardoor wordt het\ndalingsgebied ook groter. Men voorspelt dat het gebied rondom Ten Post\ntot 2080 flink zal blijven dalen. Ook voor 2080 nemen we aan dat het\ngebied waar de bodem ten minste 30 centimeter is gedaald bij benadering\ncirkelvormig is. We nemen ook weer aan dat de dwarsdoorsnede van de\nbodem rondom het midden van het dalingsgebied de vorm van een\nparabool heeft waarvan de top overeenkomt met het laagste punt van het\ndalingsgebied.\nVoor 2080 wordt de parabool beschreven door de formule\nh = 0,084 x 2 - 47 . Hierin is x weer de afstand tot het midden van het\ndalingsgebied in kilometers en h is weer de daling van de bodem in\ncentimeters.\nVolgens de voorspellingen zal de oppervlakte van het gebied met een\ndaling van ten minste 30 cm in 2080 een stuk groter zijn dan in 2013.",
+      "question_text": "Bereken hoeveel keer zo groot. Geef je antwoord als geheel getal.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De oppervlakte van het gebied (in 2013) is π 4 ⋅ 2 = 50,2... (km2)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het oplossen van de vergelijking 0,084 x − 2 47 = − 30",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(In 2080 is de straal van het gebied dus) ( x = )14,2... (km)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oppervlakte van het gebied (in 2080) is π 14,2... ⋅ 2 = 635,7... (km2)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (in 2080 zal de oppervlakte 635,7... 12,6... dus 50,2... = afgerond) 13 (keer zo groot zijn als in 2013)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Het oplossen van de vergelijking 0,084 x − 2 47 = − 30 (1p)\n- (In 2080 is de straal van het gebied dus) ( x = )14,2... (km) (1p)\n- De straal van het gebied (in 2080) is 14,2... = 3,55... keer zo groot als\n4\nde straal van het gebied in 2013 1\n- De oppervlakte is dan 3,55... keer zo groot 2 (1p)\n- Het antwoord: (in 2080 zal de oppervlakte dus afgerond) 13 (keer zo\ngroot zijn als in 2013) 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2019-2-q21",
+      "exam_id": "vwo-wiskunde-c-2019-2",
+      "question_number": 21,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Argumentatie & Redeneren",
+        "Conclusie",
+        "Redenering"
+      ],
+      "group_title": "Bodemdaling",
+      "intro_text": "Als gevolg van de bodemdaling vinden er in Groningen en omgeving\naardbevingen plaats. In de tabel zie je hoe snel de aardbevingen elkaar in\nhet jaar 1993 opvolgden.\ntabel\naardbevingen in 1993 (chronologisch)\naantal dagen sinds\n63 21 7 14 40 9 44 0 13 17 27 12 18 3 59 29\nde vorige beving\nVoorbeeld: de 0 in de tabel geeft aan dat de 7e en 8e aardbeving in 1993\nop dezelfde dag plaatsvonden.\nOp basis van de tabel en de afzonderlijke lengtes van de\nkalendermaanden kunnen de volgende conclusies worden getrokken:\n- De tweede en vierde aardbeving in 1993 kunnen in één\nkalendermaand plaatsgevonden hebben.\n- De eerste aardbeving in 1993 werd voorafgegaan door minstens één\naardbevingsvrije kalendermaand.",
+      "question_text": "Geef voor beide conclusies een sluitende redenering.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2019-2/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Tussen de tweede en vierde beving zitten 7+14 = 21 dagen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus ze zouden in één (kalender)maand hebben kunnen vallen want elke (kalender)maand heeft ten minste 28 dagen (dus conclusie 1 is juist)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De maanden november en december hebben samen 61 dagen, de maanden december en januari hebben samen 62 dagen en de maanden januari en februari hebben samen 59 (of 60 dagen) (of: twee (aansluitende) (kalender)maanden hebben samen maximaal 62 dagen)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dat is minder dan 63, dus zelfs als de voorgaande aardbeving op de eerste dag van een (kalender)maand plaats zou hebben gevonden, dan nog zou de eerste aardbeving in 1993 pas twee (kalender)maanden later kunnen zijn (dus conclusie 2 is juist)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": null
+}

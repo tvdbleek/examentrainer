@@ -1,0 +1,1019 @@
+{
+  "id": "vwo-wiskunde-a-2016-2",
+  "subject": "Wiskunde A",
+  "year": 2016,
+  "period": 2,
+  "title": "VWO Wiskunde A 2016 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 0.8,
+  "max_points": 82,
+  "source_url": "https://archief28.sitearchief.nl/archives/sitearchief/20230828000000/https://www.examenblad.nl/examen/wiskunde-a-vwo/2016/vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-a-2016-2-q01",
+      "exam_id": "vwo-wiskunde-a-2016-2",
+      "question_number": 1,
+      "subject": "Wiskunde A",
+      "topic": "Veranderingen & Differentiëren",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Binas / Gegevens opzoeken",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Hittegolven in Nederland",
+      "intro_text": "In Nederland is er sprake van een hittegolf als de maximumtemperatuur in\nDe Bilt gedurende minstens 5 opeenvolgende dagen 25 °C of hoger is en\nbovendien op minstens 3 van deze dagen de maximumtemperatuur 30 °C\nof hoger is.\nIn tabel 1 op de uitwerkbijlage staat een overzicht van alle 39 hittegolven\nin Nederland in de periode 1911-2013.\nVan elke hittegolf is het aantal dagen aangegeven in tabel 1.\nVolgens Joost heeft een willekeurig gekozen dag uit de periode\n1911-2013 (dus inclusief de wintermaanden) een kans van ongeveer 1%\nom in een hittegolf voor te komen.",
+      "question_text": "Onderzoek of dit juist is. Hierbij hoef je geen rekening te houden met\nschrikkeljaren.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Uit de tabel: er waren 354 hittegolfdagen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De periode 1911-2013 beslaat 37 595 dagen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De kans is 0,9% (of nauwkeuriger) (gevolgd door een passende conclusie)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2016-2-q02",
+      "exam_id": "vwo-wiskunde-a-2016-2",
+      "question_number": 2,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Formule"
+      ],
+      "group_title": "Hittegolven in Nederland",
+      "intro_text": "Er zijn jaren waarin er geen of precies één hittegolf voorkomt. Er zijn ook\njaren waarin er twee of nog meer hittegolven voorkomen, bijvoorbeeld\n1911.\nEen wiskundige heeft op basis van deze periode van 103 jaar een model\nopgesteld voor het aantal jaren waarin k hittegolven in één jaar\nvoorkomen (met k = 0,1, 2, 3, 4 ).\nBij dit model hoort de volgende formule:\n39 k\n( )\nN k ( ) = 72 ⋅ 103\nk !\nDe afgeronde waarde van N is het aantal jaren dat er naar verwachting\nk hittegolven in één jaar voorkomen.",
+      "question_text": "Onderzoek of er waarden van k zijn waarbij dit model meer dan 1 afwijkt\nvan het werkelijke aantal jaren in de periode 1911-2013 dat er\nk hittegolven in één jaar voorkomen. Licht je antwoord toe.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De waarden volgens het model 72, 27, 5, 1, 0",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "De werkelijke waarden 27, 4, 0, 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De werkelijke waarde 71 (horend bij 0 hittegolven)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: nee (die waarden zijn er niet)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls een kandidaat bij de modelwaarden niet-afgeronde waarden vermeldt\nen hiermee verder werkt, ten hoogste 4 scorepunten voor deze vraag\ntoekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2016-2-q03",
+      "exam_id": "vwo-wiskunde-a-2016-2",
+      "question_number": 3,
+      "subject": "Wiskunde A",
+      "topic": "Veranderingen & Differentiëren",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Binas / Gegevens opzoeken"
+      ],
+      "group_title": "Hittegolven in Nederland",
+      "intro_text": "In tabel 2 op de uitwerkbijlage zijn de maximumtemperaturen van elk van\ndeze 39 hittegolven vermeld. Joost vermoedt dat de\nmaximumtemperaturen van hittegolven normaal verdeeld zijn.",
+      "question_text": "Onderzoek met behulp van het normaal-waarschijnlijkheidspapier in de\nuitwerkbijlage of de maximumtemperaturen van de 39 hittegolven in\ntabel 2 aanleiding zijn om Joost gelijk te geven. Neem de eerste klasse\nvan 30 tot en met 31, dus de klasse < 30,31] .",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-a-2016-2/worksheet-q03.png",
+      "rubric": [
+        {
+          "criterion": "De frequenties 1, 7, 14, 6, 7, 3 en 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De cumulatieve frequenties 1, 8, 22, 28, 35, 38 en 39",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De relatieve cumulatieve frequenties 3(%); 21(%); 56(%); 72(%); 90(%); 97(%) (en 100(%))",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een correcte tekening van de bijbehorende punten",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Een beargumenteerde, passende conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores\nSMOG-index",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2016-2-q04",
+      "exam_id": "vwo-wiskunde-a-2016-2",
+      "question_number": 4,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "SMOG-index",
+      "intro_text": "Er is veel onderzoek gedaan naar de moeilijkheidsgraad van teksten. Er\nzijn dan ook verschillende manieren om die in een getal uit te drukken.\nDeze opgave gaat over één van die manieren.\nBegin 2014 publiceerde NRC Handelsblad het volgende fragment uit een\nartikel over de gebruiksvoorwaarden van Googlesoftware.\nfragment\nGoogle’s gebruiksvoorwaarden worden met argusogen gevolgd\ndoor privacywaakhonden als Bits of Freedom en het College\nBescherming Persoonsgegevens. Ze hebben het vaak over de\ninhoud van zulke teksten, maar hoe zit het met de\nmoeilijkheidsgraad van de teksten? Die is hoog bij Google’s\nprivacyvoorwaarden, volgens SMOG, de methode waarmee de\nmoeilijkheidsgraad van een tekst berekend wordt aan de hand van\nwoordlengte en zinlengte (hoe langer, hoe moeilijker).\nDe SMOG-index van een tekst geeft het aantal jaar opleiding aan dat\nnodig is om de tekst te kunnen begrijpen. Je berekent de SMOG-index (S)\nmet de formule:\n30\nS = 1,0430 ⋅ M ⋅ + 3,1291\nZ\nHierin is M het aantal woorden van drie of meer lettergrepen en Z het\naantal zinnen. Voor bovenstaand fragment geldt dat M = 14.",
+      "question_text": "Bereken de SMOG-index van de tekst in het fragment. Rond je antwoord\naf op een geheel getal.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2016-2/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De tekst bestaat uit 3 zinnen, dus Z = 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "S = 1,0430 ⋅ 14 ⋅ + 3,1291",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 15",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "30\n3",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2016-2-q05",
+      "exam_id": "vwo-wiskunde-a-2016-2",
+      "question_number": 5,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Evenredig"
+      ],
+      "group_title": "SMOG-index",
+      "intro_text": "Als de SMOG-index van een tekst te hoog is, kun je de tekst herschrijven.\nAls je bij het herschrijven van een tekst 15% minder woorden met drie of\nmeer lettergrepen gebruikt, wordt S kleiner. Maar die verkleining van S\nhad je ook kunnen bereiken door de tekst alleen te herschrijven in meer\nzinnen.",
+      "question_text": "Bereken hoeveel procent meer zinnen die nieuwe tekst moet hebben om\neen even grote afname in de moeilijkheidsgraad op te leveren.\nVan een bepaald artikel is de SMOG-index gelijk aan 17. Als we de\nwaarden van M en Z willen variëren zonder dat daarbij de SMOG-index\nverandert, dan is er een recht evenredig verband tussen M en Z, oftewel:\nM = p Z ⋅",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er moet gelden: 0,85 M ⋅ = M ⋅ aZ",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "a = 1 = 1,176",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 18(%) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "30 30\nZ\n0,85\nof\nEen aanpak, gebaseerd op een voorbeeld, zoals\n- Neem Moud = 100 en Zoud = 100 (dus dan is S oud ≈ 8,84 ) (1p)\n- Met 15% minder woorden wordt Mnieuw = 85 en S nieuw ≈ 8,4 (1p)\n30\n- Voor Znieuw moet nu gelden: 1,0430 ⋅ 100 ⋅ + 3,1291 = 8,4 (1p)\nZ nieuw\n- Z nieuw ≈ 117 , dus een toename van 17(%) (of nauwkeuriger) (1p)\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2016-2-q06",
+      "exam_id": "vwo-wiskunde-a-2016-2",
+      "question_number": 6,
+      "subject": "Wiskunde A",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "SMOG-index",
+      "intro_text": null,
+      "question_text": "Bereken de waarde van p in één decimaal nauwkeurig voor het geval dat\nS = 17.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er moet gelden: 1,0430 ⋅ M ⋅ + 3,1291 = 17",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "M ⋅ =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "M ⋅ =  ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "30 ⋅ M = 176,86 ⋅ Z (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "M = 5,9 ⋅ Z (dus p = 5,9)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "30\nZ\n30 17 − 3,1291\nZ 1,0430\n −  2\n30 17 3,1291\nZ  1,0430 \nof\n30\n- Er moet gelden: 1,0430 ⋅ M ⋅ + 3,1291 = 17 (1p)\nZ\n- Als, bijvoorbeeld, Z = 30 dan geldt 1,0430 ⋅ M + 3,1291 = 17 (1p)\n- Beschrijven hoe M hieruit berekend kan worden (1p)\n- M ≈ 177 (1p)\n- M = 5,9 ⋅ Z (dus p = 5,9) (1p)\nof\nM\n- Z = p (1p)\n- Er moet gelden: 1,0430 ⋅ p ⋅ 30 + 3,1291 = 17 (2p)\n- Beschrijven hoe p hieruit berekend kan worden (1p)\n- p = 5,9 (1p)\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2016-2-q07",
+      "exam_id": "vwo-wiskunde-a-2016-2",
+      "question_number": 7,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Grafiek tekenen",
+        "Tekenen & Construeren",
+        "Raaklijn & Helling"
+      ],
+      "group_title": "SMOG-index",
+      "intro_text": "Door een tekst te herschrijven in een tekst met meer zinnen, kun je S\nkleiner maken. Als we ervan uitgaan dat van een tekst het aantal woorden\nmet drie of meer lettergrepen 75 is en blijft, dan kun je de formule van S\nherschrijven als\n1\nS = 1,0430 ⋅ 75 ⋅ 30 ⋅ Z − 2 + 3,1291\nen dus als\n1\nS = 49,47 ⋅ Z − 2 + 3,1291\nDie laatste formule kun je vervolgens differentiëren.\nGeef de formule van de afgeleide d S",
+      "question_text": "en leg met behulp van deze\nd Z\nafgeleide uit dat S afnemend daalt als de hoeveelheid zinnen groter wordt.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "= −⋅ 49,47 ⋅ Z 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Z",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "< 0 , dus S daalt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Z stijgt (of d Z gaat naar 0), dus S daalt afnemend (als Z toeneemt)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\nd S 1 − 1 1\nd Z 2\nEen schets van de grafiek van d S\nd\nd S\nd Z\nd S S\nd d\nof\nd S 1 − 1 1 24,735\n- = −⋅ 49,47 ⋅ Z 2 ( = − ) (1p)\nd Z 2 Z Z\n24,735\n- Voor elke waarde van Z geldt: − < 0 dus S daalt (1p)\nZ Z\nAls Z toeneemt, dan nadert d S\n- Z op den duur naar 0 (1p)\nd\nd S\n- Z stijgt, dus S daalt afnemend (als Z toeneemt) (1p)\nd\nVraag Antwoord Scores\nBuisfolie",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2016-2-q08",
+      "exam_id": "vwo-wiskunde-a-2016-2",
+      "question_number": 8,
+      "subject": "Wiskunde A",
+      "topic": "Statistiek & Normale Verdeling",
+      "subtopics": [
+        "Berekenen",
+        "Gemiddelde"
+      ],
+      "group_title": "Buisfolie",
+      "intro_text": "Een bedrijf produceert plastic verpakkingsmateriaal. Men maakt er onder\nandere buisfolie. Buisfolie wordt verwerkt tot plastic zakken. Bij de\nproductie van de buisfoliezakken moet de breedte binnen nauwe grenzen\nblijven. De streefwaarde is 715 mm.\nOm het risico te beperken dat de zakken te smal zijn, wordt de\ngemiddelde breedte ingesteld op 715,6 mm. Neem aan dat de breedte\nnormaal verdeeld is met σ = 0,5 mm.\nBij de productie van buisfoliezakken voor een bepaalde afnemer is\nvastgelegd dat het tolerantiegebied het gebied is waar de breedte van de\nzakken maximaal 1 mm van de streefwaarde van 715 mm afwijkt.",
+      "question_text": "Bereken het percentage van de partij zakken dat buiten dit\ntolerantiegebied ligt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2016-2/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De kans dat de breedte in het tolerantiegebied ligt, is P(714 < g < 716 | µ = 715,6 en σ = 0,5)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze kans berekend kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "1 P(714 − < g < 716) ≈ 0,21 dus 21(%) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2016-2-q09",
+      "exam_id": "vwo-wiskunde-a-2016-2",
+      "question_number": 9,
+      "subject": "Wiskunde A",
+      "topic": "Statistiek & Normale Verdeling",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Buisfolie",
+      "intro_text": "Men vindt het productieproces voor een andere afnemer van\nbuisfoliezakken acceptabel als hoogstens 2,5% van de zakken breder is\ndan 716 mm. Hiervoor moet de standaardafwijking wel veranderen. Het is\nmogelijk de machine zo in te stellen dat de gemiddelde breedte niet\nverandert maar de standaardafwijking wel.",
+      "question_text": "Beredeneer of de standaardafwijking dan kleiner of groter dan 0,5 moet\nzijn.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Beargumenteren waarom de normale verdelingskromme smaller (en hoger) moet worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De standaardafwijking moet dus kleiner worden",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- 2 standaardafwijking ⋅ < 0,4 (1p)\n- De standaardafwijking < 0,2 dus de standaardafwijking is dan kleiner\ndan de oude standaardafwijking 1\nof\n- Beschrijven hoe P X ( > 716 | µ = 715,6 en σ = ?) = 0,025 opgelost moet\nworden 1\n- σ = 0,2 dus de standaardafwijking moet kleiner worden (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2016-2-q10",
+      "exam_id": "vwo-wiskunde-a-2016-2",
+      "question_number": 10,
+      "subject": "Wiskunde A",
+      "topic": "Statistiek & Normale Verdeling",
+      "subtopics": [
+        "Argumentatie & Redeneren",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Buisfolie",
+      "intro_text": "De bedrijfsleiding streeft naar een weekproductie van 26 000 kg buisfolie.\nIn 2013 beweerden de technici van het bedrijf dat in 2014 voor elk van de\n48 gewone werkweken de kans minstens 75% zou zijn dat die\nweekproductie van 26 000 kg (of meer) gerealiseerd kon worden.\nLater bleek echter dat die weekproductie van 26 000 kg (of meer) in 2014\nslechts in 27 van de 48 gewone werkweken gehaald was.",
+      "question_text": "Onderzoek met behulp van een hypothesetoets of er reden is om de\nbewering van de technici in twijfel te trekken. Neem daarbij een\nsignificantieniveau van 1%.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "H0: p ≥ 0,75 (of p = 0,75) en H1: p < 0,75",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "X, het aantal weken met een productie van minstens 26 000 kg, is binomiaal verdeeld met n = 48 en p = 0,75",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe P( X ≤ 27 p = 0,75) berekend kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Deze kans is 0,004 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "0,004 < 0,01 (dus H0 wordt verworpen)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er is reden om de bewering van de technici in twijfel te trekken",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2016-2-q11",
+      "exam_id": "vwo-wiskunde-a-2016-2",
+      "question_number": 11,
+      "subject": "Wiskunde A",
+      "topic": "Kansrekening & Telproblemen",
+      "subtopics": [
+        "Kansrekening & Statistiek",
+        "Kans"
+      ],
+      "group_title": "Buisfolie",
+      "intro_text": "Bij het bedrijf komt het verzoek binnen om een spoedorder te verwerken\nvan 23 750 kg buisfolie. Deze bestelling moet binnen een week geleverd\nworden.\nOp basis van eerdere gegevens gaat de leiding ervan uit dat het gewicht\nin kg van de buisfolie die per week geproduceerd wordt normaal verdeeld\nis met μ = 28 000 en σ = 3300 .",
+      "question_text": "Toon hiermee aan dat de kans dat het bedrijf de weekproductie van\n23 750 kg niet haalt ongeveer 9,9% is.\nEr bestaat dus een kans van 9,9% dat het bedrijf de weekproductie niet\nhaalt. Het bedrijf kan zodoende met 90,1% zekerheid de spoedorder\nuitvoeren.\nVoor die spoedorder van 23 750 kg buisfolie wordt een prijs van € 2,15\nper kg gerekend als deze binnen die week geleverd wordt. Als dit echter\nniet lukt dan haakt de klant af en kan het bedrijf een boete van € 50 000,-\nverwachten. De partij buisfolie kan dan nog wel te zijner tijd afgemaakt\nworden en aan een andere klant worden verkocht voor € 0,50 per kg.\nHet is nu de taak van het management om de risico’s af te wegen en een\nkeuze te maken of men deze spoedorder al dan niet zal accepteren.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Berekend moet worden P( g < 23750 µ = 28000 en σ = 3300)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze kans berekend kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "P( g < 23750) ≈ 0,099 (dus 9,9%) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2016-2-q12",
+      "exam_id": "vwo-wiskunde-a-2016-2",
+      "question_number": 12,
+      "subject": "Wiskunde A",
+      "topic": "Kansrekening & Telproblemen",
+      "subtopics": [
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Buisfolie",
+      "intro_text": null,
+      "question_text": "Bereken de verwachtingswaarde van de opbrengst voor het bedrijf als\nmen deze spoedorder accepteert.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Als aan de spoedorder is voldaan, is de opbrengst 23 750 2,15 ⋅ = 51062,50 (euro)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Als niet aan de spoedorder is voldaan, is de opbrengst 23 750 0,50 ⋅ − 50 000 = − 38125 (euro)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De verwachte opbrengst is 0,901 51062,50 ⋅ − 0,099 38125 ⋅ (euro)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 42 233 (euro) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores\nTarwe",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2016-2-q13",
+      "exam_id": "vwo-wiskunde-a-2016-2",
+      "question_number": 13,
+      "subject": "Wiskunde A",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen",
+        "Verklaren & Uitleggen"
+      ],
+      "group_title": "Tarwe",
+      "intro_text": "Tarwe is één van de belangrijkste granen. Van tarwe wordt bloem\ngemalen en brood gemaakt. Aan het begin van iedere week wordt op de\ngroothandelsbeurs van Rotterdam de actuele marktprijs van tarwe (in euro\nper 1000 kg) bekendgemaakt. Op de site productschapakkerbouw.nl zijn\nvoor de eerste weken van 2014 deze marktprijzen door middel van\nstippen in een figuur gezet. De stippen zijn met lijnstukjes verbonden. Zie\nonderstaande figuur.\nfiguur\n220\nmarktprijs\nin euro per\n1000 kg 215\n210\n205\n200\n195\n190\n185\n0\n1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20\nweeknummers 2014\nIn de figuur zie je dat de marktprijs van week 3 naar week 4 gedaald is.\nOok van week 13 naar week 14 is een daling te zien.",
+      "question_text": "Beredeneer, zonder berekening, in welk van beide perioden de\nprocentuele daling van de marktprijs van tarwe het grootst is.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2016-2/fig-p10-01.png",
+        "/exam-assets/vwo-wiskunde-a-2016-2/fig-p10-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Bij beide perioden is eenzelfde daling (van 6 euro per 1000 kg) te zien",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In week 3 is de marktprijs lager dan in week 13",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De procentuele daling is van week 3 naar week 4 het grootst",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Bij deze perioden lopen de lijnstukjes evenwijdig (1p)\n- In de eerste periode is de beginwaarde kleiner (1p)\n- De procentuele daling is in de eerste periode het grootst (1p)\nOpmerking\nAls zonder toelichting geconstateerd wordt dat de procentuele daling in de\neerste periode het grootst is, geen scorepunten voor deze vraag toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2016-2-q14",
+      "exam_id": "vwo-wiskunde-a-2016-2",
+      "question_number": 14,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Vergelijking"
+      ],
+      "group_title": "Tarwe",
+      "intro_text": "Er is een verband tussen de vraag naar tarwe en de prijs van tarwe. In het\nboek ‘Wiskunde voor economie’ wordt daarvoor de volgende\nprijs-vraag-formule vermeld:\np = 10 − 23 q + 3800\nHierin is p de prijs in euro per 1000 kg en q de vraag in 1000 kg per\nmaand.",
+      "question_text": "Bereken de grootste gehele waarde van q waarvoor deze\nprijs-vraag-formule nog betekenis heeft.\nOp een bepaald moment wordt tarwe verhandeld voor 232 euro per\n1000 kg.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het inzicht dat de grootste waarde van q hoort bij p = 0",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe de vergelijking 0 = 10 − 23 q + 3800 opgelost kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "q = 165",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Het inzicht dat onderzocht moet worden voor welke waarden van q de\nformule niet bestaat 1\n- Beschrijven hoe de vergelijking 23 − q + 3800 = 0 opgelost kan worden (1p)\n- q = 165 (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2016-2-q15",
+      "exam_id": "vwo-wiskunde-a-2016-2",
+      "question_number": 15,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Tarwe",
+      "intro_text": null,
+      "question_text": "Bereken, uitgaande van de formule, met hoeveel kg per maand de vraag\nafneemt als de prijs toeneemt van 232 euro per 1000 kg naar 238 euro\nper 1000 kg. Rond je antwoord af op tientallen kilo’s.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Beschrijven hoe bij p = 232 en p = 238 de waarde van q berekend kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "p = 232 geeft q ≈ 141,816 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "p = 238 geeft q ≈ 140,590 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "(De afname van q is 1,23 (of nauwkeuriger), dus) de vraag neemt met 1230 (kg per maand) af",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2016-2-q16",
+      "exam_id": "vwo-wiskunde-a-2016-2",
+      "question_number": 16,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Tarwe",
+      "intro_text": "Voor de totale maandopbrengst van tarwe TO geldt de formule:\nTO = p q ⋅ = 10 − 23 q + 3800 ⋅ q",
+      "question_text": "De eenheid van TO is euro per maand. Toon dit aan en bereken bij\nq = 100 de totale maandopbrengst.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "p q ⋅ geeft ⋅ = dus de eenheid is euro per maand",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "q = 100 invullen geeft TO = 38 730 (dus € 38 730) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "euro 1000 kg euro\n1000 kg maand maand",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2016-2-q17",
+      "exam_id": "vwo-wiskunde-a-2016-2",
+      "question_number": 17,
+      "subject": "Wiskunde A",
+      "topic": "Veranderingen & Differentiëren",
+      "subtopics": [
+        "Raaklijn & Helling",
+        "Afgeleide",
+        "Maximum"
+      ],
+      "group_title": "Tarwe",
+      "intro_text": "De afgeleide van TO is: d TO 115 q\n= 10 − 23 q + 3800 − .\nd q − 23 q + 3800\nOnderzoek met behulp van d TO",
+      "question_text": "of TO een maximum heeft.\nd q",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "q = 0 moet opgelost worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "q = 0 opgelost kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "q ≈ 110",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "q d concluderen dat er inderdaad een maximum is",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\nd TO\nd\nBeschrijven hoe d TO\nd\nMet behulp van, bijvoorbeeld, een schets van TO of van d TO\nVraag Antwoord Scores\nPrille groei",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2016-2-q18",
+      "exam_id": "vwo-wiskunde-a-2016-2",
+      "question_number": 18,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Binas / Gegevens opzoeken"
+      ],
+      "group_title": "Prille groei",
+      "intro_text": "Gemiddeld duurt een zwangerschap bij de mens 38 weken. Een\nongeboren kind van 8 weken of ouder wordt een foetus genoemd.\nIn tabel 1 staat het (gemiddelde) lichaamsgewicht G in gram van een\nfoetus bij een leeftijd van t weken.\ntabel 1\nLeeftijd t in weken Lichaamsgewicht G in gram\n8 4,7\n10 21\n15 160\n20 480\n25 990\n30 1700\n35 2700\n38 3500\nIn deze opgave willen we onderzoeken welk model er bij tabel 1 zou\nkunnen passen.\nHet eerste model dat we bekijken is dat van exponentiële groei:\nG = b a ⋅ t met a en b constanten.\nVeronderstel dat de groei tussen week 8 en week 10 inderdaad\nexponentieel verloopt.",
+      "question_text": "Bereken met hoeveel procent per week het gewicht van de foetus dan\ntoeneemt in die periode.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2016-2/fig-p12-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De groeifactor voor 2 weken is 21 4,468",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Per week is dat 4,468 ≈ 2,11",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dat is een toename van (2,11 100 100 )111(%) ⋅ − ≈ (of nauwkeuriger) (per week)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "4,7 ≈",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2016-2-q19",
+      "exam_id": "vwo-wiskunde-a-2016-2",
+      "question_number": 19,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Bewijzen & Afleiden",
+        "Binas / Gegevens opzoeken"
+      ],
+      "group_title": "Prille groei",
+      "intro_text": "Exponentiële groei is echter geen goed model voor de groei van de foetus\nin de gehele periode van 8 tot 38 weken. Dit kun je afleiden uit de tabel.",
+      "question_text": "Laat dat met een berekening zien.\nOm een beter model voor de groei van de foetus te maken, berekenen we\nde logaritmes van de getallen in tabel 1.\nWe bekijken dus de waarden van M = log( ) G ten opzichte van L = log( ) t .\nZie tabel 2 en de bijbehorende punten in figuur 1.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het inzicht dat (minstens) twee verhoudingen van G voor telkens twee tijdstippen die even ver uit elkaar liggen berekend dienen te worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Bijvoorbeeld: 160 7,6 en 2700 1,6",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De groeifactoren verschillen (veel) (dus er is geen sprake van exponentiële groei)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:\n21 ≈ 1700 ≈\nof\n- De groeifactor per week is, uitgaande van de vorige vraag, 2,11 (1p)\n- Een formule is G = 4,7 2,11 ⋅ t − 8 ( 0,012 2,11 ) ≈ ⋅ t (1p)\n- Bijvoorbeeld t = 38 invullen geeft G ≈ 2,5 10 ⋅ 10 (gram) (en dat wijkt af\nvan de waarde in de tabel) 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2016-2-q20",
+      "exam_id": "vwo-wiskunde-a-2016-2",
+      "question_number": 20,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Binas / Gegevens opzoeken"
+      ],
+      "group_title": "Prille groei",
+      "intro_text": "tabel 2 figuur 1\n4,0\nL = log( ) t M = log( ) G M\n0,90 0,67 3,5\n1,00 1,32\n1,18 2,20 3,0\n1,30 2,68\n2,5\n1,40 3,00\n1,48 3,23\n2,0\n1,54 3,43\n1,58 3,54 1,5\n1,0\n0,5\n0 0 0,2 0,4 0,6 0,8 1,0 1,2 1,4 1,6 1,8\nL\nDe punten in figuur 1 liggen bij benadering op een bergparabool. Deze\nparabool is in figuur 1 getekend. Bij deze parabool hoort de volgende\nformule:\nM = − 7,131 11,305 + ⋅ L − 2,892 ⋅ L 2\nHet gewicht van een foetus van 30 weken kan met deze formule worden\nberekend: bij t = 30 hoort L = log(30) ≈ 1,48 . Met de formule kun je de\nwaarde van M en daarna de bijbehorende waarde van G berekenen. Die\nwaarde wijkt af van de waarde volgens tabel 1.",
+      "question_text": "Bereken hoeveel deze afwijking bedraagt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2016-2/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "L = log(30) ≈ 1,48 invullen in de formule geeft M = 3,27 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "G = 10 3,27 ≈ 1862 (gram)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Deze waarde wijkt 162 af van de waarde in de tabel",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAndere antwoorden, mits consistent op basis van de verstrekte gegevens,\nzijn mogelijk en leiden niet tot het in mindering brengen van scorepunten.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2016-2-q21",
+      "exam_id": "vwo-wiskunde-a-2016-2",
+      "question_number": 21,
+      "subject": "Wiskunde A",
+      "topic": "Veranderingen & Differentiëren",
+      "subtopics": [
+        "Berekenen",
+        "Verklaren & Uitleggen",
+        "Raaklijn & Helling"
+      ],
+      "group_title": "Prille groei",
+      "intro_text": "Als de parabool van figuur 1 de groei goed beschrijft, dan zou de grafiek\nmoeten stijgen gedurende de hele zwangerschap.",
+      "question_text": "Bereken met behulp van de afgeleide functie M' de waarde van t waar de\ngrafiek van M weer gaat dalen en leg uit dat dit voor het model geen\nbezwaar is.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "M' = 11,305 – 5,784 ⋅ L",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "M' = 0 als L ≈ 1,95 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dan is t ≈ 89",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een zwangerschap duurt nooit 89 weken",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2016-2-q22",
+      "exam_id": "vwo-wiskunde-a-2016-2",
+      "question_number": 22,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Formule",
+        "Herleiden",
+        "Vergelijking"
+      ],
+      "group_title": "Prille groei",
+      "intro_text": "Let op: de laatste vraag van dit examen staat op de volgende pagina.\nVoor een foetus van 20 weken en ouder blijkt een rechte lijn nog beter bij\nde punten in figuur 1 te passen dan de parabool van zojuist. Deze lijn is in\nfiguur 2 getekend.\nfiguur 2\n4,0\nM\n3,5\n3,0\n2,5\n2,0\n1,5\n1,0\n0,5\n0 0 0,2 0,4 0,6 0,8 1,0 1,2 1,4 1,6 1,8\nL\nDe vergelijking van deze lijn is:\nM = − 1,314 + 3,075 ⋅ L\nOmdat geldt M = log( ) G en L = log( ) t is deze vergelijking te schrijven als\nlog( ) G = − 1,314 + 3,075 log( ) ⋅ t (formule 1)\nDeze formule 1 is te herschrijven tot formule 2:\nG 0,0485 t 3,075 (formule 2)\n= ⋅",
+      "question_text": "Laat zien hoe je formule 1 kunt herleiden tot formule 2 of hoe je formule 2\nkunt herleiden tot formule 1.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2016-2/fig-p14-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "G = 0,0485 ⋅ t 3,075 dus log( ) G = log(0,0485 ⋅ t 3,075 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "log( ) G = log(0,0485) + log( t 3,075 )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "log( ) G = log(0,0485) + 3,075 log( ) ⋅ t",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "log( ) G = − 1,314 + 3,075 log( ) ⋅ t",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- log( ) G = − 1,314 + 3,075 log( ) ⋅ t dus G = 10 − 1,314 3,075 log( ) + ⋅ t (1p)\n- G = 10 − 1,314 ⋅ 10 3,075 log( ) ⋅ t (1p)\n- G = 0,0485 (10 ⋅ log( ) 3,075 t ) (1p)\n- G = 0,0485 ⋅ t 3,075 (1p)\n5 Inzenden scores\nVerwerk de scores van alle kandidaten per examinator in het programma WOLF.\nZend de gegevens uiterlijk op 28 juni naar Cito.\neinde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": null
+}

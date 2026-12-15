@@ -1,0 +1,960 @@
+{
+  "id": "vwo-wiskunde-c-2016-1",
+  "subject": "Wiskunde C",
+  "year": 2016,
+  "period": 1,
+  "title": "VWO Wiskunde C 2016 tijdvak 1",
+  "duration_minutes": 180,
+  "n_term": 1.0,
+  "max_points": 77,
+  "source_url": "https://archief28.sitearchief.nl/archives/sitearchief/20230828000000/https://www.examenblad.nl/examen/wiskunde-c-vwo/2016/vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-c-2016-1-q01",
+      "exam_id": "vwo-wiskunde-c-2016-1",
+      "question_number": 1,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Binas / Gegevens opzoeken"
+      ],
+      "group_title": "Aalscholvers en vis",
+      "intro_text": "In het IJsselmeergebied leven veel aalscholvers. Deze vogels voeden zich\nmet vis. Zij zijn daarom een concurrent voor de visserij in het\nIJsselmeergebied.\nIn de periode 1997-2001 is uitgebreid onderzoek gedaan naar de\nvisconsumptie van aalscholvers. Hiervoor werden braakballen van\naalscholvers geanalyseerd.\nEén keer per dag braakt een foto\naalscholver een bal uit met alle\nonverteerbare resten van de vissen\ndie hij die dag gegeten heeft. In zo'n\nbraakbal zitten onder andere otolieten\n(gehoorsteentjes) van verschillende\nvissoorten (zie foto). Deze worden\ngesorteerd op vissoort en de lengtes\nworden gemeten.\nMet behulp van formules kan men\ndan de lengte en het gewicht berekenen van de vissen waarvan ze\nafkomstig zijn. Zo wordt vastgesteld wat de aalscholver die dag gegeten\nheeft.\nIn tabel 1 staan de gebruikte formules voor twee belangrijke vissoorten\ndie op het menu staan van de aalscholver.\ntabel 1\nvissoort formule voor de lengte formule voor het gewicht\nbaars L =- 14,73 + 31,11 × O log( ) G =- 5,605 + 3,273 log( ) × L\npos L =- 11,31 + 22,14 × O log( ) G =- 5,607 + 3,335 log( ) × L\nIn deze formules is O de gemeten otolietlengte in mm, L de lengte van de\nvis in mm en G het gewicht van de vis in gram.\nDe lengtes van de otolieten van baarzen die in de braakballen werden\naangetroffen, varieerden van 1,0 tot en met 9,5 mm.",
+      "question_text": "Bereken de kleinste en de grootste lengte van de baarzen die de\naalscholvers uit het onderzoek hebben gegeten en rond je antwoorden af\nop mm.\nIn een braakbal wordt een otoliet van een pos aangetroffen. Deze otoliet\nheeft een lengte van 3,4 mm.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2016-1/fig-p04-02.png",
+        "/exam-assets/vwo-wiskunde-c-2016-1/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Invullen van O = 1,0 in L = –14,73 + 31,11 ∙ O geeft na afronden een kleinste lengte van 16 (mm)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Invullen van O = 9,5 in L = –14,73 + 31,11 ∙ O geeft na afronden een grootste lengte van 281 (mm)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls een kandidaat als kleinste lengte 17 (mm) vindt en als grootste lengte\n280 (mm), hiervoor geen scorepunten in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2016-1-q02",
+      "exam_id": "vwo-wiskunde-c-2016-1",
+      "question_number": 2,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Aalscholvers en vis",
+      "intro_text": null,
+      "question_text": "Bereken het gewicht van deze pos. Geef je antwoord in gram in één\ndecimaal nauwkeurig.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "L = − 11,31 + 22,14 3,4 ( 63,966) ⋅ = (mm)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "log( ) G = − 5,607 + 3,335 log(63,966) ( 0,416) ⋅ ≈",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking opgelost kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 2,6 (gram)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls tussentijds is afgerond op 64 en op 0,42, hiervoor geen scorepunten in\nmindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2016-1-q03",
+      "exam_id": "vwo-wiskunde-c-2016-1",
+      "question_number": 3,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Grafiek aflezen",
+        "Berekenen",
+        "Binas / Gegevens opzoeken"
+      ],
+      "group_title": "Aalscholvers en vis",
+      "intro_text": "De visstand in het IJsselmeer\nOm te onderzoeken hoeveel vis er in het IJsselmeer aanwezig is, wordt\nop verschillende tijden en plaatsen met een sleepnet gevist dat tussen\ntwee boten is bevestigd. Doordat de boten een vaarsnelheid van slechts\n5 km per uur hebben, kan een deel van de vis ontsnappen door snel weg\nte zwemmen. Hoe sneller de vissoort is, hoe kleiner het percentage van\nde vis van die soort dat gevangen wordt. Hiervoor maakt men een\nwiskundig model. In tabel 2 staat informatie hierover.\ntabel 2\nverhouding x viszwemsnelheid t.o.v.\n0,5 1 2 3 4\nvaarsnelheid boten (5 km/u)\npercentage p gevangen vis t.o.v.\n95 50 25 10 5\naanwezige vis\nIn de tabel kun je bijvoorbeeld aflezen dat als de vissoort half zo snel\n(x = 0,5) is als de boten er 95% wordt gevangen. Van een vissoort die vier\nkeer zo snel (x = 4) is als de boten wordt slechts 5% gevangen. Om voor\nalle zwemsnelheden het percentage dat gevangen wordt te berekenen,\nstelt men een exponentiële formule op van de vorm: p = b g × x . Hierin is p\nhet percentage gevangen vis en x de verhouding van de snelheid van de\nvissoort ten opzichte van de vaarsnelheid van de boten (5 km per uur) en\nb en g constanten.",
+      "question_text": "Bereken de waarde van b en g in deze formule op basis van de gegevens\nin tabel 2 voor x = en 1 x = 4 .",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2016-1/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "g =   ( 0,464) ≈",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Invullen van, bijvoorbeeld, (1, 50) in de formule p = b ⋅ 0,464x",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "b = 108 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "1\n 5  3\n 50 \nOpmerking\nAls een kandidaat de groeifactor afrondt op 0,46 en tot het eindantwoord\n109 komt, hiervoor geen scorepunten in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2016-1-q04",
+      "exam_id": "vwo-wiskunde-c-2016-1",
+      "question_number": 4,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Aalscholvers en vis",
+      "intro_text": "In werkelijkheid gebruikten de onderzoekers de volgende formule:\np = 128,5 0,437x ×\nVoor x = 0 is deze formule niet realistisch, omdat er dan volgens de\nformule 128,5% van de aanwezige vis gevangen wordt.",
+      "question_text": "Bereken tot welke viszwemsnelheid in km per uur de formule in elk geval\nniet realistisch kan zijn.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "128,5 0,437 ⋅ x = 100",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking opgelost kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "x ≈ 0,3 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: tot een viszwemsnelheid van 0,3 5 ⋅= 1,5 (km per uur) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2016-1-q05",
+      "exam_id": "vwo-wiskunde-c-2016-1",
+      "question_number": 5,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Aalscholvers en vis",
+      "intro_text": "De viszwemsnelheid bij het onderzoek werd bepaald op basis van de\nsoort en de lengte van de vis. Een bepaalde vissoort van 18 cm lang heeft\neen zwemsnelheid van 0,66 meter per seconde.",
+      "question_text": "Bereken hoeveel procent van de werkelijk aanwezige hoeveelheid van\ndeze vissoort volgens de formule van de onderzoekers gevangen werd.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "0,66 m/s is 2,376 km per uur",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "x = ≈ 0,475",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "128,5 0,437 ⋅ 0,475 ≈ 87(%) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2,376\n5\nOpmerking\nAls een kandidaat door tussentijds afronden op 86(%) uitkomt, hiervoor\ngeen scorepunten in mindering brengen.\nVraag Antwoord Scores\nSociale psychologie",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2016-1-q06",
+      "exam_id": "vwo-wiskunde-c-2016-1",
+      "question_number": 6,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Binas / Gegevens opzoeken",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Sociale psychologie",
+      "intro_text": "Psychologen denken dat een man door een gesprek met een mooie vrouw\nzo afgeleid kan zijn dat daardoor zijn denk- en leerprestaties na het\ngesprek tijdelijk verminderen. De afdeling sociale psychologie van de\nRadboud Universiteit Nijmegen onderzocht dit verschijnsel in 20091). Deze\nopgave gaat over enkele experimenten die daarbij werden gebruikt.\nEerste experiment: de 2-back-taak\nIn het eerste experiment moest een aantal mannelijke proefpersonen een\ntest op de computer doen. Deze test was een zogenoemde 2-back-taak:\nop het scherm verschijnt met tussenpozen steeds een willekeurig gekozen\nletter van het alfabet. De proefpersoon moet deze letter onthouden en\nvergelijken met de letter twee stappen later. Als de letters hetzelfde zijn,\nmoet hij de linkertoets indrukken, anders de rechtertoets. Zie het\nvoorbeeld in tabel 1.\ntabel 1\nletter T B N D W D A P P Q F Q ..\ntoets: li=links; re=rechts .. .. re re re li re re re re re li ..\nDe proefpersoon moet voor een 2-back-taak 200 keer een toets\nindrukken.",
+      "question_text": "Bereken de kans dat de proefpersoon in dat geval meer dan 10 keer de\nlinkertoets moet indrukken.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2016-1/fig-p06-01.png",
+        "/exam-assets/vwo-wiskunde-c-2016-1/fig-p06-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het aantal keren X dat de linkertoets ingedrukt moet worden, is binomiaal verdeeld met n = 200 en p = 1 26",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "P( X > 10) = − 1 P( X ≤ 10)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze kans met de GR berekend kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 0,15 (of 15%) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls een kandidaat met p = 1 rekent, ten hoogste 2 scorepunten voor deze\n2\nvraag toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2016-1-q07",
+      "exam_id": "vwo-wiskunde-c-2016-1",
+      "question_number": 7,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Binas / Gegevens opzoeken",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Sociale psychologie",
+      "intro_text": "Na deze test hadden de (mannelijke) proefpersonen een kort gesprek met\neen mannelijke onderzoeker of een vrouwelijke onderzoeker. Hierna\nmoesten ze opnieuw een 2-back-taak doen. Nu werd er niet gekeken naar\nhet aantal goede antwoorden maar naar de reactietijd bij de goede\nantwoorden. De (mannelijke) proefpersonen die een gesprek hadden\ngehad met een vrouw scoorden op deze test aanzienlijk minder goed dan\ndegenen die met een man gesproken hadden. In tabel 2 zie je voor beide\ngroepen de resultaten van deze laatste test.\ntabel 2\nreactietijd van mannen in milliseconde\ngesprek met gemiddelde standaardafwijking\nvrouw 1436 663\nman 1255 589\nnoot 1 Het hier genoemde onderzoek had alleen betrekking op heteroseksuelen.\nWe veronderstellen dat de reactietijden van beide groepen normaal\nverdeeld zijn.",
+      "question_text": "Bereken de kans dat een willekeurig gekozen man uit de groep die een\ngesprek had met een vrouw beter scoorde dan het gemiddelde van de\ngroep die een gesprek had met een man.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "P( X < 1255| µ = 1436 en σ = 663) moet berekend worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze kans met de GR berekend kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 0,39 (of 39%) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2016-1-q08",
+      "exam_id": "vwo-wiskunde-c-2016-1",
+      "question_number": 8,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Sociale psychologie",
+      "intro_text": "Tweede experiment\nIn een tweede experiment was een groep van 112 proefpersonen\nbetrokken, bestaande uit 54 mannelijke en 58 vrouwelijke willekeurig\ngekozen studenten. Voor dit experiment werden tweetallen gevormd.\nVeronderstel dat van deze personen er steeds willekeurig twee aan elkaar\ngekoppeld werden, zonder erop te letten of de persoon een man of vrouw\nis.",
+      "question_text": "Bereken de kans dat de eerste twee tweetallen die zo gevormd werden\nallebei uit een man en een vrouw bestonden. Rond je antwoord af op\nvier decimalen.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "P(1e tweetal is man en vrouw) = 2 112 111 ⋅ ⋅ of",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "P(2e tweetal is man en vrouw) = 2 110 109 ⋅ ⋅ of",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde kans is 0,2539",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": " 54  58 \n  \n54 58  1  1 \n 112 \n \n 2 \n 53  57 \n  \n53 57  1  1 \n 110 \n \n 2 \nOpmerkingen\n− Als een kandidaat de kans op een geheel mannelijk tweetal en de kans\nop een geheel vrouwelijk tweetal berekent en vervolgens het product\ndaarvan bepaalt, ten hoogste 3 scorepunten hiervoor toekennen.\n− Als de factor 2 bij beide kansen niet vermeld is, ten hoogste\n3 scorepunten voor deze vraag toekennen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2016-1-q09",
+      "exam_id": "vwo-wiskunde-c-2016-1",
+      "question_number": 9,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Sociale psychologie",
+      "intro_text": "De proefpersonen van elk tweetal moesten met elkaar een gesprek van\n5 minuten voeren. Na dit gesprek moesten ze individueel een test doen.\nOok hier werd gekeken naar de gemiddelde reactietijd bij de goede\nantwoorden.\nOp grond van eerder onderzoek mogen we aannemen dat de reactietijd\nvan mannen in het algemeen na zo'n gesprek normaal verdeeld is met\neen gemiddelde van 594 milliseconde en een standaardafwijking van\n53 milliseconde.\nZoals al eerder vermeld, vermoeden psychologen dat mannen die een\ngesprek met een vrouw gevoerd hebben, gemiddeld een langere\nreactietijd hebben. De 22 mannen in dit onderzoek die een gesprek met\neen vrouw gevoerd hadden, bleken een gemiddelde reactietijd van\n631 milliseconde te hebben.",
+      "question_text": "Bereken, uitgaande van de genoemde normale verdeling, de kans dat de\ngemiddelde reactietijd van een groep van 22 willekeurig gekozen mannen\n631 milliseconde of meer is.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De standaardafwijking is 53",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "P( X ≥ 631| µ = 594 en σ = ) moet berekend worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze kans met de GR berekend kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De kans is 0,0005 (of 0,05%) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "22\n53\n22\nOpmerkingen\n− Als een oplossing wordt berekend zonder gebruik te maken van de\nn -wet, maximaal 3 scorepunten voor deze vraag toekennen.\n− Als de standaardafwijking wordt afgerond op 11 en de kandidaat\nhierdoor uitkomt op een kans van 0,0004, hiervoor geen scorepunten in\nmindering brengen.\nVraag Antwoord Scores\nFietsen en energie\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 9 moet de volgende opmerking toegevoegd worden: Opmerking: Als een kandidaat het eindantwoord afgerond heeft op 0,001 (of 0,1%) hiervoor geen scorepunten in mindering brengen. Toelichting: In de septembermedelingen is de volgende tekst over groeifactoren en kansen opgenomen: Als een groeifactor of kans wordt gevraagd, geldt voor het eindantwoord: groeifactoren moeten worden genoteerd in minstens twee decimalen en kansen moeten worden genoteerd in minstens twee decimalen of hele procenten. Meer decimalen zijn vereist als dat nodig is om af te wijken van 0 of 1. Hoewel het afronden van",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2016-1-q10",
+      "exam_id": "vwo-wiskunde-c-2016-1",
+      "question_number": 10,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Binas / Gegevens opzoeken",
+        "Formule",
+        "Tabel"
+      ],
+      "group_title": "Fietsen en energie",
+      "intro_text": "De formules voor het basisenergieverbruik, de energie die iemand per\ndag nodig heeft voor alle activiteiten van een lichaam in rust, zoals\nhartwerking, ademhaling, enzovoort, staan in tabel 1. In deze formules is\nB het basisenergieverbruik in kcal (kilocalorieën) per dag en G het\nlichaamsgewicht van de persoon in kg.\ntabel 1\nbasisenergieverbruik\nleeftijdsgroep formule\n18-30 jaar (jongvolwassen) B = 15,3 G + 679\n31-60 jaar (ouder) B = 11,6 G + 879\nEr gelden verschillende formules voor jongvolwassen en voor oudere\npersonen. We vragen ons af welke van deze twee groepen het laagste\nbasisenergieverbruik heeft. Dit hangt volgens de formules in tabel 1 af\nvan het lichaamsgewicht van een persoon.",
+      "question_text": "Onderzoek bij welke lichaamsgewichten tussen 40 en 120 kg de\njongvolwassenen een lager basisenergieverbruik hebben dan de ouderen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2016-1/fig-p08-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het maken van tabellen of grafieken van de bijbehorende formules",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe het snijpunt gevonden kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het basisenergieverbruik voor jongvolwassenen en ouderen is even groot bij 54 kg (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Tot en met 54 kg hebben jongvolwassenen het laagste basisenergieverbruik",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls de grens van 54 kg niet wordt meegerekend voor de jongvolwassenen,\nhiervoor geen scorepunten in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2016-1-q11",
+      "exam_id": "vwo-wiskunde-c-2016-1",
+      "question_number": 11,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Binas / Gegevens opzoeken"
+      ],
+      "group_title": "Fietsen en energie",
+      "intro_text": "Als iemand sport, is de totale energie die hij of zij nodig heeft groter dan\nhet basisenergieverbruik. De formule voor de totale energie T per dag is\nT = 1,3 B + S . Hierbij is B het basisenergieverbruik per dag en S het\nenergieverbruik voor het sporten per dag zoals fietsen, zwemmen en\nhardlopen.\nIn tabel 2 staat het energieverbruik in kcal per kg lichaamsgewicht per uur\nbij fietsen bij een aantal snelheden. Neem aan dat het energieverbruik\ntussen de aangegeven snelheden in lineair verloopt.\ntabel 2\nenergieverbruik bij fietsen\nsnelheid (km/uur) 14 17 20 24 28 35 42\nenergieverbruik 4 6 8 10 12 16 20\n(kcal/kg/uur)\nFrits is 58 jaar en weegt 70 kg. Hij doet mee aan de fietselfstedentocht in\nFriesland, een tocht waarbij op één dag 240 km gefietst wordt. We nemen\naan dat hij de hele tocht rijdt met een snelheid van 25 km/uur.",
+      "question_text": "Bereken het totale energieverbruik van Frits op deze dag.\nIn tabel 2 zie je dat voor een fietser het extra energieverbruik per uur\ntoeneemt bij toenemende snelheid.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2016-1/fig-p08-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "B = 11,6∙70 + 879 = 1691 (kcal)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hij fietst 240 9,6 (uur)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Per uur verbruikt hij 10 + 1 ⋅ 2 = 10,5 (kcal per kg lichaamsgewicht voor 4 het fietsen)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In totaal verbruikt hij 1,3 1691 10,5 9,6 70 ⋅ + ⋅ ⋅ ≈ 9250 (kcal) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "25 =",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2016-1-q12",
+      "exam_id": "vwo-wiskunde-c-2016-1",
+      "question_number": 12,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Fietsen en energie",
+      "intro_text": "Koen fietst met een snelheid van 20 km per uur. Hij weegt 57 kg. Hij wil\nzijn snelheid zo veel verhogen dat hij 200 kcal per uur meer gaat\nverbruiken.",
+      "question_text": "Bereken met welke snelheid Koen moet gaan fietsen om dit te bereiken.\nGeef je antwoord in gehele km/u.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een verbruik van 200 (kcal per uur) (meer) betekent een verbruik van 200 57 ≈ 3,5 (kcal per kg per uur) (meer)",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Zijn verbruik moet 8 + 3,5 = 11,5 (kcal per kg per uur) worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hij moet dus 27 (km/u) gaan fietsen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Hij verbruikt 8 ∙ 57 = 456 (kcal per uur) (1p)\n- Hij wil 656 (kcal per uur) verbruiken (1p)\n- Hij moet dus 656 ( )11,5 (kcal per kg per uur) verbruiken (1p)\n57 ≈\n- Hij moet dus 27 (km/u) gaan fietsen (1p)\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2016-1-q13",
+      "exam_id": "vwo-wiskunde-c-2016-1",
+      "question_number": 13,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Binas / Gegevens opzoeken"
+      ],
+      "group_title": "Fietsen en energie",
+      "intro_text": "Bij een hogere snelheid wordt per uur een grotere afstand afgelegd. Je\nkunt voor elke snelheid die in tabel 2 vermeld wordt, het energieverbruik\nper kg lichaamsgewicht bij het fietsen per afgelegde kilometer berekenen.\nAlex beweert dat dit voor elke snelheid gelijk is. Bert zegt dat dit hoger is\nbij hogere snelheden en Carolien beweert dat dit lager is bij hogere\nsnelheden. Eén van deze drie personen heeft gelijk.",
+      "question_text": "Onderzoek met behulp van tabel 2 wie van de drie gelijk heeft.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voor bijvoorbeeld 14 km fietsen in 1 uur wordt 4 kcal per kg lichaamsgewicht gebruikt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit betekent een energieverbruik voor het fietsen van ( 14 ≈ ) 0,29 (kcal per km per kg lichaamsgewicht)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het berekenen van minstens één waarde van de overige waarden voor het energieverbruik per km (per kg lichaamsgewicht): respectievelijk 0,35; 0,40; 0,42; 0,43; 0,46; 0,48",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus Bert heeft gelijk",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "4",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2016-1-q14",
+      "exam_id": "vwo-wiskunde-c-2016-1",
+      "question_number": 14,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Fietsen en energie",
+      "intro_text": "Bij een duatlon wordt er gefietst en hardgelopen1). Er zijn verschillende\nafstanden mogelijk voor de twee onderdelen. Zo bestaat de\nPowermanduatlon uit 60 km fietsen en 20 km hardlopen. De Zwitserse\nduatlon echter, gaat over 150 km fietsen en 40 km hardlopen.\nJe zou een duatlon kunnen samenstellen waarbij voor elk onderdeel het\nenergieverbruik voor het sporten even groot is. We gaan daarbij uit van\neen atleet die met een dusdanige snelheid hardloopt, dat zijn\nenergieverbruik 1 kcal per afgelegde kilometer is. De atleet fietst met een\nsnelheid waarbij hij 0,4 kcal per km verbruikt. De genoemde waarden voor\nhet energieverbruik gelden steeds per kg lichaamsgewicht.",
+      "question_text": "Bereken de afstanden voor het fietsen en het hardlopen in een duatlon\nvan in totaal 21 km waarbij het energieverbruik van deze atleet voor elk\nonderdeel steeds even groot is.\nnoot 1 Het hardlopen bij een duatlon wordt verdeeld in een stuk voor en een stuk na het\nfietsen maar dat is voor deze opgave niet van belang.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2016-1/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "2,5 km fietsen en 1 km hardlopen kosten evenveel energie",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "De totale afstand is dan 1 + 2,5 = 3,5 km",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus de afstanden moeten ( 21",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 15 km fietsen en 6 km hardlopen",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "3,5 = ) 6 maal zo groot worden\nOpmerking\nAls het juiste antwoord gevonden is door middel van proberen, hiervoor\ngeen scorepunten in mindering brengen.\nVraag Antwoord Scores\nPanelen van Panhuysen",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2016-1-q15",
+      "exam_id": "vwo-wiskunde-c-2016-1",
+      "question_number": 15,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Panelen van Panhuysen",
+      "intro_text": "In figuur 1 zie je (een bewerking van) een paneel van een kunstwerk van\nPaul Panhuysen. Het vierkante paneel is opgebouwd uit 9 bij 9 vakjes, in\ntotaal 81.\nfiguur 1 figuur 2\nVoor de vulling van de vakjes heeft Panhuysen gebruikgemaakt van\nnegen verschillende vormen.\nIn figuur 2 zie je welke negen vormen gebruikt zijn: acht stukken van een\nvierkant met afgeronde hoeken en een leeg vakje in het midden.\nOp elke rij van figuur 1 komt elk van deze negen vormen precies één keer\nvoor.",
+      "question_text": "Bereken hoeveel verschillende mogelijkheden er zijn om negen\nverschillende vormen op één rij te zetten.\nDe kunstenaar heeft niet alleen negen verschillende vormen gebruikt,\nmaar ook negen verschillende kleuren. De vormen kunnen dus in negen\nverschillende kleuren voorkomen. Bij een leeg vakje is geen kleur te zien.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2016-1/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er zijn 9! mogelijkheden",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Dit zijn 362 880 mogelijkheden",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2016-1-q16",
+      "exam_id": "vwo-wiskunde-c-2016-1",
+      "question_number": 16,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Panelen van Panhuysen",
+      "intro_text": null,
+      "question_text": "Bereken hoeveel zichtbaar verschillende mogelijkheden er zijn voor het\neerste vakje linksboven van een paneel.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De 8 stukken van het vierkant kunnen voorkomen in 9 kleuren, dus in totaal 72 mogelijkheden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het lege middenstukje levert 1 extra mogelijkheid op",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor het eerste vakje zijn er dus 73 mogelijkheden",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Er zijn 9 vormen en 9 kleuren, dus 9 9 × mogelijkheden (1p)\n- De 9 blanco zijn niet te onderscheiden, dat levert 8 mogelijkheden\nminder 1\n- Voor het eerste vakje zijn er dus 73 mogelijkheden (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2016-1-q17",
+      "exam_id": "vwo-wiskunde-c-2016-1",
+      "question_number": 17,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Redenering"
+      ],
+      "group_title": "Panelen van Panhuysen",
+      "intro_text": "De kunstenaar heeft zichzelf de volgende beperkingen opgelegd: in een rij\nen in een kolom mag niet twee keer dezelfde vorm voorkomen. Hetzelfde\ngeldt voor de kleuren.\nPanhuysen heeft een handige manier gebruikt om de 81 vakjes op die\nmanier te vullen: door middel van sudoku's. In figuur 3 zie je een\nvoorbeeld van een sudoku.\nfiguur 3\n8 6 2 7 9 1 5 3 4\n5 7 9 4 3 8 2 1 6\n3 4 1 2 6 5 8 7 9\n6 2 5 9 7 3 1 4 8\n4 9 3 1 8 6 7 2 5\n1 8 7 5 4 2 9 6 3\n7 1 4 3 5 9 6 8 2\n2 5 8 6 1 4 3 9 7\n9 3 6 8 2 7 4 5 1\nIn een sudoku worden de cijfers 1 tot en met 9 gebruikt en elk cijfer komt\nin elke rij en in elke kolom precies één keer voor1). Panhuysen nummerde\nde kleuren als volgt: 1 = donkerrood, 2 = lichtrood, 3 = oranje, 4 = geel,\n5 = groen, 6 = lichtblauw, 7 = donkerblauw, 8 = crème en 9 = zwart. De\nvolgorde van de kleuren op het paneel van figuur 1 liet hij corresponderen\nmet die in de sudoku van figuur 3.\nVoor de vormen gebruikte hij dezelfde procedure.",
+      "question_text": "Onderzoek of hij voor de volgorde van de vormen van figuur 1 ook de\nsudoku van figuur 3 heeft gebruikt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2016-1/fig-p11-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Bij gebruik van tweemaal dezelfde sudoku zou in het meest linkse vakje van de bovenste rij dezelfde vorm moeten staan als in het 6e vakje van de tweede rij",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Dit is niet het geval in figuur 1 dus hij heeft twee verschillende sudoku's gebruikt",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een redenering als:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2016-1-q18",
+      "exam_id": "vwo-wiskunde-c-2016-1",
+      "question_number": 18,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Tekenen & Construeren",
+        "Verklaren & Uitleggen",
+        "Elektrische Schakeling"
+      ],
+      "group_title": "Panelen van Panhuysen",
+      "intro_text": "Het totale kunstwerk van Panhuysen bestaat uit een serie van acht\nverschillende panelen van elk 81 vakjes. Al die panelen zijn door middel\nvan sudoku's opgebouwd. In de figuur op de uitwerkbijlage zie je een\nander paneel uit de serie van Panhuysen. In een aantal vakjes is met een\ncijfer de kleur aangegeven. Het vakje rechtsonder is afgedekt met een\ngrijs vakje.",
+      "question_text": "Teken de juiste vorm in het afgedekte vakje en geef aan welke kleur die\nvorm heeft. Licht je antwoord toe.\nnoot 1 Ook in de negen blokken van 3 bij 3 waarin de sudoku verdeeld kan worden, komen\nde cijfers 1 tot en met 9 één keer voor, maar dat is voor deze opgave niet van belang.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2016-1/fig-p11-02.png"
+      ],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2016-1/worksheet-q18.png",
+      "rubric": [
+        {
+          "criterion": "De juiste vorm (een 'linkeronderboogje') tekenen in de figuur",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In de meest rechtse kolom ontbreken 4 (geel) en 1 (donkerrood), in de onderste rij ontbreken 7 (donkerblauw) en 1 (donkerrood)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het vakje rechtsonder moet dus donkerrood (of kleur 1) zijn",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores\nCraps",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2016-1-q19",
+      "exam_id": "vwo-wiskunde-c-2016-1",
+      "question_number": 19,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Craps",
+      "intro_text": "Craps is een bekend Amerikaans casinospel. De speler, de shooter\ngenoemd, gooit met twee zuivere dobbelstenen. Is bij de eerste worp de\nsom van de ogen 7 of 11, dan heeft hij gewonnen. Is de som 2, 3 of 12,\ndan heeft de bank gewonnen. Bij alle andere worpen (met som 4, 5, 6, 8,\n9 of 10) gaat het spel nog verder.\nIn het vervolg van de opgave wordt met een worp van 2, 3, 4 enzovoorts\nsteeds bedoeld een worp met twee dobbelstenen waarbij de som van het\naantal ogen gelijk is aan 2, 3, 4 enzovoorts.\nfoto\nDe kans dat de shooter na één worp gewonnen heeft, is twee keer zo\ngroot als de kans dat hij na één worp verloren heeft.",
+      "question_text": "Laat dat met een berekening zien.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2016-1/fig-p12-01.png",
+        "/exam-assets/vwo-wiskunde-c-2016-1/fig-p12-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "P(7) = en P(11) =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "P(winst) =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor 2, 3 en 12 zijn de kansen respectievelijk 1 36 , 2 36 en 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "P(verlies) = (dus de kans op winst is inderdaad twee keer zo groot 36 als de kans op verlies)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "6 2\n36 36\n8\n36\n36\n4",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2016-1-q20",
+      "exam_id": "vwo-wiskunde-c-2016-1",
+      "question_number": 20,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Craps",
+      "intro_text": "Als de eerste worp gelijk is aan 4, 5, 6, 8, 9 of 10, dan gooit de shooter\nopnieuw. Hij gooit de dobbelstenen dan net zo lang tot hij hetzelfde aantal\nogen als in zijn eerste worp gooit of 7. In het eerste geval wint hij, in het\ntweede geval wint de bank. Zie het schema in de figuur.\nfiguur\nzelfde als 1e worp:\nshooter wint\nNa 1e worp worp van 7:\n(van 4, 5, 6, 8, 9 of 10) bank wint zelfde als 1e worp:\nshooter wint\nniet hetzelfde als\n1e worp én geen 7: worp van 7:\ndoorgaan met bank wint\ngooien\nniet hetzelfde als\n1e worp én geen 7:\nenzovoort\ndoorgaan met\ngooien\nWe rekenen het door voor het geval waarin de eerste worp een 4 is. De\nshooter wint als hij weer 4 werpt en de bank wint als de shooter 7 werpt.\nAls hij iets anders werpt dan 4 of 7, moet hij opnieuw gooien en is de\nsituatie precies hetzelfde als vóór de worp. Dat levert de volgende\nvergelijking op:\np = P(4) + P(geen 4 en geen 7) × p\nHierbij is p de kans dat de shooter na een eerste worp van 4 alsnog wint.\nP(4) is de kans dat hij in een beurt som 4 werpt en P(geen 4 en geen 7) is\nde kans dat hij in een beurt geen 4 en ook geen 7 werpt.",
+      "question_text": "Bereken P(4) en P(geen 4 en geen 7) en bereken met behulp daarvan de\nkans p.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "P(4) = 3",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "P(geen 4 en geen 7) = 27",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het oplossen van de vergelijking p = + ⋅ p",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: p = 1 (of 0,33 (of nauwkeuriger))",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "36\n36\n3 27\n36 36\n3",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2016-1-q21",
+      "exam_id": "vwo-wiskunde-c-2016-1",
+      "question_number": 21,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Craps",
+      "intro_text": "De shooter kan bij een eerste worp van 4 winnen maar ook bij andere\neerste worpen. Men kan berekenen dat de totale kans dat de shooter wint\nbij dit spel gelijk is aan 244 .\n495\nDe shooter betaalt voor elk spelletje € 10 aan de bank: de inzet. Als de\nshooter wint, betaalt de bank € 20 uit aan de shooter. Als de shooter\nverliest, krijgt hij niets uitbetaald. Zie de tabel.\ntabel\nwinst voor de bank € 10 – € 10\n244\nkans\n495",
+      "question_text": "Bereken de verwachtingswaarde van de winst voor de bank bij één\nspelletje. Rond je antwoord af op centen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2016-1/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De kans dat de shooter verliest, is 251",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "E(winst voor de bank) = ⋅ 10 − ⋅ 10",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De verwachtingswaarde van de winst voor de bank per spelletje is € 0,14",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "495\n251 244\n495 495\n5 Inzenden scores\nVerwerk de scores van de alfabetisch eerste vijf kandidaten per examinator in het\nprogramma WOLF.\nZend de gegevens uiterlijk op 26 mei naar Cito.\nDe normering in het tweede tijdvak wordt mede gebaseerd op door kandidaten behaalde\nscores. Als het tweede tijdvak op uw school wordt afgenomen, zend dan ook van uw\ntweede-tijdvak-kandidaten de deelscores in met behulp van het programma WOLF.\neinde \naanvulling op het correctievoorschrift 2016-1\nwiskunde C vwo\nCentraal examen vwo\nTijdvak 1\nCorrectievoorschrift\nAan de secretarissen van het eindexamen van de scholen voor vwo\nBij het centraal examen wiskunde C vwo:\nOp pagina 8, bij vraag 9 moet de volgende opmerking toegevoegd worden:\nOpmerking:\nAls een kandidaat het eindantwoord afgerond heeft op 0,001 (of 0,1%) hiervoor geen\nscorepunten in mindering brengen.\nToelichting:\nIn de septembermedelingen is de volgende tekst over groeifactoren en kansen\nopgenomen:\nAls een groeifactor of kans wordt gevraagd, geldt voor het eindantwoord: groeifactoren\nmoeten worden genoteerd in minstens twee decimalen en kansen moeten worden\ngenoteerd in minstens twee decimalen of hele procenten. Meer decimalen zijn vereist\nals dat nodig is om af te wijken van 0 of 1.\nHoewel het afronden van een kans van 0,000529… op 0,001 wiskundig gezien\nongewenst is (er is sprake van bijna een verdubbeling), is de afronding op 0,001 (0,1%)\nop grond van de bovenstaande mededeling verdedigbaar.\nNB\na. Als het werk al naar de tweede corrector is gezonden, past de tweede corrector\ndeze aanvulling op het correctievoorschrift toe in zowel de eigen toegekende scores als\nin de door de eerste corrector toegekende scores en meldt deze wijziging aan de eerste\ncorrector. De tweede corrector vermeldt daarbij dat deze late wijziging een gevolg is van\nde aanvulling door het CvTE.\nb. Als eerste en tweede corrector al overeenstemming hebben bereikt over de scores\nvan de kandidaten, past de eerste corrector deze aanvulling op het correctievoorschrift\ntoe en meldt de hierdoor ontstane wijziging in de scores aan de tweede corrector. De\neerste corrector vermeldt daarbij dat deze late wijziging een gevolg is van de aanvulling\ndoor het CvTE.\nHet CvTE is zich ervan bewust dat dit leidt tot enkele aanvullende handelingen van\nadministratieve aard. Deze extra werkzaamheden zijn in het belang van een goede\nbeoordeling van de kandidaten.\nIk verzoek u dit bericht door te geven aan de correctoren wiskunde C vwo.\nHet College voor Toetsen en Examens,\nNamens deze, de voorzitter,\ndrs. P.J.J. Hendrikse",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q9: bij vraag 9 moet de volgende opmerking toegevoegd worden: Opmerking: Als een kandidaat het eindantwoord afgerond heeft op 0,001 (of 0,1%) hi"
+  ]
+}

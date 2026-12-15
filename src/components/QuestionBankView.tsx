@@ -111,6 +111,7 @@ export interface QuestionBankViewProps {
   onToggleFocusMode?: () => void;
   navigationRequest?: QuestionNavigationRequest | null;
   onNavigationHandled?: (nonce: number) => void;
+  onSubjectChange?: (subject: Subject | 'ALL') => void;
 }
 
 function difficultyBadgeStyle(category: EnrichedQuestion['difficulty_category']): string {
@@ -132,6 +133,7 @@ export function QuestionBankView({
   onToggleFocusMode,
   navigationRequest = null,
   onNavigationHandled,
+  onSubjectChange,
 }: QuestionBankViewProps) {
   const [selectedSubject, setSelectedSubject] = useState<Subject | 'ALL'>('ALL');
   const [selectedTopic, setSelectedTopic] = useState<string>('ALL');
@@ -180,6 +182,10 @@ export function QuestionBankView({
     setSelfScoresByQuestion(initialScores);
     setNotesByQuestion(initialNotes);
   }, []);
+
+  useEffect(() => {
+    onSubjectChange?.(selectedSubject);
+  }, [selectedSubject, onSubjectChange]);
 
   useEffect(() => {
     refreshLocalState();

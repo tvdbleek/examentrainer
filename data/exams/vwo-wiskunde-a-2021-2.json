@@ -1,0 +1,1005 @@
+{
+  "id": "vwo-wiskunde-a-2021-2",
+  "subject": "Wiskunde A",
+  "year": 2021,
+  "period": 2,
+  "title": "VWO Wiskunde A 2021 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 2.1,
+  "max_points": 80,
+  "source_url": "https://www.examenblad.nl/2021/vwo/vakken/exacte-vakken/wiskunde-a-vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-a-2021-2-q01",
+      "exam_id": "vwo-wiskunde-a-2021-2",
+      "question_number": 1,
+      "subject": "Wiskunde A",
+      "topic": "Veranderingen & Differentiëren",
+      "subtopics": [
+        "Verklaren & Uitleggen",
+        "Snelheid"
+      ],
+      "group_title": "Kopgroep",
+      "intro_text": "Vlakke etappes van grote meerdaagse\nwielerwedstrijden, zoals de Tour de\nFrance, voltrekken zich vaak volgens\nhetzelfde patroon. Een groep wielrenners,\nde vluchters, vertrekt vroeg in de etappe\nvoor een aanval en blijft daarna een\naantal uren voor de rest van de\nwielrenners, het peloton, uit rijden.\nDeze opgave gaat uitsluitend over\nvlakke etappes.\nOp zeker moment in een bepaalde etappe is er een groep vluchters die\nmet een snelheid van 50 km/uur rijdt. De vluchters zijn op dat moment op\n25 km van de eindstreep. Het peloton rijdt met een snelheid van\n53 km/uur en is op datzelfde moment nog 28 km van de eindstreep.",
+      "question_text": "Haalt het peloton de vluchters in voordat zij bij de eindstreep zijn, ervan\nuitgaand dat zowel de vluchters als het peloton niet harder of langzamer\ngaan rijden? Licht je antwoord toe.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2021-2/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vluchters zijn nog 25 0,5 (uur) onderweg",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het peloton is nog 28 0,52... (uur) onderweg",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het peloton haalt de vluchters dus niet in",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "50 =\n53 =\nof\n- De vluchters zijn nog 25 0,5 (uur) onderweg (1p)\n50 =\n- Het peloton legt (in een half uur) 0,5 53 × = 26,5 (km) af (1p)\n- (Dit is minder dan 28 km, dus) het peloton haalt de vluchters niet in (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2021-2-q02",
+      "exam_id": "vwo-wiskunde-a-2021-2",
+      "question_number": 2,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Kopgroep",
+      "intro_text": "In het laatste uur van de etappe gaan de wielrenners in het peloton vaak\njagen: ze gaan dan nog wat harder fietsen om de vluchters in te halen.\nDe wiskundige Hendrik Van Maldeghem heeft een formule ontwikkeld\nwaarmee voor vlakke etappes berekend kan worden hoeveel kilometer het\npeloton nodig heeft om een groep vluchters in te halen.\nAls de vluchters een constante snelheid hebben van 50 km/uur, ziet de\nformule er als volgt uit:\n6 ×× a p 2\nK =\n3( p - 50) + 6 ×× a p c ×+ 9( p - 50) 2\nHierin is:\nK het aantal kilometers voor de eindstreep waarop het peloton moet\nbeginnen te jagen om de achterstand nog in te lopen;\na de achterstand van het peloton op het moment dat het jagen moet\nbeginnen, uitgedrukt in uren;\np de snelheid van het peloton tijdens het jagen in km/uur, met p\ntussen 50 en 75 km/u;\nc hangt af van het aantal vluchters s:\n- als s  10 , dan geldt c = 10 - s ,\n- als s  10 , dan geldt c = 0 .\nBij deze formule wordt ervan uitgegaan dat het peloton tijdens het jagen\nmet dezelfde constante snelheid blijft rijden.\nWe gaan er in deze opgave steeds van uit dat de vluchters een constante\nsnelheid hebben van 50 km/uur.\nOp een gegeven moment heeft een groep van 8 vluchters 10 minuten\nvoorsprong.\nDe afstand van het peloton tot de aankomst is op dat moment nog 80 km.\nHet peloton begint op dat moment te jagen.",
+      "question_text": "Bereken met de formule de minimale snelheid waarmee het peloton moet\ngaan jagen om de vluchters te kunnen inhalen. Geef je antwoord in een\ngeheel aantal km/uur.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vergelijking 80 = 60 moet worden 3( p - 50) + 6 × 10 × p ×+ 2 9( p - 50) 2 60 opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: ( p = 56,07... dus) 57 (km/uur)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "6 × 10 × p 2\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 2, moet de volgende Opmerking worden toegevoegd: Opmerking Voor het eindantwoord 56 (km/uur) geen scorepunten in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2021-2-q03",
+      "exam_id": "vwo-wiskunde-a-2021-2",
+      "question_number": 3,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Bewijzen & Afleiden",
+        "Raaklijn & Helling"
+      ],
+      "group_title": "Kopgroep",
+      "intro_text": "Voor groepen vluchters die uit 10 of meer wielrenners bestaan, en\nwaarvoor de achterstand van het peloton 6 minuten is, is de formule te\n0,1 × p 2\nherleiden tot K = .\np - 50\nOok hier nemen we aan dat het peloton altijd rijdt met snelheden tussen\n50 en 75 km/uur.\nVoor de afgeleide d K d K 0,1 × p × ( p - 100)\ngeldt: = .\nd p d p ( p - 50) 2",
+      "question_text": "Toon aan dat deze formule van de afgeleide volgt uit de formule van K.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 8,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "= d p ( p - 50) 2 d K - 1 2 - 2 (of = 2 0,1 × × p × ( p - 50) + 0,1 × p ×- 1( p - 50) )",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "=",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit herleiden tot = =",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "d K 2 0,1 × × p × ( p - 50) - 0,1 × p 2 × 1\nd p\nd K 0,2 × p 2 - 0,2 50 × p - 0,1 × p 2\nd p ( p - 50) 2\nd K 0,1 × p 2 - 10 × p 0,1 × p × ( p - 100)\nd p ( p - 50) 2 ( p - 50) 2\nOpmerkingen\n- Als bij het differentiëren de product- of de quotiëntregel niet is\ngebruikt, mogen voor het eerste antwoordelement geen scorepunten\nworden toegekend.\n- Voor het eerste antwoordelement mag voor een niet volledig juist\nantwoord 1 scorepunt worden toegekend.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2021-2-q04",
+      "exam_id": "vwo-wiskunde-a-2021-2",
+      "question_number": 4,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Grafiek tekenen",
+        "Tekenen & Construeren"
+      ],
+      "group_title": "Kopgroep",
+      "intro_text": "De afstand K, benodigd om de vluchters in te halen, wordt steeds kleiner\nals de snelheid p van het peloton hoger wordt.\nToon dit aan met behulp van een schets van de grafiek van d K",
+      "question_text": ".\nd p",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "p (met p tussen 50 en 75)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "p ligt voor p tussen 50 en 75 onder de p-as, dus K is voor d p tussen 50 en 75 een dalende functie",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De afstand K wordt dus steeds kleiner als p groter wordt",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een schets van d K\nd\nDe grafiek van d K\nDichtheidshoogte",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2021-2-q05",
+      "exam_id": "vwo-wiskunde-a-2021-2",
+      "question_number": 5,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Vergelijking"
+      ],
+      "group_title": "Dichtheidshoogte",
+      "intro_text": "De prestaties van een vliegtuig zijn afhankelijk van vele factoren, zoals de\nluchtdruk, de temperatuur en de hoogte waarop het vliegtuig vliegt.\nVoor en tijdens een vlucht worden er allerlei berekeningen gemaakt,\nbijvoorbeeld om te bepalen hoeveel brandstof het vliegtuig nodig heeft en\nhoe steil het vliegtuig kan stijgen en dalen.\nOm onder allerlei verschillende omstandigheden dezelfde\n(veiligheids)richtlijnen te kunnen hanteren, ontwikkelde de Internationale\nBurgerluchtvaartorganisatie het model van de zogeheten\nstandaardatmosfeer.\nDit model geldt slechts beperkt, want in werkelijkheid blijft de temperatuur\nvanaf een bepaalde hoogte constant op –56,5 °C.\nIn het model gelden de volgende formules:\n- Voor de temperatuur: T = 15 0,0065 - h met T de temperatuur\nin °C en h de hoogte in meter (m).\n5,2561\n 0,0065 h \n- Voor de luchtdruk: L = 1013,25 ×  1 -  met L de luchtdruk\n 288,15 \nin hectopascal (hPa) en h de hoogte in meter (m).\nDe luchtdruk L is nooit kleiner dan nul. Vanaf een bepaalde hoogte geeft\nde formule voor L geen uitkomsten meer.",
+      "question_text": "Onderzoek vanaf welke hoogte dat is. Geef je antwoord in hele\nkilometers.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "L (44 000) = 6,6... 10 × - 9",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "L (45 000) bestaat niet",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: (vanaf) 45 (km)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n0,0065 h\n- De formule is niet meer geldig als 1 -  0 (1p)\n288,15\n0,0065 h\n- Beschrijven hoe de vergelijking 1 - = 0 kan worden opgelost (1p)\n288,15\n- Het antwoord: h = 44 330,7... (m), dus het antwoord: (vanaf) 45 (km) (1p)\n\n**Aanvulling correctievoorschrift:**\n- bij vraag 5, moeten altijd 3 scorepunten worden toegekend, ongeacht of er wel of geen antwoord gegeven is, en ongeacht het gegeven antwoord. Toelichting: Sommige rekenmachines hebben geen probleem met het oplossen van de vergelijking L = 0. Kandidaten die een rekenmachine gebruiken die deze vergelijking wel kan oplossen, hebben een onterecht voordeel\n- bij vraag 5 ten opzichte van de kandidaten die een rekenmachine gebruiken die dit niet kan. NB a. Als het werk al naar de tweede corrector is gezonden, past de tweede corrector deze aanvulling op het correctievoorschrift toe in zowel de eigen toegekende scores als in de door de eerste corrector toegekende scores en meldt deze wijziging aan de eerste corrector. De tweede corrector vermeldt daarbij dat deze late wijziging een gevolg is van de aanvulling door het CvTE. b. Als eerste en tweede corrector al overeenstemming hebben bereikt over de scores van de kandidaten, past de eerste corrector de",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2021-2-q06",
+      "exam_id": "vwo-wiskunde-a-2021-2",
+      "question_number": 6,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Dichtheidshoogte",
+      "intro_text": "In het model neemt de temperatuur af bij toenemende hoogte.",
+      "question_text": "Bereken volgens het model de luchtdruk op de hoogte waar de\ntemperatuur –56,5 °C is. Geef je antwoord in hPa en in één decimaal.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Beschrijven hoe de vergelijking 15 - 0,0065 h =- 56,5 kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oplossing: h = 11 000",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "L = (1013,25 ×  1 -  = ) 226,3 (hPa)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": " ×  5,2561\n0,0065 11000\n 288,15 \nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2021-2-q07",
+      "exam_id": "vwo-wiskunde-a-2021-2",
+      "question_number": 7,
+      "subject": "Wiskunde A",
+      "topic": "Veranderingen & Differentiëren",
+      "subtopics": [
+        "Berekenen",
+        "Verklaren & Uitleggen",
+        "Raaklijn & Helling"
+      ],
+      "group_title": "Dichtheidshoogte",
+      "intro_text": "De luchtdruk neemt af bij toenemende hoogte, dus de grafiek van L is\ndalend.",
+      "question_text": "Beredeneer aan de hand van een formule van de afgeleide van L, zonder\ngetallen in te vullen of een schets/tekening te maken, of de luchtdruk\ntoenemend of afnemend daalt als h toeneemt.\nIn werkelijkheid zal een vliegtuig zelden in een standaardatmosfeer\nvliegen. Daarom worden de werkelijke omstandigheden waarin het\nvliegtuig zich bevindt, omgerekend naar de standaardatmosfeer. Het\nresultaat van deze berekening is de zogenoemde dichtheidshoogte (D).\nDit is de theoretische hoogte waarop het vliegtuig zich zou bevinden in de\nstandaardatmosfeer. Met de berekende dichtheidshoogte kan de piloot\nvolgens de richtlijnen de veilige landingssnelheid bepalen.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 9,
+      "difficulty_category": "moeilijk",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "L' = 5,2561 1013,25 × ×  1 -  ×-  288,15  288,15 (of een gelijkwaardige uitdrukking)",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Als h toeneemt, neemt  1 -  af",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "( L' is steeds negatief en) als  1 -  afneemt, wordt L' steeds  288,15  minder negatief",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "L is dus afnemend dalend",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "  4,2561\n0,0065 h 0,0065\n 0,0065 h \n 288,15 \n 0,0065 h \nOpmerkingen\n- Als bij het differentiëren de kettingregel niet is gebruikt, mogen voor\nhet eerste antwoordelement geen scorepunten worden toegekend.\n- Voor het eerste antwoordelement mag voor een niet volledig juist\nantwoord 1 scorepunt worden toegekend.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2021-2-q08",
+      "exam_id": "vwo-wiskunde-a-2021-2",
+      "question_number": 8,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Dichtheidshoogte",
+      "intro_text": "Het berekenen van de dichtheidshoogte D gaat als volgt:\n1 Meet de werkelijke luchtdruk en bereken met behulp van de formule\nvoor L de bijbehorende theoretische hoogte. Deze hoogte wordt de\ndrukhoogte ( h ) (in m) genoemd.\nP\n2 Bereken de theoretische temperatuur ( T ) die volgens het model van\nP\nde standaardatmosfeer hoort bij deze drukhoogte.\n3 Meet de werkelijke temperatuur ( T ).\nW\n4 Nu geldt voor de dichtheidshoogte: D = h + 36,576 ( × T - T ) ,\nP W P\nmet D en h in m, W T en T in °C.\nP P\nDe piloot van een vliegtuig wil haar landing inzetten.\nDe luchtdrukmeter geeft 990 hPa aan, de temperatuur is 21,4 °C.",
+      "question_text": "Bereken de dichtheidshoogte die hierbij hoort. Geef je antwoord in hele\nmeters.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Beschrijven hoe de vergelijking 1013,25 ×  1 -  = 990  288,15  kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De oplossing: h = 195,3...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Bij h = P 195,3... hoort T = P 15 - 0,0065 195,3... ( 13,7...) × =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "D = 195,3... 36,576 (21,4 13,7...) + × - = 475,8... , dus het antwoord is 476 (m)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "  5,2561\n0,0065 h",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2021-2-q09",
+      "exam_id": "vwo-wiskunde-a-2021-2",
+      "question_number": 9,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Lineair"
+      ],
+      "group_title": "Dichtheidshoogte",
+      "intro_text": "Er bestaat een vuistregel om de drukhoogte h te bepalen. Deze\nP\nvuistregel is op grote hoogte niet bruikbaar, maar is wel geschikt als een\nvliegtuig op een lagere hoogte vliegt.\nDe vuistregel luidt: h = 8,23 (1013,25 × - M ) met M de gemeten luchtdruk\nP\nin hPa en h in m.\nP\nDoor deze formule voor de drukhoogte in te vullen in de formule voor de\ntemperatuur in het model van de standaardatmosfeer, kan een lineair\nverband worden opgesteld tussen M en T .\nP\nDit verband heeft de vorm T = a M × + b met M in hPa en T in °C.\nP P",
+      "question_text": "Bereken de waarden van a en b. Geef a en b in drie decimalen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "T P = 15 - 0,0065 (8,23 (1013,25 × × - M ))",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "a =- ( 0,0065 8,23 × ×- = 1 )0,053",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "b = (15 - 0,0065 8,23 1013,25 ) × × =- 39,204",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores\nBeweging",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2021-2-q10",
+      "exam_id": "vwo-wiskunde-a-2021-2",
+      "question_number": 10,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Grafiek"
+      ],
+      "group_title": "Beweging",
+      "intro_text": "In Utrecht staat het kunstwerk Beweging van de kunstenaar\nLolke van der Bij. Het is opgebouwd uit drie even grote golvende stalen\nbalken die onder gelijke hoeken tegen elkaar staan. Zie de foto.\nfoto bovenaanzicht\nZoals je in het bovenaanzicht kunt zien, kijk je bij de foto recht naar de\nlinker balk. Je ziet slechts twee balken, want de derde balk bevindt zich\nprecies achter de rechter balk op de foto. Op de foto is de breedte van de\nrechter balk precies de helft van die van de linker balk.\nIn de figuur is in een assenstelsel een verkleind model van de situatie op\nde foto weergegeven. De randen van de linker en rechter balk zijn\nsinusoïden.\nfiguur\nDoor het midden van het kunstwerk loopt een denkbeeldige verticale lijn\nwaarop de balken elkaar raken. Deze lijn is de x-as in het model.\nIn het verkleinde model zijn de x- en y-waarden de afmetingen in mm.\nEen formule voor de bovenste sinusoïde in de figuur is:\n  \ny = 5,70 + 1,90sin  ( x - 33) \n 22 \nZoals eerder vermeld, is op de foto de breedte van de rechter balk precies\nde helft van die van de linker balk. De formule van de onderste sinusoïde\nin de figuur heeft de vorm y =+ a b sin (  c x d - )  .",
+      "question_text": "Bereken mogelijke waarden voor a, b, c en d in deze formule. Geef a, b en\nc in twee decimalen en d in gehelen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De evenwichtsstand is a =- =- 2,85",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De amplitude is b = = 0,95 en de periode blijft gelijk, dus 2  c = ( = ) 0,14",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Uit c = volgt dat de periode 44 is",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De grafiek gaat bij x = 1 4 44 × stijgend door de evenwichtsstand dus d = 11",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "5,70\n2\n1,90\n22\n\n22\nof\n5,70\n- De evenwichtsstand is a =- =- 2,85 (1p)\n2\n- De amplitude is 1,90 = 0,95 en de periode blijft gelijk, dus\n2\n\nc = ( = ) 0,14 1\n22\n- Wegens symmetrie: de grafiek gaat dalend door de evenwichtsstand bij\nx = 33 1\n- Dus b =- 0,95 en d = 33 (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2021-2-q11",
+      "exam_id": "vwo-wiskunde-a-2021-2",
+      "question_number": 11,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Formule"
+      ],
+      "group_title": "Beweging",
+      "intro_text": "  \nDe formule y = 5,70 + 1,90sin  ( x - 33)  hoort bij de bovenste\n 22 \nsinusoïde in de figuur, dus bij de buitenrand van de linker balk op de foto.\nDe sinusoïde daaronder in de figuur hoort bij de binnenrand van de linker\nbalk op de foto.\nIn werkelijkheid zijn de afmetingen van het kunstwerk 80 keer zo groot als\ndie van het model.",
+      "question_text": "Stel een formule op voor de werkelijke afstand in cm tussen de\nbinnenrand van de linker balk en de denkbeeldige verticale lijn door het\nmidden van het kunstwerk uitgedrukt in x, de hoogte vanaf de grond\nin cm.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Een formule die hoort bij de binnenrand van de linker balk in de figuur    is y = 1,90 1,90sin +  ( x - 33) ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De werkelijke evenwichtsstand en amplitude zijn 1,90 80 × = 152 mm, dit is 15,2 cm",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "= 264 cm",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "= 352 cm, dit geeft c = ( = )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een formule is y = 15,2 15,2sin +  ( x - 264) ",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": " 22 \nEen x-coördinaat van het beginpunt wordt 33 80 ×\n10\nDe periode wordt 44 80 × 2  \n10 352 176\n  \n 176 \nOpmerkingen\n- Als het omrekenen van mm naar cm vergeten is, hiervoor in totaal\n1 scorepunt in mindering brengen.\n- Als de waarde van c wordt gegeven als decimaal getal, hiervoor geen\nscorepunten in mindering brengen.\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2021-2-q12",
+      "exam_id": "vwo-wiskunde-a-2021-2",
+      "question_number": 12,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule"
+      ],
+      "group_title": "Beweging",
+      "intro_text": "Op zonnige dagen werpt het kunstwerk een schaduw op het grasveld. De\nlengte van deze schaduw is afhankelijk van de hoogte van de zon op dat\nmoment.\nDe maximale hoogte waarop de zon op een bepaalde dag in 2021 staat,\nwordt bij benadering gegeven door de formule:\nH = 38,0 + 23,5sin(0,0172( t - 80))\nHierin is H de hoogte van de zon boven de horizon in graden en t de\nbetreffende dag in het jaar met t = 0 op 1 januari 2021.\nAls de maximale hoogte van de zon op een dag 45 graden is, wordt de\nschaduw van het kunstwerk op dat moment even lang als het kunstwerk\nzelf. Dit gebeurt op twee dagen in 2021, op 8 april voor het eerst.",
+      "question_text": "Bereken op welke andere dag in 2021 dit voor de tweede keer gebeurt. Je\nkunt hierbij de tabel gebruiken.\ntabel",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2021-2/fig-p09-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De vergelijking 45 = 38,0 + 23,5sin(0,0172( t - 80)) moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Oplossen van deze vergelijking geeft ( t = 97,5... en) t = 245,0...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De tweede dag (bij t = 245,0... ) is: 3 september",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Kaartenhuis",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2021-2-q13",
+      "exam_id": "vwo-wiskunde-a-2021-2",
+      "question_number": 13,
+      "subject": "Wiskunde A",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Directe formule"
+      ],
+      "group_title": "Kaartenhuis",
+      "intro_text": "Door speelkaarten op elkaar te stapelen, foto\nkan je een kaartenhuis bouwen.\nOp de foto zie je een kaartenhuis van drie\nlagen.\nHet kaartenhuis op de foto is gebouwd\nvolgens de zogeheten driehoeksconstructie.\nBij de driehoeksconstructie ga je als volgt te\nwerk:\n- Zet steeds naast elkaar twee kaarten\nschuin tegen elkaar (de zwarte lijnstukken\nin de figuur hieronder).\n- Leg een kaart op de toppen (de\ngestippelde lijnstukken in de figuur).\n- Ga door tot het kaartenhuis af is.\nIn de figuur is dit schematisch weergegeven voor een kaartenhuis van vier\nlagen.\nfiguur\nIn deze opgave beschouwen we kaartenhuizen die volgens de\ndriehoeksconstructie zijn gebouwd.\nZowel het aantal staande kaarten als het aantal liggende kaarten in een\nlaag vormt een rekenkundige rij. Door voor beide aantallen een directe\nformule op te stellen, kan een directe formule voor het totaal aantal\nkaarten in een laag gevonden worden.\nDeze formule is K n ( ) = 3 n - , met 1 K n het totaal aantal kaarten in de ( )\nn-de laag. De liggende kaarten horen bij de laag waarop ze liggen, dus de\nbovenste liggende kaart in de figuur hoort bij laag 2.",
+      "question_text": "Stel voor zowel de staande kaarten als voor de liggende kaarten in de\nn-de laag een directe formule op en toon daarmee aan dat K n ( ) = 3 n - . 1\nHet totaal aantal kaarten in een kaartenhuis van n lagen noemen we\nT n ( ) = 3 n 2 + 1 n\nT n . Een directe formule hiervoor is ( ) .\n2 2",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2021-2/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het aantal staande kaarten in de n-de laag is 2n",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het aantal liggende kaarten in de n-de laag is n - , 1 dus K n ( ) = 2 n + n - = 1 3 n - 1",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Het aantal liggende kaarten in de n-de laag is n - 1 (1p)\n- Het aantal staande kaarten in de n-de laag is 2n,\ndus K n ( ) = 2 n + n - = 1 3 n - 1 1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2021-2-q14",
+      "exam_id": "vwo-wiskunde-a-2021-2",
+      "question_number": 14,
+      "subject": "Wiskunde A",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Somrij"
+      ],
+      "group_title": "Kaartenhuis",
+      "intro_text": "Omdat ( ) T n de somrij is van K n moet gelden: ( ) ( ) T n - T n ( - 1) = K n ( ) .",
+      "question_text": "Toon met behulp van de formules van K n en ( ) ( ) T n aan dat inderdaad\ngeldt dat ( ) T n - T n ( - 1) = K n ( ) .",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "T n ( - 1) = 3 ( n - 1) 2 + 1 ( n - 1)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft T n ( - 1) = 3 ( n 2 - 2 n + 1) + 1 ( n - 1)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus T n ( - 1) = 3 n 2 - 2 1 n + 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt T n ( ) - T n ( - 1) = 3 n 2 + 1 n - ( 3 n 2 - 2 1 n + 1) = 3 n - 1( = K n ( ))",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2 2\n2 2\n2 2\n2 2 2 2",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2021-2-q15",
+      "exam_id": "vwo-wiskunde-a-2021-2",
+      "question_number": 15,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Kaartenhuis",
+      "intro_text": "Een pakje speelkaarten, inclusief jokers, bestaat uit 54 kaarten.",
+      "question_text": "Bereken hoeveel pakjes speelkaarten nodig zijn voor het kaartenhuis\nwaarbij voor de onderste laag zoveel mogelijk kaarten van één pakje\nspeelkaarten zijn gebruikt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "K n = ( ) 54 geeft n = 18,3... , dus het aantal lagen is 18",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er geldt (18) T = 495",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "495 = 9,1... , dus 10 pakjes speelkaarten",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "54\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2021-2-q16",
+      "exam_id": "vwo-wiskunde-a-2021-2",
+      "question_number": 16,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Vergelijking"
+      ],
+      "group_title": "Kaartenhuis",
+      "intro_text": "Met de kaarten van drie pakjes speelkaarten wordt een zo hoog mogelijk\nkaartenhuis gebouwd. Met de kaarten die overblijven wordt daarna een\ntweede zo hoog mogelijk kaartenhuis gebouwd. Zo gaat men door totdat\nalle kaarten op zijn of totdat er te weinig kaarten over zijn om nog een\nkaartenhuis te bouwen.",
+      "question_text": "Onderzoek met een berekening welke kaartenhuizen gebouwd zullen\nworden.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "T (2) = 7 , T (10) = 155 en T (11) = 187",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "(3 54 × = 162 , dus) het eerste kaartenhuis heeft 10 lagen en er blijven (162 155 ) 7 - = kaarten over voor het tweede kaartenhuis",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Daarmee kan precies een tweede kaartenhuis van 2 lagen worden gebouwd",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- (3 54 × = 162 , dus) de vergelijking T n = ( ) 162 moet worden opgelost (1p)\n- Beschrijven hoe de oplossing n = 10,2... kan worden gevonden (1p)\n- Het eerste kaartenhuis heeft 10 lagen en er blijven\n(162 155 ) 7 - = kaarten over voor het tweede kaartenhuis 1\n- T (2) = 7 , dus er kan precies een tweede kaartenhuis van 2 lagen worden\ngebouwd 1\nOpmerking\nVoor het eerste antwoordelement in het eerste antwoordalternatief mag\nvoor een niet volledig juist antwoord 1 scorepunt worden toegekend.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2021-2-q17",
+      "exam_id": "vwo-wiskunde-a-2021-2",
+      "question_number": 17,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Formule",
+        "Herleiden"
+      ],
+      "group_title": "Kaartenhuis",
+      "intro_text": "T n ( ) = 3 ( n + 1 ) 2 - 1\nDe formule voor ( ) T n is te herleiden tot .\n2 6 24\nOmdat je bij het bouwen van een kaartenhuis met de n-de laag begint,\nmoet je van tevoren weten uit hoeveel lagen een kaartenhuis bestaat als\nje weet hoeveel speelkaarten je gebruikt. Daarvoor is het handig om een\nformule te hebben waarin n wordt uitgedrukt in T.\nT = 3 ( n + 1 ) 2 - 1",
+      "question_text": "Herleid tot een formule van de vorm n = aT + b + c .\n2 6 24\nGeef de waarden van a, b en c in twee decimalen.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "( n + 1 ) 2 = 24 (of ( n + 0,166...) 2 = )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft n + 1 = 24 (of n + 0,166... = )",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: n = 0,67 T + 0,03 - 0,17",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "T + 1 T + 0,0416...\n6 3 1,5\n2\nT + 1 T + 0,0416...\n6 3 1,5\n2\nVraag Antwoord Scores\nBevolkingsgroei",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2021-2-q18",
+      "exam_id": "vwo-wiskunde-a-2021-2",
+      "question_number": 18,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Vergelijking"
+      ],
+      "group_title": "Bevolkingsgroei",
+      "intro_text": "Deze opgave gaat over een algemeen model voor de bevolkingsgroei\nwaarbij men gebruikmaakt van de populatiegroei-ratio. Dit is een maat\nvoor de bevolkingsgroei. De populatiegroei-ratio is als volgt gedefinieerd:\n W t ( ) \nln  \n W (0) \nr = 1000 ×\nt\nHierin is r de populatiegroei-ratio, W (0) de wereldbevolking in miljoenen\nop een bepaald tijdstip en W t de wereldbevolking in miljoenen t jaar ( )\nlater.\nDoor verschillende aannames voor de populatiegroei-ratio te doen, komt\nmen tot verschillende voorspellingen voor de grootte van de\nwereldbevolking.\nOp 1 juli 2015 was de wereldbevolking 7383 miljoen en op 1 juli 2020 was\ndat 7834 miljoen.\nMen wil de wereldbevolking op 1 juli 2025 berekenen met behulp van de\npopulatiegroei-ratio uit de periode 2015-2020. Neem aan dat deze ratio in\nde toekomst gelijk blijft.",
+      "question_text": "Bereken met behulp van deze aanname de wereldbevolking op\n1 juli 2025. Geef je antwoord in gehele miljoenen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "r 1000 11,858...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De vergelijking 1000 × = 11,858... moet worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze vergelijking kan worden opgelost",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 8313 (miljoen)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": " 7834 \nln 7383  \n= ×   =\n5\n W (10) \nln  \n 7383 \n10\nof\n 7834   W (10) \nln   ln  \n 7383   7834 \n- Omdat r gelijk blijft, geldt 1000 × = 1000 × (1p)\n5 5\nDit geeft 7834 W (10)\n- = (1p)\n7383 7834\n- Beschrijven hoe deze vergelijking kan worden opgelost (1p)\n- Het antwoord: 8313 (miljoen) (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2021-2-q19",
+      "exam_id": "vwo-wiskunde-a-2021-2",
+      "question_number": 19,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Formule"
+      ],
+      "group_title": "Bevolkingsgroei",
+      "intro_text": "De formule voor de populatiegroei-ratio kan worden herleid tot een\nformule van de vorm:\nW t ( ) = W (0) e × 0,001 ×× r t",
+      "question_text": "Geef deze herleiding.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "r = 1000 × geeft ln   =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit geeft = e",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Hieruit volgt W t ( ) = W (0) e × 1000 (en dit geeft W t ( ) = W (0) e × 0,001 ×× r t )",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": " W t ( ) \nln  \n W (0)   W t ( )  r t ×\nt  W (0)  1000\nr t ×\nW t ( ) 1000\nW (0)\nr t ×\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2021-2-q20",
+      "exam_id": "vwo-wiskunde-a-2021-2",
+      "question_number": 20,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Logaritme"
+      ],
+      "group_title": "Bevolkingsgroei",
+      "intro_text": "Als de populatiegroei-ratio over twee even lange aaneengesloten\nperioden bekend is, kan de populatiegroei-ratio over de twee perioden\nsamen als volgt worden berekend:\nr + r\nr = 1 2 r + r = 2 r .\nofwel 1 2\n2\nHierin is 1r de populatiegroei-ratio over de eerste periode, 2r de\npopulatiegroei-ratio over de tweede periode en r de populatiegroei-ratio\nover de twee perioden samen.\n W t ( )   W (2 ) t   W (2 ) t \nln   ln   ln  \n W (0)   W t ( )   W (0) \nNeem 1 r = 1000 × , 2 r = 1000 × en r = 1000 × .\nt t 2 t",
+      "question_text": "Toon met behulp van de rekenregels voor logaritmen aan dat 1 r + r = 2 r .\n2\nIn het algemeen geldt:",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De formule van 1 r + r 2 als één breuk schrijven:  W t ( )   W (2 ) t  ln   + ln    W (0)   W t ( )  r 1 + r 2 = 1000 ×",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit herleiden tot 1000 ×",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit vereenvoudigen tot 1000 ×",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus 1 r + r 2 = 1000 × = 2 1000 × × = 2 r",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "t\n W t ( ) W (2 ) t \nln  × \n W (0) W t ( ) \nt\n W (2 ) t \nln  \n W (0) \nt\n W (2 ) t   W (2 ) t \nln   ln  \n W (0)   W (0) \nt 2 t\nof\n- De formule van 1 r + r 2 als één breuk schrijven:\n W t ( )   W (2 ) t \nln   + ln  \n W (0)   W t ( ) \nr 1 + r 2 = 1000 × 1\nt\nln  W t ( )  - ln  W (0)  + ln  W (2 ) t  - ln  W t ( ) \n- Dit herleiden tot 1000 × (1p)\nt\nln  W (2 ) t  - ln  W (0) \n- Dit vereenvoudigen tot 1000 × (1p)\nt\n W (2 ) t   W (2 ) t \nln   ln  \n W (0)   W (0) \n- Dus 1 r + r 2 = 1000 × = 2 1000 × × = 2 r (1p)\nt 2 t\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2021-2-q21",
+      "exam_id": "vwo-wiskunde-a-2021-2",
+      "question_number": 21,
+      "subject": "Wiskunde A",
+      "topic": "Algebra & Functies",
+      "subtopics": [
+        "Berekenen",
+        "Ecologie & Kringlopen"
+      ],
+      "group_title": "Bevolkingsgroei",
+      "intro_text": "Als 1r , 2r , …, nr de populatiegroei-ratio’s over n aaneengesloten even\nlange perioden zijn, dan is de populatiegroei-ratio r over de totale\nr + r + ... + r\nperiode gelijk aan r = 1 2 n .\nn\nIn de tabel zijn populatiegroei-ratio’s gegeven over periodes van vijf\naaneengesloten jaren in de periode 2020-2050. Deze waarden horen bij\neen bepaalde voorspelling van de wereldbevolking.\ntabel\nperiode\n2020- 2025- 2030- 2035- 2040- 2045-\n2025 2030 2035 2040 2045 2050\npopulatie-\ngroei- 12,4 11,8 10,7 10,0 9,8 9,6\nratio\nMet behulp van de populatiegroei-ratio’s uit de tabel en de eerder\ngenoemde formule W t ( ) = W (0) e × 0,001 ×× r t kun je berekenen met hoeveel\nprocent de wereldbevolking volgens deze voorspelling groeit in de totale\nperiode 2020-2050.",
+      "question_text": "Bereken dit percentage. Geef je antwoord in hele procenten.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2021-2/fig-p13-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De populatiegroei-ratio voor de periode 2020-2050 is 12,4 11,8 10,7 10,0 + + + + 9,8 + 9,6 = 10,716...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De factor e 0,001 10,716... 30 × ×",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "e 0,001 10,716... 30 × × = 1,379...",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 38(%)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "6\nof\n- De populatiegroei-ratio voor de periode 2020-2050 is\n12,4 11,8 10,7 10,0 + + + + 9,8 + 9,6\n= 10,716... 1\n6\n- W (30) = 7834 e × 0,001 10,716... 30 × × ( 10804,6...) = (1p)\n10 804,6...\n- = 1,379... (1p)\n7834\n- Het antwoord: 38(%) (1p)\nVraag Antwoord Scores\nEinduitslag van de Volvo Ocean Race",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-a-2021-2-q22",
+      "exam_id": "vwo-wiskunde-a-2021-2",
+      "question_number": 22,
+      "subject": "Wiskunde A",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [],
+      "group_title": "Einduitslag van de Volvo Ocean Race",
+      "intro_text": "De Volvo Ocean Race (VOR) is een zeilwedstrijd rond de wereld die om\nde drie jaar gevaren wordt. Aan de editie van 2017-2018 namen zeven\nteams deel.\nDe VOR bestaat uit etappes en havenraces. De etappes gaan van de ene\nhavenplaats naar de andere en duren meerdere dagen. De havenraces\nzijn wedstrijden van enkele uren dicht bij de kust.\nZowel voor de etappes als voor de havenraces zijn punten te verdienen.\nDe tussenstand na tien etappes en negen havenraces staat in de tabel.\ntabel\npunten voor punten voor\nplaats team\nde etappes de havenraces\n1 MAPFRE (M) 65 56\n2 Team Brunel (B) 65 41\n3 Dongfeng Race Team (D) 64 49\n4 Team AkzoNobel (A) 53 39\n5 Vestas 11th Hour Racing (V) 38 26\n6 Team Sun Hung Kai/Scallywag (S) 30 21\n7 Turn the Tide on Plastic (T) 29 17\nIn het klassement zijn de punten voor de etappes belangrijker dan de\npunten voor de havenraces. De eindwinnaar van de VOR is het team dat\naan het einde de meeste punten voor de etappes behaald heeft.\nAls twee teams evenveel punten voor de etappes hebben, wordt gekeken\nnaar de punten voor de havenraces om te bepalen welk team hoger in het\nklassement staat. In de tussenstand in de tabel is bijvoorbeeld te zien dat\nteam M en team B allebei 65 punten hebben voor de etappes en dat\nteam M op de eerste plaats staat, omdat team M meer punten heeft voor\nde havenraces.\nAls aan het einde van de VOR twee teams evenveel punten voor de\netappes hebben en ook evenveel punten voor de havenraces, dan wordt\nop basis van de gezeilde tijd in de etappes bepaald wie hoger staat in de\neinduitslag.\nDe tussenstand in de tabel geeft de situatie weer waarin er nog één\netappe en twee havenraces moeten worden gevaren.\nVoor de laatste etappe zijn nog de volgende punten te verdienen:\n- De winnaar van de laatste etappe krijgt 8 punten, het tweede team\nkrijgt 6 punten, het derde team 5 punten, enzovoort (steeds 1 punt\nminder). Een team dat de finish niet haalt, krijgt 0 punten.\n- Het team dat de snelste totale tijd over alle etappes heeft gevaren\nkrijgt een bonuspunt bij de totale punten voor de etappes. Op basis\nvan hun prestaties op de eerdere etappes is nu al bekend dat dit punt\nnaar team D gaat.\nVoor de havenraces geldt de volgende puntentelling: De winnaar van een\nwedstrijd krijgt 7 punten, het tweede team krijgt 6 punten, het derde team\n5 punten, enzovoort. Een team dat de finish niet haalt, krijgt 0 punten.",
+      "question_text": "Onderzoek hoeveel verschillende einduitslagen er mogelijk zijn op basis\nvan bovenstaande gegevens.",
+      "max_points": 6,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-a-2021-2/fig-p15-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het inzicht dat een team nog maximaal 8 punten voor de etappe kan halen en dat er 0 punten gehaald worden als het team niet finisht",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het inzicht dat team A vierde wordt in de einduitslag",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In de top 3 zijn er (3! =) 6 mogelijkheden (omdat alle opties nog open liggen)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het inzicht dat team T niet meer over team V heen kan en dat team S dat wel kan (als team S 8 punten voor de laatste etappe pakt en team V 0 punten, dan kan team S boven team V eindigen op basis van de havenraces, omdat er nog maximaal 14 punten voor de havenraces te verdienen zijn)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er zijn voor de onderste drie teams 3 mogelijke volgordes (omdat team T achter team V eindigt)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In totaal zijn er dus (6 1 3 ××=) 18 mogelijkheden",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Het inzicht dat een team nog maximaal 8 punten voor de etappe kan\nhalen en dat er 0 punten gehaald worden als het team niet finisht 1\n- Voor de eerste plaats zijn er nog 3 mogelijkheden, voor de tweede\nplaats zijn er nog 2 mogelijkheden 1\n- Daarna liggen de derde en vierde plaats vast (1p)\n- Als team V vijfde wordt, zijn er twee mogelijkheden voor de zesde\nplaats (en ligt de zevende plaats vast) 1\n- Als team S vijfde wordt, wordt team V zesde (en ligt ook de zevende\nplaats vast) 1\n- In totaal zijn er dus (3 2 1 1 (1 2 1 1 1 1) ×××× ××+×× =) 18 mogelijkheden (1p)",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": [
+    "aanvulling aanvulling.pdf q2: bij vraag 2, moet de volgende Opmerking worden toegevoegd: Opmerking Voor het eindantwoord 56 (km/uur) geen scorepunten in mindering brengen",
+    "aanvulling aanvulling_2.pdf q5: bij vraag 5, moeten altijd 3 scorepunten worden toegekend, ongeacht of er wel of geen antwoord gegeven is, en ongeacht het gegeven antwoord.",
+    "aanvulling aanvulling_2.pdf q5: bij vraag 5 ten opzichte van de kandidaten die een rekenmachine gebruiken die dit niet kan. NB a. Als het werk al naar de tweede corrector i"
+  ]
+}

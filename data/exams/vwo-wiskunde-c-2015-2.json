@@ -1,0 +1,994 @@
+{
+  "id": "vwo-wiskunde-c-2015-2",
+  "subject": "Wiskunde C",
+  "year": 2015,
+  "period": 2,
+  "title": "VWO Wiskunde C 2015 tijdvak 2",
+  "duration_minutes": 180,
+  "n_term": 0.7,
+  "max_points": 79,
+  "source_url": "https://archief28.sitearchief.nl/archives/sitearchief/20230828000000/https://www.examenblad.nl/examen/wiskunde-c-vwo/2015/vwo",
+  "is_official_cse": true,
+  "contexts": [],
+  "questions": [
+    {
+      "id": "vwo-wiskunde-c-2015-2-q01",
+      "exam_id": "vwo-wiskunde-c-2015-2",
+      "question_number": 1,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Lepelaars",
+      "intro_text": "Een lepelaar is een vogel met een lepelvormige foto\nsnavel die in Nederland onder andere op de\nWaddeneilanden voorkomt. Sommige lepelaars hebben\nringen om hun poten, waardoor onderzoekers ze\nindividueel kunnen volgen.\nDe lepelaar op de foto is geringd volgens een oud\nsysteem. Hierbij kreeg de lepelaar één grote ring om\nelke poot. Elk van deze twee ringen kon in acht kleuren\nvoorkomen. Bovendien kreeg de lepelaar ook nog een kleine,\nzilverkleurige ring om één van zijn poten. Deze ring kon om de linker- of\nrechterpoot zitten en kon zowel boven als onder de gekleurde ring zitten.",
+      "question_text": "Bereken op hoeveel verschillende manieren een lepelaar met dit systeem\ngeringd kon worden.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2015-2/fig-p04-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Voor de gekleurde ringen zijn er 8·8 = 64 mogelijkheden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De metalen ring kan op 4 verschillende posities zitten",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In totaal 64·4 = 256 mogelijkheden",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2015-2-q02",
+      "exam_id": "vwo-wiskunde-c-2015-2",
+      "question_number": 2,
+      "subject": "Wiskunde C",
+      "topic": "Rijen & Groeimodellen",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Lepelaars",
+      "intro_text": "Vanaf 2007 is gekozen voor een nieuw systeem. Hierbij krijgt de lepelaar\nzes smallere ringen om, drie om elke poot. In het nieuwe systeem gelden\nde volgende regels:\n- één van de zes ringen is een zilverkleurige ring;\n- de andere vijf ringen kunnen voorkomen in acht andere kleuren,\nwaarbij dezelfde kleur ook vaker gebruikt mag worden;\n- één van die vijf gekleurde ringen heeft een uitsteeksel, een 'vlag'.",
+      "question_text": "Bereken op hoeveel verschillende manieren een lepelaar met dit nieuwe\nsysteem geringd kan worden.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De zilverkleurige ring kan op 6 plaatsen zitten",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor de gekleurde ringen zijn er 85 mogelijkheden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor de 'vlag' zijn er 5 mogelijkheden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus in totaal 6 ·85·5 = 983 040 mogelijkheden",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2015-2-q03",
+      "exam_id": "vwo-wiskunde-c-2015-2",
+      "question_number": 3,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Grafiek aflezen"
+      ],
+      "group_title": "Lepelaars",
+      "intro_text": "Onderzoekers hebben op basis van waarnemingen modellen opgesteld\nvoor het aantal lepelaars in Nederland. In de figuur zie je de aantallen\nlepelaars voor de Waddeneilanden en voor heel Nederland in de periode\n1960-2040. De figuur staat ook op de uitwerkbijlage. De doorgetrokken\ngrafiek is een model voor het aantal lepelaars op de Waddeneilanden en\nde gestippelde grafiek voor het totale aantal lepelaars in Nederland.\nUit de figuur kun je aflezen figuur\ndat het percentage 7000\nvan het totale aantal aantal\nlepelaars\nlepelaars in 6000\nNederland dat op de\nWaddeneilanden 5000\nleeft, in de periode\n1980 tot 2000 is 4000\ntoegenomen.\nStel dat de aantallen 3000\nlepelaars zich\nontwikkelen volgens 2000\nde grafieken.\n1000",
+      "question_text": "Onderzoek of het\n0\npercentage van het 1960 1970 1980 1990 2000 2010 2020 2030 2040\ntotale aantal Legenda jaar\nlepelaars dat op de lepelaars op de Waddeneilanden\nlepelaars in Nederland\nWaddeneilanden leeft\nin 2040 groter is dan dat in 2010.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2015-2/fig-p05-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "In 2010 is het aantal lepelaars op de Wadden meer dan 50%",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "In 2040 is het percentage minder dan 50%",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het percentage in 2040 is niet groter dan in 2010",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Een aanpak als:",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2015-2-q04",
+      "exam_id": "vwo-wiskunde-c-2015-2",
+      "question_number": 4,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Exponentieel"
+      ],
+      "group_title": "Lepelaars",
+      "intro_text": "In de periode 1980-2000 groeide het aantal lepelaars op de Wadden-\neilanden bij benadering exponentieel. In 1980 waren er ongeveer\n200 lepelaars op de Waddeneilanden en in 2000 ongeveer 2100. Op basis\nvan deze gegevens kun je een formule opstellen voor deze exponentiële\ngroei. Met deze formule is het aantal lepelaars op de Waddeneilanden in\n2010 te voorspellen.",
+      "question_text": "Stel deze formule op en bereken het verschil tussen het aantal lepelaars\nop de Waddeneilanden in 2010 volgens deze formule en volgens het\nmodel in de figuur. Rond je antwoord af op honderdtallen.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De groeifactor per jaar is   ≈ 1,12 (of nauwkeuriger)",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "N = 200·1,12t met t = 0 in 1980",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "t = 30 geeft 6000 (of nauwkeuriger) (lepelaars) in 2010",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Aflezen in de figuur geeft 2600 (lepelaars) in 2010, dus het verschil is 3400 (lepelaars)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "1\n 2100  20\n 200 \nOpmerkingen\n− Als voor de exponentiële formule gewerkt is met een ander beginjaar in\nde periode 1980-2000 of met een andere tijdseenheid, hiervoor geen\nscorepunten in mindering brengen.\n− Bij het aflezen van het aantal lepelaars is de toegestane marge\n100 lepelaars.\n− Als de kandidaat de groeifactor afgerond heeft op 1,1, hiervoor geen\nscorepunt in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2015-2-q05",
+      "exam_id": "vwo-wiskunde-c-2015-2",
+      "question_number": 5,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Verandering"
+      ],
+      "group_title": "Lepelaars",
+      "intro_text": "Het volgende model geeft een betere benadering voor het aantal\nlepelaars op de Waddeneilanden:\n2780\nN =\n1 12,9 0,834t + ×\nHierin is N het aantal lepelaars en t de tijd in jaren met t = 0 op\n1 maart 1980. Volgens dit model zal het aantal lepelaars op de\nWaddeneilanden toenemen tot een grenswaarde van 2780.",
+      "question_text": "Bereken in welk jaar het aantal lepelaars voor het eerst minder dan 5%\nvan de grenswaarde verschilt.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "5% onder de grenswaarde is 2641",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er moet gelden: 1 12,9 0,834t = 2641",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Oplossen van deze vergelijking geeft t ≈ 30,3 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: in het jaar 2010 (of 2011)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "2780\n+ ⋅\nVraag Antwoord Scores\nKlimaatverandering",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2015-2-q06",
+      "exam_id": "vwo-wiskunde-c-2015-2",
+      "question_number": 6,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Binas / Gegevens opzoeken"
+      ],
+      "group_title": "Klimaatverandering",
+      "intro_text": "Het KNMI rapporteert regelmatig over het klimaat in Nederland. De\ngegevens in deze opgave zijn afkomstig uit het rapport van 2008.\nHet KNMI heeft de seizoenen (winter, lente, zomer, herfst) over de\nperiode 1901-2007 op basis van de temperatuur een cijfer gegeven. Zie\ntabel 1.\ntabel 1\ncategorie cijfer\nzeer koud 1\nkoud 2\nnormaal 3\nwarm 4\nzeer warm 5\nDe cijfers voor het jaar 1918 staan in tabel 2.\ntabel 2\njaar winter lente zomer herfst jaarcijfer\n1918 3 4 1 1 3\nElk jaar heeft van het KNMI ook een jaarcijfer J gekregen. Dit jaarcijfer\nstaat in de laatste kolom van tabel 2. G is het gemiddelde van de cijfers\nvan de vier seizoenen (afgerond op een geheel getal). Het jaarcijfer J is\nniet altijd gelijk aan dit gemiddelde G. We noteren het verschil V met:\nV = G − J.",
+      "question_text": "Bereken de waarde van V voor het jaar 1918.\nIn tabel 3 staat van een aantal waarden van V hoe vaak ze voorgekomen\nzijn in de 107 jaar in de periode 1901-2007.\ntabel 3",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2015-2/fig-p06-02.png",
+        "/exam-assets/vwo-wiskunde-c-2015-2/fig-p06-03.png",
+        "/exam-assets/vwo-wiskunde-c-2015-2/fig-p06-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "4 afgerond 2",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dus V = 2 – 3 = –1",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Het gemiddelde G van de vier seizoenen in 1918 is 3 + 4 1 1 + + ,",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2015-2-q07",
+      "exam_id": "vwo-wiskunde-c-2015-2",
+      "question_number": 7,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Klimaatverandering",
+      "intro_text": "waarde van V aantal jaren in de\nperiode 1901-2007\n–2\n–1\n0 56\n1 33\n2 4\nAlle waarden van V opgeteld geeft 26.",
+      "question_text": "Bereken met behulp van bovenstaande gegevens hoe vaak geldt V = − 2.\nEen amateur-weerkundige veronderstelt op grond van het voorafgaande\ndat de kans dat in een willekeurig jaar G = J, gelijk is aan 56\n107 .",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2015-2/fig-p06-03.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "V is in totaal 107 – 56 – 33 – 4 = 14 keer negatief",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "2 aantal( × V = − 2) 1 aantal( + × V = − 1) = 33 + − 8 26",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: V = –2 komt één keer voor",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls het antwoord gevonden is door middel van proberen, hiervoor geen\nscorepunten in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2015-2-q08",
+      "exam_id": "vwo-wiskunde-c-2015-2",
+      "question_number": 8,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Klimaatverandering",
+      "intro_text": null,
+      "question_text": "Bereken hoe groot in dat geval de kans is dat in een willekeurige periode\nvan 20 jaar G = J precies 11 keer voorkomt.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het aantal malen (X) dat geldt G = J is binomiaal verdeeld met n = 20 en 56 p =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe P( X = 11| n = 20, p = ) berekend kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 0,17 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "107\n56\n107",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2015-2-q09",
+      "exam_id": "vwo-wiskunde-c-2015-2",
+      "question_number": 9,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Klimaatverandering",
+      "intro_text": "Algemeen gaat men ervan uit dat de jaartemperaturen zich gedragen\nvolgens een normale verdeling. Het KNMI gaat uit van een model met een\ngemiddelde jaartemperatuur van 9,8 °C en een standaardafwijking van\n0,6 °C.",
+      "question_text": "Bereken de kans op een gemiddelde jaartemperatuur boven de 10,5 °C\nvolgens dit model.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De gevraagde kans is P( X ≥ 10,5| µ = 9,8; σ = 0,6)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe deze kans berekend kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 0,12 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores\nCijfers geven",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2015-2-q10",
+      "exam_id": "vwo-wiskunde-c-2015-2",
+      "question_number": 10,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Berekenen",
+        "Verklaren & Uitleggen",
+        "Binas / Gegevens opzoeken"
+      ],
+      "group_title": "Cijfers geven",
+      "intro_text": "Bij proefwerken wordt het cijfer berekend op basis van een behaald aantal\npunten. Hiervoor bestaan verschillende methoden. Een methode is met\nbehulp van tabellen, waaruit een proefwerkcijfer snel afgelezen kan\nworden. Op de uitwerkbijlage zie je twee van dergelijke tabellen. Beide\ntabellen zijn niet helemaal volledig.\nIn de bovenste rij van beide tabellen staat het maximum aantal punten dat\nvoor het proefwerk behaald kan worden. In de eerste kolom staat het\naantal behaalde punten.\nWanneer een leerling bijvoorbeeld 21 punten heeft voor een proefwerk\nwaarin hij maximaal 32 punten kan halen, krijgt hij volgens tabel 2 het\ncijfer 6,9.\nChris heeft twee proefwerken gemaakt en voor beide proefwerken\nhetzelfde cijfer gekregen. Voor het eerste proefwerk kon hij maximaal\n16 punten behalen; hij behaalde er 10. Voor het tweede proefwerk was\nhet maximale aantal punten 34.",
+      "question_text": "Hoeveel punten heeft Chris voor het tweede proefwerk behaald? Maak\nhiervoor gebruik van de tabellen op de uitwerkbijlage. Licht je antwoord\ntoe.",
+      "max_points": 2,
+      "p_value": null,
+      "difficulty_level": 4,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2015-2/worksheet-q10.png",
+      "rubric": [
+        {
+          "criterion": "Het cijfer voor het eerste proefwerk was 6,6",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Chris behaalde voor het tweede proefwerk 21 punten",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2015-2-q11",
+      "exam_id": "vwo-wiskunde-c-2015-2",
+      "question_number": 11,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Berekenen",
+        "Binas / Gegevens opzoeken"
+      ],
+      "group_title": "Cijfers geven",
+      "intro_text": "De berekening van de proefwerkcijfers in deze tabellen gaat als volgt:\n- bij het behalen van 0 punten is het cijfer gelijk aan 1;\n- bij het behalen van het maximale aantal punten is het cijfer gelijk aan\n10;\n- het cijfer neemt lineair toe met het aantal behaalde punten;\n- daarna wordt het cijfer afgerond op één decimaal.\nIn tabel 1 op de uitwerkbijlage ontbreekt in de laatste kolom één\nproefwerkcijfer.",
+      "question_text": "Bereken dit proefwerkcijfer volgens de hierboven beschreven methode.\nBij vierkeuzevragen, waarbij steeds precies één van de vier antwoorden\ngoed is, gaat het anders. Een leerling die geen enkel antwoord weet, zal\nnaar verwachting een kwart van de vragen goed gokken. De berekening\nhoudt daar rekening mee door ervan uit te gaan dat een kwart van de\nvragen goed beantwoord wordt. De overige antwoorden tellen mee voor\nde score. Daarbij wordt de methode van vraag 11 gebruikt. Bij minder dan\neen kwart van de antwoorden goed wordt het cijfer 1 toegekend.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het behalen van 13 punten betekent 13 16 deel (van de 9 te behalen punten voor het cijfer)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het cijfer is dus 13 16 9 1 ⋅+",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Afronden op één decimaal geeft het cijfer 8,3",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls gewerkt is met een toename van 0,6 per behaald punt met als antwoord\ncijfer 8,4, dan voor deze vraag geen scorepunten toekennen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2015-2-q12",
+      "exam_id": "vwo-wiskunde-c-2015-2",
+      "question_number": 12,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Tabel"
+      ],
+      "group_title": "Cijfers geven",
+      "intro_text": "Wanneer een leerling van de 40 vierkeuzevragen er 30 goed heeft, gaat\nhet als volgt: 10 goede antwoorden (een kwart van de 40) worden\nweggelaten. Van de overgebleven 30 vragen heeft de leerling er 20 goed\nen dat levert volgens de hierboven genoemde procedure het cijfer 7,0 op.\nAnnette heeft een proefwerk gemaakt van 48 vierkeuzevragen.",
+      "question_text": "Bereken hoeveel antwoorden Annette goed moet hebben om een 6,0 te\nkrijgen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Er tellen 12 goede antwoorden niet mee",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Bij 36 vragen leveren 20 goede antwoorden een 20 36 9 1 ⋅+ = 6 op",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Er moeten er dus 12 + 20 = 32 (antwoorden) goed zijn",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "of\n- Het juiste antwoord kan gevonden worden door in tabel 2 te kijken bij\nde kolom die hoort bij 36 vragen 2\n- Het aantal goede antwoorden is daar 20 (1p)\n- Het antwoord: 32 (1p)\nVraag Antwoord Scores",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2015-2-q13",
+      "exam_id": "vwo-wiskunde-c-2015-2",
+      "question_number": 13,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Uitwerkbijlage",
+        "Lijnen tekenen",
+        "Grafiek tekenen",
+        "Tekenen & Construeren"
+      ],
+      "group_title": "Cijfers geven",
+      "intro_text": "Op de uitwerkbijlage is een assenstelsel getekend. Langs de horizontale\nas staat het aantal goed beantwoorde vragen weergegeven dat hoort bij\neen proefwerk van 40 vierkeuzevragen. Langs de verticale as staat het\nproefwerkcijfer vermeld.",
+      "question_text": "Teken de grafiek die bij deze situatie hoort.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": "/exam-assets/vwo-wiskunde-c-2015-2/worksheet-q13.png",
+      "rubric": [
+        {
+          "criterion": "Het tekenen van het lijnstuk y = 1",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "Het tekenen van het stijgende deel",
+          "points": 2,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voorbeeld van een grafiek\nOpmerking\nAls een kandidaat punten heeft getekend in plaats van een lijn, hiervoor\ngeen scorepunten in mindering brengen.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2015-2-q14",
+      "exam_id": "vwo-wiskunde-c-2015-2",
+      "question_number": 14,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Formule",
+        "Lineair"
+      ],
+      "group_title": "Cijfers geven",
+      "intro_text": "De uitkomsten in de tabellen worden berekend door gebruik te maken van\neen formule. Voor andere situaties, bijvoorbeeld vijfkeuzevragen (waarbij\ndus telkens van vijf antwoorden er precies één goed is), kunnen we ook\neen formule opstellen om het cijfer C te berekenen aan de hand van het\naantal goed beantwoorde vragen G.\nWe gaan uit van een proefwerk met 45 vijfkeuzevragen en veronderstellen\ndat iemand minstens het vijfde deel van de vragen goed beantwoord\nheeft. Voor het berekenen van het cijfer als iemand minstens het vijfde\ndeel van de vragen goed beantwoord heeft, wordt de methode van\nvraag 11 gebruikt. Je kunt dan een lineair verband opstellen tussen C en\nG.",
+      "question_text": "Stel deze formule op en herleid het antwoord tot de vorm C = a · G + b.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De bijbehorende lijn gaat door de punten (9,1) en (45,10)",
+          "points": 2,
+          "notes": null
+        },
+        {
+          "criterion": "De richtingscoëfficiënt is 9 36 ( 0,25) =",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er geldt (met C = 0,25G+b) dat 1 = 9·0,25 + b, dus b = –1,25",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: C = 0,25 G – 1,25",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Vraag Antwoord Scores\nRapido",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2015-2-q15",
+      "exam_id": "vwo-wiskunde-c-2015-2",
+      "question_number": 15,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Bewijzen & Afleiden",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Rapido",
+      "intro_text": "In Frankrijk kun je in sommige cafés het afbeelding\nkansspel Rapido spelen. Dit spel speel je door\ngetallen aan te kruisen op een formulier. Zie de Rapido\nafbeelding. Van de bovenste 20 getallen (A) kruis\nje er 8 aan en van de onderste 4 getallen (B) kruis\n1 2 3 4 5\nje er één aan.\n6 7 8 9 10\nNadat de formulieren zijn ingeleverd, worden via\n11 12 13 14 15\neen centraal systeem aselect 8 van de bovenste\ngetallen als winnend aangewezen en wordt 16 17 18 19 20\naselect één van de onderste getallen als winnend\naangewezen.\n1 2 3 4\nVolgens de organisatie is de kans dat je alle\nnegen getallen goed aankruist 2 op de miljoen.",
+      "question_text": "Laat zien dat deze kans (ongeveer) 0,000002 is.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2015-2/fig-p10-01.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "  mogelijkheden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor de onderste getallen zijn er 4 mogelijkheden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dat zijn in totaal 125 970∙4 = 503 880 mogelijkheden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De kans is dus 503880 ≈ 0,000002 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Voor de bovenste getallen zijn er 20  \n 8 \n1",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2015-2-q16",
+      "exam_id": "vwo-wiskunde-c-2015-2",
+      "question_number": 16,
+      "subject": "Wiskunde C",
+      "topic": "Functies & Grafieken",
+      "subtopics": [
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Rapido",
+      "intro_text": "In onderstaande tabel is aangegeven hoeveel euro je per ingezette euro\nuitbetaald krijgt en wat de bijbehorende kansen zijn.\ntabel\nAantal goed\n4 5 5 6 6 7 7 8 8\nin A\nAantal goed\n1 0 1 0 1 0 1 0 1\nin B\nUitbetaling\n1 2 6 10 30 50 150 1000 10 000\nper euro\nKans keer\n68 766 73 351 24 450 11 003 3668 572 191 6 2\n1 000 000\nIn deze tabel kun je bijvoorbeeld zien dat je met 6 cijfers in A goed en het\ncijfer in B goed 30 euro per ingelegde euro uitbetaald krijgt en dat de kans\n3 668\ndaarop gelijk is aan 1000 000 = 0,003668.",
+      "question_text": "Bereken de winstverwachting per ingezette euro bij dit spel.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [
+        "/exam-assets/vwo-wiskunde-c-2015-2/fig-p10-02.png"
+      ],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De verwachte uitbetaling per euro is de som van de producten van de uitbetalingen per euro en de bijbehorende kansen",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit is 0,068766∙1 + 0,073351∙2 + …+ 0,000002∙10 000",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Dit is 0,67 (euro) (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De winstverwachting is – 0,33 (euro) (of nauwkeuriger) of 0,33 (euro) (of nauwkeuriger) verlies",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2015-2-q17",
+      "exam_id": "vwo-wiskunde-c-2015-2",
+      "question_number": 17,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Berekenen",
+        "Argumentatie & Redeneren",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Rapido",
+      "intro_text": "Volgens Wikipedia heeft een speler die 100 keer 1 euro inzet bij Rapido\neen kans van 0,42% om daarbij precies vijf keer 10 euro uitbetaald te\nkrijgen.",
+      "question_text": "Onderzoek met een berekening of deze bewering juist is.\nOm een prijs te krijgen, moet je dus 4 of meer van de aangewezen\ngetallen uit A juist aangekruist hebben. Zijn dat er 4, dan moet je\nbovendien ook het aangewezen getal uit B juist hebben aangekruist. Bij\n5 of meer juist aangekruiste getallen in het bovenste gedeelte heb je altijd\neen prijs.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het aantal malen (X) dat dit gebeurt, is binomiaal verdeeld met n = 100, p = 0,011003",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe P (X = 5) berekend kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De gevraagde kans is 0,0042 (of nauwkeuriger) (en een passende conclusie)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2015-2-q18",
+      "exam_id": "vwo-wiskunde-c-2015-2",
+      "question_number": 18,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Berekenen",
+        "Argumentatie & Redeneren"
+      ],
+      "group_title": "Rapido",
+      "intro_text": "Volgens de organiserende instantie zijn er ongeveer 100 000\nverschillende manieren om een formulier in te vullen die een prijs\nopleveren.",
+      "question_text": "Onderzoek met een berekening of deze bewering juist is.",
+      "max_points": 5,
+      "p_value": null,
+      "difficulty_level": 7,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het aantal mogelijkheden om er in A vier goed te hebben en in B één is  8 12   ⋅  ⋅ 1",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het aantal mogelijkheden om er in A vijf of meer goed te hebben is  8 12   8 12   8 12   8 12   ⋅  +  ⋅  +   +  ",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Als er vijf of meer in A goed zijn, zijn er voor B vier mogelijkheden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Er zijn dus 91 710 manieren",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Een passende conclusie",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": " 4 4 \n 5 3   6 2   7 1   8 0 \nVraag Antwoord Scores\nTaalonderzoek",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2015-2-q19",
+      "exam_id": "vwo-wiskunde-c-2015-2",
+      "question_number": 19,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Taalonderzoek",
+      "intro_text": "In 2013 was er een onderzoek naar de woordenschat van mensen in\nNederland en Vlaanderen. Iedereen kon meedoen met het onderzoek\ndoor een test te doen op internet. Bij deze test kreeg een deelnemer\n100 willekeurig gekozen woorden te zien uit een lijst van 50 000\nbestaande Nederlandse woorden en 20 000 door de onderzoekers\nverzonnen 'nepwoorden'. Van elk woord moest worden aangegeven of het\neen bestaand woord is of niet. Het aantal nepwoorden in een test is (bij\nbenadering) binomiaal verdeeld.\nMarieke heeft de test gedaan. In haar test zaten 37 nepwoorden.",
+      "question_text": "Bereken de kans dat in een test van 100 woorden 37 of meer nepwoorden\nvoorkomen.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het aantal nepwoorden X in de test is (bij benadering) binomiaal verdeeld met p = 2 en n = 100",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "P( X ≥ 37) = − 1 P( X ≤ 36)",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe die kans berekend wordt",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 0,04 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "7",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2015-2-q20",
+      "exam_id": "vwo-wiskunde-c-2015-2",
+      "question_number": 20,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Berekenen",
+        "Bewijzen & Afleiden"
+      ],
+      "group_title": "Taalonderzoek",
+      "intro_text": "Na afloop van de test wordt een score toegekend. Hiervoor wordt\nberekend:\n- het percentage bestaande woorden dat de deelnemer (terecht) als\nbestaand aanmerkt; dit percentage, afgerond op gehelen, noemt men A;\n- het percentage nepwoorden dat de deelnemer (ten onrechte) als\nbestaand aanmerkt; dit percentage, afgerond op gehelen, noemt men B.\nVervolgens geldt: score = A – B.\nBij haar test van totaal 100 woorden heeft Marieke van de bestaande\nwoorden in de test er 56 herkend. Van de 37 nepwoorden heeft ze er 5\nten onrechte als bestaand bestempeld.",
+      "question_text": "Laat met een berekening zien dat Marieke een score van 75 had voor de\ntest.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het percentage juist herkende bestaande woorden is 56 100% ≈ 89%",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het percentage verkeerd 'herkende' nepwoorden is 5 100% ≈ 14%",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De score is 89 – 14 = 75",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "63 ⋅\n37 ⋅",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2015-2-q21",
+      "exam_id": "vwo-wiskunde-c-2015-2",
+      "question_number": 21,
+      "subject": "Wiskunde C",
+      "topic": "Logisch Redeneren",
+      "subtopics": [
+        "Berekenen"
+      ],
+      "group_title": "Taalonderzoek",
+      "intro_text": "Eind oktober 2013 was de test 572 146 keer gemaakt door 368 798\nverschillende deelnemers. Er waren dus (flink wat) deelnemers die de test\nmeer dan eens gedaan hadden. Uit onderzoek bleek dat de deelnemers in\ndrie groepen verdeeld konden worden:\n- de proevers: deze deelnemers maakten de test één keer;\n- de ambitieuzen: deze deelnemers maakten de test 2–10 keer;\n- de doorzetters: deze deelnemers maakten de test meer dan 10 keer.\nDe verdeling van deze groepen over het totaal aantal deelnemers was:\nproevers 76%, ambitieuzen 21% en doorzetters 3%.\nUit deze gegevens blijkt dat het gemiddeld aantal keren dat de\nambitieuzen de test deden, minder dan 3 was.",
+      "question_text": "Bereken hoe groot dit gemiddeld aantal keren ten hoogste kan zijn. Rond\nje antwoord af op één decimaal.\nVoor een vervolgonderzoek kiest men willekeurig 15 van deze 368 798\ndeelnemers.",
+      "max_points": 4,
+      "p_value": null,
+      "difficulty_level": 6,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "De 280 286 proevers deden de test 280 286 keer",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "De 11 064 doorzetters deden de test ten minste 11⋅11 064 = 121 704 keer",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Voor de 77 448 ambitieuzen blijven ten hoogste 170 156 pogingen over",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 2,1 (of 2,2)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Zie correctievoorschrift.",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    },
+    {
+      "id": "vwo-wiskunde-c-2015-2-q22",
+      "exam_id": "vwo-wiskunde-c-2015-2",
+      "question_number": 22,
+      "subject": "Wiskunde C",
+      "topic": "Kansrekening & Statistiek",
+      "subtopics": [
+        "Berekenen",
+        "Kansrekening & Statistiek"
+      ],
+      "group_title": "Taalonderzoek",
+      "intro_text": null,
+      "question_text": "Bereken de kans dat deze groep 2, 3 of 4 ambitieuzen bevat.",
+      "max_points": 3,
+      "p_value": null,
+      "difficulty_level": 5,
+      "difficulty_category": "gemiddeld",
+      "context_id": null,
+      "images": [],
+      "worksheet_image": null,
+      "rubric": [
+        {
+          "criterion": "Het aantal ambitieuzen is (bij benadering) binomiaal verdeeld met n = 15 en p = 0,21",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Beschrijven hoe de gevraagde kans berekend kan worden",
+          "points": 1,
+          "notes": null
+        },
+        {
+          "criterion": "Het antwoord: 0,66 (of nauwkeuriger)",
+          "points": 1,
+          "notes": null
+        }
+      ],
+      "model_answer": "Opmerking\nAls een kandidaat heeft gerekend met een trekking zonder teruglegging,\nhiervoor geen scorepunten in mindering brengen.\n5 Inzenden scores\nVerwerk de scores van alle kandidaten per examinator in het programma WOLF.\nZend de gegevens uiterlijk op 23 juni naar Cito.\neinde ",
+      "is_multiple_choice": false,
+      "options": [],
+      "copyright_restricted": false
+    }
+  ],
+  "diagnostics": null
+}
