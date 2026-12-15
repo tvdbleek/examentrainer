@@ -6,6 +6,7 @@ import {
   Check,
   CheckCircle2,
   ChevronLeft,
+  ChevronRight,
   Circle,
   Eye,
   EyeOff,
@@ -69,6 +70,31 @@ import {
 
 const FORMULA_SUBJECTS: readonly Subject[] = ['Wiskunde B', 'Wiskunde D'];
 const BINAS_SUBJECTS: readonly Subject[] = ['Natuurkunde', 'Scheikunde', 'Biologie'];
+const PAGE_SIZE_OPTIONS = [25, 50, 100] as const;
+
+function buildPaginationItems(
+  currentPage: number,
+  totalPages: number
+): Array<number | 'ellipsis'> {
+  if (totalPages <= 7) {
+    return Array.from({ length: totalPages }, (_, i) => i + 1);
+  }
+  const items: Array<number | 'ellipsis'> = [1];
+  const windowStart = Math.max(2, Math.min(currentPage - 1, totalPages - 4));
+  const windowEnd = Math.min(totalPages - 1, Math.max(currentPage + 1, 5));
+
+  if (windowStart > 2) {
+    items.push('ellipsis');
+  }
+  for (let p = windowStart; p <= windowEnd; p += 1) {
+    items.push(p);
+  }
+  if (windowEnd < totalPages - 1) {
+    items.push('ellipsis');
+  }
+  items.push(totalPages);
+  return items;
+}
 
 export interface QuestionNavigationRequest {
   subject?: Subject;
@@ -131,6 +157,9 @@ export function QuestionBankView({
   const [showFormulaSidebar, setShowFormulaSidebar] = useState(false);
   const [showBinasSidebar, setShowBinasSidebar] = useState(false);
   const [showCalcOverlay, setShowCalcOverlay] = useState(false);
+  const [currentPage, setCurrentPage] = useState<number>(1);
+  const [pageSize, setPageSize] = useState<number>(25);
+  const listTopRef = useRef<HTMLDivElement | null>(null);
   const lastHandledNavNonceRef = useRef<number | null>(null);
   const { isChatOpen, closeChat } = useAiChatContext();
   const { notifyProgressChanged, notifyAnnotationsChanged } = useAuth();
@@ -243,6 +272,41 @@ export function QuestionBankView({
     onlyCompleted,
     completedIds,
   ]);
+
+  useEffect(() => {
+    setCurrentPage(1);
+  }, [
+    selectedSubject,
+    selectedTopic,
+    selectedTag,
+    onlyWithNotes,
+    onlyBookmarks,
+    minDifficulty,
+    maxDifficulty,
+    searchQuery,
+    sortBy,
+    onlyCompleted,
+    pageSize,
+  ]);
+
+  const totalPages = Math.max(1, Math.ceil(filteredQuestions.length / pageSize));
+  const safePage = Math.min(currentPage, totalPages);
+  const pageStartIndex = (safePage - 1) * pageSize;
+  const paginatedQuestions = useMemo(
+    () => filteredQuestions.slice(pageStartIndex, pageStartIndex + pageSize),
+    [filteredQuestions, pageStartIndex, pageSize]
+  );
+
+  const handlePageChange = useCallback(
+    (nextPage: number) => {
+      const clamped = Math.max(1, Math.min(totalPages, nextPage));
+      setCurrentPage(clamped);
+      if (listTopRef.current && typeof listTopRef.current.scrollIntoView === 'function') {
+        listTopRef.current.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    },
+    [totalPages]
+  );
 
   const tagCounts = useMemo(() => {
     return getTagCounts(exams, {
@@ -1091,6 +1155,7 @@ export function QuestionBankView({
       </section>
 
       {/* Question Cards List */}
+      <div ref={listTopRef} />
       {filteredQuestions.length === 0 ? (
         <div className="rounded-xl border border-dashed border-[var(--border-color)] bg-[var(--bg-surface)] p-10 text-center">
           <p className="text-sm font-medium text-[var(--text-primary)]">
@@ -1105,8 +1170,33 @@ export function QuestionBankView({
           </p>
         </div>
       ) : (
-        <div className="grid grid-cols-1 gap-3">
-          {filteredQuestions.map((q) => {
+        <div className="space-y-4">
+          <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--text-secondary)]">
+            <span data-testid="question-bank-page-summary">
+              Toont <strong className="text-[var(--text-primary)]">{pageStartIndex + 1}–{Math.min(pageStartIndex + pageSize, filteredQuestions.length)}</strong> van{' '}
+              <strong className="text-[var(--text-primary)]">{filteredQuestions.length}</strong> vragen
+              {totalPages > 1 ? ` (pagina ${safePage} van ${totalPages})` : ''}
+            </span>
+            <label className="inline-flex items-center gap-1.5">
+              <span>Per pagina:</span>
+              <select
+                data-testid="question-bank-page-size-select"
+                aria-label="Aantal vragen per pagina"
+                value={pageSize}
+                onChange={(e) => setPageSize(Number(e.target.value))}
+                className="rounded-lg border border-[var(--border-color)] bg-[var(--bg-surface)] px-2 py-1 text-xs font-semibold text-[var(--text-primary)]"
+              >
+                {PAGE_SIZE_OPTIONS.map((opt) => (
+                  <option key={opt} value={opt}>
+                    {opt}
+                  </option>
+                ))}
+              </select>
+            </label>
+          </div>
+
+          <div className="grid grid-cols-1 gap-3">
+          {paginatedQuestions.map((q) => {
             const isDone = completedIds.has(q.id);
             const isBookmarked = bookmarkedIds.has(q.id);
             const qProgress = progressByQuestion[q.id];
@@ -1279,6 +1369,66 @@ export function QuestionBankView({
               </article>
             );
           })}
+          </div>
+
+          {totalPages > 1 && (
+            <nav
+              aria-label="Paginering examenvragen"
+              data-testid="question-bank-pagination"
+              className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-[var(--border-color)] bg-[var(--bg-surface)] px-4 py-3 shadow-sm"
+            >
+              <button
+                type="button"
+                data-testid="pagination-prev-btn"
+                disabled={safePage <= 1}
+                onClick={() => handlePageChange(safePage - 1)}
+                className="inline-flex items-center gap-1 rounded-lg border border-[var(--border-color)] bg-[var(--bg-page)] px-3 py-1.5 text-xs font-semibold text-[var(--text-primary)] hover:border-[var(--accent-primary)] hover:text-[var(--accent-primary)] disabled:opacity-40 disabled:pointer-events-none transition"
+              >
+                <ChevronLeft className="h-3.5 w-3.5" />
+                Vorige
+              </button>
+
+              <div className="flex flex-wrap items-center justify-center gap-1">
+                {buildPaginationItems(safePage, totalPages).map((item, idx) =>
+                  item === 'ellipsis' ? (
+                    <span
+                      key={`ellipsis-${idx}`}
+                      className="px-2 py-1 text-xs font-semibold text-[var(--text-secondary)] select-none"
+                    >
+                      &hellip;
+                    </span>
+                  ) : (
+                    <button
+                      key={item}
+                      type="button"
+                      data-testid={`pagination-page-${item}`}
+                      aria-current={item === safePage ? 'page' : undefined}
+                      onClick={() => handlePageChange(item)}
+                      className={cn(
+                        'min-w-[2rem] rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition',
+                        item === safePage
+                          ? 'border-[var(--accent-primary)] bg-[var(--accent-primary)] text-white shadow-sm'
+                          : 'border-[var(--border-color)] bg-[var(--bg-page)] text-[var(--text-primary)] hover:border-[var(--accent-primary)] hover:text-[var(--accent-primary)]'
+                      )}
+                    >
+                      {item}
+                    </button>
+                  )
+                )}
+              </div>
+
+              <button
+                type="button"
+                data-testid="pagination-next-btn"
+                disabled={safePage >= totalPages}
+                onClick={() => handlePageChange(safePage + 1)}
+                className="inline-flex items-center gap-1 rounded-lg border border-[var(--border-color)] bg-[var(--bg-page)] px-3 py-1.5 text-xs font-semibold text-[var(--text-primary)] hover:border-[var(--accent-primary)] hover:text-[var(--accent-primary)] disabled:opacity-40 disabled:pointer-events-none transition"
+              >
+                Volgende
+                <ChevronRight className="h-3.5 w-3.5" />
+              </button>
+            </nav>
+          )}
         </div>
       )}
     </div>
