@@ -523,4 +523,65 @@ describe('AI Chatbot UI & Context Integration (M3/M4)', () => {
     expect(restrictedSendBody).not.toContain('GEHEIME_CTX_AUTEURSRECHT_VRAAG_111');
     expect(restrictedSendBody).not.toContain('GEHEIME_CTX_INHOUD_222');
   });
+
+  it('automatically starts a fresh chat when opening a different question to save tokens', async () => {
+    window.localStorage.setItem(
+      AI_SETTINGS_STORAGE_KEY,
+      JSON.stringify({
+        activeProvider: 'openai',
+        keys: { openai: 'sk-openai-reset-test-1234' },
+      })
+    );
+
+    const fetchMock = vi.fn<typeof fetch>(async () =>
+      makeJsonResponse({
+        choices: [{ message: { content: 'Antwoord op vraag 1.' } }],
+      })
+    );
+    globalThis.fetch = fetchMock;
+
+    const q1 = makeEnrichedQuestion({ id: 'vwo-na-2024-q1', question_number: 1 });
+    const q2 = makeEnrichedQuestion({ id: 'vwo-na-2024-q2', question_number: 2 });
+
+    const { rerender } = render(
+      <AiContextProvider>
+        <ChatHarness initialOpen={true}>
+          <QuestionDetailView question={q1} />
+        </ChatHarness>
+      </AiContextProvider>
+    );
+
+    fireEvent.change(screen.getByTestId('ai-chat-input'), {
+      target: { value: 'Bericht over vraag 1' },
+    });
+    fireEvent.click(screen.getByTestId('ai-chat-send-btn'));
+
+    await waitFor(() => {
+      expect(screen.getByText('Antwoord op vraag 1.')).toBeTruthy();
+    });
+
+    // Re-rendering the SAME question keeps the chat intact
+    rerender(
+      <AiContextProvider>
+        <ChatHarness initialOpen={true}>
+          <QuestionDetailView question={{ ...q1 }} />
+        </ChatHarness>
+      </AiContextProvider>
+    );
+    expect(screen.getByText('Antwoord op vraag 1.')).toBeTruthy();
+
+    // Switching to a DIFFERENT question automatically starts a fresh chat
+    rerender(
+      <AiContextProvider>
+        <ChatHarness initialOpen={true}>
+          <QuestionDetailView question={q2} />
+        </ChatHarness>
+      </AiContextProvider>
+    );
+
+    await waitFor(() => {
+      expect(screen.queryByText('Antwoord op vraag 1.')).toBeNull();
+      expect(screen.queryByText('Bericht over vraag 1')).toBeNull();
+    });
+  });
 });

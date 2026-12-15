@@ -120,6 +120,7 @@ export function AiContextProvider({
 
   const activeSourceKeyRef = useRef<string | null>(null);
   const activeContextRef = useRef<ActiveExamContextData | null>(null);
+  const lastPublishedContextKeyRef = useRef<string | null>(null);
   const settingsRef = useRef<AiSettingsState>(settings);
   const chatSessionRef = useRef<ChatSessionState>(chatSession);
   const abortControllerRef = useRef<AbortController | null>(null);
@@ -186,11 +187,31 @@ export function AiContextProvider({
         return;
       }
 
+      const nextContextKey = `${data.kind}:${data.id}`;
+      const prevContextKey = lastPublishedContextKeyRef.current;
+      const switchedToDifferentContext =
+        prevContextKey !== nextContextKey &&
+        (prevContextKey !== null || chatSessionRef.current.messages.length > 0);
+
+      if (switchedToDifferentContext) {
+        abortInFlight();
+        setError(null);
+        if (chatSessionRef.current.messages.length > 0) {
+          const cleared = saveChatSession({
+            messages: [],
+            includeContext: chatSessionRef.current.includeContext,
+          });
+          chatSessionRef.current = cleared;
+          setChatSession(cleared);
+        }
+      }
+
+      lastPublishedContextKeyRef.current = nextContextKey;
       activeSourceKeyRef.current = sourceKey;
       activeContextRef.current = data;
       setActiveContext(data);
     },
-    []
+    [abortInFlight]
   );
 
   const clearContext = useCallback((sourceKey: string) => {
