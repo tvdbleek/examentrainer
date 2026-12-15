@@ -1,6 +1,8 @@
 const ALLOWED_MODELS = new Set(['gemma-4-31b-it', 'gemma-4-26b-a4b-it']);
 const DEFAULT_MODEL = 'gemma-4-31b-it';
 const MAX_BODY_BYTES = 2 * 1024 * 1024; // 2 MB (covers exam context + optional compressed photo)
+const MAX_CONTENT_TURNS = 50;
+const MAX_OUTPUT_TOKENS = 2048;
 
 function parseAllowedOrigins(env) {
   const raw =
@@ -136,9 +138,9 @@ export default {
       );
     }
 
-    if (origin && !allowedOrigins.has(origin)) {
+    if (!origin || !allowedOrigins.has(origin)) {
       console.log(
-        JSON.stringify({ event: 'cors_rejected', origin, status: 403 })
+        JSON.stringify({ event: 'cors_rejected', origin: origin || 'missing', status: 403 })
       );
       return jsonResponse(
         { error: { message: 'Deze website heeft geen toegang tot deze AI-proxy.' } },
@@ -236,9 +238,9 @@ export default {
     }
 
     const contents = Array.isArray(body?.contents) ? body.contents : null;
-    if (!contents || contents.length === 0) {
+    if (!contents || contents.length === 0 || contents.length > MAX_CONTENT_TURNS) {
       return jsonResponse(
-        { error: { message: 'Ontbrekende of lege messages/contents.' } },
+        { error: { message: 'Ontbrekende, lege of te lange messages/contents.' } },
         400,
         corsHeaders
       );
@@ -264,7 +266,10 @@ export default {
         },
         body: JSON.stringify({
           contents,
-          generationConfig: { temperature },
+          generationConfig: {
+            temperature,
+            maxOutputTokens: MAX_OUTPUT_TOKENS,
+          },
         }),
       });
     } catch {
